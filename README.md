@@ -1,0 +1,69 @@
+# Fate Café · Revisão de Fate/EXTRA Record
+
+Tradução de fãs em português brasileiro para a demo de PC, build 26911277. Aqui ficam os textos em revisão, os rótulos das imagens e o painel local. Há spoilers e material de capítulos posteriores. Para trabalhar com a equipe, use Git, Python 3.10 ou mais recente e, se preferir, VS Code.
+
+[Como colaborar](#revisão-em-equipe) · [Divisão da revisão](REVISORES.md) · [Configurar JP e EN](#fontes-locais)
+
+## Durante a partida
+
+1. Abra **Abrir painel.cmd** e mantenha a janela do terminal aberta. No VS Code também funciona **Ctrl+Shift+B** com a pasta deste repositório aberta.
+2. Busque três ou quatro palavras da tela. A busca aceita japonês, inglês, português e ID. Ignora acentos e quebras. Confirme a pasta, a cena e a variante se houver repetições.
+3. Leia JP, consulte EN para os comandos e edite PT-BR. Use Enter para quebrar uma linha. Preserve os comandos, os números das variáveis e o número de quebras. Em **Comparar com o patch**, confira a diferença. Salve pelo botão ou com **Ctrl+S**.
+4. O caminho em cima da fala abre a linha no VS Code. Use **Alt+↓** e **Alt+↑** para navegar nos resultados. Se outro editor alterar a mesma linha, copie sua proposta e reinicie o painel. Depois de trocar de branch ou receber mudanças, reinicie também.
+5. Para testar as mudanças, peça a recompilação a quem monta o patch. Salvar no painel só edita os arquivos. O patch deve ser instalado com o jogo fechado. As prévias das imagens mostram a última renderização.
+
+## Tema e tamanho da caixa
+
+No alto à direita, escolha sistema, noturno, claro ou alto contraste com fundo preto ou branco. A preferência fica no navegador.
+
+A prévia mede a largura em pixels e o número de linhas enquanto você digita. O texto em vermelho fica além da área prevista. O aviso amarelo indica margem pequena ou uma variável que depende do jogo. Mude o perfil, a página e os exemplos de nome e habilidade se necessário. O alerta não bloqueia a gravação. Tags inválidas e quebras incompatíveis bloqueiam.
+
+Os valores de referência vêm dos widgets WBP_HXCutScene da demo, nas propriedades EnglishSettings, WrapTextAt e PreviewLineNum. Diálogo usa 1.800 unidades e três linhas, combate 1.540 e uma linha, legendas cerca de 1.855 e duas linhas. O painel escolhe um perfil pelo tipo da chave. A escolha, a escala e a quebra automática são aproximações. PreviewLineNum não garante o limite em tempo de execução. A interface comum usa medidas genéricas e os rótulos de imagens usam as áreas de desenho. Confira o resultado no jogo. A Roboto Condensed local é usada quando disponível, com fonte alternativa nas demais instalações.
+
+## Se preferir o VS Code
+
+Use **Ctrl+Shift+F** com um trecho curto. Cada linha contém uma chave, um espaço, o sinal de igual e o texto. Edite apenas o que vem depois de ` = `. Nas linhas sem tradução, acrescente um espaço depois de `=` e digite a tradução. Use `|` para cada quebra e `\s` para espaço obrigatório na ponta. Não troque IDs, a ordem das linhas nem os nomes dos arquivos. O inglês continua no jogo enquanto a linha estiver vazia. Confira o japonês antes de preencher.
+
+| Pasta | Conteúdo |
+|---|---|
+| Textos/00-Prologo e 01-Capitulo-1 | História, NPCs, cenas, conversas de combate, Servos e missões |
+| Textos/Interface, Combate e Itens | Menus, tutoriais, nomes e efeitos de cartas, inimigos e objetos |
+| Textos/Matrix e Personagens | Fichas, nomes e atributos |
+| Textos/Vozes e Variantes | Falas por código de personagem e conversas CV de outras variantes |
+| Textos/Pos-demo | Capítulos 02 a 08, incluindo a transição |
+| Imagens | Rótulos de 44 faixas e 29 tutoriais. Uma palavra de uma faixa pode controlar três camadas de cor. |
+
+## Revisão em equipe
+
+1. Combine o trecho com o responsável e confira [REVISORES.md](REVISORES.md). Se você tiver permissão de escrita, clone este repositório. Caso contrário, faça um fork pelo GitHub e clone o seu fork.
+2. Crie sua própria branch a partir da `main` atualizada. Troque `seu-nome` e `prologo` pelo seu apelido e pela sua parte. Se for um fork, sincronize a `main` com o projeto antes de começar.
+
+```bash
+git switch main
+git pull --ff-only
+git switch -c revisao/seu-nome-prologo
+```
+
+3. Registre sua parte, faça as correções pelo painel e salve. Ao terminar, feche o painel, valide e leia as mudanças antes do envio.
+
+```bash
+python -X utf8 apoio/revisao.py
+git status --short
+git diff
+git add -p -- Textos Imagens REVISORES.md
+git diff --cached
+git commit -m "Revisa o prólogo"
+git push -u origin HEAD
+```
+
+4. Mande ao Thiago o link da branch, o trecho concluído, o último ID e eventuais dúvidas. Ele abre o pull request, integra a revisão e monta o patch. Mantenha a branch até a integração.
+
+Anote sua frente em [REVISORES.md](REVISORES.md). Use uma branch por frente e alterações pequenas. Combine antes de trabalhar no mesmo arquivo. A referência japonesa determina o sentido, inclusive nas diferenças com o inglês. Preserve a voz do personagem, o gênero da variante, a ordem das revelações e os controles. O status de revisão humana é registrado pela pessoa responsável.
+
+Execute `python -X utf8 apoio/revisao.py` ou a tarefa **Validar textos e imagens** no VS Code. Confira o diff antes de enviar. O painel cria cópias locais em `.local/historico`. O servidor só escuta no próprio computador. Pare com Ctrl+C no terminal.
+
+## Fontes locais
+
+Use Python 3.10 ou superior. Na máquina de montagem, as fontes e prévias já são encontradas nas pastas locais. As prévias também usam Pillow. Em outros computadores o painel funciona em PT-BR sem os originais. Para mostrar JP e EN, execute `python -X utf8 apoio/fontes.py "caminho/para/Localization/Game"` com a cópia local da demo 26911277 já extraída. As subpastas ja e en precisam conter Game.locres. A configuração só grava um caminho local depois de verificar os dois hashes. O comparativo com o patch e as prévias de imagem dependem dos arquivos da máquina de montagem.
+
+A pasta de trabalho contém textos PT-BR, identificadores, posições de rótulos e ferramentas de revisão. Mantenha originais, referências brutas, artes, modelos, trilhas, dublagem, vídeos, fontes tipográficas, pacotes, chaves e backups fora do Git. A lista de inclusão é fechada. Não use git add -f. Para adicionar arquivos ao projeto, revise a lista e o catálogo primeiro.

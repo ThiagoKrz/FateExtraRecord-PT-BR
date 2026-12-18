@@ -1,0 +1,7 @@
+TUT_2130_001 = 1ª rodada   Batalha em 6 dias   Qualificação
+TUT_2130_002 = Correr         Pular         Alternar mapa         Recentrar câmera         Menu
+TUT_2130_003 = Entre na Arena.
+TUT_2130_004 = Objetivos
+TUT_2130_005 = Obtenha a chave α (3 dias).
+TUT_2130_006 = Missão de Tohsaka Rin (até hoje)
+TUT_2130_007 = • Chegue ao nível 3.

@@ -1,0 +1,68 @@
+TUTORIAL_TEXT_0000 = Aperte <inputkey=Field_Dash> para alternar entre andar e <color=YELLOW>correr</color>.
+TUTORIAL_TEXT_0010 = Aperte <inputkey=Field_Jump> para <color=YELLOW>pular</color>.
+TUTORIAL_TEXT_0020 = Você pode aceitar <color=YELLOW>missões secundárias</color> de personagens com o símbolo <img=Explanation3>.|Conclua essas missões para ganhar recompensas.
+TUTORIAL_TEXT_0030 = Aperte <inputkey=Field_ShieldGuard> na hora certa para rebater a lua.|Use o escudo para chegar até a princesa e salvá-la!
+TUTORIAL_TEXT_0040 = Pule outra vez no ar para ganhar altura com um <color=YELLOW>salto duplo</color>. Use essa técnica para salvar a princesa!
+TUTORIAL_TEXT_0050 = Equipe um Artefato Místico para usar <color=YELLOW>Code Casts</color>.|Esses Comandos são exclusivos do Mestre.|Abra o menu e equipe um Artefato Místico.
+TUTORIAL_TEXT_0080 = Você tem mais Comandos de Ataque do que cabem no baralho!|Abra <color=YELLOW>Comandos</color> no menu para conferir o baralho|e trocar os Comandos que quer usar.
+TUTORIAL_TEXT_0090 = Ao liberar um portão, você pode ir dele a outros portões ou à igreja.|Ao voltar à igreja, já será noite.
+TUTORIAL_TEXT_0240 = Use ao menos <color=YELLOW>3</color> Comandos de <color=YELLOW>CHAIN</color> para receber|um Comando de <color=YELLOW>ataque extra</color> na mão.|Encadeie ataques para causar mais dano.
+TUTORIAL_TEXT_0250 = Use Comandos de Defesa para ganhar <color=YELLOW>Barreira</color>.|A Barreira absorve dano até o limite do valor indicado.
+TUTORIAL_TEXT_0260 = Os <color=YELLOW>Comandos de Rosa</color> aumentam o dano que você causa neste turno.|Para criar um Comando mais forte, <color=YELLOW>combine</color> Rosas iguais com <inputkey=Battle_Combine>.
+TUTORIAL_TEXT_0370 = Quando a pilha de compra ficar vazia, você receberá um <color=YELLOW>Comando poderoso</color> sorteado entre várias opções.
+TUTORIAL_TEXT_0390 = Usar Comandos consome <color=YELLOW>AP</color>. Quando o AP acabar, segure <inputkey=Battle_TurnEnd> para encerrar o turno.|Experimente usar um Comando!
+TUTORIAL_TEXT_0400 = A <color=YELLOW>próxima ação</color> de cada inimigo aparece acima dele. Use essa informação para planejar seu turno.
+TUTORIAL_TEXT_0430 = Aqui você pode <color=YELLOW>fortalecer Comandos</color> ou <color=YELLOW>restaurá-los ao estado inicial</color>.|Fortaleça os Comandos de acordo com sua estratégia!
+TUTORIAL_TEXT_0450 = Você obteve informações sobre o Servo adversário.|Abra a opção Matrix no menu para consultá-las.
+TUTORIAL_TEXT_0470 = Na noite anterior à Batalha Decisiva de cada rodada, você vai <color=YELLOW>organizar as informações</color> que reuniu para descobrir o Nome Verdadeiro do Servo adversário.
+TUTORIAL_TEXT_0490 = A Arena é o campo de treino dos participantes da Guerra do Santo Graal.|No fim do andar, está a <color=YELLOW>Chave Criptográfica</color> que dá acesso à Batalha Decisiva.|Pegue a chave antes do prazo!
+TUTORIAL_TEXT_0500 = Antes de entrar na Arena, começa a <color=YELLOW>coleta de informações</color>.|O símbolo <img=Explanation2> no minimapa indica onde há pistas.|Use o mapa para encontrá-las.
+TUTORIAL_TEXT_0510 = Ao obter informações sobre um adversário, você pode pesquisar mais na biblioteca.|Conheça seu oponente para levar vantagem na batalha!
+TUTORIAL_TEXT_0540 = No dia da Batalha Decisiva, <color=YELLOW>as Arenas concluídas voltam a abrir</color>.|Se ainda precisar de treino, aproveite para subir de nível!
+TUTORIAL_TEXT_0550 = Esse adversário parece forte! Abra o <color=YELLOW>Acesso a dados</color> com <inputkey=Battle_Detail>.|Posicione o cursor sobre o alvo para ver os detalhes.
+TUTORIAL_TEXT_0570 = Você obteve um Code Cast que permite <color=YELLOW>capturar inimigos</color>.|Quanto menos HP o inimigo tiver, mais fácil será capturá-lo.
+TUTORIAL_TEXT_0580 = Cada Comando que você usa reduz o contador <img=Explanation1>.|Quando ele chegar a zero, você receberá um ataque poderoso contra todos os inimigos.
+TUTORIAL_TEXT_0590 = Aperte <inputkey=Battle_CodeCast> para ver os Code Casts equipados. Usá-los consome <color=YELLOW>MP</color>.|Os Code Casts disponíveis dependem do Artefato Místico equipado.
+TUTORIAL_TEXT_0610 = Use o guarda-roupa do seu quarto para trocar os trajes dos personagens.|Em algumas cenas, o traje escolhido pode não aparecer.
+TUTORIAL_TEXT_0620 = Use o gramofone para ouvir os <color=YELLOW>Discos de Eco</color>.|Quando se cansar de lutar, relaxe um pouco com uma música.
+TUTORIAL_TEXT_0630 = Comandos com a indicação <color=YELLOW>Fúria</color> causam o dobro de dano quando o HP está no limite indicado ou abaixo dele.
+TUTORIAL_TEXT_0640 = Para subir em saliências com o símbolo <img=Explanation0>, use <inputkey=Field_Move_Up> + <inputkey=Field_Jump>.
+TUTORIAL_TEXT_0650 = Aperte <inputkey=Field_MapChange> para mudar o tamanho do minimapa.
+TUTORIAL_TEXT_0660 = Vire-se para o inimigo e aperte <inputkey=Field_ServantAction> para atacar primeiro.|Assim, você causa dano logo no início da batalha.
+TUTORIAL_TEXT_0670 = Vá aos pontos da Arena marcados com <img=Explanation4> para fortalecer seu vínculo com o Servo.|Isso melhora seus atributos e dá acesso a novas habilidades.
+TUTORIAL_TEXT_0680 = Depois de perder a mesma batalha várias vezes, você pode receber <color=YELLOW>itens de cura</color> extras e <color=YELLOW>tentar de novo</color>.|Use-os para recuperar o HP durante a luta. Receber os itens extras não afeta a história.
+TUTORIAL_TEXT_0690 = Salve seu progresso pelo menu. Recomendamos <color=YELLOW>salvar com frequência</color>,|principalmente antes de lutas difíceis ou decisões que mudem a história.
+TUTORIAL_TITLE_0000 = Corrida
+TUTORIAL_TITLE_0010 = Salto
+TUTORIAL_TITLE_0030 = Arena
+TUTORIAL_TITLE_0040 = Coleta de informações pela manhã
+TUTORIAL_TITLE_0070 = Edição do baralho
+TUTORIAL_TITLE_0080 = Sala dos portões
+TUTORIAL_TITLE_0230 = Ataque EXTRA
+TUTORIAL_TITLE_0240 = Comandos de Defesa
+TUTORIAL_TITLE_0250 = Comandos de Rosa
+TUTORIAL_TITLE_0360 = Projeção de Fantasma Nobre
+TUTORIAL_TITLE_0380 = AP e fim do turno
+TUTORIAL_TITLE_0390 = Ações dos inimigos
+TUTORIAL_TITLE_0410 = Missões secundárias
+TUTORIAL_TITLE_0420 = Escudo do herói
+TUTORIAL_TITLE_0430 = Asas do herói
+TUTORIAL_TITLE_0440 = Artefatos Místicos
+TUTORIAL_TITLE_0460 = Reflexo da Alma
+TUTORIAL_TITLE_0480 = Info Matrix
+TUTORIAL_TITLE_0500 = Organização das informações
+TUTORIAL_TITLE_0510 = Obtenção de palavras-chave
+TUTORIAL_TITLE_0540 = A Arena no dia da Batalha Decisiva
+TUTORIAL_TITLE_0550 = Acesso a dados
+TUTORIAL_TITLE_0570 = Captura de inimigos
+TUTORIAL_TITLE_0580 = Terra das flores dilaceradas
+TUTORIAL_TITLE_0590 = Uso de Code Casts
+TUTORIAL_TITLE_0610 = Troca de trajes
+TUTORIAL_TITLE_0620 = Reprodução de Discos de Eco
+TUTORIAL_TITLE_0630 = Fúria
+TUTORIAL_TITLE_0640 = Escalada
+TUTORIAL_TITLE_0650 = Minimapa
+TUTORIAL_TITLE_0660 = Ataque do Servo
+TUTORIAL_TITLE_0670 = Tempo com o Servo
+TUTORIAL_TITLE_0680 = Bebidas de éter extras
+TUTORIAL_TITLE_0690 = Como salvar

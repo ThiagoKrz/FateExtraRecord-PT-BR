@@ -1,0 +1,15 @@
+AV_0120_02_0000 = Vamos lá.
+AV_0120_02_0001 = Vamos.
+AV_0120_02_0002 = Poupe-se do esforço.
+AV_0120_03_0000 = Vamos, Gawain!
+AV_0120_03_0001 = Com a sua espada!
+AV_0120_03_0002 = Vamos pôr um fim a isto.
+AV_0120_03_0010 = Gawain.
+AV_0120_03_0011 = Defenda-me.
+AV_0120_03_0012 = Com isto.
+AV_0120_10_0000 = Sim. O véu da noite se dissipou.
+AV_0120_10_0010 = Sim. Como preferir.
+BV_0120_00_0060 = Ainda consegue virar o jogo?
+BV_0120_03_0020 = Ora, o que houve?
+BV_0120_03_0021 = Não interfira. Vamos esperar, Gawain.
+BV_0120_03_0022 = Não me importo. Estarei ao seu lado até o fim.

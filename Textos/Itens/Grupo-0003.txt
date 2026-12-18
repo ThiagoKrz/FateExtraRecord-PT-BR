@@ -1,0 +1,339 @@
+ITEM_0003_0001 = Chave de acesso α
+ITEM_0003_0002 = Chave de acesso β
+ITEM_0003_0003 = Chave de acesso γ
+ITEM_0003_0004 = Chave de acesso δ
+ITEM_0003_0005 = Chave de acesso ε
+ITEM_0003_0006 = Chave de acesso ζ
+ITEM_0003_0007 = Chave de acesso η
+ITEM_0003_0008 = Chave de acesso θ
+ITEM_0003_0009 = Chave de acesso ι
+ITEM_0003_0010 = Chave de acesso κ
+ITEM_0003_0011 = Chave de acesso λ
+ITEM_0003_0012 = Chave de acesso μ
+ITEM_0003_0013 = Chave de acesso ν
+ITEM_0003_0014 = Chave de acesso ξ
+ITEM_0003_0015 = Programa de especiarias
+ITEM_0003_0016 = Malaquita
+ITEM_0003_0020 = <heroine 0=Moeda 1=Fragmento> de Ferrão
+ITEM_0003_0021 = <heroine 0=Moeda 1=Fragmento> de Pique
+ITEM_0003_0022 = <heroine 0=Moeda 1=Fragmento> de Tarântula
+ITEM_0003_0023 = Pena de voo
+ITEM_0003_0024 = Ponta de flecha antiga
+ITEM_0003_0025 = Pão de curry
+ITEM_0003_0026 = Disco de Eco #01
+ITEM_0003_0027 = Disco de Eco #02
+ITEM_0003_0028 = Disco de Eco #03
+ITEM_0003_0029 = Disco de Eco #04
+ITEM_0003_0030 = Disco de Eco #05
+ITEM_0003_0031 = Disco de Eco #06
+ITEM_0003_0032 = Disco de Eco #07
+ITEM_0003_0033 = Espada de bambu
+ITEM_0003_0036 = Tangerina
+ITEM_0003_0037 = Óculos seladores de Olhos Místicos
+ITEM_0003_0038 = Shonen Magadin
+ITEM_0003_0039 = Panela grande
+ITEM_0003_0040 = Gelo picado
+ITEM_0003_0041 = Omelete de caranguejo da Tigresa
+ITEM_0003_0043 = Shonen Magadin
+ITEM_0003_0044 = Broche do conselho estudantil
+ITEM_0003_0045 = Lagosta-japonesa
+ITEM_0003_0046 = Garrafa térmica do tigre
+ITEM_0003_0047 = Livro
+ITEM_0003_0048 = “Memórias de um senador anônimo”
+ITEM_0003_0049 = “Anotações de um jornalista”
+ITEM_0003_0050 = “Diário de uma dama da corte”
+ITEM_0003_0051 = “Anotações de um mago”
+ITEM_0003_0052 = “Gáe Bolg, a lança misteriosa”
+ITEM_0003_0053 = “Star Fighter Man”
+ITEM_0003_0054 = “A princesa que nasceu do bambu”
+ITEM_0003_0055 = “O planeta dos tubarões”
+ITEM_0003_0056 = “Meditação e o mundo das ilusões”
+ITEM_0003_0057 = “História contemporânea após o Grande Colapso”
+ITEM_0003_0058 = “Guia ilustrado de armas — Houtengageki”
+ITEM_0003_0059 = “Álbum de fotos de um corpo milagroso?!”
+ITEM_0003_0060 = “Carta à Torre do Relógio”
+ITEM_0003_0061 = “Duas cartas de um garoto”
+ITEM_0003_0062 = “Carta à mulher amada”
+ITEM_0003_0063 = “E-mail do campeão asiático”
+ITEM_0003_0064 = Pimenta Infernal da SE.RA.PH
+ITEM_0003_0065 = Sahlab
+ITEM_0003_0066 = Cauda de Guarda-chuva Negro
+ITEM_0003_0067 = Criolita
+ITEM_0003_0068 = Pijama azul
+ITEM_0003_0068H = Rabo de cavalo
+ITEM_0003_0069 = Biquíni com babados
+ITEM_0003_0069A = Óculos de sol quadrados
+ITEM_0003_0070 = Roupa de trilha
+ITEM_0003_0070H = Boné de beisebol
+ITEM_0003_0071 = Pijama azul
+ITEM_0003_0071H = Cabelo natural
+ITEM_0003_0072 = Bermuda de surfe
+ITEM_0003_0072A = Óculos de sol quadrados
+ITEM_0003_0073 = Conjunto utilitário
+ITEM_0003_0073H = Chapéu de pescador
+ITEM_0003_0074 = Pijama listrado
+ITEM_0003_0074H = Cabelo solto
+ITEM_0003_0075 = Biquíni ombro a ombro
+ITEM_0003_0075A = Óculos de sol de coração
+ITEM_0003_0076 = Uniforme da Academia Tsukumihara
+ITEM_0003_0077 = Conjunto esportivo casual
+ITEM_0003_0077H = Boné e rabo de cavalo
+ITEM_0003_0078 = Jinbei
+ITEM_0003_0078H = Cabelo natural
+ITEM_0003_0079 = Sunga boxer curta
+ITEM_0003_0079A = Óculos de sol esportivos
+ITEM_0003_0080 = Uniforme da Academia Tsukumihara
+ITEM_0003_0081 = Camisa aberta
+ITEM_0003_0081A = Óculos de sol redondos
+ITEM_0003_0082 = Pijama de raposa
+ITEM_0003_0082H = Coque ondulado
+ITEM_0003_0083 = Biquíni de renda com amarrações
+ITEM_0003_0083A = Óculos cor de coral
+ITEM_0003_0084 = Uniforme da Academia Tsukumihara
+ITEM_0003_0085 = Traje de marinheira
+ITEM_0003_0085H = Boina com aba
+ITEM_0003_0090 = Óculos de alquimista
+ITEM_0003_0091 = Concha de Script
+ITEM_0003_0092 = Estandarte ensanguentado
+ITEM_0003_0093 = Cristal de Memória
+ITEM_0003_0094 = Beladona vermelha
+ITEM_0003_0095 = Disco de Eco ORIGIN
+ITEM_0003_0096 = Óculos de mago
+ITEM_0003_0097 = Lanterna quebrada
+ITEM_0003_0098 = Disco de Eco EXTRA
+ITEM_0003_0099 = Traje de Moon Cancer
+ITEM_0003_0099H = Chapéu de Moon Cancer
+ITEM_0003_0100 = Traje de Moon Cancer
+ITEM_0003_0100H = Chapéu de Moon Cancer
+ITEM_0003_0101 = Ovo
+ITEM_0003_0102 = Trigo
+ITEM_0003_0103 = Adaga gasta
+ITEM_0003_0104 = Artefato Místico desconhecido
+ITEM_0003_EFFECT_0001 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 1ª rodada.</color>
+ITEM_0003_EFFECT_0002 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 1ª rodada.</color>
+ITEM_0003_EFFECT_0003 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 2ª rodada.</color>
+ITEM_0003_EFFECT_0004 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 2ª rodada.</color>
+ITEM_0003_EFFECT_0005 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 3ª rodada.</color>
+ITEM_0003_EFFECT_0006 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 3ª rodada.</color>
+ITEM_0003_EFFECT_0007 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 4ª rodada.</color>
+ITEM_0003_EFFECT_0008 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 4ª rodada.</color>
+ITEM_0003_EFFECT_0009 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 5ª rodada.</color>
+ITEM_0003_EFFECT_0010 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 5ª rodada.</color>
+ITEM_0003_EFFECT_0011 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 6ª rodada.</color>
+ITEM_0003_EFFECT_0012 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 6ª rodada.</color>
+ITEM_0003_EFFECT_0013 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 7ª rodada.</color>
+ITEM_0003_EFFECT_0014 = <color=YELLOW>[Acesso] Permite disputar a Batalha Decisiva da 7ª rodada.</color>
+ITEM_0003_EFFECT_0015 = <color=YELLOW>[Evento] Tempero necessário para fazer curry.</color>
+ITEM_0003_EFFECT_0016 = <color=YELLOW>[Evento] Material para a Espada Vorpal.</color>
+ITEM_0003_EFFECT_0020 = <color=YELLOW>[Evento] Material para montar uma armadilha.</color>
+ITEM_0003_EFFECT_0021 = <color=YELLOW>[Evento] Material para montar uma armadilha.</color>
+ITEM_0003_EFFECT_0022 = <color=YELLOW>[Evento] Material para montar uma armadilha.</color>
+ITEM_0003_EFFECT_0023 = <color=YELLOW>[Evento] Relíquia do adversário solicitada por Rani.</color>
+ITEM_0003_EFFECT_0024 = <color=YELLOW>[Evento] Relíquia do adversário solicitada por Rani.</color>
+ITEM_0003_EFFECT_0025 = <color=YELLOW>[Evento] Item pedido pela garota misteriosa.</color>
+ITEM_0003_EFFECT_0026 = <color=YELLOW>Obtido no 1º Mar Lunar. Saudade de um cotidiano que, mesmo falso, deixou lembranças.</color>
+ITEM_0003_EFFECT_0027 = <color=YELLOW>Obtido no 2º Mar Lunar. E também Justiça.</color>
+ITEM_0003_EFFECT_0028 = <color=YELLOW>Obtido no 3º Mar Lunar. Superada a ilusão, a luta se intensifica.</color>
+ITEM_0003_EFFECT_0029 = <color=YELLOW>Obtido no 4º Mar Lunar. Muda o tom da música na segunda metade da guerra.</color>
+ITEM_0003_EFFECT_0030 = <color=YELLOW>Obtido no 5º Mar Lunar. A rota pode revelar uma faixa oculta.</color>
+ITEM_0003_EFFECT_0031 = <color=YELLOW>Obtido no 6º Mar Lunar. Laços mais fortes e o pressentimento do fim.</color>
+ITEM_0003_EFFECT_0032 = <color=YELLOW>Obtido no 7º Mar Lunar. Um caminho traçado pelas suas escolhas.</color>
+ITEM_0003_EFFECT_0033 = <color=YELLOW>[Evento] Item que a Tigresa pediu para procurar.</color>
+ITEM_0003_EFFECT_0035 = <color=YELLOW>[Evento] Sem efeito especial.</color>
+ITEM_0003_EFFECT_0036 = <color=YELLOW>[Evento] Sem efeito especial.</color>
+ITEM_0003_EFFECT_0037 = <color=YELLOW>[Evento] Sem efeito especial.</color>
+ITEM_0003_EFFECT_0038 = <color=YELLOW>[Evento] Objeto que a Tigresa pediu para encontrar.</color>
+ITEM_0003_EFFECT_0039 = <color=YELLOW>[Evento] Sem efeito especial.</color>
+ITEM_0003_EFFECT_0040 = <color=YELLOW>[Evento] Objeto que a Tigresa pediu para encontrar.</color>
+ITEM_0003_EFFECT_0041 = <color=YELLOW>[Evento] Objeto que a Tigresa pediu para encontrar.</color>
+ITEM_0003_EFFECT_0043 = <color=YELLOW>[Evento] Objeto que a Tigresa pediu para encontrar.</color>
+ITEM_0003_EFFECT_0044 = <color=YELLOW>[Evento] Sem efeito especial.</color>
+ITEM_0003_EFFECT_0045 = <color=YELLOW>[Evento] Objeto que a Tigresa pediu para encontrar.</color>
+ITEM_0003_EFFECT_0046 = <color=YELLOW>[Evento] Objeto que a Tigresa pediu para encontrar.</color>
+ITEM_0003_EFFECT_0047 = <color=YELLOW>[Evento] Sem efeito especial.</color>
+ITEM_0003_EFFECT_0048 = <color=YELLOW>[Evento] Manuscrito do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0049 = <color=YELLOW>[Evento] Manuscrito do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0050 = <color=YELLOW>[Evento] Manuscrito do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0051 = <color=YELLOW>[Evento] Manuscrito do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0052 = <color=YELLOW>[Evento] Livro do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0053 = <color=YELLOW>[Evento] Livro do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0054 = <color=YELLOW>[Evento] Livro do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0055 = <color=YELLOW>[Evento] Livro do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0056 = <color=YELLOW>[Evento] Livro do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0057 = <color=YELLOW>[Evento] Livro do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0058 = <color=YELLOW>[Evento] Livro do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0059 = <color=YELLOW>[Evento] Livro do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0060 = <color=YELLOW>[Evento] Carta do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0061 = <color=YELLOW>[Evento] Carta do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0062 = <color=YELLOW>[Evento] Carta do acervo da biblioteca.</color>
+ITEM_0003_EFFECT_0063 = <color=YELLOW>[Evento] E-mail arquivado na biblioteca.</color>
+ITEM_0003_EFFECT_0064 = <color=YELLOW>[Evento] Especiaria de primeira pedida por Ciel.</color>
+ITEM_0003_EFFECT_0065 = <color=YELLOW>[Evento] Possível presente para Rani.</color>
+ITEM_0003_EFFECT_0066 = <color=YELLOW>[Evento] Possível presente para Rani.</color>
+ITEM_0003_EFFECT_0067 = <color=YELLOW>[Evento] Possível presente para Rani.</color>
+ITEM_0003_EFFECT_0068 = Conjunto noturno. Quem sabe hoje você volte a ter aquele sonho incompleto.
+ITEM_0003_EFFECT_0068H = Conjunto noturno. Um penteado simples para ficar em casa.
+ITEM_0003_EFFECT_0069 = Conjunto de praia. O charme está nos babadinhos.
+ITEM_0003_EFFECT_0069A = Conjunto de praia. Proteja-se do sol com estilo.
+ITEM_0003_EFFECT_0070 = Conjunto de festival. Dá até para fazer uma trilha leve.
+ITEM_0003_EFFECT_0070H = Conjunto de festival. O boné dá um ar mais casual.
+ITEM_0003_EFFECT_0071 = Conjunto noturno. Quem sabe hoje você volte a ter aquele sonho incompleto.
+ITEM_0003_EFFECT_0071H = Conjunto noturno. Cabelo ao natural para relaxar.
+ITEM_0003_EFFECT_0072 = Conjunto de praia. Bermuda de surfe com o frescor dos tempos de escola.
+ITEM_0003_EFFECT_0072A = Conjunto de praia. Lentes azul-escuras para um visual descolado.
+ITEM_0003_EFFECT_0073 = Conjunto de festival. O colete multifuncional dá um toque de moda.
+ITEM_0003_EFFECT_0073H = Conjunto de festival. Use sobre os olhos para mudar de ares.
+ITEM_0003_EFFECT_0074 = Conjunto noturno. Vermelho vivo e bem fofinho.
+ITEM_0003_EFFECT_0074H = Conjunto noturno. No fim do dia, cuide dos cabelos com uma boa escovada.
+ITEM_0003_EFFECT_0075 = Conjunto de praia. Conquiste o coração do povo com um biquíni ousado.
+ITEM_0003_EFFECT_0075A = Conjunto de praia. Óculos adoráveis na forma de um amor que transborda.
+ITEM_0003_EFFECT_0076 = Uniforme da Academia Tsukumihara. Combine com seu Mestre!
+ITEM_0003_EFFECT_0077 = Conjunto de festival. Um estilo esportivo que dá liberdade de movimento.
+ITEM_0003_EFFECT_0077H = Conjunto de festival. Repare também nas mechas do rabo de cavalo.
+ITEM_0003_EFFECT_0078 = Conjunto noturno. Ideal para se fechar no quarto e mergulhar no trabalho.
+ITEM_0003_EFFECT_0078H = Conjunto noturno. De vez em quando, vale voltar ao natural e recordar outros tempos.
+ITEM_0003_EFFECT_0079 = Conjunto de praia. Traje de banho de quem levou a praticidade ao extremo.
+ITEM_0003_EFFECT_0079A = Conjunto de praia. Nem sob o sol mais forte se perde o alvo de vista.
+ITEM_0003_EFFECT_0080 = Uniforme da Academia Tsukumihara. Combine com seu Mestre!
+ITEM_0003_EFFECT_0081 = Conjunto de festival. A liberdade que só a maturidade traz.
+ITEM_0003_EFFECT_0081A = Conjunto de festival. Óculos redondos que dão um ar maduro e ponderado.
+ITEM_0003_EFFECT_0082 = Conjunto noturno. O destaque é a estampa de raposinhas.
+ITEM_0003_EFFECT_0082H = Conjunto noturno. Cabelo preso para se movimentar à vontade.
+ITEM_0003_EFFECT_0083 = Conjunto de praia. Traje de banho sedutor com detalhes em renda.
+ITEM_0003_EFFECT_0083A = Conjunto de praia. Um tom que combina tão bem que dá para usar no dia a dia.
+ITEM_0003_EFFECT_0084 = Uniforme da Academia Tsukumihara. Combine com seu Mestre!
+ITEM_0003_EFFECT_0085 = Conjunto de festival. Listras de marinheira que trazem a brisa do mar.
+ITEM_0003_EFFECT_0085H = Conjunto de festival. Boina fofinha que deixa as orelhas de fora.
+ITEM_0003_EFFECT_0090 = <color=YELLOW>[Evento] Permite detectar o fluxo de fótons.</color>
+ITEM_0003_EFFECT_0091 = <color=YELLOW>[Evento] Material digital pedido por Kiriko.</color>
+ITEM_0003_EFFECT_0092 = <color=YELLOW>[Evento] Item pedido pelo Mestre que se diz um fracote.</color>
+ITEM_0003_EFFECT_0093 = <color=YELLOW>[Evento] Item pedido por Steve.</color>
+ITEM_0003_EFFECT_0094 = <color=YELLOW>[Evento] Material digital solicitado por Nicola.</color>
+ITEM_0003_EFFECT_0095 = <color=YELLOW>Disco exclusivo de conteúdo adicional. Recria a antiga Guerra do Santo Graal da Lua.</color>
+ITEM_0003_EFFECT_0095_NS = <color=YELLOW>Disco exclusivo de conteúdo adicional. Recria a antiga Guerra do Santo Graal da Lua.</color>
+ITEM_0003_EFFECT_0095_PS = <color=YELLOW>Disco exclusivo de conteúdo adicional. Recria a antiga Guerra do Santo Graal da Lua.</color>
+ITEM_0003_EFFECT_0096 = <color=YELLOW>[Evento] Permite detectar o fluxo de fótons.</color>
+ITEM_0003_EFFECT_0097 = <color=YELLOW>[Evento] Componente essencial da sala dos portões.</color>
+ITEM_0003_EFFECT_0098\u3000 = <color=YELLOW>Um disco de lembranças que os dados restantes ajudaram a recompor.</color>
+ITEM_0003_EFFECT_0099 = Conjunto Moon Cancer. O traje de quem vive no futuro.
+ITEM_0003_EFFECT_0099H = Conjunto Moon Cancer. O chapéu de quem vive no futuro.
+ITEM_0003_EFFECT_0100 = Conjunto Moon Cancer. O traje de quem vive no futuro.
+ITEM_0003_EFFECT_0100H = Conjunto Moon Cancer. O chapéu de quem vive no futuro.
+ITEM_0003_EFFECT_0101 = <color=YELLOW>[Evento] Ingrediente solicitado pelo Querido.</color>
+ITEM_0003_EFFECT_0102 = <color=YELLOW>[Evento] Ingrediente solicitado pelo Querido.</color>
+ITEM_0003_EFFECT_0103 = <color=YELLOW>[Evento] Objeto que o Mago Senpai pediu?</color>
+ITEM_0003_EFFECT_0104 = <color=YELLOW>[Evento] Artefato Místico gerado a partir de dados misteriosos.</color>
+ITEM_0003_TEXT_0001 = Juntas, α e β formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0002 = Juntas, α e β formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0003 = Juntas, γ e δ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0004 = Juntas, γ e δ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0005 = Juntas, ε e ζ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0006 = Juntas, ε e ζ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0007 = Juntas, η e θ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0008 = Juntas, η e θ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0009 = Juntas, ι e κ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0010 = Juntas, ι e κ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0011 = Juntas, λ e μ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0012 = Juntas, λ e μ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0013 = Juntas, ν e ξ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0014 = Juntas, ν e ξ formam uma Chave Criptográfica. Se não a obtiver até o último dia, você perde.
+ITEM_0003_TEXT_0015 = Pó de um inimigo do tipo picante que só aparece em certas áreas.|Por gentileza dele, já vem num frasco.
+ITEM_0003_TEXT_0016 = Pedra preciosa verde com listras que lembram penas de pavão. São necessárias três para forjar a espada.
+ITEM_0003_TEXT_0020 = Conversão tensorial de Ferrão em <heroine 0=Moeda 1=Fragmento>.|Entregue a <heroine 0=Rin 1=Rani>.
+ITEM_0003_TEXT_0021 = Conversão tensorial de Pique em <heroine 0=Moeda 1=Fragmento>.|Entregue a <heroine 0=Rin 1=Rani>.
+ITEM_0003_TEXT_0022 = Conversão tensorial de Tarântula em <heroine 0=Moeda 1=Fragmento>.|Entregue a <heroine 0=Rin 1=Rani>.
+ITEM_0003_TEXT_0023 = Uma peça primorosa, feita com a pena de uma ave de grande porte.
+ITEM_0003_TEXT_0024 = Uma ponta de flecha tão velha que parece uma antiguidade.
+ITEM_0003_TEXT_0025 = O tão aguardado pão de curry enfim chegou à loja!|O recheio de curry encorpado e a casquinha frita crocante fazem o maior sucesso.
+ITEM_0003_TEXT_0026 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|A saudade do começo, mesmo naquele cotidiano de mentira.|Obtido no 1º Mar Lunar.
+ITEM_0003_TEXT_0027 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|As músicas que dão vida à base de operações. E também Justiça.|Obtido no 2º Mar Lunar.
+ITEM_0003_TEXT_0028 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|Superada a ilusão, o registro de uma luta cada vez mais intensa.|Obtido no 3º Mar Lunar.
+ITEM_0003_TEXT_0029 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|Na segunda metade da Guerra do Santo Graal, muda o tom da música.|Obtido no 4º Mar Lunar.
+ITEM_0003_TEXT_0030 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|O caminho percorrido pode revelar uma faixa oculta.|Obtido no 5º Mar Lunar.
+ITEM_0003_TEXT_0031 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|Laços que voltam a se estreitar e o pressentimento do fim.|Obtido no 6º Mar Lunar.
+ITEM_0003_TEXT_0032 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|O último disco relembra o caminho que suas escolhas traçaram.|Obtido no 7º Mar Lunar.
+ITEM_0003_TEXT_0033 = Espada de tiras de bambu unidas, usada na prática do kendô.|É a favorita da Tigresa desde os tempos de estudante.
+ITEM_0003_TEXT_0035 = Tem mistério no ar.
+ITEM_0003_TEXT_0036 = Uma tangerina bem madura. Tem um perfume doce e cítrico.
+ITEM_0003_TEXT_0037 = Óculos de armação preta que selam Olhos Místicos. Algum Mestre os deixou cair.
+ITEM_0003_TEXT_0038 = Revista de mangá popular entre os garotos. Agora publica o grande sucesso “Rojiura!”.
+ITEM_0003_TEXT_0039 = Uma grande panela chinesa. Parece bem curtida no óleo.
+ITEM_0003_TEXT_0040 = Um saco cheio de pedaços grandes de gelo.|Feito com gelo à deriva triturado.
+ITEM_0003_TEXT_0041 = Omelete de caranguejo especial da Tigresa. Leva farinha de trigo e dizem por aí que na verdade é okonomiyaki...
+ITEM_0003_TEXT_0043 = Revista de mangá popular entre os garotos.|Agora publica o grande sucesso “Rojiura!”.
+ITEM_0003_TEXT_0044 = Programa que transforma um NPC comum em NPC do sistema.
+ITEM_0003_TEXT_0045 = Um grande crustáceo vermelho da ordem dos decápodes.|Da família Palinuridae, gênero Panulirus. A famosa lagosta-japonesa.
+ITEM_0003_TEXT_0046 = Garrafa térmica com um tigre pintado. Dizem que realiza os desejos da Tigresa.
+ITEM_0003_TEXT_0047 = Um livro.
+ITEM_0003_TEXT_0048 = Desabafos de um senador num papiro antigo. Parece lamentar a tirania de quem governava na época.
+ITEM_0003_TEXT_0049 = Notas sobre os vínculos entre a Plutocracia da Europa Ocidental e a Igreja Sagrada. Parecem fruto da investigação incansável de um jornalista.
+ITEM_0003_TEXT_0050 = Relato de um alvoroço sobrenatural na corte.|Dizem que a beleza do onmyouji abalou mais a corte do que a própria assombração.
+ITEM_0003_TEXT_0051 = Diário em que um mago escolhido registra sua determinação de enfrentar o “Palco dos Sonhos”.
+ITEM_0003_TEXT_0052 = Um trecho para crianças sobre uma certa lança.|Conta como ela jamais erra o alvo.
+ITEM_0003_TEXT_0053 = Um romance de heróis sobre as façanhas de um misterioso guerreiro espacial.|A censura da Plutocracia da Europa Ocidental começa no meio do texto.
+ITEM_0003_TEXT_0054 = A história de uma menina que veio da Lua. Há quem a considere a obra de ficção científica mais antiga do mundo.
+ITEM_0003_TEXT_0055 = O que o astronauta viu no planeta dos homens-tubarão...? Um romance de ficção científica com um final chocante.
+ITEM_0003_TEXT_0056 = Estudo sobre a conversão da alma em Spiritrons.|O mistério do mundo de ilusões por onde vaga a alma convertida.
+ITEM_0003_TEXT_0057 = Estudo sobre o regime de controle da Plutocracia da Europa Ocidental e sua relação com a resistência na época do Grande Colapso.
+ITEM_0003_TEXT_0058 = Estudo detalhado de uma arma pesada que ninguém comum conseguiria manejar.
+ITEM_0003_TEXT_0059 = Um álbum de fotos que transpira paixão pela juventude. Inclui uma mensagem de incentivo aos mais tímidos.
+ITEM_0003_TEXT_0060 = Carta de um pesquisador prestes a se infiltrar em território perigoso|para provar a existência da “alma”.
+ITEM_0003_TEXT_0061 = Cartas de um garoto a um “herói”. Afinal, o que é a justiça?
+ITEM_0003_TEXT_0062 = Um poema misterioso que só sabe dizer “ai, ai”. Ai, ai, ai. Haja paciência.
+ITEM_0003_TEXT_0063 = E-mail malcriado de um jogador. Acho que já ouvi esse jeito de falar em algum lugar...
+ITEM_0003_TEXT_0064 = Especiaria tão ardente quanto as chamas do inferno.|Passou do ponto de arder. Dói.
+ITEM_0003_TEXT_0065 = Chá apreciado no Oriente Médio.|Rani deve ficar feliz com ele.
+ITEM_0003_TEXT_0066 = A cauda de Guarda-chuva Negro, um item amaldiçoado. Deve dar um susto em Rani.
+ITEM_0003_TEXT_0067 = Minério raro encontrado nos campos de neve.|Deve deixar Rani encantada.
+ITEM_0003_TEXT_0068 = O tecido fofinho garante uma ótima noite de sono.
+ITEM_0003_TEXT_0068H = De vez em quando, prender o cabelo dá um ânimo novo.
+ITEM_0003_TEXT_0069 = Os babados ao vento são uma graça.
+ITEM_0003_TEXT_0069A = Proteção total contra os raios UV!
+ITEM_0003_TEXT_0070 = A roupa favorita.
+ITEM_0003_TEXT_0070H = Use com um toque casual.
+ITEM_0003_TEXT_0071 = O tecido fofinho garante uma ótima noite de sono.
+ITEM_0003_TEXT_0071H = Os fios amassados de sono fazem parte do charme.
+ITEM_0003_TEXT_0072 = O traje de banho favorito.
+ITEM_0003_TEXT_0072A = Óculos de sol que escondem a direção do olhar.
+ITEM_0003_TEXT_0073 = A roupa favorita.
+ITEM_0003_TEXT_0073H = Um chapéu fundo que cobre bem a cabeça.
+ITEM_0003_TEXT_0074 = Sem o ursinho do bolso, nada de pegar no sono.
+ITEM_0003_TEXT_0074H = Belos cabelos longos e lisos.
+ITEM_0003_TEXT_0075 = A parte de cima chama a atenção pelo vermelho vivo.
+ITEM_0003_TEXT_0075A = O destaque é a combinação de duas cores.
+ITEM_0003_TEXT_0076 = Dá até para sentir como é estudar na mesma turma.
+ITEM_0003_TEXT_0077 = A roupa favorita.
+ITEM_0003_TEXT_0077H = Use com um toque casual.
+ITEM_0003_TEXT_0078 = Tecido fino e fresco que dá liberdade de movimento.
+ITEM_0003_TEXT_0078H = Mais à vontade, impossível.
+ITEM_0003_TEXT_0079 = Oferece pouca resistência à água ao nadar.
+ITEM_0003_TEXT_0079A = Leves e resistentes. Ideais para praticar esportes.
+ITEM_0003_TEXT_0080 = Dá até para sentir como é estudar na mesma turma.
+ITEM_0003_TEXT_0081 = A roupa favorita.
+ITEM_0003_TEXT_0081A = Para variar um pouco o visual.
+ITEM_0003_TEXT_0082 = A marca registrada é a raposa estampada no peito.
+ITEM_0003_TEXT_0082H = O balanço do rabo de cavalo alto é uma graça.
+ITEM_0003_TEXT_0083 = As tiras entrelaçadas dão um toque de ousadia.
+ITEM_0003_TEXT_0083A = Óculos de sol adoráveis em forma de olhos de raposa.
+ITEM_0003_TEXT_0084 = Dá até para sentir como é estudar na mesma turma.
+ITEM_0003_TEXT_0085 = A roupa favorita.
+ITEM_0003_TEXT_0085H = Tem até aberturas para as orelhas.
+ITEM_0003_TEXT_0090 = Óculos de alquimista que Rani emprestou. Além de corrigir a miopia, detectam energia mágica.
+ITEM_0003_TEXT_0091 = Uma concha em espiral com um programa de defesa embutido.|É possível extrair o programa quebrando a concha e triturando os pedaços.
+ITEM_0003_TEXT_0092 = Estandarte necessário para entrar na Aliança dos Fracos.|Por que será que tem um “SOS” escrito nele...?
+ITEM_0003_TEXT_0093 = Cristal de brilho vermelho sinistro. Emite um ruído perturbador no espaço ao redor.
+ITEM_0003_TEXT_0094 = Flor digital usada desde muito tempo em rituais de Magia.|Esta variante ficou vermelha pela alta concentração de energia mágica.
+ITEM_0003_TEXT_0095 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|Recria as memórias originais da antiga Guerra do Santo Graal da Lua.|Coletânea exclusiva de conteúdo adicional.
+ITEM_0003_TEXT_0095_NS = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|Recria as memórias originais da antiga Guerra do Santo Graal da Lua.|Coletânea exclusiva de conteúdo adicional.
+ITEM_0003_TEXT_0095_PS = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|Recria as memórias originais da antiga Guerra do Santo Graal da Lua.|Coletânea exclusiva de conteúdo adicional.
+ITEM_0003_TEXT_0096 = Óculos que Rin emprestou. Detectam energia mágica.|Como não corrigem a visão, parecem ser só um acessório de moda.
+ITEM_0003_TEXT_0097 = Lanterna quebrada encontrada além do portão de erro.|Talvez seja melhor devolvê-la ao lugar de origem.
+ITEM_0003_TEXT_0098 = <color=YELLOW>[Som] Disco de música para o gramofone.</color>|Uma lembrança que completa o amanhã confiado a nós na hora da despedida.|O disco surgiu dos dados que restaram.
+ITEM_0003_TEXT_0099 = Prova de que você é um Mestre da Lua.
+ITEM_0003_TEXT_0099H = Prova de que você é um Mestre da Lua.
+ITEM_0003_TEXT_0100 = Prova de que você é um Mestre da Lua.
+ITEM_0003_TEXT_0100H = Prova de que você é um Mestre da Lua.
+ITEM_0003_TEXT_0101 = Parece que é preciso disso para fazer o presente do pedido de casamento. O que será que vem por aí...?
+ITEM_0003_TEXT_0102 = Parece que é preciso disso para fazer o presente do pedido de casamento. O que será que vem por aí...?
+ITEM_0003_TEXT_0103 = Adaga encontrada na área de descarte do 6º Mar Lunar. Parece que pertencia a um inimigo capaz de falar...
+ITEM_0003_TEXT_0104 = Que objeto sinistro para algo feito de dados tão belos quanto um anjo.

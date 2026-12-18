@@ -1,0 +1,16 @@
+TUT_2136_001 = Quarta
+TUT_2136_002 = 1ª rodada
+TUT_2136_003 = Status
+TUT_2136_004 = Itens
+TUT_2136_005 = Comandos
+TUT_2136_006 = Artefatos Místicos
+TUT_2136_007 = Matrix
+TUT_2136_008 = Missões
+TUT_2136_009 = Sistema
+TUT_2136_010 = Selecionar      Confirmar      Voltar
+TUT_2136_011 = Anel de invasão
+TUT_2136_012 = Detalhes       Trocar
+TUT_2136_013 = Uma vez por turno
+TUT_2136_014 = 6 de dano a um
+TUT_2136_015 = inimigo.
+TUT_2136_016 = RESERVA

@@ -1,0 +1,614 @@
+{
+ "81": [
+  "Record/Content/Record/UI/Texture/TextPic/MenuTitle/T_MenuTitle_Shop.uexp",
+  700,
+  210,
+  424
+ ],
+ "82": [
+  "Record/Content/Record/UI/Texture/TextPic/MenuTitle/T_MenuTitle_SoulMessage.uexp",
+  865,
+  200,
+  424
+ ],
+ "83": [
+  "Record/Content/Record/UI/Texture/TextPic/MenuTitle/T_MenuTitle_Wear.uexp",
+  800,
+  210,
+  424
+ ],
+ "129": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFifth_Blue_TextPic.uexp",
+  132,
+  100,
+  424
+ ],
+ "130": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFifth_TextPic.uexp",
+  132,
+  100,
+  424
+ ],
+ "131": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFifth_White_TextPic.uexp",
+  132,
+  100,
+  424
+ ],
+ "132": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFirst_Blue_TextPic.uexp",
+  129,
+  100,
+  424
+ ],
+ "133": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFirst_TextPic.uexp",
+  129,
+  100,
+  424
+ ],
+ "134": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFirst_White_TextPic.uexp",
+  129,
+  100,
+  424
+ ],
+ "135": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFourth_Blue_TextPic.uexp",
+  183,
+  100,
+  424
+ ],
+ "136": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFourth_TextPic.uexp",
+  183,
+  100,
+  424
+ ],
+ "137": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordFourth_White_TextPic.uexp",
+  183,
+  100,
+  424
+ ],
+ "138": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSecond_Blue_TextPic.uexp",
+  175,
+  100,
+  424
+ ],
+ "139": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSecond_TextPic.uexp",
+  175,
+  100,
+  424
+ ],
+ "140": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSecond_White_TextPic.uexp",
+  175,
+  100,
+  424
+ ],
+ "141": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSelection_Blue_TextPic.uexp",
+  245,
+  100,
+  424
+ ],
+ "142": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSelection_TextPic.uexp",
+  245,
+  100,
+  424
+ ],
+ "143": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSelection_White_TextPic.uexp",
+  245,
+  100,
+  424
+ ],
+ "144": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSeventh_Blue_TextPic.uexp",
+  206,
+  100,
+  424
+ ],
+ "145": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSeventh_TextPic.uexp",
+  206,
+  100,
+  424
+ ],
+ "146": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSeventh_Whtie_TextPic.uexp",
+  206,
+  100,
+  424
+ ],
+ "147": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSixth_Blue_TextPic.uexp",
+  136,
+  100,
+  424
+ ],
+ "148": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSixth_TextPic.uexp",
+  136,
+  100,
+  424
+ ],
+ "149": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordSixth_Whtie_TextPic.uexp",
+  136,
+  100,
+  424
+ ],
+ "150": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordThe_Blue_TextPic.uexp",
+  115,
+  100,
+  424
+ ],
+ "151": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordThe_TextPic.uexp",
+  115,
+  100,
+  424
+ ],
+ "152": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordThe_White_TextPic.uexp",
+  115,
+  100,
+  424
+ ],
+ "153": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordThird_Blue_TextPic.uexp",
+  143,
+  100,
+  424
+ ],
+ "154": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordThird_TextPic.uexp",
+  143,
+  100,
+  424
+ ],
+ "155": [
+  "Record/Content/Record/UI/Texture/TextPic/RoundSelection/T_RoundSelection_WordThird_White_TextPic.uexp",
+  143,
+  100,
+  424
+ ],
+ "167": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Begins_Blue_TextPic.uexp",
+  165,
+  100,
+  367
+ ],
+ "168": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Begins_TextPic.uexp",
+  165,
+  100,
+  367
+ ],
+ "169": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Begins_White_TextPic.uexp",
+  165,
+  100,
+  367
+ ],
+ "170": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Grail_Blue_TextPic.uexp",
+  140,
+  100,
+  367
+ ],
+ "171": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Grail_TextPic.uexp",
+  140,
+  100,
+  367
+ ],
+ "172": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Grail_White_TextPic.uexp",
+  140,
+  100,
+  367
+ ],
+ "173": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Holy_Blue_TextPic.uexp",
+  130,
+  100,
+  367
+ ],
+ "174": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Holy_TextPic.uexp",
+  130,
+  100,
+  367
+ ],
+ "175": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_Holy_White_TextPic.uexp",
+  130,
+  100,
+  367
+ ],
+ "176": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_War_Blue_TextPic.uexp",
+  115,
+  100,
+  367
+ ],
+ "177": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_War_TextPic.uexp",
+  115,
+  100,
+  367
+ ],
+ "178": [
+  "Record/Content/Record/UI/Texture/TextPic/WarBegins/T_WarBegins_War_White_TextPic.uexp",
+  115,
+  100,
+  367
+ ],
+ "219": [
+  "Record/Content/0mnidus/UI/Texture/ServantTalk/ServantTalk_Servant.uexp",
+  840,
+  191,
+  367
+ ],
+ "220": [
+  "Record/Content/0mnidus/UI/Texture/ServantTalk/ServantTalk_Time.uexp",
+  465,
+  191,
+  367
+ ],
+ "2099": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial002_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2100": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial002_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2101": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial003_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2102": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial003_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2105": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial006_01_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2106": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial006_01_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2107": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial007_01_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2108": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial007_01_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2109": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial008_01_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2110": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial008_01_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2111": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial009_02_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2112": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial009_02_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2113": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial010_02_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2114": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial010_02_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2115": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial011_02_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2116": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial011_02_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2117": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial012_03_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2118": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial012_03_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2119": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial013_03_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2120": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial013_03_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2121": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial014_03_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2122": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial014_03_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2123": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial015_03_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2124": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial015_03_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2125": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial016_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2126": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial016_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2127": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial017_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2128": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial017_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2129": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial018_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2130": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial018_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2135": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial021_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2136": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial021_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2137": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial022_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2138": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial022_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2139": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial023_01_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2140": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial023_01_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2141": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial023_02_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2142": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial023_02_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2143": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial023_03_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2144": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial023_03_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2146": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial026_01_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2147": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial026_01_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2148": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial026_02_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2149": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial026_02_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2150": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial026_03_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2151": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial026_03_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2155": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial028_01_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2156": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial028_01_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2157": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial028_02_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2158": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial028_02_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2159": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial028_03_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2160": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial028_03_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2168": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial036_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2169": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial036_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2170": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial068_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2171": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial068_00_00_02.uexp",
+  800,
+  450,
+  424
+ ],
+ "2172": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial069_00_00_01.uexp",
+  800,
+  450,
+  424
+ ],
+ "2173": [
+  "Record/Content/Record/UI/Texture/Tutorial/T_Tutorial069_00_00_02.uexp",
+  800,
+  450,
+  424
+ ]
+}

@@ -1,0 +1,1 @@
+BATTLE_CODECAST_0010 = Code Cast

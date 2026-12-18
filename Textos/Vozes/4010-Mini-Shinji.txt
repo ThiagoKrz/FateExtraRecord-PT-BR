@@ -1,0 +1,14 @@
+AV_4010_00_0010 = ReNda-se!
+AV_4010_00_0020 = ToMa, toMa!
+AV_4010_00_0030 = Toma essa!
+AV_4010_00_0040 = Morra logo!
+BV_4010_10_0010 = Buguááááá!
+BV_4010_10_0020 = Nuguááááá!
+BV_4010_34_0010 = Qué, qué, qué! Vou te mandar pelos ares!
+BV_4010_34_0020 = É o fiM!
+BV_4010_34_0030 = Iááá-haaa!
+BV_4010_34_0040 = VaMos, vaMoOos!
+BV_4010_34_0050 = É sÓ isSo!
+BV_4010_34_0070 = COOOORRE!
+BV_4010_34_0080 = Qué, qué, qué! Tchauzinho!
+BV_4010_34_4010 = Hihihihihiiii!

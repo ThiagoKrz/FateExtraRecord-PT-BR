@@ -1,0 +1,4 @@
+TUT_2128_001 = 1ª rodada   Batalha em 4 dias   Qualificação
+TUT_2128_002 = Correr         Pular         Alternar mapa         Recentrar câmera         Menu
+TUT_2128_003 = Objetivos
+TUT_2128_004 = Explore à vontade.

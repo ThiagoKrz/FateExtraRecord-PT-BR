@@ -1,0 +1,9 @@
+AV_0100_02_0000 = Iá-hahahaha!
+AV_0100_02_0001 = Dá um arrepio, né?
+AV_0100_02_0002 = Que di-ver-ti-do!
+AV_0100_02_0010 = Toma. É pra você.
+AV_0100_02_0011 = Aposto que vai adorar...!
+AV_0100_02_0012 = Assim tá bom?
+BV_0100_03_0020 = O que vai ter pro jantar...?
+BV_0100_03_0021 = A Run Ru tá morrendo de fome.
+BV_0100_03_0022 = Tá demorando, tá demorando...

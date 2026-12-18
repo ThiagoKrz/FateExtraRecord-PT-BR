@@ -1,0 +1,16 @@
+AV_0110_02_0000 = ...Peguei.
+AV_0110_02_0001 = Não resista...!
+AV_0110_02_0002 = Afunde.
+AV_0110_02_0010_01 = Acompanhe-me, Assassin.
+AV_0110_52_0000 = Sai da frenteeee!!!
+AV_0110_52_0001 = Sofra!
+AV_0110_52_0002 = Você, em especial...!
+AV_0110_53_0000 = Vamos, mate...
+AV_0110_53_0001 = Mais!
+AV_0110_53_0002 = Dê tudo de si!
+BV_0110_03_0020 = Quer ganhar tempo?
+BV_0110_03_0021 = Ficou sem opções?
+BV_0110_03_0022 = O que está fazendo?
+BV_0110_03_0120 = O que foi?
+BV_0110_03_0121 = Ainda não?
+BV_0110_03_0122 = Vai implorar pela vida?

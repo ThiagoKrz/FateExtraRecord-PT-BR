@@ -1,0 +1,10 @@
+AV_0130_03_0000 = Fique em paz. A salvação vem para todos por igual.
+AV_0130_03_0001 = Não precisa desses olhos, nem desses ouvidos.
+AV_0130_03_0002 = Mesmo assim, ainda resiste?
+AV_0130_03_0010 = Conheça o desespero.
+BV_0130_00_0060 = Creio que houve um aviso.
+BV_0130_00_0061 = Obedeça a Saver.
+BV_0130_00_0062 = Essa é a sua punição.
+BV_0130_03_0020 = Mudou de ideia?
+BV_0130_03_0021 = Se vai desistir, quanto antes, melhor.
+BV_0130_03_0022 = Nada disso tem sentido... Agora entende?

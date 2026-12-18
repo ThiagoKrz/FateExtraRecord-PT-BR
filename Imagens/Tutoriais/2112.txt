@@ -1,0 +1,6 @@
+TUT_2112_001 = Fim do turno
+TUT_2112_002 = Executor
+TUT_2112_003 = ATAQUE
+TUT_2112_004 = Nv. 1
+TUT_2112_005 = Talho
+TUT_2112_006 = 9 de dano a um inimigo.

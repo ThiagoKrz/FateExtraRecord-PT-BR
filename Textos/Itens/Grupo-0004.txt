@@ -1,0 +1,55 @@
+ITEM_0004_0001 = Cortina
+ITEM_0004_0002 = Cortina
+ITEM_0004_0003 = Cortina
+ITEM_0004_0004 = Cama
+ITEM_0004_0005 = Cama
+ITEM_0004_0006 = Cama
+ITEM_0004_0007 = Sofá
+ITEM_0004_0008 = Sofá
+ITEM_0004_0009 = Almofada de chão
+ITEM_0004_0010 = Guarda-roupa
+ITEM_0004_0011 = Guarda-roupa
+ITEM_0004_0012 = Guarda-roupa
+ITEM_0004_0013 = Gramofone
+ITEM_0004_0014 = Cama tubular
+ITEM_0004_0015 = Luminária da Tigresa
+ITEM_0004_0018 = Planta da Tigresa
+ITEM_0004_0021 = Incensário da Tigresa
+ITEM_0004_0022 = Moldura da Tigresa
+ITEM_0004_0025 = Chá das três da Tigresa
+ITEM_0004_0028 = Peixinho da Tigresa
+ITEM_0004_0029 = Tigresa de pelúcia!
+ITEM_0004_EFFECT_0001 = <color=YELLOW>[Mobília] +2 espaços para Artefatos Místicos.</color>
+ITEM_0004_EFFECT_0004 = <color=YELLOW>[Mobília] Limite de Bebidas de cristal mágico +1.</color>
+ITEM_0004_EFFECT_0007 = <color=YELLOW>[Mobília] Capacidade de Bebidas de éter +1.</color>
+ITEM_0004_EFFECT_0010 = <color=YELLOW>[Mobília] Limite de Bebidas de cristal mágico +1.</color>
+ITEM_0004_EFFECT_0013 = <color=YELLOW>[Mobília] HP máximo +5 e MP máximo +3.</color>
+ITEM_0004_EFFECT_0014 = <color=YELLOW>[Mobília] Adiciona uma cama a Meu quarto.</color>
+ITEM_0004_EFFECT_0015 = <color=YELLOW>[Mobília] Luminária da marca Tigresa.</color>
+ITEM_0004_EFFECT_0018 = <color=YELLOW>[Mobília] Planta ornamental da marca Tigresa.</color>
+ITEM_0004_EFFECT_0021 = <color=YELLOW>[Mobília] Incensário da marca Tigresa.</color>
+ITEM_0004_EFFECT_0022 = <color=YELLOW>[Mobília] Moldura da marca Tigresa.</color>
+ITEM_0004_EFFECT_0025 = <color=YELLOW>[Mobília] Conjunto de chá da marca Tigresa.</color>
+ITEM_0004_EFFECT_0028 = <color=YELLOW>[Mobília] Aquário da marca Tigresa.</color>
+ITEM_0004_EFFECT_0029 = <color=YELLOW>[Mobília] A Tigresa em pessoa.</color>
+ITEM_0004_TEXT_0001 = Cortina luxuosa.|Amanhece um novo dia e começa a <color=YELLOW>venda da Caixa de éter</color>.
+ITEM_0004_TEXT_0002 = Cortina estilosa.|Amanhece um novo dia e começa a <color=YELLOW>venda da Caixa de éter</color>.
+ITEM_0004_TEXT_0003 = Cortina de bambu ao estilo da corte japonesa.|Amanhece um novo dia e começa a <color=YELLOW>venda da Caixa de éter</color>.
+ITEM_0004_TEXT_0004 = Cama macia digna da realeza.|Garante uma boa noite de sono e <color=YELLOW>MP máximo +3</color>.
+ITEM_0004_TEXT_0005 = Cama moderna e elegante.|Garante uma boa noite de sono e <color=YELLOW>MP máximo +3</color>.
+ITEM_0004_TEXT_0006 = Cama japonesa de estilo sóbrio.|Garante uma boa noite de sono e <color=YELLOW>MP máximo +3</color>.
+ITEM_0004_TEXT_0007 = Sofá de conforto digno da realeza.|Permite conversar com seu Servo e concede <color=YELLOW>HP máximo +10</color>.
+ITEM_0004_TEXT_0008 = Sofá de primeira, feito para o seu conforto.|Permite conversar com seu Servo e concede <color=YELLOW>HP máximo +10</color>.
+ITEM_0004_TEXT_0009 = Almofada de chão muito confortável.|Permite conversar com seu Servo e concede <color=YELLOW>HP máximo +10</color>.
+ITEM_0004_TEXT_0010 = Armário grande e espaçoso.|Permite trocar de roupa e concede <color=YELLOW>HP máximo +10</color>.
+ITEM_0004_TEXT_0011 = Um espaço elegante para guardar suas coisas.|Permite trocar de roupa e concede <color=YELLOW>HP máximo +10</color>.
+ITEM_0004_TEXT_0012 = Armário japonês moderno.|Permite trocar de roupa e concede <color=YELLOW>HP máximo +10</color>.
+ITEM_0004_TEXT_0013 = Toca seus <color=YELLOW>Discos de Eco</color>.
+ITEM_0004_TEXT_0014 = Cama simples de estrutura tubular.|Não é muito confortável, mas é melhor que nada.
+ITEM_0004_TEXT_0015 = Luminária que Taiga deu de presente. Seu brilho ilumina o futuro.
+ITEM_0004_TEXT_0018 = Planta ornamental que Taiga cultivava. Herdou dela o vigor.
+ITEM_0004_TEXT_0021 = Libera fragrâncias ao aquecer substâncias aromáticas.|Tem um perfume cítrico.
+ITEM_0004_TEXT_0022 = Uma bela moldura de parede para uma peça artesanal. Pendure nela suas lembranças.
+ITEM_0004_TEXT_0025 = Três da tarde é hora do lanche.|E lanche pede chá.
+ITEM_0004_TEXT_0028 = O encontro se deu numa quermesse da cidade.|Chance de sobrevivência de 5%.
+ITEM_0004_TEXT_0029 = Um adorável tigre de pelúcia. Odeio do fundo do coração. E amo.

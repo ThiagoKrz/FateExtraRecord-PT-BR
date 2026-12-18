@@ -1,0 +1,29 @@
+MINIGAME_TEXT_0001 = Sistema autônomo de observação planetária|Boas-vindas à SE.RA.PH, mundo virtual de Spiritrons.
+MINIGAME_TEXT_0002 = Ciclo operacional atual nº 19872364375.
+MINIGAME_TEXT_0003 = Nos termos do Tratado de Proteção às Civilizações Nativas,|iniciaremos a devolução do Registro de Fronteira cedido|e a limpeza dos registros de Spiritrons.
+MINIGAME_TEXT_0004 = Inspeção dos dados adquiridos — negativa|Exame do processo de crescimento — negativo|Avaliação do nível de combate — EXTRA
+MINIGAME_TEXT_0005 = Erro na avaliação. Restaurando a Origem Espiritual ao estado inicial.
+MINIGAME_TEXT_0006 = Limpeza em <SwitchText=Resummon> segundos|Decomposição em <SwitchText=Resummon> segundos
+MINIGAME_TEXT_0007 = Anomalia detectada.|Vínculo com o contratante confirmado.
+MINIGAME_TEXT_0008 = A contribuição deste registro à história humana é negativa.
+MINIGAME_TEXT_0009 = Não há necessidade de resgate.|Não há necessidade de preservação.|Não há necessidade de sobrevivência.
+MINIGAME_TEXT_0010 = Não há necessidade de novo envio.|Não há necessidade de reavaliação.|Não há necessidade de reinicialização.
+MINIGAME_TEXT_0011 = Não há.|Não há.|Não há.
+MINIGAME_TEXT_0012 = Não há necessidade da sua ajuda.
+MINIGAME_TEXT_0013 = O saldo da contribuição deste registro à humanidade
+MINIGAME_TEXT_0014 = O saldo das perdas para você, que fez a invocação,
+MINIGAME_TEXT_0015 = é claramente negativo.
+MINIGAME_TEXT_0016 = quinto imperador
+MINIGAME_TEXT_0017 = Grande Incêndio de Roma
+MINIGAME_TEXT_0018 = suicídio pela própria lâmina
+MINIGAME_TEXT_0019 = Fuyuki
+MINIGAME_TEXT_0020 = assassinato em massa
+MINIGAME_TEXT_0021 = deusa do Sol
+MINIGAME_TEXT_0022 = imperador emérito Toba
+MINIGAME_TEXT_0023 = calamidade
+MINIGAME_TEXT_0024 = 37 — Nascimento em Aquileia, província romana.|54 — Com a morte de Cláudio, ascensão ao trono como <SwitchText=Ner_01>.|64 — Início da perseguição religiosa em decorrência do <SwitchText=Ner_02>.
+MINIGAME_TEXT_0025 = 68 — Nos arredores de Roma, em fuga do próprio exército, <SwitchText=Ner_03>.
+MINIGAME_TEXT_0026 = 1987 — Nascimento em <SwitchText=Emi_01>, Japão.|1994 — Morte da família no grande incêndio de <SwitchText=Emi_01>.|20xx — Intervenção em conflitos pelo mundo em nome da justiça.
+MINIGAME_TEXT_0027 = 20xx — Prisão nos EUA e execução pelo crime de <SwitchText=Emi_02> organizado.
+MINIGAME_TEXT_0028 = 10xx a.C. — Surge como parcela da essência da <SwitchText=Tam_01>.|660 a.C. — Com o fim da Era dos Deuses, começa a agir no mundo humano.|1156 — Nomeação para o cargo de dama de companhia na corte do <SwitchText=Tam_02>.
+MINIGAME_TEXT_0029 = 1156 — Caçada como <SwitchText=Tam_03> em Nasuno, deixa de existir.

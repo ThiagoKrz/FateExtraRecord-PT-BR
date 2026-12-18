@@ -1,0 +1,7 @@
+TUT_2118_001 = Fim do turno
+TUT_2118_002 = Executor
+TUT_2118_003 = ATAQUE
+TUT_2118_004 = Nv. 1
+TUT_2118_005 = Golpe corporal
+TUT_2118_006 = [Fúria 15%]
+TUT_2118_007 = 7 de dano a um inimigo.

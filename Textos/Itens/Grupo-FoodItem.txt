@@ -1,0 +1,9 @@
+ITEM_FoodItem_EFFECT_0010 = <color=YELLOW>[Comida] MP máximo +{0}</color>
+ITEM_FoodItem_EFFECT_0020 = <color=YELLOW>[Comida] HP máximo +{0}</color>
+ITEM_FoodItem_EFFECT_0030 = <color=YELLOW>[Comida] HP máximo -{0}, MP máximo +{1}</color>
+ITEM_FoodItem_EFFECT_0040 = <color=YELLOW>[Comida] HP máximo +{0}, MP máximo -{1}</color>
+ITEM_FoodItem_EFFECT_0050 = <color=YELLOW>[Comida] HP máximo +{0}, MP máximo -{1}</color>
+ITEM_FoodItem_EFFECT_0060 = <color=YELLOW>[Comida] HP máximo +{0}, MP máximo +{1}</color>
+ITEM_FoodItem_EFFECT_0070 = <color=YELLOW>[Comida] HP máximo +{0}, MP máximo +{1}</color>
+ITEM_FoodItem_EFFECT_0080 = <color=YELLOW>[Comida] HP máximo +{0}, MP máximo +{1}</color>
+ITEM_FoodItem_EFFECT_0090 = <color=YELLOW>[Comida] HP máximo +{0}</color>

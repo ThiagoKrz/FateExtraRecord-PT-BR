@@ -1,0 +1,15 @@
+AV_0080_03_0000_00 = Pessoal!
+AV_0080_03_0000_01 = Todo mundo junto!
+AV_0080_03_0000_02 = Vamos brincar!
+AV_0080_03_0001_00 = Os vermelhos!
+AV_0080_03_0001_01 = Os pretos!
+AV_0080_03_0001_02 = Venham cááá!
+AV_0080_03_0002_01 = Em pessoa!
+AV_0080_03_0002_02 = Está chamando!
+AV_0080_03_0010 = A Rainha!
+AV_0080_03_0010_00 = Agora...
+AV_0080_03_0010_03 = É a sua vez...
+AV_0080_03_0010_04 = Jabberwock...!
+BV_0080_03_0020 = É hora do chá. Já temos que ir.
+BV_0080_03_0021 = Bateu um soninho...?
+BV_0080_03_0022 = Queria tanto ouvir mais histórias suas...

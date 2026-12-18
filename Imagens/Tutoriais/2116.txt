@@ -1,0 +1,16 @@
+TUT_2116_001 = Fim do turno
+TUT_2116_002 = ATAQUE
+TUT_2116_003 = Nv. 1
+TUT_2116_004 = Talho
+TUT_2116_005 = ATAQUE
+TUT_2116_006 = Nv. 1
+TUT_2116_007 = Corte de vendaval
+TUT_2116_008 = HABILIDADE
+TUT_2116_009 = Nv. 1
+TUT_2116_010 = Projeção de Kanshou e Bakuya
+TUT_2116_011 = ATAQUE
+TUT_2116_012 = Nv. 1
+TUT_2116_013 = Arco longo mata-gigantes
+TUT_2116_014 = [Gasto] [Retenção]
+TUT_2116_015 = 15 de dano a todos os
+TUT_2116_016 = inimigos. Ataque reduzido +1.

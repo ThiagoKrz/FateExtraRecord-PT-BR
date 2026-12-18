@@ -1,0 +1,203 @@
+QUEST_TITLE_0001 = Aceitar
+QUEST_TITLE_0002 = Outra hora
+QUEST_TITLE_0003 = MISSÃO CONCLUÍDA
+QUEST_TITLE_0004 = Nome da missão 1
+QUEST_TITLE_0005 = Objetivo da missão 1
+QUEST_TITLE_0006 = Examine a porta
+QUEST_TITLE_0007 = Vá ao bebedouro
+QUEST_TITLE_0008 = Fale com o aluno à sua frente
+QUEST_TITLE_0009 = Volte à sala 2-A
+QUEST_TITLE_0009_20 = Volte à sua carteira
+QUEST_TITLE_0009_50 = Sente-se
+QUEST_TITLE_0010 = Procure as duas musas ({count}/{max})
+QUEST_TITLE_0011 = Você falou com as duas musas
+QUEST_TITLE_0012 = Volte à sala 2-A para buscar a bolsa
+QUEST_TITLE_0013 = Vá até a entrada
+QUEST_TITLE_0013_50 = Volte para casa
+QUEST_TITLE_0014 = Fale com Issei
+QUEST_TITLE_0015 = Vá comprar o almoço
+QUEST_TITLE_0016 = Veja como Shinji está
+QUEST_TITLE_0017 = Vá até o local da confusão
+QUEST_TITLE_0018 = Explore a escola
+QUEST_TITLE_0019 = Fale com Leo
+QUEST_TITLE_0020 = Veja o que acontece no corredor
+QUEST_TITLE_0021 = Veja como está a escola ({count}/{max})
+QUEST_TITLE_0022 = Procure Touma
+QUEST_TITLE_0023 = Siga a aluna misteriosa
+QUEST_TITLE_0023_50 = Fale com a aluna misteriosa
+QUEST_TITLE_0024 = Siga Touma
+QUEST_TITLE_0025 = Vá ao terraço
+QUEST_TITLE_0025_20 = Vá ao 2º andar
+QUEST_TITLE_0025_30 = Vá ao 3º andar
+QUEST_TITLE_0026 = Encontre uma saída
+QUEST_TITLE_0027 = Suba as escadas
+QUEST_TITLE_0028 = Fuja do espaço em colapso
+QUEST_TITLE_0029 = Derrote o boneco
+QUEST_TITLE_0030 = Pegue o elevador
+QUEST_TITLE_0030_50 = Saia da enfermaria
+QUEST_TITLE_0031 = Fale com conhecidos ({count}/{max})
+QUEST_TITLE_0032 = Vá ao salão
+QUEST_TITLE_0033 = Fale com o Padre Kotomine
+QUEST_TITLE_0034 = Vá até seu quarto
+QUEST_TITLE_0035 = Entre no seu quarto
+QUEST_TITLE_0036 = Fale com seu Servo
+QUEST_TITLE_0037 = Converse com seu Servo
+QUEST_TITLE_0038 = <img=HUD_Icon_Scenario>Confira quem é seu adversário
+QUEST_TITLE_0039 = Nenhum
+QUEST_TITLE_0040 = Vá vender os materiais dos inimigos
+QUEST_TITLE_0041 = <img=MyRoom>Descanse no seu quarto
+QUEST_TITLE_0042 = <img=HUD_Icon_Scenario>Investigue a confusão
+QUEST_TITLE_0043 = <img=HUD_Icon_Scenario>Apague os Mini-Shinjis ({count}/{max})
+QUEST_TITLE_0044 = <img=HUD_Icon_Scenario>Fale com o homem ruivo
+QUEST_TITLE_0045 = Fale com Max
+QUEST_TITLE_0045_00 = Examine o terminal
+QUEST_TITLE_0045_50 = <img=HUD_Icon_Scenario>Leia o livro na biblioteca
+QUEST_TITLE_0046 = Organize as informações na biblioteca
+QUEST_TITLE_0047 = <img=HUD_Icon_Scenario>Atenda ao telefone
+QUEST_TITLE_0048 = <img=HUD_Icon_Scenario>Fale com o Padre Kotomine
+QUEST_TITLE_0049 = Obtenha a chave α
+QUEST_TITLE_0050 = Obtenha a chave β
+QUEST_TITLE_0051 = Obtenha a chave γ
+QUEST_TITLE_0052 = Obtenha a chave δ
+QUEST_TITLE_0053 = Obtenha a chave ε
+QUEST_TITLE_0054 = Obtenha a chave ζ
+QUEST_TITLE_0055 = Obtenha a chave η
+QUEST_TITLE_0056 = Obtenha a chave θ
+QUEST_TITLE_0057 = Obtenha a chave ι
+QUEST_TITLE_0058 = Obtenha a chave κ
+QUEST_TITLE_0059 = Obtenha a chave λ
+QUEST_TITLE_0060 = Obtenha a chave μ
+QUEST_TITLE_0061 = Obtenha a chave ν
+QUEST_TITLE_0062 = Obtenha a chave ξ
+QUEST_TITLE_0063 = <img=HUD_Icon_Scenario>Vá ver o que aconteceu
+QUEST_TITLE_0064 = <img=HUD_Icon_Scenario>Vá à enfermaria
+QUEST_TITLE_0065 = <img=HUD_Icon_Scenario>Fale com Dan
+QUEST_TITLE_0066 = <img=HUD_Icon_Scenario>Informe Rani
+QUEST_TITLE_0067 = <img=HUD_Icon_Scenario>Vá ao jardim botânico
+QUEST_TITLE_0068 = <img=HUD_Icon_Scenario>Siga a pessoa de rosto familiar
+QUEST_TITLE_0069 = Saia da Arena
+QUEST_TITLE_0069_50 = <img=HUD_Icon_Church>Volte à igreja
+QUEST_TITLE_0070 = <img=HUD_Icon_Scenario>Procure a origem do veneno
+QUEST_TITLE_0071 = <img=HUD_Icon_Scenario>Destrua a árvore venenosa
+QUEST_TITLE_0071_50 = Destrua o teixo
+QUEST_TITLE_0072 = <img=HUD_Icon_Scenario>Procure a fonte de energia mágica
+QUEST_TITLE_0073 = <img=HUD_Icon_Scenario>Apague os caracteres antigos ({count}/{max})
+QUEST_TITLE_0074 = Vá até o teixo
+QUEST_TITLE_0075 = <img=HUD_Icon_Scenario>Vá aonde sentiu a energia mágica
+QUEST_TITLE_0076 = <img=HUD_Icon_Scenario>Conecte as linhas de energia mágica
+QUEST_TITLE_0077 = Procure as relíquias do Servo inimigo ({count}/{max})
+QUEST_TITLE_0078 = Pesquise na biblioteca
+QUEST_TITLE_0079 = <img=HUD_Icon_Scenario>Fale com Leo
+QUEST_TITLE_0080 = <img=HUD_Icon_Scenario>Descubra onde Alice se escondeu
+QUEST_TITLE_0081 = <img=HUD_Icon_Scenario>Busque informações sobre Alice
+QUEST_TITLE_0082 = <img=HUD_Icon_Scenario>Fale com Rani
+QUEST_TITLE_0083 = <img=HUD_Icon_Scenario>Organize as informações na biblioteca
+QUEST_TITLE_0084 = <img=HUD_Icon_Scenario>Descubra quem telefonou
+QUEST_TITLE_0085 = <img=HUD_Icon_Scenario>Investigue o quarto misterioso
+QUEST_TITLE_0086 = <img=HUD_Icon_Scenario>Procure o equipamento lendário
+QUEST_TITLE_0087 = <img=HUD_Icon_Scenario>Abra o baú de tesouro
+QUEST_TITLE_0088 = <img=HUD_Icon_Scenario>Passe pela lua que rola
+QUEST_TITLE_0089 = <img=HUD_Icon_Scenario>Volte a procurar o equipamento lendário
+QUEST_TITLE_0090 = <img=HUD_Icon_Scenario>Salte o grande desnível
+QUEST_TITLE_0090_50 = <img=HUD_Icon_Scenario>Atravesse o jardim suspenso
+QUEST_TITLE_0091 = <img=HUD_Icon_Scenario>Aproxime-se das duas Alices
+QUEST_TITLE_0092 = <img=HUD_Icon_Scenario>Afaste-se do Jabberwock
+QUEST_TITLE_0093 = <img=HUD_Icon_Scenario>Obtenha malaquita ({count}/{max})
+QUEST_TITLE_0094 = <img=HUD_Icon_Scenario>Informe o Coelho
+QUEST_TITLE_0095 = Forje a espada
+QUEST_TITLE_0096 = <img=HUD_Icon_Scenario>Derrote o Jabberwock
+QUEST_TITLE_0097 = <img=HUD_Icon_Scenario>Corra atrás de Alice
+QUEST_TITLE_0098 = <img=HUD_Icon_Scenario>Fale com o homem misterioso
+QUEST_TITLE_0099 = <img=HUD_Icon_Scenario>Vá encontrar Rani
+QUEST_TITLE_0099_30 = <img=HUD_Icon_Scenario>Converse com Rani
+QUEST_TITLE_0099_50 = <img=HUD_Icon_Scenario>Devolva os óculos a Rani
+QUEST_TITLE_0100 = <img=HUD_Icon_Scenario>Vá à enfermaria
+QUEST_TITLE_0101 = <img=HUD_Icon_Scenario>Vá encontrar Rin
+QUEST_TITLE_0101_30 = Converse com Rin
+QUEST_TITLE_0101_50 = <img=HUD_Icon_Scenario>Devolva os óculos a Rin
+QUEST_TITLE_0102 = Procure um ponto de instabilidade
+QUEST_TITLE_0103 = <img=HUD_Icon_Scenario>Toque no pilar de energia mágica
+QUEST_TITLE_0104 = Sente-se na cadeira
+QUEST_TITLE_0105 = <img=HUD_Icon_Etc>Reúna o máximo de informações
+QUEST_TITLE_0106 = <img=HUD_Icon_Etc>Volte ao seu quarto
+QUEST_TITLE_0107 = <img=HUD_Icon_Etc>Busque um objeto ligado a você
+QUEST_TITLE_0108 = Vá até a entrada do saguão
+QUEST_TITLE_0109 = <img=HUD_Icon_Scenario>Pegue o elevador
+QUEST_TITLE_0110 = <img=HUD_Icon_Scenario>Toque no círculo de invocação
+QUEST_TITLE_0111 = <img=HUD_Icon_Scenario>Ache um ponto para instalar o desvio
+QUEST_TITLE_0111_50 = Procure uma rota alternativa
+QUEST_TITLE_0111_70 = <img=HUD_Icon_Scenario>Ache outro ponto para instalar o desvio
+QUEST_TITLE_0112 = <img=HUD_Icon_Scenario>Evite a área de perigo
+QUEST_TITLE_0113 = <img=HUD_Icon_Scenario>Vá ao local da primeira armadilha
+QUEST_TITLE_0114 = <img=HUD_Icon_Scenario>Reúna materiais para a armadilha
+QUEST_TITLE_0115 = <img=HUD_Icon_Scenario>Entregue os materiais a <heroine 0=Rin 1=Rani>
+QUEST_TITLE_0116 = <img=HUD_Icon_Scenario>Vá ao local da segunda armadilha
+QUEST_TITLE_0117 = <img=HUD_Icon_Scenario>Vá ao local da última armadilha
+QUEST_TITLE_0118 = <img=HUD_Icon_Scenario>Vá ao ponto de observação
+QUEST_TITLE_0119 = <img=HUD_Icon_Scenario>Vá ao próximo ponto de observação
+QUEST_TITLE_0120 = Pesquise sobre <servant_fullname> na biblioteca
+QUEST_TITLE_0121 = <img=HUD_Icon_Scenario>Vá ao refeitório
+QUEST_TITLE_0122 = <img=HUD_Icon_Scenario>Vá à biblioteca
+QUEST_TITLE_0123 = <img=HUD_Icon_Scenario>Vá ao jardim botânico
+QUEST_TITLE_0124 = Fale com conhecidos
+QUEST_TITLE_0125 = Fuja para um lugar seguro
+QUEST_TITLE_0126 = Descubra como sair do espaço misterioso
+QUEST_TITLE_0127 = Pegue o emblema misterioso
+QUEST_TITLE_0127_00 = <img=HUD_Icon_Scenario>Desafie Leo
+QUEST_TITLE_0128 = Desafie Leo de novo
+QUEST_TITLE_0129 = <img=HUD_Icon_Scenario>Vá para a SE.RA.PH
+QUEST_TITLE_0130 = Entre no núcleo da SE.RA.PH
+QUEST_TITLE_0131 = 1ª rodada (Igreja)
+QUEST_TITLE_0132 = 2ª rodada (Igreja)
+QUEST_TITLE_0133 = 3ª rodada (Igreja)
+QUEST_TITLE_0134 = 4ª rodada (Igreja)
+QUEST_TITLE_0135 = 5ª rodada (Igreja)
+QUEST_TITLE_0136 = 6ª rodada (Igreja)
+QUEST_TITLE_0137 = 7ª rodada (Igreja)
+QUEST_TITLE_0138 = 1ª rodada (1º Mar Lunar, andar 1)
+QUEST_TITLE_0139 = 1ª rodada (1º Mar Lunar, andar 2)
+QUEST_TITLE_0140 = 2ª rodada (2º Mar Lunar, andar 3)
+QUEST_TITLE_0141 = 2ª rodada (2º Mar Lunar, andar 4)
+QUEST_TITLE_0142 = 3ª rodada (3º Mar Lunar, andar 5)
+QUEST_TITLE_0143 = 3ª rodada (3º Mar Lunar, andar 6)
+QUEST_TITLE_0144 = 4ª rodada (4º Mar Lunar, andar 7)
+QUEST_TITLE_0145 = 4ª rodada (4º Mar Lunar, andar 8)
+QUEST_TITLE_0146 = 5ª rodada (5º Mar Lunar, andar 9)
+QUEST_TITLE_0147 = 5ª rodada (5º Mar Lunar, andar 10)
+QUEST_TITLE_0148 = 6ª rodada (6º Mar Lunar, andar 11)
+QUEST_TITLE_0149 = 6ª rodada (6º Mar Lunar, andar 12)
+QUEST_TITLE_0150 = 7ª rodada (7º Mar Lunar, andar 13)
+QUEST_TITLE_0151 = 7ª rodada (7º Mar Lunar, andar 14)
+QUEST_TITLE_0152 = Fim da Guerra do Santo Graal
+QUEST_TITLE_0153 = Obtenha as duas chaves para a Batalha Decisiva
+QUEST_TITLE_0154 = Converse com seu Servo
+QUEST_TITLE_0155 = Siga em frente
+QUEST_TITLE_0156 = <img=HUD_Icon_Scenario>Vá encontrar <heroine 0=Rin 1=Rani>
+QUEST_TITLE_0156_50 = <img=HUD_Icon_Scenario>Converse com <heroine 0=Rin 1=Rani>
+QUEST_TITLE_0156_60 = Fale com <heroine 0=Rin 1=Rani>
+QUEST_TITLE_0156_70 = <img=HUD_Icon_Scenario>Fale com <heroine 0=Rin 1=Rani>
+QUEST_TITLE_0157 = Explore a escola ({count}/{max})
+QUEST_TITLE_0158 = Examine os arredores
+QUEST_TITLE_0159 = <img=HUD_Icon_Scenario>Volte a um lugar seguro!
+QUEST_TITLE_0160 = <img=HUD_Icon_Scenario>Fale com Alice
+QUEST_TITLE_0161 = Procure as peças da sala dos portões
+QUEST_TITLE_0162 = Conserte a sala dos portões
+QUEST_TITLE_0163 = <img=HUD_Icon_Search>Reúna informações
+QUEST_TITLE_0164 = <img=HUD_Icon_Free>Explore à vontade
+QUEST_TITLE_0165 = <img=HUD_Icon_Scenario>Examine a porta
+QUEST_TITLE_0166 = <img=HUD_Icon_Scenario>Explore com cautela
+QUEST_WORD_0010 = Início da coleta de informações
+QUEST_WORD_0020 = Coleta de informações concluída
+QUEST_WORD_0030 = Recompensas
+QUEST_WORD_0040 = Prazo
+QUEST_WORD_0050 = Objetivo
+QUEST_WORD_0060 = Progresso
+QUEST_WORD_0070 = História principal
+QUEST_WORD_0080 = Em andamento
+QUEST_WORD_0090 = Encerrada
+QUEST_WORD_0100 = Retorno da Lua
+QUEST_WORD_0110 = Missão secundária
+QUEST_WORD_0120 = Falha por prazo esgotado
+QUEST_WORD_0130 = Concluída
+QUEST_WORD_0140 = Batalha final
+QUEST_WORD_0150 = Não aceita

@@ -1,0 +1,6 @@
+TUT_2171_001 = Tentar de novo com +1 bebida de éter
+TUT_2171_002 = Tentar de novo
+TUT_2171_003 = Preparação
+TUT_2171_004 = Tentar de novo com +1 bebida de éter
+TUT_2171_005 = Carregar
+TUT_2171_006 = Voltar ao título

@@ -1,0 +1,10 @@
+TUT_2124_001 = Fim do turno
+TUT_2124_002 = DEFESA
+TUT_2124_003 = Nv. 1
+TUT_2124_004 = Barreira binária
+TUT_2124_005 = ATAQUE
+TUT_2124_006 = Nv. 2
+TUT_2124_007 = Chute ciclone
+TUT_2124_008 = [Fúria 15%]
+TUT_2124_009 = 38 de dano a um inimigo.
+TUT_2124_010 = [Fúria 15%]

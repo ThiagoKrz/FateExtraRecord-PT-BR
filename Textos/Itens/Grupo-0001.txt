@@ -1,0 +1,12 @@
+ITEM_0001_0001 = Bebida de éter
+ITEM_0001_0002 = Caixa de éter
+ITEM_0001_0003 = Bebida de cristal mágico
+ITEM_0001_0006 = Cristal de retorno
+ITEM_0001_EFFECT_0001 = <color=YELLOW>[Recuperação] Recupera 50% do HP máximo.</color>
+ITEM_0001_EFFECT_0002 = <color=YELLOW>[Recuperação] Recupera 100% do HP máximo.</color>
+ITEM_0001_EFFECT_0003 = <color=YELLOW>[Recuperação] Recupera 6 MP.</color>
+ITEM_0001_EFFECT_0006 = <color=YELLOW>[Consumível] Permite voltar à sala dos portões mais próxima.</color>
+ITEM_0001_TEXT_0001 = Bebida feita com éter concentrado.|Refrescante e saborosa.
+ITEM_0001_TEXT_0002 = Caixa de uso médico cheia de vapor de éter altamente concentrado.|Cura qualquer ferimento num instante!
+ITEM_0001_TEXT_0003 = Bebida com pó de cristal mágico dissolvido.|Tem um leve amargor e aguça a mente.
+ITEM_0001_TEXT_0006 = Cristal de brilho misterioso que encerra um espaço de fase.|Só pode ser usado na Arena.

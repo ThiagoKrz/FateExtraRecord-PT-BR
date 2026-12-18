@@ -1,0 +1,14 @@
+DECK_EDIT_0020 = Editar baralho
+DECK_EDIT_0030 = Escolher Comando para trocar
+DECK_EDIT_TEXT_0020 = Não há Comandos para trocar.
+DECK_EDIT_TEXT_0030 = Você não pode editar o baralho agora.
+DECK_EDIT_TEXT_0040 = O baralho só pode ter até 4 cópias de um Comando com o mesmo nome.
+DECK_EDIT_TEXT_0050 = Só há Comandos de Descarte e Instantâneos.
+DECK_EDIT_TEXT_0060 = Continuar editando
+DECK_EDIT_TEXT_0080 = Escolha o Comando que deseja trocar.
+DECK_EDIT_TEXT_0090 = Seu baralho
+DECK_EDIT_TEXT_0100 = Lista de todos os Comandos
+DECK_EDIT_TEXT_0110 = Lista de Comandos especiais
+DECK_WORD_0010 = Baralho
+DECK_WORD_0020 = Lista de Comandos
+DECK_WORD_0030 = Comandos especiais

@@ -1,0 +1,15 @@
+CHARA_MATRIX_REWARD_0010 = Você obteve o Code Cast de criação de anticorpos!
+CHARA_MATRIX_REWARD_0020 = AP +1 na Batalha Decisiva
+CHARA_MATRIX_REWARD_0040 = Você obteve um Comando de Defesa que reduz o dano dos canhões na luta contra Rider!
+CHARA_MATRIX_REWARD_0050 = Você obteve um Code Cast exclusivo para a luta contra Rider!
+CHARA_MATRIX_REWARD_0060 = Você obteve um Code Cast contra veneno!
+CHARA_MATRIX_REWARD_0070 = Você obteve um Comando que desfaz a camuflagem na luta contra Archer!
+CHARA_MATRIX_REWARD_0080 = Comando
+CHARA_MATRIX_REWARD_0090 = HP +5
+CHARA_MATRIX_REWARD_0110 = MP +3
+CHARA_MATRIX_REWARD_0120 = Comando para a Batalha Decisiva. Concede AP +4 uma única vez.
+CHARA_MATRIX_REWARD_0130 = Comando para a Batalha Decisiva. Fortalece você temporariamente em troca de um sacrifício.
+CHARA_MATRIX_REWARD_0140 = Comando para a Batalha Decisiva:
+CHARA_MATRIX_REWARD_0150 = Você obteve um Comando para a Batalha Decisiva.
+CHARA_MATRIX_REWARD_0160 = Você obteve um Code Cast.
+CHARA_MATRIX_REWARD_0170 = Code Cast para a Batalha Decisiva:

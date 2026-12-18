@@ -1,0 +1,11 @@
+TUT_2102_001 = Fim do turno
+TUT_2102_002 = ATAQUE
+TUT_2102_003 = Invasão rápida
+TUT_2102_004 = ATAQUE
+TUT_2102_005 = Invasão rápida
+TUT_2102_006 = ATAQUE
+TUT_2102_007 = Colapso do sistema
+TUT_2102_008 = ATAQUE
+TUT_2102_009 = Propagação de vírus
+TUT_2102_010 = ATAQUE
+TUT_2102_011 = Quebra aleatória

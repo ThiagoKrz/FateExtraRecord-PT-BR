@@ -1,0 +1,104 @@
+BATTLE_BUFF_TEXT_1000 = Dano recebido -{Icon}.|A <color=YELLOW>Barreira</color> diminui tanto quanto o dano absorvido (limite de 350).
+BATTLE_BUFF_TEXT_1030 = Impede qualquer ação até o fim do próximo turno inimigo.
+BATTLE_BUFF_TEXT_1040 = Dano causado {Icon}.
+BATTLE_BUFF_TEXT_1070 = Multiplica o dano causado por 0,75.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1080 = Multiplica o dano recebido por 1,25.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1090 = Multiplica o dano recebido por 1,5.|Termina após sofrer {Icon} ataque(s).
+BATTLE_BUFF_TEXT_1100 = Anula todo o dano {Icon} vez(es).
+BATTLE_BUFF_TEXT_1110 = Recupera em HP metade do dano causado.|Termina ao fim de {Icon} turno(s).
+BATTLE_BUFF_TEXT_1150 = Não pode ser escolhido como alvo.
+BATTLE_BUFF_TEXT_1151 = Concede 50% de chance de evitar ataques.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1160 = Sofre {Icon} de <color=YELLOW>dano fixo</color> no fim do turno.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1161 = Concede 50% de chance de evitar ataques.|Termina após {Icon} esquiva(s).
+BATTLE_BUFF_TEXT_1170 = Sofre {Icon} de <color=YELLOW>dano fixo</color> no fim do turno.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1180 = Sofre {Icon} de <color=YELLOW>dano fixo</color> no fim do turno.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1190 = Não dá para usar o Comando paralisado. A Paralisia muda de alvo sempre que você usa outro Comando.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1200 = Não dá para usar a categoria congelada. O Congelamento muda de categoria sempre que você usa outro Comando.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1210 = Impede o uso do Comando atingido até o fim do turno do jogador.
+BATTLE_BUFF_TEXT_1220 = O custo dos Comandos comprados varia aleatoriamente de 0 a 3 AP.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1230 = Comandos amaldiçoados custam 1 AP a mais.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1240 = Oculta as informações dos Comandos afetados pela Cegueira.|Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_1280 = Limite de AP +{Icon}.
+BATTLE_BUFF_TEXT_1290 = No início do turno inimigo, {Passive0} +{Num0}.
+BATTLE_BUFF_TEXT_1300 = No início do turno, <color=YELLOW>Barreira</color> +{Num0}.
+BATTLE_BUFF_TEXT_1310 = Reduz a 1 o dano recebido abaixo de {Icon}.|Termina ao sofrer {Icon} ou mais de dano.
+BATTLE_BUFF_TEXT_1320 = A cada dano sofrido, {Passive0} +{Num0}.
+BATTLE_BUFF_TEXT_1330 = Contra-ataca ao sofrer um ataque de um <color=YELLOW>Comando de Ataque</color>.|O efeito termina em seguida.
+BATTLE_BUFF_TEXT_1360 = Só é possível selecionar alvos com este efeito.
+BATTLE_BUFF_TEXT_1390 = O próximo <color=YELLOW>Comando de CHAIN</color> será ativado <color=YELLOW>duas vezes</color>.|Termina após {Icon} ativação(ões).
+BATTLE_BUFF_TEXT_1400 = Quanto maior o nível, mais potentes o Fantasma Nobre, a colubrina e o Cutter Blitz.
+BATTLE_BUFF_TEXT_1410 = É consumido ao usar um Comando com efeito adicional.
+BATTLE_BUFF_TEXT_1430 = Arma uma cilada em dois Comandos aleatórios da mão. A armadilha anula o efeito do Comando quando você o usa.
+BATTLE_BUFF_TEXT_1440 = Abre o Teatro Dourado por {Icon} turno(s).|Receba <color=YELLOW>Laus Saint Claudius</color> e <color=YELLOW>Invictus Spiritus</color>. Os <color=YELLOW>Comandos de Ataque</color> do baralho viram Espadas de ouro.|Ao fim de {Icon} turno(s), <color=YELLOW>Laus Saint Claudius</color> e <color=YELLOW>Invictus Spiritus</color> saem do baralho|e o efeito termina.
+BATTLE_BUFF_TEXT_1460 = Os <color=YELLOW>Comandos de Ataque</color> do baralho viram <color=YELLOW>Espadas de ouro</color>.|O efeito termina ao usar o Comando transformado.
+BATTLE_BUFF_TEXT_1470 = Receba <color=YELLOW>Barreira</color> +{Num0} sempre que usar um Comando de <color=YELLOW>Flor</color>.
+BATTLE_BUFF_TEXT_1480 = Sempre que a pilha de compra se esvaziar, receba <color=YELLOW>Fantasmas Nobres projetados</color> aleatórios dentre os já aprendidos ({Num0} carta(s)).
+BATTLE_BUFF_TEXT_1490 = No início do seu próximo turno, AP +{Num0}.|O efeito termina em seguida.
+BATTLE_BUFF_TEXT_1500 = No início do seu próximo turno, AP -{Num0}.|O efeito termina em seguida.
+BATTLE_BUFF_TEXT_1510 = No início do seu turno, receba {Command0} ({Num0} carta(s)).
+BATTLE_BUFF_TEXT_1520 = Dobra o dano recebido.|Termina após sofrer {Icon} ataque(s).
+BATTLE_BUFF_TEXT_1530 = No início do seu turno, receba <color=YELLOW>Recurso de reserva</color>, <color=YELLOW>Energia mágica de reserva</color> ou <color=YELLOW>Lâmina de reserva</color> ({Num0} carta(s)).
+BATTLE_BUFF_TEXT_1540 = Expande a Projeção de Realidade por {Icon} turno(s).|Receba <color=YELLOW>Rho Seven Aias</color> ({Num0} carta(s)).|Os <color=YELLOW>Comandos de Ataque</color> do baralho viram <color=YELLOW>Fantasmas Nobres projetados</color>.|Ao fim de {Icon} turno(s), <color=YELLOW>Rho Seven Aias</color> sai do baralho e o efeito termina.
+BATTLE_BUFF_TEXT_1550 = Enquanto o Fantasma Nobre estiver ativo, limite de AP +{Icon}.
+BATTLE_BUFF_TEXT_1570 = Após {Icon} turno(s), causa {Num0} de dano, detona os <color=YELLOW>talismãs</color> ao redor e se dissipa. O dano dos talismãs é cumulativo.
+BATTLE_BUFF_TEXT_1590 = Ao ativar o <color=YELLOW>talismã</color>, causa mais {Num0} de dano e se dissipa.
+BATTLE_BUFF_TEXT_1610 = No fim do seu turno, ponha {Command0} no topo da pilha de compra ({Num0} carta(s)).
+BATTLE_BUFF_TEXT_1650 = A cada ataque sofrido, {Passive0} +{Num0}.
+BATTLE_BUFF_TEXT_1720 = Cada Comando usado reduz a contagem em 1. Ao chegar a zero, <color=YELLOW>Motor Perpétuo / Império das Meninas</color> encerra seu turno à força, restaura todo o HP e remove todos os efeitos negativos. A contagem volta a 12.
+BATTLE_BUFF_TEXT_1730 = Ao ser derrotado, aumenta a <color=YELLOW>contagem do Fantasma Nobre</color> de Nursery.
+BATTLE_BUFF_TEXT_1750 = ?????
+BATTLE_BUFF_TEXT_1760 = Permite mudar de forma à vontade, mas tem menos potência que a forma única.
+BATTLE_BUFF_TEXT_1770 = Forma única carregada de energia mágica. Quando a carga se esgota, perde força e você recebe {Command0}.
+BATTLE_BUFF_TEXT_1870 = Reduz a 1 o dano do corte carregado vindo da esquerda.
+BATTLE_BUFF_TEXT_1880 = Reduz a 1 o dano do corte carregado vindo da direita.
+BATTLE_BUFF_TEXT_1890 = Anula todo o dano até a contagem chegar a zero.
+BATTLE_BUFF_TEXT_1900 = A ação varia conforme a contagem. No fim do turno inimigo, a contagem volta a 6.
+BATTLE_BUFF_TEXT_1910 = A ação varia conforme a contagem. No fim do turno inimigo, a contagem volta a 6.
+BATTLE_BUFF_TEXT_1920 = Cada ataque sofrido reduz a contagem do <color=YELLOW>Ponteiro do tempo</color> em 1. Sofrer dano com a contagem zerada faz com que ela volte a 6.
+BATTLE_BUFF_TEXT_1930 = Cada ataque sofrido muda a contagem do <color=YELLOW>Ponteiro do tempo</color> para um valor aleatório de 0 a 6.
+BATTLE_BUFF_TEXT_2020 = Em caso de derrota, receba {Command0} ({Num0} carta(s)).
+BATTLE_BUFF_TEXT_2030 = Quando a contagem chega a zero, o inimigo sai do ovo.
+BATTLE_BUFF_TEXT_2040 = Quando a contagem chega a zero, o inimigo sai do ovo.
+BATTLE_BUFF_TEXT_2130 = Definido como espaço em branco.
+BATTLE_BUFF_TEXT_2230 = A causalidade do passado foi gravada.
+BATTLE_BUFF_TEXT_2310 = Só é possível selecionar alvos com este efeito. Termina após {Icon} turno(s).
+BATTLE_BUFF_TEXT_2350 = Permite resistir a {Icon} ataque(s) que reduziriam o HP a zero.
+BATTLE_BUFF_TEXT_2360 = Anula um <color=YELLOW>Comando de Ataque</color>, contra-ataca e se dissipa.|Se não houver contra-ataque, o efeito termina no fim do turno inimigo.
+BATTLE_BUFF_TEXT_2370 = Anula uma ativação de <color=YELLOW>Comando de Habilidade</color>.|Se não houver anulação, o efeito termina no fim do turno inimigo.
+BATTLE_BUFF_TEXT_2380 = Anula uma ativação de <color=YELLOW>Comando de Defesa</color>.|Se não houver anulação, o efeito termina no fim do turno inimigo.
+BATTLE_BUFF_TEXT_2450 = Ergue uma barreira de maldições por {Icon} turno(s).|Receba <color=YELLOW>Grande Camada de Maldição / Caverna do Céu Negro Exterior</color> ({Num0} carta(s)).|Os <color=YELLOW>Comandos de Ataque</color> do baralho se transformam.|Ao fim de {Icon} turno(s), <color=YELLOW>Grande Camada de Maldição / Caverna do Céu Negro Exterior</color> sai do baralho e o efeito termina.
+BATTLE_BUFF_TEXT_2470 = Anula todo o dano até o início do próximo turno do jogador.
+BATTLE_BUFF_TEXT_2480 = O Fantasma Nobre é ativado quando a contagem chega a 7.
+BATTLE_BUFF_TEXT_2490 = Cada Comando usado reduz a contagem em 1. Ao chegar a zero, encerra o turno do jogador à força e aumenta em 1 a contagem de <color=YELLOW>Chakravartin / Ativação</color>.
+BATTLE_BUFF_TEXT_2500 = Ao ser derrotado, concede a Saver {Passive0} +{Num0}.
+BATTLE_BUFF_TEXT_2610 = Ao sofrer {Icon} ou mais de dano, recebe Atordoamento e perde este efeito.
+BATTLE_BUFF_TEXT_2680 = No início do seu próximo turno, compre {Num0} Comando(s).|O efeito termina em seguida.
+BATTLE_BUFF_TEXT_2690 = O Fantasma Nobre é ativado ao reunir <color=YELLOW>Domínio da causalidade / Passado e Presente</color>.
+BATTLE_BUFF_TEXT_2710 = A causalidade do presente foi gravada.
+BATTLE_BUFF_TEXT_2720 = A cada ataque sofrido, {Passive0} -{Num0}.
+BATTLE_BUFF_TEXT_2730 = Cada Comando usado reduz a contagem em 1.|Ao chegar a zero, você recebe <color=YELLOW>Higanbana Sesshōseki</color> ({Num0} carta(s)) e a contagem recomeça.
+BATTLE_BUFF_TEXT_2750 = Transforma Comandos de Ataque, exceto <color=YELLOW>Higanbana Sesshōseki</color> e <color=YELLOW>maldições</color>. O efeito termina ao usar o Comando transformado.
+BATTLE_BUFF_TEXT_2760 = Reduz em 25% o dano recebido até o início do próximo turno do jogador.
+BATTLE_BUFF_TEXT_2812 = Anula todo o dano.
+BATTLE_BUFF_TEXT_2813 = <color=YELLOW>Barreira</color> +30 no início da batalha. Depois, <color=YELLOW>Barreira</color> +{Num0} no início de cada turno do jogador.
+BATTLE_BUFF_TEXT_2814 = Dano causado +{Icon}.
+BATTLE_BUFF_TEXT_2815 = Dano causado -{Icon}.
+BATTLE_BUFF_TEXT_2816 = Dano causado {Icon} até o fim do turno.
+BATTLE_BUFF_TEXT_2817 = Dano causado +{Icon} até o fim do turno.
+BATTLE_BUFF_TEXT_2818 = Dano causado -{Icon} até o fim do turno.
+BATTLE_BUFF_TEXT_2819 = Impede o uso do <color=YELLOW>Fantasma Nobre</color> e de <color=YELLOW>Laço de trepadeiras</color>.
+BATTLE_BUFF_TEXT_2820 = Impede o uso de Esfera do Limite.
+BATTLE_BUFF_TEXT_2821 = Aumenta muito o dano causado.
+BATTLE_BUFF_TEXT_2822 = Concede uma grande quantidade de <color=YELLOW>Barreira</color> no início do turno do jogador.
+BATTLE_BUFF_TEXT_2823 = Libera todo o potencial, aumentando o dano causado e o número de ações.
+BATTLE_BUFF_TEXT_2824 = A lança rubra gravou a causalidade do passado. O destino que leva ao fim foi posto em movimento...
+BATTLE_BUFF_TEXT_2825 = A lança rubra gravou a causalidade do presente. O destino que leva ao fim se aproxima...
+BATTLE_BUFF_TEXT_2826 = Reduz em 37% o dano recebido até o início do próximo turno do jogador.
+BATTLE_BUFF_TEXT_2827 = Reduz em 50% o dano recebido até o início do próximo turno do jogador.
+BATTLE_BUFF_TEXT_2828 = Reduz em 75% o dano recebido até o início do próximo turno do jogador.
+BATTLE_BUFF_TEXT_2830 = Quando Arcueid perde HP, receba {Command0} ({Num0} carta(s)).
+BATTLE_BUFF_TEXT_2840 = A cada ataque sofrido, aplica ao agressor|• <color=YELLOW>Talismã</color> ({Num0} de dano, 1 turno)|• <color=YELLOW>Queimadura</color> +{Num1}.|Termina após sofrer {Icon} ataque(s).
+BATTLE_BUFF_TEXT_2850 = Ativa duas vezes o próximo <color=YELLOW>Comando de Ataque</color>. Termina após {Icon} ativação(ões).
+BATTLE_BUFF_TEXT_2860 = Contra-ataca ao sofrer um ataque de um <color=YELLOW>Comando de Ataque</color>. Termina no fim do turno.
+BATTLE_BUFF_TEXT_2861 = Impede o uso de <color=YELLOW>??</color>.
+BATTLE_BUFF_TEXT_2862 = Dano recebido -{Icon}.|A <color=YELLOW>Barreira</color> diminui tanto quanto o dano absorvido.

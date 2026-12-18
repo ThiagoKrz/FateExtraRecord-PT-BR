@@ -1,0 +1,6 @@
+CV_15_2002_0010 = Hahaha! Ótimo, muito bom. Até com um corpo que já não é humano, você se sai muito bem.
+CV_15_2003_0010 = Oh, ainda resiste? Admirável, mesmo depois de perder o núcleo.
+CV_15_3001_0010 = A chance de vitória é zero. A de sobreviver deve ser de 5% ou menos.
+CV_15_3001_0020 = Mas, aqui...
+CV_15_3002_0010 = Controle sináptico. Bloquear a dor. Assim... devo aguentar mais um pouco.
+CV_15_3003_0020 = Mestre... dê-me forças. Não posso... cair aqui.

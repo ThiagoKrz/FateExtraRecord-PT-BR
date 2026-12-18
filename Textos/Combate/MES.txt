@@ -1,0 +1,148 @@
+BATTLE_MES_0010 = Escolha {0} Comando(s) para descartar.
+BATTLE_MES_0020 = Escolha {0} Comando(s) para gastar.
+BATTLE_MES_0030 = Escolha {0} Comando(s) para fortalecer.
+BATTLE_MES_0040 = Este Comando não é da categoria {0}.
+BATTLE_MES_0050 = Escolha {0} Comando(s) para pôr na mão.
+BATTLE_MES_0060 = Nenhum Code Cast disponível.
+BATTLE_MES_0070 = <color=RED>Nenhum alvo disponível.</color>
+BATTLE_MES_0080 = Só pode ser usado se todos os Comandos na mão forem de Ataque.
+BATTLE_MES_0090 = É preciso ter espaço na mão.
+BATTLE_MES_0100 = Você não tem Comandos de Ataque na mão.
+BATTLE_MES_0110 = É preciso ter pelo menos {1} Comando(s) de {0} na mão.
+BATTLE_MES_0120 = É preciso ter pelo menos {1} de {0} na mão.
+BATTLE_MES_0130 = É preciso ter pelo menos {0} carta(s) na mão.
+BATTLE_MES_0140 = É preciso ter pelo menos {0} carta(s) na pilha de compra.
+BATTLE_MES_0150 = É preciso ter pelo menos {0} carta(s) no descarte.
+BATTLE_MES_0160 = O alvo precisa ter {1}.
+BATTLE_MES_0170 = É preciso haver pelo menos {0} inimigo(s).
+BATTLE_MES_0180 = É preciso ter pelo menos {0}% de HP.
+BATTLE_MES_0190 = É preciso ter no máximo {0}% de HP.
+BATTLE_MES_0200 = <CONDITION> É preciso ter {0} em {1} ou mais.
+BATTLE_MES_0210 = Mão cheia. Não foi possível gerar o Comando.
+BATTLE_MES_0220 = Pilha de compra cheia. Não foi possível gerar o Comando.
+BATTLE_MES_0230 = Alguns Comandos não couberam na mão.
+BATTLE_MES_0240 = Alguns Comandos ficaram de fora porque o total atingiu o limite.
+BATTLE_MES_0250 = <color=RED>Não dá para mudar de alvo.</color>
+BATTLE_MES_0260 = Este Comando só pode ser usado uma vez.
+BATTLE_MES_0270 = Este Comando só pode ser usado uma vez por turno.
+BATTLE_MES_0280 = Custo em MP: {0}
+BATTLE_MES_0290 = É preciso ter pelo menos {0} de MP.
+BATTLE_MES_0300 = Não há alvos para capturar.
+BATTLE_MES_0301 = Não dá para capturar este alvo.
+BATTLE_MES_0310 = RESTA <FontSize><TextOffset>1</TextOffset></FontSize> TURNO
+BATTLE_MES_0320 = RESTAM <FontSize><TextOffset>{TurnNum}</TextOffset></FontSize> TURNOS
+BATTLE_MES_0330 = RESTA <FontSize><TextOffset>1</TextOffset></FontSize> CONTAGEM
+BATTLE_MES_0340 = RESTAM <FontSize><TextOffset>{TurnNum}</TextOffset></FontSize> CONTAGENS
+BATTLE_MES_0350 = ERROU
+BATTLE_MES_0360 = DEFESA
+BATTLE_MES_0370 = INVENCÍVEL
+BATTLE_MES_0380 = VENENO
+BATTLE_MES_0390 = QUEIMADURA
+BATTLE_MES_0400 = SANGRAMENTO
+BATTLE_MES_0410 = Este Comando só pode ser usado duas vezes por turno.
+BATTLE_MES_1000 = Todos os efeitos positivos e negativos removidos
+BATTLE_MES_1010 = Todos os efeitos positivos removidos
+BATTLE_MES_1020 = Todos os efeitos negativos removidos
+BATTLE_MES_1030 = Todas as condições anormais dos Comandos removidas
+BATTLE_MES_1050 = A <color=YELLOW>intenção</color> mudou
+BATTLE_MES_1060 = HP e condições voltaram ao estado anterior
+BATTLE_MES_1070 = <color=RED>Turno encerrado à força</color>
+BATTLE_MES_1080 = <color=YELLOW>Atordoamento</color> anulado
+BATTLE_MES_1090 = {TargetPassiveTypeName} impede a ação
+BATTLE_MES_1100 = {TargetPassiveTypeName} aumentou
+BATTLE_MES_1110 = {TargetPassiveTypeName} <color=RED>no limite</color>
+BATTLE_MES_1120 = As trepadeiras atrapalharam!
+BATTLE_MES_1130 = Falha ao usar o <color=YELLOW>Comando</color>...
+BATTLE_MES_1140 = Detonação dos talismãs
+BATTLE_MES_1150 = Mão
+BATTLE_MES_1160 = É daqui que você compra Comandos.
+BATTLE_MES_1170 = Pilha de compra
+BATTLE_MES_1180 = Aqui ficam os Comandos usados ou descartados. Quando faltarem cartas na <color=YELLOW>pilha de compra</color>, todos eles serão embaralhados e devolvidos à pilha.
+BATTLE_MES_1190 = Descarte
+BATTLE_MES_1200 = Cartas gastas
+BATTLE_MES_1221 = A <color=YELLOW>Barreira</color> aumenta no início do turno do jogador.
+BATTLE_MES_1250 = Invocação à custa do tesouro (<color=YELLOW>energia mágica</color>)!
+BATTLE_MES_1260 = Mexeram nos seus <color=YELLOW>Comandos</color>!
+BATTLE_MES_1270 = Quanto mais <color=YELLOW>Veneno de teixo</color>, maior a potência!
+BATTLE_MES_1280 = O tesouro (<color=YELLOW>energia mágica</color>) está cheio!
+BATTLE_MES_1460 = Perdeu a <color=YELLOW>Bênção do Sol</color>...
+BATTLE_MES_1470 = Impôs um <color=YELLOW>Comando de interferência</color>.
+BATTLE_MES_1490 = O <color=YELLOW>dano causado</color> aumenta no início do turno inimigo.
+BATTLE_MES_1500 = A <color=YELLOW>Barreira</color> aumenta no início do turno inimigo.
+BATTLE_MES_1510 = Um golpe com o triplo do <color=YELLOW>dano</color>!
+BATTLE_MES_1550 = No próximo turno, um golpe poderoso carregado de <color=YELLOW>energia mágica</color>!
+BATTLE_MES_1570 = Arma sobrecarregada! Vazamento de <color=YELLOW>energia mágica</color>!
+BATTLE_MES_1580 = Resistiu com <color=YELLOW>Determinação</color>!
+BATTLE_MES_1680 = Não há <color=YELLOW>Comandos</color> para roubar!
+BATTLE_MES_1690 = A <color=YELLOW>mão direita</color> se regenerou...!
+BATTLE_MES_1700 = A <color=YELLOW>mão esquerda</color> se regenerou...!
+BATTLE_MES_1730 = O <color=YELLOW>dano causado</color> aumenta a cada ataque sofrido.
+BATTLE_MES_1740 = À espera de uma brecha para <color=YELLOW>contra-atacar</color>...
+BATTLE_MES_1760 = Sofreu <color=YELLOW>Envenenamento</color>...
+BATTLE_MES_1800 = “Invadindo os dados visuais.”
+BATTLE_MES_1801 = “Receba seu castigo!”
+BATTLE_MES_1802 = “Obedeça!”
+BATTLE_MES_1803 = “Submeta-se à SE.RA.PH!”
+BATTLE_MES_1804 = “Controle de Comandos.”
+BATTLE_MES_1805 = “Reconsidere!”
+BATTLE_MES_1806 = “Exploda!”
+BATTLE_MES_1880 = Disparo em <color=YELLOW>2</color> turnos!
+BATTLE_MES_1890 = Disparo em <color=YELLOW>1</color> turno!
+BATTLE_MES_1900 = A <color=YELLOW>contagem do Fantasma Nobre</color> aumentou!
+BATTLE_MES_1960 = Aumento do <color=YELLOW>dano causado</color> e concessão de <color=YELLOW>Determinação</color>
+BATTLE_MES_1970 = Aplicação de <color=YELLOW>Maldição</color> e <color=YELLOW>Defesa reduzida</color>
+BATTLE_MES_2100 = Contagem zerada! Ativação do <color=YELLOW>Fantasma Nobre</color>!
+BATTLE_MES_2150 = <color=BLUE>Aumento de AP</color>
+BATTLE_MES_2160 = <color=RED>Redução de AP</color>
+BATTLE_MES_2180 = Está atraindo os ataques para si.
+BATTLE_MES_2181 = Ataque poderoso no próximo turno
+BATTLE_MES_2400 = Roubaram um <color=YELLOW>Comando</color>!
+BATTLE_MES_2420 = Início das manobras decisivas!
+BATTLE_MES_2430 = O <color=YELLOW>dano recebido</color> diminuiu!
+BATTLE_MES_2440 = {TargetPassiveTypeName} diminuiu...
+BATTLE_MES_2470 = Gera um <color=YELLOW>Comando de lança</color> a cada turno.
+BATTLE_MES_2500 = Condição cumprida para {TargetPassiveTypeName}
+BATTLE_MES_2510 = {TargetPassiveTypeName}
+BATTLE_MES_2540 = Início dos preparativos para ativar o <color=YELLOW>Fantasma Nobre</color>
+BATTLE_MES_2550 = Prepara um contra-ataque aos <color=YELLOW>Comandos de Ataque</color>.
+BATTLE_MES_2560 = Pretende anular <color=YELLOW>Comandos de Habilidade</color>.
+BATTLE_MES_2570 = Pretende anular <color=YELLOW>Comandos de Defesa</color>.
+BATTLE_MES_2580 = Os preparativos para ativar o <color=YELLOW>Fantasma Nobre</color> avançaram...
+BATTLE_MES_2590 = Os preparativos para ativar o <color=YELLOW>Fantasma Nobre</color> chegaram à <color=RED>etapa final</color>...!
+BATTLE_MES_2600 = <color=YELLOW>Fantasma Nobre</color> pronto para ativação!
+BATTLE_MES_2610 = Efeitos negativos removidos. Aplicação de <color=YELLOW>Ataque reduzido</color> e <color=YELLOW>Defesa reduzida</color>.
+BATTLE_MES_2623 = “Pela <color=YELLOW>direita</color>... ou será pela <color=YELLOW>esquerda</color>?”
+BATTLE_MES_2624 = “Quem disse que vou atacar <color=YELLOW>do lado em que ergo a espada</color>...?”
+BATTLE_MES_2625 = Parece que era uma <color=RED>finta</color>...
+BATTLE_MES_2626 = Sobreviva por {n} turnos!
+BATTLE_MES_2627 = Em {n} turnos, cause pelo menos {m} de dano ao adversário!
+BATTLE_MES_2628 = Você não alcançou o objetivo...
+BATTLE_MES_2629 = <color=YELLOW>Fantasma Nobre</color> e <color=YELLOW>Laço de trepadeiras</color> indisponíveis!
+BATTLE_MES_2630 = <color=RED>Morte instantânea inevitável</color>
+BATTLE_MES_2632 = Carga concentrada de <color=YELLOW>energia mágica (70)</color>
+BATTLE_MES_2633 = Carga concentrada de <color=YELLOW>energia mágica (90)</color>
+BATTLE_MES_2634 = Carga concentrada de <color=YELLOW>energia mágica (110)</color>
+BATTLE_MES_2635 = Carga concentrada de <color=YELLOW>energia mágica (130)</color>
+BATTLE_MES_2636 = Golpe poderoso com <color=YELLOW>energia mágica</color>!
+BATTLE_MES_2637 = Sequência de golpes com <color=YELLOW>energia mágica</color>!
+BATTLE_MES_2640 = Ataque enfraquecido
+BATTLE_MES_2650 = A <color=YELLOW>distorção temporal</color> se intensificou!
+BATTLE_MES_2660 = O <color=YELLOW>dano causado</color> diminui a cada ataque sofrido.
+BATTLE_MES_2670 = O <color=YELLOW>dano causado</color> e a <color=YELLOW>Barreira</color> aumentam no início do turno inimigo.
+BATTLE_MES_2680 = Comprime o dano recebido abaixo de <color=YELLOW>30</color>.
+BATTLE_MES_2690 = Comprime o dano recebido abaixo de <color=YELLOW>20</color>.
+BATTLE_MES_2700 = Comprime o dano recebido abaixo de <color=YELLOW>20</color>.
+BATTLE_MES_2710 = Comprime o dano recebido abaixo de <color=YELLOW>35</color>.
+BATTLE_MES_2720 = Comprime o dano recebido abaixo de <color=YELLOW>25</color>.
+BATTLE_MES_2740 = <color=RED>Anula</color> todo o dano recebido.
+BATTLE_MES_2750 = Quanto maior o tesouro (<color=YELLOW>energia mágica</color>), maior a potência!
+BATTLE_MES_2760 = Quanto mais <color=YELLOW>Comandos de gravidade</color> na mão, maior a potência!
+BATTLE_MES_2770 = A <color=YELLOW>gravidade</color> vai mudar...!
+BATTLE_MES_2780 = Quanto mais cartas de <color=YELLOW>Campo eletrificado</color> na mão, maior a potência!
+BATTLE_MES_2790 = Comprime o dano recebido abaixo de <color=YELLOW>100</color>.
+BATTLE_MES_2800 = <color=YELLOW>Compressão de dano</color> removida
+BATTLE_MES_2810 = O dano de Corte de vendaval aumentou.
+BATTLE_MES_2820 = O dano de Corte de vendaval aumentou.
+BATTLE_MES_2830 = O dano de Corte de vendaval aumentou.
+BATTLE_MES_2840 = O dano de Corte de vendaval aumentou.
+BATTLE_MES_2850 = O dano de Corte de vendaval aumentou.

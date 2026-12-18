@@ -1,0 +1,21 @@
+BATTLE_SIGN_TEXT_0010 = Este inimigo prepara um <color=YELLOW>ataque de morte instantânea</color>.
+BATTLE_SIGN_TEXT_0020 = <ALERT> Este inimigo prepara um <color=YELLOW>ataque perigoso</color>.
+BATTLE_SIGN_TEXT_0030 = Este inimigo não pretende agir no próximo turno.
+BATTLE_SIGN_TEXT_0040 = Este inimigo prepara um ataque único de baixo dano.
+BATTLE_SIGN_TEXT_0050 = Este inimigo prepara um ataque único de dano moderado.
+BATTLE_SIGN_TEXT_0060 = Este inimigo prepara um ataque único de alto dano.
+BATTLE_SIGN_TEXT_0070 = Este inimigo prepara um ataque múltiplo de baixo dano.
+BATTLE_SIGN_TEXT_0080 = Este inimigo prepara um ataque múltiplo de dano moderado.
+BATTLE_SIGN_TEXT_0090 = Este inimigo prepara um ataque múltiplo de alto dano.
+BATTLE_SIGN_TEXT_0100 = Este inimigo vai usar uma habilidade de interferência.
+BATTLE_SIGN_TEXT_0110 = Este inimigo vai usar uma habilidade de fortalecimento.
+BATTLE_SIGN_TEXT_0120 = Este inimigo vai chamar reforços.
+BATTLE_SIGN_TEXT_0130 = Este inimigo vai curar a si mesmo ou aos aliados.
+BATTLE_SIGN_TEXT_0140 = <ALERT> Este inimigo vai ativar seu <color=YELLOW>Fantasma Nobre</color>.
+BATTLE_SIGN_TEXT_0150 = Este inimigo vai reforçar a defesa.
+BATTLE_SIGN_TEXT_0160 = System_Error(s):|Falha ao carregar os dados do inimigo {Target}.|Não foi possível acessar os dados especificados.
+BATTLE_SIGN_TEXT_0180 = Com 50% de HP ou menos, a intenção muda.|Este inimigo vai usar uma habilidade de interferência.
+BATTLE_SIGN_TEXT_0190 = Com 50% de HP ou menos, a intenção muda. Este inimigo fará um <color=YELLOW>ataque de morte instantânea</color>.
+BATTLE_SIGN_TEXT_0200 = Ter <color=YELLOW>Campo eletrificado</color> na mão aumenta o dano.
+BATTLE_SIGN_TEXT_0210 = Ter <color=YELLOW>Alerta de nível 2</color> na mão aumenta o dano.
+BATTLE_SIGN_TEXT_0220 = Com 30% de HP ou menos, a intenção muda. Este inimigo fará um <color=YELLOW>ataque de morte instantânea</color>.

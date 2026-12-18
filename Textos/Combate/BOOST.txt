@@ -1,0 +1,6 @@
+BOOST_01_0001 = Bônus de EXP e PPT da Saber
+BOOST_01_TEXT_0001 = Aumenta para 150% a EXP e os PPT que você ganha em batalha com a Saber.
+BOOST_02_0001 = Bônus de EXP e PPT do Archer
+BOOST_02_TEXT_0001 = Aumenta para 150% a EXP e os PPT que você ganha em batalha com o Archer.
+BOOST_03_0001 = Bônus de EXP e PPT da Caster
+BOOST_03_TEXT_0001 = Aumenta para 150% a EXP e os PPT que você ganha em batalha com a Caster.

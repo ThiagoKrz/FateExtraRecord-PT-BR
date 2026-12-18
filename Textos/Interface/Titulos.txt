@@ -1,0 +1,11 @@
+TWICE_TITLE_0000 = segment / L.the.L
+TWICE_TITLE_0010 = awakening / programmed heaven
+TWICE_TITLE_0020 = arousal / border alliance
+TWICE_TITLE_0021 = dead end(overture)
+TWICE_TITLE_0030 = disillusion / coma baby
+TWICE_TITLE_0040 = OVERTURE / parapsychology home sick
+TWICE_TITLE_0041 = immoral / blue blue howl moon
+TWICE_TITLE_0050 = un born / dead end
+TWICE_TITLE_0060 = grown-up / last flower
+TWICE_TITLE_0070 = Genesis / new hope
+TWICE_TITLE_0080 = birthday

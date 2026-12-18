@@ -1,0 +1,26 @@
+CHARA_MATRIX_GET_0010 = Você obteve <color=YELLOW>“Classes de Servos — Rider”</color>.
+CHARA_MATRIX_GET_0020 = Você obteve <color=YELLOW>“Colubrina”</color>.
+CHARA_MATRIX_GET_0030 = Você obteve <color=YELLOW>“Golden Hind”</color>.
+CHARA_MATRIX_GET_0040 = Você obteve <color=YELLOW>“História das armas — Veneno”</color>.
+CHARA_MATRIX_GET_0050 = Você obteve <color=YELLOW>“Floresta de Sherwood”</color>.
+CHARA_MATRIX_GET_0060 = Você obteve <color=YELLOW>“Bandidos justiceiros na história da humanidade”</color>.
+CHARA_MATRIX_GET_0070 = Você obteve <color=YELLOW>“Projeção de Realidade”</color>.
+CHARA_MATRIX_GET_0080 = Você obteve <color=YELLOW>“Classes de Servos — Caster”</color>.
+CHARA_MATRIX_GET_0090 = Você obteve <color=YELLOW>“O que faz um Espírito Heroico”</color>.
+CHARA_MATRIX_GET_0100 = Você obteve <color=YELLOW>“Empalamento”</color>.
+CHARA_MATRIX_GET_0101 = Você obteve <color=YELLOW>“Vampiros”</color>.
+CHARA_MATRIX_GET_0110 = Você obteve <color=YELLOW>“Armaduras ocidentais”</color>.
+CHARA_MATRIX_GET_0111 = Você obteve <color=YELLOW>“Olhos Místicos”</color>.
+CHARA_MATRIX_GET_0120 = Você obteve <color=YELLOW>“Vampiros”</color>.
+CHARA_MATRIX_GET_0121 = Você obteve <color=YELLOW>“Seres sobrenaturais”</color>.
+CHARA_MATRIX_GET_0130 = Você obteve <color=YELLOW>“Praticantes de artes marciais chinesas”</color>.
+CHARA_MATRIX_GET_0140 = Você obteve <color=YELLOW>“Esfera do Limite”</color>.
+CHARA_MATRIX_GET_0150 = Você obteve <color=YELLOW>“Lanceiros chineses”</color>.
+CHARA_MATRIX_GET_0160 = Você obteve <color=YELLOW>“Berserker”</color>.
+CHARA_MATRIX_GET_0170 = Você obteve <color=YELLOW>“Houtengageki”</color>.
+CHARA_MATRIX_GET_0180 = Você obteve <color=YELLOW>“God Force”</color>.
+CHARA_MATRIX_GET_0190 = Você obteve <color=YELLOW>“A Espada Giratória da Vitória”</color>.
+CHARA_MATRIX_GET_0200 = Você obteve <color=YELLOW>“O Número do Santo”</color>.
+CHARA_MATRIX_GET_0210 = Você obteve <color=YELLOW>“O Cavaleiro do Sol”</color>.
+CHARA_MATRIX_GET_0220 = Nome Verdadeiro revelado!
+CHARA_MATRIX_GET_0230 = Você obteve <color=YELLOW>“Gáe Bolg”</color>.

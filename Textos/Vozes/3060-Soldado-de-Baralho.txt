@@ -1,0 +1,17 @@
+AV_3060_00_0020 = Traidor!
+AV_3060_00_0021 = Ladrão!
+AV_3060_00_0022 = Que sujeito suspeito!
+AV_3060_00_0023 = Intruso!
+AV_3060_03_0010 = Às suas ordens!
+AV_3060_03_0011 = Avante!
+AV_3060_03_0012 = Vou ajudá-la!
+AV_3060_03_0013 = Deixe comigo!
+AV_3060_03_0020 = Cuidado!
+AV_3060_03_0021 = Está bem, princesa?!
+AV_3060_03_0030 = Rápido, carreguem!
+AV_3060_03_0031 = Preparar para disparar!
+AV_3060_03_0040 = Fogooo!
+BV_3060_00_0030 = Princesa...!
+BV_3060_00_0031 = Que pesar...
+BV_3060_00_0032 = Mas como...?
+BV_3060_00_0033 = Perdoe-me...

@@ -1,0 +1,12 @@
+AV_0390_03_0000 = <growl>1278</growl>
+AV_0390_03_0001 = <growl>1378</growl>
+AV_0390_03_0002 = <growl>1478</growl>
+AV_0390_03_0010 = <growl>1578</growl>
+AV_0390_03_0011 = <growl>1678</growl>
+AV_0390_10_0000_02 = Vamos! Vamos! Vamos!
+AV_0390_10_0010_01 = Hehehe...
+AV_0390_10_0010_02 = Farsa... Farsa, farsa, farsa, farsa...!
+AV_0390_10_0020_01 = Huhuhuhuhu...
+AV_0390_10_0020_03 = <growl>12578</growl>|Ó... mulher primordial! Como és bela em tua rudeza!
+AV_0390_10_0020_06 = Ó... mulher primordial! Como és bela em tua rudeza!
+AV_0390_10_0020_10 = Adeus...

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.txt text eol=lf
+*.tsv text eol=lf

@@ -1,0 +1,5 @@
+CHARA_PARA_0010 = Força
+CHARA_PARA_0020 = Resistência
+CHARA_PARA_0030 = Agilidade
+CHARA_PARA_0040 = Energia mágica
+CHARA_PARA_0050 = Sorte

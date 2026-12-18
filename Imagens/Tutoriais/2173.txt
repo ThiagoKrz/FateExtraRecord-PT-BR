@@ -1,0 +1,13 @@
+TUT_2173_001 = Terça
+TUT_2173_002 = Selecionar      Confirmar      Voltar
+TUT_2173_003 = Sistema
+TUT_2173_004 = Salvar
+TUT_2173_005 = Salve seu progresso.
+TUT_2173_006 = Carregar
+TUT_2173_007 = Carregue dados salvos.
+TUT_2173_008 = Voltar no tempo
+TUT_2173_009 = Recupere lembranças passadas.
+TUT_2173_010 = Histórico da narrativa
+TUT_2173_011 = Consulte o histórico da narrativa e das conversas.
+TUT_2173_012 = Salvar
+TUT_2173_013 = Salve seu progresso.

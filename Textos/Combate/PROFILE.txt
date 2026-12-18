@@ -1,0 +1,82 @@
+BATTLE_PROFILE_0010 = Inutilizável
+BATTLE_PROFILE_0020 = Mão inicial
+BATTLE_PROFILE_0030 = Efêmero
+BATTLE_PROFILE_0040 = Escolha
+BATTLE_PROFILE_0050 = Gasto
+BATTLE_PROFILE_0060 = Retenção
+BATTLE_PROFILE_0070 = Este Comando não pode ser usado.
+BATTLE_PROFILE_0080 = Este Comando vai para a sua mão no início da batalha.
+BATTLE_PROFILE_0090 = Se estiver na sua mão no fim do seu turno, este Comando sai do baralho.
+BATTLE_PROFILE_0100 = Se você usar outro Comando, este sai do baralho.
+BATTLE_PROFILE_0110 = Depois de usado, este Comando fica fora do baralho até o fim da batalha.
+BATTLE_PROFILE_0120 = Se estiver na sua mão no fim do seu turno, este Comando permanece nela.
+BATTLE_PROFILE_0130 = Este Comando tem o atributo {OwnKeyword}.
+BATTLE_PROFILE_0140 = Chamas
+BATTLE_PROFILE_0150 = Flor
+BATTLE_PROFILE_0190 = Fantasma Nobre projetado
+BATTLE_PROFILE_0200 = Fogo
+BATTLE_PROFILE_0210 = Gelo
+BATTLE_PROFILE_0220 = Vento
+BATTLE_PROFILE_0240 = Barreira
+BATTLE_PROFILE_0250 = Dano fixo
+BATTLE_PROFILE_0260 = HP
+BATTLE_PROFILE_0270 = MP
+BATTLE_PROFILE_0290 = Fim do turno
+BATTLE_PROFILE_0300 = Item
+BATTLE_PROFILE_0310 = Code Cast
+BATTLE_PROFILE_0320 = Acesso aos dados
+BATTLE_PROFILE_0330 = Fantasma Nobre
+BATTLE_PROFILE_0340 = Teste
+BATTLE_PROFILE_0350 = Absorve dano até o valor da Barreira. Cada ponto de dano absorvido consome um ponto de Barreira.|O limite é de 350 pontos.
+BATTLE_PROFILE_0360 = Ignora a Barreira do alvo e certos efeitos que aumentam ou diminuem o dano.
+BATTLE_PROFILE_0370 = Diminui quando você sofre dano. Se chegar a zero, você perde a batalha.
+BATTLE_PROFILE_0380 = Recurso necessário para usar <color=YELLOW>Code Casts</color>.
+BATTLE_PROFILE_0400 = Encerra seu turno. Salvo algumas exceções, os Comandos na mão vão para o <color=YELLOW>descarte</color>.
+BATTLE_PROFILE_0410 = Use um dos seus <color=YELLOW>itens de recuperação</color> para restaurar HP ou MP.
+BATTLE_PROFILE_0420 = Gaste MP para usar um <color=YELLOW>Code Cast</color>. Equipe um <color=YELLOW>Artefato Místico</color> para ter acesso a ele.
+BATTLE_PROFILE_0430 = Posicione o cursor sobre um elemento para ver os detalhes.
+BATTLE_PROFILE_0440 = Cada Comando usado enche um pouco a barra. Quando ela estiver cheia, você poderá ativar seu <color=YELLOW>Fantasma Nobre</color> uma única vez por dia.
+BATTLE_PROFILE_0460 = O dano causado depende do número de acúmulos no momento do ataque.
+BATTLE_PROFILE_0500 = Multiplica o dano recebido por 1,5.|Cada ataque sofrido consome um acúmulo. Danos de <color=YELLOW>venenos, Queimadura e Sangramento</color> não consomem acúmulos.
+BATTLE_PROFILE_0550 = A <color=YELLOW>Paralisia</color> impede o uso deste Comando.
+BATTLE_PROFILE_0560 = A <color=YELLOW>Cegueira</color> oculta as informações deste Comando.
+BATTLE_PROFILE_0570 = O <color=YELLOW>Congelamento</color> impede o uso deste Comando.
+BATTLE_PROFILE_0580 = O Comando atingido fica inutilizável até o fim do turno.
+BATTLE_PROFILE_0590 = A <color=YELLOW>Confusão</color> alterou o custo de AP deste Comando.
+BATTLE_PROFILE_0600 = A <color=YELLOW>Maldição</color> aumentou em 1 o custo de AP deste Comando.
+BATTLE_PROFILE_0610 = Cria um campo especial por 3 turnos, põe <color=YELLOW>Comandos especiais</color> na mão e transforma os <color=YELLOW>Comandos de Ataque</color> do baralho.|Ao fim dos 3 turnos, o campo e os Comandos de Ataque voltam ao normal.|Os Comandos especiais saem do baralho.
+BATTLE_PROFILE_0630 = Se aplicar um <color=YELLOW>talismã</color> a quem já tem outro <color=YELLOW>talismã</color>, os danos se somam e prevalece o <color=YELLOW>menor prazo</color> até a detonação.
+BATTLE_PROFILE_0640 = Causa dano adicional quando o <color=YELLOW>talismã</color> detona.
+BATTLE_PROFILE_0670 = Causa <color=YELLOW>dano adicional</color> quando o efeito do <color=YELLOW>talismã</color> é ativado.
+BATTLE_PROFILE_0710 = Por um número limitado de turnos, causa dano fixo|igual ao número de acúmulos.
+BATTLE_PROFILE_0720 = ATAQUE
+BATTLE_PROFILE_0730 = DEFESA
+BATTLE_PROFILE_0740 = HABILIDADE
+BATTLE_PROFILE_0750 = NEGATIVE
+BATTLE_PROFILE_0760 = ESPECIAL
+BATTLE_PROFILE_0770 = CODE CAST
+BATTLE_PROFILE_0780 = ITEM
+BATTLE_PROFILE_0790 = {0} a {1}
+BATTLE_PROFILE_0800 = O alvo recebe o dobro de dano.|Danos de <color=YELLOW>venenos, Queimadura e Sangramento</color> não consomem acúmulos.
+BATTLE_PROFILE_0810 = Uma vez por turno
+BATTLE_PROFILE_0850 = Você pode usar este Code Cast uma vez por turno.
+BATTLE_PROFILE_0870 = Causa dano fixo igual ao número de acúmulos.
+BATTLE_PROFILE_0910 = Fusão
+BATTLE_PROFILE_0920 = Se tiver duas cópias deste Comando na mão, você pode fundi-las em um Comando mais forte.
+BATTLE_PROFILE_0950 = Finalização
+BATTLE_PROFILE_0960 = Usar este Comando interrompe a <color=YELLOW>CHAIN</color>. Ele sai do baralho no fim do seu turno.
+BATTLE_PROFILE_0990 = Fúria 15%
+BATTLE_PROFILE_1000 = Se seu HP estiver em 15% ou menos, este Comando causa o dobro de dano.
+BATTLE_PROFILE_1050 = Cria um campo especial por 3 turnos, põe <color=YELLOW>Comandos especiais</color> na mão e transforma os <color=YELLOW>Comandos de Ataque</color> do baralho.|Ao fim dos 3 turnos, o campo e os Comandos de Ataque voltam ao normal.|Os Comandos especiais saem do baralho.
+BATTLE_PROFILE_1140 = Fúria 30%
+BATTLE_PROFILE_1150 = Se seu HP estiver em 30% ou menos, este Comando causa o dobro de dano.
+BATTLE_PROFILE_1160 = Fúria 50%
+BATTLE_PROFILE_1170 = Se seu HP estiver em 50% ou menos, este Comando causa o dobro de dano.
+BATTLE_PROFILE_1180 = Cria um campo especial por 3 turnos, põe <color=YELLOW>Comandos especiais</color> na mão e transforma os <color=YELLOW>Comandos de Ataque</color> do baralho.|Ao fim dos 3 turnos, o campo e os Comandos de Ataque voltam ao normal.|Os Comandos especiais saem do baralho.
+BATTLE_PROFILE_1190 = É consumido ao usar um Comando com efeito adicional.
+BATTLE_PROFILE_1200 = Multiplica o dano causado por 0,75.
+BATTLE_PROFILE_1210 = Multiplica o dano recebido por 1,25.
+BATTLE_PROFILE_1220 = Cada acúmulo permite resistir a um ataque que reduziria seu HP a zero.
+BATTLE_PROFILE_1230 = Duas vezes por turno
+BATTLE_PROFILE_1240 = Você pode usar este Code Cast duas vezes por turno.
+BATTLE_PROFILE_1250 = MP: {Num}

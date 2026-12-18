@@ -1,0 +1,4 @@
+TUT_2126_001 = 1ª rodada   Batalha em 6 dias   Qualificação
+TUT_2126_002 = Correr         Pular         Alternar mapa         Recentrar câmera         Menu
+TUT_2126_003 = Objetivos
+TUT_2126_004 = Obtenha a chave α (3 dias).

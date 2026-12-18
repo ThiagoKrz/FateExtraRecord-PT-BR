@@ -1,0 +1,30 @@
+ITEM_0005_0001 = Pão de yakisoba
+ITEM_0005_0002 = Pão de curry
+ITEM_0005_0003 = Mapo tofu superpicante
+ITEM_0005_0004 = Proteína
+ITEM_0005_0005 = Proteína MAX
+ITEM_0005_0006 = Bentô especial da Sakura
+ITEM_0005_0007 = Bentô de luxo da Sakura
+ITEM_0005_0008 = Bentô supremo da Sakura
+ITEM_0005_0009 = Pão de curry da SE.RA.PH
+ITEM_0005_0010 = Pão de yakisoba da SE.RA.PH
+ITEM_0005_EFFECT_0001 = <color=YELLOW>[Comida] MP máximo +3 por um dia.</color>
+ITEM_0005_EFFECT_0002 = <color=YELLOW>[Comida] HP máximo +5 por um dia.</color>
+ITEM_0005_EFFECT_0003 = <color=YELLOW>[Comida] MP máximo +8 e HP máximo -18 por um dia.</color>
+ITEM_0005_EFFECT_0004 = <color=YELLOW>[Comida] HP máximo +8 e MP máximo -1 por um dia.</color>
+ITEM_0005_EFFECT_0005 = <color=YELLOW>[Comida] HP máximo +15 e MP máximo -3 por um dia.</color>
+ITEM_0005_EFFECT_0006 = <color=YELLOW>[Comida] HP máximo +12 e MP máximo +2 por um dia.</color>
+ITEM_0005_EFFECT_0007 = <color=YELLOW>[Comida] HP máximo +15 e MP máximo +3 por um dia.</color>
+ITEM_0005_EFFECT_0008 = <color=YELLOW>[Comida] HP máximo +18 e MP máximo +4 por um dia.</color>
+ITEM_0005_EFFECT_0009 = <color=YELLOW>[Comida] HP máximo +10 por um dia.</color>
+ITEM_0005_EFFECT_0010 = <color=YELLOW>[Comida] MP máximo +6 por um dia.</color>
+ITEM_0005_TEXT_0001 = Pão de yakisoba especial. Só saem cem por dia.|Dizem que até sai gente ferida na disputa.
+ITEM_0005_TEXT_0002 = Pão criado por uma freira louca por curry. O recheio encorpado e a casquinha frita crocante fazem o maior sucesso.
+ITEM_0005_TEXT_0003 = Mapo tofu com tanta pimenta japonesa que a língua formiga e fica dormente.|Um prato sublime que alia ardência e suavidade.
+ITEM_0005_TEXT_0004 = Ganhe força com o poder dos músculos!|Você também pode ficar trincado.
+ITEM_0005_TEXT_0005 = Ainda mais poder muscular para uma força absurda! Rumo ao auge da musculação!
+ITEM_0005_TEXT_0006 = Bentô caseiro que Sakura preparou com muito carinho. Um sabor suave que aquece o coração.
+ITEM_0005_TEXT_0007 = Versão aprimorada do bentô caseiro da Sakura. Com tantos acompanhamentos, dá vontade de repetir o arroz sem parar!
+ITEM_0005_TEXT_0008 = Bentô que Sakura preparou com ingredientes lendários. O sabor, o aroma... O próprio paraíso.
+ITEM_0005_TEXT_0009 = Pão de curry que ficou superpicante com a pimenta da SE.RA.PH. Uma ardência que vicia!
+ITEM_0005_TEXT_0010 = Pão de yakisoba que ficou superpicante com a pimenta da SE.RA.PH.|Mas pra que apimentar o pão de yakisoba?!

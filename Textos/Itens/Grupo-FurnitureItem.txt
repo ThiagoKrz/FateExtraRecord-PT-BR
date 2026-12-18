@@ -1,0 +1,5 @@
+ITEM_FurnitureItem_EFFECT_0010 = Agora você pode levar mais 1 Bebida de éter.|Seu HP máximo aumentou em 10.
+ITEM_FurnitureItem_EFFECT_0020 = Agora você pode levar mais 1 Bebida de cristal mágico.|Seu MP máximo aumentou em 3.
+ITEM_FurnitureItem_EFFECT_0030 = Seu HP máximo aumentou em 5.|Seu MP máximo aumentou em 3.
+ITEM_FurnitureItem_EFFECT_0040 = Você ganhou mais 2 espaços para equipar Artefatos Místicos.|A Caixa de éter já está à venda.
+ITEM_FurnitureItem_EFFECT_0050 = Agora você pode levar mais 1 Bebida de cristal mágico.|Seu HP máximo aumentou em 10.

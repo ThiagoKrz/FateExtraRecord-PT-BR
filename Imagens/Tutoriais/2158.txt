@@ -1,0 +1,11 @@
+TUT_2158_001 = Terça
+TUT_2158_002 = 1ª rodada
+TUT_2158_003 = Status
+TUT_2158_004 = Itens
+TUT_2158_005 = Comandos
+TUT_2158_006 = Artefatos Místicos
+TUT_2158_007 = Matrix
+TUT_2158_008 = Missões
+TUT_2158_009 = Sistema
+TUT_2158_010 = Selecionar      Confirmar      Voltar
+TUT_2158_011 = 1ª rodada

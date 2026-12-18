@@ -1,0 +1,134 @@
+ITEM_0006_0001 = Olho de Esfera
+ITEM_0006_0001_01 = Olho de Esfera α
+ITEM_0006_0001_02 = Olho de Vigia
+ITEM_0006_0002 = Perna de Torreta
+ITEM_0006_0002_01 = Perna de Torreta α
+ITEM_0006_0003 = Pena de Anjo
+ITEM_0006_0003_01 = Pena de Anjo α
+ITEM_0006_0003_02 = Pena de Anjo β
+ITEM_0006_0004 = Chifre de Minotauro
+ITEM_0006_0004_01 = Chifre de Minotauro α
+ITEM_0006_0004_02 = Chifre de Minotauro β
+ITEM_0006_0004_03 = Chifre de Minotauro γ
+ITEM_0006_0004_04 = Chifre de Minotauro de Assalto
+ITEM_0006_0007 = Pele de Serpente
+ITEM_0006_0008 = Perna de Tentáculo
+ITEM_0006_0009 = Pena de Raptor
+ITEM_0006_0010 = Ferrão de Vespa
+ITEM_0006_0010_01 = Ferrão de Vespa α
+ITEM_0006_0010_02 = Ferrão de Vespa β
+ITEM_0006_0012 = Elmo de Soldado de Baralho
+ITEM_0006_0013 = Cauda de Guarda-chuva
+ITEM_0006_0014 = Capa de Bruxa
+ITEM_0006_0016 = Corno do Chifre do Trovão
+ITEM_0006_0017 = Chifre de Peixe
+ITEM_0006_0019 = Dente de Null
+ITEM_0006_0020 = Garra de Fantasma
+ITEM_0006_0021 = Perna de Cápsula
+ITEM_0006_0022 = Pele de Píton
+ITEM_0006_0024 = Olho de Vigia α
+ITEM_0006_0024_01 = Olho de Esfera β
+ITEM_0006_0026 = Perna de Aranha
+ITEM_0006_0027 = Braço de Cavaleiro das Sombras
+ITEM_0006_0028 = Núcleo de Halo
+ITEM_0006_0029 = Capa de Feiticeira
+ITEM_0006_0030 = Pena de Raptor α
+ITEM_0006_0030_01 = Pena de Abutre
+ITEM_0006_0031 = Casca de Cubo
+ITEM_0006_0031_01 = Casca de Cubo α
+ITEM_0006_0033 = Chifre de Pique
+ITEM_0006_0034 = Cauda de Safira
+ITEM_0006_0035 = Tentáculo de Polvo
+ITEM_0006_0036 = Garra de Maldição
+ITEM_0006_0037 = Agulha de Ferrão
+ITEM_0006_0039 = Perna de Bombardeiro
+ITEM_0006_0039_01 = Perna de Torreta β
+ITEM_0006_0039_02 = Perna de Bombardeiro α
+ITEM_0006_0040 = Núcleo de Glória
+ITEM_0006_0042 = Braço de Mão das Sombras
+ITEM_0006_0043 = Perna de Tarântula
+ITEM_0006_0044 = Chifre de Fortaleza
+ITEM_0006_EFFECT_0001 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0001> PPT</color>
+ITEM_0006_EFFECT_0001_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0001_01> PPT</color>
+ITEM_0006_EFFECT_0001_02 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0001_02> PPT</color>
+ITEM_0006_EFFECT_0002 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0002> PPT</color>
+ITEM_0006_EFFECT_0002_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0002_01> PPT</color>
+ITEM_0006_EFFECT_0003 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0003> PPT</color>
+ITEM_0006_EFFECT_0003_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0003_01> PPT</color>
+ITEM_0006_EFFECT_0003_02 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0003_02> PPT</color>
+ITEM_0006_EFFECT_0004 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0004> PPT</color>
+ITEM_0006_EFFECT_0004_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0004_01> PPT</color>
+ITEM_0006_EFFECT_0004_02 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0004_02> PPT</color>
+ITEM_0006_EFFECT_0004_03 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0004_03> PPT</color>
+ITEM_0006_EFFECT_0004_04 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0004_04> PPT</color>
+ITEM_0006_EFFECT_0007 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0007> PPT</color>
+ITEM_0006_EFFECT_0008 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0008> PPT</color>
+ITEM_0006_EFFECT_0009 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0009> PPT</color>
+ITEM_0006_EFFECT_0010 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0010> PPT</color>
+ITEM_0006_EFFECT_0010_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0010_01> PPT</color>
+ITEM_0006_EFFECT_0010_02 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0010_02> PPT</color>
+ITEM_0006_EFFECT_0012 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0012> PPT</color>
+ITEM_0006_EFFECT_0013 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0013> PPT</color>
+ITEM_0006_EFFECT_0014 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0014> PPT</color>
+ITEM_0006_EFFECT_0016 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0016> PPT</color>
+ITEM_0006_EFFECT_0017 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0017> PPT</color>
+ITEM_0006_EFFECT_0019 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0019> PPT</color>
+ITEM_0006_EFFECT_0020 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0020> PPT</color>
+ITEM_0006_EFFECT_0021 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0021> PPT</color>
+ITEM_0006_EFFECT_0022 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0022> PPT</color>
+ITEM_0006_EFFECT_0024 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0024> PPT</color>
+ITEM_0006_EFFECT_0024_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0024_01> PPT</color>
+ITEM_0006_EFFECT_0026 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0026> PPT</color>
+ITEM_0006_EFFECT_0027 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0027> PPT</color>
+ITEM_0006_EFFECT_0028 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0028> PPT</color>
+ITEM_0006_EFFECT_0029 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0029> PPT</color>
+ITEM_0006_EFFECT_0030 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0030> PPT</color>
+ITEM_0006_EFFECT_0030_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0030_01> PPT</color>
+ITEM_0006_EFFECT_0031 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0031> PPT</color>
+ITEM_0006_EFFECT_0031_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0031_01> PPT</color>
+ITEM_0006_EFFECT_0033 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0033> PPT</color>
+ITEM_0006_EFFECT_0034 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0034> PPT</color>
+ITEM_0006_EFFECT_0035 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0035> PPT</color>
+ITEM_0006_EFFECT_0036 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0036> PPT</color>
+ITEM_0006_EFFECT_0037 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0037> PPT</color>
+ITEM_0006_EFFECT_0039 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0039> PPT</color>
+ITEM_0006_EFFECT_0039_01 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0039_01> PPT</color>
+ITEM_0006_EFFECT_0039_02 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0039_02> PPT</color>
+ITEM_0006_EFFECT_0040 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0040> PPT</color>
+ITEM_0006_EFFECT_0042 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0042> PPT</color>
+ITEM_0006_EFFECT_0043 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0043> PPT</color>
+ITEM_0006_EFFECT_0044 = <color=YELLOW>[Material para venda] Preço de venda: <sellprice=ITEM_MAT_0044> PPT</color>
+ITEM_0006_TEXT_0001 = Material de Esfera. Um olho enorme com um programa de observação embutido.
+ITEM_0006_TEXT_0002 = Material de Torreta.|Conjunto de pernas ágeis que se movem em todas as direções.
+ITEM_0006_TEXT_0003 = Material de Anjo.|Substância que preenche o interior das placas da armadura.
+ITEM_0006_TEXT_0004 = Material de Minotauro.|Chifre resistente formado por várias camadas.
+ITEM_0006_TEXT_0007 = Material de Serpente. Parece ter sido programada para trocar de pele.
+ITEM_0006_TEXT_0008 = Material de Tentáculo. Uma perna com tantas articulações que se contorce como um tentáculo.
+ITEM_0006_TEXT_0009 = Material de Raptor.|Pena de ponta afiada. Deve doer se espetar.
+ITEM_0006_TEXT_0010 = Material de Vespa.|Cuidado para não se espetar num lugar indevido.
+ITEM_0006_TEXT_0012 = Material de Soldado de Baralho.|Elmo robusto que protege a cabeça de qualquer ataque.
+ITEM_0006_TEXT_0013 = Material de Guarda-chuva.|Lâmina pesada que dá equilíbrio durante a rotação.
+ITEM_0006_TEXT_0014 = Material de Bruxa.|Tem um programa semelhante à camuflagem óptica tecido entre os fios.
+ITEM_0006_TEXT_0016 = Material de Chifre do Trovão.|Os dois chifres geram descargas elétricas em conjunto.
+ITEM_0006_TEXT_0017 = Material de Peixe.|Serve de estabilizador enquanto ele nada pelo espaço.
+ITEM_0006_TEXT_0019 = Material de Null. Arma lógica capaz de atravessar qualquer matéria por meio de cálculos.
+ITEM_0006_TEXT_0020 = Material de Fantasma.|Garra pontiaguda de fio afiado.
+ITEM_0006_TEXT_0021 = Material de Cápsula.|Conjunto de pernas adaptado ao ambiente urbano.
+ITEM_0006_TEXT_0022 = Material de Píton. A pele é espessa, com uma estrutura densa e regular.
+ITEM_0006_TEXT_0024 = Material de Vigia.|Um grande olho autônomo em forma de pétala.
+ITEM_0006_TEXT_0026 = Material de Aranha. Perna longa e afiada.
+ITEM_0006_TEXT_0027 = Material de Cavaleiro das Sombras. Braço mecânico feito de fibras que manipulam as leis da física.
+ITEM_0006_TEXT_0028 = Material de Halo. Controla o campo gravitomagnético.
+ITEM_0006_TEXT_0029 = Material de Feiticeira.|De quem terá sido a ideia de pôr tanto enfeite desnecessário...?
+ITEM_0006_TEXT_0030 = Material de Abutre.|Pena mecânica ainda mais resistente.
+ITEM_0006_TEXT_0031 = Material de Cubo. Tem a forma geométrica de um quebra-cabeça tridimensional.
+ITEM_0006_TEXT_0033 = Material de Pique. Funciona como uma antena que detecta o ambiente ao redor.
+ITEM_0006_TEXT_0034 = Material de Safira.|Ainda mais perigosa graças ao tridente na ponta.
+ITEM_0006_TEXT_0035 = Material de Polvo. A ponta reforçada do tentáculo se enrosca na presa.
+ITEM_0006_TEXT_0036 = Material de Maldição.|Contém um padrão de maldições extraído da civilização.
+ITEM_0006_TEXT_0037 = Material de Ferrão.|Cuidado ao manusear a agulha.
+ITEM_0006_TEXT_0039 = Material de Bombardeiro. Perna mais ágil, adaptada ao corpo mais leve.
+ITEM_0006_TEXT_0040 = Material de Glória.|Unidade cerebral que permite manipular o espaço-tempo.
+ITEM_0006_TEXT_0042 = Material de Mão das Sombras.|Braço conceitual de massa negativa.
+ITEM_0006_TEXT_0043 = Material de Tarântula.|As articulações reforçadas facilitam a captura de presas.
+ITEM_0006_TEXT_0044 = Material de Fortaleza.|Simulador supercondutor que gera plasma.

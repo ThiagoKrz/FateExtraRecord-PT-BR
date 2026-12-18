@@ -1,0 +1,281 @@
+BATTLE_COMMAND_TEXT_0001 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Compre {Num1} carta(s).
+BATTLE_COMMAND_TEXT_0002 = Receba <color=YELLOW>Barreira</color> +{Num0}.
+BATTLE_COMMAND_TEXT_0003 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0004 = Neste turno, as cartas que já estão na mão custam {Num0} AP a menos.
+BATTLE_COMMAND_TEXT_0005 = Compre até ter {Num0} cartas na mão.
+BATTLE_COMMAND_TEXT_0006 = No início do seu turno, receba <color=YELLOW>Barreira</color> +{Num0}.
+BATTLE_COMMAND_TEXT_0007 = {Num0} de dano a um inimigo.
+BATTLE_COMMAND_TEXT_0008 = {Num0} de dano a um inimigo.|<upgrade>Se o derrotar com este Comando, ponha {Command1} de Nv. 2 na mão.</upgrade>
+BATTLE_COMMAND_TEXT_0009 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, ponha na mão a versão de Nv. <upgrade>3</upgrade> de {Command1}.
+BATTLE_COMMAND_TEXT_0013 = {Num0} de dano a um inimigo, sem poder derrotá-lo.
+BATTLE_COMMAND_TEXT_0014 = {Num0} de dano a um inimigo, sem poder derrotá-lo.|<upgrade>Compre {Num1} carta(s).</upgrade>
+BATTLE_COMMAND_TEXT_0015 = {Num0} de dano a um inimigo, sem poder derrotá-lo.|Compre {Num1} carta(s).
+BATTLE_COMMAND_TEXT_0016 = {Num0} de dano a todos os inimigos (base <upgrade>5</upgrade>, +3 por <color=YELLOW>Comando de rosa</color> na mão).
+BATTLE_COMMAND_TEXT_0017 = {Num0} de dano a todos os inimigos (base <upgrade>7</upgrade>, +<upgrade>5</upgrade> por <color=YELLOW>Comando de rosa</color> na mão).
+BATTLE_COMMAND_TEXT_0019 = {Num0} de dano a um inimigo.|Ponha {Command1} na mão.
+BATTLE_COMMAND_TEXT_0021 = Transforme os <color=YELLOW>Comandos de Ataque</color> do baralho em <color=YELLOW>Espadas de ouro</color>. Cada <color=YELLOW>Espada de ouro</color> volta ao normal após um uso.
+BATTLE_COMMAND_TEXT_0024 = {Num0} de dano 3 vezes a um inimigo.
+BATTLE_COMMAND_TEXT_0025 = AP +{Num0}.|No seu próximo turno, AP -{Num1}.
+BATTLE_COMMAND_TEXT_0026 = Gaste todas as cópias de {Command0} na mão.|Ponha a mesma quantidade de cópias de {Command1} na mão.
+BATTLE_COMMAND_TEXT_0029 = A cada turno, receba <color=YELLOW>Barreira</color> +{Num0} sempre que usar um Comando de <color=YELLOW>Flor</color>.
+BATTLE_COMMAND_TEXT_0030 = Gaste todas as cópias de {Command0} na mão.|Compre o mesmo número de cartas.
+BATTLE_COMMAND_TEXT_0032 = Compre {Num0} carta(s).|Ponha {Command1} na mão.
+BATTLE_COMMAND_TEXT_0034 = Ponha {Command0} na mão e reúna nela todas as cópias de {Command1} da pilha de compra e do descarte.
+BATTLE_COMMAND_TEXT_0035 = {Num0} de dano a todos os inimigos. Gaste todas as <color=YELLOW>Fagulhas</color> na mão.
+BATTLE_COMMAND_TEXT_0038 = {Num0} de dano a um inimigo.|Ponha {Command1} na mão.
+BATTLE_COMMAND_TEXT_0039 = {Num0} de dano a um inimigo.|Ponha {Command1} na mão.|<upgrade>Se o alvo estiver com o HP cheio, o dano será de {Num2}.</upgrade>
+BATTLE_COMMAND_TEXT_0040 = {Num0} de dano a um inimigo.|Ponha {Command1} na mão.|Se o alvo estiver com o HP cheio, o dano será de {Num2}.
+BATTLE_COMMAND_TEXT_0041 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Ponha {Command1} na mão.
+BATTLE_COMMAND_TEXT_0042 = Ponha {Command0} na mão ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0043 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0044 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0045 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0046 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0047 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0048 = {Num0} de dano a um inimigo (base 22, +3 por <color=YELLOW>Comando de rosa</color> na mão).
+BATTLE_COMMAND_TEXT_0049 = {Num0} de dano a um inimigo (base <upgrade>27</upgrade>, +<upgrade>4</upgrade> por <color=YELLOW>Comando de rosa</color> na mão).
+BATTLE_COMMAND_TEXT_0050 = {Num0} de dano a um inimigo (base <upgrade>32</upgrade>, +<upgrade>5</upgrade> por <color=YELLOW>Comando de rosa</color> na mão).
+BATTLE_COMMAND_TEXT_0051 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Traga da pilha de compra para a mão o máximo de cópias de <color=YELLOW>Dança das rosas</color>.
+BATTLE_COMMAND_TEXT_0052 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Ponha {Command1} na mão.
+BATTLE_COMMAND_TEXT_0058 = Descarte 2 cartas da mão|e escolha um efeito.|• AP +{Num2}|• Ponha {Command1} na mão ({Num1} carta(s)).
+BATTLE_COMMAND_TEXT_0063 = {Num0} de dano a um inimigo. Se o derrotar com este Comando, AP +{Num1}.
+BATTLE_COMMAND_TEXT_0068 = Ative {Passive2} por 3 turnos.|Adicione 2 <color=YELLOW>Comandos especiais</color> à mão.|Remova {Passive0}.
+BATTLE_COMMAND_TEXT_0069 = Receba os efeitos a seguir.|{Passive0} +{Num0}|<color=YELLOW>Barreira</color> +{Num1}|HP +{Num2}
+BATTLE_COMMAND_TEXT_0071 = {Num0} de dano a um inimigo.
+BATTLE_COMMAND_TEXT_0072 = {Num0} de dano a um inimigo.|<upgrade>Se o derrotar com este Comando, todos os <color=YELLOW>Cortes de vendaval</color> no baralho ganham +1 de dano.</upgrade>
+BATTLE_COMMAND_TEXT_0073 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, todos os <color=YELLOW>Cortes de vendaval</color> no baralho ganham +1 de dano.
+BATTLE_COMMAND_TEXT_0074 = {Num0} de dano a todos os inimigos.
+BATTLE_COMMAND_TEXT_0075 = {Num0} de dano a todos os inimigos.|<upgrade>{Passive1} +{Num1}.</upgrade>
+BATTLE_COMMAND_TEXT_0076 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0077 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.
+BATTLE_COMMAND_TEXT_0078 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|<upgrade>{Passive1} +{Num1}.</upgrade>
+BATTLE_COMMAND_TEXT_0079 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0080 = No seu próximo turno, AP +{Num0}.
+BATTLE_COMMAND_TEXT_0081 = Descarte 2 cartas da mão|e receba estes Comandos.|• <color=YELLOW>Caladbolg II</color> Nv. 1|• <color=YELLOW>Hrunting</color> Nv. 1
+BATTLE_COMMAND_TEXT_0084 = {Num0} de dano a um inimigo.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0085 = No início do seu turno, receba um destes Comandos.|• <color=YELLOW>Tática de reserva</color>|• <color=YELLOW>Energia mágica de reserva</color>|• <color=YELLOW>Lâmina de reserva</color>
+BATTLE_COMMAND_TEXT_0086 = Se descartar este Comando, compre {Num0} carta(s).|Ao ativar o efeito, ele se torna {Command1}.
+BATTLE_COMMAND_TEXT_0087 = Se descartar este Comando, AP +{Num0} e <color=YELLOW>Barreira</color> +{Num1}.|Ao ativar o efeito, ele se torna {Command2}.
+BATTLE_COMMAND_TEXT_0088 = Se descartar este Comando, receba {Command0} de Nv. 3 ({Num0} carta(s)).|Ao ativar o efeito, ele se torna {Command1}.
+BATTLE_COMMAND_TEXT_0089 = {Num0} de dano a todos os inimigos (base <upgrade>7</upgrade>). Descarte todas as cópias de {Command1} da mão. Dano +5 por cópia.
+BATTLE_COMMAND_TEXT_0090 = {Num0} de dano a um inimigo.
+BATTLE_COMMAND_TEXT_0091 = {Num0} de dano a um inimigo.
+BATTLE_COMMAND_TEXT_0092 = Receba {Command0} de Nv. 1 ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0093 = Receba a versão de Nv. <upgrade>2</upgrade> de {Command0} ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0094 = Receba a versão de Nv. <upgrade>3</upgrade> de {Command0} ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0095 = Neste turno, todos os Comandos <color=YELLOW>Kanshou e Bakuya</color> do baralho ganham +5 de dano.
+BATTLE_COMMAND_TEXT_0098 = Ponha um <color=YELLOW>Fantasma Nobre projetado</color> na mão.
+BATTLE_COMMAND_TEXT_0099 = Ponha um <color=YELLOW>Fantasma Nobre projetado</color> na mão.
+BATTLE_COMMAND_TEXT_0100 = Ponha um <color=YELLOW>Fantasma Nobre projetado</color> na mão.|<upgrade>No seu próximo turno, AP +{Num1}.</upgrade>
+BATTLE_COMMAND_TEXT_0101 = Escolha um <color=YELLOW>Comando de Ataque</color> na mão. Multiplique o dano dele por 1,5 uma única vez.
+BATTLE_COMMAND_TEXT_0104 = Descarte uma carta da mão.|Receba <color=YELLOW>Barreira</color> +{Num1}.
+BATTLE_COMMAND_TEXT_0105 = Receba <color=YELLOW>Barreira</color> +{Num0}.
+BATTLE_COMMAND_TEXT_0106 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|<color=YELLOW>Barreira</color> do alvo -{Num1}.
+BATTLE_COMMAND_TEXT_0107 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0108 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|Se o derrotar com este Comando, receba <color=YELLOW>Shuriken de Iga</color>.
+BATTLE_COMMAND_TEXT_0109 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|Se o derrotar com este Comando, receba <color=YELLOW>Shuriken de Iga</color>.
+BATTLE_COMMAND_TEXT_0110 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|Se o derrotar com este Comando, receba <color=YELLOW>Shuriken de Iga</color>.
+BATTLE_COMMAND_TEXT_0111 = {Num0} de dano a um inimigo.|Receba {Passive1} +{Num1}. <upgrade><color=YELLOW>Barreira</color> +{Num2}.</upgrade>
+BATTLE_COMMAND_TEXT_0112 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|Se houver <color=YELLOW>Marca do caçador</color>, cause {Num1} de <color=YELLOW>dano fixo</color> e remova todas as <color=YELLOW>Marcas do caçador</color>.
+BATTLE_COMMAND_TEXT_0115 = {Num0} de dano a todos os inimigos.|{Passive1} e <upgrade>{Passive2}</upgrade> +{Num1}.
+BATTLE_COMMAND_TEXT_0117 = AP e limite de AP +{Num1} por 3 turnos.|Transforme os <color=YELLOW>Comandos de Ataque</color> do baralho em <color=YELLOW>Fantasmas Nobres projetados</color>.|Acrescente {Command3} ao baralho.
+BATTLE_COMMAND_TEXT_0118 = Aplique a um inimigo um <color=YELLOW>talismã</color> que explode em 3 turnos e causa {Num0} de dano. A explosão detona os <color=YELLOW>talismãs</color> dos inimigos à esquerda e à direita.
+BATTLE_COMMAND_TEXT_0119 = Aplique a um inimigo um <color=YELLOW>talismã</color> que explode em 1 turno e causa {Num0} de dano. A explosão detona os <color=YELLOW>talismãs</color> dos inimigos à esquerda e à direita.
+BATTLE_COMMAND_TEXT_0125 = Ao sofrer um ataque, aplique ao agressor uma única vez|• <color=YELLOW>Talismã</color> de 6 de dano|• <color=YELLOW>Queimadura</color> +3
+BATTLE_COMMAND_TEXT_0126 = Traga da pilha de compra para a mão o máximo de <color=YELLOW>Comandos de talismã</color>.
+BATTLE_COMMAND_TEXT_0128 = {Num0} de dano a um inimigo.|{Passive1} +{Num1}.|Se o derrotar com este Comando, receba {Command2}.
+BATTLE_COMMAND_TEXT_0136 = Se ficar na mão até o fim do seu turno, <color=YELLOW>Barreira</color> +{Num0}.|Se usar, <color=YELLOW>Barreira</color> +{Num1}.
+BATTLE_COMMAND_TEXT_0137 = No fim do seu turno, ponha um <color=YELLOW>Cristal de gelo</color> no topo da pilha de compra.|Receba <color=YELLOW>Barreira</color> +{Num1}.
+BATTLE_COMMAND_TEXT_0138 = {Num0} de dano a um inimigo.|Ponha {Command1} na mão.
+BATTLE_COMMAND_TEXT_0139 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0140 = {Num0} de dano a todos os inimigos.|Gaste todas as cópias de {Command1} na mão. Dano adicional de {Num2} por cópia.
+BATTLE_COMMAND_TEXT_0144 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0148 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0151 = AP e limite de AP +{Num1} por 3 turnos.|Transforme os <color=YELLOW>Comandos de Ataque</color> do baralho em <color=YELLOW>versões fortalecidas</color>.|Acrescente {Command3} ao baralho.
+BATTLE_COMMAND_TEXT_0152 = {Num0} de dano a um inimigo (CHAIN × 5).
+BATTLE_COMMAND_TEXT_0153 = {Num0} de dano a um inimigo (CHAIN × <upgrade>6</upgrade>).
+BATTLE_COMMAND_TEXT_0154 = {Num0} de dano a um inimigo (CHAIN × <upgrade>7</upgrade>).
+BATTLE_COMMAND_TEXT_0155 = {Num0} de dano a um inimigo (CHAIN × <upgrade>3</upgrade>).
+BATTLE_COMMAND_TEXT_0156 = {Num0} de dano a um inimigo (CHAIN × <upgrade>4</upgrade>).
+BATTLE_COMMAND_TEXT_0157 = Penalidade por sofrer um ataque pelas costas. Fica no baralho até o fim da batalha.
+BATTLE_COMMAND_TEXT_0158 = O próximo <color=YELLOW>Comando de Ataque</color> que você usar será ativado duas vezes.
+BATTLE_COMMAND_TEXT_0159 = {Num0} de dano a um inimigo. Se o derrotar com este Comando, cause {Num1} de dano também ao inimigo ao lado.
+BATTLE_COMMAND_TEXT_0165 = Descarte uma carta da mão e compre {Num1} carta(s).
+BATTLE_COMMAND_TEXT_0169 = {Passive0} -{Num0} para todos os inimigos.
+BATTLE_COMMAND_TEXT_0171 = Remova de si os efeitos que|• <color=YELLOW>reduzem o dano causado</color> ou|• <color=YELLOW>aumentam o dano recebido</color>.
+BATTLE_COMMAND_TEXT_0177 = O golpe que vai decidir o vencedor!
+BATTLE_COMMAND_TEXT_0178 = Dê o golpe final com a <color=YELLOW>Espada do Herói</color>...!
+BATTLE_COMMAND_TEXT_0179 = No início do seu turno, receba {Command0} de Nv. 1.
+BATTLE_COMMAND_TEXT_0180 = No início do seu turno, receba a versão de Nv. <upgrade>3</upgrade> de {Command0}.
+BATTLE_COMMAND_TEXT_0181 = No início do seu turno, receba a versão de Nv. <upgrade>MÁX.</upgrade> de {Command0}.
+BATTLE_COMMAND_TEXT_0184 = Defenda-se de ataques <color=YELLOW>dos dois lados</color>.
+BATTLE_COMMAND_TEXT_0185 = Receba {Passive0} +{Num0}.|Gaste {Passive2} (×{Num2}) para receber também {Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0186 = Defenda-se de ataques <color=YELLOW>da esquerda</color>.
+BATTLE_COMMAND_TEXT_0187 = Defenda-se de ataques <color=YELLOW>da direita</color>.
+BATTLE_COMMAND_TEXT_0188 = A Rainha das Orquídeas perde <color=YELLOW>{Passive0}</color> ×{Num0}.
+BATTLE_COMMAND_TEXT_0191 = Receba <color=YELLOW>Barreira</color> +{Num0}.
+BATTLE_COMMAND_TEXT_0193 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0194 = {Num0} de dano a todos os inimigos.|Gaste {Passive2} (×{Num2}) para causar mais {Num1} de dano.
+BATTLE_COMMAND_TEXT_0196 = {Num0} de dano a um inimigo.|Gaste {Passive2} (×{Num2}) para causar mais {Num1} de dano.
+BATTLE_COMMAND_TEXT_0197 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0198 = Compre {Num0} carta(s).|Gaste {Passive2} (×{Num2}) para ganhar AP +{Num1}.
+BATTLE_COMMAND_TEXT_0199 = HP +{Num0}.|Gaste {Passive2} (×{Num2}) para recuperar mais {Num1} de HP.
+BATTLE_COMMAND_TEXT_0200 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Gaste {Passive2} (×{Num2}) para receber mais <color=YELLOW>Barreira</color> +{Num1}.
+BATTLE_COMMAND_TEXT_0201 = Compre {Num0} carta(s).|Gaste {Passive2} (×{Num2}) para ganhar AP +{Num1}.
+BATTLE_COMMAND_TEXT_0202 = {Num0} de dano a todos os inimigos.|Aplique {Passive1} +{Num1}.|Receba {Passive2} +{Num2}.
+BATTLE_COMMAND_TEXT_0204 = O próximo <color=YELLOW>Comando de Ataque</color> que você usar será ativado duas vezes.
+BATTLE_COMMAND_TEXT_0205 = HP +{Num0}.|Gaste {Passive2} (×{Num2}) para recuperar mais {Num1} de HP.
+BATTLE_COMMAND_TEXT_0206 = Receba <color=YELLOW>Barreira</color> +{Num0}. {Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0207 = Para cada inimigo com {Passive0}, multiplique o valor desse efeito por {Num0}.
+BATTLE_COMMAND_TEXT_0208 = {Num0} de dano a um inimigo.|Aplique {Passive1} +{Num1}.|Receba {Passive2} +{Num2}.
+BATTLE_COMMAND_TEXT_0209 = Capture o programa do inimigo.
+BATTLE_COMMAND_TEXT_0210 = Destrua o <color=YELLOW>porão</color> do navio.
+BATTLE_COMMAND_TEXT_0211 = Ataque o <color=YELLOW>Mestre</color> a bordo.
+BATTLE_COMMAND_TEXT_0212 = Destrua o <color=YELLOW>canhão</color>.
+BATTLE_COMMAND_TEXT_0213 = Salte para o <color=YELLOW>convés</color>.
+BATTLE_COMMAND_TEXT_0214 = Destrua o <color=YELLOW>leme</color> do navio.
+BATTLE_COMMAND_TEXT_0215 = Ataque a <color=YELLOW>Serva</color> a bordo.
+BATTLE_COMMAND_TEXT_0216 = Ataque o <color=YELLOW>Mestre</color> a bordo.
+BATTLE_COMMAND_TEXT_0217 = Salte para o <color=YELLOW>convés</color>.
+BATTLE_COMMAND_TEXT_0270 = O próximo <color=YELLOW>Comando de CHAIN</color> que você usar será ativado <color=YELLOW>duas vezes</color>.
+BATTLE_COMMAND_TEXT_0271 = Escolha uma carta da pilha de compra e ponha na mão.
+BATTLE_COMMAND_TEXT_0273 = Ponha na mão até {Num0} <color=YELLOW>Comando(s) de Defesa</color> da pilha de compra ou do descarte.
+BATTLE_COMMAND_TEXT_0274 = AP +{Num0}.
+BATTLE_COMMAND_TEXT_0277 = Remova todos os <color=YELLOW>Comandos negativos</color> da mão. Compre o mesmo número de cartas.
+BATTLE_COMMAND_TEXT_0281 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Ponha {Command1} na mão (<upgrade>{Num1} carta(s)</upgrade>).
+BATTLE_COMMAND_TEXT_0283 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, todos os <color=YELLOW>Cortes de vendaval</color> no baralho ganham +<upgrade>2</upgrade> de dano.
+BATTLE_COMMAND_TEXT_0284 = {Num0} de dano a todos os inimigos.
+BATTLE_COMMAND_TEXT_0286 = No seu próximo turno, AP +{Num0} e <upgrade>compre {Num1} carta(s)</upgrade>.
+BATTLE_COMMAND_TEXT_0301 = Descarte uma carta da mão.|Receba <color=YELLOW>Barreira</color> +{Num1}.
+BATTLE_COMMAND_TEXT_0302 = Receba <color=YELLOW>Barreira</color> +{Num0}.
+BATTLE_COMMAND_TEXT_0304 = {Num0} de dano a um inimigo.
+BATTLE_COMMAND_TEXT_0307 = {Num0} de dano a um inimigo.|Ponha {Command1} na mão.
+BATTLE_COMMAND_TEXT_0308 = Receba <color=YELLOW>Barreira</color> +{Num0}.|{Passive1} -{Num1}.
+BATTLE_COMMAND_TEXT_0314 = {Num0} de dano a um inimigo (base 42, +6 por <color=YELLOW>Comando de rosa</color> na mão).
+BATTLE_COMMAND_TEXT_0327 = Receba {Passive0} +{Num0}.
+BATTLE_COMMAND_TEXT_0328 = Se comprar esta carta no início do seu turno, sofra {Num0} de <color=YELLOW>dano fixo</color>.
+BATTLE_COMMAND_TEXT_0336 = {Num0} de dano a um inimigo.|Sempre que ficar na mão, este Comando ganha +5 de dano (limite de 70).
+BATTLE_COMMAND_TEXT_0353 = Descarte toda a sua mão.|Receba <color=YELLOW>Barreira</color> +{Num1} por carta descartada.
+BATTLE_COMMAND_TEXT_0354 = Descarte toda a sua mão.|Receba <color=YELLOW>Barreira</color> +{Num1} por carta descartada.
+BATTLE_COMMAND_TEXT_0355 = Descarte toda a sua mão.|Receba <color=YELLOW>Barreira</color> +{Num1} por carta descartada.
+BATTLE_COMMAND_TEXT_0368 = Ponha na mão dois Comandos de Nv. <upgrade>4</upgrade>, <color=YELLOW>Corte de Rosa</color> e <color=YELLOW>Uma rosa</color>.
+BATTLE_COMMAND_TEXT_0370 = Descarte 2 cartas da mão|e receba estes Comandos.|• Nv. <upgrade>MÁX.</upgrade> <color=YELLOW>Caladbolg II</color>|• Nv. <upgrade>MÁX.</upgrade> <color=YELLOW>Hrunting</color>
+BATTLE_COMMAND_TEXT_0373 = Aplique a um inimigo|{Passive0} +{Num0} e|{Num1} de <color=YELLOW>dano fixo</color>.
+BATTLE_COMMAND_TEXT_0374 = Aplique a um inimigo|{Passive0} +{Num0},|{Num1} de <color=YELLOW>dano fixo</color> e|<upgrade><color=YELLOW>Barreira</color> -{Num2}.</upgrade>
+BATTLE_COMMAND_TEXT_0375 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, receba a versão de Nv. <upgrade>4</upgrade> de {Command1}.
+BATTLE_COMMAND_TEXT_0376 = Receba <color=YELLOW>Barreira</color> +{Num0}.|{Num1} de dano a um inimigo.
+BATTLE_COMMAND_TEXT_0377 = Anule todo o dano recebido no próximo turno inimigo.|Encerre seu turno atual.
+BATTLE_COMMAND_TEXT_0383 = {Num0} de dano a todos os inimigos.|Aplique também|• {Passive1} +{Num1}|• {Passive2} +{Num2}.
+BATTLE_COMMAND_TEXT_0384 = {Num0} de dano a um inimigo.|{Passive1} +{Num1} (dano adicional na explosão do <color=YELLOW>talismã</color>).
+BATTLE_COMMAND_TEXT_0394 = Compre {Num0} Comando(s) de <color=YELLOW>Vento</color> da pilha de compra ou do descarte.
+BATTLE_COMMAND_TEXT_0396 = {Num0} de dano 3 vezes a um inimigo. Consome {Num3}% de HP.
+BATTLE_COMMAND_TEXT_0397 = Compre {Num0} Comando(s) de <color=YELLOW>Fogo</color> da pilha de compra ou do descarte.
+BATTLE_COMMAND_TEXT_0398 = {Num0} de dano 5 vezes a um inimigo qualquer.
+BATTLE_COMMAND_TEXT_0399 = {Passive0} +{Num0} em todos os inimigos (dano adicional na explosão do <color=YELLOW>talismã</color>).
+BATTLE_COMMAND_TEXT_0401 = Descarte 2 cartas da mão|e escolha um destes Comandos.|• <color=YELLOW>Labareda</color> Nv. 1|• <color=YELLOW>Nevasca</color> Nv. 1
+BATTLE_COMMAND_TEXT_0404 = Inicie um ataque.
+BATTLE_COMMAND_TEXT_0405 = {Num0} de dano a todos os inimigos. Consome {Num1}% de HP.
+BATTLE_COMMAND_TEXT_0406 = {Num0} de dano a um inimigo.
+BATTLE_COMMAND_TEXT_0407 = {Num0} de <color=YELLOW>dano fixo</color> a todos os inimigos.
+BATTLE_COMMAND_TEXT_0408 = {Num0} de dano a um inimigo (CHAIN × <upgrade>5</upgrade>).
+BATTLE_COMMAND_TEXT_0409 = {Num0} de dano a um inimigo (CHAIN × 4).
+BATTLE_COMMAND_TEXT_0410 = {Num0} de dano a um inimigo (CHAIN × <upgrade>5</upgrade>).
+BATTLE_COMMAND_TEXT_0411 = {Num0} de dano a um inimigo (CHAIN × <upgrade>6</upgrade>).
+BATTLE_COMMAND_TEXT_0413 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|Se o derrotar com este Comando, receba <color=YELLOW>Shuriken de Iga</color>.
+BATTLE_COMMAND_TEXT_0416 = MP do Mestre +4. A Fusão gera outro Comando.
+BATTLE_COMMAND_TEXT_0417 = MP do Mestre +5. A Fusão gera outro Comando.
+BATTLE_COMMAND_TEXT_0419 = MP do Mestre +5. A Fusão gera outro Comando.
+BATTLE_COMMAND_TEXT_0420 = {Num0} de dano a todos os inimigos (base <upgrade>8</upgrade>). Descarte todas as cópias de {Command1} da mão. Dano +<upgrade>6</upgrade> por cópia.
+BATTLE_COMMAND_TEXT_0421 = {Num0} de dano a todos os inimigos (base <upgrade>9</upgrade>). Descarte todas as cópias de {Command1} da mão. Dano +<upgrade>7</upgrade> por cópia.
+BATTLE_COMMAND_TEXT_0424 = MP do Mestre +5. A Fusão gera outro Comando.
+BATTLE_COMMAND_TEXT_0426 = Receba a versão de Nv. <upgrade>4</upgrade> de {Command0} ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0427 = Na mão, altera o dano dos Comandos em {Num0}. Ao usar, {Passive1} -{Num1}. Se continuar a fundir...
+BATTLE_COMMAND_TEXT_0428 = Na mão, altera o dano dos Comandos em {Num0}. Ao usar, {Passive1} -{Num1}. Se continuar a fundir...
+BATTLE_COMMAND_TEXT_0429 = Na mão, altera o dano dos Comandos em {Num0}. Ao usar, {Passive1} -{Num1}. Se continuar a fundir...
+BATTLE_COMMAND_TEXT_0430 = {Num0} de <color=YELLOW>dano fixo</color> ao inimigo.
+BATTLE_COMMAND_TEXT_0431 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0432 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1}. <upgrade>{Passive2} +{Num2}.</upgrade>
+BATTLE_COMMAND_TEXT_0433 = {Num0} de dano a um inimigo.|Receba {Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0434 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.
+BATTLE_COMMAND_TEXT_0435 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1} e {Passive2} +{Num1}.
+BATTLE_COMMAND_TEXT_0436 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1} e {Passive2} +{Num2}.
+BATTLE_COMMAND_TEXT_0438 = {Num0} de dano a um inimigo.|Receba {Passive1} +{Num1} e <color=YELLOW>Barreira</color> +{Num2}.
+BATTLE_COMMAND_TEXT_0439 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1} e {Passive2} +{Num1}.
+BATTLE_COMMAND_TEXT_0440 = Receba <color=YELLOW>Barreira</color> +{Num0}.
+BATTLE_COMMAND_TEXT_0450 = Na mão, altera o dano dos Comandos em {Num0}.
+BATTLE_COMMAND_TEXT_0453 = Sofra {Num0} de <color=YELLOW>dano fixo</color>.
+BATTLE_COMMAND_TEXT_0454 = Sofra {Num0} de <color=YELLOW>dano fixo</color>.
+BATTLE_COMMAND_TEXT_0458 = Aplique a um inimigo|{Passive0} +{Num0},|{Num1} de <color=YELLOW>dano fixo</color> e|<color=YELLOW>Barreira</color> -{Num2}.
+BATTLE_COMMAND_TEXT_0461 = Receba <color=YELLOW>Corte de Rosa</color> de Nv. 1.
+BATTLE_COMMAND_TEXT_0462 = Receba no Nv. <upgrade>2</upgrade> <color=YELLOW>Corte de Rosa</color> <upgrade>e <color=YELLOW>Uma rosa</color>.</upgrade>
+BATTLE_COMMAND_TEXT_0463 = Receba no Nv. <upgrade>3</upgrade> <color=YELLOW>Corte de Rosa</color> e <color=YELLOW>Uma rosa</color>.
+BATTLE_COMMAND_TEXT_0464 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Ponha {Command1} na mão.
+BATTLE_COMMAND_TEXT_0465 = AP do Servo inimigo -1.
+BATTLE_COMMAND_TEXT_0466 = Se sofrer <color=Red>Corrente de alta tensão</color>, receba mais 50 de dano por cópia deste Comando na mão.
+BATTLE_COMMAND_TEXT_0470 = {Num0} de <color=YELLOW>dano fixo</color> a todos os inimigos.
+BATTLE_COMMAND_TEXT_0473 = Tetsuzankō
+BATTLE_COMMAND_TEXT_0474 = Rugido
+BATTLE_COMMAND_TEXT_0475 = Aplique a um inimigo|{Passive0} +{Num0},|{Num1} de <color=YELLOW>dano fixo</color> e|<color=YELLOW>Barreira</color> -{Num2}.
+BATTLE_COMMAND_TEXT_0476 = Aplique a um inimigo|{Passive0} +{Num0},|{Num1} de <color=YELLOW>dano fixo</color> e|<upgrade><color=YELLOW>Barreira</color> -{Num2}</upgrade>.
+BATTLE_COMMAND_TEXT_0477 = Aplique a um inimigo|{Passive0} +{Num0} e|{Num1} de <color=YELLOW>dano fixo</color>.
+BATTLE_COMMAND_TEXT_0478 = Aplique a um inimigo|{Passive0} +{Num0},|{Num1} de <color=YELLOW>dano fixo</color> e|<color=YELLOW>Barreira</color> -{Num2}.
+BATTLE_COMMAND_TEXT_0480 = Se sofrer <color=Red>Laser negro</color>, receba mais 90 de dano por cópia deste Comando na mão.
+BATTLE_COMMAND_TEXT_0482 = Dados inúteis (P). Ficam na mão até o uso ou o fim da batalha.
+BATTLE_COMMAND_TEXT_0483 = Dados inúteis (M). Ficam na mão até o uso ou o fim da batalha.
+BATTLE_COMMAND_TEXT_0484 = Dados inúteis (G). Ficam na mão até o uso ou o fim da batalha.
+BATTLE_COMMAND_TEXT_0485 = Sofra 15 de dano.
+BATTLE_COMMAND_TEXT_0486 = MP do Mestre -2. Exige pelo menos 2 de MP.
+BATTLE_COMMAND_TEXT_0488 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo.|<upgrade><color=YELLOW>Barreira</color> do alvo -{Num1}.</upgrade>
+BATTLE_COMMAND_TEXT_0489 = {Num0} de dano <upgrade>4</upgrade> vezes a um inimigo.
+BATTLE_COMMAND_TEXT_0492 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, receba a versão de Nv. <upgrade>MÁX.</upgrade> de {Command1}.
+BATTLE_COMMAND_TEXT_0493 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, receba a versão de Nv. <upgrade>EX</upgrade> de {Command1}.
+BATTLE_COMMAND_TEXT_0494 = {Num0} de dano a um inimigo.
+BATTLE_COMMAND_TEXT_0495 = Receba no Nv. <upgrade>MÁX.</upgrade> <color=YELLOW>Corte de Rosa</color> e <color=YELLOW>Uma rosa</color>.
+BATTLE_COMMAND_TEXT_0496 = Receba no Nv. <upgrade>EX</upgrade> <color=YELLOW>Corte de Rosa</color> e duas cópias de <color=YELLOW>Uma rosa</color>.
+BATTLE_COMMAND_TEXT_0497 = Fica no baralho até o uso ou o fim da batalha.
+BATTLE_COMMAND_TEXT_0499 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, todos os <color=YELLOW>Cortes de vendaval</color> no baralho ganham +2 de dano.
+BATTLE_COMMAND_TEXT_0500 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, todos os <color=YELLOW>Cortes de vendaval</color> no baralho ganham +3 de dano.
+BATTLE_COMMAND_TEXT_0501 = Receba a versão de Nv. <upgrade>MÁX.</upgrade> de {Command0} ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0502 = Receba {Command0} de Nv. EX ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0505 = Ponha {Command0} na mão ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0506 = {Num0} de dano a todos os inimigos.
+BATTLE_COMMAND_TEXT_0507 = {Num0} de <color=YELLOW>dano fixo</color> a um inimigo. Se outro Comando gastar esta carta, cause {Num1} de dano a todos os inimigos.
+BATTLE_COMMAND_TEXT_0508 = Reduza em 75% o dano recebido até o fim do próximo turno inimigo. Acumula com <color=YELLOW>Camada de Maldição / Caverna do Céu Negro</color>.
+BATTLE_COMMAND_TEXT_0509 = Desaparece se ficar na mão até o fim do seu turno.
+BATTLE_COMMAND_TEXT_0511 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, cause {Num1} de dano também aos inimigos ao redor.
+BATTLE_COMMAND_TEXT_0512 = {Num0} de dano a um inimigo.|<upgrade>Se o alvo tiver a <color=YELLOW>Marca do caçador</color>, AP +{Num1}.</upgrade>
+BATTLE_COMMAND_TEXT_0513 = {Num0} de dano a um inimigo.|<upgrade>Se o alvo tiver a <color=YELLOW>Marca do caçador</color>, AP +{Num1}.</upgrade>
+BATTLE_COMMAND_TEXT_0514 = {Num0} de dano a um inimigo.|<upgrade>Se o alvo tiver a <color=YELLOW>Marca do caçador</color>, compre {Num1} carta(s).</upgrade>
+BATTLE_COMMAND_TEXT_0515 = {Num0} de dano a um inimigo.|Se o alvo tiver a <color=YELLOW>Marca do caçador</color>, compre {Num1} carta(s).
+BATTLE_COMMAND_TEXT_0516 = {Num0} de dano a todos os inimigos.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0517 = {Num0} de dano a um inimigo.|{Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0518 = Ao sofrer um ataque, aplique ao agressor até <upgrade>2</upgrade> vezes|• <color=YELLOW>Talismã</color> de 6 de dano|• <color=YELLOW>Queimadura</color> +3
+BATTLE_COMMAND_TEXT_0520 = {Passive0} +{Num0} em todos os inimigos (dano adicional na explosão do <color=YELLOW>talismã</color>).
+BATTLE_COMMAND_TEXT_0521 = Receba <color=YELLOW>Barreira</color> +{Num0}. <upgrade>{Passive1} +{Num1}.</upgrade>
+BATTLE_COMMAND_TEXT_0522 = Ponha {Command0} na mão (de {Num0}<upgrade> a {Num1}</upgrade> cartas).
+BATTLE_COMMAND_TEXT_0523 = Reduza em 25% o dano recebido até o fim do próximo turno inimigo.
+BATTLE_COMMAND_TEXT_0524 = Reduza em <upgrade>37</upgrade>% o dano recebido até o fim do próximo turno inimigo.
+BATTLE_COMMAND_TEXT_0525 = Reduza em <upgrade>50</upgrade>% o dano recebido até o fim do próximo turno inimigo.
+BATTLE_COMMAND_TEXT_0526 = Ponha {Command0} na mão ({Num0} carta(s)).
+BATTLE_COMMAND_TEXT_0527 = Descarte 2 cartas da mão|e escolha um destes Comandos.|• Nv. <upgrade>2</upgrade> <color=YELLOW>Labareda</color>|• Nv. <upgrade>2</upgrade> <color=YELLOW>Nevasca</color>
+BATTLE_COMMAND_TEXT_0528 = {Num0} de dano a todos os inimigos.|Ponha {Command1} na mão ({Num1} carta(s)).
+BATTLE_COMMAND_TEXT_0529 = {Num0} de dano a um inimigo.|Sempre que ficar na mão, este Comando ganha +<upgrade>6</upgrade> de dano (limite de 81).
+BATTLE_COMMAND_TEXT_0530 = {Num0} de dano a um inimigo.|Sempre que ficar na mão, este Comando ganha +<upgrade>7</upgrade> de dano (limite de 92).
+BATTLE_COMMAND_TEXT_0532 = Aplique a um inimigo|{Passive0} +{Num0},|{Num1} de <color=YELLOW>dano fixo</color> e|<color=YELLOW>Barreira</color> -{Num2}.
+BATTLE_COMMAND_TEXT_0533 = {Num0} de dano a todos os inimigos.|Ponha {Command1} na mão (de {Num1} a {Num2} cartas).
+BATTLE_COMMAND_TEXT_0534 = {Num0} de dano a todos os inimigos.|Ponha {Command1} na mão ({Num1} carta(s)).
+BATTLE_COMMAND_TEXT_0535 = {Num0} de dano a todos os inimigos.|Ponha {Command1} na mão (de {Num1} a {Num2} cartas).
+BATTLE_COMMAND_TEXT_0536 = {Num0} de dano a todos os inimigos.|Ponha {Command1} na mão ({Num1} carta(s)).
+BATTLE_COMMAND_TEXT_0537 = {Num0} de dano a todos os inimigos.|Ponha {Command1} na mão (de {Num1} a {Num2} cartas).
+BATTLE_COMMAND_TEXT_0538 = Ao sofrer um ataque, aplique ao agressor até <upgrade>3</upgrade> vezes|• <color=YELLOW>Talismã</color> de 6 de dano|• <color=YELLOW>Queimadura</color> +3
+BATTLE_COMMAND_TEXT_0541 = No fim do seu turno, ponha um <color=YELLOW>Cristal de gelo</color> no topo da pilha de compra.|Receba <color=YELLOW>Barreira</color> +{Num1}.
+BATTLE_COMMAND_TEXT_0542 = Descarte 2 cartas da mão|e escolha um destes Comandos.|• Nv. <upgrade>MÁX.</upgrade> <color=YELLOW>Labareda</color>|• Nv. <upgrade>MÁX.</upgrade> <color=YELLOW>Nevasca</color>
+BATTLE_COMMAND_TEXT_0543 = {Num0} de dano 4 vezes a um inimigo.
+BATTLE_COMMAND_TEXT_0544 = Receba <color=YELLOW>Barreira</color> +{Num0}. {Passive1} +{Num1}.
+BATTLE_COMMAND_TEXT_0545 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Ponha {Command1} na mão ({Num1} carta(s)).
+BATTLE_COMMAND_TEXT_0547 = Inicie um ataque.
+BATTLE_COMMAND_TEXT_0548 = Receba <color=YELLOW>Barreira</color> +{Num0}.|Ponha {Command1} na mão ({Num1} carta(s)).
+BATTLE_COMMAND_TEXT_0549 = Compre {Num0} carta(s).|Ponha {Command1} na mão (<upgrade>{Num1} carta(s)</upgrade>).
+BATTLE_COMMAND_TEXT_0550 = {Num0} de dano a um inimigo.|Se o derrotar com este Comando, AP +{Num1} no seu próximo turno.
+BATTLE_COMMAND_TEXT_0551 = Escolha um <color=YELLOW>Comando de Ataque</color> na mão. Ele ganha +3 de dano uma única vez.
+BATTLE_COMMAND_TEXT_0552 = Sofra {Num0} de dano.

@@ -1,0 +1,12 @@
+DLC_Record_0001 = Pacote de novos arranjos da trilha de Fate/EXTRA
+DLC_Record_TEXT_0001 = Disco exclusivo de conteúdo adicional. Recria a Guerra do Santo Graal Lunar do passado.
+DLC_Record_TEXT_0001_NS = Disco exclusivo de conteúdo adicional. Recria a Guerra do Santo Graal Lunar do passado.
+DLC_Record_TEXT_0001_PS = Disco exclusivo de conteúdo adicional. Recria a Guerra do Santo Graal Lunar do passado.
+DLC_Style_0001 = Pacote de trajes especiais para o protagonista e seu Servo
+DLC_Style_0002 = Sem uso
+DLC_Style_0003 = Sem uso
+DLC_Style_0004 = Uniforme da Academia Tsukumihara
+DLC_Style_TEXT_0001 = Inclui três tipos de traje para o protagonista e seu Servo.
+DLC_Style_TEXT_0002 = Sem uso
+DLC_Style_TEXT_0003 = Sem uso
+DLC_Style_TEXT_0004 = Conjunto que permite vestir seu Servo com o uniforme escolar.

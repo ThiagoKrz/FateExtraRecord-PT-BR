@@ -1,0 +1,10 @@
+BATTLE_WORD_0010 = Code Cast
+BATTLE_WORD_0020 = Code Cast especial
+BATTLE_WORD_0030 = Comandos na pilha de compra
+BATTLE_WORD_0040 = Comandos no descarte
+BATTLE_WORD_0060 = Descarte
+BATTLE_WORD_0070 = Pilha de compra
+BATTLE_WORD_0080 = Ganhou um ataque EXTRA
+BATTLE_WORD_0090 = CHAIN
+BATTLE_WORD_0100 = [<color=YELLOW>{0}</color>]
+BATTLE_WORD_0110 = [{0}]

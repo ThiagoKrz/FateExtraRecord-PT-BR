@@ -1,0 +1,13 @@
+TRIAL_0010 = Versão de demonstração do evento rev.{revision}
+TRIAL_0020 = Duração da demonstração
+TRIAL_0030 = 10 minutos
+TRIAL_0040 = 15 minutos
+TRIAL_0050 = 20 minutos
+TRIAL_0060 = 25 minutos
+TRIAL_0070 = 30 minutos
+TRIAL_0080 = Escolha o andar que quer explorar
+TRIAL_0090 = Primeiro andar|Começa com o tutorial. Ideal para quem está jogando pela primeira vez.
+TRIAL_0100 = Você também poderá experimentar batalhas mais difíceis e mecanismos especiais do cenário.
+TRIAL_0110 = Não é possível ativar os portões na demonstração do evento.
+TRIAL_0120 = Encerrar o jogo
+TRIAL_0130 = Agradecemos por jogar!

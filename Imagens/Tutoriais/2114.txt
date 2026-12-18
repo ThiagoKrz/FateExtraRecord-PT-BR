@@ -1,0 +1,8 @@
+TUT_2114_001 = Fim do turno
+TUT_2114_002 = DEFESA
+TUT_2114_003 = Nv. 1
+TUT_2114_004 = Barreira binária
+TUT_2114_005 = Receba Barreira +14.
+TUT_2114_006 = DEFESA
+TUT_2114_007 = Nv. 1
+TUT_2114_008 = Barreira binária

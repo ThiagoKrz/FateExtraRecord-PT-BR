@@ -1,0 +1,8 @@
+AV_0090_03_0000 = Injetar pensamentos impuros!
+AV_0090_03_0001 = Ó, meu Deus!
+AV_0090_03_0002 = Ó Deus! Mais força! Mostrai vossa glória!
+AV_0090_10_0000_01 = Meu Deus, formosa Lua!
+AV_0090_10_0000_02 = Libertai aqui o inferno dourado!
+BV_0090_03_0020 = Se ficar em silêncio, Deus não lhe responderá!
+BV_0090_03_0021 = Hum?! O que foi?! Afinal se dispôs a ouvir este monge?
+BV_0090_03_0022 = Também é bom meditar em silêncio.

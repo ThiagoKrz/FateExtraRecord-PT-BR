@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fate Café · Revisão de EXTRA Record</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f1;color:#162842;font:15px "Segoe UI",sans-serif}header,.row,footer{display:flex;align-items:center;gap:12px}header{height:64px;background:#112744;color:white;padding:0 26px}header b{font:italic bold 23px Georgia}header span{font-size:14px;border-left:1px solid #ffffff55;padding-left:17px}small,.hint{color:#5a6979;font-size:13px}header small{margin-left:auto;color:#9ed7e6}.app{display:grid;grid-template-columns:minmax(328px,30%) 1fr;height:calc(100vh - 64px)}aside{border-right:1px solid #dce1e6;background:white;display:flex;flex-direction:column;min-height:0}.tools{padding:18px;display:grid;gap:10px}.tools>*{min-width:0}button,select,input,textarea{font:inherit;color:inherit;background:white;border:1px solid #cdd5df;border-radius:7px;padding:10px;min-width:0}button{cursor:pointer;font-weight:600;font-size:14px;white-space:nowrap}button:hover{background:#e6f0f4}button:disabled{opacity:.46;cursor:default}input:focus,textarea:focus,button:focus-visible,select:focus{outline:2px solid #2087b6;outline-offset:1px}.row>*{min-width:0}.tools select{width:100%;font-size:14px}.tools input{font-size:16px;padding:12px}#list{overflow:auto;border-top:1px solid #e0e4ea}.item{display:block;text-align:left;width:100%;border:0;border-radius:0;border-bottom:1px solid #e6eaef;padding:13px 19px 15px;font-weight:400}.item span,.item small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.item small{font:12px Consolas,monospace;margin-bottom:6px}.item span{font-size:15px}.item.active{background:#e3f2f8;box-shadow:inset 4px 0 #087695}.item.changed small{color:#087759}.pane{overflow:auto;padding:16px clamp(20px,3.8vw,70px) 50px}.pane>*{max-width:1050px;margin:0 auto}.push{margin-left:auto}#path{font-size:13px;color:#48627c;overflow-wrap:anywhere}h1{font:600 clamp(16px,2vw,23px) Consolas,monospace;margin:18px 0 7px;overflow-wrap:anywhere}#context{display:block;margin-bottom:20px}.box{border:1px solid #dde1e4;background:#fff;padding:16px 20px;border-radius:11px;margin:12px auto}.label{font-size:12px;color:#506784;font-weight:700;letter-spacing:.1em}.copy{font-size:17px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;margin:7px 0 2px}#jp{font-family:"Yu Gothic UI","Meiryo",sans-serif;font-size:19px}.pt{border-color:#80afc9}.pt .label{color:#096b8c}textarea{resize:vertical;width:100%;padding:10px 0;min-height:80px;border:0;font-size:18px;line-height:1.45}textarea:focus{outline:none}.pt:focus-within{box-shadow:0 0 0 2px #2283a4}footer{margin:14px auto;flex-wrap:wrap}#save{background:#086c89;color:white;border:0;padding:12px 24px}#save:hover{background:#064c6c}.link{border:0;color:#006789;background:transparent;padding:4px 0}.error{color:#aa2a22}#msg{font-weight:600}#compare{background:#fef8e8;border-color:#e9d8b6}del{background:#ffe0df;margin-right:6px;color:#902b35}ins{background:#d2f3df;color:#0b5c4d;text-decoration:none}img{display:block;max-width:100%;max-height:340px;background:#253959;margin:10px auto;object-fit:contain}#photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}#photos div:last-child{grid-column:1/-1}#photos img{cursor:zoom-in}#photos .zoom{grid-column:1/-1}#photos .zoom img{max-height:none;cursor:zoom-out}#photos:empty{display:none}[hidden]{display:none!important}.status{color:#067556;font-size:13px}kbd{font:12px Consolas}#count{display:flex;justify-content:space-between}#editor{min-width:0}#file{font-size:13px;overflow-wrap:anywhere}#more{margin:14px}#info{padding:32px}#msg{font-size:14px}label{cursor:pointer}
+@media(max-width:800px){.app{height:auto;display:block}aside{height:300px}.tools{padding:11px;gap:6px}header{padding:0 14px}header small,#file{display:none}.pane{padding:16px}.box{padding:12px}footer{gap:8px}.row{flex-wrap:wrap}header span{font-size:12px}}
+__TEMAS__
+</style>
+<header><b>Fate Café</b><span>Fate/EXTRA Record &nbsp; / &nbsp; Revisão</span><small id="summary">Abrindo os arquivos locais...</small><select aria-label="Tema" id="theme"><option value="system">Tema do sistema</option><option value="night">Noturno</option><option value="day">Claro</option><option value="black">Alto contraste · preto</option><option value="white">Alto contraste · branco</option></select></header>
+<div class="app"><aside><div class="tools">
+<input id="q" type="search" aria-label="Buscar trecho ou chave" placeholder="Buscar em JP, EN, PT-BR ou pelo ID">
+<div class="row"><select id="scope" aria-label="Pasta"><option value="">Todas as pastas</option></select></div>
+<select id="state" aria-label="Filtro"><option value="">Todos os textos</option><option value="pt">Com tradução</option><option value="blank">Sem tradução</option><option value="changed">Diferentes do último patch</option><option value="session">Editados nesta sessão</option></select>
+<small id="count"></small></div><div id="list"></div></aside>
+<main class="pane" id="pane"><div id="info">Lendo os textos do projeto...</div>
+<div id="editor" hidden>
+<div class="row"><a id="path" title="Abrir esta linha no VS Code"></a><button id="prev" class="push" title="Anterior">←</button><button id="next" title="Próxima">→</button></div>
+<div class="row"><h1 id="id"></h1><button class="link" id="copy">Copiar ID</button><span class="status push" id="status"></span></div>
+<small id="context"></small><div id="photos"></div>
+<section id="sources"><div class="box"><div class="label">JP · JAPONÊS</div><p class="copy" id="jp" lang="ja"></p></div>
+<div class="box"><div class="label">EN · INGLÊS</div><p class="copy" id="en" lang="en"></p></div></section>
+<div class="box pt"><div class="row"><label for="pt" class="label">PT-BR · SUA REVISÃO</label><span id="level" class="push"></span><small id="length"></small></div>
+<textarea rows="2" id="pt" spellcheck="true" placeholder="Digite a tradução aqui"></textarea>
+<div class="row"><small id="breaks"></small><button id="pattern" class="push link">Inserir estrutura do EN</button></div></div>
+<div id="compare" class="box" hidden><div class="label">ÚLTIMO PATCH → PROPOSTA</div><p class="copy" id="diff"></p></div>
+<div class="row"><button id="toggle">Comparar com o patch</button><button id="cancel" class="link push">Desfazer digitação</button></div>
+<section class="box" id="sim">
+<div class="row"><span class="label">PRÉVIA DA CAIXA</span><select aria-label="Perfil da caixa" id="profile"><option value="auto">Automático</option></select><select id="page" aria-label="Página simulada" hidden></select></div>
+<p id="measure" role="status"></p><div id="stage"><canvas id="canvas" aria-label="Texto simulado na caixa"></canvas></div><small id="legend"></small>
+<details><summary>Ajustar caixa, nome e variantes</summary>
+<div class="row spec"><label>Largura <input id="width" type="number" min="16" max="5000"></label>
+<label>Linhas <input id="rows" type="number" min="1" max="24"></label>
+<label>Fonte <input id="font" type="number" min="6" max="160"></label>
+<label>Espaçamento ‰ <input id="spacing" type="number" min="0" max="200"></label>
+<label><input type="checkbox" id="simulate" checked> Simular quebra automática</label></div>
+<div class="row spec"><label>Protagonista <input id="hero" size="17" maxlength="65" value="Kishinami Hakuno"></label>
+<label>Outros campos <input id="replacement" size="15" maxlength="70" value="Efeito especial"></label>
+<select id="variant" aria-label="Variante"><option value="max">Variante mais larga</option><option value="0">Masculino / 0</option><option value="1">Feminino / 1</option><option value="2">Alternativa 2</option></select></div>
+<small>As bordas tracejadas indicam a área prevista. O texto que ultrapassa o limite fica em vermelho. Ajustes da prévia não mudam o jogo.</small>
+</details></section>
+<footer><span id="msg" role="status"></span><span class="push hint"><kbd>Ctrl + S</kbd></span><button id="save">Salvar no arquivo</button></footer>
+<small>Salvar altera só a linha PT-BR. O jogo recebe as mudanças na próxima compilação.</small>
+</div></main></div>
+<script>
+const $=s=>document.getElementById(s), H={'X-Local':'__CHAVE__'}, nf=n=>n.toLocaleString('pt-BR')
+const clean=s=>s.replaceAll('\r',''), visible=s=>s.replace(/<[^>]*>/g,' ').replace(/[|\s]+/g,' ').trim()
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim()
+let data=[],hits=[],cur=null,lim=100,pending=false,timer,session=new Set()
+const changed=r=>r[6]!==null && clean(r[5])!==clean(r[6]), dirty=()=>cur&&$('pt').value!==clean(cur[5])
+const confirmMove=()=>!pending&&(!dirty()||confirm('Descartar a digitação ainda não salva?'))
+function msg(s,bad=false){$('msg').className=bad?'error':'status';$('msg').textContent=s}
+function index(r){r[9]=norm([r[0],r[1],...r.slice(3,6).map(visible),r[7]].join(' '))}
+function list(){
+ let frag=document.createDocumentFragment()
+ for(let r of hits.slice(0,lim)){
+   let b=document.createElement('button');b.className='item'+(cur===r?' active':'')+(changed(r)?' changed':'')
+   let c=document.createElement('small'),t=document.createElement('span');c.textContent=(changed(r)?'● ':'')+r[0]
+   t.textContent=visible(r[5]||r[4]||r[3])||'Sem tradução';b.append(c,t);b.onclick=()=>{if(cur!==r&&confirmMove())show(r)}
+   frag.append(b)
+ }
+ if(hits.length>lim){let b=document.createElement('button');b.id='more';b.textContent='Mostrar mais';b.onclick=()=>{lim+=100;list()};frag.append(b)}
+ $('list').replaceChildren(frag);$('count').textContent=nf(hits.length)+' resultados'
+}
+function filter(){
+ let query=norm($('q').value),scope=$('scope').value,st=$('state').value
+ hits=data.filter(r=>(!query||r[9].includes(query))&&r[1].startsWith(scope)&&(!st||(st==='pt'?!!r[5]:st==='blank'?!r[5]:st==='changed'?changed(r):session.has(r[0]))))
+ lim=100
+ if(!dirty()&&!pending){show(hits[0]||null);$('list').scrollTop=0}else list()
+}
+function show(r){
+ cur=r;$('info').hidden=!!r;$('editor').hidden=!r;$('info').textContent='Nenhum resultado. Tente um trecho menor ou outra pasta.'
+ list();if(!r)return
+ const [id,path,line,jp,en,pt,ref,context]=r
+ $('path').textContent=path+' · linha '+line;$('path').href='vscode://file/__RAIZ__/'+path+':'+line;$('id').textContent=id;$('context').textContent=context||'Sem identificação de cena'
+ $('jp').textContent=jp||'Fonte JP indisponível neste computador';$('en').textContent=en||'Fonte EN indisponível neste computador'
+ $('pt').value=clean(pt);$('compare').hidden=true;$('toggle').disabled=ref===null;$('toggle').textContent='Comparar com o patch'
+ $('pattern').hidden=!!pt||!en;$('prev').disabled=hits.indexOf(r)<1;$('next').disabled=hits.indexOf(r)===hits.length-1
+ let art=path.startsWith('Imagens/');$('sources').hidden=art;$('photos').replaceChildren()
+ if(art){
+  $('context').textContent='Rótulo da imagem · as prévias mostram a última renderização.'
+  let num=Number(id.split('_')[1])
+  for(let [l,label] of (num>=2000?[['ja','JP'],['en','EN'],['pt','PT-BR']]:[['en','Original compartilhado'],['pt','PT-BR']])){
+   let box=document.createElement('div'),im=document.createElement('img');box.textContent=label
+   im.alt='Prévia local';im.onerror=()=>{im.remove();box.append(' · sem prévia local')};im.src='/imagem/'+num+'/'+l
+   im.onclick=()=>box.classList.toggle('zoom');box.append(im);$('photos').append(box)
+  }
+ }
+ msg('');update();$('pane').scrollTop=0
+}
+function update(){
+ if(!cur)return
+ let v=$('pt').value,n=v.split('\n').length-1
+ $('status').textContent=dirty()?'Não salvo':changed(cur)?'Salvo · aguarda compilação':''
+ $('length').textContent=v.length+' caracteres';$('breaks').textContent='Quebras de linha '+n+' / '+cur[8]
+ $('breaks').className=n===cur[8]?'':'error'
+ $('pt').style.height='auto';$('pt').style.height=Math.min(510,$('pt').scrollHeight+8)+'px'
+ simular();$('cancel').disabled=!dirty()||pending;$('save').disabled=!dirty()||pending
+ if(!$('compare').hidden){
+  let a=clean(cur[6]||cur[4]),i=0,j=0
+  while(i<a.length&&a[i]===v[i])i++
+  while(j<Math.min(a.length,v.length)-i&&a.at(-1-j)===v.at(-1-j))j++
+  let d=document.createElement('del'),u=document.createElement('ins')
+  d.textContent=a.slice(i,a.length-j);u.textContent=v.slice(i,v.length-j)
+  $('diff').replaceChildren(a.slice(0,i),d,u,a.slice(a.length-j))
+  if(a===v)$('diff').textContent='Sem mudanças.'
+ }
+}
+async function save(){
+ if(!cur||!dirty()||pending)return
+ pending=true;$('pt').readOnly=true;update()
+ try{
+  let res=await fetch('/salvar',{method:'POST',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({id:cur[0],antes:cur[5],texto:$('pt').value})})
+  let j=await res.json();if(!res.ok)throw Error(j.erro||'Não foi possível salvar.')
+  cur[5]=j.texto;index(cur);session.add(cur[0]);list();msg('Salvo no arquivo PT-BR.');$('pattern').hidden=true
+ }catch(e){msg(e.message,true)}finally{pending=false;$('pt').readOnly=false;update()}
+}
+function step(by){if(!cur||!confirmMove())return;let i=hits.indexOf(cur)+by;if(!hits[i])return;lim=Math.max(lim,i+1);show(hits[i]);document.querySelector('.active')?.scrollIntoView({block:'nearest'})}
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
+$('q').oninput=()=>{clearTimeout(timer);timer=setTimeout(filter,150)}
+$('scope').onchange=$('state').onchange=filter
+$('pt').oninput=()=>{msg('');update()}
+$('toggle').onclick=()=>{$('compare').hidden=!$('compare').hidden;$('toggle').textContent=$('compare').hidden?'Comparar com o patch':'Ocultar comparação';update()}
+$('cancel').onclick=()=>{$('pt').value=clean(cur[5]);msg('');update()}
+$('pattern').onclick=()=>{if(!dirty()||confirm('Substituir sua digitação pela estrutura?')){$('pt').value=clean(cur[4]).replace(/<[^<>]*>|\{[^{}\n]+\}|%\d*\$?[sdiuf]|\[[A-Z_][A-Z_0-9.:/=-]*\]|\n|[^<\n{%\[]+|./g,m=>m==='\n'||/^[<{%\[]/.test(m)?m:'');update();$('pt').focus()}}
+$('copy').onclick=async()=>{await navigator.clipboard.writeText(cur[0]);msg('ID copiado.')}
+$('save').onclick=save
+window.onbeforeunload=e=>{if(dirty()){e.preventDefault();e.returnValue=''}}
+document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.key.toLowerCase()==='s'){e.preventDefault();save()}if(e.altKey&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(e.key==='ArrowDown'?1:-1)}})
+fetch('/dados',{headers:H}).then(x=>x.json()).then(rows=>{
+ data=rows;let folders=new Set()
+ for(let r of data){index(r);folders.add(r[1].split('/').slice(0,2).join('/')+(r[1].split('/').length>2?'/':''))}
+ data.sort((a,b)=>Number(a[1].startsWith('Imagens/'))-Number(b[1].startsWith('Imagens/')))
+ for(let f of [...folders].sort())$('scope').add(new Option(f.replace(/\/$/,''),f))
+ $('summary').textContent=nf(data.length)+' entradas · arquivos locais'
+ filter()
+}).catch(e=>{$('info').textContent='Falha ao carregar. Reinicie o painel. '+e.message})
+__SIMULADOR__
+</script></html>

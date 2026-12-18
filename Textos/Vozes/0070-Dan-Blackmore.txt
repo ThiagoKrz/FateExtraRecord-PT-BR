@@ -1,0 +1,9 @@
+AV_0070_02_0000 = Vou acertar em cheio.
+AV_0070_02_0001 = Alvo na mira.
+AV_0070_02_0002 = Deriva e elevação, conferidas.
+AV_0070_03_0000 = Fogo de supressão...
+AV_0070_03_0001 = Vou inutilizar seu braço dominante.
+AV_0070_03_0002 = Não vou permitir.
+BV_0070_03_0020 = Pense com calma.
+BV_0070_03_0021 = Ainda está ponderando?
+BV_0070_03_0022 = Já pôs as ideias em ordem?

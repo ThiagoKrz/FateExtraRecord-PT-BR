@@ -1,0 +1,32 @@
+ITEM_0002_0002 = Anel de invasão
+ITEM_0002_0003 = Brincos de reparo
+ITEM_0002_0004 = Amuleto de truques
+ITEM_0002_0005 = Emblema da rapidez
+ITEM_0002_0007 = Emblema da purificação
+ITEM_0002_0008 = Bolsa de seleção
+ITEM_0002_0014 = Brincos do guardião
+ITEM_0002_0016 = Artefato de captura da Rin
+ITEM_0002_0019 = Brincos de barreira
+ITEM_0002_0021 = Emblema de golpes sucessivos
+ITEM_0002_0023 = Broche Demonica
+ITEM_0002_EFFECT_0002 = <color=YELLOW>[Artefato Místico] Attack(6); 3 MP</color>
+ITEM_0002_EFFECT_0003 = <color=YELLOW>[Artefato Místico] Restore(); 3 MP</color>
+ITEM_0002_EFFECT_0004 = <color=YELLOW>[Artefato Místico] Change(1,2); 5 MP</color>
+ITEM_0002_EFFECT_0005 = <color=YELLOW>[Artefato Místico] Increase(AP); 6 MP</color>
+ITEM_0002_EFFECT_0007 = <color=YELLOW>[Artefato Místico] SysClean(All); 9 MP</color>
+ITEM_0002_EFFECT_0008 = <color=YELLOW>[Artefato Místico] Draw(Select); 15 MP</color>
+ITEM_0002_EFFECT_0014 = <color=YELLOW>[Artefato Místico] Draw(Guard,3); 5 MP</color>
+ITEM_0002_EFFECT_0016 = Permite usar o Code Cast “<commandname=MaWma_EC_1>”.
+ITEM_0002_EFFECT_0019 = <color=YELLOW>[Artefato Místico] Firewall(20); 3 MP</color>
+ITEM_0002_EFFECT_0021 = <color=YELLOW>[Artefato Místico] Double(Chain); 8 MP</color>
+ITEM_0002_EFFECT_0023 = <color=YELLOW>[Artefato Místico] Weaken(10); 5 MP</color>
+ITEM_0002_TEXT_0002 = Permite usar um Code Cast que causa 6 pontos de dano fixo a um inimigo.
+ITEM_0002_TEXT_0003 = Permite usar um Code Cast que remove efeitos negativos que reduzem o dano causado ou aumentam o dano recebido.
+ITEM_0002_TEXT_0004 = Permite usar um Code Cast para descartar 1 carta da mão e comprar 2.
+ITEM_0002_TEXT_0005 = Permite usar um Code Cast que concede 1 AP.
+ITEM_0002_TEXT_0007 = Permite usar um Code Cast para remover da mão os Comandos NEGATIVE e comprar o mesmo número de cartas.
+ITEM_0002_TEXT_0008 = Permite usar um Code Cast para escolher 1 carta da pilha de compra e adicioná-la à mão.
+ITEM_0002_TEXT_0014 = Permite usar um Code Cast para adicionar à mão até 3 Comandos de Defesa das pilhas de compra e de descarte.
+ITEM_0002_TEXT_0019 = Permite usar um Code Cast que dá ao usuário 20 de Barreira e reduz sua Queimadura em 5.
+ITEM_0002_TEXT_0021 = Permite usar um Code Cast que faz o próximo Comando de CHAIN ser ativado duas vezes.
+ITEM_0002_TEXT_0023 = Permite usar um Code Cast que reduz temporariamente em 10 o dano causado por todos os inimigos.

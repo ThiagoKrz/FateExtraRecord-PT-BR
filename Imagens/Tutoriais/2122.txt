@@ -1,0 +1,10 @@
+TUT_2122_001 = Fim do turno
+TUT_2122_002 = ATAQUE
+TUT_2122_003 = Nv. 1
+TUT_2122_004 = Golpe no pulso
+TUT_2122_005 = ATAQUE
+TUT_2122_006 = Nv. 1
+TUT_2122_007 = Higanbana Sesshōseki
+TUT_2122_008 = [Gasto] [Retenção]
+TUT_2122_009 = 13 de dano a todos
+TUT_2122_010 = os inimigos.

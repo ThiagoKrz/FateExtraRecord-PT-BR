@@ -1,0 +1,24 @@
+{
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "files.trimTrailingWhitespace": false,
+  "editor.wordWrap": "on",
+  "editor.unicodeHighlight.nonBasicASCII": false,
+  "editor.renderWhitespace": "boundary",
+  "editor.acceptSuggestionOnEnter": "off",
+  "search.exclude": {
+    "**/apoio/**": true,
+    "**/.local/**": true,
+    "**/.vscode/**": true,
+    "**/*.md": true,
+    "**/*.cmd": true
+  },
+  "files.exclude": {
+    "**/.local": true,
+    "**/__pycache__": true,
+    "apoio": true
+  },
+  "files.associations": {
+    "*.txt": "plaintext"
+  }
+}
