@@ -1,3 +1,3 @@
-EVENT_01_21_01_0010 = Ora, se não é o Mestre sem memória! Por acaso conseguiu uns <color=RED>materiais de troca</color> derrotando inimigos na Arena?
-EVENT_01_21_01_0020 = Materiais de troca são uma maravilha! Como o nome diz, é só trazer pra cá que você pode trocar por PPT.
-EVENT_01_21_01_0030 = Não adianta ficar guardando esses materiais, então, sempre que encontrar algum, traga pra cá e encha os bolsos de PPT!
+EVENT_01_21_01_0010 = Ora, o Mestre sem memória! Por acaso achou uns <color=RED>materiais de troca</color> ao derrotar inimigos na Arena?
+EVENT_01_21_01_0020 = O nome já diz: material de troca. Traz aqui e eu troco por PPT. Que beleza, né?
+EVENT_01_21_01_0030 = Guardar isso não serve pra nada. Achou mais? Traz tudo pra cá e enche os bolsos de PPT!
