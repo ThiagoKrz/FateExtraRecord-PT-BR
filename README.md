@@ -2,7 +2,9 @@
 
 Tradução de fãs em português brasileiro para a demo de PC, build 26911277. Aqui ficam os textos em revisão, os rótulos das imagens e o painel local. Há spoilers e material de capítulos posteriores. Para trabalhar com a equipe, use Git, Python 3.10 ou mais recente e, se preferir, VS Code.
 
-[Como colaborar](#revisão-em-equipe) · [Divisão da revisão](REVISORES.md) · [Configurar JP e EN](#fontes-locais)
+[Como colaborar](#revisão-em-equipe) · [Divisão da revisão](REVISORES.md) · [JP e EN incluídos](#referências)
+
+**Início rápido no VS Code** — Clone o projeto, crie sua branch pelo nome da branch no canto inferior esquerdo e aperte **Ctrl+Shift+B**. O painel abre no navegador com os três idiomas. Busque `EVENT_00_01_01_0010` para conferir. Basta ter Git e Python 3.10+ no PATH. Você pode revisar sem instalar a demo.
 
 ## Durante a partida
 
@@ -62,8 +64,8 @@ Anote sua frente em [REVISORES.md](REVISORES.md). Use uma branch por frente e al
 
 Execute `python -X utf8 apoio/revisao.py` ou a tarefa **Validar textos e imagens** no VS Code. Confira o diff antes de enviar. O painel cria cópias locais em `.local/historico`. O servidor só escuta no próprio computador. Pare com Ctrl+C no terminal.
 
-## Fontes locais
+## Referências
 
-Use Python 3.10 ou superior. Na máquina de montagem, as fontes e prévias já são encontradas nas pastas locais. As prévias também usam Pillow. Em outros computadores o painel funciona em PT-BR sem os originais. Para mostrar JP e EN, execute `python -X utf8 apoio/fontes.py "caminho/para/Localization/Game"` com a cópia local da demo 26911277 já extraída. As subpastas ja e en precisam conter Game.locres. A configuração só grava um caminho local depois de verificar os dois hashes. O comparativo com o patch e as prévias de imagem dependem dos arquivos da máquina de montagem.
+O painel e a busca por terminal consultam as 45.809 entradas de texto em japonês e inglês da demo 26911277 pelo ID. O arquivo `apoio/referencias.jsonl` é somente para consulta. A tarefa **Validar textos e imagens** verifica a integridade dele. Edite apenas os campos PT-BR.
 
-A pasta de trabalho contém textos PT-BR, identificadores, posições de rótulos e ferramentas de revisão. Mantenha originais, referências brutas, artes, modelos, trilhas, dublagem, vídeos, fontes tipográficas, pacotes, chaves e backups fora do Git. A lista de inclusão é fechada. Não use git add -f. Para adicionar arquivos ao projeto, revise a lista e o catálogo primeiro.
+Os 454 rótulos de imagens são separados. As prévias de imagens e a comparação com o patch dependem dos arquivos da máquina de montagem. Mantenha pacotes, arquivos binários originais, artes, modelos, trilhas, dublagem, fontes e backups fora do Git. A lista de inclusão é fechada. Não use git add -f. Para adicionar arquivos ao projeto, revise a lista e o catálogo primeiro.

@@ -131,7 +131,7 @@ fetch('/dados',{headers:H}).then(x=>x.json()).then(rows=>{
  for(let r of data){index(r);folders.add(r[1].split('/').slice(0,2).join('/')+(r[1].split('/').length>2?'/':''))}
  data.sort((a,b)=>Number(a[1].startsWith('Imagens/'))-Number(b[1].startsWith('Imagens/')))
  for(let f of [...folders].sort())$('scope').add(new Option(f.replace(/\/$/,''),f))
- $('summary').textContent=nf(data.length)+' entradas · arquivos locais'
+ $('summary').textContent=nf(data.length)+' entradas · JP e EN incluídos'
  filter()
 }).catch(e=>{$('info').textContent='Falha ao carregar. Reinicie o painel. '+e.message})
 __SIMULADOR__

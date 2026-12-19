@@ -284,6 +284,7 @@
 !/Textos/Vozes/4010-Mini-Shinji.txt
 !/Textos/Vozes/Servos-comuns.txt
 !/apoio/estrutura.json
+!/apoio/referencias.jsonl
 !/apoio/faixas.tsv
 !/apoio/fontes.py
 !/apoio/guias.tsv

@@ -64,25 +64,28 @@ def simples(t):
     t=unicodedata.normalize('NFD',t.casefold())
     return ' '.join(''.join(c for c in t if not unicodedata.combining(c)).split())
 
+def referencias(pontos):
+    arquivo=ROOT/'apoio/referencias.jsonl'
+    buf=arquivo.read_bytes().replace(b'\r\n',b'\n')
+    if hashlib.sha256(buf).hexdigest()!='81b3890b1199b7e849b2eb3a19d0d8bd54877c5a29d2f13d2a847df801db394e':
+        raise ValueError('As referências JP e EN foram alteradas. Restaure apoio/referencias.jsonl pelo Git.')
+    fontes={}
+    for linha in buf.split(b'\n'):
+        if linha:
+            k,jp,en=json.loads(linha)
+            fontes[k]={'jp':jp,'en':en}
+    if fontes.keys()!={k for k,(rel,_,_) in pontos.items() if rel.startswith('Textos/')}:
+        raise ValueError('O catálogo de textos difere das referências JP e EN.')
+    return fontes
+
 def consultar(pontos,termo):
-    # O cache externo e as referências nunca são copiados para a árvore do Git.
-    base=ROOT.parent/'versoes/demo-4379410-26911277/base'
-    externo=ROOT/'.local/base'
-    if externo.exists():base=externo
     termo=termo.strip()
     if not termo:return
     exato=termo.replace(r'\u3000','\u3000')
     alvo=simples(termo)
-    achados={k for k,(_,_,v) in pontos.items() if alvo and (alvo in simples(v) or alvo in simples(codigo(k)))}
-    fontes={}
-    for p in sorted(base.rglob('*.jsonl')):
-        for l in p.read_text('utf-8-sig').splitlines():
-            r=json.loads(l)
-            k=r['key']
-            if k not in pontos:continue
-            if k==exato or k in achados or (alvo and any(alvo in simples(r[x]) for x in ('jp','en'))):
-                fontes[k]=r
-                achados.add(k)
+    fontes=referencias(pontos)
+    achados={k for k,(_,_,v) in pontos.items() if alvo and
+             any(alvo in simples(s) for s in (v,codigo(k),*fontes.get(k,{}).values()))}
     if exato in pontos:achados={exato}
     for k in sorted(achados)[:40]:
         rel,n,t=pontos[k]
@@ -91,11 +94,11 @@ def consultar(pontos,termo):
             for f in ('jp','en'):print(f.upper(),mostrar(fontes[k][f]))
         print('PT',mostrar(t) or '(pendente)')
     print(len(achados),'resultado(s). Até 40 por busca.')
-    if not base.exists():print('Sem base local JP/EN. A busca consultou apenas o projeto PT-BR.')
 
 if __name__=='__main__':
     try:
         dados=ler()
+        if len(sys.argv)==1:referencias(dados)
         if len(sys.argv)>1:consultar(dados,' '.join(sys.argv[1:]))
         else:
             textos=[t for rel,n,t in dados.values() if rel.startswith('Textos/')]

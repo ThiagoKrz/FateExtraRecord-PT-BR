@@ -38,7 +38,8 @@ def base():
 def estado():
     pontos=ler()
     meta={k:reg for linhas in ler_json(A/'estrutura.json').values() for k,*reg in linhas}
-    fontes=base()
+    from revisao import referencias
+    fontes=referencias(pontos)
     cenas={}
     if (R/'locutores.tsv').exists():
         with (R/'locutores.tsv').open(encoding='utf-8-sig') as f:
@@ -69,8 +70,9 @@ def estado():
         medidas[key]=[int(cw),int(ch),int(ch)]
     dados=[]
     for k,(rel,n,t) in pontos.items():
-        jp=fontes.get('ja',{}).get(k,'')
-        en=fontes.get('en',{}).get(k,'')
+        par=fontes.get(k,{})
+        jp=par.get('jp','')
+        en=par.get('en','')
         dados.append([k,rel,n,jp,en,t,patch.get(k,'' if patch else None),cenas.get(k,''),meta[k][1],None,medidas.get(k)])
     return pontos,meta,dados,imagens
 
