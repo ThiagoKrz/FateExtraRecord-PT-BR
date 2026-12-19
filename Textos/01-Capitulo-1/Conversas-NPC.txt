@@ -255,7 +255,7 @@ NPC_01_0370_0010 = Parece que abrir um novo andar no quarto dia é regra na Guer
 NPC_01_0370_0010_00 = Como bom membro da elite, já consegui a Chave Criptográfica.|É melhor você se apressar também, para evitar a desclassificação.
 NPC_01_0371_0010 = Um participante disse que veio da Itália. Eu sou do norte da Europa.|Você... é do Oriente?
 NPC_01_0371_0020 = Os avatares genéricos são todos parecidos|e todo mundo se entende sem problema...|Mas parece que, na verdade, tem gente de vários países aqui.
-NPC_01_0371_0020_00 = ... Agora, como será que fazem pra traduzir tudo na mesma hora?|Mesmo sabendo que estamos num mundo virtual,|o mistério só aumenta.
+NPC_01_0371_0020_00 = ... Mas como traduzem tudo tão depressa?|Mesmo num mundo virtual,|o mistério só aumenta.
 NPC_01_0373_0010 = Desde que a guerra começou, ando meio tonto.|Não conseguia entender por quê...
 NPC_01_0373_0010_00 = Segundo a <color=BLUE>Matou Sakura</color>, da enfermaria,|é uma coisa chamada enjoo digital.|Ela me receitou um remédio que, segundo ela, é muito bom.
 NPC_01_0373_0010_01 = Mas que tipo de remédio será esse...?

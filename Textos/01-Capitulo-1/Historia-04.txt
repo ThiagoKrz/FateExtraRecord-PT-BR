@@ -40,7 +40,7 @@ EVENT_01_04_09_0020_03 = Confirmo com um aceno.<keywait>||Com o Selo de Comando,
 EVENT_01_04_09_0040 = Antes de terminar, me permita mais uma pergunta indiscreta.|Você faz ideia de quem eu sou?
 EVENT_01_04_09_0040_00 = Não sei.<Voice=SC_PLYR_EVENT_01_04_09_0040_00_A>|Nem quero saber.<Voice=SC_PLYR_EVENT_01_04_09_0040_00_B>|Na verdade, sei.<Voice=SC_PLYR_EVENT_01_04_09_0040_00_C>
 EVENT_01_04_09_0040_01 = Então aproveite pra me conhecer.|Sou ninguém menos que a <color=RED>Curadora Mamechi</color>!|Uma raridade aqui na Igreja: uma NPC da organização com nome próprio!
-EVENT_01_04_09_0040_02 = Ora, ora! Fiquei famosa, pelo visto.|Isso mesmo, sou a <color=RED>Curadora Mamechi</color>.|Uma raridade aqui na Igreja: uma NPC da organização com nome próprio.
+EVENT_01_04_09_0040_02 = Ora, ora! Fiquei famosa, pelo visto.|Isso mesmo, sou a <color=RED>Curadora Mamechi</color>.|Uma NPC da administração com nome! Raro por aqui!
 EVENT_01_04_09_0040_04 = Tenho autorização pra contar <color=RED>curiosidades</color> aos participantes.|Meu único defeito é que às vezes solto umas coisas que podem quebrar a imersão.|Se der vontade, apareça pra conversar!
 EVENT_01_04_10_0030_00 = Sou uma raridade aqui na Igreja: uma NPC da organização com nome próprio.|A <color=RED>Curadora Mamechi</color>!
 EVENT_01_04_10_0030_01 = Tenho autorização pra contar <color=RED>curiosidades</color> aos participantes.|Meu único defeito é que às vezes solto umas coisas que podem quebrar a imersão.|Se der vontade, apareça pra conversar!

@@ -60,7 +60,7 @@ EVENT_00_05_03_0120 = A irmã mais nova do Shinji...?<Voice=SC_PLYR_EVENT_00_05_
 EVENT_00_05_04_0010 = Sim. Mas esse era só o meu papel nas preliminares.|O <color=BLUE>Matou Shinji-san</color> e eu|não somos irmãos de verdade.
 EVENT_00_05_05_0010 = Fico um pouquinho triste que tenha se esquecido.|Eu fazia o papel de irmã mais nova do <color=BLUE>Matou Shinji-san</color>.|Meu nome é <color=BLUE>Matou Sakura</color>.
 EVENT_00_05_06_0010 = Enfim, que bom que você melhorou. Você desmaiou assim que chegou ao local da fase principal. Fiquei preocupada, sabia?
-EVENT_00_05_06_0020 = Eu, Matou Sakura, sou uma IA criada para administrar este lugar. Se tiver alguma dificuldade ou se não entender alguma coisa, por favor, pode me falar.
+EVENT_00_05_06_0020 = Eu, Matou Sakura, sou uma IA criada para administrar este lugar.|Se tiver alguma dificuldade ou se não entender alguma coisa,|por favor, pode me falar.
 EVENT_00_05_06_0030 = Quem era aquela garota de vermelho?<Voice=SC_PLYR_EVENT_00_05_06_0030_A>|Uma IA da administração?<Voice=SC_PLYR_EVENT_00_05_06_0030_B>|Onde estou?<Voice=SC_PLYR_EVENT_00_05_06_0030_C>
 EVENT_00_05_06_0031 = Quem era aquele cara metido?<Voice=SC_PLYR_EVENT_00_05_06_0031_A>|Uma IA da administração?<Voice=SC_PLYR_EVENT_00_05_06_0031_B>|Onde estou?<Voice=SC_PLYR_EVENT_00_05_06_0031_C>
 EVENT_00_05_06_0032 = Quem era aquela mulher com orelhas de bicho?<Voice=SC_PLYR_EVENT_00_05_06_0032_A>|Uma IA da administração?<Voice=SC_PLYR_EVENT_00_05_06_0032_B>|Onde estou?<Voice=SC_PLYR_EVENT_00_05_06_0032_C>
@@ -97,7 +97,7 @@ EVENT_00_05_13_0060 = Agora há pouco vi alguém que me pareceu ser|o mundialmen
 EVENT_00_05_13_0070 = A que organização você pertence?|Ou entrou na competição por conta própria?
 EVENT_00_05_13_0080 = Organização?<Voice=SC_PLYR_EVENT_00_05_13_0080_A>|Por conta própria?<Voice=SC_PLYR_EVENT_00_05_13_0080_B>|Não sei<Voice=SC_PLYR_EVENT_00_05_13_0080_C>
 EVENT_00_05_14_0010 = Ah! Então é esse o famoso truque oriental? Em vez de abrir a barriga, fecha a boca! A luta já começou e você não vai soltar nem uma informação, certo?
-EVENT_00_05_14_0020 = Pois eu não faço segredo. Pertenço a certa organização de certo país.|Mas, pelo visto, todos os companheiros que entraram comigo foram eliminados...
+EVENT_00_05_14_0020 = Pois eu não faço segredo. Pertenço a certa organização de certo país.|Mas, pelo visto, todos os companheiros que entraram comigo|foram eliminados...
 EVENT_00_05_14_0030 = Paciência! Para que minha gloriosa pátria restaure a Justiça,|eu mesmo conquistarei o Santo Graal, sozinho!
 EVENT_00_05_14_0040 = Convém que você também saiba. Quem usa um <color=RED>hábito preto</color> como o meu é um <color=RED>NPC da administração</color> desta Guerra do Santo Graal.
 EVENT_00_05_14_0050 = Se falar com eles, vão explicar como funciona o sistema|e quais são as regras.|Procure um deles se tiver algum problema.
@@ -114,7 +114,7 @@ EVENT_00_05_17_0010 = ... Hein? Vai dizer que você não sabe o que é um Servo?
 EVENT_00_05_17_0020 = Ah, já sei! Quer repassar as informações, né?|Se fizer questão, até que eu posso te explicar|o que é um Servo...
 EVENT_00_05_17_0030 = Por favor<Voice=SC_PLYR_EVENT_00_05_17_0030_A>|... Pode deixar, já sei<Voice=SC_PLYR_EVENT_00_05_17_0030_B>
 EVENT_00_05_18_0010 = Um Servo é um <color=RED>Espírito Heroico do passado</color> invocado|pra dar a vitória ao seu Mestre nesta Guerra do Santo Graal.
-EVENT_00_05_18_0020 = Tem gente que faz tanta coisa em vida que passa pra história como herói ou grande personalidade. Quem conquista esse respeito das gerações futuras vira um Espírito Heroico.
+EVENT_00_05_18_0020 = Tem gente que faz tanta coisa em vida que passa pra história|como herói ou grande personalidade.|Quem conquista esse respeito das gerações futuras vira um Espírito Heroico.
 EVENT_00_05_18_0030 = Pois então, com o poder do Santo Graal, a Moon Cell,|dá pra recriar esses Espíritos Heroicos em formato digital.|É isso que são os Servos deste mundo.
 EVENT_00_05_18_0040 = E aí?|Já dá pra imaginar que tipo de herói pode virar Servo?
 EVENT_00_05_18_0050 = ... Tipo Tokugawa Ieyasu?<Voice=SC_PLYR_EVENT_00_05_18_0050_A>|Alguém como Napoleão?<Voice=SC_PLYR_EVENT_00_05_18_0050_B>|Que tal Francisco Xavier?<Voice=SC_PLYR_EVENT_00_05_18_0050_C>|Não sei<Voice=SC_PLYR_EVENT_00_05_18_0050_D>
@@ -122,7 +122,7 @@ EVENT_00_05_18_0051 = ... Tipo Oda Nobunaga?<Voice=SC_PLYR_EVENT_00_05_18_0051_A
 EVENT_00_05_18_0052 = ... Tipo Sakamoto Ryouma?<Voice=SC_PLYR_EVENT_00_05_18_0052_A>|Alguém como Jeanne d'Arc?<Voice=SC_PLYR_EVENT_00_05_18_0052_B>|Que tal Francisco Xavier?<Voice=SC_PLYR_EVENT_00_05_18_0052_C>|Não sei<Voice=SC_PLYR_EVENT_00_05_18_0052_D>
 EVENT_00_05_19_0010 = É um herói do seu país?|Então é isso aí!
 EVENT_00_05_19_0020 = Quem invoca uma figura dessas como Servo e a põe a seu serviço é o que a gente chama de Mestre. Ou seja, você.
-EVENT_00_05_19_0030 = Mas você já sabia disso, né?|Entrar na Guerra do Santo Graal sem saber o que é um Servo seria loucura demais.
+EVENT_00_05_19_0030 = Mas você já sabia disso, né?|Entrar na Guerra do Santo Graal sem saber o que é um Servo|seria loucura demais.
 EVENT_00_05_20_0010 = Isso, isso! É bem por aí! Até que você pega as coisas rápido, hein?
 EVENT_00_05_20_0020 = Quem invoca uma figura dessas como Servo e a põe a seu serviço é o que a gente chama de Mestre. Ou seja, você.
 EVENT_00_05_20_0030 = Mas você já sabia disso, né?|Entrar na Guerra do Santo Graal sem saber o que é um Servo|seria loucura demais.
@@ -143,13 +143,13 @@ EVENT_00_05_26_0010 = Ah! Você!|Você era da minha turma, né?
 EVENT_00_05_26_0020 = Parecia que a qualquer hora você ia se meter numa enrascada.|Sua professora aqui ficou preocupada, viu?|Ainda bem que passou pelas <color=RED>preliminares</color> em segurança!
 EVENT_00_05_26_0030 = ... Preliminares?<Voice=SC_PLYR_EVENT_00_05_26_0030_A>|Como assim?<Voice=SC_PLYR_EVENT_00_05_26_0030_B>
 EVENT_00_05_27_0010 = Ah, qual é! Deixa pra falar dormindo quando estiver na cama,|senão, quando pegar no sono,|não vai ter mais o que dizer!
-EVENT_00_05_27_0020 = Assim que se inscrevem nas preliminares, os magos que buscam o Santo Graal têm as lembranças apagadas e passam a levar uma vida comum lá na Academia Tsukumihara...
+EVENT_00_05_27_0020 = Assim que se inscrevem nas preliminares, os magos que buscam o Santo Graal|têm as lembranças apagadas e passam a levar uma vida comum|lá na Academia Tsukumihara...
 EVENT_00_05_27_0030 = Só quem desperta em meio àquela rotina de mentira|e recupera a noção de quem é|se torna Mestre e passa nas preliminares.
 EVENT_00_05_27_0040 = Aí, sim, devolvem as lembranças oficialmente|e a pessoa vem parar aqui,|no local da fase principal.
 EVENT_00_05_27_0050 = Isso mesmo! Quem diria, hein?|A própria vida na escola já era a prova|pela qual vocês tinham que passar pra chegar aqui!
 EVENT_00_05_27_0060 = Ahaha, olha só a professora aqui, toda orgulhosa|de explicar uma coisa que qualquer participante já sabe!
 EVENT_00_05_27_0070 = Parece que você pegou a última vaga, sabia?|Já que conseguiu entrar no último segundo,|dê a vida se for preciso, mas conquiste o Santo Graal, hein!
-EVENT_00_05_28_0010 = Assim que se inscrevem nas preliminares, os magos que buscam o Santo Graal têm as lembranças apagadas e passam a levar uma vida comum lá na Academia Tsukumihara...
+EVENT_00_05_28_0010 = Assim que se inscrevem nas preliminares, os magos que buscam o Santo Graal|têm as lembranças apagadas e passam a levar uma vida comum|lá na Academia Tsukumihara...
 EVENT_00_05_28_0020 = Só quem desperta em meio àquela rotina de mentira|e recupera a noção de quem é|se torna Mestre e passa nas preliminares.
 EVENT_00_05_28_0030 = Aí, sim, devolvem as lembranças oficialmente|e a pessoa vem parar aqui,|no local da fase principal.
 EVENT_00_05_28_0040 = Parece que você pegou a última vaga, sabia?|Já que conseguiu entrar no último segundo,|dê a vida se for preciso, mas conquiste o Santo Graal, hein!
@@ -330,7 +330,7 @@ EVENT_00_05_58_0030 = Cada um invade a SE.RA.PH por conta própria.|Aqui não te
 EVENT_00_05_58_0040 = A Guerra do Santo Graal é o que há de melhor|nesse tipo de jogo.|Alguém sem memória só atrapalha, mas...
 EVENT_00_05_58_0050 = Já que chegou até aqui, por que não entra,|perde e vai pra casa?|Pode até render uma boa lembrança.
 EVENT_00_05_58_0060 = Nem se preocupa, o título já é meu.|Quando eu conseguir o Santo Graal, até deixo você tocar nele.|Em consideração à amizade que programaram pra gente.
-EVENT_00_05_58_0070 = Quem é aquele almofadinha?|Como ousa falar com tamanha grosseria com meu Mestre? Sei que é infantil de minha parte, mas isso não posso deixar passar.
+EVENT_00_05_58_0070 = Quem é aquele almofadinha?|Como ousa falar com tamanha grosseria com meu Mestre?|Sei que é infantil de minha parte, mas isso não posso deixar passar.
 EVENT_00_05_58_0071 = ... <color=BLUE>Matou Shinji</color>, é?|Pelo visto, há rostos que não mudam,|não importa onde se esteja.
 EVENT_00_05_58_0072 = Grrr! Aquele sujeito de camisa aberta!|Quem ele pensa que é pra insultar meu Mestre?!
 EVENT_00_05_58_0080 = Falar tudo o que lhe vem à cabeça...|Que falta de arte!|Vejo que há muito a corrigir naquele homem.
@@ -451,7 +451,7 @@ EVENT_00_05_68_0021 = Vejamos. Será melhor começar explicando o que é o <colo
 EVENT_00_05_68_0022 = Mestre, já ouviu falar do <color=RED>Santo Graal</color>?|Aquele que dizem ter recolhido o sangue de um ser venerável|e que realiza qualquer desejo...
 EVENT_00_05_68_0030 = O Santo Graal... Se bem me lembro, é uma espécie de símbolo|que aparece com frequência nas lendas da Europa Ocidental.<keywait>||Uma <color=RED>relíquia sagrada</color> famosa pelas histórias do rei Artur e sua busca.|Um tesouro lendário capaz de realizar qualquer milagre...<keywait>||Acho que era isso.
 EVENT_00_05_68_0040 = Ora, mesmo sem memória, conhece bem as lendas antigas!|Umu!|Isso nos poupa tempo.
-EVENT_00_05_68_0041 = Ora, se já conhece, melhor. Poupa trabalho.|Não se sabe se a lenda é verdadeira, mas dizem que o Santo Graal|é um milagre capaz de realizar desejos.
+EVENT_00_05_68_0041 = Ora, se já sabe, poupa-me trabalho.|Se é verdade ou não, reza a lenda que o Santo Graal|é um milagre capaz de realizar desejos.
 EVENT_00_05_68_0042 = Ah, como o meu Mestre sabe das coisas!|Em poucas palavras, a Guerra do Santo Graal é a disputa|entre os Wizards pela posse desse cálice.
 EVENT_00_05_68_0050 = A Guerra do Santo Graal, em sua forma original,|era um ritual em que os magos disputavam o Santo Graal,|a máquina onipotente que realiza desejos.
 EVENT_00_05_68_0051 = No passado, os magos instituíram um combate com regras próprias|para disputar um desses cálices.
@@ -549,7 +549,7 @@ EVENT_00_05_78_0041_00 = Mas...<Voice=SC_PLYR_EVENT_00_05_78_0041_00_A>|Posso co
 EVENT_00_05_78_0042_00 = Pois bem, Mestre, agora tenho uma coisa séria|e superimportante pra dizer.
 EVENT_00_05_78_0050 = Além do mais, não há Servo que me supere.|Sou sua companheira. Pode contar comigo à vontade.
 EVENT_00_05_78_0051 = Se for difícil acreditar, tudo bem.|Eu mesmo tenho certa aversão a quem sai por aí|dizendo "confie em mim" com a maior facilidade.
-EVENT_00_05_78_0052 = Pra falar a verdade, acho um tédio ficar fazendo joguinhos e sondando a outra pessoa.|Então vou ser direta desde o começo e dizer com todas as letras.
+EVENT_00_05_78_0052 = Não tenho paciência pra joguinhos e de ficar sondando os outros.|Então vou dizer logo com todas as letras.
 EVENT_00_05_78_0060 = Pode me chamar de <color=RED>Saber</color>.|Só Saber, sem cerimônia. Você é meu Mestre,|por isso lhe concedo esse privilégio.
 EVENT_00_05_78_0061 = Cada um decide por si em que acreditar.|Por isso, também não pretendo dizer "confie em mim".
 EVENT_00_05_78_0061_00 = Mas, se for possível...

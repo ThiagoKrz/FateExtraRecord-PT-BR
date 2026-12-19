@@ -280,7 +280,7 @@ SQ01_0081_0060 = É, a primeira vez foi só pra me livrar de um rival. Só que a
 SQ01_0081_0070 = Sabe o que me dá nos nervos?|Gente fraca, medíocre, que não serve pra nada|e mesmo assim quer aparecer.
 SQ01_0081_0080 = Quando vejo um desses, só penso: “Bem que podia morrer logo.”
 SQ01_0081_0090 = No mundo real era igualzinho. Só por serem mais velhos ou mais altos que eu, já se achavam no direito...
-SQ01_0081_0100 = Há quatro dias, quando o primeiro Mestre caiu na minha armadilha,|eu saquei uma coisa: aqui, no mundo virtual,|até matar alguém fica por isso mesmo.
+SQ01_0081_0100 = Há quatro dias, peguei um Mestre na armadilha|pela primeira vez e saquei que, no mundo virtual,|até matar alguém fica por isso mesmo.
 SQ01_0081_0110 = Aí imaginei um desses inúteis caindo direitinho no golpe,|morrendo feito um idiota,|cheio de desespero e arrependimento...
 SQ01_0081_0120 = E eu achei tão, tão divertido! Hihihihihihihi!!
 SQ01_0081_0120_00 = Por isso que eu falei com você. Você parecia a pessoa mais fraca daqui, e eu queria que morresse.
@@ -373,20 +373,20 @@ SQ01_0109_0021 = Bem... Assim que der uma pausa|na exploração da Arena, entreg
 SQ01_0109_0022 = Espada de bambu misteriosa na mão!|Quando pintar uma brecha,|vamos levar pra <color=BLUE>professora Tigresa</color>!
 SQ01_0110_0010 = Ah, é a minha <color=RED>espada de bambu</color>!|Obrigadaaa! Você achou mesmo!
 SQ01_0110_0020 = Sair dando espadada nos alunos, pá, pá, pá...|Isso é coisa de muitas e muitas gerações atrás, claro.|Mas, sei lá, sem ela na mão eu sinto que perco a pose.
-SQ01_0110_0030 = Bom, e aí?|Devolve a espada pra sua professora?
+SQ01_0110_0030 = E então?|Devolve a espada pra sua professora?
 SQ01_0110_0040 = Claro, aqui está.<Voice=SC_PLYR_SQ01_0110_0040_A>|Isso eu não posso fazer.<Voice=SC_PLYR_SQ01_0110_0040_B>|Espadada! Pá, pá, pá!<Voice=SC_PLYR_SQ01_0110_0040_C>
-SQ01_0111_0010 = Ahhh, por quê?|Você é mesmo do tipo que sempre diz não na primeira vez, é?
+SQ01_0111_0010 = Ahhh, por quêêê?|Você é do tipo que tem que dizer não pelo menos uma vez, né?
 SQ01_0111_0020 = Vai, por favorzinho.|Devolve pra professora a espada de bambu que você achou?
 SQ01_0111_0030 = Claro, aqui está.<Voice=SC_PLYR_SQ01_0111_0030_A>|Isso eu não posso fazer.<Voice=SC_PLYR_SQ01_0111_0030_B>|Espadada! Pá, pá, pá!<Voice=SC_PLYR_SQ01_0111_0030_C>
-SQ01_0112_0010 = Ei! Pera! Que é isso?! Ficar provocando a professora desse jeito...|Quem diria que você era tão criança!
+SQ01_0112_0010 = Ei! Pera aí! Que é isso?! Ficar implicando assim com a professora...|Você é bem mais infantil do que parece, hein!
 SQ01_0112_0020 = Vamos lá, chega de farra.|Devolve pra professora a espada de bambu que você achou?
 SQ01_0112_0030 = Claro, aqui está.<Voice=SC_PLYR_SQ01_0112_0030_A>|Isso eu não posso fazer.<Voice=SC_PLYR_SQ01_0112_0030_B>|Espadada! Pof, pof, pof!<Voice=SC_PLYR_SQ01_0112_0030_C>
 SQ01_0113_0010 = Você entregou à Tigresa o item que ela pediu!
 SQ01_0113_0020 = Oba! Obrigada! Você me salvou!
-SQ01_0113_0030 = Prontinho, pedido da professora cumprido!|Tenho uma recompensa toda especial pra você. Pode aceitar sem cerimônia!
+SQ01_0113_0030 = Prontinho, pedido da professora cumprido!|Caprichei na recompensa, viu? Pode aceitar sem cerimônia!
 SQ01_0113_0040 = Mas olha, você fez um belo trabalho, hein?|Aposto que tem jeito pra esse tipo de pedido!
-SQ01_0113_0050 = É só um palpite, mas...|acho que ainda vou ter muitos e muitos pedidos assim pra te fazer...
-SQ01_0113_0060 = Quando eu precisar de alguma coisa, venho te procurar de novo!|E aí é pra atender ao pedido da sua professora de bom grado,|sem pensar duas vezes e bem depressa, viu?
+SQ01_0113_0050 = É só um palpite, mas...|acho que ainda vou te pedir um monte de favores assim...
+SQ01_0113_0060 = Quando eu precisar de outra coisa, venho te procurar!|E aí é pra dizer sim pra professora com o maior prazer,|sem pensar duas vezes e sem perder tempo, viu?
 SQ01_0114_0010 = Obrigada por atender ao pedido da sua professora!
-SQ01_0114_0020 = É só um palpite, mas...|acho que ainda vão surgir muitos e muitos pedidos desses da sua professora...
-SQ01_0114_0030 = Quando eu precisar de alguma coisa, venho te procurar de novo!|E aí é pra atender ao pedido da sua professora de bom grado,|sem pensar duas vezes e bem depressa, viu?
+SQ01_0114_0020 = É só um palpite, mas...|acho que ainda vão aparecer muitos pedidos assim da professora...
+SQ01_0114_0030 = Quando eu precisar de outra coisa, venho te procurar!|E aí é pra dizer sim pra professora com o maior prazer,|sem pensar duas vezes e sem perder tempo, viu?
