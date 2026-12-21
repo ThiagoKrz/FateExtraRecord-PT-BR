@@ -1,99 +1,99 @@
 EVENT_00_01_01_0010 = Sonhei com uma queda.
-EVENT_00_01_01_0020 = Deve ter sido porque, ao erguer os olhos,|vi no céu o azul profundo do mar.
-EVENT_00_01_01_0030 = Com um brilho opaco, a arca perdeu altitude e foi afundando devagar.
-EVENT_00_01_01_0040 = Voava como quem nada. Como quem se afoga.|Ao vê-la, muita gente julgou ter visto a eternidade.
-EVENT_00_01_01_0050 = Era como aquele satélite, a máquina que dá voltas em torno do planeta.
-EVENT_00_01_01_0060 = No silêncio do espaço, observa, de longe e para sempre, uma civilização humana congelada.
+EVENT_00_01_01_0020 = Deve ter sido porque, ao contemplar o céu, vi o azul|profundo, a mesma tonalidade que o oceano.
+EVENT_00_01_01_0030 = Com um brilho opaco, a arca perdeu altitude e foi afundando lentamente.
+EVENT_00_01_01_0040 = Voava como se nadasse. Como se afogasse.|Ao vê-la, muitos a confundiram com a eternidade.
+EVENT_00_01_01_0050 = Era como um satélite, uma máquina que dá voltas em torno do planeta.
+EVENT_00_01_01_0060 = E que, no silêncio do espaço, observa, desatento e eternamente, uma civilização humana congelada.
 EVENT_00_01_01_0060_00 = Acho que não é por aqui.
 EVENT_00_01_01_0060_00_00 = Bom, vamos lá...
-EVENT_00_01_01_0060_00_01 = Opa, mas isso aqui é...
-EVENT_00_01_01_0060_00_02 = Um <color=RED>Comando</color>, é? Valeu. Vou fazer bom uso dele.
+EVENT_00_01_01_0060_00_01 = Opa, o que temos aqui...
+EVENT_00_01_01_0060_00_02 = Um <color=RED>Comando</color>, é? Valeu. Farei bom uso.
 EVENT_00_01_01_0060_00_03 = Hum...
-EVENT_00_01_01_0060_00_04 = Que desperdício. Comigo isso vai ter serventia.
+EVENT_00_01_01_0060_00_04 = Que desperdício. Comigo vai ter mais utilidade.
 EVENT_00_01_01_0060_00_05 = Hã? O que é isso...?
 EVENT_00_01_01_0060_00_06 = Beleza. Vou levar.
 EVENT_00_01_01_0060_00_10 = O Comando obtido foi adicionado ao baralho.
 EVENT_00_01_01_0060_00_11 = O Comando obtido foi adicionado ao baralho.
 EVENT_00_01_01_0060_00_12 = O Comando obtido foi adicionado ao baralho.
-EVENT_00_01_01_0060_01 = Então é aqui que tudo acontece... <color=RED>SE.RA.PH</color>, um mundo digital feito de Spiritrons.
+EVENT_00_01_01_0060_01 = Então é aqui que tudo acontece... <color=RED>SE.RA.PH</color>, um ciberespaço programado de Spiritrons.
 EVENT_00_01_01_0060_02 = Que raiva. Então a gente tava num mundo artificial desde o começo.
 EVENT_00_01_01_0060_03 = <center>Novo candidato a Mestre.|<center>Meus parabéns por chegar até aqui.
 EVENT_00_01_01_0060_04 = <center>Seu destino está logo adiante.|<center>Se quer ver seu desejo realizado, prossiga.
 EVENT_00_01_01_0060_05 = ... Um cadáver, é?
-EVENT_00_01_01_0060_06 = Pra ter chegado até aqui, devia ser um <color=RED>hacker</color> de primeira, né?|E foi morrer num lugar desses... Que vergonha.
+EVENT_00_01_01_0060_06 = Pra ter chegado até aqui, devia ser um <color=RED>hacker</color> de primeira, né?|E foi morrer num lugar desses... Que patético.
 EVENT_00_01_01_0060_07 = Mas... eu também não posso baixar a guarda.
 EVENT_00_01_01_0060_08 = Opa. Parece que esse aí vai dar trabalho.
-EVENT_00_01_01_0060_09 = E agora...
+EVENT_00_01_01_0060_09 = Eu vou...
 EVENT_00_01_16_0010 = Lutar|Observar
 EVENT_00_01_16_0010_00 = É... Vai saber o que pode acontecer.|Vou ficar de olho mais um pouco.
-EVENT_00_01_16_0010_01 = Até que parece durão.|Mas, se eu não acabar com ele, não passo daqui, né?|E agora...
+EVENT_00_01_16_0010_01 = Eles parecem bem fortes.|Mas, se eu não acabar com eles, não passo daqui, né?|Eu vou...
 EVENT_00_01_16_0010_02 = Lutar|Observar mais um pouco
-EVENT_00_01_16_0010_03 = |||||<center><color=DARKGRAY_01>"Eu realizo qualquer desejo seu."</color><Voice=SC_EVENT_00_01_16_0010_03>
-EVENT_00_01_16_0010_04 = Se alguém te dissesse isso, o que você pediria?<keywait>||Dinheiro pra passar o resto da vida sem trabalhar?|Ou o poder de ficar invisível?<keywait>||Quem sabe trazer alguém de volta à vida?|Ou fazer a pessoa de quem você gosta se apaixonar por você?|Cada um tem lá o seu desejo.
+EVENT_00_01_16_0010_03 = |||||<center><color=DARKGRAY_01>"Realizarei qualquer desejo que você tiver."</color><Voice=SC_EVENT_00_01_16_0010_03>
+EVENT_00_01_16_0010_04 = Se alguém te dissesse isso, o que você pediria?<keywait>||Dinheiro pra passar o resto da vida sem trabalhar?|Ou o poder de ficar invisível?<keywait>||Quem sabe trazer alguém de volta à vida?|Ou fazer a pessoa de quem você gosta se apaixonar por você?|Não importa o desejo: cada cabeça, uma sentença.
 EVENT_00_01_16_0010_05 = Mas de uma coisa eu tenho certeza.<keywait>||"Se tem um desejo que você quer realizar a todo custo,|faça o que for preciso."<keywait>||Foi por isso que, para chegar até aqui,|eu matei meu melhor amigo.
-EVENT_00_01_16_0010_06 = Uma utopia criada na rede. Um mundo virtual tão avançado|que, pra entrar, a gente conecta a própria alma.<keywait>||Foi pelos olhos do meu avatar que eu vi o mundo|pela primeira vez na vida.<keywait>||Por que pela primeira vez?<keywait>||Porque, no mundo real, meus olhos nunca viram a luz.|Eu nasci cego.
+EVENT_00_01_16_0010_06 = Uma utopia criada na rede. Um mundo virtual tão avançado|que, para entrar, a gente conecta a própria alma.<keywait>||Foi pelos olhos do meu avatar, um corpo temporário, que eu vi o mundo|pela primeira vez na vida.<keywait>||Por que "pela primeira vez"?<keywait>||Porque, no mundo real, meus olhos nunca viram a luz.|Eu nasci cego.
 EVENT_00_01_16_0010_07 = <center>O que houve, candidato a Mestre?
 EVENT_00_01_16_0010_08 = <center>Você abriu caminho.|<center>Agora, prossiga.
 EVENT_00_01_16_0010_09 = Heh. Quanta gente veio me dar as boas-vindas|desta vez.|Que foi? Estão de guarda no portão?
 EVENT_00_01_16_0010_10 = E agora, o que eu faço...?
 EVENT_00_01_20_0010 = Lutar|Observar
-EVENT_00_01_20_0010_00 = Parecem fortes. Melhor me preparar um pouco mais...
+EVENT_00_01_20_0010_00 = Parecem bem fortes. Melhor me preparar um pouco mais...
 EVENT_00_01_20_0010_01 = Vão dar trabalho, mas pelo visto só passo se vencer. E agora...
 EVENT_00_01_20_0010_02 = Lutar|Preparar-me um pouco mais
 EVENT_00_01_20_0010_03 = ||||<center><color=DARKGRAY_01>"Em algum lugar desse mundo virtual,</color>|<center><color=DARKGRAY_01>trava-se uma batalha chamada</color> <color=RED>Guerra do Santo Graal</color><color=DARKGRAY_01>."</color><Voice=SC_EVENT_00_01_20_0010_03>
 EVENT_00_01_20_0010_04 = |||<center>"O vencedor receberá o <color=RED>Santo Graal</color>, <color=DARKGRAY_01>capaz de realizar qualquer desejo."</color><Voice=SC_EVENT_00_01_20_0010_04>
-EVENT_00_01_20_0010_05 = Eu vivia naquele mundo virtual. Um dia, ouvi essa história.<keywait>||Um boato desses que correm pelos cantos mais escuros da rede...|E, mesmo assim, eu não conseguia pensar em outra coisa.<keywait>||...Claro, né? Se eu ganhasse, meu desejo ia se realizar.
+EVENT_00_01_20_0010_05 = Um certo dia, enquanto estava imerso neste mundo virtual, eu ouvi um rumor desses<keywait>||Um boato desses que correm pelos cantos mais escuros da rede...|E, mesmo assim, eu não conseguia pensar em outra coisa.<keywait>||...Claro, né? Se eu ganhasse, meu desejo se realizaria.
 EVENT_00_01_20_0010_06 = Isso mesmo. O único desejo de alguém|que nasceu sem enxergar.
 EVENT_00_01_20_0010_07 = Eu vou realizar meu desejo, custe o que custar.|E, para isso, eu...
-EVENT_00_01_20_0010_08 = <center>Lutou admiravelmente.|<center>Você está entre a elite dos hackers, os <color=RED>Wizards</color>.
+EVENT_00_01_20_0010_08 = <center>Lutou admiravelmente.|<center>Você está entre a elite dos hackers, os <color=RED>Magos (Wizards)</color>.
 EVENT_00_01_20_0010_09 = <center>Seu destino está logo ali.|<center>Agora, siga em direção à luz no fim do caminho.
-EVENT_00_01_20_0010_10 = O quê...?! Isso é...
+EVENT_00_01_20_0010_10 = !! Isso é...
 EVENT_00_01_20_0010_11 = ... Que jeito de morrer, hein?|Pelo visto, não é tão fácil chegar à fase principal.
 EVENT_00_01_20_0010_12 = <center>Resta um último teste para saber se você está|<center>à altura de participar da Guerra do Santo Graal.
 EVENT_00_01_20_0010_12_00 = <center>O protocolo de invocação foi ativado.
-EVENT_00_01_20_0010_12_01 = <center>Essa boneca é a provação que você precisa superar...
-EVENT_00_01_20_0010_13 = <center>Se você for digno do título de <color=RED>Mestre</color>,|<center>receberá uma arma para enfrentá-la.
+EVENT_00_01_20_0010_12_01 = <center>Esse boneco é a provação que você precisa superar...
+EVENT_00_01_20_0010_13 = <center>Se você for digno do título de <color=RED>Mestre</color>,|<center>receberá uma "arma" para enfrentá-la.
 EVENT_00_01_20_0010_15 = <center>Mostre agora o seu talento. O que o torna excepcional.
 EVENT_00_01_20_0010_16 = <center>Hum. Você também foi desclassificado.
-EVENT_00_01_20_0010_17 = <center>No fim, você também é só um homem comum.
+EVENT_00_01_20_0010_17 = <center>No fim, você também é só uma pessoa comum.
 EVENT_00_01_20_0010_18 = <center>Quem não tem um poder especial não pode seguir adiante.
-EVENT_00_01_20_0010_19 = Um homem comum? Não sou especial?|Tsc... Cala a boca. Agora vem me dizer isso?|Eu também queria que me tratassem assim.
+EVENT_00_01_20_0010_19 = Uma pessoa comum? Não sou especial?|Tsc... Cala a boca. Você acha que eu já não sabia?|Quem dera eu pudesse ter recebido esse tratamento.
 EVENT_00_01_20_0010_20 = Só que nunca foi assim. Por isso eu vim até aqui. Foi por isso que eu dei tudo de mim pra chegar até aqui.
-EVENT_00_01_20_0010_21 = Ah, droga... Eu queria tanto pôr as mãos no Santo Graal...|Realizar meu único desejo...
-EVENT_00_01_20_0010_22 = ||||<center>"Quero que tire a visão de todo mundo."<Voice=SC_EVENT_00_01_20_0010_22>
-EVENT_00_01_20_0010_23 = Já pensou que maravilha? Um mundo onde ninguém enxerga.
-EVENT_00_01_20_0010_24 = Ninguém ia ver nada. Nada de preconceito, de discriminação,|de julgar os outros pela aparência. E a gente nem ia ter que|ver tanta sujeira. Não seria o mundo ideal?
+EVENT_00_01_20_0010_21 = Ah, droga... Eu queria tanto pôr as mãos no Santo Graal...|Realizar... o meu único desejo...
+EVENT_00_01_20_0010_22 = ||||<center>"Quero que tire a 'visão' ('luz') de todo mundo."<Voice=SC_EVENT_00_01_20_0010_22>
+EVENT_00_01_20_0010_23 = Não seria ótimo? Um mundo sem visão (luz).
+EVENT_00_01_20_0010_24 = Se ninguém enxergasse, não haveria viés, discriminação,|ou preconceito. E não teríamos que ver coisas tão|grotescas. Não seria o mundo ideal?
 EVENT_00_01_20_0010_25 = E tem mais...
-EVENT_00_01_20_0010_26 = O mundo que a gente tem na cabeça é muito mais bonito|que o mundo que a gente vê com os próprios olhos.|Era assim que eu queria que o mundo fosse.
+EVENT_00_01_20_0010_26 = O mundo que a gente tem na cabeça... é muito mais|bonito que o mundo que vemos com os próprios olhos.|Era assim que eu queria que o mundo fosse.
 EVENT_00_01_27_0170 = ... Hahaha, foi mal.|Matei você pra chegar até aqui e, pelo visto...|nem assim vou passar pra fase principal.
 EVENT_00_01_27_0180 = Mas me diz... Você... por que entrou na Guerra do Santo Graal?
 EVENT_00_01_27_0190 = O que... você ia pedir... ao Santo Graal...?
 EVENT_00_01_28_0010 = A história dele termina aqui. E a sua?
 EVENT_00_01_32_0010 = "Boa noite..."<keywait>||O último som que ouvi foi o sino da despedida|que anuncia a partida para o paraíso.<keywait>||Mesmo com pés e mãos presos aos espinhos do sono,|meu coração brilha como uma estrela no escuro.
-EVENT_00_01_32_0020 = Com uma espada pequena e frágil junto ao peito,|rompo uma muralha imensa e sólida.<keywait>||A coroa da vitória jaz nos confins dos sete mares.<keywait>||Ainda que jamais haja recompensa,|continuo a forjar minha alma só para viver.
+EVENT_00_01_32_0020 = Com uma espada pequena e frágil junto ao peito,|rompo uma muralha imensa e sólida.<keywait>||A coroa da vitória jaz nos confins dos sete mares.<keywait>||Ainda que jamais haja recompensa,|continuo a forjar minha alma apenas para sobreviver.
 EVENT_00_01_32_0030 = O caminho percorrido é a prova de que existo.|Darei tudo de mim só para correr, atravessar, abrir caminho.<keywait>||Aperto os olhos ao ouvir o sino que me chama ao inferno.|Vamos... Chegou a manhã do seu despertar.
-EVENT_00_01_33_0010 = Assim que abro os olhos, um rapaz ao meu lado|me recebe com uma bela provocação.<keywait>||Nos lábios, um sorriso de deboche.<keywait>||Ele... Quem era mesmo?
+EVENT_00_01_33_0010 = Assim que abro os olhos, um rapaz ao meu lado|me recebe com uma bela provocação.<keywait>||Nos lábios, um sorriso de deboche.<keywait>||Ele... Quem era ele mesmo?
 EVENT_00_01_33_0020 = Que foi? Tá aí olhando pro nada.|Depois de dormir tanto assim,|você ainda tá com sono?
-EVENT_00_01_33_0030 = Chega à escola e a primeira coisa que faz|é deitar a cabeça na carteira e dormir.|Bom ser gente comum, hein? Dá pra jogar tempo fora.
+EVENT_00_01_33_0030 = Chega na escola e a primeira coisa que faz é deitar a|cabeça na carteira e dormir. Como é bom ser uma|pessoa medíocre, hein? Dá pra jogar tempo fora.
 EVENT_00_01_33_0040 = ... Ah, é. Esse é o <color=BLUE>Matou Shinji</color>.<keywait>||Somos amigos desde o primeiro ano|e estudamos na mesma sala.<keywait>||Aos poucos, com esse belo bom-dia do <color=BLUE>Shinji</color>,|minha memória vai clareando.<keywait>||É assim toda manhã...
 EVENT_00_01_33_0050 = Hoje, de novo, as meninas da turma cercam o <color=BLUE>Shinji</color>.|É um mistério como ele faz tanto sucesso.<keywait>||Será o sorriso confiante? O jeito de falar?|As meninas até soltam gritinhos.
 EVENT_00_01_33_0060 = Eu, por exemplo, estava aqui ensinando matemática pra elas.
 EVENT_00_01_33_0070 = Pra mim, que tenho as melhores notas do ano,|é difícil até entender como alguém|não consegue resolver uma coisa dessas.
-EVENT_00_01_33_0080 = ... Ué? <color=BLUE>Matou</color>,|esse número aqui não tá errado?
-EVENT_00_01_33_0090 = ... Hã? Q-que papo é esse?|Fui eu que resolvi. É claro que tá certo!
-EVENT_00_01_33_0100 = M-mas... Olha bem. Aqui tá errado, ó.
-EVENT_00_01_33_0110 = Tsc... Acha que eu ia cometer um erro bobo desses?!|Aposto que foram vocês que digitaram errado.|Que bando de burras! Calem a boca!
+EVENT_00_01_33_0080 = ... Ué? <color=BLUE>Matou-kun</color>,|esse número aqui não tá errado?
+EVENT_00_01_33_0090 = ... Hã? Q-que história é esse?|Fui eu que resolvi. É claro que tá certo!
+EVENT_00_01_33_0100 = M-mas... Olha bem. Aqui tá errado, não é?
+EVENT_00_01_33_0110 = Tsc... Acha que eu ia cometer um erro bobo desses?!|Aposto que foram vocês que copiaram errado.|Que bando de burras! Calem a boca!
 EVENT_00_01_33_0120 = <color=BLUE>Shinji</color> levanta a voz e as meninas correm|de volta para os seus lugares.
-EVENT_00_01_33_0130 = Não suporto gente comum que não sabe o seu lugar.|Resolvi dar um pouquinho de atenção pra elas|e já se acham no direito de falar assim comigo.
-EVENT_00_01_33_0140 = Nisso até que você se salva.|Pra quem faz parte de um clube tão sem graça,|você até tem futuro. E não fica no meu caminho.
+EVENT_00_01_33_0130 = Não suporto pessoas medíocres que não sabem o|seu lugar. Resolvi dar um pouquinho de atenção pra elas|e já se acham no direito de falar assim comigo.
+EVENT_00_01_33_0140 = Nesse quesito, até que você se salva. Pra quem|faz parte de um clube tão sem graça, você até|que tem futuro. E também não fica no meu caminho.
 EVENT_00_01_33_0160 = Mas, já que a gente tá no ensino médio,|por que você não aproveita um pouco mais?|A juventude, sabe?
-EVENT_00_01_33_0170 = <color=BLUE>Shinji</color> abre um sorriso satisfeito.|Ele tem lá uns critérios duvidosos para confiar em alguém,|mas parece que, do jeito dele, gosta de mim.<keywait>||Por algum motivo, parece que tenho uma espécie|de amizade com o <color=BLUE>Matou Shinji</color>.<keywait>||A gente se aproximou quando...<keywait>||... Quando foi mesmo?|Não consigo me lembrar direito.
-EVENT_00_01_33_0180 = Você não tá com a cabeça ainda mais longe que de costume?|E parece que tá até com um pouco de sujeira no rosto.
-EVENT_00_01_33_0190 = Se a <color=BLUE>Taiga</color> te der uma bronca, não diga que eu não avisei.|Que tal ir <honorific m=lavar o rosto f=beber água> antes|da chamada?
+EVENT_00_01_33_0170 = <color=BLUE>Shinji</color> abre um sorriso satisfeito.|Ele tem lá uns critérios duvidosos para confiar em alguém,|mas parece que, do jeito dele, gosta de mim.<keywait>||Por algum motivo, parece que tenho algum tipo|de amizade com o <color=BLUE>Matou Shinji</color>.<keywait>||A gente se aproximou quando...<keywait>||... Quando foi mesmo?|Não consigo me lembrar direito.
+EVENT_00_01_33_0180 = Você não tá mais distraída que de costume?|E parece um pouco desleixada também.
+EVENT_00_01_33_0190 = Se a <color=BLUE>Tigresa</color> te der uma bronca, não diga que|eu não avisei. Que tal ir <honorific m=lavar o rosto f=beber água>|antes da chamada?
 EVENT_00_01_33_0190_00 = É...<Voice=SC_PLYR_EVENT_00_01_33_0190_00_A>|Acho que vou fazer isso<Voice=SC_PLYR_EVENT_00_01_33_0190_00_B>
-EVENT_00_01_33_0200 = Faço que sim com a cabeça para o <color=BLUE>Shinji</color>.<keywait>||Sem graça, com a cabeça longe, com sujeira no rosto...<keywait>||O <color=BLUE>Shinji</color> continua com aquela delicadeza de sempre. Mas hoje está mesmo mais difícil despertar. É como se houvesse uma névoa na minha cabeça...
+EVENT_00_01_33_0200 = Faço que sim com a cabeça para o <color=BLUE>Shinji</color>.<keywait>||Sem graça, distraída, desleixada...<keywait>||O <color=BLUE>Shinji</color> continua com aquela delicadeza de sempre. Mas hoje está mesmo mais difícil despertar. É como se houvesse uma névoa na minha cabeça...
 EVENT_00_01_33_0210 = Quem sabe, se eu fizer o que o <color=BLUE>Shinji</color> sugeriu e for <honorific m=lavar o rosto f=beber água>,|consiga despertar de vez.<keywait>||Se bem me lembro, tem um bebedouro no corredor...
-EVENT_00_01_33_0220 = Se a <color=BLUE>Taiga</color> te der uma bronca, não diga que eu não avisei.|Que tal ir <honorific m=lavar o rosto f=beber água> antes|da chamada?
+EVENT_00_01_33_0220 = Se a <color=BLUE>Tigresa</color> te der uma bronca, não diga que|eu não avisei. Que tal ir <honorific m=lavar o rosto f=beber água>|antes da chamada?
 EVENT_00_01_34_0010 = <honorific m=Junto um pouco de água nas mãos e lavo o rosto. f=Viro a torneira para cima e bebo água direto da bica.><keywait>||A água está mais fria do que eu imaginava. Até que ajudou.
 EVENT_00_01_34_0020 = Na frente da torneira, volto a pensar no que o <color=BLUE>Shinji</color>|me disse há pouco.<keywait>||"Aproveite a juventude como todo mundo faz|no ensino médio."
 EVENT_00_01_34_0030 = Dar o sangue nas atividades do clube, viver um amor de tirar o fôlego...|Essa vida de estudante não tem nada a ver comigo.<keywait>||De manhã, vou para a escola mordiscando uma torrada queimada|e passo as aulas lutando contra a fome e o sono.<keywait>||Quando me dou conta, a aula acabou e o dia também.|É a própria definição de uma rotina sem graça.

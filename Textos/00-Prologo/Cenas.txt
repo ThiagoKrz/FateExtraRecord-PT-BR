@@ -1,6 +1,6 @@
-SCENE_00_0010_0010 = Tum.<keywait>||Piso com toda a força nos dedos de quem se agarra para não cair.<keywait>||Os dedos do meu antigo melhor amigo. Nem sei o nome dele.
-SCENE_00_0010_0050 = Qual é, até que você é duro na queda, hein?
-SCENE_00_0010_0050_01 = E agora?
+SCENE_00_0010_0010 = Tum.<keywait>||Piso com toda a força nos dedos de alguém que se agarrava para não cair.<keywait>||Os dedos de meu antigo melhor amigo, cujo o nome nem sequer me lembro.
+SCENE_00_0010_0050 = Qual é, você é bem teimoso, hein?
+SCENE_00_0010_0050_01 = Que tal agora?
 SCENE_00_0010_0080 = Heh. Podia ter caído logo de uma vez.
 SCENE_00_0010_0090 = Matei uma pessoa. E logo quem um dia foi meu melhor amigo.<keywait>||Mas a decisão foi minha. E é claro que não me arrependo... nem um pouco.
 SCENE_00_0010_0100 = Tenho certeza de que aquela pessoa era minha amiga.|E eu nem sei o nome dela.<keywait>||Já não está mais ali. Só o que vejo|é um abismo escuro, profundo, e sem fim.
