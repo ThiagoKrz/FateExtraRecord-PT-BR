@@ -13,7 +13,7 @@ EVENT_02_01_01_0120 = De repente, os acontecimentos de ontem me vêm à mente.<k
 EVENT_02_01_01_0130 = Sinto o corpo pesado.|Mas um novo dia chegou, implacável.<keywait>||Não dá pra passar o resto da vida aqui, olhando pro nada...
 EVENT_02_01_02_0010 = Despertou, Maestro?|Enfim se abrem as cortinas para a segunda rodada.
 EVENT_02_01_02_0011 = Acordou?|Hoje começa a segunda rodada, enfim.
-EVENT_02_01_02_0012 = Bom dia, Mestre.|Hoje é o primeiro dia|da segunda rodada!
+EVENT_02_01_02_0012 = Bom dia, <honorific m=meu amo f=minha ama>.|Hoje é o primeiro dia|da segunda rodada!
 EVENT_02_01_02_0020 = Hm? Mas que semblante tão sombrio. Não me diga que ainda se atormenta por causa do almofadinha?
 EVENT_02_01_02_0021 = Mas... que cara mais abatida.|Ainda não conseguiu deixar pra trás o que houve ontem?
 EVENT_02_01_02_0022 = Opa. Parece que tá faltando um pouco de ânimo. Será que ainda se sente mal por ter derrotado o <color=BLUE>Matou Shinji</color>?

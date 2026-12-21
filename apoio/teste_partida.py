@@ -34,6 +34,30 @@ class Regras(unittest.TestCase):
         self.assertFalse(compativel('SYS_MAP_0260','a\nb',0,''))
         self.assertFalse(compativel('SCENE_00_0010_0010','X',*estrutura('a<keywait>')))
 
+    def test_seletores_da_caster(self):
+        from revisao import TRATAMENTOS, erros_patch, simples
+        pontos=ler()
+        fonte=referencias(pontos)
+        for k,extras in TRATAMENTOS.items():
+            self.assertTrue(extras,k)
+            en,pt=fonte[k]['en'],pontos[k][2]
+            for tag in extras:
+                self.assertRegex(tag,r'^<honorific m=[^<>]+ f=[^<>]+>$',k)
+            self.assertTrue(compativel(k,pt,*estrutura(en)),k)
+            self.assertFalse(compativel(k,pt+extras[0],*estrutura(en)),k)
+            self.assertFalse(compativel(k,pt.replace(extras[0],'',1),*estrutura(en)),k)
+        k='EVENT_01_02_43_0082'
+        pt,en=pontos[k][2],fonte[k]['en']
+        original='<honorific m=ele f=ela>'
+        self.assertIn(original,pt)
+        self.assertFalse(compativel(k,pt.replace(original,''),*estrutura(en)))
+        self.assertFalse(compativel(k,pt.replace('à minha ama','ao meu amo'),*estrutura(en)))
+        self.assertFalse(compativel('SYS_MAP_0260',TRATAMENTOS[k][0],0,''))
+        verificar=lambda a,b: ['tags'] if estrutura(a)!=estrutura(b) else []
+        self.assertEqual(erros_patch(verificar,k,en,pt),[])
+        self.assertTrue(erros_patch(verificar,k,en,pt+'<keywait>'))
+        self.assertIn('minha ama',simples(pt))
+
     def test_tratamento(self):
         pontos=ler()
         for key,pair in referencias(pontos).items():

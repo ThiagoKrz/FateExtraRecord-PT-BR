@@ -42,7 +42,7 @@ CV_01_0012_0010 = Se rendem? Quero até a roupa do corpo! Aí deixo vocês irem!
 CV_01_0012_0020 = Você só pensa em dinheiro mesmo, hein?!
 CV_01_0012_0110 = Não afunda! E quando afunda, dá tudo errado... Odeio navios!
 CV_01_0012_0111 = Mestre, se continuarmos assim, vamos ter um probleminha.
-CV_01_0012_0112 = Mestre, o dano dos ataques do Cabeça de Alga|e da parceira dele tá se acumulando.
+CV_01_0012_0112 = <honorific m=Meu amo f=Minha ama>, os ataques da dupla do Cabeça de Alga|estão causando cada vez mais estragos.
 CV_01_0012_0120 = Hã? Que conversa é essa? Tem alguma lembrança ruim de navio, é?
 CV_01_0012_0121 = Atacar é importante, mas não se esqueça de recuperar o HP.
 CV_01_0012_0122 = Atacar é importante, mas não vá esquecer de recuperar o HP!

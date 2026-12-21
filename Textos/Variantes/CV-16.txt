@@ -13,7 +13,7 @@ CV_16_0002_0011 = ...Fazem uma boa dupla. Não é de admirar que tenham chegado 
 CV_16_0002_0012 = Nossa, essa é a Rin-san! A Energia Mágica dela tá em outra escala!
 CV_16_0002_0020 = Mas, como estamos agora, não ficaremos para trás. Vamos, Maestro!
 CV_16_0002_0021 = Mas hoje podemos dizer o mesmo de nós. Vamos, Mestre!
-CV_16_0002_0022 = Mas agora a gente consegue acompanhar! Vamos nessa, Mestre!
+CV_16_0002_0022 = Mas agora a gente consegue acompanhar! Vamos nessa, <honorific m=meu amo f=minha ama>!
 CV_16_0002_0110 = Vou manter a pressão até vencer.
 CV_16_0002_0120 = Hum, não será tão fácil. Você bem sabe que não desistimos, certo?
 CV_16_0002_0121 = Heh, não vai ser tão fácil. A gente não desiste assim.

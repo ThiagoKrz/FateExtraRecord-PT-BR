@@ -21,7 +21,7 @@ CV_17_0002_0211 = Argh, não há limite para os ataques dele. Vai sacrificar at�
 CV_17_0002_0212 = Mas que ataque mais absurdo... Não tem problema se acabar destruindo o próprio corpo?
 CV_17_0002_0220 = Gente assim é perigosa. Tome cuidado, Maestro!
 CV_17_0002_0221 = As artes proibidas são assustadoras. Cuidado, Mestre!
-CV_17_0002_0222 = É por isso que Berserkers me dão tanto medo. Cuidado, Mestre!
+CV_17_0002_0222 = É por isso que Berserkers me dão tanto medo. Cuidado, <honorific m=meu amo f=minha ama>!
 CV_17_0099_0000 = <growl>12578</growl>
 CV_17_0099_0010 = <growl>1437</growl>
 CV_17_0099_1010_01 = <growl>127</growl>

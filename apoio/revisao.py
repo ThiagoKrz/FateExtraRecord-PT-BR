@@ -26,8 +26,25 @@ def flexivel(k,tags,quebras):
 
 ALTERNATIVAS=json.loads((ROOT/'apoio/quebras.json').read_bytes())
 
+# O JP distingue o tratamento pessoal da Caster do título do contrato.
+# Só os seletores PT-BR catalogados por ID podem ser extras em relação ao EN.
+TRATAMENTOS=json.loads((ROOT/'apoio/tratamentos.json').read_bytes())
+
+def sem_tratamentos(k,t):
+    inicio=0
+    partes=[]
+    for tag in TRATAMENTOS.get(k,()):
+        pos=t.find(tag,inicio)
+        if pos<0:
+            return None
+        partes.append(t[inicio:pos])
+        inicio=pos+len(tag)
+    return ''.join(partes)+t[inicio:]
+
 def compativel(k,t,quebras,tags):
-    n,assinatura=estrutura(t)
+    base=sem_tratamentos(k,t)
+    if base is None:return False
+    n,assinatura=estrutura(base)
     if assinatura!=tags:return False
     if n==quebras:return True
     if k in ALTERNATIVAS:
@@ -35,7 +52,9 @@ def compativel(k,t,quebras,tags):
     return flexivel(k,tags,quebras) and n<=2 and all(l.strip() for l in t.split('\n'))
 
 def erros_patch(verificar,k,en,pt):
-    problemas=verificar(en,pt)
+    base=sem_tratamentos(k,pt)
+    if base is None:return ['tratamento']
+    problemas=verificar(en,base)
     if problemas==['quebras'] and compativel(k,pt,*estrutura(en)):
         return []
     return problemas
@@ -85,6 +104,7 @@ def ler(root=ROOT):
     return pontos
 
 def simples(t):
+    t=re.sub(r'<honorific m=([^<>]+?) f=([^<>]+)>',r' \1 \2 ',t)
     t=re.sub(r'<[^>]*>',' ',t)
     t=unicodedata.normalize('NFD',t.casefold())
     return ' '.join(''.join(c for c in t if not unicodedata.combining(c)).split())

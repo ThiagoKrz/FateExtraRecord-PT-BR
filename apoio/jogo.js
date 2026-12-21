@@ -44,8 +44,7 @@ function dictionary(lang){
   if(!latinPath.test(r[1]))continue
   const strings=lang==='ja'?[r[3]]:[r[5],r[4],r[6]]
   const unique=new Set()
-  for(const raw of strings){
-   if(!raw)continue
+  for(const raw of strings.filter(Boolean).flatMap(variantes)){
    for(const page of raw.split(/<keywait>|<Voice=[^>]*>/i)){
     const t=ocrText(visible(page))
     if(t.length<size+2||unique.has(t))continue

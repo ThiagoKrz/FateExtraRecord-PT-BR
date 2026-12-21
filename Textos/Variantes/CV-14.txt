@@ -18,7 +18,7 @@ CV_14_0002_0112 = Deve ser bom ser Berserker, com toda essa liberdade... Não qu
 CV_14_0002_0120 = Não é questão de gostar ou não. Basta aceitar. Assim é a figura de Deus!
 CV_14_0002_0210 = Arrepende-te, Serva da espada rubra! Confessa aqui os teus pecados!
 CV_14_0002_0211 = Arrepende-te, Servo do arco rubro! Confessa aqui os teus pecados!
-CV_14_0002_0212 = Cuidado, Mestre! Eu sabia! Aquela ali é da minha espécie!
+CV_14_0002_0212 = Cuidado, <honorific m=meu amo f=minha ama>! Eu sabia! Aquela ali é da minha espécie!
 CV_14_0002_0220 = Oh? Quer que eu revele meus pecados? Será que seu deus dará conta deles?
 CV_14_0002_0221 = Lamento, faz tempo que não frequento a casa de Deus. E eu escolho a quem me confessar.
 CV_14_0002_0222 = <growl>14378</growl>
@@ -51,23 +51,23 @@ CV_14_0021_0220 = Ergueram-se de novo e foram escolhidos por Deus. Assim também
 CV_14_0022_0010 = Nuaaaah! Deus é demais!
 CV_14_0022_0020 = Ugh, que golpe pesado! Maestro, fique de olho também na vida que nos resta.
 CV_14_0022_0021 = Argh, que ataque incômodo. Mestre, fique de olho também na vida que resta.
-CV_14_0022_0022 = Aiii, como doeu! Mestre, não perca de vista a vida que nos resta!
+CV_14_0022_0022 = Aiii, como doeu! <honorific m=Meu amo f=Minha ama>, não perca de vista a vida que nos resta!
 CV_14_0022_0110 = Dança e destrói o mundo, e com essa mesma dança cria o mundo...
 CV_14_0022_0120 = Meu Deus é como Shiva! Não! É um deus onipotente, superior até a Shivaaa!
 CV_14_0022_0210 = Espetáculo, domínio, vitória esmagadora!! Finalmente chegou a minha era!
 CV_14_0022_0220 = Jamais permitirei que chegue a era de um sujeito desses. Estamos de acordo, Maestro?!
 CV_14_0022_0221 = Lamento, mas essa era vai durar minutos. Governo que se vale de Deus nunca dá em coisa boa.
-CV_14_0022_0222 = Não quero ver uma distopia dessas nem pintada! Temos que impedir isso a todo custo, Mestre!
+CV_14_0022_0222 = Distopia? Nem pensar! Vamos impedir isso, <honorific m=meu amo f=minha ama>!
 CV_14_0099_0010 = Meu Deus, minha prece!|Tudo pronto?!
 CV_14_0099_0020 = <growl>12578</growl>
 CV_14_0099_1010 = Impossível! Imperdoável! Eu me recusoooo a aceitar!
 CV_14_0099_1020 = Por que não partem desta para melhor com um golpe divino, seus ímpios?!
 CV_14_0100_0010 = Isto é... uma técnica que manipula a gravidade do planeta?
 CV_14_0100_0011 = Uma técnica que manipula a gravidade do planeta... E agora, Mestre?
-CV_14_0100_0012 = Opa, uma técnica que manipula a gravidade do planeta? O que vamos fazer, Mestre?
+CV_14_0100_0012 = Mexeu com a gravidade do planeta! E agora, <honorific m=meu amo f=minha ama>?
 CV_14_0101_0010 = Reuniu a força e a devolveu ao adversário? Muito bem, Mestre.
 CV_14_0101_0011 = Reunir a força e devolvê-la ao adversário... Você tem talento, Mestre.
-CV_14_0101_0012 = Juntar toda a força e devolver de presente ao adversário... É o meu Mestre mesmo!
+CV_14_0101_0012 = Juntou as forças e devolveu o golpe! Bravo, <honorific m=meu amo f=minha ama>!
 CV_14_0102_0010 = A gravidade do planeta se intensificou ainda mais. Que técnica... insolente!
 CV_14_0102_0011 = A gravidade do planeta ficou ainda mais forte. Isso complica as coisas...
 CV_14_0102_0012 = A gravidade do planeta ficou ainda mais forte, hein? Ah, mas que coisa mais irritante!

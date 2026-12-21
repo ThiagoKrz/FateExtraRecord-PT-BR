@@ -201,7 +201,7 @@ ITEM_0003_EFFECT_0082 = Conjunto noturno. O destaque é a estampa de raposinhas.
 ITEM_0003_EFFECT_0082H = Conjunto noturno. Cabelo preso para se movimentar à vontade.
 ITEM_0003_EFFECT_0083 = Conjunto de praia. Traje de banho sedutor com detalhes em renda.
 ITEM_0003_EFFECT_0083A = Conjunto de praia. Um tom que combina tão bem que dá para usar no dia a dia.
-ITEM_0003_EFFECT_0084 = Uniforme da Academia Tsukumihara. Combine com seu Mestre!
+ITEM_0003_EFFECT_0084 = Uniforme da Academia Tsukumihara. Pra combinar com o do seu bem!
 ITEM_0003_EFFECT_0085 = Conjunto de festival. Listras de marinheira que trazem a brisa do mar.
 ITEM_0003_EFFECT_0085H = Conjunto de festival. Boina fofinha que deixa as orelhas de fora.
 ITEM_0003_EFFECT_0090 = <color=YELLOW>[Evento] Permite detectar o fluxo de fótons.</color>

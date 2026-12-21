@@ -151,13 +151,22 @@ __TEMAS__
 </div><script>
 let view=document
 const $=s=>view.getElementById(s), H={'X-Local':'__CHAVE__'}, nf=n=>n.toLocaleString('pt-BR')
-const clean=s=>s.replaceAll('\r',''), visible=s=>s.replace(/<[^>]*>/g,' ').replace(/[|\s]+/g,' ').trim()
+const clean=s=>s.replaceAll('\r','')
+function variantes(s){
+ if(!s.includes('<honorific '))return [s]
+ return ['$1','$2'].map(rep=>s.replace(/<honorific m=([^<>]+?) f=([^<>]+)>/g,rep))
+}
+function visible(s){
+ const opcoes=variantes(s)
+ const texto=opcoes.length>1&&$('variant').value==='1'?opcoes[1]:opcoes[0]
+ return texto.replace(/<[^>]*>/g,' ').replace(/[|\s]+/g,' ').trim()
+}
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim()
 let data=[],hits=[],cur=null,lim=100,pending=false,timer,session=new Set()
 const changed=r=>r[6]!==null && clean(r[5])!==clean(r[6]), dirty=()=>cur&&$('pt').value!==clean(cur[5])
 const confirmMove=()=>!pending&&(!dirty()||confirm('Descartar a digitação ainda não salva?'))
 function msg(s,bad=false){$('msg').className=bad?'error':'status';$('msg').textContent=s}
-function index(r){r[9]=norm([r[0],r[1],...r.slice(3,6).map(visible),r[7],board[r[1]].area,board[r[1]].trecho].join(' '))}
+function index(r){r[9]=norm([r[0],r[1],...r.slice(3,6).flatMap(variantes).map(visible),r[7],board[r[1]].area,board[r[1]].trecho].join(' '))}
 function list(){
  let frag=document.createDocumentFragment()
  for(let r of hits.slice(0,lim)){

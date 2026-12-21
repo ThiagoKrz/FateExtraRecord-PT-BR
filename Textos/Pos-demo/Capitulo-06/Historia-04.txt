@@ -2,7 +2,7 @@ EVENT_06_04_01_0010 =
 EVENT_06_04_01_0020 =
 EVENT_06_04_02_0010 =
 EVENT_06_04_02_0011 =
-EVENT_06_04_02_0012 = Ei, Mestre!|Que olhar vazio é esse?!|Será que a empolgação de ontem ainda não passou?
+EVENT_06_04_02_0012 = Ei, <honorific m=meu amo f=minha ama>!|Que olhar vazio é esse?!|Será que a empolgação de ontem ainda não passou?
 EVENT_06_04_02_0020 =
 EVENT_06_04_02_0021 =
 EVENT_06_04_02_0022 =
