@@ -11,8 +11,8 @@ No VS Code, use **Ctrl+Shift+P → Git: Clone** e cole `https://github.com/Thiag
 1. **Atualizar equipe** consulta a planilha. Reserve o trecho no Google Sheets e confira as variantes da cena.
 2. **Ler falas** no Chrome ou Edge permite escolher a janela da demo. Deixe a fala aparecer por inteiro. **Flutuar** mantém o editor por cima. Use **Área da fala** para ajustar o recorte e resolver empates.
 3. Confira o JP, consulte o EN e edite PT-BR. **Ctrl+S** salva no computador. A leitura espera quando há uma edição pendente.
-4. Feche a demo e escolha **Patch de teste → Recompilar e instalar**. Confirme a pasta e abra o jogo em inglês. Para desfazer, feche a demo e clique em **Restaurar anterior**.
-5. **Enviar revisão** mostra os arquivos e sugere uma branch. Confira o diff no VS Code, confirme e mande ao Thiago o link que aparecer. O patch de teste fica no computador.
+4. Feche a demo e escolha **⋯ → Patch de teste → Recompilar e instalar**. Confirme a pasta e abra o jogo em inglês. Para desfazer, feche a demo e clique em **Restaurar anterior**.
+5. **⋯ → Enviar revisão** mostra os arquivos e sugere uma branch. Confira o diff no VS Code, confirme e mande ao Thiago o link que aparecer. O patch de teste fica no computador.
 
 Você pode revisar sem o jogo. A busca manual funciona com palavras nos três idiomas ou um ID como `EVENT_00_01_01_0010`. O leitor e o instalador são para Windows. A revisão pelo ZIP funciona localmente. Para enviar pelo painel use o clone oficial.
 
@@ -20,17 +20,17 @@ Você pode revisar sem o jogo. A busca manual funciona com palavras nos três id
 
 [Guia da janela flutuante e da equipe](REVISAO-EM-JOGO.md) · [Divisão no Google Sheets](https://docs.google.com/spreadsheets/d/1G22ASNigXnCVlxNJaxfyPU6LtyWdH_W4-3QoWNKX-38/edit?gid=441206858#gid=441206858)
 
-Use **Flutuar** no Chrome ou **Em partida** em uma janela estreita. **Seguir cena** reúne entradas do mesmo trecho. Em **Antes e depois**, confira o contexto do objeto e quem está falando.
+Use **Flutuar** no Chrome ou **⋯ → Em partida**. Em janelas estreitas o modo de partida é automático. **Seguir cena** reúne entradas do mesmo trecho. Em **Contexto**, confira o contexto do objeto e quem está falando.
 
 1. Abra **Abrir painel.cmd** e mantenha a janela do terminal aberta. No VS Code também funciona **Ctrl+Shift+B** com a pasta deste repositório aberta.
 2. Clique em **Atualizar equipe** para consultar as reservas. A busca começa na aba **Demo**. Use **Todas as abas** para localizar uma fala em qualquer pasta. Busque três ou quatro palavras da tela. A busca aceita japonês, inglês, português e ID. Ignora acentos e quebras. Confirme a pasta, a cena e a variante se houver repetições.
 3. Leia JP, consulte EN para os comandos e edite PT-BR. Use Enter para quebrar uma linha. Preserve comandos, variáveis e pausas. Onde o painel indica **livre**, use até três linhas. Nas demais falas siga as contagens indicadas. Em **Comparar com o patch**, confira a diferença. Salve pelo botão ou com **Ctrl+S**.
-4. O caminho em cima da fala abre a linha no VS Code. Use **Alt+↓** e **Alt+↑** para navegar nos resultados. Se outro editor alterar a mesma linha, copie sua proposta e reinicie o painel. Depois de trocar de branch ou receber mudanças, reinicie também.
+4. O caminho em **Detalhes** abre a linha no VS Code. Use **Alt+↓** e **Alt+↑** para navegar nos resultados. Se outro editor alterar a mesma linha, copie sua proposta e reinicie o painel. Depois de trocar de branch ou receber mudanças, reinicie também.
 5. A montagem local valida os textos e reutiliza as artes publicadas. Rótulos de imagem alterados precisam ser renderizados pela equipe antes de instalar. Consulte o guia acima para os requisitos do leitor e do patch.
 
 ## Tema e tamanho da caixa
 
-No alto à direita, escolha sistema, noturno, claro ou alto contraste com fundo preto ou branco. A preferência fica no navegador.
+No menu **⋯ → Tema**, escolha sistema, noturno, claro ou alto contraste com fundo preto ou branco. A preferência fica no navegador.
 
 A prévia mede a largura em pixels e o número de linhas enquanto você digita. O texto em vermelho fica além da área prevista. O aviso amarelo indica margem pequena ou uma variável que depende do jogo. Mude o perfil, a página e os exemplos de nome e habilidade se necessário. O alerta não bloqueia a gravação. Tags inválidas e quebras incompatíveis bloqueiam.
 

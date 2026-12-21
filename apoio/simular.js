@@ -105,7 +105,7 @@ function simular(){
  const bad=first>=0, near=pages.some(x=>x.peak>width*.90)
  const status=!v?'':bad?'bad':near||flags[0]||flags[2]?'warn':'ok'
  $('level').className=status;$('measure').className=status
- $('level').textContent=!v?'':bad?'⚠ Risco de corte':near?'△ Cabe · margem < 10%':flags[0]||flags[2]?'△ Conferir variáveis':'✓ Cabe na prévia'
+ $('level').textContent=!v?'':bad?'Risco de corte':near?'Margem < 10%':flags[0]||flags[2]?'Conferir variáveis':'Cabe na prévia'
  let worst=bad?pages[first]:p
  let advice=[]
  if(bad){

@@ -1,3 +1,121 @@
+// Controles vetoriais locais, inclusive na janela flutuante.
+const icons={
+ search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0m-2 5 6 6',
+ close:'M5 5l14 14M19 5 5 19',
+ crop:'M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5m4-4h10m-10 4h6',
+ float:'M9 19H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v3m-8 3h8v7h-8z',
+ more:'M4 12a1 1 0 1 0 2 0 1 1 0 1 0-2 0m7 0a1 1 0 1 0 2 0 1 1 0 1 0-2 0m7 0a1 1 0 1 0 2 0 1 1 0 1 0-2 0',
+ pin:'M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4z',
+ resume:'M4 5v5h5M4 10a8 8 0 1 1 1 7m7-10v5l3 2',
+ package:'M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M8 4l9 5',
+ send:'M3 10 21 3l-7 18-3-8-8-3zm8 3L21 3',
+ compact:'M4 3v18M20 3v18M8 7h8M8 12h8M8 17h8',
+ filters:'M3 6h4m4 0h10M3 17h10m4 0h4M7 4h4v4H7zM13 15h4v4h-4z',
+ back:'M15 5l-7 7 7 7',forward:'M9 5l7 7-7 7',
+ undo:'M9 5 3 11l6 6m-6-6h12q6 0 6 7',
+ dialogue:'M6 4h12q3 0 3 3v8q0 3-3 3H9l-5 3v-4q-1-1-1-3V7q0-3 3-3zm2 5h8m-8 4h5',
+ context:'M4 5q4-2 8 1 4-3 8-1v14q-4-2-8 1-4-3-8-1zM12 6v14',
+ preview:'M2 12Q12 -4 22 12 12 28 2 12ZM15 12a3 3 0 1 0-6 0 3 3 0 1 0 6 0',
+ info:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5m0-9v.5',
+ compare:'M3 3h7v18H3zm11 0h7v18h-7z',
+ save:'M4 4h12l4 4v12H4zm4 0v6h7V4M8 20v-6h8v6'
+}
+function icon(btn,key,label){
+ let svg=btn.querySelector('svg')
+ if(!svg){
+  svg=document.createElementNS('http://www.w3.org/2000/svg','svg')
+  svg.setAttribute('viewBox','0 0 24 24')
+  svg.setAttribute('aria-hidden','true')
+  svg.append(document.createElementNS(svg.namespaceURI,'path'));btn.prepend(svg)
+ }
+ svg.firstChild.setAttribute('d',icons[key])
+ if(label){btn.title=label;btn.setAttribute('aria-label',label)}
+}
+for(const b of view.querySelectorAll('[data-icon]'))icon(b,b.dataset.icon,b.title)
+let currentTab='dialogue'
+function resetScroll(){
+ $('pane').scrollTop=0
+ if(currentTab==='continuity'){
+  const here=$('neighbours').querySelector('.here')
+  if(here)$('pane').scrollTop=here.offsetTop-32
+ }
+}
+function tab(id){
+ currentTab=id
+ for(const button of $('views').children){
+  const active=button.dataset.show===id
+  $(button.dataset.show).hidden=!active
+  button.setAttribute('aria-pressed',active)
+ }
+ if(cur)update()
+ resetScroll()
+}
+for(const button of $('views').children)button.onclick=()=>tab(button.dataset.show)
+$('level').onclick=()=>tab('sim')
+function toggleMenu(open){
+ $('toolsMenu').hidden=!open
+ $('moreTools').setAttribute('aria-expanded',open)
+}
+function dismiss(){
+ toggleMenu(false)
+ for(const id of ['readerConfig','patchBox','sendBox'])$(id).hidden=true
+}
+$('moreTools').onclick=()=>{const open=$('toolsMenu').hidden;dismiss();toggleMenu(open)}
+$('workspace').addEventListener('pointerdown',e=>{
+ if(!e.target.closest('#toolsMenu,#moreTools'))toggleMenu(false)
+})
+$('toolsMenu').addEventListener('click',e=>{if(e.target.closest('button'))toggleMenu(false)})
+$('filters').onclick=()=>{
+ $('filterBody').hidden=!$('filterBody').hidden
+ $('filters').setAttribute('aria-expanded',!$('filterBody').hidden)
+}
+// Recalcula o texto também ao ancorar a janela ou mudar o zoom.
+let sourceMode=''
+function sizeWindow(){
+ const h=$('workspace').clientHeight
+ const mode=h<465?'short':h<=620?'medium':'full'
+ if(mode!==sourceMode){
+  sourceMode=mode
+  $('japanese').open=mode!=='short'
+  $('english').open=mode==='full'
+ }
+ fitEditor()
+}
+const watcher=new ResizeObserver(sizeWindow)
+watcher.observe($('workspace'))
+watcher.observe($('pane'))
+const names=new Map()
+function actor(r){
+ const name=r[11]?.[3]
+ return byId.get(r[11]?.[4])?.[5]||byId.get(names.get(name))?.[5]||(!name||['None','TALKER','base'].includes(name)?'':name)
+}
+function labelScene(r,arr){
+ const a=board[r[1]]
+ $('chapter').textContent=a.area
+ $('sectionName').textContent=a.trecho
+ $('speaker').textContent=actor(r)
+ $('track').firstElementChild.style.width=(100*r[2]/arr.length)+'%'
+ $('pin').setAttribute('aria-pressed',marker===r)
+ icon($('pin'),'pin',marker===r?'Ponto marcado':'Marcar ponto')
+}
+function linePreview(other,r){
+ const part=view.createElement('article'),label=view.createElement('button')
+ label.textContent=[other===r?'Fala atual':other[2],actor(other)].filter(Boolean).join('  ·  ')
+ label.title=other[0]
+ label.onclick=()=>{if(other===cur)tab('dialogue');else if(confirmMove())focusFile(other,false)}
+ part.append(label)
+ const text=view.createElement('p')
+ text.textContent=visible(other[5]||other[4]||other[3])||'—'
+ part.append(text)
+ if(other[3]){
+  const details=view.createElement('details'),summary=view.createElement('summary'),jp=view.createElement('p')
+  summary.textContent='JP';jp.lang='ja';japaneseInto(jp,other[3])
+  details.append(summary,jp);part.append(details)
+ }
+ if(other===r)part.className='here'
+ return part
+}
+
 // Contexto do roteiro e navegação independente dos resultados da busca.
 const files=new Map(), byId=new Map(), scenes=new Map()
 const scene=r=>r[11]?.[0].replace(/-\d+$/,'')||''
@@ -103,6 +221,7 @@ async function refresh(){
 function prepare(){
  for(const r of data){
   byId.set(r[0],r)
+  if(r[0].startsWith('CHARA_NAME_')&&r[3]&&r[5])names.set(r[3],r[0])
   if(!files.has(r[1])){files.set(r[1],[]);scenes.set(r[1],new Map())}
   files.get(r[1]).push(r)
   const m=scenes.get(r[1]),s=scene(r)
@@ -110,7 +229,11 @@ function prepare(){
  }
  options('phase',['Livre','Em tradução','Em revisão','Em teste','PR pendente','Concluído','Bloqueado'].map(x=>[x,x]))
  areas()
- $('refresh').onclick=refresh
+ $('refresh').onclick=()=>{
+  $('filterBody').hidden=false
+  $('filters').setAttribute('aria-expanded',true)
+  refresh()
+ }
  $('batch').onchange=()=>{areas();filter()}
  $('owner').onchange=$('phase').onchange=()=>{fileOptions();filter()}
  $('scope').onchange=()=>{fileOptions();filter()}
@@ -134,23 +257,11 @@ function navigation(r){
  if(!r)return
  assignment(r)
  $('follow').textContent=scene(r)?'Seguir cena':'Seguir arquivo'
- $('pin').textContent=marker===r?'Marcado ✓':'Marcar ponto'
+ labelScene(r,arr)
  const alerts=[]
  const box=$('neighbours')
  box.replaceChildren()
- for(let i=r[2]-3;i<=r[2]+1;i++){
-  const other=arr[i]
-  if(!other)continue
-  const part=view.createElement('div'),label=view.createElement('small')
-  label.textContent=(other===r?'Aqui · ':'')+other[0]+' · '+other[7]
-  part.append(label)
-  for(const t of [other[3],other[5]]){
-   const line=view.createElement('p');line.textContent=visible(t)||'—';part.append(line)
-  }
-  if(other===r)part.className='here'
-  box.append(part)
- }
- if($('state').value==='objects')$('continuity').open=true
+ for(const other of arr.slice(Math.max(0,r[2]-3),r[2]+2))box.append(linePreview(other,r))
  if(kun(r))alerts.push('Confira se 君 ou くん é tratamento ou pronome.')
  if(ruby(r))alerts.push('Ruby no JP. Confira a leitura e o sentido.')
  if(/マイルーム/.test(r[3])&&!r[5].includes('My Room'))alerts.push('My Room · conferir nome da função e possessivos.')
@@ -160,7 +271,7 @@ function navigation(r){
 function showSelected(r){
  clearTimeout(timer)
  $('workspace').classList.remove('searching')
- show(r)
+ tab('dialogue');show(r)
 }
 function focusFile(r,onlyScene){
  clearTimeout(timer)
@@ -196,18 +307,29 @@ $('report').onclick=async()=>{
 function compact(on){
  $('workspace').classList.toggle('playing',on)
  $('workspace').classList.remove('searching')
- $('compact').textContent=on?'Normal':'Em partida'
+ $('compact').lastElementChild.textContent=on?'Modo completo':'Em partida'
+ syncSearch()
  if(cur)update()
 }
 $('compact').onclick=()=>compact(!$('workspace').classList.contains('playing'))
+function syncSearch(){
+ const active=$('workspace').classList.contains('searching')
+ icon($('find'),active?'close':'search',active?'Voltar à fala':'Buscar')
+}
+new MutationObserver(syncSearch).observe($('workspace'),{attributes:true,attributeFilter:['class']})
 $('find').onclick=()=>{
+ dismiss()
  if($('workspace').classList.toggle('searching')){$('q').focus();$('q').select()}
  else if(cur)update()
 }
-if(matchMedia('(max-width:700px)').matches)compact(true)
+const narrow=matchMedia('(max-width:820px)')
+if(narrow.matches)compact(true)
+narrow.onchange=()=>{if(view===document)compact(narrow.matches)}
+
 if('documentPictureInPicture' in window){
  $('float').hidden=false
  $('float').onclick=async()=>{
+  dismiss()
   if(view!==document){view.defaultView.close();return}
   let win
   try{win=await window.documentPictureInPicture.requestWindow({width:480,height:830})}
@@ -220,11 +342,11 @@ if('documentPictureInPicture' in window){
   note.textContent='Revisão aberta na janela flutuante. Feche-a para voltar.'
   document.body.append(note)
   win.document.body.append(app)
-  view=win.document;view.addEventListener('keydown',keys)
-  $('float').textContent='Voltar';$('compact').hidden=true;compact(true)
+  view=win.document;view.addEventListener('keydown',keys);sizeWindow()
+  $('float').lastElementChild.textContent='Voltar';icon($('float'),'float','Voltar à janela principal');$('compact').hidden=true;compact(true)
   win.addEventListener('pagehide',()=>{
-   note.replaceWith(app);view=document
-   $('float').textContent='Flutuar';$('compact').hidden=false;compact(wasCompact)
+   note.replaceWith(app);view=document;sizeWindow()
+   $('float').lastElementChild.textContent='Flutuar';icon($('float'),'float','Flutuar');$('compact').hidden=false;compact(wasCompact)
   },{once:true})
  }
 }

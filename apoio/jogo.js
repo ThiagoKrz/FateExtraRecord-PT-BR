@@ -1,8 +1,7 @@
 // Captura autorizada pelo navegador. O vídeo nunca é enviado nem persistido.
 let capture=null, cropArea=[0,.57,1,.43], drag=null, paused=false, installing=false
 let readerTimer,epoch=0,lexicon,lexLang,lastKey='',lastSuggestion=''
-function japanese(source){
- const box=$('jp')
+function japaneseInto(box,source){
  box.replaceChildren()
  let end=0
  for(const m of source.matchAll(/<ruby=([^<>]+)>([^<>]+)<\/ruby>/gi)){
@@ -12,13 +11,26 @@ function japanese(source){
   end=m.index+m[0].length
  }
  box.append(source.slice(end)||(!source?'Fonte JP indisponível neste computador':''))
+ return end
+}
+function japanese(source){
+ const end=japaneseInto($('jp'),source)
  $('rawJp').hidden=!end;$('rawJp').open=false
  $('jpTags').textContent=end?source:''
 }
 const screenVideo=document.createElement('video')
 screenVideo.muted=true
 const ocrText=t=>norm(t).replace(/[^\p{L}\p{N}]/gu,'')
-const ocrMessage=t=>{$('ocrState').textContent=t}
+const ocrMessage=t=>{
+ const running=!!capture
+ $('gameStrip').classList.toggle('running',running)
+ $('gameStrip').classList.toggle('paused',paused)
+ $('pauseRead').title=t
+ $('ocrNotice').hidden=/^(Leitura desligada|Leitura pausada|Fala ·|Lendo…|Procurando fala|Leitura em espera|Edição em andamento)/.test(t)
+ $('ocrState').textContent=t.startsWith('Conferir opções')?'Mais de uma fala possível · Ver opções':t
+ $('crop').title='Área da fala · '+t
+}
+$('ocrState').onclick=()=>{if($('readerConfig').hidden)$('crop').click()}
 const latinPath=/^Textos\//
 function tokens(t,size){
  const result=new Set()
@@ -101,6 +113,7 @@ function acceptReading(text,lang){
   return
  }
  if(dirty()||pending||installing){lastSuggestion='';ocrMessage('Edição em andamento · leitura em espera');return}
+ if(currentTab!=='dialogue'||!$('toolsMenu').hidden){lastSuggestion='';return}
  if(!$('autoFollow').checked||!$('readerConfig').hidden||!$('patchBox').hidden||!$('sendBox').hidden||(view.hasFocus()&&(view.activeElement===$('pt')||view.activeElement===$('q')))||$('workspace').classList.contains('searching')){
   ocrMessage('Sugestão · '+key)
   return
@@ -149,7 +162,7 @@ function stopReading(message='Leitura desligada'){
  capture=null;screenVideo.srcObject=null;paused=false;drag=null
  $('cropCanvas').width=1;$('cropCanvas').hidden=true
  $('lastRead').textContent='';$('alternatives').replaceChildren()
- $('pauseRead').hidden=true;$('readScreen').textContent='Ler falas'
+ $('pauseRead').hidden=true;$('readScreen').textContent='Ler falas';$('readScreen').title='Compartilhar a janela do jogo'
  lastKey=lastSuggestion='';ocrMessage(message)
 }
 function frame(source,area){
@@ -193,7 +206,7 @@ $('readScreen').onclick=async()=>{
   capture=await media.getDisplayMedia({video:{displaySurface:'window',frameRate:{ideal:4}},audio:false,selfBrowserSurface:'exclude'})
   capture.getVideoTracks()[0].onended=()=>stopReading()
   screenVideo.srcObject=capture;await screenVideo.play()
-  $('readScreen').textContent='Parar';$('pauseRead').hidden=false;$('pauseRead').textContent='Pausar'
+  $('readScreen').textContent='Parar';$('readScreen').title='Encerrar leitura';$('pauseRead').hidden=false;$('pauseRead').textContent='Pausar'
   ocrMessage('Procurando fala…');renderCrop();readLoop(++epoch)
  }catch{stopReading('Captura não iniciada. Selecione a janela da demo.')}
 }
