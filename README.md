@@ -8,9 +8,13 @@ Tradução de fãs em português brasileiro para a demo de PC, build 26911277. A
 
 ## Durante a partida
 
+[Guia da janela flutuante e da equipe](REVISAO-EM-JOGO.md) · [Divisão no Google Sheets](https://docs.google.com/spreadsheets/d/1G22ASNigXnCVlxNJaxfyPU6LtyWdH_W4-3QoWNKX-38/edit?gid=441206858#gid=441206858)
+
+Use **Flutuar** no Chrome ou **Em partida** em uma janela estreita. **Seguir cena** reúne entradas do mesmo trecho. Em **Antes e depois**, confira o contexto do objeto e quem está falando.
+
 1. Abra **Abrir painel.cmd** e mantenha a janela do terminal aberta. No VS Code também funciona **Ctrl+Shift+B** com a pasta deste repositório aberta.
-2. Busque três ou quatro palavras da tela. A busca aceita japonês, inglês, português e ID. Ignora acentos e quebras. Confirme a pasta, a cena e a variante se houver repetições.
-3. Leia JP, consulte EN para os comandos e edite PT-BR. Use Enter para quebrar uma linha. Preserve os comandos, os números das variáveis e o número de quebras. Em **Comparar com o patch**, confira a diferença. Salve pelo botão ou com **Ctrl+S**.
+2. Clique em **Atualizar equipe** para consultar as reservas. A busca começa na aba **Demo**. Use **Todas as abas** para localizar uma fala em qualquer pasta. Busque três ou quatro palavras da tela. A busca aceita japonês, inglês, português e ID. Ignora acentos e quebras. Confirme a pasta, a cena e a variante se houver repetições.
+3. Leia JP, consulte EN para os comandos e edite PT-BR. Use Enter para quebrar uma linha. Preserve comandos, variáveis e pausas. Onde o painel indica **livre**, use até três linhas. Nas demais falas siga as contagens indicadas. Em **Comparar com o patch**, confira a diferença. Salve pelo botão ou com **Ctrl+S**.
 4. O caminho em cima da fala abre a linha no VS Code. Use **Alt+↓** e **Alt+↑** para navegar nos resultados. Se outro editor alterar a mesma linha, copie sua proposta e reinicie o painel. Depois de trocar de branch ou receber mudanças, reinicie também.
 5. Para testar as mudanças, peça a recompilação a quem monta o patch. Salvar no painel só edita os arquivos. O patch deve ser instalado com o jogo fechado. As prévias das imagens mostram a última renderização.
 
@@ -60,7 +64,7 @@ git push -u origin HEAD
 
 4. Mande ao Thiago o link da branch, o trecho concluído, o último ID e eventuais dúvidas. Ele abre o pull request, integra a revisão e monta o patch. Mantenha a branch até a integração.
 
-Anote sua frente em [REVISORES.md](REVISORES.md). Use uma branch por frente e alterações pequenas. Combine antes de trabalhar no mesmo arquivo. A referência japonesa determina o sentido, inclusive nas diferenças com o inglês. Preserve a voz do personagem, o gênero da variante, a ordem das revelações e os controles. O status de revisão humana é registrado pela pessoa responsável.
+Reserve o arquivo na [planilha da equipe](https://docs.google.com/spreadsheets/d/1G22ASNigXnCVlxNJaxfyPU6LtyWdH_W4-3QoWNKX-38/edit?gid=441206858#gid=441206858) e dúvidas em [REVISORES.md](REVISORES.md). Use uma branch por frente e alterações pequenas. Combine antes de trabalhar no mesmo arquivo. A referência japonesa determina o sentido, inclusive nas diferenças com o inglês. Preserve a voz do personagem, o gênero da variante, a ordem das revelações e os controles. O status de revisão humana é registrado pela pessoa responsável.
 
 Execute `python -X utf8 apoio/revisao.py` ou a tarefa **Validar textos e imagens** no VS Code. Confira o diff antes de enviar. O painel cria cópias locais em `.local/historico`. O servidor só escuta no próprio computador. Pare com Ctrl+C no terminal.
 

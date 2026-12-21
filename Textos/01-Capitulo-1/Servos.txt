@@ -3,9 +3,9 @@ SERVANT_FAV_0001_0010_00 = Ora? Chegamos bem longe, não?|O que houve? Por que v
 SERVANT_FAV_0001_0010_00_00 = Vim parar aqui por acaso.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_00_00_A>|Tinha uma marca no mapa.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_00_00_B>|Por nada em especial.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_00_00_C>
 SERVANT_FAV_0001_0010_00_01 = Entendo. Seja como for, é bom ter essa disposição|para vasculhar cada canto da Arena.|Às vezes há tesouros raros escondidos por aí.
 SERVANT_FAV_0001_0010_00_02 = Mas... já que viemos até aqui,|seria uma pena dar meia-volta sem fazer nada...
-SERVANT_FAV_0001_0010_00_03 = ... Já sei. Umu. Que tal, Maestro?|Vamos aproveitar a ocasião, esquecer a luta por um instante|e conversar um pouco?
+SERVANT_FAV_0001_0010_00_03 = ... Já sei. Umu. Que tal, Maestro?|Vamos aproveitar a ocasião, esquecer a luta|por um instante e conversar um pouco?
 SERVANT_FAV_0001_0010_00_04 = Sim, vamos conversar.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_00_04_A>|Agora não dá.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_00_04_B>
-SERVANT_FAV_0001_0010_01 = Hum, é mesmo? Achei que seria uma boa oportunidade|para nos conhecermos melhor.
+SERVANT_FAV_0001_0010_01 = Hum, é mesmo? Achei que seria|uma boa oportunidade para nos conhecermos melhor.
 SERVANT_FAV_0001_0010_01_00 = Se sentir vontade de conversar,|volte aqui.
 SERVANT_FAV_0001_0010_01_01 = Maestro, já que viemos até um lugar como este,|que tal conversarmos um pouco?
 SERVANT_FAV_0001_0010_01_02 = Sim, vamos conversar.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_01_02_A>|Agora não dá.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_01_02_B>
@@ -62,7 +62,7 @@ SERVANT_FAV_0002_0040_00 = Qual é o seu Nome Verdadeiro?<Voice=SC_PLYR_SERVANT_
 SERVANT_FAV_0002_0041_00 = Você não gosta da escola?<Voice=SC_PLYR_SERVANT_FAV_0002_0041_00_A>|Que intenção seria essa?<Voice=SC_PLYR_SERVANT_FAV_0002_0041_00_B>|<honorific m=Aliás... por que esse ar de superioridade? f=Um simples soldado? Você, Archer...?><Voice=SC_PLYR_SERVANT_FAV_0002_0041_00_C>
 SERVANT_FAV_0002_0041_00_00 = Quem conhece uma escola se adapta fácil, mas, pra quem nunca viu uma, deve ter sido uma experiência curiosa.
 SERVANT_FAV_0002_0041_00_01 = Será que escolheram aquela escola pras preliminares por acaso? Ou havia alguma intenção por trás disso? Como simples soldado, torço pra que tenha sido por acaso.
-SERVANT_FAV_0002_0042 = No meio de tudo isso, acabo me perdendo em questões difíceis,|como o que fazer daqui em diante.<keywait>||Será que, como disse <color=BLUE>Tohsaka Rin</color>,|só me resta lutar como Mestre até o fim?<keywait>||Por mais que queira voltar ao meu corpo real, não tenho como.|Se não quero morrer, se quero sobreviver,|tenho que passar por cima dos outros Mestres e só eu...
+SERVANT_FAV_0002_0042 = No meio de tudo isso, acabo me perdendo em questões difíceis, como o que fazer daqui em diante.<keywait>||Será que, como disse <color=BLUE>Tohsaka Rin</color>,|só me resta lutar como Mestre até o fim?<keywait>||Por mais que queira voltar ao meu corpo real, não tenho como.|Se não quero morrer, se quero sobreviver,|tenho que passar por cima dos outros Mestres e só eu...
 SERVANT_FAV_0002_0042_00 = Entendi.<Voice=SC_PLYR_SERVANT_FAV_0002_0042_00_A>|... Vamos conversar mais um pouco?<Voice=SC_PLYR_SERVANT_FAV_0002_0042_00_B>
 SERVANT_FAV_0002_0042_00_00 = Ah, qual é! Chega dessa cara tristooonha,|olhe pra cá, por favor!
 SERVANT_FAV_0002_0042_00_01 = Deixe essas questões delicadas pra depois que sujar um pouquinho mais as mãos. Aí, sim, vai valer a pena pensar nelas!
@@ -95,7 +95,7 @@ SERVANT_FAV_0002_0042_00_27 = Ah... É mesmo. N-não esquenta, não, não esquen
 SERVANT_FAV_0002_0042_00_28 = Dá pra viver muito bem sem memória. E, quando menos se espera, ela volta num instante.|Eu mesma garanto!
 SERVANT_FAV_0002_0042_00_29 = Aliás, mesmo que a memória volte,|ninguém garante que as lembranças vão ser boas...
 SERVANT_FAV_0002_0042_00_30 = Vai ver até tem lembranças que é melhor não recuperar...|Ou talvez não...
-SERVANT_FAV_0002_0042_00_31 = ... Será impressão minha?|A voz da <color=BLUE><servant_rank></color>, sempre tão alegre, pareceu perder um pouco do brilho.<keywait>||Como se as palavras que escolheu pra me animar|tivessem machucado a própria Caster sem ela perceber.
+SERVANT_FAV_0002_0042_00_31 = ... Será impressão minha?|A voz da <color=BLUE><servant_rank></color>, sempre tão alegre, pareceu perder um pouco do brilho.<keywait>||Como se as palavras que escolheu pra me animar tivessem machucado a própria Caster sem ela perceber.
 SERVANT_FAV_0002_0042_00_32 = ... Pois é. Deixemos o passado pra outra hora. Na guerra e no amor, o melhor é olhar pra frente, isso sim!
 SERVANT_FAV_0002_0042_00_33 = A <color=BLUE><servant_rank></color> abre um belo sorriso ao dizer isso.<keywait>||... Não que eu tenha me deixado levar pelo sorriso dela, mas acho que já consigo olhar um pouquinho mais pra frente.<keywait>||É isso. Em vez de ficar me preocupando, preciso dar um jeito de sobreviver a este jogo.
 SERVANT_FAV_0002_0042_00_34 = Pelas regras da Guerra do Santo Graal, se eu perder, é bem provável que a <color=BLUE><servant_rank></color> também desapareça.<keywait>||Pode até ser um jogo num mundo virtual. Mas, depois de todo o carinho com que ela tentou me animar, não quero que isso aconteça com ela... Acho que não.
@@ -130,7 +130,7 @@ SERVANT_FAV_0004_0010_00 = ... Aspecto?<Voice=SC_PLYR_SERVANT_FAV_0004_0010_00_A
 SERVANT_FAV_0004_0011_00 = Não, não estou falando do significado do cenário,|e sim de quem o preparou.
 SERVANT_FAV_0004_0011_01 = Se foi obra do próprio Santo Graal, deve ter sido mera coincidência. Mas...
 SERVANT_FAV_0004_0011_02 = Se alguém age em nome do Santo Graal, a coisa muda de figura. Aí já tem alguém manipulando o que devia ser uma simples disputa pela sobrevivência.
-SERVANT_FAV_0004_0011_03 = Alguém que execute a vontade do Graal... Será que ele está falando daquele padre?<keywait>||É verdade que o padre tem um ar de vilão,|uma certa perversidade, como se em outro palco|ele fosse o grande manipulador por trás de tudo...
+SERVANT_FAV_0004_0011_03 = Alguém que execute a vontade do Graal... Será que ele está falando daquele padre?<keywait>||É verdade que o padre tem um ar de vilão,|uma certa perversidade, como se em outro palco ele fosse o grande manipulador por trás de tudo...
 SERVANT_FAV_0004_0011_04 = Hahaha, perversidade, é?|Boa intuição, mas errou o alvo.|Aquele padre é só um NPC.
 SERVANT_FAV_0004_0011_05 = Sei que fui eu quem levantou a hipótese, mas não pode haver um representante do Santo Graal.
 SERVANT_FAV_0004_0011_06 = Quem representasse o Graal seria seu dono.|E, se o Graal tivesse dono,|não haveria Guerra do Santo Graal.
@@ -204,7 +204,7 @@ SERVANT_FAV_0005_0061_08_09 = ... Nesse caso, talvez quem precise daquela igreja
 SERVANT_FAV_0005_0061_08_10 = Mestre, sabe qual é o dever mínimo de um ser dotado de inteligência?
 SERVANT_FAV_0005_0061_08_11 = Dever mínimo...?<Voice=SC_PLYR_SERVANT_FAV_0005_0061_08_11_A>|Não quer dizer definição...?<Voice=SC_PLYR_SERVANT_FAV_0005_0061_08_11_B>
 SERVANT_FAV_0005_0061_08_12 = A humanidade adquiriu inteligência e conquistou a Terra.<keywait>||Usou o engenho pra compensar a fragilidade do corpo e, aos poucos, bem aos poucos, construiu a civilização até chegar à sociedade de hoje.<keywait>||Qual será o dever mínimo desses seres humanos...?
-SERVANT_FAV_0005_0061_08_13 = O dever de não desejar|a estabilidade.
+SERVANT_FAV_0005_0061_08_13 = O dever de não desejar a estabilidade.
 SERVANT_FAV_0005_0061_08_14 = Se a única intenção fosse manter o padrão de vida,|seria mais fácil se entregar ao ciclo da natureza e viver como os animais.
 SERVANT_FAV_0005_0061_08_15 = Mas o ser humano é incapaz disso.
 SERVANT_FAV_0005_0061_08_16 = Parar de pensar, abrir mão dos próprios desejos... Não é por repulsa a essa vida de bicho, de quem vive só por viver.
@@ -212,8 +212,8 @@ SERVANT_FAV_0005_0061_08_17 = Seja qual for o nível de vida que alcança,|o ser
 SERVANT_FAV_0005_0061_08_18 = Por mais longe que vá, jamais se dá por satisfeito com a vida que leva.
 SERVANT_FAV_0005_0061_08_19 = Esse é o destino inescapável da fera|dotada de inteligência.|A sede de aprender vem do âmago da alma.
 SERVANT_FAV_0005_0061_08_20 = É provável que o Santo Graal dê muita importância|a essa essência humana.
-SERVANT_FAV_0005_0061_08_21 = Pelo menos, seja lá quem for que se deu ao trabalho|de providenciar uma base para os Mestres descansarem...
-SERVANT_FAV_0005_0061_08_22 = Talvez queira que os participantes desta Guerra do Santo Graal|conservem a humanidade, em vez de se tornarem|animais que só sabem matar uns aos outros.
+SERVANT_FAV_0005_0061_08_21 = Pelo menos, seja lá quem for que se deu ao trabalho de providenciar uma base para os Mestres descansarem...
+SERVANT_FAV_0005_0061_08_22 = Talvez queira que os participantes desta Guerra do Santo Graal|conservem a humanidade, em vez de se tornarem animais que só sabem matar uns aos outros.
 SERVANT_FAV_0005_0061_08_23 = ... Francamente. Não sinto má intenção, mas isso me cheira mal.
 SERVANT_FAV_0005_0061_08_24 = Só lutar não basta. Parece que querem nos ver disputar e matar uns aos outros sem perder o que nos torna humanos.
 SERVANT_FAV_0005_0061_08_25 = O <color=BLUE><servant_rank></color> para por aí.<keywait>||Parecia haver um sentido oculto no que ele disse. Mas por que será que ele falou nisso justo agora?<keywait>||Será que um dia vou entender o significado dessas palavras...?
@@ -237,13 +237,13 @@ SERVANT_FAV_0005_0062_06 = Ai, que bom ouvir isso!|Eu também tenho vontade de f
 SERVANT_FAV_0005_0062_07 = É justamente porque o tempo é curto que o próximo papo vai pegar fogo! ... E outra, isto aqui não é uma visual novel!
 SERVANT_FAV_0005_0062_07_00 = Tenho certeza de que ainda teremos outras oportunidades.|Se a gente se desviar do caminho de novo na próxima rodada,|vamos falar mais um monte de sacanagens... digo, bobagens!
 SERVANT_FAV_0005_0062_08 = Você passou a entender melhor seu Servo!
-SERVANT_MR_0001_0010 = O que foi? Que ar de preocupação é esse?|Estamos em nossos aposentos, no nosso quarto.|Relaxe um pouco. Siga meu exemplo.
+SERVANT_MR_0001_0010 = Que foi? Por que tanta inquietação?|Estes são os nossos aposentos, o My Room.|Relaxe um pouco. Siga meu exemplo.
 SERVANT_MR_0001_0011 = Hum. Para uma base, acho que serve.|Ainda deixa a desejar em matéria de conforto,|mas não estamos em posição de exigir luxo.
 SERVANT_MR_0001_0012 = Este quarto é um pouquiiinho sem graça,|mas até que dá uma paz, né?|... Deve ser porque estou aqui com você, Mestre!
 SERVANT_MR_0001_0020 = Bem... Ainda assim, entendo o que sente.|A primeira vez sempre dá um frio na barriga.|Umu. Guarde bem esse seu jeito inocente.
 SERVANT_MR_0001_0021 = ... Pois bem. Seria bom continuar na disputa|pelo menos até a gente se apegar|a este quartinho miserável, não acha, Mestre?
 SERVANT_MR_0001_0022 = Mas, mas... vamos ficar aqui até a final,|então bem que a gente podia caprichar|na decoração, né?
-SERVANT_MR_0001_0032 = Afinal, é o “Meu quarto”!|Mostre do que é capaz, Mestre. Capriche na decoração|e faça daqui um ninho de amor de dar inveja!
+SERVANT_MR_0001_0032 = Afinal, é o “My Room”!|Mostre do que é capaz, Mestre. Capriche na decoração|e faça daqui um ninho de amor de dar inveja!
 SERVANT_MR_0002_0010 = Hm? Algum problema?|Não estou com vontade de conversar agora.|Deixe a conversa para depois e prepare-se para a batalha.
 SERVANT_MR_0002_0011 = Hm? Acabou o descanso?|Antes de sairmos, vamos conferir bem|se não estamos esquecendo nada.
 SERVANT_MR_0002_0012 = Ninguém luta com força total logo na estreia.|Pode dar uma mancada atrás da outra,|faz parte do charme!

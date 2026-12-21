@@ -1,0 +1,1780 @@
+{
+ "Textos/00-Prologo/Historia-01.txt": {
+  "aba": "Demo",
+  "linha": 9,
+  "area": "Prólogo",
+  "trecho": "História 01",
+  "entradas": 240
+ },
+ "Textos/00-Prologo/Historia-02.txt": {
+  "aba": "Demo",
+  "linha": 10,
+  "area": "Prólogo",
+  "trecho": "História 02",
+  "entradas": 43
+ },
+ "Textos/00-Prologo/Historia-03.txt": {
+  "aba": "Demo",
+  "linha": 11,
+  "area": "Prólogo",
+  "trecho": "História 03",
+  "entradas": 199
+ },
+ "Textos/00-Prologo/Historia-04.txt": {
+  "aba": "Demo",
+  "linha": 12,
+  "area": "Prólogo",
+  "trecho": "História 04",
+  "entradas": 243
+ },
+ "Textos/00-Prologo/Historia-05.txt": {
+  "aba": "Demo",
+  "linha": 13,
+  "area": "Prólogo",
+  "trecho": "História 05",
+  "entradas": 574
+ },
+ "Textos/00-Prologo/Cenas.txt": {
+  "aba": "Demo",
+  "linha": 14,
+  "area": "Prólogo",
+  "trecho": "Cenas",
+  "entradas": 192
+ },
+ "Textos/00-Prologo/Combate-CV.txt": {
+  "aba": "Demo",
+  "linha": 15,
+  "area": "Prólogo",
+  "trecho": "Falas de combate",
+  "entradas": 24
+ },
+ "Textos/00-Prologo/Conversas-NPC.txt": {
+  "aba": "Demo",
+  "linha": 16,
+  "area": "Prólogo",
+  "trecho": "Conversas com NPCs",
+  "entradas": 833
+ },
+ "Textos/01-Capitulo-1/Historia-01.txt": {
+  "aba": "Demo",
+  "linha": 17,
+  "area": "Capítulo 1",
+  "trecho": "História 01",
+  "entradas": 531
+ },
+ "Textos/01-Capitulo-1/Historia-02.txt": {
+  "aba": "Demo",
+  "linha": 18,
+  "area": "Capítulo 1",
+  "trecho": "História 02",
+  "entradas": 577
+ },
+ "Textos/01-Capitulo-1/Historia-03.txt": {
+  "aba": "Demo",
+  "linha": 19,
+  "area": "Capítulo 1",
+  "trecho": "História 03",
+  "entradas": 308
+ },
+ "Textos/01-Capitulo-1/Historia-04.txt": {
+  "aba": "Demo",
+  "linha": 20,
+  "area": "Capítulo 1",
+  "trecho": "História 04",
+  "entradas": 369
+ },
+ "Textos/01-Capitulo-1/Historia-05.txt": {
+  "aba": "Demo",
+  "linha": 21,
+  "area": "Capítulo 1",
+  "trecho": "História 05",
+  "entradas": 353
+ },
+ "Textos/01-Capitulo-1/Historia-06.txt": {
+  "aba": "Demo",
+  "linha": 22,
+  "area": "Capítulo 1",
+  "trecho": "História 06",
+  "entradas": 459
+ },
+ "Textos/01-Capitulo-1/Historia-07.txt": {
+  "aba": "Demo",
+  "linha": 23,
+  "area": "Capítulo 1",
+  "trecho": "História 07",
+  "entradas": 451
+ },
+ "Textos/01-Capitulo-1/Historia-21.txt": {
+  "aba": "Demo",
+  "linha": 24,
+  "area": "Capítulo 1",
+  "trecho": "História 21",
+  "entradas": 3
+ },
+ "Textos/01-Capitulo-1/Cenas.txt": {
+  "aba": "Demo",
+  "linha": 25,
+  "area": "Capítulo 1",
+  "trecho": "Cenas",
+  "entradas": 121
+ },
+ "Textos/01-Capitulo-1/Combate-CV.txt": {
+  "aba": "Demo",
+  "linha": 26,
+  "area": "Capítulo 1",
+  "trecho": "Falas de combate",
+  "entradas": 101
+ },
+ "Textos/01-Capitulo-1/Conversas-NPC.txt": {
+  "aba": "Demo",
+  "linha": 27,
+  "area": "Capítulo 1",
+  "trecho": "Conversas com NPCs",
+  "entradas": 651
+ },
+ "Textos/01-Capitulo-1/Missoes.txt": {
+  "aba": "Demo",
+  "linha": 28,
+  "area": "Capítulo 1",
+  "trecho": "Missões",
+  "entradas": 392
+ },
+ "Textos/01-Capitulo-1/Servos.txt": {
+  "aba": "Demo",
+  "linha": 29,
+  "area": "Capítulo 1",
+  "trecho": "Servos",
+  "entradas": 250
+ },
+ "Textos/Interface/Alma.txt": {
+  "aba": "Compartilhados",
+  "linha": 9,
+  "area": "Interface",
+  "trecho": "Alma",
+  "entradas": 70
+ },
+ "Textos/Interface/Controles.txt": {
+  "aba": "Compartilhados",
+  "linha": 10,
+  "area": "Interface",
+  "trecho": "Controles",
+  "entradas": 66
+ },
+ "Textos/Interface/DLC.txt": {
+  "aba": "Compartilhados",
+  "linha": 11,
+  "area": "Interface",
+  "trecho": "DLC",
+  "entradas": 12
+ },
+ "Textos/Interface/KEYGUIDE.txt": {
+  "aba": "Compartilhados",
+  "linha": 12,
+  "area": "Interface",
+  "trecho": "Guia de comandos",
+  "entradas": 100
+ },
+ "Textos/Interface/Locais.txt": {
+  "aba": "Compartilhados",
+  "linha": 13,
+  "area": "Interface",
+  "trecho": "Locais",
+  "entradas": 49
+ },
+ "Textos/Interface/LOCALIZE.txt": {
+  "aba": "Compartilhados",
+  "linha": 14,
+  "area": "Interface",
+  "trecho": "Localização",
+  "entradas": 67
+ },
+ "Textos/Interface/MAP.txt": {
+  "aba": "Compartilhados",
+  "linha": 15,
+  "area": "Interface",
+  "trecho": "Mapa",
+  "entradas": 53
+ },
+ "Textos/Interface/Mensagens.txt": {
+  "aba": "Compartilhados",
+  "linha": 16,
+  "area": "Interface",
+  "trecho": "Mensagens",
+  "entradas": 208
+ },
+ "Textos/Interface/Musicas.txt": {
+  "aba": "Compartilhados",
+  "linha": 17,
+  "area": "Interface",
+  "trecho": "Músicas",
+  "entradas": 99
+ },
+ "Textos/Interface/Opcoes.txt": {
+  "aba": "Compartilhados",
+  "linha": 18,
+  "area": "Interface",
+  "trecho": "Opções",
+  "entradas": 244
+ },
+ "Textos/Interface/QUEST.txt": {
+  "aba": "Compartilhados",
+  "linha": 19,
+  "area": "Interface",
+  "trecho": "Missões",
+  "entradas": 203
+ },
+ "Textos/Interface/Salvar.txt": {
+  "aba": "Compartilhados",
+  "linha": 20,
+  "area": "Interface",
+  "trecho": "Salvar",
+  "entradas": 33
+ },
+ "Textos/Interface/SHOP.txt": {
+  "aba": "Compartilhados",
+  "linha": 21,
+  "area": "Interface",
+  "trecho": "Loja",
+  "entradas": 69
+ },
+ "Textos/Interface/Sistema.txt": {
+  "aba": "Compartilhados",
+  "linha": 22,
+  "area": "Interface",
+  "trecho": "Sistema",
+  "entradas": 76
+ },
+ "Textos/Interface/SUBQUEST.txt": {
+  "aba": "Compartilhados",
+  "linha": 23,
+  "area": "Interface",
+  "trecho": "Missões secundárias",
+  "entradas": 120
+ },
+ "Textos/Interface/SYSTEM.txt": {
+  "aba": "Compartilhados",
+  "linha": 24,
+  "area": "Interface",
+  "trecho": "Sistema (SYSTEM)",
+  "entradas": 132
+ },
+ "Textos/Interface/Termos.txt": {
+  "aba": "Compartilhados",
+  "linha": 25,
+  "area": "Interface",
+  "trecho": "Termos",
+  "entradas": 133
+ },
+ "Textos/Interface/Titulos.txt": {
+  "aba": "Compartilhados",
+  "linha": 26,
+  "area": "Interface",
+  "trecho": "Títulos",
+  "entradas": 11
+ },
+ "Textos/Interface/TRIAL.txt": {
+  "aba": "Compartilhados",
+  "linha": 27,
+  "area": "Interface",
+  "trecho": "Demo",
+  "entradas": 13
+ },
+ "Textos/Interface/TUTORIAL.txt": {
+  "aba": "Compartilhados",
+  "linha": 28,
+  "area": "Interface",
+  "trecho": "Tutorial",
+  "entradas": 68
+ },
+ "Textos/Combate/BOOST.txt": {
+  "aba": "Compartilhados",
+  "linha": 29,
+  "area": "Combate",
+  "trecho": "Impulso (BOOST)",
+  "entradas": 6
+ },
+ "Textos/Combate/BUFF.txt": {
+  "aba": "Compartilhados",
+  "linha": 30,
+  "area": "Combate",
+  "trecho": "Efeitos",
+  "entradas": 110
+ },
+ "Textos/Combate/BUFF-Descricao.txt": {
+  "aba": "Compartilhados",
+  "linha": 31,
+  "area": "Combate",
+  "trecho": "Descrições de efeitos",
+  "entradas": 104
+ },
+ "Textos/Combate/CODECAST.txt": {
+  "aba": "Compartilhados",
+  "linha": 32,
+  "area": "Combate",
+  "trecho": "Code Cast",
+  "entradas": 1
+ },
+ "Textos/Combate/COMMAND.txt": {
+  "aba": "Compartilhados",
+  "linha": 33,
+  "area": "Combate",
+  "trecho": "Comandos",
+  "entradas": 778
+ },
+ "Textos/Combate/COMMAND-Descricao.txt": {
+  "aba": "Compartilhados",
+  "linha": 34,
+  "area": "Combate",
+  "trecho": "Descrições de comandos",
+  "entradas": 281
+ },
+ "Textos/Combate/DECK.txt": {
+  "aba": "Compartilhados",
+  "linha": 35,
+  "area": "Combate",
+  "trecho": "Baralho",
+  "entradas": 14
+ },
+ "Textos/Combate/ENEMY.txt": {
+  "aba": "Compartilhados",
+  "linha": 36,
+  "area": "Combate",
+  "trecho": "Inimigos",
+  "entradas": 168
+ },
+ "Textos/Combate/MES.txt": {
+  "aba": "Compartilhados",
+  "linha": 37,
+  "area": "Combate",
+  "trecho": "Mensagens",
+  "entradas": 148
+ },
+ "Textos/Combate/MINIGAME.txt": {
+  "aba": "Compartilhados",
+  "linha": 38,
+  "area": "Combate",
+  "trecho": "Minijogo",
+  "entradas": 29
+ },
+ "Textos/Combate/PROFILE.txt": {
+  "aba": "Compartilhados",
+  "linha": 39,
+  "area": "Combate",
+  "trecho": "Perfis",
+  "entradas": 82
+ },
+ "Textos/Combate/SIGN.txt": {
+  "aba": "Compartilhados",
+  "linha": 40,
+  "area": "Combate",
+  "trecho": "Sinais",
+  "entradas": 20
+ },
+ "Textos/Combate/SIGN-Descricao.txt": {
+  "aba": "Compartilhados",
+  "linha": 41,
+  "area": "Combate",
+  "trecho": "Descrições de sinais",
+  "entradas": 21
+ },
+ "Textos/Combate/WORD.txt": {
+  "aba": "Compartilhados",
+  "linha": 42,
+  "area": "Combate",
+  "trecho": "Termos",
+  "entradas": 10
+ },
+ "Textos/Itens/Grupo-0001.txt": {
+  "aba": "Compartilhados",
+  "linha": 43,
+  "area": "Itens",
+  "trecho": "Grupo 0001",
+  "entradas": 12
+ },
+ "Textos/Itens/Grupo-0002.txt": {
+  "aba": "Compartilhados",
+  "linha": 44,
+  "area": "Itens",
+  "trecho": "Grupo 0002",
+  "entradas": 32
+ },
+ "Textos/Itens/Grupo-0003.txt": {
+  "aba": "Compartilhados",
+  "linha": 45,
+  "area": "Itens",
+  "trecho": "Grupo 0003",
+  "entradas": 339
+ },
+ "Textos/Itens/Grupo-0004.txt": {
+  "aba": "Compartilhados",
+  "linha": 46,
+  "area": "Itens",
+  "trecho": "Grupo 0004",
+  "entradas": 55
+ },
+ "Textos/Itens/Grupo-0005.txt": {
+  "aba": "Compartilhados",
+  "linha": 47,
+  "area": "Itens",
+  "trecho": "Grupo 0005",
+  "entradas": 30
+ },
+ "Textos/Itens/Grupo-0006.txt": {
+  "aba": "Compartilhados",
+  "linha": 48,
+  "area": "Itens",
+  "trecho": "Grupo 0006",
+  "entradas": 134
+ },
+ "Textos/Itens/Grupo-0007.txt": {
+  "aba": "Compartilhados",
+  "linha": 49,
+  "area": "Itens",
+  "trecho": "Grupo 0007",
+  "entradas": 50
+ },
+ "Textos/Itens/Grupo-CATEGORY.txt": {
+  "aba": "Compartilhados",
+  "linha": 50,
+  "area": "Itens",
+  "trecho": "Categorias",
+  "entradas": 28
+ },
+ "Textos/Itens/Grupo-FoodItem.txt": {
+  "aba": "Compartilhados",
+  "linha": 51,
+  "area": "Itens",
+  "trecho": "Alimentos",
+  "entradas": 9
+ },
+ "Textos/Itens/Grupo-FurnitureItem.txt": {
+  "aba": "Compartilhados",
+  "linha": 52,
+  "area": "Itens",
+  "trecho": "Móveis",
+  "entradas": 5
+ },
+ "Textos/Personagens/CLASS.txt": {
+  "aba": "Compartilhados",
+  "linha": 53,
+  "area": "Personagens",
+  "trecho": "Classes",
+  "entradas": 10
+ },
+ "Textos/Personagens/NAME.txt": {
+  "aba": "Compartilhados",
+  "linha": 54,
+  "area": "Personagens",
+  "trecho": "Nomes",
+  "entradas": 587
+ },
+ "Textos/Personagens/NICK.txt": {
+  "aba": "Compartilhados",
+  "linha": 55,
+  "area": "Personagens",
+  "trecho": "Apelidos",
+  "entradas": 36
+ },
+ "Textos/Personagens/PARA.txt": {
+  "aba": "Compartilhados",
+  "linha": 56,
+  "area": "Personagens",
+  "trecho": "Parâmetros",
+  "entradas": 5
+ },
+ "Textos/Matrix/GET.txt": {
+  "aba": "Compartilhados",
+  "linha": 57,
+  "area": "Matrix",
+  "trecho": "Obtenção",
+  "entradas": 26
+ },
+ "Textos/Matrix/RELEASE.txt": {
+  "aba": "Compartilhados",
+  "linha": 58,
+  "area": "Matrix",
+  "trecho": "Desbloqueio",
+  "entradas": 12
+ },
+ "Textos/Matrix/REWARD.txt": {
+  "aba": "Compartilhados",
+  "linha": 59,
+  "area": "Matrix",
+  "trecho": "Recompensas",
+  "entradas": 15
+ },
+ "Textos/Matrix/TEXT.txt": {
+  "aba": "Compartilhados",
+  "linha": 60,
+  "area": "Matrix",
+  "trecho": "Fichas",
+  "entradas": 468
+ },
+ "Textos/Matrix/WORD.txt": {
+  "aba": "Compartilhados",
+  "linha": 61,
+  "area": "Matrix",
+  "trecho": "Termos",
+  "entradas": 201
+ },
+ "Textos/Vozes/Servos-comuns.txt": {
+  "aba": "Compartilhados",
+  "linha": 62,
+  "area": "Vozes",
+  "trecho": "Servos comuns",
+  "entradas": 8
+ },
+ "Textos/Vozes/0000-Outros.txt": {
+  "aba": "Compartilhados",
+  "linha": 63,
+  "area": "Vozes",
+  "trecho": "Outros (0000)",
+  "entradas": 1
+ },
+ "Textos/Vozes/0010-Kishinami-Hakuno.txt": {
+  "aba": "Compartilhados",
+  "linha": 64,
+  "area": "Vozes",
+  "trecho": "Kishinami Hakuno (0010)",
+  "entradas": 57
+ },
+ "Textos/Vozes/0020-Kishinami-Hakuno.txt": {
+  "aba": "Compartilhados",
+  "linha": 65,
+  "area": "Vozes",
+  "trecho": "Kishinami Hakuno (0020)",
+  "entradas": 57
+ },
+ "Textos/Vozes/0040-Tohsaka-Rin.txt": {
+  "aba": "Compartilhados",
+  "linha": 66,
+  "area": "Vozes",
+  "trecho": "Tohsaka Rin (0040)",
+  "entradas": 67
+ },
+ "Textos/Vozes/0050-Rani-VIII.txt": {
+  "aba": "Compartilhados",
+  "linha": 67,
+  "area": "Vozes",
+  "trecho": "Rani VIII (0050)",
+  "entradas": 77
+ },
+ "Textos/Vozes/0060-Matou-Shinji.txt": {
+  "aba": "Compartilhados",
+  "linha": 68,
+  "area": "Vozes",
+  "trecho": "Matou Shinji (0060)",
+  "entradas": 28
+ },
+ "Textos/Vozes/0070-Dan-Blackmore.txt": {
+  "aba": "Compartilhados",
+  "linha": 69,
+  "area": "Vozes",
+  "trecho": "Dan Blackmore (0070)",
+  "entradas": 9
+ },
+ "Textos/Vozes/0080-Alice.txt": {
+  "aba": "Compartilhados",
+  "linha": 70,
+  "area": "Vozes",
+  "trecho": "Alice (0080)",
+  "entradas": 15
+ },
+ "Textos/Vozes/0090-Gatou-Monji.txt": {
+  "aba": "Compartilhados",
+  "linha": 71,
+  "area": "Vozes",
+  "trecho": "Gatou Monji (0090)",
+  "entradas": 8
+ },
+ "Textos/Vozes/0100-Run-Ru.txt": {
+  "aba": "Compartilhados",
+  "linha": 72,
+  "area": "Vozes",
+  "trecho": "Run Ru (0100)",
+  "entradas": 9
+ },
+ "Textos/Vozes/0110-Julius-B-Harwey.txt": {
+  "aba": "Compartilhados",
+  "linha": 73,
+  "area": "Vozes",
+  "trecho": "Julius B. Harwey (0110)",
+  "entradas": 16
+ },
+ "Textos/Vozes/0120-Leonardo-B-Harwey.txt": {
+  "aba": "Compartilhados",
+  "linha": 74,
+  "area": "Vozes",
+  "trecho": "Leonardo B. Harwey (0120)",
+  "entradas": 15
+ },
+ "Textos/Vozes/0130-Twice-H-Pieceman.txt": {
+  "aba": "Compartilhados",
+  "linha": 75,
+  "area": "Vozes",
+  "trecho": "Twice H. Pieceman (0130)",
+  "entradas": 10
+ },
+ "Textos/Vozes/0310-Nero-Claudius.txt": {
+  "aba": "Compartilhados",
+  "linha": 76,
+  "area": "Vozes",
+  "trecho": "Nero Claudius (0310)",
+  "entradas": 172
+ },
+ "Textos/Vozes/0320-Sem-Nome.txt": {
+  "aba": "Compartilhados",
+  "linha": 77,
+  "area": "Vozes",
+  "trecho": "Sem Nome (0320)",
+  "entradas": 152
+ },
+ "Textos/Vozes/0330-Tamamo-no-Mae.txt": {
+  "aba": "Compartilhados",
+  "linha": 78,
+  "area": "Vozes",
+  "trecho": "Tamamo-no-Mae (0330)",
+  "entradas": 170
+ },
+ "Textos/Vozes/0340-Cu-Chulainn.txt": {
+  "aba": "Compartilhados",
+  "linha": 79,
+  "area": "Vozes",
+  "trecho": "Cú Chulainn (0340)",
+  "entradas": 46
+ },
+ "Textos/Vozes/0350-Lu-Bu-Fengxian.txt": {
+  "aba": "Compartilhados",
+  "linha": 80,
+  "area": "Vozes",
+  "trecho": "Lü Bu Fengxian (0350)",
+  "entradas": 3
+ },
+ "Textos/Vozes/0360-Francis-Drake.txt": {
+  "aba": "Compartilhados",
+  "linha": 81,
+  "area": "Vozes",
+  "trecho": "Francis Drake (0360)",
+  "entradas": 26
+ },
+ "Textos/Vozes/0370-Robin-Hood.txt": {
+  "aba": "Compartilhados",
+  "linha": 82,
+  "area": "Vozes",
+  "trecho": "Robin Hood (0370)",
+  "entradas": 30
+ },
+ "Textos/Vozes/0380-Nursery-Rhyme.txt": {
+  "aba": "Compartilhados",
+  "linha": 83,
+  "area": "Vozes",
+  "trecho": "Nursery Rhyme (0380)",
+  "entradas": 26
+ },
+ "Textos/Vozes/0390-Arcueid.txt": {
+  "aba": "Compartilhados",
+  "linha": 84,
+  "area": "Vozes",
+  "trecho": "Arcueid (0390)",
+  "entradas": 12
+ },
+ "Textos/Vozes/0400-Vlad-III.txt": {
+  "aba": "Compartilhados",
+  "linha": 85,
+  "area": "Vozes",
+  "trecho": "Vlad III (0400)",
+  "entradas": 29
+ },
+ "Textos/Vozes/0410-Li-Shuwen.txt": {
+  "aba": "Compartilhados",
+  "linha": 86,
+  "area": "Vozes",
+  "trecho": "Li Shuwen (0410)",
+  "entradas": 43
+ },
+ "Textos/Vozes/0420-Gawain.txt": {
+  "aba": "Compartilhados",
+  "linha": 87,
+  "area": "Vozes",
+  "trecho": "Gawain (0420)",
+  "entradas": 34
+ },
+ "Textos/Vozes/0430-Buda.txt": {
+  "aba": "Compartilhados",
+  "linha": 88,
+  "area": "Vozes",
+  "trecho": "Buda (0430)",
+  "entradas": 24
+ },
+ "Textos/Vozes/0630-Ciel.txt": {
+  "aba": "Compartilhados",
+  "linha": 89,
+  "area": "Vozes",
+  "trecho": "Ciel (0630)",
+  "entradas": 21
+ },
+ "Textos/Vozes/0660-Mizomoe-Touma.txt": {
+  "aba": "Compartilhados",
+  "linha": 90,
+  "area": "Vozes",
+  "trecho": "Mizomoe Touma (0660)",
+  "entradas": 41
+ },
+ "Textos/Vozes/0720-Maximillian-Butler.txt": {
+  "aba": "Compartilhados",
+  "linha": 91,
+  "area": "Vozes",
+  "trecho": "Maximillian Butler (0720)",
+  "entradas": 31
+ },
+ "Textos/Vozes/3060-Soldado-de-Baralho.txt": {
+  "aba": "Compartilhados",
+  "linha": 92,
+  "area": "Vozes",
+  "trecho": "Soldado de Baralho (3060)",
+  "entradas": 17
+ },
+ "Textos/Vozes/4010-Mini-Shinji.txt": {
+  "aba": "Compartilhados",
+  "linha": 93,
+  "area": "Vozes",
+  "trecho": "Mini-Shinji (4010)",
+  "entradas": 14
+ },
+ "Textos/Variantes/CV-14.txt": {
+  "aba": "Compartilhados",
+  "linha": 94,
+  "area": "Variantes",
+  "trecho": "Conversa CV-14",
+  "entradas": 98
+ },
+ "Textos/Variantes/CV-15.txt": {
+  "aba": "Compartilhados",
+  "linha": 95,
+  "area": "Variantes",
+  "trecho": "Conversa CV-15",
+  "entradas": 6
+ },
+ "Textos/Variantes/CV-16.txt": {
+  "aba": "Compartilhados",
+  "linha": 96,
+  "area": "Variantes",
+  "trecho": "Conversa CV-16",
+  "entradas": 80
+ },
+ "Textos/Variantes/CV-17.txt": {
+  "aba": "Compartilhados",
+  "linha": 97,
+  "area": "Variantes",
+  "trecho": "Conversa CV-17",
+  "entradas": 35
+ },
+ "Imagens/Faixas.txt": {
+  "aba": "Imagens",
+  "linha": 9,
+  "area": "Faixas",
+  "trecho": "Faixas de interface",
+  "entradas": 18
+ },
+ "Imagens/Tutoriais/2100.txt": {
+  "aba": "Imagens",
+  "linha": 10,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2100",
+  "entradas": 7
+ },
+ "Imagens/Tutoriais/2102.txt": {
+  "aba": "Imagens",
+  "linha": 11,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2102",
+  "entradas": 11
+ },
+ "Imagens/Tutoriais/2106.txt": {
+  "aba": "Imagens",
+  "linha": 12,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2106",
+  "entradas": 6
+ },
+ "Imagens/Tutoriais/2108.txt": {
+  "aba": "Imagens",
+  "linha": 13,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2108",
+  "entradas": 8
+ },
+ "Imagens/Tutoriais/2110.txt": {
+  "aba": "Imagens",
+  "linha": 14,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2110",
+  "entradas": 17
+ },
+ "Imagens/Tutoriais/2112.txt": {
+  "aba": "Imagens",
+  "linha": 15,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2112",
+  "entradas": 6
+ },
+ "Imagens/Tutoriais/2114.txt": {
+  "aba": "Imagens",
+  "linha": 16,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2114",
+  "entradas": 8
+ },
+ "Imagens/Tutoriais/2116.txt": {
+  "aba": "Imagens",
+  "linha": 17,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2116",
+  "entradas": 16
+ },
+ "Imagens/Tutoriais/2118.txt": {
+  "aba": "Imagens",
+  "linha": 18,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2118",
+  "entradas": 7
+ },
+ "Imagens/Tutoriais/2120.txt": {
+  "aba": "Imagens",
+  "linha": 19,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2120",
+  "entradas": 8
+ },
+ "Imagens/Tutoriais/2122.txt": {
+  "aba": "Imagens",
+  "linha": 20,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2122",
+  "entradas": 10
+ },
+ "Imagens/Tutoriais/2124.txt": {
+  "aba": "Imagens",
+  "linha": 21,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2124",
+  "entradas": 10
+ },
+ "Imagens/Tutoriais/2126.txt": {
+  "aba": "Imagens",
+  "linha": 22,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2126",
+  "entradas": 4
+ },
+ "Imagens/Tutoriais/2128.txt": {
+  "aba": "Imagens",
+  "linha": 23,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2128",
+  "entradas": 4
+ },
+ "Imagens/Tutoriais/2130.txt": {
+  "aba": "Imagens",
+  "linha": 24,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2130",
+  "entradas": 7
+ },
+ "Imagens/Tutoriais/2136.txt": {
+  "aba": "Imagens",
+  "linha": 25,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2136",
+  "entradas": 16
+ },
+ "Imagens/Tutoriais/2138.txt": {
+  "aba": "Imagens",
+  "linha": 26,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2138",
+  "entradas": 1
+ },
+ "Imagens/Tutoriais/2140.txt": {
+  "aba": "Imagens",
+  "linha": 27,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2140",
+  "entradas": 23
+ },
+ "Imagens/Tutoriais/2142.txt": {
+  "aba": "Imagens",
+  "linha": 28,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2142",
+  "entradas": 23
+ },
+ "Imagens/Tutoriais/2144.txt": {
+  "aba": "Imagens",
+  "linha": 29,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2144",
+  "entradas": 23
+ },
+ "Imagens/Tutoriais/2147.txt": {
+  "aba": "Imagens",
+  "linha": 30,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2147",
+  "entradas": 44
+ },
+ "Imagens/Tutoriais/2149.txt": {
+  "aba": "Imagens",
+  "linha": 31,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2149",
+  "entradas": 44
+ },
+ "Imagens/Tutoriais/2151.txt": {
+  "aba": "Imagens",
+  "linha": 32,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2151",
+  "entradas": 50
+ },
+ "Imagens/Tutoriais/2156.txt": {
+  "aba": "Imagens",
+  "linha": 33,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2156",
+  "entradas": 11
+ },
+ "Imagens/Tutoriais/2158.txt": {
+  "aba": "Imagens",
+  "linha": 34,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2158",
+  "entradas": 11
+ },
+ "Imagens/Tutoriais/2160.txt": {
+  "aba": "Imagens",
+  "linha": 35,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2160",
+  "entradas": 11
+ },
+ "Imagens/Tutoriais/2169.txt": {
+  "aba": "Imagens",
+  "linha": 36,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2169",
+  "entradas": 31
+ },
+ "Imagens/Tutoriais/2171.txt": {
+  "aba": "Imagens",
+  "linha": 37,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2171",
+  "entradas": 6
+ },
+ "Imagens/Tutoriais/2173.txt": {
+  "aba": "Imagens",
+  "linha": 38,
+  "area": "Tutoriais",
+  "trecho": "Tutorial 2173",
+  "entradas": 13
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-01.txt": {
+  "aba": "Pós-demo",
+  "linha": 9,
+  "area": "Capítulo 2",
+  "trecho": "História 01",
+  "entradas": 346
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-02.txt": {
+  "aba": "Pós-demo",
+  "linha": 10,
+  "area": "Capítulo 2",
+  "trecho": "História 02",
+  "entradas": 585
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-03.txt": {
+  "aba": "Pós-demo",
+  "linha": 11,
+  "area": "Capítulo 2",
+  "trecho": "História 03",
+  "entradas": 178
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-04.txt": {
+  "aba": "Pós-demo",
+  "linha": 12,
+  "area": "Capítulo 2",
+  "trecho": "História 04",
+  "entradas": 482
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-05.txt": {
+  "aba": "Pós-demo",
+  "linha": 13,
+  "area": "Capítulo 2",
+  "trecho": "História 05",
+  "entradas": 298
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-06.txt": {
+  "aba": "Pós-demo",
+  "linha": 14,
+  "area": "Capítulo 2",
+  "trecho": "História 06",
+  "entradas": 768
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-07.txt": {
+  "aba": "Pós-demo",
+  "linha": 15,
+  "area": "Capítulo 2",
+  "trecho": "História 07",
+  "entradas": 367
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-08.txt": {
+  "aba": "Pós-demo",
+  "linha": 16,
+  "area": "Capítulo 2",
+  "trecho": "História 08",
+  "entradas": 117
+ },
+ "Textos/Pos-demo/Capitulo-02/Historia-21.txt": {
+  "aba": "Pós-demo",
+  "linha": 17,
+  "area": "Capítulo 2",
+  "trecho": "História 21",
+  "entradas": 25
+ },
+ "Textos/Pos-demo/Capitulo-02/Cenas.txt": {
+  "aba": "Pós-demo",
+  "linha": 18,
+  "area": "Capítulo 2",
+  "trecho": "Cenas",
+  "entradas": 118
+ },
+ "Textos/Pos-demo/Capitulo-02/Combate-CV.txt": {
+  "aba": "Pós-demo",
+  "linha": 19,
+  "area": "Capítulo 2",
+  "trecho": "Falas de combate",
+  "entradas": 90
+ },
+ "Textos/Pos-demo/Capitulo-02/Conversas-NPC.txt": {
+  "aba": "Pós-demo",
+  "linha": 20,
+  "area": "Capítulo 2",
+  "trecho": "Conversas com NPCs",
+  "entradas": 410
+ },
+ "Textos/Pos-demo/Capitulo-02/Missoes.txt": {
+  "aba": "Pós-demo",
+  "linha": 21,
+  "area": "Capítulo 2",
+  "trecho": "Missões",
+  "entradas": 718
+ },
+ "Textos/Pos-demo/Capitulo-02/Servos.txt": {
+  "aba": "Pós-demo",
+  "linha": 22,
+  "area": "Capítulo 2",
+  "trecho": "Servos",
+  "entradas": 285
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-01.txt": {
+  "aba": "Pós-demo",
+  "linha": 23,
+  "area": "Capítulo 3",
+  "trecho": "História 01",
+  "entradas": 519
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-02.txt": {
+  "aba": "Pós-demo",
+  "linha": 24,
+  "area": "Capítulo 3",
+  "trecho": "História 02",
+  "entradas": 649
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-03.txt": {
+  "aba": "Pós-demo",
+  "linha": 25,
+  "area": "Capítulo 3",
+  "trecho": "História 03",
+  "entradas": 156
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-04.txt": {
+  "aba": "Pós-demo",
+  "linha": 26,
+  "area": "Capítulo 3",
+  "trecho": "História 04",
+  "entradas": 409
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-05.txt": {
+  "aba": "Pós-demo",
+  "linha": 27,
+  "area": "Capítulo 3",
+  "trecho": "História 05",
+  "entradas": 237
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-06.txt": {
+  "aba": "Pós-demo",
+  "linha": 28,
+  "area": "Capítulo 3",
+  "trecho": "História 06",
+  "entradas": 404
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-07.txt": {
+  "aba": "Pós-demo",
+  "linha": 29,
+  "area": "Capítulo 3",
+  "trecho": "História 07",
+  "entradas": 376
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-09.txt": {
+  "aba": "Pós-demo",
+  "linha": 30,
+  "area": "Capítulo 3",
+  "trecho": "História 09",
+  "entradas": 334
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-19.txt": {
+  "aba": "Pós-demo",
+  "linha": 31,
+  "area": "Capítulo 3",
+  "trecho": "História 19",
+  "entradas": 53
+ },
+ "Textos/Pos-demo/Capitulo-03/Historia-21.txt": {
+  "aba": "Pós-demo",
+  "linha": 32,
+  "area": "Capítulo 3",
+  "trecho": "História 21",
+  "entradas": 45
+ },
+ "Textos/Pos-demo/Capitulo-03/Cenas.txt": {
+  "aba": "Pós-demo",
+  "linha": 33,
+  "area": "Capítulo 3",
+  "trecho": "Cenas",
+  "entradas": 90
+ },
+ "Textos/Pos-demo/Capitulo-03/Combate-CV.txt": {
+  "aba": "Pós-demo",
+  "linha": 34,
+  "area": "Capítulo 3",
+  "trecho": "Falas de combate",
+  "entradas": 111
+ },
+ "Textos/Pos-demo/Capitulo-03/Conversas-NPC.txt": {
+  "aba": "Pós-demo",
+  "linha": 35,
+  "area": "Capítulo 3",
+  "trecho": "Conversas com NPCs",
+  "entradas": 339
+ },
+ "Textos/Pos-demo/Capitulo-03/Missoes.txt": {
+  "aba": "Pós-demo",
+  "linha": 36,
+  "area": "Capítulo 3",
+  "trecho": "Missões",
+  "entradas": 605
+ },
+ "Textos/Pos-demo/Capitulo-03/Servos.txt": {
+  "aba": "Pós-demo",
+  "linha": 37,
+  "area": "Capítulo 3",
+  "trecho": "Servos",
+  "entradas": 195
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-01.txt": {
+  "aba": "Pós-demo",
+  "linha": 38,
+  "area": "Capítulo 4",
+  "trecho": "História 01",
+  "entradas": 374
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-02.txt": {
+  "aba": "Pós-demo",
+  "linha": 39,
+  "area": "Capítulo 4",
+  "trecho": "História 02",
+  "entradas": 510
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-03.txt": {
+  "aba": "Pós-demo",
+  "linha": 40,
+  "area": "Capítulo 4",
+  "trecho": "História 03",
+  "entradas": 234
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-04.txt": {
+  "aba": "Pós-demo",
+  "linha": 41,
+  "area": "Capítulo 4",
+  "trecho": "História 04",
+  "entradas": 385
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-05.txt": {
+  "aba": "Pós-demo",
+  "linha": 42,
+  "area": "Capítulo 4",
+  "trecho": "História 05",
+  "entradas": 305
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-06.txt": {
+  "aba": "Pós-demo",
+  "linha": 43,
+  "area": "Capítulo 4",
+  "trecho": "História 06",
+  "entradas": 322
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-07.txt": {
+  "aba": "Pós-demo",
+  "linha": 44,
+  "area": "Capítulo 4",
+  "trecho": "História 07",
+  "entradas": 219
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-11.txt": {
+  "aba": "Pós-demo",
+  "linha": 45,
+  "area": "Capítulo 4",
+  "trecho": "História 11",
+  "entradas": 431
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-12.txt": {
+  "aba": "Pós-demo",
+  "linha": 46,
+  "area": "Capítulo 4",
+  "trecho": "História 12",
+  "entradas": 572
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-13.txt": {
+  "aba": "Pós-demo",
+  "linha": 47,
+  "area": "Capítulo 4",
+  "trecho": "História 13",
+  "entradas": 217
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-14.txt": {
+  "aba": "Pós-demo",
+  "linha": 48,
+  "area": "Capítulo 4",
+  "trecho": "História 14",
+  "entradas": 415
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-15.txt": {
+  "aba": "Pós-demo",
+  "linha": 49,
+  "area": "Capítulo 4",
+  "trecho": "História 15",
+  "entradas": 383
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-16.txt": {
+  "aba": "Pós-demo",
+  "linha": 50,
+  "area": "Capítulo 4",
+  "trecho": "História 16",
+  "entradas": 416
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-17.txt": {
+  "aba": "Pós-demo",
+  "linha": 51,
+  "area": "Capítulo 4",
+  "trecho": "História 17",
+  "entradas": 234
+ },
+ "Textos/Pos-demo/Capitulo-04/Historia-21.txt": {
+  "aba": "Pós-demo",
+  "linha": 52,
+  "area": "Capítulo 4",
+  "trecho": "História 21",
+  "entradas": 41
+ },
+ "Textos/Pos-demo/Capitulo-04/Cenas.txt": {
+  "aba": "Pós-demo",
+  "linha": 53,
+  "area": "Capítulo 4",
+  "trecho": "Cenas",
+  "entradas": 102
+ },
+ "Textos/Pos-demo/Capitulo-04/Combate-CV.txt": {
+  "aba": "Pós-demo",
+  "linha": 54,
+  "area": "Capítulo 4",
+  "trecho": "Falas de combate",
+  "entradas": 91
+ },
+ "Textos/Pos-demo/Capitulo-04/Conversas-NPC.txt": {
+  "aba": "Pós-demo",
+  "linha": 55,
+  "area": "Capítulo 4",
+  "trecho": "Conversas com NPCs",
+  "entradas": 359
+ },
+ "Textos/Pos-demo/Capitulo-04/Missoes.txt": {
+  "aba": "Pós-demo",
+  "linha": 56,
+  "area": "Capítulo 4",
+  "trecho": "Missões",
+  "entradas": 657
+ },
+ "Textos/Pos-demo/Capitulo-04/Servos.txt": {
+  "aba": "Pós-demo",
+  "linha": 57,
+  "area": "Capítulo 4",
+  "trecho": "Servos",
+  "entradas": 175
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-01.txt": {
+  "aba": "Pós-demo",
+  "linha": 58,
+  "area": "Capítulo 5",
+  "trecho": "História 01",
+  "entradas": 250
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-02.txt": {
+  "aba": "Pós-demo",
+  "linha": 59,
+  "area": "Capítulo 5",
+  "trecho": "História 02",
+  "entradas": 364
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-03.txt": {
+  "aba": "Pós-demo",
+  "linha": 60,
+  "area": "Capítulo 5",
+  "trecho": "História 03",
+  "entradas": 639
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-04.txt": {
+  "aba": "Pós-demo",
+  "linha": 61,
+  "area": "Capítulo 5",
+  "trecho": "História 04",
+  "entradas": 291
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-05.txt": {
+  "aba": "Pós-demo",
+  "linha": 62,
+  "area": "Capítulo 5",
+  "trecho": "História 05",
+  "entradas": 373
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-06.txt": {
+  "aba": "Pós-demo",
+  "linha": 63,
+  "area": "Capítulo 5",
+  "trecho": "História 06",
+  "entradas": 410
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-07.txt": {
+  "aba": "Pós-demo",
+  "linha": 64,
+  "area": "Capítulo 5",
+  "trecho": "História 07",
+  "entradas": 531
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-11.txt": {
+  "aba": "Pós-demo",
+  "linha": 65,
+  "area": "Capítulo 5",
+  "trecho": "História 11",
+  "entradas": 49
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-12.txt": {
+  "aba": "Pós-demo",
+  "linha": 66,
+  "area": "Capítulo 5",
+  "trecho": "História 12",
+  "entradas": 234
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-13.txt": {
+  "aba": "Pós-demo",
+  "linha": 67,
+  "area": "Capítulo 5",
+  "trecho": "História 13",
+  "entradas": 261
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-14.txt": {
+  "aba": "Pós-demo",
+  "linha": 68,
+  "area": "Capítulo 5",
+  "trecho": "História 14",
+  "entradas": 187
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-15.txt": {
+  "aba": "Pós-demo",
+  "linha": 69,
+  "area": "Capítulo 5",
+  "trecho": "História 15",
+  "entradas": 239
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-16.txt": {
+  "aba": "Pós-demo",
+  "linha": 70,
+  "area": "Capítulo 5",
+  "trecho": "História 16",
+  "entradas": 41
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-17.txt": {
+  "aba": "Pós-demo",
+  "linha": 71,
+  "area": "Capítulo 5",
+  "trecho": "História 17",
+  "entradas": 200
+ },
+ "Textos/Pos-demo/Capitulo-05/Historia-21.txt": {
+  "aba": "Pós-demo",
+  "linha": 72,
+  "area": "Capítulo 5",
+  "trecho": "História 21",
+  "entradas": 29
+ },
+ "Textos/Pos-demo/Capitulo-05/Cenas.txt": {
+  "aba": "Pós-demo",
+  "linha": 73,
+  "area": "Capítulo 5",
+  "trecho": "Cenas",
+  "entradas": 138
+ },
+ "Textos/Pos-demo/Capitulo-05/Combate-CV.txt": {
+  "aba": "Pós-demo",
+  "linha": 74,
+  "area": "Capítulo 5",
+  "trecho": "Falas de combate",
+  "entradas": 126
+ },
+ "Textos/Pos-demo/Capitulo-05/Conversas-NPC.txt": {
+  "aba": "Pós-demo",
+  "linha": 75,
+  "area": "Capítulo 5",
+  "trecho": "Conversas com NPCs",
+  "entradas": 236
+ },
+ "Textos/Pos-demo/Capitulo-05/Missoes.txt": {
+  "aba": "Pós-demo",
+  "linha": 76,
+  "area": "Capítulo 5",
+  "trecho": "Missões",
+  "entradas": 462
+ },
+ "Textos/Pos-demo/Capitulo-05/Servos.txt": {
+  "aba": "Pós-demo",
+  "linha": 77,
+  "area": "Capítulo 5",
+  "trecho": "Servos",
+  "entradas": 36
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-01.txt": {
+  "aba": "Pós-demo",
+  "linha": 78,
+  "area": "Capítulo 6",
+  "trecho": "História 01",
+  "entradas": 298
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-02.txt": {
+  "aba": "Pós-demo",
+  "linha": 79,
+  "area": "Capítulo 6",
+  "trecho": "História 02",
+  "entradas": 602
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-03.txt": {
+  "aba": "Pós-demo",
+  "linha": 80,
+  "area": "Capítulo 6",
+  "trecho": "História 03",
+  "entradas": 224
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-04.txt": {
+  "aba": "Pós-demo",
+  "linha": 81,
+  "area": "Capítulo 6",
+  "trecho": "História 04",
+  "entradas": 231
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-05.txt": {
+  "aba": "Pós-demo",
+  "linha": 82,
+  "area": "Capítulo 6",
+  "trecho": "História 05",
+  "entradas": 396
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-06.txt": {
+  "aba": "Pós-demo",
+  "linha": 83,
+  "area": "Capítulo 6",
+  "trecho": "História 06",
+  "entradas": 322
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-07.txt": {
+  "aba": "Pós-demo",
+  "linha": 84,
+  "area": "Capítulo 6",
+  "trecho": "História 07",
+  "entradas": 284
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-11.txt": {
+  "aba": "Pós-demo",
+  "linha": 85,
+  "area": "Capítulo 6",
+  "trecho": "História 11",
+  "entradas": 22
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-12.txt": {
+  "aba": "Pós-demo",
+  "linha": 86,
+  "area": "Capítulo 6",
+  "trecho": "História 12",
+  "entradas": 190
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-13.txt": {
+  "aba": "Pós-demo",
+  "linha": 87,
+  "area": "Capítulo 6",
+  "trecho": "História 13",
+  "entradas": 106
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-14.txt": {
+  "aba": "Pós-demo",
+  "linha": 88,
+  "area": "Capítulo 6",
+  "trecho": "História 14",
+  "entradas": 63
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-15.txt": {
+  "aba": "Pós-demo",
+  "linha": 89,
+  "area": "Capítulo 6",
+  "trecho": "História 15",
+  "entradas": 11
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-16.txt": {
+  "aba": "Pós-demo",
+  "linha": 90,
+  "area": "Capítulo 6",
+  "trecho": "História 16",
+  "entradas": 124
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-17.txt": {
+  "aba": "Pós-demo",
+  "linha": 91,
+  "area": "Capítulo 6",
+  "trecho": "História 17",
+  "entradas": 203
+ },
+ "Textos/Pos-demo/Capitulo-06/Historia-21.txt": {
+  "aba": "Pós-demo",
+  "linha": 92,
+  "area": "Capítulo 6",
+  "trecho": "História 21",
+  "entradas": 57
+ },
+ "Textos/Pos-demo/Capitulo-06/Cenas.txt": {
+  "aba": "Pós-demo",
+  "linha": 93,
+  "area": "Capítulo 6",
+  "trecho": "Cenas",
+  "entradas": 100
+ },
+ "Textos/Pos-demo/Capitulo-06/Combate-CV.txt": {
+  "aba": "Pós-demo",
+  "linha": 94,
+  "area": "Capítulo 6",
+  "trecho": "Falas de combate",
+  "entradas": 108
+ },
+ "Textos/Pos-demo/Capitulo-06/Conversas-NPC.txt": {
+  "aba": "Pós-demo",
+  "linha": 95,
+  "area": "Capítulo 6",
+  "trecho": "Conversas com NPCs",
+  "entradas": 253
+ },
+ "Textos/Pos-demo/Capitulo-06/Missoes.txt": {
+  "aba": "Pós-demo",
+  "linha": 96,
+  "area": "Capítulo 6",
+  "trecho": "Missões",
+  "entradas": 610
+ },
+ "Textos/Pos-demo/Capitulo-06/Servos.txt": {
+  "aba": "Pós-demo",
+  "linha": 97,
+  "area": "Capítulo 6",
+  "trecho": "Servos",
+  "entradas": 291
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-01.txt": {
+  "aba": "Pós-demo",
+  "linha": 98,
+  "area": "Capítulo 7",
+  "trecho": "História 01",
+  "entradas": 759
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-02.txt": {
+  "aba": "Pós-demo",
+  "linha": 99,
+  "area": "Capítulo 7",
+  "trecho": "História 02",
+  "entradas": 262
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-03.txt": {
+  "aba": "Pós-demo",
+  "linha": 100,
+  "area": "Capítulo 7",
+  "trecho": "História 03",
+  "entradas": 438
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-04.txt": {
+  "aba": "Pós-demo",
+  "linha": 101,
+  "area": "Capítulo 7",
+  "trecho": "História 04",
+  "entradas": 497
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-05.txt": {
+  "aba": "Pós-demo",
+  "linha": 102,
+  "area": "Capítulo 7",
+  "trecho": "História 05",
+  "entradas": 399
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-06.txt": {
+  "aba": "Pós-demo",
+  "linha": 103,
+  "area": "Capítulo 7",
+  "trecho": "História 06",
+  "entradas": 1082
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-07.txt": {
+  "aba": "Pós-demo",
+  "linha": 104,
+  "area": "Capítulo 7",
+  "trecho": "História 07",
+  "entradas": 397
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-11.txt": {
+  "aba": "Pós-demo",
+  "linha": 105,
+  "area": "Capítulo 7",
+  "trecho": "História 11",
+  "entradas": 29
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-12.txt": {
+  "aba": "Pós-demo",
+  "linha": 106,
+  "area": "Capítulo 7",
+  "trecho": "História 12",
+  "entradas": 63
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-13.txt": {
+  "aba": "Pós-demo",
+  "linha": 107,
+  "area": "Capítulo 7",
+  "trecho": "História 13",
+  "entradas": 75
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-14.txt": {
+  "aba": "Pós-demo",
+  "linha": 108,
+  "area": "Capítulo 7",
+  "trecho": "História 14",
+  "entradas": 62
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-15.txt": {
+  "aba": "Pós-demo",
+  "linha": 109,
+  "area": "Capítulo 7",
+  "trecho": "História 15",
+  "entradas": 57
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-16.txt": {
+  "aba": "Pós-demo",
+  "linha": 110,
+  "area": "Capítulo 7",
+  "trecho": "História 16",
+  "entradas": 56
+ },
+ "Textos/Pos-demo/Capitulo-07/Historia-21.txt": {
+  "aba": "Pós-demo",
+  "linha": 111,
+  "area": "Capítulo 7",
+  "trecho": "História 21",
+  "entradas": 57
+ },
+ "Textos/Pos-demo/Capitulo-07/Cenas.txt": {
+  "aba": "Pós-demo",
+  "linha": 112,
+  "area": "Capítulo 7",
+  "trecho": "Cenas",
+  "entradas": 65
+ },
+ "Textos/Pos-demo/Capitulo-07/Combate-CV.txt": {
+  "aba": "Pós-demo",
+  "linha": 113,
+  "area": "Capítulo 7",
+  "trecho": "Falas de combate",
+  "entradas": 105
+ },
+ "Textos/Pos-demo/Capitulo-07/Conversas-NPC.txt": {
+  "aba": "Pós-demo",
+  "linha": 114,
+  "area": "Capítulo 7",
+  "trecho": "Conversas com NPCs",
+  "entradas": 258
+ },
+ "Textos/Pos-demo/Capitulo-07/Missoes.txt": {
+  "aba": "Pós-demo",
+  "linha": 115,
+  "area": "Capítulo 7",
+  "trecho": "Missões",
+  "entradas": 567
+ },
+ "Textos/Pos-demo/Capitulo-07/Servos.txt": {
+  "aba": "Pós-demo",
+  "linha": 116,
+  "area": "Capítulo 7",
+  "trecho": "Servos",
+  "entradas": 156
+ },
+ "Textos/Pos-demo/Capitulo-08/Historia-01.txt": {
+  "aba": "Pós-demo",
+  "linha": 117,
+  "area": "Capítulo 8",
+  "trecho": "História 01",
+  "entradas": 727
+ },
+ "Textos/Pos-demo/Capitulo-08/Historia-11.txt": {
+  "aba": "Pós-demo",
+  "linha": 118,
+  "area": "Capítulo 8",
+  "trecho": "História 11",
+  "entradas": 54
+ },
+ "Textos/Pos-demo/Capitulo-08/Historia-21.txt": {
+  "aba": "Pós-demo",
+  "linha": 119,
+  "area": "Capítulo 8",
+  "trecho": "História 21",
+  "entradas": 28
+ },
+ "Textos/Pos-demo/Capitulo-08/Cenas.txt": {
+  "aba": "Pós-demo",
+  "linha": 120,
+  "area": "Capítulo 8",
+  "trecho": "Cenas",
+  "entradas": 124
+ },
+ "Textos/Pos-demo/Capitulo-08/Combate-CV.txt": {
+  "aba": "Pós-demo",
+  "linha": 121,
+  "area": "Capítulo 8",
+  "trecho": "Falas de combate",
+  "entradas": 87
+ },
+ "Textos/Pos-demo/Capitulo-08/Servos.txt": {
+  "aba": "Pós-demo",
+  "linha": 122,
+  "area": "Capítulo 8",
+  "trecho": "Servos",
+  "entradas": 10
+ }
+}

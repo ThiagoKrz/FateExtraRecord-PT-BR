@@ -10,19 +10,19 @@ EVENT_01_04_03_0010 = Um novo andar, é? Até me anima.|Assim que terminarmos de
 EVENT_01_04_03_0011 = Então cada rodada tem duas metades.|Vamos lá assim que terminarmos de reunir informações.
 EVENT_01_04_03_0012 = Ao ataque, rumo ao andar novo! Antes disso, porém,|nosso dever de toda manhã: coletar informações! ☆
 EVENT_01_04_04_0010 = Opa! Se não é <color=BLUE><fullname></color>, nosso Mestre sem memória. Chegou bem na hora.
-EVENT_01_04_04_0020 = E então? Tem conseguido passar|as noites no quarto com algum conforto?
+EVENT_01_04_04_0020 = E então? Tem conseguido passar|as noites no My Room com algum conforto?
 EVENT_01_04_04_0030 = Até que sim.<Voice=SC_PLYR_EVENT_01_04_04_0030_A>|Minhas costas estão por um fio.<Voice=SC_PLYR_EVENT_01_04_04_0030_B>|Minha coluna vai se partir em duas.<Voice=SC_PLYR_EVENT_01_04_04_0030_C>
 EVENT_01_04_04_0031 = Mais ou menos.<Voice=SC_PLYR_EVENT_01_04_04_0031_A>|As costas do Archer...!<Voice=SC_PLYR_EVENT_01_04_04_0031_B>|Quem divide o quarto comigo tá todo dolorido...!<Voice=SC_PLYR_EVENT_01_04_04_0031_C>
 EVENT_01_04_04_0032 = Com todo o conforto.<Voice=SC_PLYR_EVENT_01_04_04_0032_A>|Até que sim.<Voice=SC_PLYR_EVENT_01_04_04_0032_B>|Aquele olhar ardente da Caster...!<Voice=SC_PLYR_EVENT_01_04_04_0032_C>
 EVENT_01_04_04_0032_00 = U-uma segunda cama?!|Isso aqui virou loja de móveis, sua cabeça de curry?!
 EVENT_01_04_04_0032_01 = Ué? Acho que ouvi um desaforo que mais parecia uma maldição...
 EVENT_01_04_04_0032_02 = Foi impressão sua.<Voice=SC_PLYR_EVENT_01_04_04_0032_02_A>|É que a nossa raposa assanhada...<Voice=SC_PLYR_EVENT_01_04_04_0032_02_B>
-EVENT_01_04_07_0010 = Ah, entendi. Outras pessoas também vieram falar comigo|porque não tinham onde dormir no quarto...
+EVENT_01_04_07_0010 = Ah, entendi. Outras pessoas também vieram falar comigo porque não tinham onde dormir no My Room...
 EVENT_01_04_07_0020 = Pois adivinhe! A partir de hoje,|aqui na loja tem <color=RED>móveis à venda</color>!
-EVENT_01_04_07_0030 = Para comemorar, isto é um presente.|Experimente pôr no seu quarto!
-EVENT_01_04_07_0040 = Pronto, resolvido o problema de onde dormir.|Agora é só escolher os móveis e colocar tudo onde quiser|pra deixar o quarto com a sua cara.
-EVENT_01_04_07_0042 = Enfim! O problema da cama está resolvido. Agora é só comprar os móveis que quiser e deixar o quarto um luxo!
-EVENT_01_04_07_0050 = Oh, excelente! Providenciemos a mobília sem demora.|Aquele quarto parece uma masmorra de pedra,|mas há de ficar digno de um palácio!
+EVENT_01_04_07_0030 = Para comemorar, isto é um presente.|Experimente pôr no My Room!
+EVENT_01_04_07_0040 = Pronto, resolvido o problema de onde dormir.|Agora é só escolher os móveis e colocar tudo onde quiser pra deixar o My Room com a sua cara.
+EVENT_01_04_07_0042 = Enfim! O problema da cama está resolvido. Agora é só comprar os móveis que quiser e deixar o My Room um luxo!
+EVENT_01_04_07_0050 = Oh, excelente! Providenciemos a mobília sem demora.|Aquele My Room parece uma masmorra de pedra,|mas há de ficar digno de um palácio!
 EVENT_01_04_07_0051 = Ah, já ajuda poder comprar móveis.|Uma mesa e umas cadeiras deixariam|o quarto um pouco mais decente, mas...
 EVENT_01_04_07_0052 = De cama eu não preciso,|mas até que é bom poder comprar móveis e enfeites.|Que tal torrar de uma vez os PPT que a gente tem?
 EVENT_01_04_07_0070 = Ah, é que... A loja recebe móveis novos aos poucos,|conforme as rodadas avançam.
@@ -51,9 +51,9 @@ EVENT_01_04_12_0010 = Ora, ora! Quanta confiança|pra um Mestre que nem memória
 EVENT_01_04_13_0010 = Ora, que modéstia! Quer dizer que os bons escondem o jogo? Logo você, um Mestre que nem memória tem...!
 EVENT_01_04_14_0010 = Se você está aqui agora, é porque conseguiu|a primeira Chave Criptográfica.
 EVENT_01_04_14_0030 = O prazo é até <color=RED>a véspera da Batalha Decisiva</color>. Faltam três dias.|Você precisa pegar a <color=RED>segunda Chave Criptográfica</color> no 2º andar.|Pelo que ouvi, quem não conseguir vai ser desclassificado.
-EVENT_01_04_14_0040 = Bom, você nem tem memória mesmo. Se quiser desistir por aqui, é só se trancar no quarto em vez de ir pra Arena!
+EVENT_01_04_14_0040 = Bom, você nem tem memória mesmo. Se quiser desistir por aqui, é só se trancar no My Room em vez de ir pra Arena!
 EVENT_01_04_15_0010 = O prazo é até a véspera da Batalha Decisiva. Faltam três dias.|Você precisa pegar a <color=RED>segunda Chave Criptográfica</color> no 2º andar.|Pelo que ouvi, quem não conseguir vai ser desclassificado.
-EVENT_01_04_15_0020 = Bom, você nem tem memória mesmo. Se quiser desistir por aqui, é só se trancar no quarto em vez de ir pra Arena!
+EVENT_01_04_15_0020 = Bom, você nem tem memória mesmo. Se quiser desistir por aqui, é só se trancar no My Room em vez de ir pra Arena!
 EVENT_01_04_17_0010 = Eis o novo território.|Hum, comparado ao andar de ontem...
 EVENT_01_04_17_0011 = Então este é o novo andar. Até que a vista não é ruim.
 EVENT_01_04_17_0012 = Um andar novo pra gente explorar a dois!|Vamos aproveitar nosso encontro debaixo d'água!
@@ -69,7 +69,7 @@ EVENT_01_04_19_0020 = Bom, é o seguinte.|A gente trocou uns golpes no andar ant
 EVENT_01_04_19_0030 = Pois é, você feriu meu patrão e ele perdeu a cabeça.|Agora tá doido pra acabar com você de vez.
 EVENT_01_04_19_0040 = Ah, eu não levo tão a sério assim.|Afinal... de cabeça quente ou de sangue frio,|o serviço é o mesmo, não é?
 EVENT_01_04_19_0050 = Na minha época, enforcar inimigo ou dar de comer pros tubarões era coisa de todo dia.|Já tô começando a sentir falta de ver sangue.
-EVENT_01_04_19_0060 = Um arrepio. Aquele olhar cortante me gela por inteiro.<keywait>||É o olhar de uma fera à espreita,|de quem já esteve à beira da morte incontáveis vezes.<keywait>||É verdade. Ela também é um Servo, um Espírito Heroico de renome, uma <color=RED>grande figura da história</color>.<keywait>||De frente pra alguém assim, sinto medo outra vez.
+EVENT_01_04_19_0060 = Um arrepio. Aquele olhar cortante me gela por inteiro.<keywait>||É o olhar de uma fera à espreita, de quem já esteve à beira da morte incontáveis vezes.<keywait>||É verdade. Ela também é um Servo, um Espírito Heroico de renome, uma <color=RED>grande figura da história</color>.<keywait>||De frente pra alguém assim, sinto medo outra vez.
 EVENT_01_04_19_0070 = Calma aí.|Eu não gosto desse tipo de selvageria.|Encurralar alguém exige um pouco mais de esperteza.
 EVENT_01_04_19_0080 = Foi pra isso que preparei um presentinho pra você.|O meu <color=RED>Shinji the World</color>!
 EVENT_01_04_19_0090 = Shinji the World?!<Voice=SC_PLYR_EVENT_01_04_19_0090_A>|...Que é isso?<Voice=SC_PLYR_EVENT_01_04_19_0090_B>
@@ -129,14 +129,14 @@ EVENT_01_04_34_0032_01 = Desenhar pixel por pixel dá mais trabalho do que parec
 EVENT_01_04_35_0010 = Hahaha, é mesmo! Era Shinji the Hour!
 EVENT_01_04_35_0011 = Hehe. Deu pra ver de longe que era blefe.|Bom, ninguém é bom em tudo.|Não esquente com isso.
 EVENT_01_04_35_0012 = Eu fiz o curso completo de jogos, por assim dizer.|Do velho tabuleiro de sugoroku aos grandes lançamentos dos consoles mais novos,|dá pra passar três meses inteirinhos falando do assunto.
-EVENT_01_04_35_0012_00 = Minha especialidade é a história da guerra dos consoles|dos anos 90...|Opa, não é hora de falar disso, né?
+EVENT_01_04_35_0012_00 = Minha especialidade é a história|da guerra dos consoles dos anos 90...|Opa, não é hora de falar disso, né?
 EVENT_01_04_36_0010 = Sim.|Foi perigoso, mas que armadilha divertida!|Aquele bonitão tem lá seus méritos...
 EVENT_01_04_36_0011 = Ah, é mesmo.|Bom, mesmo que recupere a memória,|acho que você não leva muito jeito pra isso...
 EVENT_01_04_36_0012 = O que importa é que está bem, Mestre.|Quanto àquele Cabeça de Alga metido a gamer,|vou devolver o favor com uma senhora maldição...
 EVENT_01_04_37_0010 = Aaaaaaaaah!
 EVENT_01_04_37_0020 = Meu querido Shinji Bombardeiro!|Como ousam?! Como ouuusam?!
 EVENT_01_04_37_0030 = Maltratar um fofinho daqueles!|Só podia ser gente sem bom gosto!
-EVENT_01_04_37_0040 = Hunf. O sujeito chama sua armadilha de Shinji the Boys|e ainda ousa julgar o meu bom gosto...!
+EVENT_01_04_37_0040 = Hunf. O sujeito chama sua armadilha de Shinji the Boys e ainda ousa julgar o meu bom gosto...!
 EVENT_01_04_37_0041 = Hunf. Passe na biblioteca|e procure o que significa "legítima defesa".|Quem sabe aprende alguma coisa.
 EVENT_01_04_37_0042 = Ai, ai. Com aquele nome, o senhor Shinji the Alga é que não devia falar de bom gosto.
 EVENT_01_04_37_0050 = C-cala a boca! Na próxima essa não passa, ouviu?!|Vou te reduzir a pó de traque!!
@@ -251,7 +251,7 @@ EVENT_01_04_62_0020 = Hum. Sua força ainda não basta pra derrubar a muralha.|A
 EVENT_01_04_62_0021 = Complicou. Tinha que ser o Shinji the World.|A sua força ainda não basta, Mestre.
 EVENT_01_04_62_0022 = Nem você consegue derrubar isso, Mestre?|Lixo é lixo.|Mas esse aí pelo visto é lixo espacial...
 EVENT_01_04_62_0030 = Que faremos?|Não podemos avançar sem derrubar a muralha...
-EVENT_01_04_62_0031 = Nesse caso, só nos resta|procurar outro jeito...
+EVENT_01_04_62_0031 = Nesse caso, só nos resta procurar outro jeito...
 EVENT_01_04_62_0032 = Mas não é hora de ficar admirando.|Precisamos de outro jeito.
 EVENT_01_04_62_0050 = ...Hum? O que foi, Maestro?
 EVENT_01_04_62_0051 = ...Hm? Que foi, Mestre?
@@ -296,8 +296,8 @@ EVENT_01_04_85_0031 = Pelo menos agora posso me despedir da cadeira.|Ainda bem.
 EVENT_01_04_85_0032 = ...Mestre, essa cama só vai atrapalhar.|Vou lá devolver!
 EVENT_01_04_85_0032_00 = Resolvi não devolver a cama, por enquanto.|Não quero que fique de mal comigo, Mestre.
 EVENT_01_04_85_0032_01 = Bom, depois a gente conversa sobre a cama.|Que bom que voltamos em segurança pro nosso ninho de amor!
-EVENT_01_04_86_0010 = Muito bem. Voltamos ao quarto sãos e salvos.
-EVENT_01_04_86_0011 = Mais um dia em que conseguimos|voltar pro quarto.
+EVENT_01_04_86_0010 = Muito bem. Voltamos ao My Room sãos e salvos.
+EVENT_01_04_86_0011 = Mais um dia em que conseguimos|voltar pro My Room.
 EVENT_01_04_86_0020 = Foi divertido, mas aqueles moleques me cansaram.|Não vejo a hora de me jogar na cama.
 EVENT_01_04_86_0021 = Quem diria que iam nos bombardear na Arena.|Mesmo em miniatura,|ele continua tão irritante quanto sempre.
 EVENT_01_04_86_0022 = Aquelas bombas na Arena deram trabalho, hein?|Mas ele já gastou tanta energia mágica|logo no começo...
@@ -312,7 +312,7 @@ EVENT_01_04_87_0010 = Muito bem. Então vamos logo para a cama!
 EVENT_01_04_87_0011 = Sim. É o mais sensato...
 EVENT_01_04_87_0012 = Sim. Mas, antes de ir pra cama,|vamos fazer uma reunião de família|pra discutir a questão de onde dormir...
 EVENT_01_04_88_0010 = Hum, entendo. Termine o que tem a fazer|e venha falar comigo de novo.
-EVENT_01_04_88_0011 = Entendo. Então me chame|quando for descansar.
+EVENT_01_04_88_0011 = Entendo. Então me chame quando for descansar.
 EVENT_01_04_88_0012 = Entendi.|Quando terminar seus afazeres, me chame de novo.
 EVENT_01_04_89_0010 = O que foi, Mestre?|Vai se recolher por hoje?
 EVENT_01_04_89_0010_00 = Descansar.<Voice=SC_PLYR_EVENT_01_04_89_0010_00_A>|Ainda não.<Voice=SC_PLYR_EVENT_01_04_89_0010_00_B>
@@ -326,8 +326,8 @@ EVENT_01_04_90_0020 = <color=BLUE><servant_rank></color> abre um sorriso ao ver 
 EVENT_01_04_90_0021 = <color=BLUE><servant_rank></color> olha pra cama com um sorriso satisfeito.<keywait>||Dormiu na cadeira sem reclamar até agora. Será que também estava querendo uma cama?
 EVENT_01_04_90_0022 = <color=BLUE><servant_rank></color> diz isso com os cantos da boca caídos.<keywait>||Com duas camas, ela finalmente vai poder parar de dormir em pé.|Era pra estar feliz, não era?<keywait>||Além disso...|mesmo que ainda houvesse uma cama só, eu não pretendia dividir a minha com ela.
 EVENT_01_04_90_0031 = Descansar também é tarefa de campo de batalha.|Que guerreiro não fica contente|de poder recuperar as forças?
-EVENT_01_04_90_0031_00 = Aos poucos, transforme este quarto|numa oficina de mago|à altura do campo de batalha.
-EVENT_01_04_90_0031_01 = Apesar do sorriso, <color=BLUE><servant_rank></color> fala num tom de absoluta seriedade.<keywait>||Como guerreiro, ele parece ter uma opinião muito clara sobre como o quarto deve ser.<keywait>||E o que eu digo a ele é...
+EVENT_01_04_90_0031_00 = Aos poucos, transforme este My Room|numa oficina de mago|à altura do campo de batalha.
+EVENT_01_04_90_0031_01 = Apesar do sorriso, <color=BLUE><servant_rank></color> fala num tom de absoluta seriedade.<keywait>||Como guerreiro, ele parece ter uma opinião muito clara sobre como o My Room deve ser.<keywait>||E o que eu digo a ele é...
 EVENT_01_04_90_0032 = Ah, Mestre, que frieza!|Eu adoro gente tsundere,|mas bem que podia caprichar um pouco mais no dere.
 EVENT_01_04_90_0032_00 = Com uma cama só, vai que a gente acabava|dormindo junto sem querer, né?|Com duas, as chances despencam...
 EVENT_01_04_90_0032_01 = Pronto, decidi!|Vou levar a cama pra garota do Reflexo da Alma.|Ela tem cara de quem dorme no chão!
@@ -353,15 +353,15 @@ EVENT_01_04_92_0021 = O quarto é seu, de mais ninguém.|Faça o que quiser sem 
 EVENT_01_04_92_0022 = Mas, se é ordem sua, Mestre, não tem jeito, né?|Vou deixar a cama em paz.
 EVENT_01_04_92_0040 = Aguento a resposta cortante que <color=BLUE><servant_rank></color> me dá com a maior calma|e me sento na cama que acabou de chegar.<keywait>||É quando...
 EVENT_01_04_92_0051 = <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||Como Servo, ele sempre faz questão de me dar a palavra final por eu ser Mestre.<keywait>||Mas, que eu saiba, ele também mora aqui.|Já que dividimos o quarto, será que ele não quer nada?
-EVENT_01_04_93_0010 = Oh? Não me diga que vai|dormir na cama nova?
+EVENT_01_04_93_0010 = Oh? Não me diga que vai dormir na cama nova?
 EVENT_01_04_93_0011 = Não quero nada em especial, mas... pensando bem, tenho um pedido.|Pode me ouvir?
 EVENT_01_04_93_0011_00 = Claro.<Voice=SC_PLYR_EVENT_01_04_93_0011_00_A>|O que é?<Voice=SC_PLYR_EVENT_01_04_93_0011_00_B>|Tem minha permissão para falar.<Voice=SC_PLYR_EVENT_01_04_93_0011_00_C>
-EVENT_01_04_93_0012 = Só quero deixar uma coisa clara.|Não estou querendo aumentar a classificação indicativa|por qualquer besteira.
-EVENT_01_04_93_0012_00 = Nós mal nos conhecemos, Mestre.|Só queria ficar mais pertinho de você|pra reforçar o vínculo mágico entre Mestre e Servo...
+EVENT_01_04_93_0012 = Só quero deixar uma coisa clara.|Não estou querendo aumentar|a classificação indicativa por qualquer besteira.
+EVENT_01_04_93_0012_00 = Nós mal nos conhecemos, Mestre.|Só queria ficar mais pertinho de você pra reforçar o vínculo mágico entre Mestre e Servo...
 EVENT_01_04_93_0012_01 = Se você não quiser, penso em outro jeito.|O importante é ficarmos mais em sintonia|e fortes o bastante pra chegar à final!
 EVENT_01_04_93_0020 = Naturalmente, quem vai testar|o conforto da cama nova sou eu.
 EVENT_01_04_93_0021 = Quero pedir a cama nova pra mim.|Por ser novinha em folha,|o certo talvez fosse ficar com o Mestre, mas...
-EVENT_01_04_93_0022 = Entendi. Quando enfrentamos o primeiro inimigo, <color=BLUE><servant_rank></color> me disse que os Servos lutam|com a energia mágica do Mestre.<keywait>||Nesse caso, fortalecer nosso vínculo|e aumentar a nossa afinidade deve mesmo ser importante.<keywait>||Pelo visto, <color=BLUE><servant_rank></color> não tinha nenhuma segunda intenção estranha.
+EVENT_01_04_93_0022 = Entendi. Quando enfrentamos o primeiro inimigo, <color=BLUE><servant_rank></color> me disse que os Servos lutam|com a energia mágica do Mestre.<keywait>||Nesse caso, fortalecer nosso vínculo e aumentar a nossa afinidade deve mesmo ser importante.<keywait>||Pelo visto, <color=BLUE><servant_rank></color> não tinha nenhuma segunda intenção estranha.
 EVENT_01_04_93_0030 = Quanto a você, fique na cama antiga,|em meio ao perfume que deixei lá,|e sonhe com rosas.
 EVENT_01_04_93_0031 = Se lutarmos até a final,|vamos morar aqui por um bom tempo.|Já que é assim, queria uma cama só minha.
 EVENT_01_04_93_0032 = Brincadeirinha!|Nada do que eu disse é mentira.|Mas tenho segundas intenções de sobra, Mestre!

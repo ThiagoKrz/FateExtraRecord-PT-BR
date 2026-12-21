@@ -1,9 +1,10 @@
 """Revisão local, restrita ao computador do revisor. A única gravação é uma linha PT-BR."""
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import planilha
 import csv, gzip, hashlib, io, json, re, secrets, sys, tempfile, threading, time, webbrowser
 from originais import Locres
-from revisao import ROOT, ler, codigo, mostrar, estrutura
+from revisao import ROOT, ler, codigo, mostrar, ALTERNATIVAS, cenas, compativel, flexivel
 
 A=ROOT/'apoio'
 LOCAL=ROOT/'.local'
@@ -40,11 +41,7 @@ def estado():
     meta={k:reg for linhas in ler_json(A/'estrutura.json').values() for k,*reg in linhas}
     from revisao import referencias
     fontes=referencias(pontos)
-    cenas={}
-    if (R/'locutores.tsv').exists():
-        with (R/'locutores.tsv').open(encoding='utf-8-sig') as f:
-            for r in csv.reader(f,delimiter='\t'):
-                if len(r)>=7:cenas[r[0]]='  ·  '.join(s for s in r[2:7] if s and s not in ('None','base','TALKER'))
+    contexto={k:'  ·  '.join(s for s in campos if s and s not in ('None','base','TALKER')) for k,campos in cenas().items()}
     patch=ler_json(R/'progresso.json')
     imagens=ler_json(A/'imagens.json')
     arte={}
@@ -68,12 +65,13 @@ def estado():
     for line in (A/'faixas.tsv').read_text('utf8').splitlines():
         i,key,w,h,x,y,cw,ch,*_=line.split('\t')
         medidas[key]=[int(cw),int(ch),int(ch)]
+    planilha.catalogo(pontos)
     dados=[]
     for k,(rel,n,t) in pontos.items():
         par=fontes.get(k,{})
         jp=par.get('jp','')
         en=par.get('en','')
-        dados.append([k,rel,n,jp,en,t,patch.get(k,'' if patch else None),cenas.get(k,''),meta[k][1],None,medidas.get(k)])
+        dados.append([k,rel,n,jp,en,t,patch.get(k,'' if patch else None),contexto.get(k,''),meta[k][1],None,medidas.get(k),cenas().get(k),flexivel(k,meta[k][2],meta[k][1]),sum(a.count('\n') for a in ALTERNATIVAS[k]) if k in ALTERNATIVAS else None])
     return pontos,meta,dados,imagens
 
 def salvar(k,prev,t):
@@ -85,7 +83,11 @@ def salvar(k,prev,t):
     if any(ord(c)<32 and c not in '\n\r' or c in '\u2028\u2029\x85' for c in t) or '\r' in t.replace('\r\n',''):raise ValueError('Controle inválido.')
     if rel.startswith('Imagens/'):
         if '\n' in t:raise ValueError('O rótulo da imagem ocupa uma só linha.')
-    elif estrutura(t)!=meta[k][1:]:
+    elif not compativel(k,t,*meta[k][1:]):
+        if flexivel(k,meta[k][2],meta[k][1]):
+            raise ValueError('Use até três linhas sem linhas vazias e sem adicionar comandos.')
+        if k in ALTERNATIVAS:
+            raise ValueError('Preserve os comandos e as pausas. Use as quebras do EN ou a disposição alternativa recebida.')
         raise ValueError('Mantenha os comandos na mesma ordem e exatamente '+str(meta[k][1])+' quebra(s) de linha.')
     p=ROOT/rel
     if p.is_symlink() or not p.resolve().is_relative_to(ROOT):raise ValueError('Caminho inválido.')
@@ -143,7 +145,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.permitido():return self.send_error(403)
         if self.path=='/':
-            return self.responder((A/'painel.html').read_bytes().replace(b'__TEMAS__',(A/'temas.css').read_bytes()).replace(b'__SIMULADOR__',(A/'simular.js').read_bytes()).replace(b'__CHAVE__',TOKEN.encode()).replace(b'__RAIZ__',ROOT.as_uri()[len('file:///'):].encode()),'text/html; charset=utf-8')
+            return self.responder((A/'painel.html').read_bytes().replace(b'__TEMAS__',(A/'temas.css').read_bytes()).replace(b'__PARTIDA__',(A/'partida.js').read_bytes()).replace(b'__SIMULADOR__',(A/'simular.js').read_bytes()).replace(b'__CHAVE__',TOKEN.encode()).replace(b'__RAIZ__',ROOT.as_uri()[len('file:///'):].encode()),'text/html; charset=utf-8')
         if self.path=='/fonte':
             p=B/'originais/Record/Content/Record/UI/Font/Font_Alphabet/FONT_RobotoCondensed_Regular.ufont'
             if p.is_file():
@@ -151,6 +153,14 @@ class Handler(BaseHTTPRequestHandler):
                 if hashlib.sha256(buf).hexdigest()=='2af71369b6e1ab597407c5d720ca6e3fcf33554762c14953aa21dbb8667c55f0':
                     return self.responder(buf,'font/ttf')
             return self.send_error(404)
+        if self.path=='/divisao' and self.headers.get('X-Local')==TOKEN:
+            with LOCK:arquivos=planilha.catalogo(pontos)
+            return self.responder(json.dumps(dict(arquivos=arquivos,url=planilha.PLANILHA)).encode(),z=True)
+        if self.path=='/equipe' and self.headers.get('X-Local')==TOKEN:
+            try:
+                return self.responder(json.dumps(planilha.consultar()).encode(),z=True)
+            except (ValueError, OSError, csv.Error):
+                return self.responder(b'{}',status=503)
         if self.path=='/dados' and self.headers.get('X-Local')==TOKEN:
             with LOCK:buf=json.dumps(dados,ensure_ascii=False,separators=(',',':')).encode()
             return self.responder(buf,z=True)

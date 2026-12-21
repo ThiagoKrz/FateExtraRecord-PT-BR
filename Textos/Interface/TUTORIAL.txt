@@ -4,9 +4,9 @@ TUTORIAL_TEXT_0020 = Você pode aceitar <color=YELLOW>missões secundárias</col
 TUTORIAL_TEXT_0030 = Aperte <inputkey=Field_ShieldGuard> na hora certa para rebater a lua.|Use o escudo para chegar até a princesa e salvá-la!
 TUTORIAL_TEXT_0040 = Pule outra vez no ar para ganhar altura com um <color=YELLOW>salto duplo</color>. Use essa técnica para salvar a princesa!
 TUTORIAL_TEXT_0050 = Equipe um Artefato Místico para usar <color=YELLOW>Code Casts</color>.|Esses Comandos são exclusivos do Mestre.|Abra o menu e equipe um Artefato Místico.
-TUTORIAL_TEXT_0080 = Você tem mais Comandos de Ataque do que cabem no baralho!|Abra <color=YELLOW>Comandos</color> no menu para conferir o baralho|e trocar os Comandos que quer usar.
+TUTORIAL_TEXT_0080 = Há Comandos de Ataque demais no baralho!|Abra <color=YELLOW>Comandos</color> no menu e troque as cartas.
 TUTORIAL_TEXT_0090 = Ao liberar um portão, você pode ir dele a outros portões ou à igreja.|Ao voltar à igreja, já será noite.
-TUTORIAL_TEXT_0240 = Use ao menos <color=YELLOW>3</color> Comandos de <color=YELLOW>CHAIN</color> para receber|um Comando de <color=YELLOW>ataque extra</color> na mão.|Encadeie ataques para causar mais dano.
+TUTORIAL_TEXT_0240 = Use <color=YELLOW>3</color> ou mais Comandos de <color=YELLOW>CHAIN</color> para receber um <color=YELLOW>ataque extra</color>.|Encadeie ataques para causar mais dano.
 TUTORIAL_TEXT_0250 = Use Comandos de Defesa para ganhar <color=YELLOW>Barreira</color>.|A Barreira absorve dano até o limite do valor indicado.
 TUTORIAL_TEXT_0260 = Os <color=YELLOW>Comandos de Rosa</color> aumentam o dano que você causa neste turno.|Para criar um Comando mais forte, <color=YELLOW>combine</color> Rosas iguais com <inputkey=Battle_Combine>.
 TUTORIAL_TEXT_0370 = Quando a pilha de compra ficar vazia, você receberá um <color=YELLOW>Comando poderoso</color> sorteado entre várias opções.
@@ -23,7 +23,7 @@ TUTORIAL_TEXT_0550 = Esse adversário parece forte! Abra o <color=YELLOW>Acesso 
 TUTORIAL_TEXT_0570 = Você obteve um Code Cast que permite <color=YELLOW>capturar inimigos</color>.|Quanto menos HP o inimigo tiver, mais fácil será capturá-lo.
 TUTORIAL_TEXT_0580 = Cada Comando que você usa reduz o contador <img=Explanation1>.|Quando ele chegar a zero, você receberá um ataque poderoso contra todos os inimigos.
 TUTORIAL_TEXT_0590 = Aperte <inputkey=Battle_CodeCast> para ver os Code Casts equipados. Usá-los consome <color=YELLOW>MP</color>.|Os Code Casts disponíveis dependem do Artefato Místico equipado.
-TUTORIAL_TEXT_0610 = Use o guarda-roupa do seu quarto para trocar os trajes dos personagens.|Em algumas cenas, o traje escolhido pode não aparecer.
+TUTORIAL_TEXT_0610 = Troque os trajes no guarda-roupa do My Room.|Em certas cenas, o traje pode não mudar.
 TUTORIAL_TEXT_0620 = Use o gramofone para ouvir os <color=YELLOW>Discos de Eco</color>.|Quando se cansar de lutar, relaxe um pouco com uma música.
 TUTORIAL_TEXT_0630 = Comandos com a indicação <color=YELLOW>Fúria</color> causam o dobro de dano quando o HP está no limite indicado ou abaixo dele.
 TUTORIAL_TEXT_0640 = Para subir em saliências com o símbolo <img=Explanation0>, use <inputkey=Field_Move_Up> + <inputkey=Field_Jump>.

@@ -6,17 +6,30 @@
 @media(max-width:800px){.app{height:auto;display:block}aside{height:300px}.tools{padding:11px;gap:6px}header{padding:0 14px}header small,#file{display:none}.pane{padding:16px}.box{padding:12px}footer{gap:8px}.row{flex-wrap:wrap}header span{font-size:12px}}
 __TEMAS__
 </style>
-<header><b>Fate Café</b><span>Fate/EXTRA Record &nbsp; / &nbsp; Revisão</span><small id="summary">Abrindo os arquivos locais...</small><select aria-label="Tema" id="theme"><option value="system">Tema do sistema</option><option value="night">Noturno</option><option value="day">Claro</option><option value="black">Alto contraste · preto</option><option value="white">Alto contraste · branco</option></select></header>
-<div class="app"><aside><div class="tools">
+<div id="workspace"><header><b>Fate Café</b><span>Fate/EXTRA Record &nbsp; / &nbsp; Revisão</span><small id="summary">Abrindo os arquivos locais...</small><button id="float" hidden title="Manter o painel sobre o jogo em modo janela">Flutuar</button><button id="compact">Em partida</button><select aria-label="Tema" id="theme"><option value="system">Tema do sistema</option><option value="night">Noturno</option><option value="day">Claro</option><option value="black">Alto contraste · preto</option><option value="white">Alto contraste · branco</option></select></header>
+<div class="app"><div id="bar"><button id="find">Buscar</button><button id="back" title="Linha anterior do arquivo">↑</button><span id="position"></span><button id="forward" title="Próxima linha do arquivo">↓</button><button id="resume">Retomar</button></div><aside><div class="tools">
 <input id="q" type="search" aria-label="Buscar trecho ou chave" placeholder="Buscar em JP, EN, PT-BR ou pelo ID">
-<div class="row"><select id="scope" aria-label="Pasta"><option value="">Todas as pastas</option></select></div>
-<select id="state" aria-label="Filtro"><option value="">Todos os textos</option><option value="pt">Com tradução</option><option value="blank">Sem tradução</option><option value="changed">Diferentes do último patch</option><option value="session">Editados nesta sessão</option></select>
-<small id="count"></small></div><div id="list"></div></aside>
+<div class="row teamrow"><select id="batch" aria-label="Aba da planilha"><option value="Demo">Demo</option><option>Compartilhados</option><option>Imagens</option><option>Pós-demo</option><option value="">Todas as abas</option></select>
+<button id="refresh" title="Consultar a planilha pública sem enviar dados locais">Atualizar equipe</button></div>
+<small id="sync" role="status">Modo local · consulte a equipe antes de reservar</small>
+<div class="row teamrow"><select id="owner" aria-label="Responsável" disabled><option value="">Responsável</option></select><select id="phase" aria-label="Etapa" disabled><option value="">Etapa</option></select></div>
+<select id="scope" aria-label="Capítulo ou área"><option value="">Todos os capítulos e áreas</option></select>
+<select id="fileFilter" aria-label="Trecho no GitHub"><option value="">Todos os trechos</option></select>
+<select id="sceneFilter" aria-label="Cena"><option value="">Todas as cenas</option></select>
+<select id="state" aria-label="Filtro"><option value="">Todos os textos</option><option value="pt">Com tradução</option><option value="blank">Sem tradução</option><option value="changed">Diferentes do último patch</option><option value="choices">Escolhas e respostas selecionáveis</option><option value="honor">Conferir -kun em nomes</option><option value="objects">Retomadas e posse · conferir</option><option value="ruby">JP com ruby</option><option value="flex">Quebras editáveis</option><option value="session">Editados nesta sessão</option></select>
+<div class="row"><small id="count"></small><button type="button" class="link push" id="allFiles">Buscar em tudo</button></div></div><div id="list"></div></aside>
 <main class="pane" id="pane"><div id="info">Lendo os textos do projeto...</div>
 <div id="editor" hidden>
 <div class="row"><a id="path" title="Abrir esta linha no VS Code"></a><button id="prev" class="push" title="Anterior">←</button><button id="next" title="Próxima">→</button></div>
 <div class="row"><h1 id="id"></h1><button class="link" id="copy">Copiar ID</button><span class="status push" id="status"></span></div>
-<small id="context"></small><div id="photos"></div>
+<div id="assignment"><div class="row"><a id="sheetLink" target="_blank" rel="noopener noreferrer"></a><button id="jump" hidden class="link push">Último ID</button></div>
+<small id="work"></small><small id="note"></small></div>
+<small id="context"></small>
+<div class="row actions"><button id="follow">Seguir cena</button><button id="report">Copiar relato</button><button id="pin">Marcar ponto</button></div>
+<small id="watch"></small>
+<details id="continuity"><summary>Antes e depois · conferir referências</summary>
+<small>Ordem do arquivo. Confira o ramo, quem fala e se o objeto já apareceu. O dono já foi revelado?</small>
+<div id="neighbours"></div></details><div id="photos"></div>
 <section id="sources"><div class="box"><div class="label">JP · JAPONÊS</div><p class="copy" id="jp" lang="ja"></p></div>
 <div class="box"><div class="label">EN · INGLÊS</div><p class="copy" id="en" lang="en"></p></div></section>
 <div class="box pt"><div class="row"><label for="pt" class="label">PT-BR · SUA REVISÃO</label><span id="level" class="push"></span><small id="length"></small></div>
@@ -41,35 +54,36 @@ __TEMAS__
 <footer><span id="msg" role="status"></span><span class="push hint"><kbd>Ctrl + S</kbd></span><button id="save">Salvar no arquivo</button></footer>
 <small>Salvar altera só a linha PT-BR. O jogo recebe as mudanças na próxima compilação.</small>
 </div></main></div>
-<script>
-const $=s=>document.getElementById(s), H={'X-Local':'__CHAVE__'}, nf=n=>n.toLocaleString('pt-BR')
+</div><script>
+let view=document
+const $=s=>view.getElementById(s), H={'X-Local':'__CHAVE__'}, nf=n=>n.toLocaleString('pt-BR')
 const clean=s=>s.replaceAll('\r',''), visible=s=>s.replace(/<[^>]*>/g,' ').replace(/[|\s]+/g,' ').trim()
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim()
 let data=[],hits=[],cur=null,lim=100,pending=false,timer,session=new Set()
 const changed=r=>r[6]!==null && clean(r[5])!==clean(r[6]), dirty=()=>cur&&$('pt').value!==clean(cur[5])
 const confirmMove=()=>!pending&&(!dirty()||confirm('Descartar a digitação ainda não salva?'))
 function msg(s,bad=false){$('msg').className=bad?'error':'status';$('msg').textContent=s}
-function index(r){r[9]=norm([r[0],r[1],...r.slice(3,6).map(visible),r[7]].join(' '))}
+function index(r){r[9]=norm([r[0],r[1],...r.slice(3,6).map(visible),r[7],board[r[1]].area,board[r[1]].trecho].join(' '))}
 function list(){
  let frag=document.createDocumentFragment()
  for(let r of hits.slice(0,lim)){
    let b=document.createElement('button');b.className='item'+(cur===r?' active':'')+(changed(r)?' changed':'')
    let c=document.createElement('small'),t=document.createElement('span');c.textContent=(changed(r)?'● ':'')+r[0]
-   t.textContent=visible(r[5]||r[4]||r[3])||'Sem tradução';b.append(c,t);b.onclick=()=>{if(cur!==r&&confirmMove())show(r)}
+   t.textContent=visible(r[5]||r[4]||r[3])||'Sem tradução';b.append(c,t);b.onclick=()=>{if(cur===r){$('workspace').classList.remove('searching');update()}else if(confirmMove())showSelected(r)}
    frag.append(b)
  }
  if(hits.length>lim){let b=document.createElement('button');b.id='more';b.textContent='Mostrar mais';b.onclick=()=>{lim+=100;list()};frag.append(b)}
  $('list').replaceChildren(frag);$('count').textContent=nf(hits.length)+' resultados'
 }
 function filter(){
- let query=norm($('q').value),scope=$('scope').value,st=$('state').value
- hits=data.filter(r=>(!query||r[9].includes(query))&&r[1].startsWith(scope)&&(!st||(st==='pt'?!!r[5]:st==='blank'?!r[5]:st==='changed'?changed(r):session.has(r[0]))))
+ let query=norm($('q').value),st=$('state').value
+ hits=data.filter(r=>matchesGroup(r)&&(!query||r[9].includes(query))&&(!st||(st==='pt'?!!r[5]:st==='blank'?!r[5]:st==='changed'?changed(r):checkState(st,r))))
  lim=100
  if(!dirty()&&!pending){show(hits[0]||null);$('list').scrollTop=0}else list()
 }
 function show(r){
- cur=r;$('info').hidden=!!r;$('editor').hidden=!r;$('info').textContent='Nenhum resultado. Tente um trecho menor ou outra pasta.'
- list();if(!r)return
+ cur=r;$('info').hidden=!!r;$('editor').hidden=!r;$('info').textContent='Nenhum resultado. Tente um trecho menor, limpe os filtros ou selecione Todas as abas.'
+ list();navigation(r);if(!r)return
  const [id,path,line,jp,en,pt,ref,context]=r
  $('path').textContent=path+' · linha '+line;$('path').href='vscode://file/__RAIZ__/'+path+':'+line;$('id').textContent=id;$('context').textContent=context||'Sem identificação de cena'
  $('jp').textContent=jp||'Fonte JP indisponível neste computador';$('en').textContent=en||'Fonte EN indisponível neste computador'
@@ -91,8 +105,8 @@ function update(){
  if(!cur)return
  let v=$('pt').value,n=v.split('\n').length-1
  $('status').textContent=dirty()?'Não salvo':changed(cur)?'Salvo · aguarda compilação':''
- $('length').textContent=v.length+' caracteres';$('breaks').textContent='Quebras de linha '+n+' / '+cur[8]
- $('breaks').className=n===cur[8]?'':'error'
+ $('length').textContent=v.length+' caracteres';$('breaks').textContent='Quebras de linha '+n+(cur[12]?' / 2 · livre · EN '+cur[8]:' / '+cur[8]+(cur[13]!=null?' ou '+cur[13]+' · preserve pausas':' · fixa'))
+ $('breaks').className=(cur[12]?n<=2:n===cur[8]||n===cur[13])?'':'error'
  $('pt').style.height='auto';$('pt').style.height=Math.min(510,$('pt').scrollHeight+8)+'px'
  simular();$('cancel').disabled=!dirty()||pending;$('save').disabled=!dirty()||pending
  if(!$('compare').hidden){
@@ -111,28 +125,37 @@ async function save(){
  try{
   let res=await fetch('/salvar',{method:'POST',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({id:cur[0],antes:cur[5],texto:$('pt').value})})
   let j=await res.json();if(!res.ok)throw Error(j.erro||'Não foi possível salvar.')
-  cur[5]=j.texto;index(cur);session.add(cur[0]);list();msg('Salvo no arquivo PT-BR.');$('pattern').hidden=true
+  if(!cur[5])board[cur[1]].pt++;cur[5]=j.texto;assignment(cur);index(cur);session.add(cur[0]);list();msg('Salvo no arquivo PT-BR.');$('pattern').hidden=true
  }catch(e){msg(e.message,true)}finally{pending=false;$('pt').readOnly=false;update()}
 }
-function step(by){if(!cur||!confirmMove())return;let i=hits.indexOf(cur)+by;if(!hits[i])return;lim=Math.max(lim,i+1);show(hits[i]);document.querySelector('.active')?.scrollIntoView({block:'nearest'})}
+function step(by){if(!cur||!confirmMove())return;let i=hits.indexOf(cur)+by;if(!hits[i])return;lim=Math.max(lim,i+1);show(hits[i]);view.querySelector('.active')?.scrollIntoView({block:'nearest'})}
 $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
 $('q').oninput=()=>{clearTimeout(timer);timer=setTimeout(filter,150)}
-$('scope').onchange=$('state').onchange=filter
+$('state').onchange=filter
+$('allFiles').onclick=()=>{
+ clearTimeout(timer)
+ $('batch').value=$('owner').value=$('phase').value=$('state').value=''
+ areas();filter();$('q').focus()
+}
 $('pt').oninput=()=>{msg('');update()}
 $('toggle').onclick=()=>{$('compare').hidden=!$('compare').hidden;$('toggle').textContent=$('compare').hidden?'Comparar com o patch':'Ocultar comparação';update()}
 $('cancel').onclick=()=>{$('pt').value=clean(cur[5]);msg('');update()}
 $('pattern').onclick=()=>{if(!dirty()||confirm('Substituir sua digitação pela estrutura?')){$('pt').value=clean(cur[4]).replace(/<[^<>]*>|\{[^{}\n]+\}|%\d*\$?[sdiuf]|\[[A-Z_][A-Z_0-9.:/=-]*\]|\n|[^<\n{%\[]+|./g,m=>m==='\n'||/^[<{%\[]/.test(m)?m:'');update();$('pt').focus()}}
-$('copy').onclick=async()=>{await navigator.clipboard.writeText(cur[0]);msg('ID copiado.')}
+$('copy').onclick=async()=>{await view.defaultView.navigator.clipboard.writeText(cur[0]);msg('ID copiado.')}
 $('save').onclick=save
 window.onbeforeunload=e=>{if(dirty()){e.preventDefault();e.returnValue=''}}
-document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.key.toLowerCase()==='s'){e.preventDefault();save()}if(e.altKey&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(e.key==='ArrowDown'?1:-1)}})
-fetch('/dados',{headers:H}).then(x=>x.json()).then(rows=>{
- data=rows;let folders=new Set()
- for(let r of data){index(r);folders.add(r[1].split('/').slice(0,2).join('/')+(r[1].split('/').length>2?'/':''))}
- data.sort((a,b)=>Number(a[1].startsWith('Imagens/'))-Number(b[1].startsWith('Imagens/')))
- for(let f of [...folders].sort())$('scope').add(new Option(f.replace(/\/$/,''),f))
+function keys(e){if(e.altKey&&['PageUp','PageDown'].includes(e.key)){e.preventDefault();moveLine(e.key==='PageDown'?1:-1);return}if(e.ctrlKey&&e.key.toLowerCase()==='s'){e.preventDefault();save()}if(e.altKey&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(e.key==='ArrowDown'?1:-1)}}
+document.addEventListener('keydown',keys)
+Promise.all(['/dados','/divisao'].map(path=>fetch(path,{headers:H}).then(x=>x.json()))).then(([rows,division])=>{
+ board=division.arquivos;sheetUrl=division.url
+ data=rows
+ for(const r of data)index(r)
+ const order=new Map(Object.keys(board).map((path,i)=>[path,i]))
+ data.sort((a,b)=>order.get(a[1])-order.get(b[1])||a[2]-b[2])
  $('summary').textContent=nf(data.length)+' entradas · JP e EN incluídos'
+ prepare()
  filter()
 }).catch(e=>{$('info').textContent='Falha ao carregar. Reinicie o painel. '+e.message})
 __SIMULADOR__
+__PARTIDA__
 </script></html>

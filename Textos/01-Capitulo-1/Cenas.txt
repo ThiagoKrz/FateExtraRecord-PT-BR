@@ -64,7 +64,7 @@ SCENE_01_0380_0030 = vê se fica mais forte do que eu até lá, viu?
 SCENE_01_0380_0040 = É que eu sou pirata. Minha especialidade é atacar navios de guerra.
 SCENE_01_0380_0050 = Lutar com alguém mais fraco do que eu...
 SCENE_01_0380_0060 = ...sempre me deixa meio sem jeito.
-SCENE_01_0380_0070 = A pirata me lança um último sorriso sem graça e desaparece.<keywait>||A primeira pessoa a completar uma volta ao mundo com vida.|A grande navegadora que mudou a história do mundo|sorriu com alegria até o fim.<keywait>||E aquele fim tão breve deixou bem claro o que aguardava o <color=BLUE>Shinji</color>.|Um destino do qual não havia como escapar.
+SCENE_01_0380_0070 = A pirata me lança um último sorriso sem graça e desaparece.<keywait>||A primeira pessoa a completar uma volta ao mundo com vida.|A grande navegadora que mudou a história do mundo sorriu com alegria até o fim.<keywait>||E aquele fim tão breve deixou bem claro o que aguardava o <color=BLUE>Shinji</color>.|Um destino do qual não havia como escapar.
 SCENE_01_0380_0080 = E-ei! Como assim, vai sumir sem mais nem menos?!
 SCENE_01_0380_0090 = Me ajuda! Não pode me deixar assim!
 SCENE_01_0380_0100 = Ah... Ah, aah...

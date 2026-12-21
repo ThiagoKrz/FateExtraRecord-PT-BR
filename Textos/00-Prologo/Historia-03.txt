@@ -1,5 +1,5 @@
 EVENT_00_03_01_0010 = Vem a estrela que anuncia o porvir.|Seu brilho ofusca. Muito longe, soam os sinos.
-EVENT_00_03_01_0010_00 = Alguns dias se passaram desde então e hoje, como sempre,|acordo com a cabeça na carteira.<keywait>||Mal me lembro do que aconteceu nesses últimos dias.<keywait>||Deve ter sido mais do mesmo,|a rotina de sempre.<keywait>||E hoje também. Mais um dia comum, igual a todos os outros. Pelo menos, era o que eu esperava...
+EVENT_00_03_01_0010_00 = Alguns dias se passaram desde então e hoje,|como sempre, acordo com a cabeça na carteira.<keywait>||Mal me lembro do que aconteceu nesses últimos dias.<keywait>||Deve ter sido mais do mesmo,|a rotina de sempre.<keywait>||E hoje também. Mais um dia comum, igual a todos os outros. Pelo menos, era o que eu esperava...
 EVENT_00_03_01_0010_01 = Ah, que demais! E essa aqui, <color=BLUE>Leo</color>? Como é que se resolve?
 EVENT_00_03_01_0010_02 = Nesse caso, basta inserir esta sequência numérica na segunda equação e dividir tudo por x.
 EVENT_00_03_01_0010_03 = Depois, é só aplicar uma fórmula simples para chegar à resposta.
@@ -28,7 +28,7 @@ EVENT_00_03_03_0120 = Nada de conversa! <color=BLUE>Leo-kun</color>, já pra sua
 EVENT_00_03_03_0130 = Sim. Agradeço a consideração,|<color=BLUE>Sensei</color>.
 EVENT_00_03_03_0140 = Com o olhar firme, o garoto esboça um sorriso sereno.<keywait>||Só isso basta para desfazer o gelo que tomou conta da sala.
 EVENT_00_03_03_0150 = Aquele garoto parece mais um príncipe que um rei.|Tem um jeito que conquista todo mundo.<keywait>||... Entendo. Somos mesmo muito diferentes.<keywait>||Se eu sou o retrato da gente comum, então é isso que é|estar em outro patamar? É isso que é ser especial?
-EVENT_00_03_03_0150_00 = Se tivesse que descrevê-lo, diria que é um rei|a quem a vida deu de tudo desde o berço.<keywait>||Por que engano do destino um garoto com tantos dons|veio parar num lugar desses...?
+EVENT_00_03_03_0150_00 = Se tivesse que descrevê-lo, diria que é um rei a quem a vida deu de tudo desde o berço.<keywait>||Por que engano do destino um garoto com tantos dons|veio parar num lugar desses...?
 EVENT_00_03_03_0150_01 = Muito bem, vamos recomeçar!|Agora que temos um amigo novo entre nós...
 EVENT_00_03_03_0150_02 = Vamos aproveitar mais um dia feliz na escola,|como fazemos todos os dias!
 EVENT_00_03_03_0150_03 = Bom, vamos continuar de onde paramos.|Estávamos vendo as condicionais|e o uso do past perfect, certo?
@@ -38,7 +38,7 @@ EVENT_00_03_03_0150_06 = Hoje, como sempre, a Tai... a <color=BLUE>Fujimura-sens
 EVENT_00_03_03_0150_07 = Por exemplo, se a professora de vocês tivesse sido uma beleza de ofuscar a vista,|até hoje estaria com a vida ganha e cheia de pretendentes... Que tal?
 EVENT_00_03_03_0150_08 = Ah, mas isso nem é hipótese, muito menos coisa do passado.|É a mais pura verdade até hoje! Ahaha, perdão, perdão!
 EVENT_00_03_03_0150_09 = Anotem bem, que essa parte é importante.|Vai cair na prova, podem ter certeza. Ahahaha!
-EVENT_00_03_03_0150_10 = A <color=BLUE>professora Fujimura</color> ri, mas o olhar dela é sério.<keywait>||No instante em que todo mundo na sala pensa a mesma coisa, "Já chega, Fujimura"...
+EVENT_00_03_03_0150_10 = A <color=BLUE>Fujimura</color> ri, mas o olhar é sério.<keywait>||No instante em que a turma inteira pensa a mesma coisa, "Já chega, Fujimura"...
 EVENT_00_03_03_0150_11 = Ué? Já está na hora do almoço?|Como o tempo voa quando a gente se diverte!
 EVENT_00_03_03_0150_12 = Então, turma! Este intervalo de almoço é um momento precioso da juventude.|Aproveitem até morrer!
 EVENT_00_03_03_0150_13 = O sinal ecoa pela escola.|É a boa-nova que anuncia o intervalo do almoço.<keywait>||Um a um, os alunos saem da sala|para matar a fome e descansar um pouco.<keywait>||Por falar nisso, e o <color=BLUE>Leo</color>, o aluno novo que surgiu feito um cometa...?
@@ -48,7 +48,7 @@ EVENT_00_03_03_0150_16 = Com licença, então.
 EVENT_00_03_03_0150_17 = ... Não fui com a cara dele. Acabou de chegar e já se acha.|"Agradeço o convite." Quem ele pensa que é?
 EVENT_00_03_03_0150_18 = Ô, <color=BLUE>Shinjiii</color>!|Para de ficar de bico, vai.
 EVENT_00_03_03_0150_19 = Francamente, ficar com ciúme do aluno novo?|Que papelão, hein?
-EVENT_00_03_03_0150_20 = Quem entra de repente na conversa é um colega.|Um amigo que estuda na minha turma desde o segundo ano...<keywait>||Isso, o nome dele é <color=BLUE>Mizomoe Touma</color>.<keywait>||Cada um de nós tem um jeito diferente, mas por algum motivo|eu, o <color=BLUE>Shinji</color> e o <color=BLUE>Touma</color> nos damos bem e vivemos juntos.
+EVENT_00_03_03_0150_20 = Quem entra de repente na conversa é um colega.|Um amigo que estuda na minha turma desde o segundo ano...<keywait>||Isso, o nome dele é <color=BLUE>Mizomoe Touma</color>.<keywait>||Cada um de nós tem um jeito diferente,|mas por algum motivo eu, o <color=BLUE>Shinji</color> e o <color=BLUE>Touma</color> nos damos bem e vivemos juntos.
 EVENT_00_03_03_0150_21 = E aí? O que vai ser pro almoço?|Hoje é quarta, bem que a gente podia ir atrás daquilo de sempre...
 EVENT_00_03_04_0010 = Ora, você...
 EVENT_00_03_04_0060 = Participante... não parece ser.|Quem será você? Um figurante que a administração|pôs aqui só para dar vida ao lugar?
@@ -76,7 +76,7 @@ EVENT_00_03_12_0060_01_00 = Hein?! Sério? Aaaaaaaaaah!!
 EVENT_00_03_12_0060_02 = Ah, você também foi de pão de curry? Na hora do almoço, aqui na Academia Tsukumihara, não tem pra ninguém!
 EVENT_00_03_22_0010 = Quando dou por mim, o sol já vai baixo e as aulas acabaram.<keywait>||Quando foi que passou tanto tempo?
 EVENT_00_03_22_0020 = Prontinho, por hoje é só!|Todo mundo fez tudo o que queria fazer?
-EVENT_00_03_22_0030 = A <color=BLUE>Fujimura-sensei</color> entra na sala toda animada|e começa a dar os avisos de fim de aula.<keywait>||O tempo se dissolve, morno como a água de um banho.<keywait>||Entre um cochilo e outro, ergo a cabeça e dou de cara|com a professora. Feito uma tigresa, ela aponta para mim.
+EVENT_00_03_22_0030 = A <color=BLUE>Fujimura-sensei</color> entra na sala toda animada e começa a dar os avisos de fim de aula.<keywait>||O tempo se dissolve, morno como a água de um banho.<keywait>||Entre um cochilo e outro, ergo a cabeça e dou de cara com a professora. Feito uma tigresa, ela aponta para mim.
 EVENT_00_03_22_0040 = Ei! Você aííííí!!
 EVENT_00_03_22_0050 = Nada de ficar no mundo da lua! Ouviu bem?|O dia só acaba depois dos avisos, quando vocês saírem pela porta da esco...
 EVENT_00_03_22_0060 = ...!!<keywait>||De repente, o prédio inteiro estremece com violência.<keywait>||É como se uma massa colossal tivesse se chocado contra a escola...
@@ -84,7 +84,7 @@ EVENT_00_03_22_0060_00 = Na sala, os alunos reagem de duas maneiras.<keywait>||U
 EVENT_00_03_22_0070 = ......
 EVENT_00_03_22_0090 = Será que aconteceu alguma coisa?|... Assim não dá, hein? Na escola a gente tem que fazer silêncio!
 EVENT_00_03_22_0100 = Bom, vamos lá! De volta aos avisos de fim de aula!
-EVENT_00_03_22_0100_00 = De volta aos avisos? ... Como assim?<keywait>||Depois de um tremor daqueles, continuar dando avisos|como se nada tivesse acontecido? Tem alguma coisa errada.
+EVENT_00_03_22_0100_00 = De volta aos avisos? ... Como assim?<keywait>||Depois de um tremor daqueles, continuar dando avisos como se nada tivesse acontecido? Tem alguma coisa errada.
 EVENT_00_03_22_0100_01 = Pode ser perigoso continuar aqui.|Talvez seja melhor sair da escola agora e procurar abrigo.<keywait>||O que... eu faço?
 EVENT_00_03_22_0100_02 = Ficar na sala<Voice=SC_PLYR_EVENT_00_03_22_0100_02_A>|Ficar na sala<Voice=SC_PLYR_EVENT_00_03_22_0100_02_B>
 EVENT_00_03_22_0100_03 = ...?<keywait>||Que opções foram essas?|Eu nem quero ficar na sala.<keywait>||Acho que, afinal, eu também devia...
@@ -121,7 +121,7 @@ EVENT_00_03_36_0020 = Ao ouvir o que a <color=BLUE>Rani</color> diz, fico em gua
 EVENT_00_03_36_0030 = Será um sinal? Sinto o cintilar das estrelas.|Com muito mais intensidade do que antes.
 EVENT_00_03_36_0040 = É possível que nos encontremos mais uma vez.|Se for o caso, até lá.
 EVENT_00_03_36_0040_00 = Cruzei com o <color=BLUE>Shinji</color>, com a <color=BLUE>Rani</color>|e com uma mulher misteriosa que nunca tinha visto.<keywait>||Ouvi palavras difíceis de entender.<keywait>||Vi cenas impossíveis no meu dia a dia.<keywait>||O que... é isso...?
-EVENT_00_03_36_0040_01 = Enquanto tento juntar as peças, uma dor começa a latejar no fundo da cabeça.<keywait>||Deve ser um aviso para mim, uma simples engrenagem|prestes a sair da rotina de sempre.<keywait>||O que eu faço agora...?|A escolha que eu devo fazer é...
+EVENT_00_03_36_0040_01 = Enquanto tento juntar as peças, uma dor começa a latejar no fundo da cabeça.<keywait>||Deve ser um aviso para mim, uma simples engrenagem prestes a sair da rotina de sempre.<keywait>||O que eu faço agora...?|A escolha que eu devo fazer é...
 EVENT_00_03_36_0040_02 = Sair da escola e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_A>|Ir logo pra casa e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_B>|Pegar o caminho de casa e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_C>|Sair pela porta da frente e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_D>|Fechar os olhos sem pensar em nada e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_E>
 EVENT_00_03_36_0040_03 = ... É isso.<keywait>||Sou só uma engrenagem que mantém a rotina em movimento.|Foi um erro sair da sala na hora daquele impacto.<keywait>||Agora é só seguir a minha inabalável "vontade"...
 EVENT_00_03_36_0040_04 = Nisso, toca o sinal.|É como se dissesse "Pronto, pode ir para casa".<keywait>||Se eu sair da escola e pegar o caminho de casa,|o dia vai reiniciar e tudo vai voltar à rotina de sempre.<keywait>||Vou pegar a mochila na sala e ir para casa o mais depressa possível...
@@ -150,7 +150,7 @@ EVENT_00_03_45_0020_14 = ......
 EVENT_00_03_45_0020_15 = Nem sequer se pôs em guarda.
 EVENT_00_03_45_0020_16 = Bem, por precaução.
 EVENT_00_03_45_0020_17 = De repente, sinto um calor.<keywait>||No instante seguinte...<keywait>||Baixo os olhos. O homem ainda segura o punhal|cravado até o fundo no meu flanco.
-EVENT_00_03_45_0020_18 = Algo espesso escorre|de dentro do meu corpo...<keywait>||E ali minha consciência...
+EVENT_00_03_45_0020_18 = Algo espesso escorre de dentro do meu corpo...<keywait>||E ali minha consciência...
 EVENT_00_03_45_0020_19 = De repente, desperto e me sento.<keywait>||Diante dos meus olhos se estende...
 EVENT_00_03_45_0020_20 = ... O que é isso?<keywait>||A noite caiu de uma hora para outra. Há algo estranho no ar.|E, sem que eu saiba por quê, sinto que estou em perigo.<keywait>||Espera, antes disso...<keywait>||Aquele homem de rosto lívido|me cravou um punhal no flanco...
 EVENT_00_03_45_0040 = Ué? O que você tá fazendo aqui a essa hora?|Tá com uma cara de quem já morreu uma vez.
@@ -171,7 +171,7 @@ EVENT_00_03_51_0010_02 = Agora você tá numa noite que nem devia existir.|Quer 
 EVENT_00_03_51_0010_02_00 = E aí? O que vai fazer?|Desse jeito, vão te marcar como uma anomalia e aí é morte digital na certa...
 EVENT_00_03_51_0010_02_01 = O que eu faço?<Voice=SC_PLYR_EVENT_00_03_51_0010_02_01_A>|... Dá um jeito nisso!<Voice=SC_PLYR_EVENT_00_03_51_0010_02_01_B>
 EVENT_00_03_51_0010_02_02 = ... Hum, deixa eu pensar. Morrer assim é tão sem graça|que dá até pena...|Quer que eu finja que sou o sistema e resolva isso pra você?
-EVENT_00_03_51_0010_02_03 = Bom, vou trazer pra cá a sequência de encerramento do dia|e, enquanto isso, reconstruir a janela de confirmação...
+EVENT_00_03_51_0010_02_03 = Bom, vou trazer pra cá|a sequência de encerramento do dia|e, enquanto isso, reconstruir a janela de confirmação...
 EVENT_00_03_51_0010_02_04 = Prontinho! Quando aparecerem as opções,|escolhe "Sim", tá?
 EVENT_00_03_51_0010_02_04_00 = Deseja encerrar o dia?
 EVENT_00_03_51_0010_02_05 = Sim<Voice=SC_PLYR_EVENT_00_03_51_0010_02_05_A>|Não<Voice=SC_PLYR_EVENT_00_03_51_0010_02_05_B>

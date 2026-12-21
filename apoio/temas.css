@@ -22,3 +22,50 @@ h1{margin:11px 0 5px}#context{margin-bottom:14px}#path{max-width:76%}
 #sim #simulate{accent-color:var(--accent)}.toolnote{margin-top:5px}
 :root[data-theme=black] #stage{background:black}:root[data-theme=white] #stage{background:white}
 @media(max-width:850px){header span{display:none}header select{margin-left:auto;max-width:60%}.app{height:auto;display:block}header{height:58px}aside{height:312px}#sim #profile{margin-left:0}footer{bottom:0}.pane{overflow:visible}}
+#bar{display:none}
+#workspace header button{padding:7px 10px}
+.actions{flex-wrap:wrap;gap:6px;margin:7px 0}
+.actions button,#bar button{padding:6px 9px;font-size:13px}
+#watch{color:var(--warn);display:block}
+#context{margin-bottom:5px;overflow-wrap:anywhere}
+.tools{gap:7px;padding:12px}
+aside .tools select{padding:7px}
+aside{overflow:auto}
+#list{min-height:120px}
+.playing header{height:45px;padding:0 10px;gap:6px}
+.playing header b{font-size:17px;margin-right:auto}
+.playing header span,.playing header small,.playing aside,.playing .hint,.playing #length{display:none}
+.playing header select{max-width:35%;margin:0}
+.playing .app{display:flex;flex-direction:column;height:calc(100dvh - 45px)}
+.playing #bar{display:flex;gap:5px;padding:6px 9px;background:var(--panel);border-bottom:1px solid var(--line);align-items:center}
+#position{font:13px Consolas;text-align:center;flex:1}
+.playing .pane{padding:9px 12px 0;overflow:auto;flex:1}
+.playing.searching aside{display:flex;height:auto;flex:1}
+.playing.searching .pane{display:none}
+.playing .row{gap:6px;flex-wrap:wrap}
+.playing #path{max-width:65%}
+.playing .box{padding:8px 11px;margin:6px auto}
+.playing .copy{font-size:15px;line-height:1.36;margin:3px 0}
+.playing #jp{font-size:16px}
+.playing h1{font-size:14px;margin:4px 0}
+.playing .pt textarea{font-size:16px;line-height:1.35}
+.playing footer{gap:4px;margin:0;justify-content:space-between}
+.playing #save{padding:8px 14px;margin-left:auto}
+.playing #msg{font-size:12px}
+.playing #sim .row select{max-width:100%}
+@media(max-width:700px){header b,header small,header span{display:none}header select{max-width:35%}header{gap:5px;padding:0 6px}aside{height:450px}}
+#continuity summary{color:var(--link);cursor:pointer;margin:6px 0;font-size:14px}
+#neighbours div{border-left:3px solid var(--line);padding:6px 9px;overflow-wrap:anywhere}
+#neighbours p{margin:4px 0}
+#neighbours .here{border-color:var(--accent);background:var(--sel)}
+#neighbours small{font-size:12px}
+.teamrow{gap:7px}
+.teamrow select{flex:1}
+.teamrow button{padding:7px 9px;font-size:13px}
+#assignment{padding:9px 12px;border-radius:7px;border-left:3px solid var(--accent);background:var(--sel);margin:6px 0;overflow-wrap:anywhere}
+#sheetLink{color:var(--link);font-weight:600;font-size:14px}
+#assignment small{display:block;line-height:1.45}
+#note:empty{display:none}
+#sync{font-size:12px}
+.playing #assignment{padding:6px 8px}
+@media(max-height:720px){.tools{gap:4px}.tools select{padding:5px}}

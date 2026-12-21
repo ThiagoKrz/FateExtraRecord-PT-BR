@@ -1,8 +1,9 @@
 const media=matchMedia('(prefers-color-scheme: dark)')
 function tema(){
  const t=$('theme').value
- document.documentElement.dataset.theme=t==='system'?(media.matches?'night':'day'):t
+ view.documentElement.dataset.theme=t==='system'?(media.matches?'night':'day'):t
  document.cookie='recordEquipeTheme='+t+'; SameSite=Strict; Path=/; Max-Age=31536000'
+ if(view!==document)document.documentElement.dataset.theme=view.documentElement.dataset.theme
  if(cur)simular()
 }
 $('theme').value=document.cookie.match(/(?:^|; )recordEquipeTheme=(night|black|day|white|system)(?:;|$)/)?.[1]||'system'
@@ -104,7 +105,7 @@ function simular(){
  const bad=first>=0, near=pages.some(x=>x.peak>width*.90)
  const status=!v?'':bad?'bad':near||flags[0]||flags[2]?'warn':'ok'
  $('level').className=status;$('measure').className=status
- $('level').textContent=!v?'':bad?'⚠ Risco de corte':near?'△ Pouca margem':flags[0]||flags[2]?'△ Conferir variáveis':'✓ Cabe na prévia'
+ $('level').textContent=!v?'':bad?'⚠ Risco de corte':near?'△ Cabe · margem < 10%':flags[0]||flags[2]?'△ Conferir variáveis':'✓ Cabe na prévia'
  let worst=bad?pages[first]:p
  let advice=[]
  if(bad){
@@ -124,7 +125,7 @@ function simular(){
  canvas.width=Math.ceil((width+8)*scale);canvas.height=Math.ceil((count*lineH+12)*scale)
  c.scale(scale,scale);c.translate(4,5);c.font=font;c.textBaseline='middle'
  if('letterSpacing' in c)c.letterSpacing=gap+'px'
- let white=document.documentElement.dataset.theme==='white'
+ let white=view.documentElement.dataset.theme==='white'
  const danger=white?'#9b1010':'#ff989b'
  c.strokeStyle=bad?danger:white?'#142841':'#72c9ee';c.setLineDash([9,7]);c.lineWidth=2
  c.strokeRect(0,0,width,lineH*max);c.setLineDash([])

@@ -38,14 +38,14 @@ QUEST_TITLE_0030_50 = Saia da enfermaria
 QUEST_TITLE_0031 = Fale com conhecidos ({count}/{max})
 QUEST_TITLE_0032 = Vá ao salão
 QUEST_TITLE_0033 = Fale com o Padre Kotomine
-QUEST_TITLE_0034 = Vá até seu quarto
-QUEST_TITLE_0035 = Entre no seu quarto
+QUEST_TITLE_0034 = Vá até o My Room
+QUEST_TITLE_0035 = Entre no My Room
 QUEST_TITLE_0036 = Fale com seu Servo
 QUEST_TITLE_0037 = Converse com seu Servo
 QUEST_TITLE_0038 = <img=HUD_Icon_Scenario>Confira quem é seu adversário
 QUEST_TITLE_0039 = Nenhum
 QUEST_TITLE_0040 = Vá vender os materiais dos inimigos
-QUEST_TITLE_0041 = <img=MyRoom>Descanse no seu quarto
+QUEST_TITLE_0041 = <img=MyRoom>Descanse no My Room
 QUEST_TITLE_0042 = <img=HUD_Icon_Scenario>Investigue a confusão
 QUEST_TITLE_0043 = <img=HUD_Icon_Scenario>Apague os Mini-Shinjis ({count}/{max})
 QUEST_TITLE_0044 = <img=HUD_Icon_Scenario>Fale com o homem ruivo
@@ -119,7 +119,7 @@ QUEST_TITLE_0102 = Procure um ponto de instabilidade
 QUEST_TITLE_0103 = <img=HUD_Icon_Scenario>Toque no pilar de energia mágica
 QUEST_TITLE_0104 = Sente-se na cadeira
 QUEST_TITLE_0105 = <img=HUD_Icon_Etc>Reúna o máximo de informações
-QUEST_TITLE_0106 = <img=HUD_Icon_Etc>Volte ao seu quarto
+QUEST_TITLE_0106 = <img=HUD_Icon_Etc>Volte ao My Room
 QUEST_TITLE_0107 = <img=HUD_Icon_Etc>Busque um objeto ligado a você
 QUEST_TITLE_0108 = Vá até a entrada do saguão
 QUEST_TITLE_0109 = <img=HUD_Icon_Scenario>Pegue o elevador

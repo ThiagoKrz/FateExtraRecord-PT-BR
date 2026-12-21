@@ -1,9 +1,9 @@
-SCENE_00_0010_0010 = Tum.<keywait>||Piso com toda a força nos dedos de alguém que se agarrava para não cair.<keywait>||Os dedos de meu antigo melhor amigo, cujo o nome nem sequer me lembro.
+SCENE_00_0010_0010 = Tum.<keywait>||Piso com toda a força nos dedos de quem se agarra para não cair.<keywait>||Os dedos de quem já foi meu melhor amigo. Nem o nome dele eu sei.
 SCENE_00_0010_0050 = Qual é, você é bem teimoso, hein?
 SCENE_00_0010_0050_01 = Que tal agora?
 SCENE_00_0010_0080 = Heh. Podia ter caído logo de uma vez.
 SCENE_00_0010_0090 = Matei uma pessoa. E logo quem um dia foi meu melhor amigo.<keywait>||Mas a decisão foi minha. E é claro que não me arrependo... nem um pouco.
-SCENE_00_0010_0100 = Tenho certeza de que aquela pessoa era minha amiga.|E eu nem sei o nome dela.<keywait>||Já não está mais ali. Só o que vejo|é um abismo escuro, profundo, e sem fim.
+SCENE_00_0010_0100 = Tenho certeza de que aquela pessoa era minha amiga.|E eu nem sei o nome dela.<keywait>||Já não está mais ali. Só o que vejo é um abismo escuro, profundo, e sem fim.
 SCENE_00_0045_0010 = Pois bem...
 SCENE_00_0045_0020 = Ainda resta um pouco de tempo,
 SCENE_00_0045_0030 = mas dificilmente mais alguém passará.
@@ -40,8 +40,8 @@ SCENE_00_0080_0140 = ... Também se interessa por adivinhação?
 SCENE_00_0080_0150 = Você...
 SCENE_00_0080_0160 = Quêêêêê?!
 SCENE_00_0130_0010 = Bom dia, turma!
-SCENE_00_0130_0020 = A porta se abre. Quem entra com aquela voz despreocupada|de sempre é a <color=BLUE>Fujimura Taiga-sensei</color>,|a Tigresa, responsável pela nossa turma.<keywait>||E então...
-SCENE_00_0130_0020_00 = Há algo diferente no ar.<keywait>||Os olhos de toda a turma se voltam|para o que há atrás da Fujimura-sensei.
+SCENE_00_0130_0020 = Entra a <color=BLUE>Fujimura Taiga-sensei</color>, a Tigresa,|nossa professora, com aquela voz despreocupada de sempre.<keywait>||E então...
+SCENE_00_0130_0020_00 = Há algo diferente no ar.<keywait>||Os olhos de toda a turma se voltam para o que há atrás da Fujimura-sensei.
 SCENE_00_0130_0030 = Hoje, eu vou apresentar a vocês
 SCENE_00_0130_0040 = um novo colega!
 SCENE_00_0130_0070 = Vamos, Leo-kun, apresente-se.
@@ -65,7 +65,7 @@ SCENE_00_0150_0050 = Pronto, agora não precisa mais se preocupar.
 SCENE_00_0160_0010 = Umu! À beira da morte, conhece o medo
 SCENE_00_0160_0012 = Espere só um pouquiiinho com essa alma!|Alto lá! Alto lááá!
 SCENE_00_0160_0020 = e, mesmo assim, engole o medo e luta!
-SCENE_00_0160_0022 = Não faço a menor ideia de quem você é, mas esse pranto,|todo esse esforço...
+SCENE_00_0160_0022 = Não faço a menor ideia de quem você é,|mas esse pranto, todo esse esforço...
 SCENE_00_0160_0030 = Esplêndido! Belas palavras,
 SCENE_00_0160_0032 = Mesmo que os outros deuses não tenham ouvido,|minhas orelhas ficaram em pé na hora!
 SCENE_00_0160_0040 = ó desconhecido à beira do caminho!
@@ -140,11 +140,11 @@ SCENE_00_0200_0020 = achava que eu era um cara legal.
 SCENE_00_0200_0030 = Se achava, que pena.
 SCENE_00_0200_0040 = Eu não sou um cara legal.
 SCENE_00_0200_0050 = Isso também era só parte da configuração.
-SCENE_00_0200_0060 = Toc. De repente, sinto um empurrão no peito.<keywait>||Mal sinto o toque, mas meu corpo pende para trás|e perco o equilíbrio.
+SCENE_00_0200_0060 = Toc. De repente, sinto um empurrão no peito.<keywait>||Mal sinto o toque, mas meu corpo pende para trás e perco o equilíbrio.
 SCENE_00_0200_0100 = <color=BLUE>Touma</color> pisa nos meus dedos sem piedade.<keywait>||Sinto a dor atravessar meus dedos.<page>Uma dor que queima.<keywait>||Ele pisa de propósito. A dor é maior do que eu poderia imaginar.|Pouco a pouco, até a dor desaparece.
 SCENE_00_0200_0130 = O céu se afasta.|Meu corpo cai sem parar.<keywait>||Por mais que eu estendesse a mão, já não havia...|nada a que me agarrar.
 SCENE_00_0260_0010 = <Voice=SC_SCENE_00_0260_0010><center>... Acho que tive um sonho|<center>em que faltava alguma coisa.
-SCENE_00_0260_0020 = Acordei. Aqui é... a enfermaria da escola?<keywait>||O que estou fazendo aqui? Ainda com a cabeça meio confusa,|tento pôr as lembranças em ordem.<page>De repente, uma cena após a outra me vem à cabeça.<page>A escola desmoronando, os bonecos que me atacaram|e a figura misteriosa que veio me salvar...<page>Claro que foi um sonho. É o que faz sentido.|Mas...<keywait>||Essas imagens são reais demais|para terem sido só um sonho...
+SCENE_00_0260_0020 = Acordei. Aqui é... a enfermaria da escola?<keywait>||O que estou fazendo aqui? Ainda com a cabeça|meio confusa, tento pôr as lembranças em ordem.<page>De repente, uma cena após a outra me vem à cabeça.<page>A escola desmoronando, os bonecos que me atacaram|e a figura misteriosa que veio me salvar...<page>Claro que foi um sonho. É o que faz sentido.|Mas...<keywait>||Essas imagens são reais demais|para terem sido só um sonho...
 SCENE_00_0260_0030 = Enfim despertou.
 SCENE_00_0260_0031 = Ora, ora. Até que enfim acordou.
 SCENE_00_0260_0032 = Bom dia, Mestre!
@@ -153,8 +153,8 @@ SCENE_00_0260_0041 = Você não tem a menor pressa, hein?
 SCENE_00_0260_0042 = Ainda bem! Até que enfim você acordou.
 SCENE_00_0260_0050 = Com você nesse estado,
 SCENE_00_0260_0051 = Como está se sentindo?
-SCENE_00_0260_0052 = Puxa, eu já estava pensando em quem ia matar com uma maldição|se você não acordasse mais...
-SCENE_00_0260_0060 = meu único divertimento foi contemplar|seu rosto enquanto dormia.
+SCENE_00_0260_0052 = Puxa, eu já estava pensando em quem ia matar|com uma maldição se você não acordasse mais...
+SCENE_00_0260_0060 = meu único divertimento foi contemplar seu rosto enquanto dormia.
 SCENE_00_0260_0061 = Se já se recuperou, gostaria de partir logo.
 SCENE_00_0260_0062 = Mas isso já passou.|Que alívio ver que você está bem!
 SCENE_00_0260_0070 = E então?
@@ -167,7 +167,7 @@ SCENE_00_9010_0030 = É o que as pessoas daqui devem estar pensando agora.
 SCENE_00_9010_0040 = É mesmo uma linda paisagem. Mas não tem vida nenhuma.
 SCENE_00_9010_0050 = Um mundo fácil de engolir. A garantia de uma paz tediosa.
 SCENE_00_9010_0060 = Um futuro que só faz anoitecer...
-SCENE_00_9020_0010 = Onde será que estou...? Tento descobrir onde vim parar.<keywait>||Mas a dor que não me dá um segundo de trégua|vai me fazendo perder a consciência.
+SCENE_00_9020_0010 = Onde será que estou...? Tento descobrir onde vim parar.<keywait>||Mas a dor que não me dá um segundo de trégua vai me fazendo perder a consciência.
 SCENE_00_9020_0020 = <center>Aqui fica a base de operações|<center>da batalha em que você se lançou...
 SCENE_00_9020_0030 = <center>É aqui que começa a sua <color=RED>Guerra do Santo Graal</color>.
 SCENE_00_9020_0040 = <center>Ah, é mesmo.
@@ -176,8 +176,8 @@ SCENE_00_9020_0050 = <center>Já houve inúmeras Guerras do Santo Graal,|<center
 SCENE_00_9020_0060 = <center>É uma breve saudação, uma única frase|<center>dirigida a você em particular.
 SCENE_00_9020_0070 = <center>"Que haja luz."
 SCENE_00_9020_0080 = <color=RED>Guerra do Santo Graal</color>...?<keywait>||Acho que já ouvi isso antes, mas não sei bem o que significa.<page>A dor fica cada vez mais forte no dorso da mão esquerda, onde surgiu a marca que a voz chamou de "<color=RED>Selo de Comando</color>".<keywait>||Não dá. Não aguento mais.<keywait>||Chego ao meu limite. Tudo fica branco e meu pensamento se apaga.
-SCENE_00_9020_0090 = Não consigo mais resistir. Deixo a consciência escapar.<keywait>||Mas consigo ouvir as últimas palavras daquela voz.<page>Uma mensagem tão breve,|enviada por alguém que nem sei quem é ou de onde veio.<keywait>||Se uma única frase me toca tanto,|deve ser porque o sentimento que ela traz é verdadeiro.<page>É como se dissesse apenas|"Deposito minhas esperanças em você".<keywait>||Palavras breves, mas que soavam como uma prece.
-SCENE_00_9020_0100 = Uma mensagem tão breve,|enviada por alguém que nem sei quem é ou de onde veio.<keywait>||Se uma única frase me toca tanto,|deve ser porque o sentimento que ela traz é verdadeiro.
+SCENE_00_9020_0090 = Não consigo mais resistir. Deixo a consciência escapar.<keywait>||Mas consigo ouvir as últimas palavras daquela voz.<page>Uma mensagem tão breve, enviada por alguém|que nem sei quem é ou de onde veio.<keywait>||Se uma única frase me toca tanto,|deve ser porque o sentimento que ela traz é verdadeiro.<page>É como se dissesse apenas|"Deposito minhas esperanças em você".<keywait>||Palavras breves, mas que soavam como uma prece.
+SCENE_00_9020_0100 = Uma mensagem tão breve, enviada por alguém|que nem sei quem é ou de onde veio.<keywait>||Se uma única frase me toca tanto,|deve ser porque o sentimento que ela traz é verdadeiro.
 SCENE_00_9020_0110 = É como se dissesse apenas|"Deposito minhas esperanças em você".<keywait>||Palavras breves, mas que soavam como uma prece.
 SCENE_00_9030_0010 = <center>Participantes, sou <color=BLUE>Kotomine</color>,|<center>o NPC encarregado da supervisão.
 SCENE_00_9030_0020 = <center>Dou início à cerimônia de abertura|<center>da Guerra do Santo Graal.
@@ -185,7 +185,7 @@ SCENE_00_9030_0030 = <center>Descobrir o portão oculto, enfrentar a burocracia 
 SCENE_00_9030_0040 = <center>Depois de tantas provações,|<center>chegaram à fase principal.
 SCENE_00_9030_0050 = <center>Um torneio em que 128 Mestres, à frente de seus Servos, os heróis da história humana,|<center>se enfrentam em duelos de vida ou morte.
 SCENE_00_9030_0060 = <center>Essa é a Guerra do Santo Graal.
-SCENE_00_9030_0070 = <center>Dos 128, apenas um sairá vitorioso|<center>e receberá o poder de alterar o mundo à sua vontade.
+SCENE_00_9030_0070 = <center>Dos 128, apenas um sairá vitorioso e receberá|<center>o poder de alterar o mundo à sua vontade.
 SCENE_00_9030_0080 = <center>Em outras palavras, o vencedor poderá se tornar um deus.|<center>Aqui, chamamos esse poder de Santo Graal.
 SCENE_00_9030_0090 = <center>Em qualquer época, por mais anos que passem,|<center>é da natureza humana decidir pela luta quem ocupa o topo.
 SCENE_00_9030_0100 = <center>Magos do mundo digital, convidados pela Lua,|<center>provem por suas próprias mãos que ninguém os supera.

@@ -1,0 +1,47 @@
+"""Testes locais sem escrever nos roteiros nem instalar o patch."""
+import unittest
+from revisao import compativel, estrutura, ler, referencias
+from painel import estado
+
+class Regras(unittest.TestCase):
+    def test_planilha(self):
+        from planilha import catalogo
+        pontos, _, rows, _=estado()
+        self.assertEqual(len(pontos),len(rows))
+        arquivos=catalogo(pontos)
+        for aba,quantidade,entradas in [('Demo',21,6914),('Compartilhados',89,7139),
+                ('Imagens',30,454),('Pós-demo',114,31756)]:
+            partes=[d for d in arquivos.values() if d['aba']==aba]
+            self.assertEqual(len(partes),quantidade)
+            self.assertEqual(sum(d['entradas'] for d in partes),entradas)
+        self.assertEqual(arquivos['Textos/00-Prologo/Historia-01.txt']['linha'],9)
+        self.assertTrue(all(r[11] for r in rows if r[12]))
+
+    def test_reservas(self):
+        from planilha import interpretar, MAPA
+        inicio='\n'*7+',Capítulo,Trecho no GitHub,Responsável,Etapa,Entradas,PT-BR,Último ID revisado,Branch ou PR,Observações\n'
+        linhas=[f",{d['area']},{d['trecho']},Teste,Livre,{d['entradas']},0,,," for d in MAPA.values() if d['aba']=='Demo']
+        valores=interpretar('Demo',inicio+'\n'.join(reversed(linhas)))
+        self.assertEqual(valores['Textos/00-Prologo/Historia-01.txt']['linha'],29)
+        with self.assertRaises(ValueError):interpretar('Demo',inicio+'\n'.join(linhas[:-1]))
+        with self.assertRaises(ValueError):interpretar('Demo',inicio+'\n'.join(linhas+[linhas[0]]))
+
+    def test_quebras(self):
+        key='EVENT_00_01_01_0030'
+        self.assertTrue(compativel(key,'Uma linha\r\nou duas.',0,''))
+        for text in ('a\nb\nc\nd','a\n\nb','a\n<keywait>b','a\n{Nome}'):
+            self.assertFalse(compativel(key,text,0,''))
+        self.assertFalse(compativel('SYS_MAP_0260','a\nb',0,''))
+        self.assertFalse(compativel('SCENE_00_0010_0010','X',*estrutura('a<keywait>')))
+
+    def test_tratamento(self):
+        pontos=ler()
+        for key,pair in referencias(pontos).items():
+            path,_,text=pontos[key]
+            if text and 'Pos-demo' not in path and 'タイガ' in pair['jp']:
+                self.assertIn('Tigresa',text,key)
+        self.assertEqual(pontos['CHARA_NAME_0620'][2],'Fujimura Taiga')
+        self.assertIn('Matou-kun',pontos['EVENT_00_01_33_0080'][2])
+        self.assertNotIn('Tigresa',pontos['AV_0410_11_0010_03'][2])
+
+if __name__=='__main__':unittest.main()

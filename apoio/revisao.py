@@ -1,5 +1,5 @@
 """Valida e localiza as linhas de edição. Requer apenas Python 3.10+."""
-import hashlib, json, re, sys, unicodedata
+import csv, functools, hashlib, json, re, sys, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,6 +14,31 @@ def estrutura(text):
     partes.extend(re.findall(r'<growl>[^<]+</growl>', text))
     resumo = hashlib.sha256('\0'.join(partes).encode()).hexdigest()[:20] if partes else ''
     return [text.count('\n'), resumo]
+
+@functools.lru_cache(maxsize=1)
+def cenas():
+    with (ROOT/'apoio/cenas.tsv').open(encoding='utf8',newline='') as f:
+        return {k:campos+[""]*(5-len(campos)) for k,*campos in csv.reader(f,delimiter='\t')}
+
+def flexivel(k,tags,quebras):
+    return (not tags and quebras<=2 and k.startswith(('EVENT_','NPC_'))
+            and k in cenas() and cenas()[k][2] in ('MESSAGE','FIELD_TALK','NARRATE'))
+
+ALTERNATIVAS=json.loads((ROOT/'apoio/quebras.json').read_bytes())
+
+def compativel(k,t,quebras,tags):
+    n,assinatura=estrutura(t)
+    if assinatura!=tags:return False
+    if n==quebras:return True
+    if k in ALTERNATIVAS:
+        return re.findall(r'<keywait>|\n+',t.replace('\r',''))==ALTERNATIVAS[k]
+    return flexivel(k,tags,quebras) and n<=2 and all(l.strip() for l in t.split('\n'))
+
+def erros_patch(verificar,k,en,pt):
+    problemas=verificar(en,pt)
+    if problemas==['quebras'] and compativel(k,pt,*estrutura(en)):
+        return []
+    return problemas
 
 def codigo(s):
     return s.replace('\u3000',r'\u3000')
@@ -52,7 +77,7 @@ def ler(root=ROOT):
             if t and (any(x in t for x in ('\x00','\ufffd','\t','\ufeff')) or '\\' in t):
                 erros.append(f'{onde}: caractere ou escape inválido')
             if t and (rel.startswith('Imagens/') and '\n' in t or
-                      not rel.startswith('Imagens/') and estrutura(t)!=[quebras,tags]):
+                      not rel.startswith('Imagens/') and not compativel(k,t,quebras,tags)):
                 erros.append(f'{onde}: revise as tags, variáveis e quebras | ({quebras})')
             pontos[k]=(rel,n,t)
     if erros:

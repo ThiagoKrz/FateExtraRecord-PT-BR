@@ -295,3 +295,11 @@
 !/apoio/revisao.py
 !/apoio/simular.js
 !/apoio/temas.css
+
+!/apoio/cenas.tsv
+!/apoio/partida.js
+!/REVISAO-EM-JOGO.md
+!/apoio/teste_partida.py
+!/apoio/quebras.json
+!/apoio/divisao.json
+!/apoio/planilha.py

@@ -11,10 +11,10 @@ EVENT_01_05_04_0010 = Hum, entendo.|Mas ainda vamos morar aqui por algum tempo.|
 EVENT_01_05_04_0011 = Ha. Hoje levantei antes de você.|Ontem, fiquei acordado até ouvir você pegar no sono.|Se quer me dar o troco, vai ter que caprichar.
 EVENT_01_05_04_0012 = Dormi que foi uma beleza! ☆|Ontem eu achava aquela segunda cama uma maldição.|Mas o conforto é imbatível.
 EVENT_01_05_04_0021 = Bom, fico mais tranquilo.|Se já faz piada com essas coisas,|é porque começa a se sentir em casa.
-EVENT_01_05_04_0022 = Que bom que você descansou|o bastante, Mestre.|Já tá se acostumando à vida aqui?
-EVENT_01_05_05_0010 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual,|uma ficção criada no espaço digital.<keywait>||A sensação de cair no sono, a dor nas costas depois de dormir no chão...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção,|mas acho que o jeito é ir me acostumando, sempre lembrando que é um jogo.
-EVENT_01_05_05_0011 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a moleza ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção,|mas acho que o jeito é ir me acostumando, sempre lembrando que é um jogo.
-EVENT_01_05_05_0012 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a moleza ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção,|mas acho que o jeito é ir me acostumando, sempre lembrando que é um jogo.
+EVENT_01_05_04_0022 = Que bom que você descansou o bastante, Mestre.|Já tá se acostumando à vida aqui?
+EVENT_01_05_05_0010 = O que <color=BLUE><servant_rank></color> diz me faz lembrar...|Depois de cinco dias, é fácil esquecer que tudo aqui|é uma ficção criada no espaço digital.<keywait>||A sensação de cair no sono, a dor nas costas de dormir no chão...|Pra um jogo, o realismo é impressionante.<keywait>||Daqui a pouco nem vou distinguir realidade de ficção. É melhor ir me acostumando,|sem esquecer que isto é um jogo.
+EVENT_01_05_05_0011 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a moleza ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção, mas acho que o jeito é ir me acostumando,|sempre lembrando que é um jogo.
+EVENT_01_05_05_0012 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a moleza ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção, mas acho que o jeito é ir me acostumando,|sempre lembrando que é um jogo.
 EVENT_01_05_05_0020 = ...Hum. Pense nisso como um jogo, se quiser.|Se ajuda a aliviar a cabeça, que assim seja.
 EVENT_01_05_05_0021 = Ainda vê tudo isso como um jogo? Se ajuda a relaxar,|por ora, tudo bem, mas...
 EVENT_01_05_05_0022 = Pra você, ainda é um jogo, né, Mestre?|Se pensar assim te deixa mais tranquilo,|não vejo problema, mas...
@@ -196,7 +196,7 @@ EVENT_01_05_32_0141_00 = Como a Excalibur?<Voice=SC_PLYR_EVENT_01_05_32_0141_00_
 EVENT_01_05_32_0142 = Hummm, por exemplo...
 EVENT_01_05_32_0150 = Como a Excalibur?<Voice=SC_PLYR_EVENT_01_05_32_0150_A>|Como a Gungnir?<Voice=SC_PLYR_EVENT_01_05_32_0150_B>|Como o Ruyi Bang?<Voice=SC_PLYR_EVENT_01_05_32_0150_C>
 EVENT_01_05_32_0152 = Como a Excalibur?<Voice=SC_PLYR_EVENT_01_05_32_0152_A>|Como a Claíomh Solais?<Voice=SC_PLYR_EVENT_01_05_32_0152_B>|Como a Higekiri?<Voice=SC_PLYR_EVENT_01_05_32_0152_C>
-EVENT_01_05_33_0010 = Umu. Boa intuição.|Não conheço a fundo os Fantasmas Nobres dos outros Servos,|mas deve ser isso mesmo.
+EVENT_01_05_33_0010 = Umu. Boa intuição.|Não conheço a fundo os Fantasmas Nobres dos outros Servos, mas deve ser isso mesmo.
 EVENT_01_05_33_0011 = Sim, por aí.|Ainda bem que você entende rápido.
 EVENT_01_05_33_0012 = Isso! Uma arma lendária que tem toda a pinta de ser poderosa. Aí damos um nome tão poderoso quanto: Fantasma Nobre!
 EVENT_01_05_33_0020 = Uma arma única que simboliza o Servo...<keywait>||Nesse caso...
@@ -219,7 +219,7 @@ EVENT_01_05_36_0020 = O Fantasma Nobre é o símbolo do Espírito Heroico.|Por i
 EVENT_01_05_36_0021 = Pense no Fantasma Nobre que a inimiga acabou de usar.|O Fantasma Nobre simboliza o Servo,|então pode revelar seu Nome Verdadeiro.
 EVENT_01_05_36_0022 = Vamos pensar no Fantasma Nobre da inimiga.|É o símbolo de um Servo.|Então deve dar uma pista sobre o Nome Verdadeiro dela.
 EVENT_01_05_36_0030 = Maestro, viu bem o que ela invocou|para nos atacar com seu Fantasma Nobre?
-EVENT_01_05_36_0031 = Mestre, você viu direito|o que a inimiga invocou pra nos atacar|com seu Fantasma Nobre, não viu?
+EVENT_01_05_36_0031 = Mestre, você viu direito o que a inimiga invocou pra nos atacar com seu Fantasma Nobre, não viu?
 EVENT_01_05_36_0032 = Mestre, lembra o que a inimiga invocou|pra atacar a gente com seu Fantasma Nobre?
 EVENT_01_05_36_0040 = Uma frota de navios.<Voice=SC_PLYR_EVENT_01_05_36_0040_A>|Uma divisão de tanques.<Voice=SC_PLYR_EVENT_01_05_36_0040_B>|Uma tropa de arqueiros.<Voice=SC_PLYR_EVENT_01_05_36_0040_C>
 EVENT_01_05_37_0010 = Hum? O medo lhe turvou a visão?|A inimiga não invocou tanque nenhum.
@@ -227,7 +227,7 @@ EVENT_01_05_37_0011 = Espere. Não se lembra mesmo?|A inimiga não chamou tanque
 EVENT_01_05_37_0012 = Tanques? Não vi nem sinal de esteira.|Você estava dormindo em pé?
 EVENT_01_05_37_0020 = Pergunto de novo.|O que ela invocou como Fantasma Nobre|para nos atacar?
 EVENT_01_05_37_0021 = Vou perguntar de novo.|O que a inimiga invocou como Fantasma Nobre|pra nos atacar?
-EVENT_01_05_37_0022 = Tente se lembrar. O que a inimiga invocou|pra atacar a gente com seu Fantasma Nobre?
+EVENT_01_05_37_0022 = Tente se lembrar. O que a inimiga invocou pra atacar a gente com seu Fantasma Nobre?
 EVENT_01_05_37_0030 = Uma frota de navios.<Voice=SC_PLYR_EVENT_01_05_37_0030_A>|Uma divisão de tanques.<Voice=SC_PLYR_EVENT_01_05_37_0030_B>|Uma tropa de arqueiros.<Voice=SC_PLYR_EVENT_01_05_37_0030_C>
 EVENT_01_05_37_0030_00 = Hum? Será que estava dormindo em pé?|Ela não invocou arqueiro nenhum.
 EVENT_01_05_37_0030_01 = Pergunto de novo.|O que ela invocou como Fantasma Nobre|para nos atacar?
@@ -235,14 +235,14 @@ EVENT_01_05_37_0030_02 = Uma frota de navios.<Voice=SC_PLYR_EVENT_01_05_37_0030_
 EVENT_01_05_37_0031_00 = Ora, estava dormindo em pé?|Aquele ataque não foi feito com arcos.
 EVENT_01_05_37_0031_01 = Vou perguntar de novo.|O que a inimiga invocou como Fantasma Nobre|pra nos atacar?
 EVENT_01_05_37_0032_00 = Mestre, será que ficou olhando pra minha cauda?|Aquele ataque não foi feito com arcos.
-EVENT_01_05_37_0032_01 = Tente se lembrar. O que a inimiga invocou|pra atacar a gente com seu Fantasma Nobre?
+EVENT_01_05_37_0032_01 = Tente se lembrar. O que a inimiga invocou pra atacar a gente com seu Fantasma Nobre?
 EVENT_01_05_38_0010 = Umu. Mesmo sob aquela chuva de tiros de canhão,|você não deixou escapar nada.
 EVENT_01_05_38_0011 = É isso. Você até que prestou atenção|com tudo aquilo caindo em cima da gente.
 EVENT_01_05_38_0012 = Isso, uma frota! Ainda conseguiu reparar nisso|com aquele bombardeio todo, hein?
 EVENT_01_05_38_0020 = O Servo é da classe <color=RED>Rider</color> e usa uma <color=RED>colubrina</color>.|Seu Fantasma Nobre é uma <color=RED>frota de navios</color>...
 EVENT_01_05_38_0021 = O Servo é da classe <color=RED>Rider</color> e usa uma <color=RED>colubrina</color>.|Seu Fantasma Nobre é uma <color=RED>frota de navios</color>...
 EVENT_01_05_38_0022 = O Servo é da classe <color=RED>Rider</color> e usa uma <color=RED>colubrina</color>.|Seu Fantasma Nobre é uma <color=RED>frota de navios</color>...
-EVENT_01_05_38_0030 = A julgar também pelo jeito de falar,|é sem dúvida uma <color=RED>marinheira</color> versada em combate naval.
+EVENT_01_05_38_0030 = A julgar também pelo jeito de falar, é sem dúvida|uma <color=RED>marinheira</color> versada em combate naval.
 EVENT_01_05_38_0030_00 = ...Seja como for, não esperávamos|ver o Fantasma Nobre da inimiga tão cedo.
 EVENT_01_05_38_0030_00_00 = Descobrimos algo valioso, Maestro.|Continuemos assim a nos preparar para a batalha.
 EVENT_01_05_38_0030_01 = Corremos riscos, mas valeu cruzar armas com ela.
@@ -255,12 +255,12 @@ EVENT_01_05_38_0031_03 = Aquela prova de que chegamos até aqui|deve ser a segun
 EVENT_01_05_38_0031_04 = E então, Mestre? Vai desafiar o sujeito agora?
 EVENT_01_05_38_0032 = Pelo jeito de agir, de falar e pela roupa,|quase não resta dúvida: o Servo que enfrentamos é uma marinheira.
 EVENT_01_05_38_0032_00 = Foi perigoso, mas conseguimos|uma pista valiosa, né?
-EVENT_01_05_38_0032_00_00 = Boa pista, Mestre!|Vamos manter o ritmo|e nos preparar pra luta!
+EVENT_01_05_38_0032_00_00 = Boa pista, Mestre!|Vamos manter o ritmo e nos preparar pra luta!
 EVENT_01_05_38_0032_01 = Ainda bem que o Cabeça de Alga é distraído e mostra o jogo sem pensar no que vem depois!
-EVENT_01_05_39_0020_00 = Hehe... Hahaha! De que adianta conseguir tanta informação|se você não sabe usar, né?
+EVENT_01_05_39_0020_00 = Hehe... Hahaha! De que adianta conseguir tanta informação se você não sabe usar, né?
 EVENT_01_05_39_0020_01 = Você achou mesmo que ia ganhar de mim?|Essa é boa!
-EVENT_01_05_39_0020_02 = Tá divertido, mas já deu. Ainda nem chegou a Batalha Decisiva,|mas você sai de cena aqui.
-EVENT_01_05_39_0020_03 = Ouço um estalo horrível|e sinto algo quente escorrer da minha cabeça.<keywait>||Tudo fica vermelho. Quando percebo que é meu sangue,|já estou perdendo a consciência.<keywait>||A gargalhada de <color=BLUE>Shinji</color> fica cada vez mais distante.|Meus braços e pernas já estão sumindo. Metade já se foi.
+EVENT_01_05_39_0020_02 = Tá divertido, mas já deu. Ainda nem chegou|a Batalha Decisiva, mas você sai de cena aqui.
+EVENT_01_05_39_0020_03 = Ouço um estalo horrível|e sinto algo quente escorrer da minha cabeça.<keywait>||Tudo fica vermelho. Quando percebo|que é meu sangue, já estou perdendo a consciência.<keywait>||A gargalhada de <color=BLUE>Shinji</color> fica cada vez mais distante.|Meus braços e pernas já estão sumindo. Metade já se foi.
 EVENT_01_05_39_0020_04 = <center>Enfim chegaste, algoz que desafias os sete mares.|<center>Sou o senhor do 1º Mar Lunar.
 EVENT_01_05_39_0020_05 = <center>Queres a prova de que aqui chegaste?|<center>Então luta, arrebata-a e abre teu próprio caminho.
 EVENT_01_05_39_0020_06 = Um inimigo que entende a língua humana...|Emana mais energia mágica que os demais.|Deve ser o chefe desta Arena.
@@ -272,10 +272,10 @@ EVENT_01_05_39_0022_08 = O que fazemos, Mestre? Vamos partir pra cima dele?
 EVENT_01_05_40_0010 = Umu. Por hoje ficamos por aqui.
 EVENT_01_05_40_0011 = Não ficou nada por fazer, certo?|Então voltemos à Igreja.
 EVENT_01_05_40_0012 = Então tá!|Por hoje, é só.
-EVENT_01_05_44_0010 = Mais um dia em que voltamos a salvo para o quarto.
-EVENT_01_05_44_0011 = Mais um dia em que a gente volta pro quarto com vida.
-EVENT_01_05_44_0012 = Estamos de volta ao quarto, em segurança mais uma vez!
-EVENT_01_05_44_0020 = Aprecio a animação, mas já me fartei de explosivos.|Até eu perdi a paciência|com esse Shinji the Child.
+EVENT_01_05_44_0010 = Mais um dia em que voltamos a salvo para o My Room.
+EVENT_01_05_44_0011 = Mais um dia em que a gente volta pro My Room com vida.
+EVENT_01_05_44_0012 = Estamos de volta ao My Room, em segurança mais uma vez!
+EVENT_01_05_44_0020 = Aprecio a animação, mas já me fartei de explosivos.|Até eu perdi a paciência com esse Shinji the Child.
 EVENT_01_05_44_0021 = Já cansei das interferências daquele sujeito.|E não aguento mais o <color=BLUE>Matou Shinji</color> em miniatura.|Você também não?
 EVENT_01_05_44_0022 = Mas olha, já tô de saco cheio das armações do Cabeça de Alga.|Você também não tá, Mestre?
 EVENT_01_05_44_0030 = É Shinji the World!<Voice=SC_PLYR_EVENT_01_05_44_0030_A>|Pois é, esse Shinji the Poodle!<Voice=SC_PLYR_EVENT_01_05_44_0030_B>|...Tá falando errado de propósito?<Voice=SC_PLYR_EVENT_01_05_44_0030_C>
@@ -284,16 +284,16 @@ EVENT_01_05_44_0032 = Até que é divertido.<Voice=SC_PLYR_EVENT_01_05_44_0032_A
 EVENT_01_05_45_0010 = Hahaha! É isso, é isso!|Shinji the Noodle!
 EVENT_01_05_45_0011 = Só por curiosidade...|Você não tá gostando um pouco demais disso?
 EVENT_01_05_45_0012 = Quanta generosidade...|Fiquei até com ciúmes. Acho que vou pegar|mais pesado com o Cabeça de Alga.
-EVENT_01_05_45_0020 = <color=BLUE><SERVANT_rank></color> diz isso e cai na gargalhada.<keywait>||Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria|na época da escola, nas preliminares.<keywait>||E só parece ter piorado desde que começou a fase principal.
-EVENT_01_05_45_0021 = <color=BLUE><servant_rank></color> faz aquela cara de incredulidade de sempre.<keywait>||Não é só o tal Shinji the Wild.|Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria|na época da escola, nas preliminares.<keywait>||E só parece ter piorado|desde que começou a fase principal.
-EVENT_01_05_45_0022 = <color=BLUE><servant_rank></color> diz isso franzindo a testa.<keywait>||Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria|na época da escola, nas preliminares.<keywait>||E só parece ter piorado desde que começou a fase principal.
+EVENT_01_05_45_0020 = <color=BLUE><SERVANT_rank></color> diz isso e cai na gargalhada.<keywait>||Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria na época da escola, nas preliminares.<keywait>||E só parece ter piorado desde que começou a fase principal.
+EVENT_01_05_45_0021 = <color=BLUE><servant_rank></color> faz aquela cara de incredulidade de sempre.<keywait>||Não é só o tal Shinji the Wild.|Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria na época da escola, nas preliminares.<keywait>||E só parece ter piorado|desde que começou a fase principal.
+EVENT_01_05_45_0022 = <color=BLUE><servant_rank></color> diz isso franzindo a testa.<keywait>||Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria na época da escola, nas preliminares.<keywait>||E só parece ter piorado desde que começou a fase principal.
 EVENT_01_05_46_0010 = Hum? Como assim, de propósito?|O nome da estratégia não era Shinji the Needle?
 EVENT_01_05_46_0012 = Você cansou tanto que até desanimou?!|Fazer meu Mestre perder o ânimo...|Isso é imperdoável, Cabeça de Alga!
-EVENT_01_05_46_0020 = <color=BLUE><SERVANT_rank></color> diz isso de boca aberta, sem entender.<keywait>||Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria|na época da escola, nas preliminares.<keywait>||E só parece ter piorado desde que começou a fase principal.
-EVENT_01_05_46_0022 = <color=BLUE><servant_rank></color> diz isso estufando as bochechas.<keywait>||Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria|na época da escola, nas preliminares.<keywait>||E só parece ter piorado desde que começou a fase principal.
+EVENT_01_05_46_0020 = <color=BLUE><SERVANT_rank></color> diz isso de boca aberta, sem entender.<keywait>||Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria na época da escola, nas preliminares.<keywait>||E só parece ter piorado desde que começou a fase principal.
+EVENT_01_05_46_0022 = <color=BLUE><servant_rank></color> diz isso estufando as bochechas.<keywait>||Pensando bem, <color=BLUE>Shinji</color> já parecia fazer o que bem queria na época da escola, nas preliminares.<keywait>||E só parece ter piorado desde que começou a fase principal.
 EVENT_01_05_47_0010 = Por falar na escola, aquele rapaz loiro do salão,|que vimos de manhã, também era seu colega, não era?
 EVENT_01_05_47_0011 = Por falar na escola, aquele garoto loiro|que vimos de manhã fazia as vezes|de um colega seu na escola?
-EVENT_01_05_47_0012 = Por falar na escola, o garoto loiro de hoje cedo|era seu colega de turma naquela história?
+EVENT_01_05_47_0012 = Por falar na escola, o garoto loiro de hoje cedo era seu colega de turma naquela história?
 EVENT_01_05_47_0020 = <color=BLUE>Leo</color>, se bem me lembro. Que rapaz interessante.
 EVENT_01_05_47_0021 = O nome dele era <color=BLUE>Leo</color>, não era?|Parece um sujeito e tanto.
 EVENT_01_05_47_0022 = <color=BLUE>Leo</color>, né?|É bom ficar de olho naquele Mestre.
@@ -323,7 +323,7 @@ EVENT_01_05_50_0010 = Hum. Agora que lembro, naquela hora você fez uma cara de 
 EVENT_01_05_50_0011 = Ah, então era isso. Você ficou olhando com a maior cara de paisagem.|Tente prestar um pouco mais de atenção nas conversas.
 EVENT_01_05_50_0012 = Hein? Ficou de olho naquela duplinha poderosa?|Se for pra ficar babando, baba por miiim!
 EVENT_01_05_51_0010 = De todo modo, parece que tem alguém|agindo às escondidas nesta Guerra do Santo Graal.
-EVENT_01_05_51_0011 = Seja como for, uma organização misteriosa|parece agir nos bastidores da Guerra do Santo Graal.|Queria saber quem são, mas...
+EVENT_01_05_51_0011 = Seja como for, uma organização misteriosa parece agir nos bastidores da Guerra do Santo Graal.|Queria saber quem são, mas...
 EVENT_01_05_51_0012 = Afinal, estamos disputando uma máquina capaz de realizar qualquer desejo.|Com tanta gente atrás dela,|não é de espantar que cada um tenha seus planos.
 EVENT_01_05_51_0020 = Melhor assim. Se tudo corresse como esperado, seria um tédio.|Intrigas, intromissões...|Que venham todas!
 EVENT_01_05_51_0021 = Pelo menos por ora, isso não tem a ver com a gente.|Concentre-se na batalha que tem pela frente.

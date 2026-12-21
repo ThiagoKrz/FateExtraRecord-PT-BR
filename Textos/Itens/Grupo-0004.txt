@@ -24,7 +24,7 @@ ITEM_0004_EFFECT_0004 = <color=YELLOW>[Mobília] Limite de Bebidas de cristal m�
 ITEM_0004_EFFECT_0007 = <color=YELLOW>[Mobília] Capacidade de Bebidas de éter +1.</color>
 ITEM_0004_EFFECT_0010 = <color=YELLOW>[Mobília] Limite de Bebidas de cristal mágico +1.</color>
 ITEM_0004_EFFECT_0013 = <color=YELLOW>[Mobília] HP máximo +5 e MP máximo +3.</color>
-ITEM_0004_EFFECT_0014 = <color=YELLOW>[Mobília] Adiciona uma cama a Meu quarto.</color>
+ITEM_0004_EFFECT_0014 = <color=YELLOW>[Mobília] Adiciona uma cama ao My Room.</color>
 ITEM_0004_EFFECT_0015 = <color=YELLOW>[Mobília] Luminária da marca Tigresa.</color>
 ITEM_0004_EFFECT_0018 = <color=YELLOW>[Mobília] Planta ornamental da marca Tigresa.</color>
 ITEM_0004_EFFECT_0021 = <color=YELLOW>[Mobília] Incensário da marca Tigresa.</color>

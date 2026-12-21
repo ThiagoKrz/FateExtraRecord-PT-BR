@@ -1,22 +1,13 @@
-# Quem está revisando
+# Divisão da equipe
 
-Escolha uma linha livre e preencha seu nome ou apelido antes de começar. Divida a linha por dia, personagem ou arquivo quando houver mais de uma pessoa. Anote o último ID e se conferiu a cena em jogo.
+A [planilha da equipe](https://docs.google.com/spreadsheets/d/1G22ASNigXnCVlxNJaxfyPU6LtyWdH_W4-3QoWNKX-38/edit?gid=441206858#gid=441206858) concentra as reservas. Cada linha corresponde a um arquivo. Use o mesmo capítulo ou área e o mesmo trecho no painel. Consulte [Revisão em jogo](REVISAO-EM-JOGO.md).
 
-| Frente | Responsável | Última chave | Situação |
-|---|---|---|---|
-| Prólogo | | | Livre |
-| Primeira rodada · dias 1 a 3 | | | Livre |
-| Primeira rodada · dias 4 a 7 e variantes | | | Livre |
-| NPCs e missões | | | Livre |
-| Saber | | | Livre |
-| Archer | | | Livre |
-| Caster | | | Livre |
-| Demais personagens e vozes | | | Livre |
-| Menus e tutoriais | | | Livre |
-| Combate e itens | | | Livre |
-| Matrix e perfis | | | Livre |
-| Faixas e imagens de tutorial | | | Livre |
-| Pós-demo | | | Livre |
+| Aba | Arquivos | Conteúdo |
+|---|---:|---|
+| Demo | 21 | Prólogo e capítulo 1 |
+| Compartilhados | 89 | Interface, combate, itens, vozes e demais textos comuns |
+| Imagens | 30 | Faixas e tutoriais |
+| Pós-demo | 114 | Capítulos 2 a 8, incluindo falas reaproveitadas na demo |
 
 ## Dúvidas para a próxima revisão
 
