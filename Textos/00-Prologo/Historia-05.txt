@@ -274,7 +274,7 @@ EVENT_00_05_46_0011 = Entendo. Você parece levar a vida numa boa,|mas até voc�
 EVENT_00_05_46_0012 = Opa, perdão! Quem diria que eu ia me empolgar tanto assim...
 EVENT_00_05_47_0010 = Hã? É verdade?|Não me parece que ele tenha dito nada que pudesse despertar suas lembranças...
 EVENT_00_05_47_0011 = Ora, ora. Você não sabe mentir.|Com os inimigos, faça como quiser. Comigo, não precisa fingir que está tudo bem.
-EVENT_00_05_47_0012 = Não, não, <honorific m=meu amo f=minha ama>. Eu é que acompanho você.|<honorific m=O Mestre f=A Mestra> aqui é você. Eu só dou apoio.
+EVENT_00_05_47_0012 = Não, não. Eu é que acompanho você.|<honorific m=O Mestre f=A Mestra> aqui é você. Eu só dou apoio.
 EVENT_00_05_48_0010 = Aquele tal de <color=BLUE>Kotomine</color> há de ser o chefe da administração. Por que não perguntar a ele sobre a sua memória?
 EVENT_00_05_48_0011 = Aquele padre, <color=BLUE>Kotomine</color>, disse que é o supervisor da Guerra do Santo Graal.|Quer ir cobrar dele uma explicação sobre a sua memória?
 EVENT_00_05_48_0012 = Sendo assim, vamos até aquele padre de ar tão complicado e, com toda a calma e serenidade,|fazer uma reclamação.
