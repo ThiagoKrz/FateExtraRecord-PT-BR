@@ -40,7 +40,7 @@ SERVANT_FAV_0001_0012_00_01 = Ah, entendi. Mas eu adoro essa sua curiosidade.|A 
 SERVANT_FAV_0001_0012_00_02 = A gente veio até aqui. Não tem graça nenhuma dar meia-volta sem fazer nada, né?
 SERVANT_FAV_0001_0012_00_03 = Já sei! Que tal bater um papinho comigo? É uma ótima oportunidade pra gente se conhecer melhor.
 SERVANT_FAV_0001_0012_00_04 = Boa ideia.<Voice=SC_PLYR_SERVANT_FAV_0001_0012_00_04_A>|Hummm... Fica pra próxima!<Voice=SC_PLYR_SERVANT_FAV_0001_0012_00_04_B>
-SERVANT_FAV_0001_0012_01 = Aaaah, que pena! Achei que fosse a nossa chance de reafirmar o que sentimos um pelo outro, meu bem...
+SERVANT_FAV_0001_0012_01 = Aaaah, que pena! Achei que fosse a nossa chance de reafirmar o que sentimos um pelo outro, <honorific m=meu amo f=minha ama>...
 SERVANT_FAV_0001_0012_01_00 = Se depois der vontade de jogar conversa fora comigo, é só voltar aqui, tá?
 SERVANT_FAV_0001_0012_01_02 = E então, <honorific m=meu amo f=minha ama>? Já que viemos até este fim de mundo, que tal esquecer a luta um pouquinho e bater um papo comigo?
 SERVANT_FAV_0001_0012_01_03 = Sim, vamos lá.<Voice=SC_PLYR_SERVANT_FAV_0001_0012_01_03_A>|Agora não dá.<Voice=SC_PLYR_SERVANT_FAV_0001_0012_01_03_B>
@@ -239,7 +239,7 @@ SERVANT_FAV_0005_0062_07_00 = Tenho certeza de que ainda teremos outras oportuni
 SERVANT_FAV_0005_0062_08 = Você passou a entender melhor seu Servo!
 SERVANT_MR_0001_0010 = Que foi? Por que tanta inquietação?|Estes são os nossos aposentos, o My Room.|Relaxe um pouco. Siga meu exemplo.
 SERVANT_MR_0001_0011 = Hum. Para uma base, acho que serve.|Ainda deixa a desejar em matéria de conforto,|mas não estamos em posição de exigir luxo.
-SERVANT_MR_0001_0012 = Este quarto é um pouquiiinho sem graça,|mas até que dá uma paz, né?|... Deve ser porque estou aqui com você, meu bem!
+SERVANT_MR_0001_0012 = Este quarto é um pouquiiinho sem graça,|mas até que dá uma paz, né?|... Deve ser porque estou aqui com você, <honorific m=meu amo f=minha ama>!
 SERVANT_MR_0001_0020 = Bem... Ainda assim, entendo o que sente.|A primeira vez sempre dá um frio na barriga.|Umu. Guarde bem esse seu jeito inocente.
 SERVANT_MR_0001_0021 = ... Pois bem. Seria bom continuar na disputa|pelo menos até a gente se apegar|a este quartinho miserável, não acha, Mestre?
 SERVANT_MR_0001_0022 = Mas, mas... vamos ficar aqui até a final,|então bem que a gente podia caprichar|na decoração, né?

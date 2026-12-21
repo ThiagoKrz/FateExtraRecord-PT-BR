@@ -11,7 +11,7 @@ EVENT_01_02_03_0011 = Ótimo. Conseguir dormir em qualquer circunstância é uma
 EVENT_01_02_03_0012 = Que ótimo! É preciso ter nervos de aço assim|pra chegar a ser alguém extraordinário...
 EVENT_01_02_04_0010 = Estava com muita coisa na cabeça, então?|Apesar disso, seu sono me pareceu bem profundo...|Enfim, deixemos isso de lado.
 EVENT_01_02_04_0011 = Ah, é mesmo? Ouvi você resmungando enquanto dormia|e jurava que estava no mais profundo dos sonos.
-EVENT_01_02_04_0012 = Ué? Passei a noite toda admirando seu rostinho <honorific m=lindo f=adorável>|enquanto você dormia, meu bem. Não foi o que me pareceu.
+EVENT_01_02_04_0012 = Ué? Passei a noite toda admirando seu rostinho <honorific m=lindo f=adorável>|enquanto você dormia, <honorific m=meu amo f=minha ama>. Não foi o que me pareceu.
 EVENT_01_02_05_0010 = Pois bem, há algo que preciso lhe dizer esta manhã.|Com tudo que aconteceu,|acabei perdendo a oportunidade de falar.
 EVENT_01_02_05_0011 = Pois bem. Desculpe ir direto ao assunto, Mestre,|mas há uma coisa que preciso contar a você.
 EVENT_01_02_05_0012 = Muito bem, ânimo!|Hoje vamos explorar a Arena de novo!
@@ -263,7 +263,7 @@ EVENT_01_02_46_0031 = Basta olhar a história das guerras para ver que a vitóri
 EVENT_01_02_46_0032 = Afinal, em todas as guerras e disputas políticas,|em qualquer época e lugar, quem venceu foi quem soube usar|o maior volume de informações a seu favor.
 EVENT_01_02_47_0010 = Oh, convicção?|De fato, isso também tem seu valor.|Até que me agrada esse seu modo de pensar.
 EVENT_01_02_47_0011 = Justiça... é? Heh. Que resposta mais ingênua.
-EVENT_01_02_47_0012 = Hein?! Amor... é isso mesmo?|Quer dizer que, numa batalha, nada é mais importante|que o nosso amor, meu bem?!
+EVENT_01_02_47_0012 = Hein?! Amor... é isso mesmo?|Quer dizer que, numa batalha, nada é mais importante|que o nosso amor, <honorific m=meu amo f=minha ama>?!
 EVENT_01_02_47_0020 = Contudo, é um tanto abstrato.|Na hora de lutar, convém ter algo mais concreto.
 EVENT_01_02_47_0021 = Justiça, honra, uma causa nobre...|Talvez erguer uma dessas bandeiras alivie a consciência|de quem participa da carnificina que é uma guerra.
 EVENT_01_02_47_0022 = Resposta certíssima!|Com cem milhões de pontos, a vitória é sua, <honorific m=meu amo f=minha ama>!
@@ -540,7 +540,7 @@ EVENT_01_02_93_0010 = Faço que sim com a cabeça em resposta à <color=BLUE><se
 EVENT_01_02_93_0012 = A conselho da <color=BLUE><servant_rank></color>,|me sento na cama pra dormir.<keywait>||É uma cama simples, mas acho que, se me deitar aqui,|vou conseguir me recuperar do cansaço da Arena.
 EVENT_01_02_93_0020 = Um momento, Maestro.|Esta noite, quem vai dormir na cama sou eu.
 EVENT_01_02_93_0021 = Exato. Entre reunir informações e treinar,|ainda temos uma montanha de coisas pra fazer.
-EVENT_01_02_93_0022 = Meu bem, assim fica difícil! Você se sentou bem no meio da cama.|Será que hoje à noite pode chegar um pouquinho pro lado?
+EVENT_01_02_93_0022 = <honorific m=Meu amo f=Minha ama>, assim fica difícil! Você se sentou bem no meio da cama.|Será que hoje à noite pode chegar um pouquinho pro lado?
 EVENT_01_02_93_0030 = Até ontem, não tive escolha senão lhe ceder a cama, tamanho era seu abatimento...|Mas agora já chega, não é mesmo?
 EVENT_01_02_93_0031 = Aproveite a cama e descanse bem pra amanhã.
 EVENT_01_02_93_0032 = Se dormir aí mesmo, não vai sobrar espaço pra mim.
@@ -549,14 +549,14 @@ EVENT_01_02_93_0041 = O <color=BLUE><servant_rank></color> se preocupa até com 
 EVENT_01_02_93_0042 = ......?<keywait>||Chegar pro lado? Espaço pra ela?|Do que essa orelhuda está falando?
 EVENT_01_02_93_0050 = Como assim, o que fazer? Quer que esta noite eu durma sem me materializar de novo?|Ou por acaso pretende me mandar dormir no chão?
 EVENT_01_02_93_0051 = Pois é. Até ontem eu dormi sem me materializar,|mas assim o cansaço não passa.|A partir de hoje vou descansar na cadeira.
-EVENT_01_02_93_0052 = Como assim, do quê? É que, a partir de hoje,|eu estava pensando em dividir a cama com você, meu bem.
+EVENT_01_02_93_0052 = Como assim, do quê? É que, a partir de hoje,|eu estava pensando em dividir a cama com você, <honorific m=meu amo f=minha ama>.
 EVENT_01_02_93_0060 = Você não vai me dizer...|Não vai me vir com um disparate como sugerir que dividamos o leito, vai?
 EVENT_01_02_93_0061 = Não se preocupe. Na cadeira ou no chão,|pra mim basta ter um teto sobre a cabeça.
 EVENT_01_02_93_0061_00 = Pela expressão do <color=BLUE><servant_rank></color>, parece que está tudo bem.<keywait>||Será que ele está sendo sincero ou só se fazendo de forte?<keywait>||Nesse caso...
 EVENT_01_02_93_0062 = Se eu não começar logo a dormir materializada,|não tem como manter o ânimo, sabe?|E todo mundo sabe que o destino nos uniu...
 EVENT_01_02_93_0062_00 = Então não tem naaada de estranho em dividir o leito.|Não é mesmo? Hein?
 EVENT_01_02_93_0062_01 = Não, não, não.<Voice=SC_PLYR_EVENT_01_02_93_0062_01_A>|Espera um pouco.<Voice=SC_PLYR_EVENT_01_02_93_0062_01_B>|Aí já é demais...<Voice=SC_PLYR_EVENT_01_02_93_0062_01_C>
-EVENT_01_02_93_0062_02 = Ah, meu bem, quanta inocência! Não precisa ficar|em guarda desse jeito. Não vou fazer nada impróprio.
+EVENT_01_02_93_0062_02 = Ah, <honorific m=meu amo f=minha ama>, quanta inocência! Não precisa ficar|em guarda desse jeito. Não vou fazer nada impróprio.
 EVENT_01_02_93_0062_03 = Vamos, vamos, chega mais pra lá!
 EVENT_01_02_93_0062_04 = Dizendo isso, a <color=BLUE><servant_rank></color> chega cada vez mais perto, sem me dar trégua.<keywait>||E-e agora...?
 EVENT_01_02_93_0080 = ... A cama é sua.<Voice=SC_PLYR_EVENT_01_02_93_0080_A>|Vamos dividir a cama.<Voice=SC_PLYR_EVENT_01_02_93_0080_B>
@@ -574,4 +574,4 @@ EVENT_01_02_96_0020 = Ainda faltam mil anos para você merecer dividir o leito c
 EVENT_01_02_96_0021 = O Mestre aqui é você.|Em vez de se preocupar comigo,|pense em como descansar bem.
 EVENT_01_02_96_0021_00 = ... Bom, a intenção é o que conta.|Obrigado, Mestre.
 EVENT_01_02_96_0022 = Essa história de perder o ânimo era meio brincadeira.|Não se preocupe comigo. Use a cama|e trate de descansar bem, tá?
-EVENT_01_02_96_0032 = Bom, ainda estou beeem longe de desistir|de dividir o leito com você, meu bem...!
+EVENT_01_02_96_0032 = Bom, ainda estou beeem longe de desistir|de dividir o leito com você, <honorific m=meu amo f=minha ama>...!

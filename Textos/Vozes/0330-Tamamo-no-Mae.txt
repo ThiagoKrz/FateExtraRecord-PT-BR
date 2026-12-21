@@ -148,7 +148,7 @@ BV_0330_06_0030 = A-achei que ia morrer...
 BV_0330_06_0031 = Foi por pouco! Baixar a guarda é um perigo.
 BV_0330_06_0032 = E-essa foi difícil, hein...?
 BV_0330_06_0033 = Eca... Sujei minha cauda...
-BV_0330_06_0040 = Belas ordens! Foi a vitória do nosso amor, meu bem!
+BV_0330_06_0040 = Belas ordens! Foi a vitória do nosso amor, <honorific m=meu amo f=minha ama>!
 BV_0330_06_0050 = Hehehe, agora entendeu?|Eu até que me saio bem contra uma multidão. ♡
 BV_0330_06_0060 = Que medo daqueles raios, hein? Sapecaram um pouquinho o meu pelo fofinho, meu orgulho e alegria.
 BV_0330_06_0070 = Nem Susanoo faria melhor! Derrubamos um monstro e ainda resgatamos a princesa com estilo!

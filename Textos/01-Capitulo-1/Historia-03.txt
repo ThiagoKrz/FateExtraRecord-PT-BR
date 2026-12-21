@@ -1,6 +1,6 @@
 EVENT_01_03_03_0010 = Acordou, Maestro? Que manhã revigorante! Ah, como é bom dormir em forma física!
 EVENT_01_03_03_0011 = Já acordou, Mestre?|Mesmo num mundo virtual, o sono é importante.|Dormiu bem ontem?
-EVENT_01_03_03_0012 = Bom dia, meu bem! Dormiu bem naquela cama tão espaçosa,|no maior conforto e sem nenhuma preocupação?
+EVENT_01_03_03_0012 = Bom dia, <honorific m=meu amo f=minha ama>! Dormiu bem naquela cama tão espaçosa,|no maior conforto e sem nenhuma preocupação?
 EVENT_01_03_03_0020 = Mas que coragem a sua, dormir no chão!|E então, está sentindo alguma dor?
 EVENT_01_03_03_0030 = Minhas costas estão doendo.<Voice=SC_PLYR_EVENT_01_03_03_0030_A>|Olha quem pergunta!<Voice=SC_PLYR_EVENT_01_03_03_0030_B>|... T-tô muito bem!<Voice=SC_PLYR_EVENT_01_03_03_0030_C>
 EVENT_01_03_03_0031 = Dormi muito bem.<Voice=SC_PLYR_EVENT_01_03_03_0031_A>|Dormi feito uma pedra.<Voice=SC_PLYR_EVENT_01_03_03_0031_B>|... E você, Archer, conseguiu dormir?<Voice=SC_PLYR_EVENT_01_03_03_0031_C>
@@ -14,14 +14,14 @@ EVENT_01_03_04_0012_01 = Mas a sua noite de sono vem em primeiro lugar, <honorif
 EVENT_01_03_04_0012_02 = A <color=BLUE><servant_rank></color> diz isso com um sorriso radiante.<keywait>||Ao vê-la assim, me lembro de repente.<keywait>||Se a memória não me engana, ontem à noite ela estava sentada ao lado da minha cama, ainda materializada...
 EVENT_01_03_04_0022 = A <color=BLUE><servant_rank></color> diz isso com um sorriso radiante.<keywait>||Ao vê-la assim, me lembro de repente.<keywait>||Se a memória não me engana, ontem à noite ela estava sentada ao lado da minha cama, ainda materializada...
 EVENT_01_03_05_0010 = Hahaha! Muito bem, assim é que se disfarça!|Às vezes é preciso fingir que não é nada.|Afinal, por ora, não há outro jeito de dormir.
-EVENT_01_03_05_0012 = Nadinhaaa! Não é porque você não quis dormir comigo que eu fiquei emburrada, viu, meu bem?!
+EVENT_01_03_05_0012 = Nadinhaaa! Não é porque você não quis dormir comigo que eu fiquei emburrada, viu, <honorific m=meu amo f=minha ama>?!
 EVENT_01_03_05_0022 = É que levar um fora de você, <honorific m=meu amo f=minha ama>,|me deixou um pouquiiinho triste...|Quer dizer, com o coração em pedaçooos!
 EVENT_01_03_05_0032 = A <color=BLUE><servant_rank></color> faz bico enquanto fala.<keywait>||Ao vê-la assim, me lembro de repente.<keywait>||Se a memória não me engana, ontem à noite ela estava sentada ao lado da minha cama, ainda materializada...
 EVENT_01_03_06_0020 = A <color=BLUE><servant_name></color> me despacha com essa resposta.<keywait>||... Como explicar? Às vezes ela é arrogante e caprichosa, mas isso lhe cai tão bem que nem me incomoda.<keywait>||Só acho meio estranho ela mandar que eu ceda a cama e depois se preocupar com a minha saúde...<keywait>||Ah, não, espera aí. Antes de mais nada...
 EVENT_01_03_06_0020_00 = Por que não passa a noite em forma espiritual?<Voice=SC_PLYR_EVENT_01_03_06_0020_00_A>|Você precisa se deitar pra dormir?<Voice=SC_PLYR_EVENT_01_03_06_0020_00_B>|... Você sente dor?<Voice=SC_PLYR_EVENT_01_03_06_0020_00_C>
 EVENT_01_03_06_0021 = O <color=BLUE><servant_name></color> dá um sorriso irônico.<keywait>||Ele parece tranquilo, mas passou a noite toda dormindo numa cadeira. Vai ver está aguentando uma dor terrível nas costas.<keywait>||Ah, não, mas espera aí. Antes de mais nada...
 EVENT_01_03_06_0021_00 = Por que não passa a noite em forma espiritual?<Voice=SC_PLYR_EVENT_01_03_06_0021_00_A>|Você precisa se materializar pra dormir?<Voice=SC_PLYR_EVENT_01_03_06_0021_00_B>|... Você sente dor?<Voice=SC_PLYR_EVENT_01_03_06_0021_00_C>
-EVENT_01_03_06_0022 = Sim. Pra me vingar de não poder dormir ao seu lado,|passei a noite toda admirando bem de pertinho|o seu rosto enquanto dormia, meu bem.
+EVENT_01_03_06_0022 = Sim. Pra me vingar de não poder dormir ao seu lado,|passei a noite toda admirando bem de pertinho|o seu rosto enquanto dormia, <honorific m=meu amo f=minha ama>.
 EVENT_01_03_06_0022_00 = Quê?!<Voice=SC_PLYR_EVENT_01_03_06_0022_00_A>|Se vingar?<Voice=SC_PLYR_EVENT_01_03_06_0022_00_B>|A noite toda?!<Voice=SC_PLYR_EVENT_01_03_06_0022_00_C>
 EVENT_01_03_06_0040 = Umu. Tenho uma reputação a zelar, afinal.|Ou melhor, quero sempre dormir num leito elegante.|E quero me banhar em belas termas também.
 EVENT_01_03_06_0040_00 = Q-que insolência! É claro que sinto!|O que você pensa que eu sou?

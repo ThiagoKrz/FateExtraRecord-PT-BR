@@ -84,7 +84,7 @@ EVENT_00_05_12_0041_00 = Ora, não ouviu? Não lhe disse que estou a seu serviç
 EVENT_00_05_12_0042 = ...?!<keywait>||De repente, ouço uma voz.<keywait>||Deve ser a voz daquela mulher. Mas olho ao redor e não a vejo em lugar nenhum.<keywait>||Não me diga que... estou ouvindo coisas?!
 EVENT_00_05_12_0052 = Como expliquei há pouco, somos mais que companheiros, temos um só destino.|Mesmo que não possa me ver, estou sempre ao seu lado.
 EVENT_00_05_12_0060 = Não está ouvindo coisas. Eu não lhe disse?|Sou sua espada e seu escudo.|Mesmo que não me veja, estou de prontidão ao seu lado.
-EVENT_00_05_12_0062 = Hihihi. Levou um susto só de ouvir minha voz?|Que inocência, meu bem! ♡
+EVENT_00_05_12_0062 = Hihihi. Levou um susto só de ouvir minha voz?|Que inocência, <honorific m=meu amo f=minha ama>! ♡
 EVENT_00_05_12_0070 = Não ia espairecer um pouco para espantar o sono?|Que tal conversar com algum <color=RED>conhecido</color> por aqui?
 EVENT_00_05_12_0071 = E então, Mestre? Que tal conversar com algum <color=RED>conhecido</color> por aqui para pôr as lembranças em ordem?
 EVENT_00_05_12_0072 = Parece que ainda falta um pouquinho pra cerimônia de abertura.|Que tal conversar com algum <color=RED>conhecido</color> na igreja|pra pôr as lembranças em ordem?
@@ -274,7 +274,7 @@ EVENT_00_05_46_0011 = Entendo. Você parece levar a vida numa boa,|mas até voc�
 EVENT_00_05_46_0012 = Opa, perdão! Quem diria que eu ia me empolgar tanto assim...
 EVENT_00_05_47_0010 = Hã? É verdade?|Não me parece que ele tenha dito nada que pudesse despertar suas lembranças...
 EVENT_00_05_47_0011 = Ora, ora. Você não sabe mentir.|Com os inimigos, faça como quiser. Comigo, não precisa fingir que está tudo bem.
-EVENT_00_05_47_0012 = Não, não, quem vai acompanhar você sou eu.|Afinal, <honorific m=o Mestre f=a Mestra> aqui é você, meu bem. Eu só dou apoio.
+EVENT_00_05_47_0012 = Não, não, <honorific m=meu amo f=minha ama>. Eu é que acompanho você.|<honorific m=O Mestre f=A Mestra> aqui é você. Eu só dou apoio.
 EVENT_00_05_48_0010 = Aquele tal de <color=BLUE>Kotomine</color> há de ser o chefe da administração. Por que não perguntar a ele sobre a sua memória?
 EVENT_00_05_48_0011 = Aquele padre, <color=BLUE>Kotomine</color>, disse que é o supervisor da Guerra do Santo Graal.|Quer ir cobrar dele uma explicação sobre a sua memória?
 EVENT_00_05_48_0012 = Sendo assim, vamos até aquele padre de ar tão complicado e, com toda a calma e serenidade,|fazer uma reclamação.
@@ -350,7 +350,7 @@ EVENT_00_05_60_0011 = Que quarto desolador. Talvez faça falta uma coisa ou outr
 EVENT_00_05_60_0012 = Então este é o My Room? Que lugarzinho sem graça!|Isto aqui é uma solitária ou o quê?
 EVENT_00_05_60_0020 = Bem, há certo encanto nisso.|Quanto mais sóbrio o quarto, maior o prazer de decorá-lo.|Hei de tingir estes aposentos com as minhas cores!
 EVENT_00_05_60_0021 = Seria bom se continuássemos vencendo|até nos apegarmos a este quarto miserável,|não acha, Mestre?
-EVENT_00_05_60_0022 = É neste cantinho tão especial que vamos cultivar|nosso amor. Meu bem, vá decorando este quarto|tão sem graça do jeitinho que você gosta!
+EVENT_00_05_60_0022 = É neste cantinho tão especial que vamos cultivar|nosso amor. <honorific m=Meu amo f=Minha ama>, vá decorando este quarto|tão sem graça do jeitinho que você gosta!
 EVENT_00_05_60_0030 = Sabe o que percebi no nosso passeio pela igreja?|Como você sabe pouco!
 EVENT_00_05_60_0031 = Observei você na igreja. Pelo visto,|falta até o mais básico. A situação é séria.|Você ainda nem subiu no ringue.
 EVENT_00_05_60_0032 = Pois é... Fomos reclamar com aquele padre dissimulado,|mas a sua memória continua na mesma, não é?

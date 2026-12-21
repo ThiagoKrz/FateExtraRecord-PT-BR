@@ -26,7 +26,7 @@ EVENT_01_01_04_0020 = Sou o Servo que você invocou.|Sou o Espírito Heroico que
 EVENT_01_01_04_0021 = Mas ainda é um pouco melhor do que travar de nervosismo.
 EVENT_01_01_04_0021_00 = Entendo. É natural que se sinta assim,|mas não podemos ficar aqui no quarto para sempre.
 EVENT_01_01_04_0021_01 = Também vou fazer o possível para aliviar|sua preocupação, nem que seja só um pouco.
-EVENT_01_01_04_0022 = Sou a parceira que o destino reservou pra você, meu bem...|Ainda ontem a gente jurou e tornou a jurar que ia passar a vida a dois, lembra?... Espiadinha.
+EVENT_01_01_04_0022 = Sou a parceira que o destino reservou pra você, <honorific m=meu amo f=minha ama>...|Ainda ontem a gente jurou e tornou a jurar que ia passar a vida a dois, lembra?... Espiadinha.
 EVENT_01_01_05_0010 = Já que atendi à sua invocação,|quero conquistar o Santo Graal a seu lado.
 EVENT_01_01_05_0011 = Você e eu temos o mesmo objetivo. Vencer juntos e conquistar o Santo Graal.
 EVENT_01_01_05_0012 = Nosso objetivo é o mesmo, <honorific m=meu amo f=minha ama>. Viver o nosso grande amor...|Opa, não era isso! Vencer a guerra e conquistar o Santo Graal...
@@ -350,7 +350,7 @@ EVENT_01_01_56_0010 = Umu. Não há por que ter pressa logo no primeiro dia.|Por
 EVENT_01_01_56_0011 = Muito bem. Já treinamos o suficiente pro primeiro dia.|Vamos parar por aqui.
 EVENT_01_01_56_0011_00 = Chegamos ao nível 3.|Um bom resultado.
 EVENT_01_01_56_0011_01 = Parece que também conseguimos materiais de troca dos inimigos.|Vamos passar na loja?
-EVENT_01_01_56_0012 = Pra começar, acho que tá bom assim.|Foi divertido o nosso primeiro encontro, né, meu bem?
+EVENT_01_01_56_0012 = Pra começar, acho que tá bom assim.|Foi divertido o nosso primeiro encontro, né, <honorific m=meu amo f=minha ama>?
 EVENT_01_01_57_0010 = Umu. Chegamos até o nível 3.|Belo resultado!
 EVENT_01_01_57_0012 = Uma volta triunfal, já no nível 3!|Eu sabia que podia contar com você!
 EVENT_01_01_57_0020 = Também conseguimos materiais de troca dos inimigos derrotados.|Que tal uma visita à loja?
@@ -412,7 +412,7 @@ EVENT_01_01_67_0020 = O <color=BLUE>Matou-kun</color> continua com a língua afi
 EVENT_01_01_67_0030 = Mas como você tem paciência!|Se fosse comigo, a essa altura ele já tinha levado|pelo menos um belo chute giratório.
 EVENT_01_01_69_0010 = Voltamos a salvo ao My Room. Lutou bem hoje.|É um prazer ver como se sai no papel de Mestre.
 EVENT_01_01_69_0011 = Até que se saiu bem pro primeiro dia, Mestre.|Graças a isso voltamos vivos pra cá.
-EVENT_01_01_69_0012 = Ah, não tem lugar melhor!|Como é bom voltar pro nosso ninho de amor, meu bem! ♡
+EVENT_01_01_69_0012 = Ah, não tem lugar melhor!|Como é bom voltar pro nosso ninho de amor, <honorific m=meu amo f=minha ama>! ♡
 EVENT_01_01_69_0020 = Mas... Mesmo elevando seu nível como mago,|acabou não recuperando a memória...
 EVENT_01_01_69_0021 = Infelizmente, não conseguimos resolver o que tanto preocupa você, essa perda de memória...
 EVENT_01_01_69_0022 = É uma pena que a sua memória não tenha voltado,|mas que bom que a gente terminou a exploração da Arena|sem problemas neste primeiro dia tão especial!

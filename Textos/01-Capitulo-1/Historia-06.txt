@@ -419,7 +419,7 @@ EVENT_01_06_72_0012 = Amanhã é a Batalha Decisiva.|Se dormir agora, já vai ac
 EVENT_01_06_72_0012_00 = Vou descansar.<Voice=SC_PLYR_EVENT_01_06_69_0022_00_A>|Ainda não.<Voice=SC_PLYR_EVENT_01_06_69_0022_00_B>
 EVENT_01_06_73_0010 = Já faz seis dias que a Guerra do Santo Graal começou.|Parece que passou tanto tempo e, ao mesmo tempo,|tão pouco... Que sensação estranha.
 EVENT_01_06_73_0011 = Já se foram seis dias da Guerra do Santo Graal.|Estranho, né?|Parece muito tempo e pouco ao mesmo tempo.
-EVENT_01_06_73_0012 = Já se passaram seis dias da Guerra do Santo Graal.|Foi tão bom passar esse tempo com você, meu bem,|que nem vi os dias passarem.
+EVENT_01_06_73_0012 = Já se passaram seis dias da Guerra do Santo Graal.|Foi tão bom passar esse tempo com você, <honorific m=meu amo f=minha ama>,|que nem vi os dias passarem.
 EVENT_01_06_73_0020 = Faz poucos dias que atendi à sua invocação.|Mas já começo a conhecer você.
 EVENT_01_06_73_0021 = Confesso que fiquei meio perdido|quando soube que meu Mestre|não lembrava nem do próprio passado...
 EVENT_01_06_73_0022 = Ainda não faz muito tempo,|mas, de tanto andar ao seu lado, <honorific m=meu amo f=minha ama>,|acho que começo a entender quem você é.
@@ -456,4 +456,4 @@ EVENT_01_06_77_0051 = Heh. Olha só como você cresceu em tão poucos dias. Agor
 EVENT_01_06_77_0051_00 = Nós dois vamos tomar como troféu|a cabeça daquela pirata famosa.
 EVENT_01_06_77_0052 = Hehe, você me lê direitinho, <honorific m=meu amo f=minha ama>.|Mas não falei pra animar você, não! Foi de coração.
 EVENT_01_06_77_0070 = A pirata dança melhor do que eu? Veremos!|Vou gravar a resposta na bandeira dela!
-EVENT_01_06_77_0072 = Amanhã, meu bem, o poder do nosso amor|vai transformar aqueles dois frutos do mar no prato do dia!
+EVENT_01_06_77_0072 = Amanhã, <honorific m=meu amo f=minha ama>, o poder do nosso amor|vai transformar aqueles dois frutos do mar no prato do dia!

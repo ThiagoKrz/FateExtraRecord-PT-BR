@@ -293,8 +293,8 @@ EVENT_01_04_85_0021 = Parece que entregaram a cama que ganhamos na loja.|Só nã
 EVENT_01_04_85_0022 = A segunda cama que ganhamos na loja já chegou?!|Aproveitaram que a gente saiu!
 EVENT_01_04_85_0030 = Muito bem! Você não precisa mais dormir no chão.
 EVENT_01_04_85_0031 = Pelo menos agora posso me despedir da cadeira.|Ainda bem.
-EVENT_01_04_85_0032 = ... Meu bem, essa cama só vai atrapalhar.|Vou lá devolver!
-EVENT_01_04_85_0032_00 = Resolvi não devolver a cama, por enquanto.|Não quero que fique de mal comigo, meu bem.
+EVENT_01_04_85_0032 = ... <honorific m=Meu amo f=Minha ama>, essa cama só vai atrapalhar.|Vou lá devolver!
+EVENT_01_04_85_0032_00 = Resolvi não devolver a cama, por enquanto.|Não quero que fique de mal comigo, <honorific m=meu amo f=minha ama>.
 EVENT_01_04_85_0032_01 = Bom, depois a gente conversa sobre a cama.|Que bom que voltamos em segurança pro nosso ninho de amor!
 EVENT_01_04_86_0010 = Muito bem. Voltamos ao My Room sãos e salvos.
 EVENT_01_04_86_0011 = Mais um dia em que conseguimos|voltar pro My Room.
@@ -365,5 +365,5 @@ EVENT_01_04_93_0022 = Entendi. Quando enfrentamos o primeiro inimigo, a <color=B
 EVENT_01_04_93_0030 = Quanto a você, fique na cama antiga,|em meio ao perfume que deixei lá,|e sonhe com rosas.
 EVENT_01_04_93_0031 = Se lutarmos até a final,|vamos morar aqui por um bom tempo.|Já que é assim, queria uma cama só minha.
 EVENT_01_04_93_0032 = Brincadeirinha!|Nada do que eu disse é mentira.|Mas tenho segundas intenções de sobra, <honorific m=meu amo f=minha ama>!
-EVENT_01_04_93_0042 = Claro que vou me controlar|e respeitar seu espaço, meu bem, maaas...
-EVENT_01_04_93_0052 = Se eu pular na sua cama no meio do sono,|você me perdoa, né, meu bem?
+EVENT_01_04_93_0042 = Claro que vou me controlar|e respeitar seu espaço, <honorific m=meu amo f=minha ama>, maaas...
+EVENT_01_04_93_0052 = Se eu pular na sua cama no meio do sono,|você me perdoa, né, <honorific m=meu amo f=minha ama>?
