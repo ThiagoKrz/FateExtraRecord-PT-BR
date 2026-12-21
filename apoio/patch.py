@@ -10,10 +10,14 @@ from revisao import ler, referencias
 NOME='Record-WindowsNoEditor_PTBR_P.pak'
 ASSET='Record/Content/Localization/Game/en/Game.locres'
 PAKS=Path('Record/Content/Paks')
-PUBLICO='56fa2a558211059c3c60d6c3fe6e64fc34dab47d89d2a2bbf9a86432c57470d7'
-ANTIGOS={'d174b58d87a5652325d3e38204bd9591bd644440b2ac7b71e311bfb36ee89555',
+PUBLICO='3d770b511dfcd856e1309d7d736961860c730641435d8519c119bc2e6d6786c2'
+INSTALADOR='653ae8de9a64e38daa0e56fe2f7c69f358464f6e89b5a6697531535ffe31ae66'
+TEXTO_BASE='60a8e5a3ee7c7a27465d1fe2f3e316fdc1e2c1422fb8e81db97f124d01b2923c'
+ANTIGOS={'56fa2a558211059c3c60d6c3fe6e64fc34dab47d89d2a2bbf9a86432c57470d7',
+         'a3b4e3b83c66b98213dad2708812ce8576fe576ca5811a068fd2eb16833ff6ae',
+         'd174b58d87a5652325d3e38204bd9591bd644440b2ac7b71e311bfb36ee89555',
          'a3af9f379d7f7175bcf909ff2dc09cb1f5bbf7f834fb4796e8107bd8d0480f05'}
-URL_BASE='https://assets.fatecafe.com/downloads/fate-extra-record/FateCafe_Record_Demo_56fa2a55.exe'
+URL_BASE=f'https://assets.fatecafe.com/downloads/fate-extra-record/FateCafe_Record_Demo_{PUBLICO[:8]}.exe'
 URL_REPAK='https://github.com/trumank/repak/releases/download/v0.2.3/repak_cli-x86_64-pc-windows-msvc.zip'
 FERRAMENTA='fcd538e5994b9bb833622d425ae346f4e0692f02d4b0025114a559f9b6286022'
 ARTE='2efe178b30c2d9686527e02620a424a6578ebc866b2b9c161d3ab6faf41091b2'
@@ -64,14 +68,18 @@ def ferramentas(destino):
             for nome in ('LICENSE-MIT','LICENSE-APACHE','repak.exe'):
                 salvar(CACHE/nome,z.read(nome))
     exigir(hash_arquivo(repak)==FERRAMENTA,'Ferramenta inválida.')
-    base=CACHE/'base-56fa2a55.pak'
+    base=CACHE/f'base-{PUBLICO[:8]}.pak'
     if hash_arquivo(base)!=PUBLICO:
         if hash_arquivo(destino)==PUBLICO:
             buf=destino.read_bytes()
         else:
-            # O instalador nunca é executado. Só o recurso demo.gz desta versão é lido.
-            exe=baixar(URL_BASE,26_000_000,'74b2675cb5c791804500fb301fbfc8e559eec8156266ca619cc38b29ad2316ac')
-            buf=zlib.decompress(exe[34556:34556+21239746],31)
+            exe=baixar(URL_BASE,26_000_000,INSTALADOR)
+            # O recurso demo.gz tem tamanho prefixado pelo .NET. Não executar o instalador.
+            inicio=exe.find(b'\x1f\x8b\x08\x00\x00\x00\x00\x00')
+            exigir(inicio>=4,'Recurso demo.gz ausente no instalador.')
+            tamanho=struct.unpack_from('<I',exe,inicio-4)[0]
+            exigir(0<tamanho<=len(exe)-inicio,'Tamanho de demo.gz inválido.')
+            buf=zlib.decompress(exe[inicio:inicio+tamanho],31)
         exigir(sha(buf)==PUBLICO,'A base da demo não confere.')
         salvar(base,buf)
     return repak,base
@@ -89,7 +97,7 @@ def codificar(s):
 def localizar(base,pontos):
     refs=referencias(pontos)
     loc=Locres(base)
-    exigir(loc.sha=='92080154a7134b58f99b031c125ea04458d0ef4d30c0aa105bdcd3cb8be90074','Base de textos inesperada.')
+    exigir(loc.sha==TEXTO_BASE,'Base de textos inesperada.')
     valores={}
     for key,old in loc.values.items():
         k=key[1]
@@ -128,7 +136,14 @@ def compilar(destino,pontos):
         pacote=Path(tmp)/NOME
         executar('unpack',base,'-o',stage,'-q')
         arquivo=stage/ASSET
-        arquivo.write_bytes(localizar(arquivo.read_bytes(),pontos))
+        original=arquivo.read_bytes()
+        revisado=localizar(original,pontos)
+        if revisado==original:
+            # O repak pode reordenar arquivos. Sem edições, mantenha o PAK oficial idêntico.
+            pacote_publico=base.read_bytes()
+            exigir(sha(pacote_publico)==PUBLICO,'A base da demo mudou durante a montagem.')
+            return pacote_publico
+        arquivo.write_bytes(revisado)
         executar('pack',stage,pacote,'--version','V11','-m','../../../','-q')
         executar('unpack',pacote,'-o',volta,'-q')
         def assinatura(d):
@@ -254,7 +269,7 @@ def aplicar(acao,pasta,snapshot):
     pontos=ler()
     exigir(pontos==snapshot,'Há alterações externas. Reinicie o painel para compilar.')
     assinatura=sha(json.dumps(sorted((k,v[2]) for k,v in pontos.items())).encode())
-    if antes and antes==estado.get('atual') and assinatura==estado.get('textos'):
+    if antes and antes==estado.get('atual') and assinatura==estado.get('textos') and estado.get('base')==PUBLICO:
         return 'Esta revisão já está instalada · '+antes[:8]
     buf=compilar(destino,pontos)
     novo=sha(buf)
@@ -264,7 +279,7 @@ def aplicar(acao,pasta,snapshot):
     jogo_fechado()
     trocar(destino,antes,buf)
     try:
-        salvar(registro,json.dumps(dict(atual=novo,anterior=antes,textos=assinatura,gerados=sorted(set(gerados+[novo])))).encode())
+        salvar(registro,json.dumps(dict(atual=novo,anterior=antes,base=PUBLICO,textos=assinatura,gerados=sorted(set(gerados+[novo])))).encode())
     except (OSError,ValueError):
         trocar(destino,novo,(CACHE/'backups'/(antes+'.bak')).read_bytes() if antes else None)
         raise

@@ -1,7 +1,7 @@
 """Testes isolados. Não acessam a Steam, a rede nem a conta do GitHub."""
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import shutil, unittest
+import gzip, shutil, unittest
 from unittest.mock import patch as substituir
 import envio, ocr, patch
 
@@ -23,6 +23,37 @@ class TesteLocal(unittest.TestCase):
 
     def test_pasta(self):
         with self.assertRaises(ValueError):patch.validar(self.root)
+
+    def test_migracao_base(self):
+        destino=self.root/patch.NOME
+        cache=self.root/'cache'
+        cache.mkdir()
+        repak=cache/'repak.exe'
+        repak.write_bytes(b'ferramenta')
+        antiga=b'base antiga'
+        nova=b'base atual'
+        destino.write_bytes(antiga)
+        anterior=cache/f'base-{patch.sha(antiga)[:8]}.pak'
+        anterior.write_bytes(antiga)
+        self.trocar(patch,CACHE=cache,PUBLICO=patch.sha(nova),FERRAMENTA=patch.hash_arquivo(repak))
+        gz=gzip.compress(nova,mtime=0)
+        recurso=b'instalador'+patch.inteiro(len(gz))+gz+b'outros recursos'
+        with substituir.object(patch,'baixar',return_value=recurso) as baixar:
+            _,base=patch.ferramentas(destino)
+            self.assertEqual(base.read_bytes(),nova)
+            self.assertEqual(anterior.read_bytes(),antiga)
+            self.assertEqual(destino.read_bytes(),antiga)
+            patch.ferramentas(destino)
+            base.unlink()
+            destino.write_bytes(nova)
+            patch.ferramentas(destino)
+            baixar.assert_called_once_with(patch.URL_BASE,26_000_000,patch.INSTALADOR)
+            self.assertEqual(base.read_bytes(),nova)
+            base.unlink()
+            destino.unlink()
+            baixar.return_value=b'instalador sem pacote'
+            with self.assertRaises(ValueError):patch.ferramentas(destino)
+            self.assertFalse(base.exists())
 
     def test_instalacao(self):
         destino=self.root/patch.NOME
