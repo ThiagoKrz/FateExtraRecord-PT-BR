@@ -33,7 +33,7 @@ EVENT_01_03_06_0042 = Hihihi. Você fica uma graça dormindo!|Até resolvermos a
 EVENT_01_03_06_0042_00 = Bom, falar em vingança foi um exagero, mas... Como você não quis dividir a cama comigo, vou continuar fazendo assim até resolvermos a questão de onde dormir, tá?
 EVENT_01_03_06_0050 = No fundo, a culpa é deste quarto tão sem graça.|Vamos ter que começar a pensar na decoração|e nos móveis destes aposentos.
 EVENT_01_03_06_0051 = Claro que seria melhor ter uma cama.|Se eu conseguir materiais em algum lugar,|posso muito bem dar um jeito de fazer a minha.
-EVENT_01_03_06_0052 = Aaah, se um certo alguém deixasse|nossos corações se aproximarem um pouquinho e me desse licença pra dormir ao seu lado...!
+EVENT_01_03_06_0052 = Aaah, se um certo alguém abrisse só um pouquinho|o coração pra mim e me deixasse dormir ao seu lado...!
 EVENT_01_03_07_0011 = Heh. Já está se preocupando comigo de novo?|Parece que você adora cuidar dos outros.
 EVENT_01_03_07_0021 = Agradeço a consideração, mas, se tem tempo de sobra,|bem que podia usá-lo pra aprender|ao menos uma fórmula mágica.
 EVENT_01_03_08_0010 = Depois de tanto tempo, uma noite num leito de verdade dissipou todo o meu cansaço.|Umu, estou de excelente humor!
@@ -59,8 +59,8 @@ EVENT_01_03_11_0021_01 = A imprudência daquele sujeito não tem limites.|Deixar
 EVENT_01_03_11_0022 = Estamos num campo de batalha!|Se eles falam alto o bastante pra gente ouvir, a culpa é deles.|Não precisa se preocupar.
 EVENT_01_03_11_0032 = Ah, estou aqui paradinha, sem fazer nada, e a conversa dos dois entra sozinha nos meus ouvidos...
 EVENT_01_03_12_0010 = ... Você já entrou na Arena, né?|Até que é um lugar interessante.
-EVENT_01_03_12_0020 = Achei que ia ser mais... sei lá, coisa de fantasia.|Não esperava que fossem apostar|numa coisa tão primitiva.
-EVENT_01_03_12_0030 = É como se tivessem recriado o Mar da Tranquilidade em versão mitológica.|Agora há pouco até vi o Mestre|que tem o <color=BLUE>Armstrong</color> como Servo.
+EVENT_01_03_12_0020 = Achei que ia ser mais... sei lá, um mundo de fantasia.|Não esperava que fossem apostar|em algo tão primitivo.
+EVENT_01_03_12_0030 = É o Mar da Tranquilidade em versão mitológica, eu diria.|Agora há pouco, até vi um Mestre|que tem o <color=BLUE>Armstrong</color> como Servo.
 EVENT_01_03_12_0040 = Até que tiveram estilo. O mar é mesmo um ótimo tema.|Capricharam nesse jogo,|hein?
 EVENT_01_03_12_0050 = Você anda todo contente de uns dias pra cá.|Pelo jeito, tirou a sorte grande na hora de invocar seu Servo.
 EVENT_01_03_12_0060 = Aham. No começo, pensei que uma <color=RED>Rider</color> fosse de segunda categoria, mas, na verdade, ela é um Servo e tanto.
@@ -70,7 +70,7 @@ EVENT_01_03_12_0090 = Ah, é? Então o seu Servo é Rider?
 EVENT_01_03_12_0100 = Passando informações sobre o seu Servo pro inimigo...|Você tá bem confiante, hein, <color=BLUE>Matou-kun</color>?
 EVENT_01_03_12_0110 = Ah, er... A-a classe de um Servo|é uma informação insignificante!
 EVENT_01_03_12_0120 = E-e tem mais! Se só um lado tiver chance de ganhar, perde a graça.|Eu só quis te dar uma v-vantagem...!
-EVENT_01_03_12_0130 = M-mas até que não é lá uma grande vantagem, né?|Vai ver eu tô blefando, por exemplo.|Talvez nem valha a pena levar isso em conta, sabe...?
+EVENT_01_03_12_0130 = M-mas nem é tanta vantagem assim, né?|Vai que eu tô blefando, hein?|Se eu fosse você, nem levava isso em conta...
 EVENT_01_03_12_0140 = É verdade. Só com o nome da classe,|não dá pra descobrir o Nome Verdadeiro de um Servo.
 EVENT_01_03_12_0150 = Mas até um detalhe bobo pode virar uma pista.|É bom tomar cuidado com o que diz.
 EVENT_01_03_12_0160 = C-cala a boca! Cuida da sua vida!
@@ -79,7 +79,7 @@ EVENT_01_03_12_0180 = Bom, e daí que você ficou sabendo?|Nem é certo que nós
 EVENT_01_03_12_0190 = ... Hm?
 EVENT_01_03_12_0200 = Ei, você...!|Não me diga que ficou aí olhando esse tempo todo?!|Belo passatempo o seu, ouvir a conversa dos outros.
 EVENT_01_03_12_0210 = Bom, seja lá o que tiver ouvido,|alguém como você nunca vai conseguir deter o meu Servo!
-EVENT_01_03_12_0220 = ... Francamente.|Tem muito Mestre por aí de guarda baixa.
+EVENT_01_03_12_0220 = ... Francamente.|Tem muito Mestre levando isso na brincadeira.
 EVENT_01_03_12_0220_00 = Aquele bonitão... Deixar escapar informações|com tamanha facilidade...
 EVENT_01_03_12_0240 = Não que eu esteja de acordo com aquela garota,|mas parece que esse sujeito não entende o valor das informações na Guerra do Santo Graal.
 EVENT_01_03_12_0241 = Dizem que nunca se sabe onde se pode|encontrar uma informação.|Fizemos bem em ficar de ouvidos atentos.
@@ -112,8 +112,8 @@ EVENT_01_03_15_0010 = Entre os Espíritos Heroicos da classe Rider, dizem que h�
 EVENT_01_03_15_0011 = Parece que há Espíritos Heroicos da classe Rider que montam cavalos, conduzem bigas e até cavalgam dragões. Saber o que ela monta deve nos dar uma ideia de suas características.
 EVENT_01_03_15_0012 = Dizem que há Riders que montam cavalos, conduzem bigas e até cavalgam dragões! Se descobrirmos o que ela monta, saberemos mais sobre ela!
 EVENT_01_03_15_0020 = Muito bem. Continuemos a examinar cada informação sobre o adversário|até desvendar o Nome Verdadeiro do Servo inimigo.
-EVENT_01_03_15_0021 = Ótimo. Estamos indo muito bem.|Agora já sabemos o que investigar em seguida.|Estamos um passo mais perto do Nome Verdadeiro do Servo inimigo.
-EVENT_01_03_15_0022 = Já demos um passo à frente! Vamos continuar nesse ritmo|e desvendar um segredo do Servo inimigo atrás do outro!
+EVENT_01_03_15_0021 = Ótimo. Agora já sabemos o que investigar em seguida.|Estamos um passo mais perto de descobrir|o Nome Verdadeiro do Servo inimigo.
+EVENT_01_03_15_0022 = Já demos um passo à frente! Vamos continuar assim|e desvendar os segredos do Servo inimigo, um por um!
 EVENT_01_03_15_0030 = YEAH! Juntando informações sobre o inimigo, é?|Você também não perde uma, hein?
 EVENT_01_03_15_0040 = Me viro na direção da voz|e dou de cara com um sujeito suspeito de óculos escuros.<keywait>||Será que ele também é um dos participantes?|Não me lembro de já ter falado com ele...
 EVENT_01_03_15_0050 = Opa, não precisa ficar na defensiva desse jeito.|Sou <color=BLUE>Steve Ryu</color>. Não tenho nada de suspeito, viu?
@@ -121,22 +121,22 @@ EVENT_01_03_15_0060 = Eu não tenho nada de suspeito mesmo, então me chama por 
 EVENT_01_03_15_0070 = E aí? O que pretende fazer com a informação que acabou de conseguir sobre o seu adversário?
 EVENT_01_03_15_0080 = Vou pensar nisso agora.<Voice=SC_PLYR_EVENT_01_03_15_0080_A>|Não sei.<Voice=SC_PLYR_EVENT_01_03_15_0080_B>|Não é da sua conta.<Voice=SC_PLYR_EVENT_01_03_15_0080_C>
 EVENT_01_03_16_0010 = YEAH! Deixar tudo nas mãos do seu eu do futuro...|Isso é muito, muito, VERY cool!
-EVENT_01_03_17_0010 = WOW! Falar assim na cara dura...|É de arrepiar! Que inveja!
+EVENT_01_03_17_0010 = WOW! Mandar uma dessas na cara dura...|É de arrepiar! Queria ser assim!
 EVENT_01_03_18_0010 = OH! Eu tô em choque!|Mas que jeito mais frio de falar comigo!
 EVENT_01_03_19_0010 = Vou direto ao ponto. A chave pra tirar proveito dessa informação é a <color=RED>biblioteca</color> aqui da igreja!
-EVENT_01_03_19_0020 = A biblioteca é um verdadeiro arquivo da história da humanidade, cheio de dados da SE.RA.PH.|É só pesquisar que você acha uma porção de informações bacanas.
+EVENT_01_03_19_0020 = A biblioteca é um arquivo da história da humanidade,|cheio de dados da SE.RA.PH. É só dar uma pesquisada|que você acha um monte de informações bacanas.
 EVENT_01_03_19_0030 = Eu adoro a biblioteca, sabe?|Ler sobre as mortes horríveis de grandes figuras da história...|Dá até um arrepio, né?
 EVENT_01_03_19_0040 = A biblioteca, esse lugar tão bacana|que dá um colorido ao dia a dia, está sempre aberta.|Faça bom proveito, YO!
 EVENT_01_03_19_0050 = O sujeito, pra lá de suspeito, até faz pose na hora do “YO!”.<keywait>||Só de repetir duas vezes que não tem nada de suspeito, já fica suspeitíssimo.<keywait>||Mas por que será que ele resolveu falar comigo assim, de repente?
 EVENT_01_03_19_0060 = Ah, nada demais. Queria saber que tipo de Mestre ia enfrentar o famoso <color=BLUE>Shinji-kun</color>, sabe?|Vim cutucar pra ver o que descobria!
-EVENT_01_03_19_0070 = E um Mestre sem memória é um caso fora do comum.|E eu acho isso interessante pra caramba!
-EVENT_01_03_19_0080 = Bom, vou indo.|Use bem a cabeça na biblioteca|e trate de matar o <color=BLUE>Shinji-kun</color> direitinho!
+EVENT_01_03_19_0070 = E tem mais! Um Mestre sem memória? Que anomalia!|Isso me interessa MUITO, sabia?
+EVENT_01_03_19_0080 = Bom, vou nessa.|Faça bom uso da biblioteca|e trate de matar o <color=BLUE>Shinji-kun</color> direitinho!
 EVENT_01_03_20_0010 = <color=BLUE>Steve Ryu</color>, hein? Nem quero pensar na possibilidade de um dia ter de enfrentar esse cara.
-EVENT_01_03_20_0020 = Ele também é um hacker mundialmente famoso, claro. ... Não, famoso é pouco.|Os outros hackers sonham em ser como ele. É um cara respeitado.
+EVENT_01_03_20_0020 = Claro que ele também é um hacker de fama mundial.|... Não, famoso é pouco. Os outros hackers|o admiram e sonham em ser como ele.
 EVENT_01_03_20_0030 = Só pela habilidade como hacker, ele deve estar entre os melhores desta Guerra do Santo Graal.|Até eu tenho minhas dúvidas se conseguiria vencer.
-EVENT_01_03_20_0040 = Pra ele, burlar as regras é moleza. Faz isso antes do café da manhã.|Que café da manhã, antes do jantar da véspera!|... Tome cuidado com ele também.
+EVENT_01_03_20_0040 = Burlar as regras? Ele faz isso antes do café da manhã.|Que café da manhã, o quê! Antes do jantar da véspera!|... Tome cuidado com ele também.
 EVENT_01_03_21_0010 = Aquele sujeito é deveras suspeito.
-EVENT_01_03_21_0011 = Aquele sujeito tem cara de suspeito de longe.
+EVENT_01_03_21_0011 = Dá pra ver de longe que aquele sujeito é suspeito.
 EVENT_01_03_21_0012 = Aquele sujeito suspeito de óculos escuros...
 EVENT_01_03_21_0020 = No fundo, todos os Mestres aqui reunidos são inimigos.|Cuidado para não baixar demais a guarda.
 EVENT_01_03_21_0021 = Por mais simpáticos que pareçam,|todos os Mestres que encontrar aqui são inimigos.
@@ -206,7 +206,7 @@ EVENT_01_03_35_0011 = Mestre, já vai voltar pro My Room?
 EVENT_01_03_35_0012 = Mestre, já vai voltar pro My Room?
 EVENT_01_03_35_0020 = Quero saber o que é essa comoção na capela.|Vamos até lá ver o que se passa antes de voltar para o My Room.
 EVENT_01_03_35_0021 = Estou curioso pra saber o que houve na capela.|Vamos conferir antes de voltar pro My Room.
-EVENT_01_03_35_0022 = Meu instinto de raposa bisbilhoteira está sussurrando no meu ouvido...|Quero ir ver o barraco na capela!|... Vem comigo?
+EVENT_01_03_35_0022 = Meu instinto de raposa bisbilhoteira me diz|que eu preciso ir ver o barraco na capela!|... Será que você me faria companhia?
 EVENT_01_03_36_0010 = Ao chegar à capela, vejo um senhor de barba branca e o <color=BLUE>Shinji</color> de pé em frente ao altar.<keywait>||Parece que o <color=BLUE>Shinji</color> está causando algum problema.
 EVENT_01_03_36_0020 = Num lugar de oração, guarda-se silêncio.|Não sei que deus você cultua,|mas o padre não lhe ensinou isso?
 EVENT_01_03_36_0030 = Foi mal! Acontece que eu sou ateu!
@@ -217,8 +217,8 @@ EVENT_01_03_36_0070 = Antes de aprender as técnicas de um soldado,|trate de rea
 EVENT_01_03_36_0080 = Ah, esses velhotes são um saco.|Falam como se fossem os donos da verdade|só porque nasceram um pouquinho antes!
 EVENT_01_03_36_0090 = Ué? O que você tá fazendo num lugar desses?
 EVENT_01_03_36_0100 = É um saco, né? Adulto dando sermão|com aquela cara de sabe-tudo...|E o mundo real só ficou daquele jeito por culpa deles.
-EVENT_01_03_36_0110 = Quem é que paga a conta da geração passada? Sempre a gente, as crianças pequenas.|Você também não acha?
-EVENT_01_03_36_0120 = O que houve com o mundo real?<Voice=SC_PLYR_EVENT_01_03_36_0120_A>|Crianças pequenas?<Voice=SC_PLYR_EVENT_01_03_36_0120_B>|Também acho.<Voice=SC_PLYR_EVENT_01_03_36_0120_C>
+EVENT_01_03_36_0110 = Sabe quem sempre paga a conta da geração passada?|A gente, que ainda é criança pequena.|Você também não acha?
+EVENT_01_03_36_0120 = O que houve com o mundo real?<Voice=SC_PLYR_EVENT_01_03_36_0120_A>|Criança pequena?<Voice=SC_PLYR_EVENT_01_03_36_0120_B>|Também acho.<Voice=SC_PLYR_EVENT_01_03_36_0120_C>
 EVENT_01_03_37_0010 = Ah, é, você perdeu a memória.|De certa forma, até invejo você por não conhecer o inferno que é a realidade.
 EVENT_01_03_38_0010 = Opa, não foi nada. Responder a uma pergunta com outra...|Pelo visto, você ainda tá dormindo em pé, como sempre.
 EVENT_01_03_39_0010 = Olha só! Até que você entende das coisas, hein?|Quando essa luta acabar,|posso até brincar com você de novo!
@@ -228,7 +228,7 @@ EVENT_01_03_41_0010 = Ouvi dizer que os japoneses eram muito educados,|mas pelo 
 EVENT_01_03_41_0020 = Cabe a cada um decidir se acredita ou não em algo.|E, naturalmente, há também quem prefira viver sem acreditar em coisa alguma. Contudo...
 EVENT_01_03_41_0030 = Seja o que for, é inadmissível rejeitar|aquilo em que o próximo crê ou aquilo que ama.
 EVENT_01_03_41_0030_00 = Ainda assim... fico feliz por haver um lugar de oração até mesmo numa instalação como esta,|que nos serve de base para a guerra.
-EVENT_01_03_41_0030_01 = Talvez seja para acolher toda e qualquer prece que deixam o altar vazio.|Mas aquele a quem dirigimos nossas orações está em nosso coração.|Isso me basta.
+EVENT_01_03_41_0030_01 = Talvez o altar esteja vazio para acolher toda prece.|Mas é no coração que guardamos aquilo em que cremos.|Isso me basta.
 EVENT_01_03_41_0030_02 = O <color=BLUE>Matou-kun</color> é incrível, né?|Peitar assim um Mestre com uma cara de poucos amigos daquelas...
 EVENT_01_03_41_0030_03 = Pois é. Ele fala e age feito criança, mas tem coragem, isso tem.
 EVENT_01_03_41_0030_04 = Aquele velho parece tranquilo, mas tem uma presença e tanto. Nem se compara aos outros participantes.
@@ -248,17 +248,17 @@ EVENT_01_03_42_0022 = Hihihi. Nesse caso, vamos ter que retribuir|o favor à alt
 EVENT_01_03_43_0010 = Aquele bonitão está tão embriagado com o próprio talento que parece subestimar este mundo inteiro.
 EVENT_01_03_43_0011 = <color=BLUE>Matou Shinji</color> confia ainda mais no próprio poder|do que eu imaginava.
 EVENT_01_03_43_0012 = Só fiquei um pouquinho curiosa...|Por que aquele Cabeça de Alga é tão agressivo?
-EVENT_01_03_43_0020 = Bem, é o que costuma acontecer com quem|descobre o próprio talento tão cedo.|...Até que entendo como ele se sente.
-EVENT_01_03_43_0021 = Se chegou à Guerra do Santo Graal,|é porque tem talento de sobra como Wizard.|Mas toda essa arrogância ainda vai fazê-lo ler mal a batalha.
+EVENT_01_03_43_0020 = Bem, é o que costuma acontecer com quem|descobre o próprio talento tão cedo.|... Até que entendo como ele se sente.
+EVENT_01_03_43_0021 = Só de estar na Guerra do Santo Graal,|já dá pra saber que ele é um gênio como Wizard.|Mas essa arrogância vai fazê-lo avaliar mal a situação.
 EVENT_01_03_43_0022 = Imagino que tenha alguma insegurança|guardada bem lá no fundo.
-EVENT_01_03_43_0030 = Se nunca houve um adulto para lhe chamar a atenção,|é até de se ter pena.
+EVENT_01_03_43_0030 = Se nunca teve um adulto por perto para repreendê-lo,|chego a sentir pena dele.
 EVENT_01_03_43_0031 = Na minha opinião, combate exige calma e humildade.|Nisso, você passa.
 EVENT_01_03_43_0032 = Ele precisa viver se gabando de que é forte.|Se não se põe acima dos outros, perde a confiança.|No fundo, ainda é uma criança.
-EVENT_01_03_43_0040 = Quem sabe uma derrota daquelas, sem deixar dúvida, não lhe ensine uma lição? Seria para o próprio bem dele.
+EVENT_01_03_43_0040 = Façamos o rapaz provar uma derrota esmagadora. Uma boa lição só lhe fará bem.
 EVENT_01_03_43_0041 = Você e <color=BLUE>Matou Shinji</color> são mesmo opostos.|Vamos mostrar a ele quem merece vencer como Mestre.
 EVENT_01_03_43_0042 = Se é campeão de videogame|ou sopa de milho, não sei.|Mas é bem desse jeitinho que se abre uma brecha.
-EVENT_01_03_43_0050 = É verdade. O <color=BLUE>Shinji</color> me subestima tanto|que nem parece se precaver contra mim.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
-EVENT_01_03_43_0052 = Brecha...<keywait>||O <color=BLUE>Shinji</color> me subestima tanto|que nem parece se precaver contra mim.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
+EVENT_01_03_43_0050 = É verdade. O <color=BLUE>Shinji</color> me subestima tanto|que nem se dá ao trabalho de manter a guarda.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
+EVENT_01_03_43_0052 = Brecha...<keywait>||O <color=BLUE>Shinji</color> me subestima tanto|que nem se dá ao trabalho de manter a guarda.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
 EVENT_01_03_43_0060 = Umu. Sua derrota seria a minha.|Cumpra seu dever como Mestre e não manche|meu glorioso histórico de batalhas.
 EVENT_01_03_43_0061 = Sim. Se você perder, Mestre, não terei|cumprido a minha parte do contrato.|É o que quero evitar.
 EVENT_01_03_43_0062 = Ai! Que charme essa sua carinha pensativa!|Vou seguir você sem dar um pio, Mestre!
@@ -270,9 +270,9 @@ EVENT_01_03_43_0081 = Por quê? É assim que funciona entre Mestre e Servo. Eu s
 EVENT_01_03_43_0081_00 = Além do mais...
 EVENT_01_03_43_0082 = Ah, não me faça repetir, Mestre!|É que eu lhe tenho tanta afeição...|É que eu gosto de você.
 EVENT_01_03_43_0090 = Além do mais...
-EVENT_01_03_43_0092 = "Eu gosto de você, Mestre." Já ouvi <color=BLUE><servant_rank></color>|dizer isso tantas vezes.<keywait>||Mas por que será que ela gosta de alguém como eu?
+EVENT_01_03_43_0092 = "Eu gosto de você, Mestre." Já ouvi a <color=BLUE><servant_rank></color>|dizer isso tantas vezes.<keywait>||Mas por que será que ela gosta de alguém como eu?
 EVENT_01_03_43_0100 = Não... Seria embaraçoso dizer o que penso assim, cara a cara.|Não insista, Maestro.
-EVENT_01_03_43_0101 = ...Não, nada. Não é coisa que eu precise dizer aqui.|Esqueça o que eu disse.
+EVENT_01_03_43_0101 = ... Não, nada. Não é coisa que eu precise dizer agora.|Esqueça o que eu disse.
 EVENT_01_03_43_0102 = Não se diminua dizendo “alguém como eu”.|Quando fala assim, você acaba diminuindo também|a pessoa que gosta de você.
 EVENT_01_03_43_0102_00 = Por que gosto de você, Mestre?|Isso fica em segredo por enquanto.|Um dia eu conto com calma!
 EVENT_01_03_43_0110 = Pois bem. Amanhã devem abrir um novo andar.|Que tal nos recolhermos por hoje?
@@ -294,8 +294,8 @@ EVENT_01_03_47_0010 = Concordo com <color=BLUE><servant_name></color> e me sento
 EVENT_01_03_47_0011 = Concordo com <color=BLUE><servant_name></color>|e me sento na cama.<keywait>||Será que <color=BLUE><servant_name></color>|vai dormir na cadeira outra vez?<keywait>||Por mais que ele seja meu Servo, não me parece justo ficar com a única cama.<keywait>||Nesse caso...
 EVENT_01_03_47_0012 = Concordo com <color=BLUE><servant_name></color> e me sento na cama.<keywait>||Será que <color=BLUE><servant_name></color> vai se sentar ao meu lado e me ver dormir outra vez?<keywait>||Assim fica difícil pegar no sono. Mesmo que ela seja meu Servo, não me parece justo ficar com a única cama.<keywait>||Nesse caso...
 EVENT_01_03_47_0020 = Dormir na cama.<Voice=SC_PLYR_EVENT_01_03_47_0020_A>|Dormir no chão.<Voice=SC_PLYR_EVENT_01_03_47_0020_B>
-EVENT_01_03_47_0021 = Ceder a cama.<Voice=SC_PLYR_EVENT_01_03_47_0021_A>|Dormir na cama mesmo, com um peso na consciência.<Voice=SC_PLYR_EVENT_01_03_47_0021_B>
-EVENT_01_03_47_0022 = Ceder a cama.<Voice=SC_PLYR_EVENT_01_03_47_0022_A>|Dormir na cama mesmo, com um peso na consciência.<Voice=SC_PLYR_EVENT_01_03_47_0022_B>
+EVENT_01_03_47_0021 = Ceder a cama pra aliviar a consciência.<Voice=SC_PLYR_EVENT_01_03_47_0021_A>|Dormir na cama mesmo, com um peso na consciência.<Voice=SC_PLYR_EVENT_01_03_47_0021_B>
+EVENT_01_03_47_0022 = Ceder a cama pra aliviar a consciência.<Voice=SC_PLYR_EVENT_01_03_47_0022_A>|Dormir na cama mesmo, com um peso na consciência.<Voice=SC_PLYR_EVENT_01_03_47_0022_B>
 EVENT_01_03_48_0010 = Um momento. Vai se deitar na cama|como se fosse a coisa mais natural do mundo?
 EVENT_01_03_48_0011 = Agradeço a consideração, mas dormir no chão não vai ajudar você a recuperar as forças.|Como seu Servo, não posso fazer vista grossa.
 EVENT_01_03_48_0012 = Não precisa dessa cerimônia.|Quanto a quem dorme onde, resolvemos com calma.

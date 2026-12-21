@@ -6,27 +6,27 @@ EVENT_00_05_01_0050 = Aqui nasce a luta.|É a esta paisagem que retorno quando m
 EVENT_00_05_01_0060 = |Aqui, só "eu" sobrevivi.
 EVENT_00_05_01_0070 = Não se lembre / <color=DARKGRAY_01>Não se esqueça.</color>|O esquecimento é a suprema salvação e o pior dos pecados.|Não se esqueça.
 EVENT_00_05_01_0080 = |Foi do inferno que nasceu "<SwitchText=Target>".
-EVENT_00_05_01_0090 = Este é um sonho abominável.|Algo que aconteceu em algum lugar, que aconteceu por toda parte,
-EVENT_00_05_01_0100 = e que de fato aconteceu aqui. Uma lembrança de infância.
+EVENT_00_05_01_0090 = Este é um sonho abominável.|Uma lembrança de infância. Algo que aconteceu em algum lugar, em toda parte,
+EVENT_00_05_01_0100 = e que aconteceu aqui, de verdade.
 EVENT_00_05_01_0110 = Muito sangue correu.|Ouvi ecoarem vozes carregadas de rancor.
-EVENT_00_05_01_0120 = |A vida se apaga. Com muito mais facilidade do que se imagina.|Com a mesma facilidade se vão parentes, amigos, vizinhos de quem nem sei o nome.||Soldados armados de fuzis, famílias tentando sobreviver,
-EVENT_00_05_01_0130 = todos se debateram até o fim, numa luta feia e tenaz,|e, no instante da morte, pararam de respirar com o rosto sereno.
+EVENT_00_05_01_0120 = |A vida se apaga. É mais fácil do que se imagina.|Assim se vão parentes, amigos, vizinhos cujo nome nem sei.||Soldados de fuzil em punho, famílias tentando sobreviver,
+EVENT_00_05_01_0130 = todos se debateram até o fim, numa luta feia e tenaz.|E, no último instante, pararam de respirar com o rosto sereno.
 EVENT_00_05_01_0140 = Por mais que tentasse, não conseguia aceitar aquilo.|A pergunta não me deixava. Por quê?
-EVENT_00_05_01_0150 = |Um conflito é diferente de um desastre natural.|Mas por que acontecem tragédias assim?|Por que não consigo salvar ninguém?
+EVENT_00_05_01_0150 = |Seja uma guerra ou uma catástrofe natural,|por que acontecem tragédias assim?|Por que não consigo salvar ninguém?
 EVENT_00_05_01_0160 = |Não. Antes de tudo...|Por que o mundo permite este inferno?
-EVENT_00_05_01_0170 = ... Cai uma chuva mansa.||Tudo o que tinha forma, tudo o que tinha vida desapareceu.|Só uma pessoa restou.
-EVENT_00_05_01_0180 = |Entre a impotência e o desespero, minha consciência vai se apagando.|No peito, a dúvida, a raiva e...
+EVENT_00_05_01_0170 = ... Cai uma chuva mansa.||Tudo o que tinha forma, tudo o que tinha vida se foi.|Restou uma única pessoa.
+EVENT_00_05_01_0180 = |A impotência, o desespero... Vou perdendo os sentidos.|No peito, a dúvida, a raiva e...
 EVENT_00_05_01_0190 = Sinto a chuva no rosto e fecho os olhos.|Os vestígios de tanta gente, de tantas vidas, de tanto tempo...|Tudo desapareceu sem deixar rastro.
-EVENT_00_05_01_0200 = |Ao ver tanto sacrifício,|mesmo à beira da morte, ergui a cabeça.|Eu me recuso a aceitar.
+EVENT_00_05_01_0200 = |Mesmo à beira da morte,|ergui a cabeça diante daquelas vidas perdidas.|Não aceito.
 EVENT_00_05_01_0210 = Se... se me fosse dada mais uma vida,|desta vez, desta vez sim, eu jamais...
 EVENT_00_05_01_0220 = |Mas não há segunda vez.|Em pouco tempo, a chuva lavou a terra calcinada.
 EVENT_00_05_01_0230 = <color=DARKGRAY_01>Não se esqueça.</color>
 EVENT_00_05_01_0240 = |<color=DARKGRAY_01>Foi do inferno que "eu" nasci.</color>
 EVENT_00_05_01_0250 = |<color=DARKGRAY_01>Do que isso significa...</color>
 EVENT_00_05_01_0260 = |<color=DARKGRAY_01>Por favor, não se esqueça.</color>
-EVENT_00_05_02_0010 = De repente, surge uma silhueta ao lado da cama.|Uma figura que me marcou tanto que eu jamais poderia esquecer.<keywait>||É aquela garota vestida de vermelho vivo.<keywait>||Mas quem será ela...?
-EVENT_00_05_02_0011 = De repente, surge uma silhueta ao lado da cama.|Uma figura que me marcou tanto que eu jamais poderia esquecer.<keywait>||O rapaz de cabelos prateados, envolto em trajes escarlates.<keywait>||Mas quem será ele...?
-EVENT_00_05_02_0012 = De repente, surge uma silhueta ao lado da cama.|Uma figura que me marcou tanto que eu jamais poderia esquecer.<keywait>||Olhando bem, vejo que as orelhas e a cauda de animal|nascem do próprio corpo dela.<keywait>||Não parece ser uma fantasia. Quem será ela...?
+EVENT_00_05_02_0010 = De repente, surge uma silhueta ao lado da cama.|Aquela figura me marcou tanto que eu a reconheceria em qualquer lugar.<keywait>||É a garota de vermelho vivo que vi naquela hora.<keywait>||Mas quem será ela...?
+EVENT_00_05_02_0011 = De repente, surge uma silhueta ao lado da cama.|Aquela figura me marcou tanto que eu a reconheceria em qualquer lugar.<keywait>||É o rapaz de cabelos prateados e trajes escarlates.<keywait>||Mas quem será ele...?
+EVENT_00_05_02_0012 = De repente, surge uma silhueta ao lado da cama.|Aquela figura me marcou tanto que eu a reconheceria em qualquer lugar.<keywait>||Olhando bem, vejo que as orelhas e a cauda de animal|nascem do próprio corpo dela.<keywait>||Não parece ser uma fantasia. Quem será ela...?
 EVENT_00_05_02_0020 = Quem é você?<Voice=SC_PLYR_EVENT_00_05_02_0020_A>|Com quem tenho o prazer de falar?<Voice=SC_PLYR_EVENT_00_05_02_0020_B>|<honorific m=Diga seu nome...! f=Posso perguntar seu nome...?><Voice=SC_PLYR_EVENT_00_05_02_0020_C>
 EVENT_00_05_02_0021 = Quem é você?<Voice=SC_PLYR_EVENT_00_05_02_0021_A>|Desculpe, quem é você mesmo?<Voice=SC_PLYR_EVENT_00_05_02_0021_B>|<honorific m=Diga seu nome...! f=Posso perguntar seu nome?><Voice=SC_PLYR_EVENT_00_05_02_0021_C>
 EVENT_00_05_02_0022 = Quem é você?<Voice=SC_PLYR_EVENT_00_05_02_0022_A>|Com quem tenho o prazer de falar?<Voice=SC_PLYR_EVENT_00_05_02_0022_B>|<honorific m=Diga seu nome...! f=Posso perguntar seu nome...?><Voice=SC_PLYR_EVENT_00_05_02_0022_C>
@@ -39,21 +39,21 @@ EVENT_00_05_03_0022 = E pensar que, nas preliminares, de mãos dadas|e coraçõe
 EVENT_00_05_03_0030 = Nem preciso dizer que sou seu Servo.|Lutarei ao seu lado na <color=RED>Guerra do Santo Graal</color>, Mestre.|Serei sua espada e seu escudo.
 EVENT_00_05_03_0032 = Mas tudo bem! Sou um Servo do tipo boa esposa, então não vou apressar meu Mestre.
 EVENT_00_05_03_0040 = Exulte, meu Mestre! Agora que me tem como Servo,|a vitória é certa. O <color=RED>Santo Graal</color> é nosso!
-EVENT_00_05_03_0041 = Queira você ou não, queira eu ou não, vamos passar um bom tempo juntos.|Pois bem, conto com você.
-EVENT_00_05_03_0052 = Sou a companheira que vai lutar ao seu lado na <color=RED>Guerra do Santo Graal</color>.|Pra gente pôr as mãos no <color=RED>Santo Graal</color> sem falta,|vamos nos conhecer melhor aos pouquinhos.
+EVENT_00_05_03_0041 = Queiramos ou não, vamos passar um bom tempo juntos.|Pois bem, conto com você.
+EVENT_00_05_03_0052 = Sou sua companheira na <color=RED>Guerra do Santo Graal</color>.|Pra garantir que o <color=RED>Santo Graal</color> seja nosso,|vamos nos conhecer melhor, aos pouquinhos.
 EVENT_00_05_03_0060 = A garota de vermelho diz isso com um leve sorriso.<keywait>||Mas... não consigo acompanhar a conversa.|Servo? Mestre? Santo Graal?<keywait>||Essa garota que acabou de aparecer do nada|é minha espada e meu escudo?!
 EVENT_00_05_03_0061 = O rapaz de cabelos prateados diz isso sem rodeios.<keywait>||Mas não consigo acompanhar a conversa.|Servo? Mestre? Santo Graal?<keywait>||Esse rapaz que acabou de aparecer do nada está a meu serviço?!|E, se está a meu serviço, de onde tirou tanta intimidade para me tratar assim?!
 EVENT_00_05_03_0061_00 = Ora, perdão. Foi minha maneira de demonstrar simpatia.|Se isso lhe desagradou, peço desculpas.
 EVENT_00_05_03_0062 = A mulher diz isso e sorri para mim.<keywait>||Mas... não consigo acompanhar a conversa.|Mestre? Santo Graal? Servo do tipo boa esposa?<keywait>||Essa mulher com orelhas de bicho que acabou de aparecer do nada|é minha companheira?!
 EVENT_00_05_03_0070 = Hum. Vejo que tamanha honraria lhe tirou o chão.|Essa inocência até que tem seu encanto.
-EVENT_00_05_03_0071 = Mas parece que você realmente não entendeu a situação.|Há limites para a falta de preparo. Já estou preocupado com o que vem por aí.
-EVENT_00_05_03_0072 = Isso mesmo. E dizer que sou sua companheira é pouco.|Não é exagero dizer que agora temos um só destino.
+EVENT_00_05_03_0071 = Mas parece que você realmente não entendeu nada.|Como vou contar com você assim? Já estou até vendo o que me espera.
+EVENT_00_05_03_0072 = Isso mesmo! E dizer que sou sua companheira é pouco.|Já dá até pra dizer que temos um só destino!
 EVENT_00_05_03_0080 = Mas seria de péssimo gosto eu mesma explicar quem sou.|Se quer saber de mim, pergunte|à tal <color=RED>administração</color>.
-EVENT_00_05_03_0081 = Bom, de nada adianta pôr a culpa em você.|Que tal pedir à <color=RED>NPC da administração</color> da enfermaria que faça outro exame?
+EVENT_00_05_03_0081 = Bom, não adianta culpar você.|Que tal pedir à <color=RED>NPC da administração</color> aqui da enfermaria que examine você de novo?
 EVENT_00_05_03_0082 = Pra saber os detalhes certinhos,|por favor, fale com a <color=RED>administração</color> ali adiante.|Por ora, com licença!
-EVENT_00_05_03_0090 = A garota desaparece junto com a luz.|Pelo menos, é o que parece.<keywait>||Quem será ela?|Disse que era minha "Servo", mas...
-EVENT_00_05_03_0091 = O rapaz desaparece junto com a luz.|Pelo menos, é o que parece.<keywait>||O rapaz de cabelos prateados tem um jeito todo cortês e, ao mesmo tempo, arrogante.|Afinal, quem será ele?<keywait>||Disse que era meu "Servo", mas...
-EVENT_00_05_03_0092 = A mulher desaparece junto com a luz.|Pelo menos, é o que parece.<keywait>||Quem será ela?|Disse que era minha "Servo", mas...
+EVENT_00_05_03_0090 = A garota desaparece num clarão.|Pelo menos, é o que parece.<keywait>||Quem será ela?|Disse que era meu "Servo", mas...
+EVENT_00_05_03_0091 = O rapaz desaparece num clarão.|Pelo menos, é o que parece.<keywait>||O rapaz de cabelos prateados é tão cortês e, ao mesmo tempo, tão arrogante.|Afinal, quem será ele?<keywait>||Disse que era meu "Servo", mas...
+EVENT_00_05_03_0092 = A mulher desaparece num clarão.|Pelo menos, é o que parece.<keywait>||Quem será ela?|Disse que era meu "Servo", mas...
 EVENT_00_05_03_0100 = Ah, já está <color=BLUE><honorific m=acordado f=acordada>, <familyname>-san</color>.
 EVENT_00_05_03_0110 = Parece que ainda está um pouco distante...|Você se lembra de mim?
 EVENT_00_05_03_0120 = A irmã mais nova do Shinji...?<Voice=SC_PLYR_EVENT_00_05_03_0120_A>|... Quem é você mesmo?<Voice=SC_PLYR_EVENT_00_05_03_0120_B>
@@ -74,13 +74,13 @@ EVENT_00_05_10_0020 = Ainda falta um pouco para a <color=RED>cerimônia de abert
 EVENT_00_05_11_0010 = ... Fisicamente, já está tudo bem, mas você ainda parece|um pouco <color=BLUE><honorific m=confuso f=confusa>, <familyname>-san</color>.
 EVENT_00_05_11_0020 = Ainda falta um pouco para a <color=RED>cerimônia de abertura</color>.|Que tal dar uma volta por aqui para espairecer?
 EVENT_00_05_12_0010 = Saio do quarto e olho ao redor.<keywait>||O lugar não tem nada a ver com a Academia Tsukumihara, onde eu estava até agora.|Uma igreja? Não parece ser bem isso...
-EVENT_00_05_12_0020 = Pelo visto, este é um prédio cheio de história,|como uma antiga catedral ou um templo.<keywait>||Os ornamentos majestosos nas colunas e no teto.|Cada detalhe parece tão real...<keywait>||Não consigo acreditar que estou vendo tudo isso em sonho.
+EVENT_00_05_12_0020 = Este lugar parece ter séculos de história,|como uma antiga catedral ou um templo.<keywait>||Reparo nos ornamentos imponentes das colunas e do teto.|Cada detalhe parece tão real...<keywait>||Não consigo acreditar que tudo isso seja um sonho.
 EVENT_00_05_12_0030 = Hum, que decoração imponente.|Nada mal.|Bem, eu prefiro algo um pouco mais vistoso.
-EVENT_00_05_12_0031 = Ora. É tão bem-feito que nem parece de mentira.|Então esta é a Guerra do Santo Graal da Lua.
+EVENT_00_05_12_0031 = Ora. É tão bem-feito que nem parece de mentira.|Então esta é a Guerra do Santo Graal Lunar.
 EVENT_00_05_12_0032 = Você gosta desse estilo?|Eu prefiro algo um pouquinho mais exuberante,|com mais brilho e mais cor.
 EVENT_00_05_12_0040 = ...?!<keywait>||De repente, ouço uma voz.<keywait>||Deve ser a voz daquela garota. Mas olho ao redor e não a vejo em lugar nenhum.<keywait>||Não me diga que... estou ouvindo coisas?!
 EVENT_00_05_12_0041 = ...?!<keywait>||De repente, ouço uma voz.<keywait>||Essa voz estranhamente grave deve ser a daquele rapaz.|Mas olho ao redor e não o vejo em lugar nenhum.<keywait>||Não me diga que... estou ouvindo coisas?!
-EVENT_00_05_12_0041_00 = Ora, ora, não estava ouvindo?|Eu não disse que estou a seu serviço?|Mesmo quando não puder me ver, pode ter certeza de que estou sempre por perto.
+EVENT_00_05_12_0041_00 = Ora, não ouviu? Não lhe disse que estou a seu serviço?|Mesmo quando não puder me ver, tenha certeza|de que estou sempre por perto.
 EVENT_00_05_12_0042 = ...?!<keywait>||De repente, ouço uma voz.<keywait>||Deve ser a voz daquela mulher. Mas olho ao redor e não a vejo em lugar nenhum.<keywait>||Não me diga que... estou ouvindo coisas?!
 EVENT_00_05_12_0052 = Como expliquei há pouco, somos mais que companheiros, temos um só destino.|Mesmo que não possa me ver, estou sempre ao seu lado.
 EVENT_00_05_12_0060 = Não está ouvindo coisas. Eu não lhe disse?|Sou sua espada e seu escudo.|Mesmo que não me veja, estou de prontidão ao seu lado.
@@ -89,11 +89,11 @@ EVENT_00_05_12_0070 = Não ia espairecer um pouco para espantar o sono?|Que tal 
 EVENT_00_05_12_0071 = E então, Mestre? Que tal conversar com algum <color=RED>conhecido</color> por aqui para pôr as lembranças em ordem?
 EVENT_00_05_12_0072 = Parece que ainda falta um pouquinho pra cerimônia de abertura.|Que tal conversar com algum <color=RED>conhecido</color> na igreja|pra pôr as lembranças em ordem?
 EVENT_00_05_13_0010 = Por mais que pergunte, a resposta será a mesma.|Não posso divulgar informações sobre quem passou.|Se procurou e não os encontrou, já sabe o que isso significa.
-EVENT_00_05_13_0020 = Impossível! Meus companheiros são todos agentes de altíssimo nível.|Como podem ter sido eliminados sem sobrar ninguém?!
+EVENT_00_05_13_0020 = Impossível! Meus companheiros são todos agentes de primeiríssima linha!|Como é que nenhum deles passou?!
 EVENT_00_05_13_0030 = ... Hum?
 EVENT_00_05_13_0040 = Ah, é você.|Naquela escola, fui programado para ser seu amigo.|Vejo que você também chegou à fase principal.
 EVENT_00_05_13_0050 = Hum. Parece que anda faltando um pouco de músculo aí,|mas você também está na disputa, sim?
-EVENT_00_05_13_0060 = Agora há pouco vi alguém que me pareceu ser o mundialmente famoso hacker <color=BLUE>Steve Ryu</color>...
+EVENT_00_05_13_0060 = Agora há pouco, acho que vi o <color=BLUE>Steve Ryu</color>, aquele hacker famoso no mundo todo...
 EVENT_00_05_13_0070 = A que organização você pertence?|Ou entrou na competição por conta própria?
 EVENT_00_05_13_0080 = Organização?<Voice=SC_PLYR_EVENT_00_05_13_0080_A>|Por conta própria?<Voice=SC_PLYR_EVENT_00_05_13_0080_B>|Não sei<Voice=SC_PLYR_EVENT_00_05_13_0080_C>
 EVENT_00_05_14_0010 = Ah! Então é esse o famoso truque oriental? Em vez de abrir a barriga, fecha a boca! A luta já começou e você não vai soltar nem uma informação, certo?
@@ -104,7 +104,7 @@ EVENT_00_05_14_0050 = Se falar com eles, vão explicar|como funciona o sistema e
 EVENT_00_05_15_0010 = Convém que você também saiba. Quem usa um <color=RED>hábito preto</color> como o meu é um <color=RED>NPC da administração</color> desta Guerra do Santo Graal.
 EVENT_00_05_15_0020 = Se falar com eles, vão explicar|como funciona o sistema e quais são as regras.|Procure um deles se tiver algum problema.
 EVENT_00_05_16_0010 = Ué? Eu conheço você das preliminares, né?|Olha só, conseguiu mesmo chegar à fase principal!
-EVENT_00_05_16_0020 = Você tava tão em pânico naquela hora, a coisa tava tão feia,|que eu achei que você não ia passar de jeito nenhum.
+EVENT_00_05_16_0020 = Naquela hora você tava tão em pânico|que eu jurava que não ia passar das preliminares.
 EVENT_00_05_16_0030 = Mas até que enfim começou a Guerra do Santo Graal, hein?|Nem sei se tô animada ou nervosa.
 EVENT_00_05_16_0040 = E aí, como foi?|Conseguiu invocar um <color=RED>Servo</color> legal?
 EVENT_00_05_16_0050 = O que é um Servo?<Voice=SC_PLYR_EVENT_00_05_16_0050_A>|Conheci uma garota de vermelho, mas...<Voice=SC_PLYR_EVENT_00_05_16_0050_B>
@@ -136,7 +136,7 @@ EVENT_00_05_22_0030_00 = Nossa, que resposta seca! Mas deixa disso, vai.|É bom 
 EVENT_00_05_24_0010 = Bom, vamos usar nossos Servos pra lutar até a morte,|mas sem perder a amizade, hein?|Afinal, foi pra isso que a gente veio até aqui.
 EVENT_00_05_24_0020 = Sou a <color=BLUE>Kiriko Arkham</color>. Na minha modesta opinião,|a grande favorita ao título, a mulher mais perto do Santo Graal.|Prazer em te conhecer!
 EVENT_00_05_25_0010 = Um Servo é um <color=RED>Espírito Heroico do passado</color> invocado pra dar a vitória ao seu Mestre nesta Guerra do Santo Graal.
-EVENT_00_05_25_0020 = Neste mundo, os Servos são recriações digitais desses Espíritos Heroicos, feitas com o poder do Santo Graal, a Moon Cell.
+EVENT_00_05_25_0020 = Pois então, com o poder do Santo Graal, a Moon Cell, dá pra recriar esses Espíritos Heroicos em formato digital. É isso que são os Servos deste mundo.
 EVENT_00_05_25_0030 = E quem invoca um Servo e passa a comandá-lo|é o que a gente chama de Mestre.|Ou seja, você.
 EVENT_00_05_25_0040 = Aposto que você tá com um monte de preocupações,|mas eu também tô cheia de dúvidas.|Acho que é só ir pegando o jeito aos poucos!
 EVENT_00_05_26_0010 = Ah! Você!|Você era da minha turma, né?
@@ -159,29 +159,29 @@ EVENT_00_05_29_0030 = ... Ué? Você aí.|A gente se conheceu no terraço da esc
 EVENT_00_05_29_0040 = Ótimo, chegou bem na hora. Desta vez você me ajuda a examinar o personagem?|Fica aí, sem se mexer, hein?
 EVENT_00_05_29_0050 = Examinar o personagem?<Voice=SC_PLYR_EVENT_00_05_29_0050_A>|Ei, o que você tá...?!<Voice=SC_PLYR_EVENT_00_05_29_0050_B>
 EVENT_00_05_30_0010 = ... Ah, é quente.|Pelo visto, é mais bem-feito do que eu imaginava.
-EVENT_00_05_30_0020 = Tanto a aparência quanto o toque são realistas.|Será que cabe um elogio do tipo|"mais humano que um ser humano"?
+EVENT_00_05_30_0020 = Até o toque é real, não só a aparência.|Será que eu devia elogiar e dizer|que é mais humano que um ser humano?
 EVENT_00_05_30_0030 = ... Ei, tá rindo de quê?|Mesmo que seja só um NPC, vai que os dados que eu coletar agora servem pra alguma coisa depois?
 EVENT_00_05_30_0040 = ... Hein? <honorific m=Ele f=Ela> também é Mestre?|Mentira! M-mas um Mestre devia ser mais...
 EVENT_00_05_30_0050 = Espera aí. Então esse tempo todo eu fiquei|passando a mão no corpo de um Mestre...?!
 EVENT_00_05_30_0060 = C-cala a boca! Eu também erro de vez em quando, tá?|E para de me chamar de tarada!
 EVENT_00_05_30_0070 = A <color=BLUE>Tohsaka Rin</color> fica com o rosto vermelho enquanto conversa com alguém que não consigo ver.<keywait>||Se está aqui, ela também deve ser uma das participantes.|Imagino que esteja conversando com um desses tais Servos.<keywait>||Mas o que será que ela quis dizer com "examinar o personagem"...?
-EVENT_00_05_30_0080 = É meio que um vício de profissão.|Em que outro <color=RED>mundo virtual</color> os modelos dos personagens são tão precisos assim?|Que espécie de hacker eu seria se não fosse investigar?
+EVENT_00_05_30_0080 = É vício da profissão. Não tem outro <color=RED>mundo virtual</color>|com modelos de personagens tão detalhados assim.|Que hacker eu seria se não fosse investigar?
 EVENT_00_05_30_0090 = E, cá entre nós, você também não ajuda.|Como é que um Mestre chama tão pouca atenção quanto um figurante qualquer?
 EVENT_00_05_30_0100 = Mesmo sem chamar a atenção, se conseguiu entrar na <color=RED>SE.RA.PH</color>, deve ter bastante talento como hacker, não é?
 EVENT_00_05_30_0110 = SE.RA.PH?<Voice=SC_PLYR_EVENT_00_05_30_0110_A>|S-sim, claro...!<Voice=SC_PLYR_EVENT_00_05_30_0110_B>
 EVENT_00_05_31_0010 = Hein? Vai dizer que não conhece a SE.RA.PH?|Tá falando sério?
-EVENT_00_05_31_0020 = Sem entrar nos detalhes, este lugar onde estamos é um <color=RED>mundo fictício criado por meios digitais</color>.
+EVENT_00_05_31_0020 = Pra resumir, estamos num <color=RED>mundo fictício criado por meios digitais</color>.
 EVENT_00_05_31_0030 = Como <color=RED>hackers de Spiritrons</color>, acessamos a SE.RA.PH, o mundo virtual de Spiritrons,|pra participar da Guerra do Santo Graal.
-EVENT_00_05_31_0040 = SE.RA.PH... Este lugar é um mundo fictício criado por meios digitais?|É difícil acreditar nisso de imediato...<keywait>||Será que é como deixar o corpo de carne e osso para trás|e entrar no mundo de um jogo com um corpo provisório?
+EVENT_00_05_31_0040 = SE.RA.PH... Este lugar é um mundo fictício criado por meios digitais?|É difícil acreditar assim, de uma hora para outra...<keywait>||Será que é como deixar o corpo de carne e osso para trás|e entrar no mundo de um jogo com um corpo provisório?
 EVENT_00_05_31_0050 = Pode pensar assim, sim...|Mas por que tanta insegurança?
 EVENT_00_05_31_0060 = ... Você é uma figura. Até parece que perdeu a memória.|Ainda não caiu a ficha de que entrou numa guerra, né?
 EVENT_00_05_31_0070 = Se acha que tá sonhando, é melhor acordar.|Duvido que essa luta seja fácil a ponto de dar pra vencer sem nem saber direito onde tá pisando.
 EVENT_00_05_32_0020 = ... Mas você é uma figura. Até parece que perdeu a memória.|Ainda não caiu a ficha de que entrou numa guerra, né?
-EVENT_00_05_33_0010 = Até agora, a voz dela soava preocupada. De repente, esfria.<keywait>||Como se ela tivesse se lembrado de que a pessoa à sua frente|está do lado inimigo na disputa pelo o Santo Graal.
+EVENT_00_05_33_0010 = A voz dela, até então preocupada, de repente fica fria.<keywait>||Como se acabasse de se lembrar de que a pessoa à sua frente|é sua inimiga na disputa pelo Santo Graal.
 EVENT_00_05_33_0020 = Pelas regras da Guerra do Santo Graal, só quem vencer no fim pode sair daqui.|É proibido sair antes disso.
 EVENT_00_05_33_0040 = Que pena.|Com tão pouca determinação, já dá pra ver que você vai cair logo de cara.
 EVENT_00_05_33_0050 = Vê se faz o possível pra evitar o pior fim de jogo que existe. A morte digital.
-EVENT_00_05_34_0010 = Este lugar onde estamos é um <color=RED>mundo fictício criado por meios digitais</color>.
+EVENT_00_05_34_0010 = Estamos num <color=RED>mundo fictício criado por meios digitais</color>.
 EVENT_00_05_34_0020 = Como <color=RED>hackers de Spiritrons</color>, acessamos a SE.RA.PH, o mundo virtual de Spiritrons, pra participar da Guerra do Santo Graal.
 EVENT_00_05_34_0030 = Pelas regras da Guerra do Santo Graal, só quem vencer no fim pode sair daqui.|É proibido sair antes disso.
 EVENT_00_05_34_0040 = Só uma pessoa vai sobreviver.|Todo mundo que você vê aqui é seu inimigo. Ou você mata, ou morre.
@@ -202,7 +202,7 @@ EVENT_00_05_36_0040 = Um grupo seleto de indivíduos que, além da habilidade t�
 EVENT_00_05_36_0050 = Esses somos nós, os hackers de Spiritrons. Os chamados magos da era moderna.
 EVENT_00_05_36_0060 = Magos da era moderna?!<Voice=SC_PLYR_EVENT_00_05_36_0060_A>|... A-ah, é?<Voice=SC_PLYR_EVENT_00_05_36_0060_B>
 EVENT_00_05_37_0010 = ...? Será que suas lembranças estão confusas?|Afinal, você também deveria fazer parte desse grupo...
-EVENT_00_05_37_0020 = Hackers de Spiritrons costumam invadir mundos diferentes do seu.|Preservar a própria identidade deveria ser uma de nossas especialidades...
+EVENT_00_05_37_0020 = Hackers de Spiritrons costumam invadir outros mundos.|Manter a própria identidade deveria ser|uma de nossas especialidades...
 EVENT_00_05_37_0030 = ... Você é uma pessoa estranha, singular.|Desde as preliminares, sua existência está encoberta por uma névoa...
 EVENT_00_05_37_0040 = Vou ler as estrelas de cada um, na devida ordem.|Tenho curiosidade de ver o que surgirá acima da sua cabeça.
 EVENT_00_05_38_0010 = ... Você é uma pessoa estranha, singular.|Desde as preliminares, sua existência está encoberta por uma névoa...
@@ -213,12 +213,12 @@ EVENT_00_05_39_0030 = Hihihi. É bom se preparar cedo para a luta,|mas, pelo men
 EVENT_00_05_39_0040 = Poder participar, enfim, daquela tão sonhada Guerra do Santo Graal...|Pensar no longo caminho até aqui não mexe com você?
 EVENT_00_05_39_0050 = A propósito, por qual rota você entrou?|Eu invadi pela rota UHX1148...
 EVENT_00_05_39_0060 = Rota?<Voice=SC_PLYR_EVENT_00_05_39_0060_A>|Invadiu?<Voice=SC_PLYR_EVENT_00_05_39_0060_B>|Não sei<Voice=SC_PLYR_EVENT_00_05_39_0060_C>
-EVENT_00_05_40_0010 = ... Entendo. Como sou sua <color=RED>inimiga</color>,|não vai me revelar nada a seu respeito.|Hihihi. Que perspicácia, Wizard.
+EVENT_00_05_40_0010 = ... Entendo. Como sou sua <color=RED>inimiga</color>,|não vai me revelar nada a seu respeito.|Hihihi. Você não dá brecha, hein, Wizard?
 EVENT_00_05_40_0020 = Nesse caso, vou seguir seu exemplo.|Contato desnecessário só abre brechas.
-EVENT_00_05_40_0030 = Adeus, Wizard. Você não deixa escapar nada, hein?|Não voltaremos a conversar.
-EVENT_00_05_41_0010 = Como sou sua <color=RED>inimiga</color>,|não vai me revelar nada a seu respeito.|Hihihi. Que perspicácia, Wizard.
+EVENT_00_05_40_0030 = Adeus, Wizard. Pelo visto, você não dá brecha mesmo.|Não temos mais o que conversar.
+EVENT_00_05_41_0010 = Como sou sua <color=RED>inimiga</color>,|não vai me revelar nada a seu respeito.|Hihihi. Você não dá brecha, hein, Wizard?
 EVENT_00_05_41_0020 = Nesse caso, vou seguir seu exemplo.|Contato desnecessário só abre brechas.
-EVENT_00_05_42_0010 = Termino de falar com alguns conhecidos e olho ao redor.<keywait>||Acho que já vi tudo. Só reconheci esses poucos rostos.
+EVENT_00_05_42_0010 = Termino de falar com alguns conhecidos e olho ao redor.<keywait>||Já devo ter percorrido o lugar inteiro. Só reconheci esses poucos rostos.
 EVENT_00_05_42_0020 = Aprendi algumas coisas sobre os tais Servos.<keywait>||Mas, quanto mais ouço, menos entendo.<keywait>||<color=RED>Wizard</color>, <color=RED>SE.RA.PH</color>, <color=RED>hacker de Spiritrons</color>...|Nunca ouvi esses termos. Não consigo acompanhar.
 EVENT_00_05_42_0030 = Pelo visto, terminou de conversar com seus conhecidos.|Também gravei bem o rosto dos Mestres que iremos enfrentar.
 EVENT_00_05_42_0031 = Pelo visto, conseguiu falar com seus conhecidos.|Só que agora eles também são nossos inimigos.
@@ -231,7 +231,7 @@ EVENT_00_05_42_0050 = É que...<Voice=SC_PLYR_EVENT_00_05_42_0050_A>|... Bom...<
 EVENT_00_05_42_0052 = Eu...<Voice=SC_PLYR_EVENT_00_05_42_0052_A>|... Bom...<Voice=SC_PLYR_EVENT_00_05_42_0052_B>
 EVENT_00_05_43_0010 = Pensando bem... quem sou eu?<keywait>||Afinal, por que entrei nessa tal Guerra do Santo Graal?|Tenho a impressão de que sumiram todas as lembranças do que vivi antes de chegar aqui.<keywait>||Se bem me lembro, a <color=BLUE>Fujimura-sensei</color> falou alguma coisa sobre devolver as lembranças...
 EVENT_00_05_43_0020 = Ora essa. Também ouvi dizer|que as lembranças apagadas voltariam assim que terminassem as preliminares, mas...
-EVENT_00_05_43_0021 = Sumiram todas, é?|Quando as preliminares acabam, as lembranças apagadas voltam.|Essa deveria ser uma das regras da Guerra do Santo Graal.
+EVENT_00_05_43_0021 = Sumiram todas? Ao fim das preliminares,|as lembranças apagadas voltam. Essa deveria ser|uma das regras da Guerra do Santo Graal.
 EVENT_00_05_43_0022 = Sumiram todas?|Normalmente, suas lembranças já teriam sido devolvidas no fim das preliminares...
 EVENT_00_05_43_0030 = Pelo visto, ainda não recuperou as lembranças de antes de entrar na guerra.|É natural que não saiba quem é.
 EVENT_00_05_43_0031 = Agora entendo por que você parece tão sem rumo.|Quem diria que não lhe devolveram suas lembranças,|as informações mais importantes para um Mestre...
@@ -255,7 +255,7 @@ EVENT_00_05_44_0051 = Pelo visto, a cerimônia de abertura vai começar.|Embora 
 EVENT_00_05_44_0052 = Parece que a cerimônia de abertura vai começar.|Quanto à sua memória, vamos entrar lá no meio|da cerimônia e reclamar com a administração.
 EVENT_00_05_44_0060 = Também quero ver os espetáculos que prepararam para a cerimônia.|Já que estamos aqui, por que não vamos?
 EVENT_00_05_44_0061 = Quanto à sua memória,|talvez o discurso de abertura nos dê alguma pista.|Se isso preocupa você, quer ir até lá?
-EVENT_00_05_44_0062 = De monstros eu entendo, viu?|Desta vez vou dar todo o meu apoio ao meu Mestre como um verdadeiro monstro das reclamações!
+EVENT_00_05_44_0062 = De monstros eu entendo, viu?|Pode contar comigo, Mestre! Na hora de reclamar, eu viro um monstro!
 EVENT_00_05_45_0010 = Assim se encerra a cerimônia de abertura. A primeira rodada começa <color=RED>amanhã</color>.
 EVENT_00_05_45_0020 = Matem-se à vontade. O Trono Seráfico acolherá apenas o mais forte dos desejos.
 EVENT_00_05_45_0030 = Ora, a tal cerimônia de abertura já acabou?|Sem canto nem dança?|Até o tédio tem limites!
@@ -283,7 +283,7 @@ EVENT_00_05_49_0020 = Não recuperei minhas lembranças<Voice=SC_PLYR_EVENT_00_0
 EVENT_00_05_50_0010 = ... Hum. Então houve uma falha na devolução|das suas lembranças?
 EVENT_00_05_50_0020 = Isso, porém, é impossível.|Já concluímos a devolução das lembranças|de todos os participantes.
 EVENT_00_05_50_0030 = Ainda que seu relato seja verdadeiro,|não há providência que a administração possa tomar.|Só lhe resta esperar que a memória volte naturalmente.
-EVENT_00_05_50_0040 = O <color=BLUE>Padre Kotomine</color> responde com secura, sem mover um músculo do rosto.|Um rosto que parece até artificial.<keywait>||Será que ele também é uma das IAs criadas para a administração|de que a <color=BLUE>Matou Sakura</color> falou na enfermaria?
+EVENT_00_05_50_0040 = O <color=BLUE>Padre Kotomine</color> responde com secura, sem mudar de expressão.|O rosto dele parece até artificial.<keywait>||Será que ele também é uma daquelas IAs da administração|de que a <color=BLUE>Matou Sakura</color> falou na enfermaria?
 EVENT_00_05_50_0050 = O que foi?|Se isso não lhe agrada, pode se retirar agora mesmo.
 EVENT_00_05_50_0060 = Evidentemente, terá de pagar o <color=RED>preço correspondente</color>.|O que me diz?|Deseja se retirar da Guerra do Santo Graal agora mesmo?
 EVENT_00_05_50_0070 = ... Vou ficar<Voice=SC_PLYR_EVENT_00_05_50_0070_A>|Vou pensar mais um pouco<Voice=SC_PLYR_EVENT_00_05_50_0070_B>|Vou me retirar<Voice=SC_PLYR_EVENT_00_05_50_0070_C>
@@ -299,10 +299,10 @@ EVENT_00_05_52_0050 = A mais completa escuridão cobre tudo à minha frente.<key
 EVENT_00_05_52_0060 = Minha consciência se esvai. As forças abandonam meu corpo.<keywait>||Meus olhos nunca mais voltaram a ver a luz.
 EVENT_00_05_53_0010 = O preço correspondente...|O tom de voz do <color=BLUE>Padre Kotomine</color> me dá um mau pressentimento e recuso a oferta por impulso.<keywait>||Há algo de assustador naqueles olhos sem brilho.|Como se a vida humana não lhe interessasse nem um pouco.
 EVENT_00_05_53_0050 = <center>O sol se pôs.
-EVENT_00_05_53_0060 = <center>Dirijam-se aos aposentos que lhes foram designados, o <color=RED>My Room</color>.
+EVENT_00_05_53_0060 = <center>Cada participante deve seguir para o seu quarto, o <color=RED>My Room</color>.
 EVENT_00_05_53_0070 = Hum. O dia acaba de chegar ao fim.
-EVENT_00_05_53_0080 = Por hoje, recolha-se aos seus aposentos, em "<color=RED>My Room</color>". A entrada é pelo elevador no fim do corredor.
-EVENT_00_05_53_0080_00 = Por hoje, recolha-se aos seus aposentos, em "<color=RED>My Room</color>". A entrada é pelo elevador no fim do corredor.
+EVENT_00_05_53_0080 = Por hoje, recolha-se ao seu <color=RED>My Room</color>. A entrada é pelo elevador no fim do corredor.
+EVENT_00_05_53_0080_00 = Por hoje, recolha-se ao seu <color=RED>My Room</color>. A entrada é pelo elevador no fim do corredor.
 EVENT_00_05_54_0010 = Continuamos sem saber o que houve com sua memória...|Bem, por ora, nada podemos fazer.
 EVENT_00_05_54_0011 = Pelo visto, quanto à sua memória,|não há nada a fazer por enquanto.
 EVENT_00_05_54_0012 = Continuamos sem saber o que houve com a sua memória...|Infelizmente, parece que não há nada que possamos fazer agora.
@@ -315,11 +315,11 @@ EVENT_00_05_55_0012 = O que houve, Mestre?|É... alguém que você conhece?
 EVENT_00_05_56_0010 = ... Hã?
 EVENT_00_05_56_0020 = Ué? Você é das preliminares...
 EVENT_00_05_56_0030 = Olha só, você passou nas preliminares?|Que surpresa. Achei que você ia ficar pelo caminho.
-EVENT_00_05_56_0040 = Mal nos encontramos e ele já vem sem dó.|Só podia ser o <color=BLUE>Matou Shinji</color>.<keywait>||Apesar do jeito grosseiro de falar, é o amigo com quem passei os dias na escola|e com quem até fui procurar as duas musas...<keywait>||É tanto o alívio de reencontrar um amigo|que, quando dou por mim, já estou apertando com força a mão dele entre as minhas.
-EVENT_00_05_56_0050 = M-mas o que é isso? Para!|Q-que vergonha...!
-EVENT_00_05_56_0060 = Bom, até que faz sentido você ter passado.|Se programaram a gente pra ser amigo,|é porque também deve estar entre os melhores Wizards do mundo.
+EVENT_00_05_56_0040 = Mal nos encontramos e ele já vem sem dó.|Só podia ser o <color=BLUE>Matou Shinji</color>.<keywait>||Apesar do jeito grosseiro de falar, é o amigo com quem passei os dias na escola|e com quem até fui procurar as duas musas...<keywait>||Sinto tanto alívio ao reencontrar meu amigo que, quando dou por mim,|já estou apertando a mão dele com força entre as minhas.
+EVENT_00_05_56_0050 = M-mas o que é isso? Para!|V-você me faz passar cada vergonha...
+EVENT_00_05_56_0060 = Bom, até faz sentido você ter passado nas preliminares.|Se escolheram você pra andar comigo, é porque também deve|estar entre os melhores Wizards do mundo.
 EVENT_00_05_56_0070 = Tá na cara que você não chega aos meus pés, mas até que foi divertido ser seu amigo.|Então acho que pelo menos um parabéns você merece.
-EVENT_00_05_56_0080 = E aí? O que foi?|Nas preliminares já dava pra ver de longe que você não sabia o que tava fazendo.|E agora parece que sabe menos ainda.
+EVENT_00_05_56_0080 = E aí? O que foi? Nas preliminares já dava pra ver|de longe que você não sabia o que tava fazendo.|E agora tá com mais cara de principiante ainda.
 EVENT_00_05_56_0090 = Parece que... perdi a memória<Voice=SC_PLYR_EVENT_00_05_56_0090_A>|Não consigo lembrar de nada...<Voice=SC_PLYR_EVENT_00_05_56_0090_B>|... Não tá exagerando um pouco?<Voice=SC_PLYR_EVENT_00_05_56_0090_C>
 EVENT_00_05_57_0010 = Hahaha! Foi mal, foi mal.|Só falei a verdade, mas, se te incomodou, peço desculpas.
 EVENT_00_05_57_0020 = ... E aí? Aconteceu alguma coisa?
@@ -329,8 +329,8 @@ EVENT_00_05_58_0020 = Só porque perdeu a memória, não vá contar comigo, hein
 EVENT_00_05_58_0030 = Cada um invade a SE.RA.PH por conta própria.|Aqui não tem ninguém com quem contar.|Cada participante é obrigado a lutar sozinho.
 EVENT_00_05_58_0040 = A Guerra do Santo Graal é o que há de melhor|nesse tipo de jogo.|Alguém sem memória só atrapalha, mas...
 EVENT_00_05_58_0050 = Já que chegou até aqui, por que não entra,|perde e vai pra casa?|Pode até render uma boa lembrança.
-EVENT_00_05_58_0060 = Nem se preocupa, o título já é meu.|Quando eu conseguir o Santo Graal, até deixo você tocar nele.|Em consideração à amizade que programaram pra gente.
-EVENT_00_05_58_0070 = Quem é aquele almofadinha?|Como ousa falar com tamanha grosseria com meu Mestre?|Sei que é infantil de minha parte, mas isso não posso deixar passar.
+EVENT_00_05_58_0060 = Nem se preocupa, o título já é meu.|Quando eu conseguir o Santo Graal, até deixo você tocar nele.|Pela nossa velha amizade de mentira.
+EVENT_00_05_58_0070 = Quem é aquele bonitão? Como ousa tratar|meu Mestre com tamanha grosseria? Sei que é infantil|de minha parte, mas isso não posso deixar passar!
 EVENT_00_05_58_0071 = ... <color=BLUE>Matou Shinji</color>, é?|Pelo visto, há rostos que não mudam,|não importa onde se esteja.
 EVENT_00_05_58_0072 = Grrr! Aquele sujeito de camisa aberta!|Quem ele pensa que é pra insultar meu Mestre?!
 EVENT_00_05_58_0080 = Falar tudo o que lhe vem à cabeça...|Que falta de arte!|Vejo que há muito a corrigir naquele homem.
@@ -350,8 +350,8 @@ EVENT_00_05_60_0011 = Que quarto desolador. Talvez faça falta uma coisa ou outr
 EVENT_00_05_60_0012 = Então este é o My Room? Que lugarzinho sem graça!|Isto aqui é uma solitária ou o quê?
 EVENT_00_05_60_0020 = Bem, há certo encanto nisso.|Quanto mais sóbrio o quarto, maior o prazer de decorá-lo.|Hei de tingir estes aposentos com as minhas cores!
 EVENT_00_05_60_0021 = Seria bom se continuássemos vencendo|até nos apegarmos a este quarto miserável,|não acha, Mestre?
-EVENT_00_05_60_0022 = Este é o nosso precioso cantinho, onde vamos cultivar nosso amor.|Aos poucos, decore este quarto tão sem graça do seu jeito, Mestre!
-EVENT_00_05_60_0030 = Sabe o que percebi no nosso passeio pela igreja?|O quanto você ignora.
+EVENT_00_05_60_0022 = É neste cantinho tão especial que vamos cultivar|nosso amor. Mestre, vá decorando este quarto|tão sem graça do jeitinho que você gosta!
+EVENT_00_05_60_0030 = Sabe o que percebi no nosso passeio pela igreja?|Como você sabe pouco!
 EVENT_00_05_60_0031 = Observei você na igreja. Pelo visto,|falta até o mais básico. A situação é séria.|Você ainda nem subiu no ringue.
 EVENT_00_05_60_0032 = Pois é... Fomos reclamar com aquele padre dissimulado,|mas a sua memória continua na mesma, não é?
 EVENT_00_05_60_0040 = Não gosto de preâmbulos.|Mas, para desfrutar plenamente de um espetáculo,|convém saber de antemão do que se trata.
@@ -406,7 +406,7 @@ EVENT_00_05_61_0162 = <center>Saber usa espada, Lancer usa lança...|<center>Bas
 EVENT_00_05_61_0170 = Aliás, dizem que não há Servo melhor que um Saber.
 EVENT_00_05_62_0010 = Excelente.|Basta que saiba que, entre todos os Servos,|Saber é o melhor.
 EVENT_00_05_62_0011 = Então está tudo bem.|Isso nos poupa tempo.
-EVENT_00_05_62_0012 = Hehe, peço desculpas.|Subestimei a capacidade de compreensão do meu Mestre.
+EVENT_00_05_62_0012 = Hehe, perdão, Mestre.|Eu subestimei a sua inteligência.
 EVENT_00_05_63_0012 = Por falar nisso, talvez você me ache meio chatinha por perguntar uma coisa dessas, mas...
 EVENT_00_05_63_0020 = Pois bem, uma pergunta sem aviso prévio.|Nem preciso dizer qual é a minha classe, preciso?
 EVENT_00_05_63_0021 = Agora uma pergunta para você. Qual acha que é a minha classe?|Consegue deduzir só de olhar para os meus trajes?
@@ -423,7 +423,7 @@ EVENT_00_05_64_0021_00 = Por ora, basta me chamar pelo nome da classe, <color=RE
 EVENT_00_05_64_0022 = Minha classe é <color=RED>Caster</color>. Sou um Servo que usa maldições e se destaca nos ataques à distância. Por favor, me chame pelo nome da classe!
 EVENT_00_05_65_0010 = Ora, parece que seu raciocínio anda um pouco lento. Acabou de acordar? Que outra coisa eu poderia ser além de Saber?
 EVENT_00_05_65_0011 = Não, infelizmente não sou Lancer.|Se pareço um daqueles homens imponentes|que brandem uma lança, até que me sinto honrado.
-EVENT_00_05_65_0012 = Hein?! Eu pareço uma personagem que só tem músculos?|Se é assim, você entendeu tudo errado...!
+EVENT_00_05_65_0012 = Hein?! Eu tenho cara de quem é só músculo?!|Se é isso que você acha, me entendeu muito mal...!
 EVENT_00_05_65_0020 = Mas eu, Rider? Orgulho-me de não ficar atrás de ninguém na condução de uma biga, mas detesto aquilo. Dói o traseiro!
 EVENT_00_05_65_0022 = Prefiro lançar maldições a fazer musculação.|Sou uma intelectual de carteirinha, contra o culto aos músculos...
 EVENT_00_05_65_0030 = Seja como for, eu, seu Servo, pertenço à classe Saber,|considerada a melhor de todas.
@@ -431,8 +431,8 @@ EVENT_00_05_65_0031 = Minha verdadeira classe é Archer. Estou classificado entr
 EVENT_00_05_65_0031_00 = Por ora, basta me chamar pelo nome da classe, Archer. É uma espécie de tradição da Guerra do Santo Graal.
 EVENT_00_05_65_0032 = Minha classe é Caster. Sou um Servo que usa maldições e se destaca nos ataques à distância. Por favor, me chame pelo nome da classe!
 EVENT_00_05_66_0010 = Hum. Aprecio a sinceridade, mas faça um pequeno esforço para pensar. Que outra coisa eu poderia ser além de Saber?
-EVENT_00_05_66_0011 = Hum. A resposta não inspira muita confiança, mas ter a franqueza de admitir|que não sabe é uma qualidade importante para quem quer ficar mais forte.
-EVENT_00_05_66_0012 = Ah! Você confundiu completamente o meu tipo!|Será que eu falei demais|em maldições e espíritos?
+EVENT_00_05_66_0011 = Hum. Isso não inspira muita confiança.|Mas, para ficar mais forte, é essencial|ter a franqueza de admitir o que não se sabe.
+EVENT_00_05_66_0012 = Ah! Que ideia errada você faz de mim!|Será que eu falei demais|em maldições e espíritos?
 EVENT_00_05_66_0022 = Posso até gostar de uma boa intriga,|mas de sombria eu não tenho nada.|Sou mais do tipo alegre, extrovertida até demais!
 EVENT_00_05_66_0030 = Pois é. Eu, seu Servo, pertenço à classe Saber,|considerada a melhor de todas.
 EVENT_00_05_66_0031 = Então eu mesmo vou revelar. Minha verdadeira classe é Archer. Lembre-se disso.
@@ -446,7 +446,7 @@ EVENT_00_05_67_0021 = Ainda não<Voice=SC_PLYR_EVENT_00_05_67_0021_A>|Me explica
 EVENT_00_05_67_0022 = Ainda não<Voice=SC_PLYR_EVENT_00_05_67_0022_A>|Me explica de novo<Voice=SC_PLYR_EVENT_00_05_67_0022_B>|Com certeza!<Voice=SC_PLYR_EVENT_00_05_67_0022_C>
 EVENT_00_05_68_0010 = Umu. Antes de mais nada, um aviso.|Eu mesma sei pouco sobre esta Guerra do Santo Graal.|Tudo o que sei é de ouvir dizer. Perdoe-me por isso.
 EVENT_00_05_68_0011 = Muito bem. Eu também não sei tudo|sobre a Guerra do Santo Graal,|mas vou lhe contar o que sei.
-EVENT_00_05_68_0020 = Para começar, sabe o que é o <color=RED>Santo Graal</color>, presumo?|Aquele cálice que, segundo se conta, recolheu o sangue de um ser venerável|e é capaz de realizar qualquer desejo.
+EVENT_00_05_68_0020 = Sabe o que é o <color=RED>Santo Graal</color>, presumo?|Dizem que nele se colheu o sangue de um ser venerável|e que ele realiza todo e qualquer desejo.
 EVENT_00_05_68_0021 = Vejamos. Será melhor começar explicando o que é o <color=RED>Santo Graal</color>?
 EVENT_00_05_68_0022 = Mestre, já ouviu falar do <color=RED>Santo Graal</color>?|Aquele que dizem ter recolhido o sangue de um ser venerável e que realiza qualquer desejo...
 EVENT_00_05_68_0030 = O Santo Graal... Se bem me lembro,|é uma espécie de símbolo que aparece com frequência nas lendas da Europa Ocidental.<keywait>||Uma <color=RED>relíquia sagrada</color> famosa pelas histórias do rei Artur e sua busca.|Um tesouro lendário capaz de realizar qualquer milagre...<keywait>||Acho que era isso.
@@ -461,16 +461,16 @@ EVENT_00_05_68_0061 = A Guerra do Santo Graal deste mundo é uma imitação daqu
 EVENT_00_05_68_0062 = Mas tudo bem! Se tiver o poder de realizar desejos,|mesmo uma imitação merece, sem dúvida,|o nome de Santo Graal.
 EVENT_00_05_68_0070 = Dizem que você e os demais participantes são Wizards.|Magos de uma nova geração, ainda dignos desse nome mesmo nesta era em que a magia se extinguiu.
 EVENT_00_05_68_0071 = Uma das grandes diferenças é que os participantes|não são magos.
-EVENT_00_05_68_0072 = Pode até ter se esquecido, Mestre, mas você também|veio a este mundo em busca do Santo Graal.|Você tem todo o direito de se chamar Wizard...
+EVENT_00_05_68_0072 = Pode até ter se esquecido, Mestre, mas você também|veio a este mundo em busca do Santo Graal.|Você é um Wizard de verdade...
 EVENT_00_05_68_0080 = É natural que sejam eles a participar desta nova Guerra do Santo Graal na condição de Mestres,|cada um à frente de seu Servo.
 EVENT_00_05_68_0081 = É inevitável, já que a magia se extinguiu.|Em seu lugar, temos os hackers,|que dominam a magia moderna, o hacking.
 EVENT_00_05_68_0082 = Hoje em dia, a boa e velha magia já se extinguiu.|No lugar dela, você domina a magia de ponta, o hacking!|É a nova geração de magos!
-EVENT_00_05_68_0090 = Foi o que a <color=BLUE>Rani</color> disse. Todos os participantes da Guerra do Santo Graal|são hackers da mais alta categoria.<keywait>||Vivemos numa época em que tanta coisa é criada e administrada com dados.|Se um hacker desse nível consegue controlar qualquer fenômeno com suas habilidades...<keywait>||Talvez se possa até chamar isso de Magia Verdadeira.|Nesse caso, é natural que chamem esses hackers de Wizards.
-EVENT_00_05_68_0100 = Magia Verdadeira e magia se parecem, mas são coisas distintas...|Bem, deixemos isso de lado. Em linhas gerais, compreendeu bem.
+EVENT_00_05_68_0090 = Se bem me lembro, a <color=BLUE>Rani</color> disse que só hackers de elite|participam da Guerra do Santo Graal.<keywait>||Hoje, tanta coisa é criada e gerida com dados...|E se um hacker desses puder controlar tudo ao redor?<keywait>||Talvez até dê para chamar isso de Magia Verdadeira.|Faz sentido chamarem esses hackers de Wizards.
+EVENT_00_05_68_0100 = Magia Verdadeira e magia se parecem,|mas são coisas distintas... Bem, deixemos isso de lado.|Em linhas gerais, compreendeu bem.
 EVENT_00_05_68_0101 = Há uma distinção entre Magia Verdadeira e magia,|mas vamos deixar isso de lado.|Em linhas gerais, você entendeu.
 EVENT_00_05_68_0102 = Magia Verdadeira e magia são coisas diferentes, sabe...|Mas se a gente for se preocupar com cada detalhe, já era!|Do jeito que você entendeu está ótimo!
 EVENT_00_05_68_0110 = Esta Guerra do Santo Graal parece ter suas próprias regras,|mas, em suma, basta continuar vencendo.|É só isso. Simples, não?
-EVENT_00_05_68_0111 = Uma série de combates um contra um. Quem ficar de pé até o fim chega ao Santo Graal.|Vitória ou derrota.|Não dá para abandonar a disputa no meio.
+EVENT_00_05_68_0111 = São duelos, um após o outro. Quem ficar de pé|até o fim chega ao Santo Graal. Vitória ou derrota.|Não se pode desistir no meio do caminho.
 EVENT_00_05_68_0112 = Cada Wizard, ao lado do Servo que comanda,|enfrenta um adversário num duelo.|Quem perde fica sem os <color=RED>Selos de Comando</color> e sai da disputa...
 EVENT_00_05_68_0120 = E então? Já compreende o que é a Guerra do Santo Graal?
 EVENT_00_05_68_0121 = Essa é a Guerra do Santo Graal.|Parece mais um duelo do que uma guerra,|mas é tão simples que dá para entender de imediato, não acha?
@@ -486,7 +486,7 @@ EVENT_00_05_70_0011 = Entendo. Bem que tentei explicar da maneira mais simples p
 EVENT_00_05_70_0012 = Também não tem problema!|É só ir aprendendo aos pouquinhos comigo daqui pra frente!
 EVENT_00_05_71_0010 = Entendo. Ótimo, então.|Poderá aprender os pormenores das regras à medida que precisar deles.
 EVENT_00_05_71_0011 = Entendo. Nesse caso, tudo bem.|Vá aprendendo os detalhes das regras conforme precisar.
-EVENT_00_05_71_0012 = Aaah, adorei o entusiasmo!|Com um Mestre tão inteligente, nem precisava de todo esse preâmbulo. ☆
+EVENT_00_05_71_0012 = Aaah, adorei o entusiasmo!|Com um Mestre tão inteligente, podia ter pulado a introdução! ☆
 EVENT_00_05_71_0012_00 = Era isso que eu tinha pra explicar, Mestre.|Tem mais alguma coisa que queira saber?
 EVENT_00_05_71_0012_01 = Essas orelhas são de verdade?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_A>|Essa cauda é de verdade?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_B>|Você é uma raposa?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_C>
 EVENT_00_05_71_0012_02 = Sim! As orelhas e a cauda são partes naturais do meu corpo.|Nada de imitação, nada de cosplay!
@@ -549,26 +549,26 @@ EVENT_00_05_78_0041_00 = Mas...<Voice=SC_PLYR_EVENT_00_05_78_0041_00_A>|Posso co
 EVENT_00_05_78_0042_00 = Pois bem, Mestre, agora tenho uma coisa séria|e superimportante pra dizer.
 EVENT_00_05_78_0050 = Além do mais, não há Servo que me supere.|Sou sua companheira. Pode contar comigo à vontade.
 EVENT_00_05_78_0051 = Se for difícil acreditar, tudo bem.|Eu mesmo tenho certa aversão a quem sai por aí|dizendo "confie em mim" com a maior facilidade.
-EVENT_00_05_78_0052 = Não tenho paciência pra joguinhos e de ficar sondando os outros.|Então vou dizer logo com todas as letras.
+EVENT_00_05_78_0052 = Sinceramente, não tenho paciência pra joguinhos nem pra ficar sondando os outros.|Então vou dizer logo com todas as letras.
 EVENT_00_05_78_0060 = Pode me chamar de <color=RED>Saber</color>.|Só Saber, sem cerimônia. Você é meu Mestre,|por isso lhe concedo esse privilégio.
 EVENT_00_05_78_0061 = Cada um decide por si em que acreditar.|Por isso, também não pretendo dizer "confie em mim".
 EVENT_00_05_78_0061_00 = Mas, se for possível...
 EVENT_00_05_78_0062_00 = Eu... gosto de você, Mestre.|E é amor mesmo, viu? Amor com A maiúsculo!
 EVENT_00_05_78_0070 = Sei que tem seus receios, mas tranquilize-se. Somaremos vitórias lado a lado até conquistarmos o Santo Graal.|Vamos nos divertir a valer!
-EVENT_00_05_78_0071 = Queria que ao menos tentasse confiar em mim.|Como Servo, vou proteger meu Mestre com todas as minhas forças.|E, como companheiro, nunca vou deixar que se sinta só.
+EVENT_00_05_78_0071 = Tente ao menos confiar em mim. Como Servo,|protegerei meu Mestre com todas as minhas forças.|E, como companheiro, nunca vou deixar que se sinta só.
 EVENT_00_05_78_0072 = Hein?!<Voice=SC_PLYR_EVENT_00_05_78_0072_A>|<honorific m=O que deu em você de repente? f=O que foi isso de repente?><Voice=SC_PLYR_EVENT_00_05_78_0072_B>|Você me diz isso assim, do nada?!<Voice=SC_PLYR_EVENT_00_05_78_0072_C>
 EVENT_00_05_78_0080 = A garota diz isso com um sorriso.<keywait>||Há sempre um quê de arrogância nas palavras dela,|mas, se prestar atenção, tudo o que ela diz é otimista.<keywait>||Sinto que esse otimismo me dá certo alento, mas...
 EVENT_00_05_78_0081 = O <color=BLUE><servant_rank></color> faz essa promessa com ternura no olhar.<keywait>||Até agora, ele sempre falou com um certo ar de superioridade, mas, nos olhos e na voz dele,|sinto uma firmeza e uma bondade genuínas.<keywait>||Tenho a impressão de que posso confiar|no que ele diz, mas...
 EVENT_00_05_78_0082 = Entendo a confusão que dá ouvir uma coisa dessas de alguém que você acabou de conhecer.|Mas, de verdade, é isso que eu sinto.
-EVENT_00_05_78_0082_00 = A seleção dos Servos leva em conta a compatibilidade com o Mestre.|Mas o que decide mesmo, no fim,|é quem o Mestre escolhe invocar.
+EVENT_00_05_78_0082_00 = Primeiro, os Servos são escolhidos pela afinidade|com o Mestre. Mas, no fim das contas, o que vale|é quem o Mestre decide invocar.
 EVENT_00_05_78_0082_01 = Isso mesmo! Nosso encontro é obra do destino.|O fio vermelho me une a você, Mestre, e é meu dever|te amar e te dar todo o meu apoio!
 EVENT_00_05_78_0082_02 = Então, preocupações desnecessárias? Não, obrigada! Vamos derrotar todos esses adversários poderosos e pôr as mãos no Santo Graal!
-EVENT_00_05_78_0082_03 = <honorific m=T-tá f=S-sim><Voice=SC_PLYR_EVENT_00_05_78_0082_03_A>|Você fala como se fosse tão fácil...<Voice=SC_PLYR_EVENT_00_05_78_0082_03_B>|Mas ainda estou com receio<Voice=SC_PLYR_EVENT_00_05_78_0082_03_C>
+EVENT_00_05_78_0082_03 = <honorific m=T-tá f=S-sim><Voice=SC_PLYR_EVENT_00_05_78_0082_03_A>|Você diz isso com tanta facilidade...<Voice=SC_PLYR_EVENT_00_05_78_0082_03_B>|Mas ainda estou com receio<Voice=SC_PLYR_EVENT_00_05_78_0082_03_C>
 EVENT_00_05_78_0082_04 = É verdade. No fim das contas, palavras são só palavras.|Por mais que eu fale de amor e destino,|talvez não consiga convencer você.
 EVENT_00_05_78_0082_05 = Por isso, vou provar nesta Guerra do Santo Graal|o quanto amo você, Mestre!
 EVENT_00_05_78_0082_06 = A <color=BLUE><servant_rank></color> diz isso olhando bem nos meus olhos, mas...<keywait>||Como ela mesma disse, ouvir isso de uma mulher|com orelhas de bicho que acabei de conhecer não me convence nem um pouco.<keywait>||Além do mais, no momento, tenho algo mais urgente com que me preocupar do que essa declaração repentina.
-EVENT_00_05_78_0090 = Participar dessa tal Guerra do Santo Graal sem nem ter recuperado a memória?<keywait>||Por mais que me digam que o Santo Graal realiza desejos e que meu Servo é minha companheira,|nada disso parece real.
+EVENT_00_05_78_0090 = Participar dessa tal Guerra do Santo Graal sem nem ter recuperado a memória?<keywait>||Dizem que o Santo Graal realiza desejos e que a Saber, meu Servo, é minha parceira,|mas nada disso parece real.
 EVENT_00_05_78_0091 = Participar dessa tal Guerra do Santo Graal sem nem ter recuperado a memória?<keywait>||Dizem que o Santo Graal realiza desejos e que devo lutar tendo meu Servo como parceiro,|mas ainda não consigo assimilar nada disso.
 EVENT_00_05_78_0092 = Participar dessa tal Guerra do Santo Graal sem nem ter recuperado a memória?<keywait>||Dizem que o Santo Graal realiza desejos e que devo enfrentar os inimigos ao lado do meu Servo,|mas nada disso faz sentido para mim.
 EVENT_00_05_78_0100 = Mas...<keywait>||Queira eu ou não, parece que a tal primeira rodada começa amanhã.<keywait>||O que vai acontecer comigo agora,|no meio de uma guerra em que nem lembro de ter entrado...?
-EVENT_00_05_78_0102 = Mas...<keywait>||Queira eu ou não, parece que a primeira rodada começa amanhã.<keywait>||Fui parar numa guerra de que nem me lembro. E essa garota que se diz meu Servo já se apaixonou por mim...|O que vai ser de mim agora?
+EVENT_00_05_78_0102 = Mas...<keywait>||Queira eu ou não, parece que a primeira rodada começa amanhã.<keywait>||Nem me lembro de ter entrado nesta guerra e a garota que se diz meu Servo já está cheia de amores por mim...|O que vai ser de mim agora?

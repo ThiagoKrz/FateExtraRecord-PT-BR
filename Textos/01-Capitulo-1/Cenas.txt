@@ -6,13 +6,13 @@ SCENE_01_0310_0010 = Ah, é?
 SCENE_01_0310_0020 = Então meu adversário na primeira rodada...
 SCENE_01_0310_0030 = é você?
 SCENE_01_0320_0010 = Ora, ora, Shinjiii...
-SCENE_01_0320_0020 = Essa é uma das poucas amizades que você tem, né?
+SCENE_01_0320_0020 = Vocês são amigos, né? E olha que você tem poucos!
 SCENE_01_0320_0030 = E você ainda vai arrumar briga?
 SCENE_01_0320_0040 = Opa!
 SCENE_01_0320_0050 = Bom, vou te dizer...
 SCENE_01_0320_0060 = É verdade que esse adversário não tem muita graça.
 SCENE_01_0320_0070 = Eu gosto é de coisa mais espalhafatosa!
-SCENE_01_0320_0080 = Quem surge dizendo isso é uma mulher.<keywait>||A força que a envolve é bem diferente da minha e da do <color=BLUE>Shinji</color>.<keywait>||Será que... Ela deve ser um Servo, como <color=BLUE><servant_rank></color>!
+SCENE_01_0320_0080 = Quem surge dizendo isso é uma mulher.<keywait>||A força que a envolve é bem diferente da minha e da do <color=BLUE>Shinji</color>.<keywait>||Será que... Ela deve ser uma Serva, como <color=BLUE><servant_rank></color>!
 SCENE_01_0320_0090 = Basta de insolência.
 SCENE_01_0320_0091 = Que maneira de falar, hein?
 SCENE_01_0320_0092 = Mas que pessoa mal-educada você é, hein?
@@ -53,7 +53,7 @@ SCENE_01_0370_0010 = E aí, já se preparou pra ir à falência?
 SCENE_01_0370_0020 = Vamos gastar tudo até o último centavo, e em grande estilo!
 SCENE_01_0370_0030 = Chegou a hora da decisão.
 SCENE_01_0370_0031 = A batalha já começou.
-SCENE_01_0370_0032 = Por maltratar meu Mestre quando ainda|nem sabia para que lado ir...
+SCENE_01_0370_0032 = Por maltratar meu Mestre quando mal sabia|pra que lado ir...
 SCENE_01_0370_0040 = Pois bem! Dancemos com todo o esplendor!
 SCENE_01_0370_0041 = Desculpe, mas vou lutar a sério.
 SCENE_01_0370_0042 = ...vou retribuir com uma porção extra!
@@ -83,14 +83,14 @@ SCENE_01_0380_0220 = Droga, me salva! Me ajuda!
 SCENE_01_0380_0230 = Eu só tenho...
 SCENE_01_0380_0230_01 = ...oito anos, sabia?!
 SCENE_01_0380_0240 = Eu ainda não quero morrer num lugar des...
-SCENE_01_0380_0250 = ... Sumiu.|A pessoa que se chamava <color=BLUE>Matou Shinji</color>.|Sua alma, sua existência. Tudo.<keywait>||Sem deixar um único vestígio. Só restamos|eu e <color=BLUE><servant_rank></color>.<page>||||E foi assim que terminou|a primeira rodada da Guerra do Santo Graal.
+SCENE_01_0380_0250 = ... Desapareceu.|A pessoa que atendia pelo nome de <color=BLUE>Matou Shinji</color>.|Sua alma, sua própria existência. Tudo.<keywait>||Não ficou um vestígio sequer.|Só restamos eu e <color=BLUE><servant_rank></color>.<page>||||Assim terminou a primeira rodada|da Guerra do Santo Graal.
 SCENE_01_8010_0010 = Está tudo bem?
 SCENE_01_8010_0020 = Não se machucou, certo?
 SCENE_01_8010_0030 = Você não se machucou, né?!
 SCENE_01_9010_0010 = Até que você veio mesmo, em vez de fugir.
 SCENE_01_9010_0020 = Ah, é?
 SCENE_01_9020_0010 = Hã? Como assim, lutar a sério?
-SCENE_01_9030_0010 = ... Lá vão os dois se cutucar de novo.<keywait>||Pelo que ouvi, o que determina a escolha de Mestre e Servo é a afinidade.<keywait>||Então, no caso do <color=BLUE>Shinji</color>, a parceira ideal para lutar a seu lado|deve ser essa mulher cheia de energia.
+SCENE_01_9030_0010 = ... Lá vão os dois se cutucar de novo.<keywait>||Dizem que Mestre e Servo são escolhidos pela afinidade entre os dois.<keywait>||Então, para o <color=BLUE>Shinji</color>, a pessoa ideal para lutar a seu lado|deve ser essa mulher cheia de energia.
 SCENE_01_9030_0030 = Ei, para com isso!
 SCENE_01_9030_0030_01 = Hahaha!
 SCENE_01_9040_0010 = Vamos lá, é a sua vez!

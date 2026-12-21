@@ -1,13 +1,13 @@
 EVENT_01_07_01_0010 = Sétimo dia da primeira rodada da Guerra do Santo Graal.<keywait>||Só cheguei até aqui com a ajuda de <color=BLUE><servant_rank></color>.<keywait>||Chegou o dia da Batalha Decisiva.|Um de nós vai sair de cena hoje: eu ou <color=BLUE>Shinji</color>.
 EVENT_01_07_02_0010 = Enfim chegou o dia.|Como se sente, Maestro?
-EVENT_01_07_02_0011 = Chegou a hora.|O que me diz, Mestre? Está com garra?
+EVENT_01_07_02_0011 = Chegou a hora, Mestre. Como anda o ânimo pra luta?
 EVENT_01_07_02_0012 = Mestre, chegou o grande dia.|Como está o ânimo pra Batalha Decisiva?
 EVENT_01_07_02_0020 = Tô com tudo!<Voice=SC_PLYR_EVENT_01_07_02_0020_A>|Pensando bem, não tô no clima...<Voice=SC_PLYR_EVENT_01_07_02_0020_B>
-EVENT_01_07_03_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Ainda mais contra <color=BLUE>Shinji</color>.<keywait>||Em vez de perder e aturar aquela cara de convencido,|prefiro fazer o sujeito engolir a pose.
+EVENT_01_07_03_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Ainda mais contra o <color=BLUE>Shinji</color>.<keywait>||Em vez de perder e aturar aquela cara de convencido,|quero dar um banho nele e ver se perde a pose.
 EVENT_01_07_03_0020 = Umu, umu. Esse é o espírito!|Vejo que não lhe falta disposição.
 EVENT_01_07_03_0021 = Heh, gostei de ver.|Com essa garra, já temos o bastante.
-EVENT_01_07_03_0022 = Assim é que se fala! Vamos fazer ele engolir a pose!|Que ele faça cem, mil bolhinhas!
-EVENT_01_07_04_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Só que é contra <color=BLUE>Shinji</color>.<keywait>||Já decidi lutar, mas daí a dizer|que estou morrendo de vontade...
+EVENT_01_07_03_0022 = Assim é que se fala! Um banho só? Cem, mil!|Quero ver esse sujeito coberto de bolhas!
+EVENT_01_07_04_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Só que é contra o <color=BLUE>Shinji</color>.<keywait>||Já decidi lutar, mas daí a dizer|que estou morrendo de vontade...
 EVENT_01_07_04_0020 = Hum, é mesmo? Pois eu já mal posso esperar|para lutar naquele grande palco.
 EVENT_01_07_04_0021 = Entendo... É a sua primeira Batalha Decisiva.|Normal ficar em dúvida, mas...
 EVENT_01_07_04_0022 = É, empolgação demais às vezes atrapalha.|A gente gasta energia à toa e nada sai direito.|Vai ver é até melhor ir mais de boa.
@@ -26,7 +26,7 @@ EVENT_01_07_05_0030_05 = Umu. Aguardemos a convocação da organização.
 EVENT_01_07_05_0030_05_00 = Triiiim!|O telefone antigo no quarto começa a tocar do nada.<keywait>||Será que é agora...?
 EVENT_01_07_05_0030_06 = Entendo. Então me avise|quando estiver tudo pronto.
 EVENT_01_07_05_0031_00 = Hum. Parece que ainda dá tempo|de nos preparar para a Batalha Decisiva.
-EVENT_01_07_05_0031_01 = <color=RED>Rever o equipamento</color>, <color=RED>repor as provisões</color>, <color=RED>Reflexo da Alma</color>... Ainda deve ter algum preparativo que falta.
+EVENT_01_07_05_0031_01 = <color=RED>Rever o equipamento</color>, <color=RED>repor as provisões</color>, <color=RED>Reflexo da Alma</color>... Ainda temos o que fazer antes da batalha.
 EVENT_01_07_05_0031_02 = Quando terminar os últimos preparativos, é só me chamar.
 EVENT_01_07_05_0031_03 = E então, Mestre? Tudo pronto para a Batalha Decisiva?
 EVENT_01_07_05_0031_05 = Ótimo. Agora é esperar a organização chamar.
@@ -68,7 +68,7 @@ EVENT_01_07_15_0020 = Ah, é mesmo. Levar tudo a sério demais|é a única coisa
 EVENT_01_07_15_0030 = Já pensava isso lá na escola:|você não sabe se tocar mesmo, né?|E olha que eu me dei ao trabalho de te avisar.
 EVENT_01_07_15_0040 = Foi mal, mas você não ganha de mim.|Vai perder de qualquer jeito.|Devia ter desistido logo.
 EVENT_01_07_15_0050 = Só dá pra saber tentando.<Voice=SC_PLYR_EVENT_01_07_15_0050_A>|Por que quer tanto que eu desista?<Voice=SC_PLYR_EVENT_01_07_15_0050_B>|Como você fala, hein?<Voice=SC_PLYR_EVENT_01_07_15_0050_C>
-EVENT_01_07_16_0010 = ...Hã? Que papo é esse? Olha a diferença de nível.|Nem na escola você me ganhou uma vez sequer.
+EVENT_01_07_16_0010 = ... Hã? Que papo é esse? Olha a diferença de nível.|Nem na escola você me ganhou uma vez sequer.
 EVENT_01_07_16_0020 = Já te falei um monte de vezes.|Não importa quanto alguém comum se esforce.|Não vai alcançar quem nasceu com talento.
 EVENT_01_07_17_0010 = Como assim, por quê?|Porque eu tô com pena de você!
 EVENT_01_07_17_0020 = É crueldade fazer alguém lutar sabendo que vai perder.|A organização devia fazer direito a sincronização de níveis.|Jogo injusto não tem graça.
@@ -81,10 +81,10 @@ EVENT_01_07_19_0050 = Pode falar.<Voice=SC_PLYR_EVENT_01_07_19_0050_A>|Prefiro n
 EVENT_01_07_20_0010 = Hahaha! Escolha inteligente. É assim que se faz!
 EVENT_01_07_21_0010 = Ué? Pra que ficar tão na defensiva? Poxa, somos amigos.|Vai, vou te contar mesmo assim.
 EVENT_01_07_22_0010 = Até fico meio sem jeito de tocar no assunto, mas...
-EVENT_01_07_22_0020 = ...Escuta. Você não topa perder de propósito?
+EVENT_01_07_22_0020 = ... Escuta. Você não topa perder de propósito?
 EVENT_01_07_22_0030 = Pra que desperdiçar? Todo mundo sabe que eu ganho de lavada.|Mesmo assim, vou gastar um tiquinho de energia mágica.
 EVENT_01_07_22_0040 = Em combate, o segredo é guardar forças.|Se eu já tenho a vitória garantida,|pra que gastar uma carta à toa?
-EVENT_01_07_22_0050 = Ora, ora! Olha quem fala, <color=BLUE>Shinjiii</color>!|Você torrou energia mágica a torto e a direito. Até parece!
+EVENT_01_07_22_0050 = Ora, ora! Ouvir isso de você, <color=BLUE>Shinjiii</color>,|que torrou energia mágica a torto e a direito... Que poder de persuasão!
 EVENT_01_07_22_0060 = C-cala a boca! Fica quieta!
 EVENT_01_07_22_0070 = Pensa bem! Se você perder de propósito,|eu poupo minhas forças e você sai sem apanhar!
 EVENT_01_07_22_0080 = E aí? É pura lógica!|Você e esse seu Servo de quinta|saem ganhando se me derem uma mão, né?
@@ -92,18 +92,18 @@ EVENT_01_07_22_0090 = Daí eu não preciso te machucar à toa.|Porque, se for lu
 EVENT_01_07_22_0100 = Já sei! Vou ser tão bonzinho que até divido o prêmio do campeão com você.|Só quero o título mesmo.
 EVENT_01_07_22_0110 = E aí? Proposta dos sonhos, né?|Amigo dá a mão e ajuda o outro a seguir em frente!
 EVENT_01_07_22_0120 = Nem pensar!<Voice=SC_PLYR_EVENT_01_07_22_0120_A>|... (Fico sem palavras.)<Voice=SC_PLYR_EVENT_01_07_22_0120_B>
-EVENT_01_07_23_0010 = Recuso a proposta de <color=BLUE>Shinji</color> sem rodeios.<keywait>||A gente batalhou tanto pra chegar aqui. Se eu me rendesse agora, como ia encarar <color=BLUE><servant_rank></color>|depois de baixar a cabeça pro <color=BLUE>Shinji</color>?
-EVENT_01_07_23_0020 = Quê? Você quer lutar de verdade?|...É muita burrice mesmo.
+EVENT_01_07_23_0010 = Recuso a proposta do <color=BLUE>Shinji</color> sem rodeios.<keywait>||A gente batalhou tanto pra chegar aqui. Como ia encarar <color=BLUE><servant_rank></color>|depois de baixar a cabeça pro <color=BLUE>Shinji</color>?
+EVENT_01_07_23_0020 = Quê? Você quer lutar de verdade?|... É muita burrice mesmo.
 EVENT_01_07_23_0030 = Ah, saquei. Botou as mãos num poder que nem merece|e começou a sonhar que podia ganhar de mim.
 EVENT_01_07_23_0040 = Ei, você aí, Servo.|Fala também pro seu Mestre que é melhor desistir.
-EVENT_01_07_24_0010 = Fico sem palavras com o absurdo.<keywait>||A amizade pode ter sido parte do papel que a gente fazia nas preliminares. Mesmo assim, nunca consegui odiar <color=BLUE>Shinji</color> por completo.<keywait>||Mas não mereço ouvir isso tudo. E o que eu menos suporto é que ele fale assim de <color=BLUE><servant_rank></color>.
+EVENT_01_07_24_0010 = Fico sem palavras com o absurdo.<keywait>||A amizade pode ter sido parte do papel que a gente fazia nas preliminares. Mesmo assim, nunca consegui odiar o <color=BLUE>Shinji</color> por completo.<keywait>||Mas não mereço ouvir isso tudo. E o que eu menos suporto é que ele fale assim de <color=BLUE><servant_rank></color>.
 EVENT_01_07_24_0020 = Hm? Por que o silêncio?|Proposta assim nem dá trabalho pra decidir, né?
 EVENT_01_07_24_0030 = Ou ficou sem voz de tanta emoção?|Se quiser, seu Servo responde por você.
 EVENT_01_07_25_0010 = Já vi muita criatura esquisita,|mas esta aqui merece uma categoria só dela.
 EVENT_01_07_25_0011 = Esse sujeito não enxerga o que tem à volta.|Aliás, nem a si mesmo enxerga.|Pode comemorar, Mestre. A primeira rodada é nossa.
-EVENT_01_07_25_0012 = ...Mestre, você tem mesmo um coração bom.|Tratar um sujeito tão baixo como amigo...
+EVENT_01_07_25_0012 = ... Mestre, você tem mesmo um coração bom.|Tratar um sujeito tão baixo como amigo...
 EVENT_01_07_25_0020 = Retiro o que eu disse antes. Um rato falante é mesmo uma raridade.|Pena que nada do que sai da boca dele faz sentido.
-EVENT_01_07_25_0021 = ...Mas dá o que pensar.|Será que um nome tem tamanho poder sobre alguém?
+EVENT_01_07_25_0021 = ... Mas dá o que pensar.|Será que um nome tem tamanho poder sobre alguém?
 EVENT_01_07_25_0022 = Se fosse comigo, eu mandava esse sujeito pro fundo do mar assim que batesse o olho nele.|É lá que se acha alga, afinal.
 EVENT_01_07_25_0030 = Mas não era nada disso que eu imaginava.|O urso falante era uma graça. Este rato não tem graça nenhuma!
 EVENT_01_07_25_0031 = Sei que é outra pessoa, mas não consigo ignorar essa ligação.|Que eu me lembre, no fundo ele não era um mau sujeito...
@@ -122,9 +122,9 @@ EVENT_01_07_25_0140 = Quem é bandido aqui?!|N-não me põe no mesmo saco que vo
 EVENT_01_07_25_0150 = Gostei do desaforo, <color=BLUE>Shinji</color>.|Pra um bandidinho de meia-tigela, você até que leva jeito!
 EVENT_01_07_25_0160 = Se tiver fibra pra bancar o que diz,|você é Mestre pra pôr a mão no tesouro, o Santo Graal.|Vamos lá. Mostre seu melhor!
 EVENT_01_07_26_0010 = Clanc!|O elevador para com um baque surdo.<keywait>||Pelo visto, enquanto eu ouvia <color=BLUE>Shinji</color>, chegamos ao fim da viagem.
-EVENT_01_07_26_0020 = ...Humpf. Se tivesse se rendido numa boa,|eu até pensava em te poupar do golpe final.
+EVENT_01_07_26_0020 = ... Hunf. Se tivesse se rendido numa boa,|eu até ia te poupar do golpe final.
 EVENT_01_07_26_0030 = Tá bom, você que pediu. Não vou me segurar.|Vou te mostrar o abismo que tem entre nós dois!
-EVENT_01_07_28_0010 = ...Ah, que falta de gosto. Mas que remédio?|Só você e aqueles dois terão o privilégio de testemunhar minha bravura.
+EVENT_01_07_28_0010 = ... Ah, que falta de gosto. Mas que remédio?|Só você e aqueles dois terão o privilégio de testemunhar minha bravura.
 EVENT_01_07_28_0011 = De todo modo, não se distraia, Mestre.|Por menor que seja a chance, prefiro não ter de ver|aquele sujeito cantando vitória.
 EVENT_01_07_28_0012 = O Servo inimigo parece forte, sim.|Mas isso ainda é a primeira rodada.|Vamos ganhar de lavada, Mestre!
 EVENT_01_07_28_0020 = Hã! Quanto mais fraco o cachorro, mais ele late.|Daqui a pouco você vai ver que tem coisa que não dá pra mudar.
@@ -137,22 +137,22 @@ EVENT_01_07_28_0080 = Teve a ousadia de me enfrentar.|Não merece nem um pingo d
 EVENT_01_07_28_0090 = Há! Não carrego piedade comigo. Só vontade de me divertir.
 EVENT_01_07_28_0100 = Sorte é a única coisa que eu guardo.|A graça é gastar tudo, sem economizar.|Seja bala, seja a própria vida!
 EVENT_01_07_28_0110 = Ainda mais agora, na reta final.|É a hora da verdade...
-EVENT_01_07_29_0010 = Humpf, até que vocês sabem brincar.|Comecei a me empolgar. Só um pouquinho.
+EVENT_01_07_29_0010 = Hunf, até que vocês dão pro gasto.|Comecei a me empolgar. Só um pouquinho.
 EVENT_01_07_29_0020 = <color=BLUE>Rider</color>, prepare o Fantasma Nobre!
 EVENT_01_07_29_0030 = Hahaha! Rumo certo, capitão?|Só me dá um tempinho pra carregar os canhões com energia mágica!
 EVENT_01_07_29_0040 = Beleza!|Enquanto isso eu roubo a cena!
-EVENT_01_07_30_0010 = Que foi isso?! Que tiro mixuruca foi esse?!|Você tá a fim de lutar ou não?!
+EVENT_01_07_30_0010 = Mas que tiro mixuruca foi esse?!|Você tá a fim de lutar ou não?!
 EVENT_01_07_30_0020 = Vontade eu tenho de sobra. O que me falta é energia mágica.|Foi o máximo que deu.
 EVENT_01_07_30_0030 = Hã? A energia mágica vem de mim, sabia?|Não tem como...
 EVENT_01_07_30_0040 = Você fez capanga a rodo e saiu atirando sem dó antes da Batalha Decisiva... Vai dizer que não lembra?
 EVENT_01_07_30_0050 = Ah, qual é? A gente torrou tudo com gosto.|E essa emoção de ficar à beira da falência? Vai dizer que não é divertida?
-EVENT_01_07_30_0060 = ...Droga! Tanto faz. Fantasma Nobre não é a única carta que eu tenho!
+EVENT_01_07_30_0060 = ... Droga! Tanto faz. Fantasma Nobre não é a única carta que eu tenho!
 EVENT_01_07_31_0010 = Hum. Ora, se não é o fedelho do Shinji the Universe.|Não tem mesmo um pingo de imaginação.
 EVENT_01_07_31_0011 = Francamente, até aqui o Shinji the World?|Esse cara não aprende.
 EVENT_01_07_31_0012 = Eca. De novo os mini Cabeças de Alga.|Já deu, né?!
 EVENT_01_07_31_0020 = Hahaha, <color=BLUE>Shinji</color>! Tá com tempo pra brincar logo agora?|Não quer mandar essa energia mágica pro lado de cá, não?
 EVENT_01_07_31_0030 = Isso não é brincadeira. Vou fazer esses dois apanharem tanto|que nunca mais vão abrir a boca pra me desafiar!
-EVENT_01_07_31_0040 = ...Humpf. Esse garoto...
+EVENT_01_07_31_0040 = ... Hunf. Ai, ai...
 EVENT_01_07_37_0010 = Já sei! Ei, <color=BLUE>Rider</color>, não dá pra usar aquela coisa?
 EVENT_01_07_37_0020 = É só usar aquilo que a gente ganha de lavada. Anda logo!
 EVENT_01_07_37_0030 = Hahaha! Você continua sendo um Mestre que não dá folga pros Espíritos Heroicos.
@@ -162,13 +162,13 @@ EVENT_01_07_38_0011 = Mas o que é...?!
 EVENT_01_07_38_0012 = Eca! M-mas isso é...?!
 EVENT_01_07_38_0020 = De alguém da classe Rider não se espera menos. Não me dou bem com navios...|Trazem-me péssimas lembranças.
 EVENT_01_07_38_0021 = Bem coisa de <color=BLUE>El Drago</color>, a navegante que deu a volta ao mundo.|Quem diria que conseguia invocar um navio desses?
-EVENT_01_07_38_0022 = ...Entendi. Agora a gente joga no terreno dela.|Batalha naval, então?
+EVENT_01_07_38_0022 = ... Entendi. Agora a gente joga no terreno dela.|Batalha naval, então?
 EVENT_01_07_38_0030 = Mas, com você olhando, não me cabe fraquejar!
 EVENT_01_07_38_0031 = Mas não é motivo pra recuar. Mestre, vamos caçar piratas!
 EVENT_01_07_38_0032 = Agora só nos resta aceitar o desafio.|Vamos de batalha de encouraçados, com o maior espalhafato possível!
-EVENT_01_07_40_0010 = ...Hum. Assim não saímos do lugar.
-EVENT_01_07_40_0011 = ...Francamente. Se continuar assim, vamos lutar no ritmo dela até o fim.
-EVENT_01_07_40_0012 = ...Grrr. Assim a gente não sai dessa enrascada.
+EVENT_01_07_40_0010 = ... Hum. Assim não saímos do lugar.
+EVENT_01_07_40_0011 = ... Francamente. Se continuar assim, vamos lutar no ritmo dela até o fim.
+EVENT_01_07_40_0012 = ... Grrr. Assim a gente não sai dessa enrascada.
 EVENT_01_07_40_0020 = Em cima de um navio, <color=BLUE>Rider</color> reina absoluta.|É seu terreno de caça.|Se isso não mudar, de nada adiantará.
 EVENT_01_07_40_0021 = É no convés que <color=BLUE>Rider</color> luta melhor.|Aqui, estamos em franca desvantagem.
 EVENT_01_07_40_0022 = Um Servo da classe <color=BLUE>Rider</color> só luta com tudo quando está numa montaria ou a bordo de um veículo.
@@ -193,12 +193,12 @@ EVENT_01_07_44_0012 = Até achei boa a ideia, mas aquele canhão complica tudo.|
 EVENT_01_07_45_0010 = O porão é o alvo, não é? Deixe comigo!
 EVENT_01_07_45_0011 = Mirar no porão, é? Deixa comigo!
 EVENT_01_07_45_0012 = Quer que eu mire no porão? Pode deixar!
-EVENT_01_07_47_0010 = ...Hm? Algo está caindo do navio.
+EVENT_01_07_47_0010 = ... Hm? Algo está caindo do navio.
 EVENT_01_07_47_0011 = Hm? O que foi aquilo?|Parece que caiu alguma coisa do navio...
-EVENT_01_07_47_0012 = ...Ué? Abriu um buraco no porão.|Parece que o tesouro tá caindo por ali!
+EVENT_01_07_47_0012 = ... Ué? Abriu um buraco no porão.|Parece que o tesouro tá caindo por ali!
 EVENT_01_07_47_0020 = Entendo. O tesouro caiu pelo buraco no porão.|A força que envolve o navio perdeu vigor!
 EVENT_01_07_47_0021 = Entendi. O tesouro tá escapando pelo buraco no porão.|A energia mágica em volta do navio enfraqueceu!
-EVENT_01_07_47_0022 = Ah, que desperdício! ...Digo, que beleza!|A energia mágica em volta do navio tá enfraquecendo!
+EVENT_01_07_47_0022 = Ah, que desperdício! ... Digo, que beleza!|A energia mágica em volta do navio tá enfraquecendo!
 EVENT_01_07_47_0030 = É a nossa chance! Maestro, qual é a ordem?
 EVENT_01_07_47_0031 = É agora, Mestre! O que eu faço?
 EVENT_01_07_47_0032 = Mestre, essa é a nossa chance! Pode dar a ordem!
@@ -231,7 +231,7 @@ EVENT_01_07_54_0012 = O canhão era a carta na manga deles. Acabamos com ele.|Qu
 EVENT_01_07_54_0020 = O que faremos, Maestro?
 EVENT_01_07_54_0021 = Mestre, dê a ordem!
 EVENT_01_07_54_0022 = E aí, Mestre, o que vamos fazer?
-EVENT_01_07_55_0010 = Hum. Mas o navio segue de pé.|Não me parece sensato desafiar <color=BLUE>Rider</color> no próprio convés...
+EVENT_01_07_55_0010 = Hum. Mas o navio continua intacto.|Não me parece sensato desafiar <color=BLUE>Rider</color> no próprio convés...
 EVENT_01_07_55_0011 = Espere, Mestre. No convés quem manda é <color=BLUE>Rider</color>.|Melhor não subir a bordo.
 EVENT_01_07_55_0012 = Calma. Pra <color=BLUE>Rider</color>, aquele navio é quase parte do corpo. Seria loucura subir a bordo.
 EVENT_01_07_55_0020 = E então? Algum outro plano?
@@ -243,7 +243,7 @@ EVENT_01_07_56_0012 = Boa! Antes de pegar a capitã, a gente pega o navio, né?|
 EVENT_01_07_57_0010 = Hum. Se eu avançar, viro alvo do canhão.|Assim não vou conseguir alcançá-la.
 EVENT_01_07_57_0011 = Tsc. Se eu for pra cima, viro alvo do canhão.|Assim não vamos acertar a inimiga.
 EVENT_01_07_57_0012 = Argh. Com aquele canhão, não dá nem pra chegar perto.|Eu seria a raposa se metendo na fogueira!
-EVENT_01_07_57_0020 = Com pesar, mas vamos encerrar o turno|e ver o que acontece.
+EVENT_01_07_57_0020 = Por mais que me custe, encerremos o turno e vejamos o que acontece.
 EVENT_01_07_57_0021 = Não tem jeito. Encerremos o turno|e vejamos o que acontece.
 EVENT_01_07_57_0022 = É uma pena, mas vamos encerrar o turno|e ver no que dá.
 EVENT_01_07_58_0010 = Espere. Se avançar agora, serei alvo fácil para o canhão.|Encerremos o turno e vejamos o que acontece.
@@ -261,7 +261,7 @@ EVENT_01_07_60_0041 = Entendi. O leme guardava a essência de <color=BLUE>Rider<
 EVENT_01_07_60_0042 = Entendi. O segredo de <color=BLUE>Rider</color> como navegante estava no leme, então.
 EVENT_01_07_60_0050 = E agora?! Desse jeito eu perco!|Faz alguma coisa, <color=BLUE>Rider</color>!
 EVENT_01_07_60_0060 = Não perde a cabeça, virjão! Navegar é domar mar revolto.|Vamos nos divertir até o fim!
-EVENT_01_07_60_0070 = Humpf. Agora acabou a folga deles.|Maestro, que se abra a cortina do último ato!
+EVENT_01_07_60_0070 = Hunf. Agora acabou a folga deles.|Maestro, que se abra a cortina do último ato!
 EVENT_01_07_60_0071 = Ainda não perdeu a vontade de lutar? Já deve ter saído de muita enrascada... ou melhor, limpado muita mesa de jogo.
 EVENT_01_07_60_0072 = Pois bem. Agora a gente devolve tudo o que eles fizeram. Cem vezes pior!
 EVENT_01_07_61_0010 = Ha...
@@ -273,11 +273,11 @@ EVENT_01_07_62_0010 = Hã? Que foi?|Foi com isso aí que você resolveu comprar 
 EVENT_01_07_62_0020 = Se tivesse me entregado a vitória numa boa,|nem precisava passar esse vexame.|É nisso que dá não se enxergar!
 EVENT_01_07_62_0030 = Tá na hora de sumir. Pra você, é game over!
 EVENT_01_07_63_0010 = P-por quê?!|Por que o meu Servo perdeu?!
-EVENT_01_07_63_0020 = De qualquer jeito, eu sou melhor!|Eu sou um gênio!
+EVENT_01_07_63_0020 = É óbvio que eu sou melhor! Logo eu, um gênio!
 EVENT_01_07_63_0030 = Não era pra eu perder logo aqui!
 EVENT_01_07_63_0040 = J-já sei! A culpa é toda sua, <color=BLUE>El Drago</color>!
 EVENT_01_07_63_0050 = Isso só aconteceu porque você não serviu pra nada!
-EVENT_01_07_63_0060 = ...Hm? Que foi? Vai chutar quem já tá no chão?
+EVENT_01_07_63_0060 = ... Hm? Que foi? Vai chutar quem já tá no chão?
 EVENT_01_07_63_0070 = Esse é o meu Mestre.|Tem jeito pra coisa.
 EVENT_01_07_63_0080 = ...! Se ainda tem fôlego pra me responder,|levanta!
 EVENT_01_07_63_0090 = Eu... nós não podemos ter perdido!
@@ -285,22 +285,22 @@ EVENT_01_07_63_0100 = Ah, não vai dar.|Acertaram bem no meu coração, sabe?
 EVENT_01_07_63_0110 = Pelo jeito, esse corpo já vai sumir.
 EVENT_01_07_63_0120 = C-como é que é?!|Vai sumir por conta própria e me deixar aqui?!
 EVENT_01_07_63_0130 = Eu perdi por sua causa!
-EVENT_01_07_63_0140 = ...É. Pode ter sido culpa minha, sim.
-EVENT_01_07_63_0150 = Habilidade, sorte, teimosia, um descuido nosso...|Dá pra arranjar mil razões pra derrota, mas...
+EVENT_01_07_63_0140 = ... É. Pode ter sido culpa minha, sim.
+EVENT_01_07_63_0150 = Habilidade, sorte, determinação, um descuido nosso...|Dá pra apontar mil razões pra derrota, mas...
 EVENT_01_07_63_0160 = Ah, tanto faz.
 EVENT_01_07_63_0170 = Nas vitórias e derrotas da vida,|acaso mesmo não existe.
-EVENT_01_07_63_0180 = Quem perde, perde porque tinha que perder.|Por mais fortes que a gente parecesse...
-EVENT_01_07_63_0190 = ...em alguma coisa, a gente ficou pra trás.
+EVENT_01_07_63_0180 = Quem perde, perde por um motivo.|Por mais que parecesse que a gente tinha vantagem...
+EVENT_01_07_63_0190 = ... em alguma coisa, a gente ficou pra trás.
 EVENT_01_07_63_0200 = P-por que tá falando como se não fosse com você?!|Eu fiz tudo certo!|Não sou pior que ninguém!
 EVENT_01_07_63_0210 = Não era pra acabar assim... Que azar o meu tirar um Servo desses!|Sua inútil!
 EVENT_01_07_63_0220 = Droga! Logo eu, perder?!|Que jogo sem graça! Sem graça!
-EVENT_01_07_63_0230 = ...Já me cansei. Vamos logo para o My Room.
+EVENT_01_07_63_0230 = ... Já me cansei. Vamos logo para o My Room.
 EVENT_01_07_63_0231 = Vamos, Mestre. Acabou.|Você tem mais o que fazer.
 EVENT_01_07_63_0232 = Mestre, vamos deixar esse lixo pra lá e voltar logo?
 EVENT_01_07_63_0240 = Quero um banho. Só de olhar para esse papelão, parece que minhas roupas já se sujaram.
-EVENT_01_07_63_0241 = ...<color=BLUE>El Drago</color>. Nunca imaginei que a lendária capitã Drake fosse mulher. Mas não chega a me surpreender.
+EVENT_01_07_63_0241 = ... <color=BLUE>El Drago</color>. Eu não esperava que o famoso capitão Drake fosse uma mulher. Mas não chega a me surpreender.
 EVENT_01_07_63_0242 = Quando a gente voltar pro quarto,|vai dizer que me saí bem e fazer um cafuné, né?
-EVENT_01_07_63_0250 = ...Tinha vontade de ver a pirata na forca,|mas já me dá pena do jeito que está. Que se vá em paz.
+EVENT_01_07_63_0250 = ... Tinha vontade de ver a pirata na forca,|mas já me dá pena do jeito que está. Que se vá em paz.
 EVENT_01_07_63_0251 = Conheço um Espírito Heroico que foi à batalha sem que seu gênero o limitasse.|Adeus, grande navegante.
 EVENT_01_07_63_0260 = Ah... E-espera aí! Eu preciso falar com você!
 EVENT_01_07_63_0270 = V-você não pode me passar a vitória?!
@@ -308,14 +308,14 @@ EVENT_01_07_63_0280 = É-é que... olha, você só ganhou na sorte!
 EVENT_01_07_63_0290 = Na segunda rodada, você perde. Cem por cento de certeza.|Mas eu consigo ganhar.
 EVENT_01_07_63_0300 = Pensa comigo! Não vale mais um de nós levar o título|do que a gente cair junto na segunda rodada?
 EVENT_01_07_63_0310 = Ah... Espera! Ei, não vai! Nem essa conta você sabe fazer?|Eu tô oferecendo dividir o Santo Graal com você!
-EVENT_01_07_63_0320 = Chega, <color=BLUE>Shinji</color>. Você já perdeu.|Quanto mais tentar dourar a derrota, mais ridículo vai ficar.
+EVENT_01_07_63_0320 = Deixa disso, <color=BLUE>Shinji</color>. A gente perdeu.|Quanto mais você tenta disfarçar, mais dá pena.
 EVENT_01_07_63_0330 = Cala a boca! Foi você que me fez perder, sabia?!|E ainda vem abrir a boca pra me dar lição?!
-EVENT_01_07_63_0340 = ...Humpf. Tanto faz. Só não vai se achar|porque ganhou um joguinho desses, tá?
+EVENT_01_07_63_0340 = ... Hunf. Tanto faz. Só não vai se achar|porque ganhou um joguinho desses, tá?
 EVENT_01_07_63_0350 = No mundo real, eu sou mil vezes melhor que você.
 EVENT_01_07_63_0360 = Entendeu? Eu volto primeiro pra Terra|e, quando descobrir quem você é de verdade...
 EVENT_01_07_63_0370 = Aah! Q-que é isso?!
-EVENT_01_07_63_0380 = M-meu corpo... Meu corpo tá sumindo?!|N-nunca vi um game over assim!
-EVENT_01_07_63_0390 = <color=BLUE>Shinji</color> grita. As mãos, os pés, o corpo vão sumindo aos poucos.||Ao lado dele, o Servo que o observa também começa a sumir.
+EVENT_01_07_63_0380 = M-meu corpo... Meu corpo tá sumindo?!|N-nunca vi um logout assim!
+EVENT_01_07_63_0390 = <color=BLUE>Shinji</color> grita. As mãos, os pés, o corpo vão sumindo aos poucos.||A Serva que o observa ao lado dele também desaparece.
 EVENT_01_07_63_0400 = Na Guerra do Santo Graal, <color=RED>quem perde morre</color>.
 EVENT_01_07_63_0410 = <color=BLUE>Shinji</color>, você é Mestre.|Pelo menos isso devem ter te contado, né?
 EVENT_01_07_63_0420 = Como assim, m-morrer?|Isso não é só pra assustar a gente?
@@ -341,53 +341,53 @@ EVENT_01_07_64_0020 = Quem perde todos os Selos de Comando morre.<keywait>||Ent�
 EVENT_01_07_64_0030 = Ah, então perder dá nisso.|Até que capricharam nos efeitos, hein?
 EVENT_01_07_64_0040 = Ah, já que você vai sumir, só mais uma coisa.|Até amanhã eu já esqueci, então vou falar logo.
 EVENT_01_07_64_0050 = Eu nunca te aguentei. Esse teu jeito de quem nunca viu guerra, sabe?|Só de conversar com você já me dava nos nervos. Era um saco.
-EVENT_01_07_64_0060 = Até nunca mais, fracassado. Que alívio me livrar de você.|Agora, passar bem. Ahahahahaha!
+EVENT_01_07_64_0060 = Até nunca mais, caso perdido. Que alívio me livrar de você.|Agora, passar bem. Ahahahahaha!
 EVENT_01_07_64_0070 = Uma risada horrível pra ouvir no último instante da vida.<keywait>||E ela vai se afastando, aos poucos.
 EVENT_01_07_64_0080 = Quero responder, mas não consigo nem abrir a boca.<keywait>||A visão escurece. Já não sinto o corpo...<keywait>||E então, tudo...
-EVENT_01_07_65_0010 = <Voice=SC_EVENT_01_07_99_0020>A luta acabou.<keywait>||Eu venci. <color=BLUE>Shinji</color> perdeu.<keywait>||Por isso, <color=BLUE>Shinji</color> desapareceu... morreu.<keywait>||...De verdade? Não era só um jogo num mundo virtual?
-EVENT_01_07_65_0020 = Mas... Mesmo com essa dúvida, não consigo duvidar da sensação.|O <color=BLUE>Shinji</color> no mundo real também morreu.<keywait>||Já tive sonhos tristes. Sonhos cruéis.<keywait>||Mas esse horror todo, que me dá ânsia, nunca senti antes.
+EVENT_01_07_65_0010 = <Voice=SC_EVENT_01_07_99_0020>A luta acabou.<keywait>||Eu venci. <color=BLUE>Shinji</color> perdeu.<keywait>||Por isso, <color=BLUE>Shinji</color> desapareceu... morreu.<keywait>||... De verdade? Não era só um jogo num mundo virtual?
+EVENT_01_07_65_0020 = Mas... por mais que eu me pergunte, no fundo tenho certeza.|O <color=BLUE>Shinji</color> morreu no mundo real também.<keywait>||Já tive sonhos tristes. Sonhos cruéis.<keywait>||Mas nunca antes senti um horror assim, a ponto de me dar ânsia de vômito.
 EVENT_01_07_65_0030 = Ainda assim, não quero acreditar.<keywait>||Uma vida acabou, de verdade, pra sempre? Só porque eu ganhei?<keywait>||Assim, sem explicação, como se não valesse nada?
 EVENT_01_07_65_0040 = Ah, você...
 EVENT_01_07_65_0050 = Pelo visto, a primeira rodada já acabou.
 EVENT_01_07_65_0060 = Você é quem tá aqui de pé. Então foi ele que perdeu e morreu, né?
-EVENT_01_07_65_0070 = Belo papel pra um dos maiores campeões de games da Ásia, hein?|Mas aquele idiota nunca enfrentou ninguém|com a própria vida em jogo, né?
+EVENT_01_07_65_0070 = Que papelão pra um dos grandes campeões da Ásia, hein?|Se bem que aquele idiota nunca deve ter|disputado uma partida valendo a própria vida.
 EVENT_01_07_65_0080 = É nisso que dá entrar na Guerra do Santo Graal|achando que é só um jogo.|E aí, ele fez feio até na hora de morrer?
 EVENT_01_07_65_0090 = <color=BLUE>Tohsaka</color> fala de quem perdeu como se quisesse cuspir na sua memória.<keywait>||Abro a boca pra retrucar por reflexo, mas...
 EVENT_01_07_65_0100 = Aqui é um campo de batalha.|De que adianta tomar as dores de quem perdeu?
 EVENT_01_07_65_0110 = As poucas palavras de <color=BLUE>Tohsaka</color> e seu olhar cortante dizem tudo.|Num campo de batalha, quem perde morre. É só isso.<keywait>||Todo mundo aqui já devia saber. Os únicos fora de lugar éramos eu e o <color=BLUE>Shinji</color>.
 EVENT_01_07_65_0120 = Quem vencer a Guerra do Santo Graal terá o Graal nas mãos e poderá realizar qualquer desejo.
 EVENT_01_07_65_0130 = É por isso que todo mundo veio parar aqui:|cada um tem um desejo que quer realizar custe o que custar.
-EVENT_01_07_65_0140 = E, claro, todo mundo aqui veio sabendo|que pode tirar uma vida ou perder a própria.
+EVENT_01_07_65_0140 = E, claro, pra realizar esse desejo, todo mundo aqui|veio disposto a tirar uma vida ou perder a própria.
 EVENT_01_07_65_0150 = Pela sua cara, a memória ainda não voltou, né?|Acertei?
-EVENT_01_07_65_0160 = Nisso, eu até entendo você.|Sem memória, é difícil ter um objetivo.|Mas pelo menos decida até onde você vai.
+EVENT_01_07_65_0160 = Nisso, sinto por você.|Sem memória, é natural não ter um objetivo.|Mas pelo menos decida se vai até o fim.
 EVENT_01_07_65_0170 = Me dá nos nervos ver você lutar sem levar isso a sério.|Se não tem coragem de morrer nem de matar,|vai se encolher num canto qualquer do mundo.
 EVENT_01_07_65_0180 = As palavras de <color=BLUE>Tohsaka</color> soam mais duras,|mais cortantes que no início da primeira rodada.<keywait>||Mas, pra quem arrisca a vida lutando a sério,|é natural se irritar com quem fica em cima do muro.<keywait>||Nas batalhas que ainda me esperam, eu...
-EVENT_01_07_65_0190 = Já sei até onde vou.<Voice=SC_PLYR_EVENT_01_07_65_0190_A>|...Não sei se consigo ir tão longe.<Voice=SC_PLYR_EVENT_01_07_65_0190_B>|Assim, de uma hora pra outra...<Voice=SC_PLYR_EVENT_01_07_65_0190_C>
+EVENT_01_07_65_0190 = Já decidi ir até o fim.<Voice=SC_PLYR_EVENT_01_07_65_0190_A>|... Não consigo ir até o fim.<Voice=SC_PLYR_EVENT_01_07_65_0190_B>|Assim, de uma hora pra outra...<Voice=SC_PLYR_EVENT_01_07_65_0190_C>
 EVENT_01_07_66_0010 = Sei. Espero que não seja só da boca pra fora.
 EVENT_01_07_67_0010 = Então você vai morrer na segunda rodada. Simples assim.|Só o <color=BLUE>Shinji</color> mesmo pra perder pra um Mestre que não leva isso a sério.
 EVENT_01_07_67_0020 = Pelo menos saiba perder com dignidade.|Pro outro Mestre, já vai ser uma baita perda de tempo.
 EVENT_01_07_68_0010 = Tá. Pode fugir da realidade à vontade.|Mas, mesmo se encolhendo debaixo das cobertas,|você não vai escapar da segunda rodada.
-EVENT_01_07_68_0020 = Não sobrou nenhum Mestre que dê pra vencer|sem estar pronto pra ir até o fim.
+EVENT_01_07_68_0020 = Não sobrou nenhum Mestre que dê pra vencer|sem se dispor a ir até o fim.
 EVENT_01_07_69_0010 = Ela tinha razão em tudo.<keywait>||Quem chegou até aqui sabe exatamente pelo que luta.<keywait>||Contra gente assim, não dá pra vencer só indo na onda.
 EVENT_01_07_69_0020 = Não, o problema vem antes...<keywait>||Sem memória, não tenho sequer um motivo pra vencer.|Como vou me decidir a ir até o fim?<keywait>||Quem sou eu pra pisar nos desejos de toda essa gente...?
-EVENT_01_07_70_0010 = Quando dou por mim, já voltei pro My Room. Fico ali, de pé, sem reação.<keywait>||As palavras de <color=BLUE>Tohsaka</color> vêm e vão.|Mas o grito do <color=BLUE>Shinji</color> na hora da morte não sai da minha cabeça. Lateja como queimadura.
+EVENT_01_07_70_0010 = Quando dou por mim, estou de volta ao My Room, de pé, sem reação.<keywait>||As palavras de <color=BLUE>Tohsaka</color> vêm e vão.|O choro desesperado do <color=BLUE>Shinji</color> na hora da morte lateja na minha cabeça como uma queimadura.
 EVENT_01_07_70_0020 = Ora, ora. Acaba de conquistar a vitória|e é com essa cara que me aparece?
 EVENT_01_07_70_0021 = O que houve? Venceu a primeira rodada,|mas até de costas dá pra ver o desânimo.
 EVENT_01_07_70_0022 = O que houve? Já voltamos pro My Room.|Então, lembra do cafuné que me prometeu? Já tá na hora...
 EVENT_01_07_70_0030 = Hm? Você...
 EVENT_01_07_70_0031 = O cansaço só bateu agora?|Se for isso, por hoje já deu. Descanse...
-EVENT_01_07_70_0032 = ...Ué? Que foi, Mestre?!
-EVENT_01_07_70_0040 = ...Está chorando?
-EVENT_01_07_70_0041 = ...Essa é nova.|Onde já se viu um Mestre chorar por derrotar o inimigo?
+EVENT_01_07_70_0032 = ... Ué? Que foi, Mestre?!
+EVENT_01_07_70_0040 = ... Está chorando?
+EVENT_01_07_70_0041 = ... Essa é nova.|Onde já se viu um Mestre chorar por derrotar o inimigo?
 EVENT_01_07_70_0042 = Você está... chorando?
 EVENT_01_07_70_0050 = Quando percebo, as lágrimas já me turvam a vista.<keywait>||Não me lembro de nada. Ainda assim, matei o <color=BLUE>Shinji</color>, que era meu amigo.<keywait>||O medo me faz tremer. A angústia não passa.|Já não consigo segurar o que sinto.
 EVENT_01_07_70_0060 = Se quem perde morre, como manda a regra,|não devia haver nada de errado no que fiz.<keywait>||Mas saber disso não estanca as lágrimas.|Elas descem sem parar pelo meu rosto.
-EVENT_01_07_70_0070 = ...Que papelão.<keywait>||Se <color=BLUE>Tohsaka</color> me visse agora,|aí sim ia dizer que me falta fibra.
-EVENT_01_07_70_0080 = De fato, falta-lhe um pouco de fibra.|Um Servo talvez ficasse apreensivo|com o que vem pela frente.
-EVENT_01_07_70_0081 = ...Fraqueza, é? Bem, não vou dizer algo só pra consolar você. Mas...
-EVENT_01_07_70_0082 = Fraco... E daí?|Se é assim que você é de verdade, Mestre, que mal tem?
-EVENT_01_07_70_0090 = Não que isso me preocupe tanto. Mesmo que a amizade tenha sido de ocasião, um amigo morreu.|Entendo que chore por ele e sinta falta dele.
-EVENT_01_07_70_0091 = Fraqueza não é o que vejo em você. ...Mas é só a minha opinião.
+EVENT_01_07_70_0070 = ... Que papelão.<keywait>||Se a <color=BLUE>Tohsaka</color> me visse agora,|aí sim ia chamar isso de fraqueza.
+EVENT_01_07_70_0080 = De fato, há certa fraqueza em você.|Alguns Servos talvez se preocupassem|com o que vem pela frente.
+EVENT_01_07_70_0081 = ... Fraqueza, é? Bem, não vou dizer algo só pra consolar você. Mas...
+EVENT_01_07_70_0082 = Fraqueza... E daí?|Se é assim que você é de verdade, Mestre, que mal tem?
+EVENT_01_07_70_0090 = No meu caso, nem tanto. Ainda que a amizade tenha sido passageira, morreu um amigo.|Compreendo que chore por ele e sinta sua falta.
+EVENT_01_07_70_0091 = Fraqueza não é o que vejo em você. ... Mas é só a minha opinião.
 EVENT_01_07_70_0092 = Essa história de que ter um motivo faz de alguém uma fortaleza,|de que estar pronto pra tudo é lá muito nobre...|Sei não. Parece conversa.
 EVENT_01_07_70_0100 = Ainda mais porque, assim como você,|ele não achava que morrer aqui era morrer de verdade.
 EVENT_01_07_70_0101 = Escute, Mestre. Dizem que, quando um Wizard invoca|um Servo, a escolha recai sobre um Espírito Heroico|com quem ele tem afinidade.
@@ -395,32 +395,32 @@ EVENT_01_07_70_0102 = Não é questão de lógica nem do que a gente diz.|É com
 EVENT_01_07_70_0110 = Não chego a simpatizar com ele,|mas seu fim foi de dar pena.
 EVENT_01_07_70_0111 = Não gosto de me gabar, mas sou teimoso.|Pensando bem, foi só por não ceder no que acreditava|que acabei me tornando um Espírito Heroico.
 EVENT_01_07_70_0111_00 = E logo a mim você foi invocar.|Devemos ter mais em comum do que parece.
-EVENT_01_07_70_0111_01 = Um dia você ainda vai ser teimoso a ponto de irritar, com uma força de vontade de espantar. ...Só falta amadurecer.
-EVENT_01_07_70_0111_02 = Dessa eu não esperava.<keywait>||Já tinha reparado que <color=BLUE><servant_rank></color> usa a ironia|pra esconder quando fica sem jeito.|Mas nunca pensei que se preocupasse tanto comigo...<keywait>||Um Mestre que fica triste por ter vencido o inimigo...|Não seria de estranhar se ele perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
+EVENT_01_07_70_0111_01 = Um dia, você ainda vai mostrar uma teimosia de irritar qualquer um e uma força de vontade de espantar. ... Só falta amadurecer.
+EVENT_01_07_70_0111_02 = Dessa eu não esperava.<keywait>||Já tinha reparado que o <color=BLUE><servant_rank></color> usa a ironia|pra esconder quando fica sem jeito.|Mas nunca pensei que se preocupasse tanto comigo...<keywait>||Um Mestre que fica triste por ter vencido o inimigo...|Não seria de estranhar se ele perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
 EVENT_01_07_70_0112 = No último dia das preliminares, você não lembrava de nada|nem sabia pra que lado ir. Mesmo assim, Mestre,|confiou em mim e escolheu lutar.
 EVENT_01_07_70_0112_00 = É essa a resposta. Você pode até ter suas fraquezas, Mestre.|Mas é alguém que luta, que não desiste.|Tem coragem...
 EVENT_01_07_70_0112_01 = Então, Mestre, continue sendo você.|Se me escolheu pra ser seu Servo,|vou dar tudo de mim pra cuidar de você!
-EVENT_01_07_70_0120 = Dessa eu não esperava.<keywait>||<color=BLUE><servant_rank></color> sempre me pareceu tão firme.|Nunca a imaginei consolando alguém.<keywait>||Um Mestre que fica triste por ter vencido o inimigo...|Não seria de estranhar se ela perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
-EVENT_01_07_70_0122 = As palavras de <color=BLUE><servant_rank></color> parecem me abraçar.<keywait>||Desde que a conheci, ela nunca deixou de me apoiar e dar coragem, com todo o carinho,|mesmo tendo um Mestre sem memória.<keywait>||Um Mestre que fica triste por derrotar o inimigo...|Não seria de estranhar se ela perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
+EVENT_01_07_70_0120 = Dessa eu não esperava.<keywait>||A <color=BLUE><servant_rank></color> sempre me pareceu tão firme.|Nunca a imaginei consolando alguém.<keywait>||Um Mestre que fica triste por ter vencido o inimigo...|Não seria de estranhar se ela perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
+EVENT_01_07_70_0122 = As palavras da <color=BLUE><servant_rank></color> parecem me abraçar.<keywait>||Desde que a conheci, ela nunca deixou de me apoiar e dar coragem, com todo o carinho,|mesmo tendo um Mestre sem memória.<keywait>||Um Mestre que fica triste por derrotar o inimigo...|Não seria de estranhar se ela perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
 EVENT_01_07_70_0130 = Gosto de quem tem um coração gentil.|Suas lágrimas não são belas, mas me comovem.
 EVENT_01_07_70_0131 = Ora, Mestre. Eu disse que não falaria só pra consolar você, não disse?|Falei o que penso.
 EVENT_01_07_70_0131_00 = E outra coisa... Bem, como dizer?|Lágrimas são raras num campo de batalha.|Ainda mais quando brotam da bondade.
 EVENT_01_07_70_0131_01 = Esta guerra é cruel. Com ou sem memória,|quer você desista da luta ou não,|se não matar o adversário, é você quem morre.
 EVENT_01_07_70_0131_02 = Entrou na Guerra do Santo Graal. Esse é o seu destino...|Não. O nosso. E é claro que não vou abandonar|quem firmou contrato comigo.
 EVENT_01_07_70_0132 = Não falei na primeira noite que gosto de você, Mestre?|Pra mim, já é motivo de sobra.
-EVENT_01_07_70_0132_00 = Pois eu sou o Servo que dá uma bela esposa:|faço de tudo por quem eu amo.|A dois, a alegria dobra e a tristeza fica pela metade!
+EVENT_01_07_70_0132_00 = Sou seu Servo e uma boa esposa, afinal!|Faço de tudo por quem amo.|A dois, a alegria dobra e a tristeza fica pela metade!
 EVENT_01_07_70_0140 = Pois é. Não sei bem como dizer, mas tenho a impressão de que, depois dessa luta, gosto um pouco mais de você.
 EVENT_01_07_70_0142 = Por isso... não faça essa cara, por favor.|Não quero ver outra vez o rosto triste de alguém que amei.
-EVENT_01_07_70_0150 = <color=BLUE><servant_rank></color> ergue o peito, toda decidida.<keywait>||“Tem a impressão?” Acabo rindo.<keywait>||Ela mal entende o que está sentindo,|mas diz aquilo como quem tem certeza absoluta.
-EVENT_01_07_70_0152 = <color=BLUE><servant_rank></color> fala com uma seriedade incomum.<keywait>||...O rosto triste de alguém que amou?<keywait>||Talvez isso venha do passado de <color=BLUE><servant_rank></color> como Espírito Heroico.<keywait>||Mas o que quis dizer com “não quero ver outra vez”...?
+EVENT_01_07_70_0150 = A <color=BLUE><servant_rank></color> ergue o peito, toda decidida.<keywait>||“Tem a impressão?” Acabo rindo.<keywait>||Ela mal entende o que está sentindo,|mas diz aquilo como quem tem certeza absoluta.
+EVENT_01_07_70_0152 = A <color=BLUE><servant_rank></color> fala com uma seriedade incomum.<keywait>||... O rosto triste de alguém que amou?<keywait>||Talvez isso venha do passado da <color=BLUE><servant_rank></color> como Espírito Heroico.<keywait>||Mas o que quis dizer com “não quero ver outra vez”...?
 EVENT_01_07_70_0160 = Umu. Assim está melhor. Esse sorriso meio bobo lhe cai muito melhor|que aquela cara séria de quem pensa demais.
 EVENT_01_07_70_0162 = Ai, Mestre, cadê o tato?|Puxar papo de passado antes de o amor engrenar|deixa um climão, não deixa?
 EVENT_01_07_70_0170 = Escute, Maestro. Não é o desejo mais forte que sobrevive.|É o mais belo.
 EVENT_01_07_70_0172 = O presente importa mais que o passado.|E nossos olhos têm que mirar mais longe ainda: o amanhã!
 EVENT_01_07_70_0180 = Por menor que seja seu desejo,|mesmo que ainda nem o veja, o que resistir até o fim florescerá mais belo que todos os outros.
 EVENT_01_07_70_0190 = Mestre de bom coração,|por ora, só precisa continuar vencendo.|A resposta virá por si só.
-EVENT_01_07_70_0200 = ...Será que sou uma pessoa gentil? Foi por bondade que chorei?<keywait>||Não sei, mas ouvir <color=BLUE><servant_rank></color> me acalmou.
-EVENT_01_07_70_0202 = <color=BLUE><servant_rank></color> deu um jeito de fugir do assunto|quando perguntei do passado...<keywait>||<color=BLUE><servant_rank></color> vive me dizendo que gosta de mim.<keywait>||Mas de onde vem tanto carinho?|Dessa pergunta ela também se esquiva até hoje.
+EVENT_01_07_70_0200 = ... Será que sou uma pessoa gentil? Foi por bondade que chorei?<keywait>||Não sei, mas ouvir a <color=BLUE><servant_rank></color> me acalmou.
+EVENT_01_07_70_0202 = A <color=BLUE><servant_rank></color> deu um jeito de fugir do assunto|quando perguntei do passado...<keywait>||A <color=BLUE><servant_rank></color> vive me dizendo que gosta de mim.<keywait>||Mas de onde vem tanto carinho?|Dessa pergunta ela também se esquiva até hoje.
 EVENT_01_07_70_0210 = Mesmo sem se lembrar de nada, você entrou nesta guerra.|Se não matar o adversário,|quem morre é você.
 EVENT_01_07_70_0212 = Hm, deixa eu ver. Se eu enrolar mais, você é capaz de pegar birra de mim.|Então vou abrir o jogo.
 EVENT_01_07_70_0212_00 = Como foi que eu me apaixonei por você, Mestre? Bem...
@@ -436,13 +436,13 @@ EVENT_01_07_70_0250 = Eu estava à espera de alguém.|Do Mestre que me invocaria
 EVENT_01_07_70_0251 = É simples. Nós nos entendemos. Ou melhor: já passamos por coisas parecidas.
 EVENT_01_07_70_0252 = Se for pra falar de um jeito mais espiritual, sua alma é linda, Mestre.|Bem do jeitinho que eu gosto.
 EVENT_01_07_70_0260 = Ninguém vira as costas a quem tanto esperou.|Era inevitável que ficássemos lado a lado.
-EVENT_01_07_70_0261 = Em vida, eu era uma pessoa comum. Só depois virei mago.|Por isso sei o que você tá passando.
-EVENT_01_07_70_0261_00 = <color=BLUE><servant_rank></color> deixa escapar aquele suspiro de sempre.<keywait>||Ele não tem muito jeito com as palavras. Talvez seja a melhor forma que encontrou de me mostrar que se importa.<keywait>||Mas o que ele quis dizer com “sei o que você tá passando”...?
+EVENT_01_07_70_0261 = Em vida, eu era uma pessoa comum. Só depois virei mago.|Por isso sei pelo que você tá passando.
+EVENT_01_07_70_0261_00 = O <color=BLUE><servant_rank></color> deixa escapar aquele suspiro de sempre.<keywait>||Ele não tem muito jeito com as palavras. Talvez seja a melhor forma que encontrou de me mostrar que se importa.<keywait>||Mas o que ele quis dizer com “sei pelo que você tá passando”...?
 EVENT_01_07_70_0262 = E meus olhos não me enganaram.|As lágrimas que correm pelo seu rosto mostram como sua alma é linda e como você é gentil, Mestre.
 EVENT_01_07_70_0270 = Bom, quando enfim me invocaram,|encontrei um Mestre com cara de quem não sabia onde estava e sem um pingo de energia.
-EVENT_01_07_70_0272 = ...Será que sou uma pessoa gentil? Foi por bondade que chorei?<keywait>||Não sei, mas ouvir <color=BLUE><servant_rank></color> me acalmou.
+EVENT_01_07_70_0272 = ... Será que sou uma pessoa gentil? Foi por bondade que chorei?<keywait>||Não sei, mas ouvir a <color=BLUE><servant_rank></color> me acalmou.
 EVENT_01_07_70_0290 = Umu. Ainda tem muito que aprender até eu poder dizer com orgulho que é meu Maestro.|A luta mal começou.
-EVENT_01_07_70_0291 = Desculpe. Falei como se houvesse algo mais aí.|...História antiga só dá sono.|Concentre-se no que tem pela frente.
+EVENT_01_07_70_0291 = Desculpe. Falei como se houvesse algo mais aí.|... História antiga só dá sono.|Concentre-se no que tem pela frente.
 EVENT_01_07_70_0292 = Na Guerra do Santo Graal, perdeu, acabou.|Então vamos lutar lado a lado até o fim, pra sair com vida.
 EVENT_01_07_70_0300 = Pois bem. Quando você provar seu valor em combate,|revelarei meu Nome Verdadeiro.
 EVENT_01_07_70_0301 = Pois bem. Quando você tiver amadurecido o bastante,|eu conto a triste história|de um Espírito Heroico sem nome.

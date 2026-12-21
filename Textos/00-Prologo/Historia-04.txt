@@ -7,7 +7,7 @@ EVENT_00_04_04_0010 = Ah, hã...
 EVENT_00_04_04_0020 = B-bom, vamos continuar de onde paramos.|Abram o livro na página 86...
 EVENT_00_04_04_0030 = Sem mais nem menos, o <color=BLUE>Leo</color> mata aula na frente de todo mundo.<keywait>||Mesmo assim, a professora nem tenta ir atrás dele. Não dá o menor sinal de irritação.|Na turma, ninguém diz uma palavra.<keywait>||O dia está prestes a seguir seu curso, como se nada tivesse acontecido bem diante dos nossos olhos.
 EVENT_00_04_04_0030_00 = Isso... Por mais que eu pense, tem alguma coisa errada.<keywait>|Mas...
-EVENT_00_04_04_0030_01 = Evitar problemas e imprevistos. Seguir a rotina, dia após dia.<keywait>||Esse foi o jeito de levar a vida|que instalaram em mim de antemão...
+EVENT_00_04_04_0030_01 = Evitar problemas e imprevistos. Seguir a rotina, dia após dia.<keywait>||Esse jeito de levar a vida|já veio instalado em mim...
 EVENT_00_04_06_0010 = Quando dou por mim, já é fim de tarde.<keywait>||Diante da mesa, a <color=BLUE>Fujimura-sensei</color> dá os avisos|de fim de aula no tom de sempre.
 EVENT_00_04_06_0010_00 = A sala está quase vazia.|Nem o <color=BLUE>Shinji</color>, nem o <color=BLUE>Touma</color>, nem o <color=BLUE>Leo</color> estão aqui.<keywait>||Provavelmente a <color=BLUE>Tohsaka Rin</color>, a <color=BLUE>Rani</color> e todas as outras|"pessoas especiais" também já se foram.<keywait>||E eu, o que devo fazer...?
 EVENT_00_04_06_0020 = Pronto.|Por hoje, acabaram as aulas.
@@ -19,7 +19,7 @@ EVENT_00_04_06_0070 = Um anúncio que nunca ouvi antes nos alto-falantes da esco
 EVENT_00_04_06_0070_00 = Não <color=BLACK>desvie</color> <color=BLACK_02>o olhar</color>.<keywait>||Qual é a verdade?
 EVENT_00_04_06_0070_01 = Não desvie o olhar.<keywait>||O que significa estar aqui?
 EVENT_00_04_06_0070_02 = ... É isso. Não pode acabar aqui.<keywait>||Se tudo acaba aqui, de que valeu aquele despertar?<keywait>||Se tudo acaba aqui, para que eu...?
-EVENT_00_04_06_0070_06 = Tum. Uma batida ressoa no meu peito.<keywait>||É o som do meu coração. Não há dúvida.<keywait>||Ao som daquela batida, meus pensamentos, que já iam parando, voltam a se mover.|Isso mesmo. O que eu quero é...
+EVENT_00_04_06_0070_06 = Tum. Uma batida ecoa no peito.<keywait>||É o meu coração. Não há dúvida.<keywait>||Ao som daquela batida, a engrenagem do pensamento, quase parada, volta a girar.|Isso mesmo. O que eu quero é...
 EVENT_00_04_06_0070_06_00 = Ficar na sala<Voice=SC_PLYR_EVENT_00_04_06_0070_06_00_A>|Esperar pra ver o que acontece<Voice=SC_PLYR_EVENT_00_04_06_0070_06_00_B>|Ficar em silêncio na carteira<Voice=SC_PLYR_EVENT_00_04_06_0070_06_00_C>|Esperar o tempo passar<Voice=SC_PLYR_EVENT_00_04_06_0070_06_00_D>|Fechar os olhos e tapar os ouvidos<Voice=SC_PLYR_EVENT_00_04_06_0070_06_00_E>|Sair<Voice=SC_PLYR_EVENT_00_04_06_0070_06_00_F>
 EVENT_00_04_06_0070_06_01 = Isso. Numa hora dessas, o mais sensato é não agir às cegas.<keywait>||Mesmo que aconteça alguma coisa ruim, alguém vai dar um jeito.<keywait>||Foi assim que eu pensei a vida inteira.
 EVENT_00_04_06_0070_06_02 = ... Mas será que é isso mesmo que eu quero?<keywait>||O <color=BLUE>Shinji</color> e o <color=BLUE>Touma</color> sumiram.|É evidente que alguma coisa fora do normal está acontecendo.<keywait>||Pensando bem, eu devia...
@@ -37,7 +37,7 @@ EVENT_00_04_06_0140_03 = Acho que não é por aqui que eu devo ir.<keywait>||Pre
 EVENT_00_04_06_0140_04 = Acho que não é por aqui que eu devo ir.<keywait>||Preciso alcançar o <color=BLUE>Touma</color>. Ele subiu a escada!
 EVENT_00_04_13_0010 = Estranho.|A "saída" devia estar bem aqui...
 EVENT_00_04_13_0010_00 = Já faz uns dias que eu tô investigando isso.|Você já tinha se tocado?|Que esse mundo todo pode ser de mentira?
-EVENT_00_04_13_0020 = É que eu não conseguia parar de pensar em você...|Eu tenho certeza de que a saída é aqui.|Já que a gente se encontrou, vamos fugir juntos?
+EVENT_00_04_13_0020 = É que eu não conseguia deixar de me preocupar com você...|A saída é aqui, tenho certeza.|Por que a gente não foge junto?
 EVENT_00_04_13_0020_00 = ... Hã?
 EVENT_00_04_13_0020_00_00 = Acho melhor não voltar para o prédio da escola agora.<keywait>||Vou continuar atrás do <color=BLUE>Touma</color>...!
 EVENT_00_04_14_0010 = Ei, não tem alguma coisa estranha aqui?
@@ -52,12 +52,12 @@ EVENT_00_04_14_0060_02 = ... Ah, que saco. Preliminares, essa rotina de mentira 
 EVENT_00_04_14_0060_03 = A risada do <color=BLUE>Touma</color> ecoa pelo terraço.<keywait>||E, de repente, o tom da voz dele muda. Parece até outra pessoa...
 EVENT_00_04_14_0060_04 = Achei, achei. Tá, já saquei o truque.|Francamente, isso aí só engana criança.
 EVENT_00_04_14_0070 = ... Que foi?|Você vem também?
-EVENT_00_04_15_0010 = A convite do <color=BLUE>Touma</color>, me concentro. Uma estrutura gigantesca surge diante de mim.<keywait>||Isso é... uma escada que sobe até o céu?|Mas o que é isso?!
+EVENT_00_04_15_0010 = A um sinal do <color=BLUE>Touma</color>, concentro a atenção. Uma estrutura gigantesca surge diante de mim.<keywait>||Uma escada que se estende até o céu...?|Mas o que é isso?!
 EVENT_00_04_15_0020 = Ah, então você também conseguiu ver.
 EVENT_00_04_15_0030 = E aí? Vai ou não vai?|Bom, se não quiser, deixa pra lá.
 EVENT_00_04_15_0030_00 = ... Hã?
 EVENT_00_04_17_0010 = As preliminares acabaram e já começaram a apagar o lugar, é isso?|Essa foi por pouco.
-EVENT_00_04_17_0020 = Nunca entrei num espaço virtual tão incrível!|Que tipo de servidor o pessoal do torneio|arrumou pra gente?
+EVENT_00_04_17_0020 = Nunca vi um ciberespaço tão incrível!|Que tipo de servidor o pessoal do torneio|arrumou pra gente?
 EVENT_00_04_17_0030 = ... Mas agora não é hora de pensar nisso.
 EVENT_00_04_19_0010 = ......
 EVENT_00_04_19_0020 = Com a escola desmoronando ao meu lado,|consigo, a muito custo, chegar ao topo da escada.<keywait>||O <color=BLUE>Touma</color> chegou antes de mim.|Está de costas e nem se vira.
@@ -68,16 +68,16 @@ EVENT_00_04_20_0040 = Me diz uma coisa.
 EVENT_00_04_20_0050 = Você... como é que você se chama?
 EVENT_00_04_20_0060 = Nome?<keywait>||O meu nome?
 EVENT_00_04_20_0070 = ......<keywait>||Agora que ele falou...<keywait>||Eu...|Quem sou eu?
-EVENT_00_04_20_0080 = Não é só o nome.|Quantos anos eu tenho? Onde eu moro?<keywait>||Quantas pessoas tem na minha família?|O que eu fazia antes de vir para esta escola?|Qual é a minha comida preferida?|Qual é o meu sonho para o futuro?|Do que eu gosto? O que eu sei fazer bem?
-EVENT_00_04_20_0090 = Não consigo... lembrar de nada.|É como se tivessem cortado minhas lembranças de uma vez só.|Mas... como?!
+EVENT_00_04_20_0080 = Não é só o nome.|Quantos anos tenho? Onde moro?<keywait>||Quantos somos na minha família?|O que eu fazia antes de vir para esta escola?|Qual é a minha comida preferida?|O que sonho fazer no futuro?|Quais são meus passatempos? Em que levo jeito?
+EVENT_00_04_20_0090 = Não consigo... me lembrar de nada.|É como se tivessem cortado minhas lembranças de uma só vez.|Mas... como?!
 EVENT_00_04_20_0100 = Bom, até que faz sentido. Pra começo de conversa, a gente nunca foi amigo.|Só configuraram a gente pra ser.
 EVENT_00_04_20_0110 = Depois da aula, você saía pela porta da frente e, quando via, já tava na sala, né?|Toda manhã eu te via dormindo na carteira.
 EVENT_00_04_20_0120 = É que a gente nunca voltava pra casa. Chegava na porta e pronto, o dia acabava.|Aí era só recomeçar na sala de aula.
-EVENT_00_04_20_0130 = Pra entrar num espaço virtual de alto nível,|você sincroniza por completo a sua consciência|com o seu avatar na rede...
+EVENT_00_04_20_0130 = Pra entrar num ciberespaço de alto nível,|você sincroniza por completo a sua consciência|com o seu avatar na rede...
 EVENT_00_04_20_0140 = Qualquer hacker do nível de um Wizard vive fazendo isso.|Só que aqui a coisa é bem diferente.|O lado virtual tomou conta do lado real...
 EVENT_00_04_20_0150 = E você, sabe como fazer logout?|Sabe como tá o seu corpo de carne e osso?
 EVENT_00_04_20_0160 = Logout? Corpo de carne e osso?<keywait>||O <color=BLUE>Touma</color> dispara um termo estranho atrás do outro.<keywait>||Não entendo nada do que ele diz.|Do que é que ele está falando...?
-EVENT_00_04_20_0170 = Uma luta de vida ou morte pelo <color=RED>Santo Graal</color>, capaz de realizar qualquer desejo.|A escola é onde acontecem as preliminares.|E aqui é a entrada do torneio.
+EVENT_00_04_20_0170 = A gente se mata pelo <color=RED>Santo Graal</color>, que realiza|qualquer desejo. As preliminares são aqui na escola.|E é por aqui que se entra no torneio.
 EVENT_00_04_20_0180 = ... É isso.|Melhores amigos? A gente nunca foi.
 EVENT_00_04_20_0190 = Somos inimigos. Estamos aqui pra matar um ao outro.
 EVENT_00_04_20_0200 = Entendeu? Então...
@@ -107,7 +107,7 @@ EVENT_00_04_35_0030 = <center>Elimine-o com seus poderes de <color=RED>Wizard</c
 EVENT_00_04_35_0040 = Lutar<Voice=SC_PLYR_EVENT_00_04_35_0040_A>|Não lutar agora<Voice=SC_PLYR_EVENT_00_04_35_0040_B>
 EVENT_00_04_35_0040_00 = Sei por instinto que não vou poder seguir em frente|sem derrotar esse tal inimigo.<keywait>||Mas como vou criar coragem para lutar se nem sei o que é aquilo...?
 EVENT_00_04_35_0040_01 = <center>Hum. Vejo que age com cautela.|<center>Quando se decidir, enfrente-o.
-EVENT_00_04_35_0040_02 = O tal inimigo bloqueia o caminho.|Para passar, acho que vou ter de lutar com aquela coisa sinistra e eliminá-la.|E agora...?
+EVENT_00_04_35_0040_02 = O tal inimigo me barra o caminho.|Acho que só vou passar se enfrentar e eliminar|aquela coisa sinistra. E agora...?
 EVENT_00_04_35_0040_03 = Lutar<Voice=SC_PLYR_EVENT_00_04_35_0040_03_A>|Não lutar agora<Voice=SC_PLYR_EVENT_00_04_35_0040_03_B>
 EVENT_00_04_38_0010 = De algum jeito, consegui derrotar o inimigo à minha frente.<keywait>||Aquele estranho boneco que me atacou já era uma surpresa.|Mais surpreendente ainda foi eu ter conseguido lutar.<keywait>||Que poder é esse? O que é, afinal, esse tal inimigo? E...
 EVENT_00_04_38_0030 = <center>Só resta você entre os que aspiram ao posto de Mestre.|<center>Não há tempo para ficar aí sem fazer nada.
@@ -118,22 +118,22 @@ EVENT_00_04_38_0030_03 = <center>Pois bem, o que vai fazer?
 EVENT_00_04_39_0010 = Lutar<Voice=SC_PLYR_EVENT_00_04_39_0010_A>|Ainda não lutar<Voice=SC_PLYR_EVENT_00_04_39_0010_B>
 EVENT_00_04_39_0010_00 = <center>Então se recusa a lutar?|<center>Muito bem.
 EVENT_00_04_39_0010_01 = <center>Mas resta pouco tempo.|<center>Quando se decidir, elimine o inimigo à sua frente.
-EVENT_00_04_42_0020 = <center>Lutou admiravelmente, <color=RED>Wizard</color>.|<center>É assim que chamam os hackers da mais alta categoria.
+EVENT_00_04_42_0020 = <center>Lutou admiravelmente, <color=RED>Wizard</color>.|<center>Você está entre os hackers da mais alta categoria.
 EVENT_00_04_42_0040 = <center>Seu destino está logo ali.|<center>Siga em direção à luz.
-EVENT_00_04_43_0010 = Chego a um salão. Há um aluno caído no chão.<keywait>||Meu amigo. Aquele que me ajudou e depois me fez cair.|É o <color=BLUE>Touma</color>.<keywait>||Chamo por ele. Nenhuma resposta.|Vou sacudi-lo para que acorde. Assim que o toco, percebo. Está frio.
-EVENT_00_04_43_0020 = Aquele frio faz o sangue fugir do meu rosto.<keywait>||Não consigo entender o que tenho diante de mim.|O pânico toma conta de mim.
+EVENT_00_04_43_0010 = Chego a um salão. Há um aluno caído no chão.<keywait>||Meu amigo. Aquele que me ajudou e depois me derrubou.|É o <color=BLUE>Touma</color>.<keywait>||Chamo por ele. Nenhuma resposta. Tento acordá-lo.|Basta encostar nele para perceber. Está frio.
+EVENT_00_04_43_0020 = Ao sentir aquele frio, perco a cor.<keywait>||Não consigo entender o que estou vendo.|Entro em pânico.
 EVENT_00_04_43_0020_00 = <center>Resta um último teste para determinar se você tem ou não|<center>o direito de participar da Guerra do Santo Graal.
 EVENT_00_04_44_0070 = <center>O protocolo de invocação foi ativado.
-EVENT_00_04_44_0070_01 = <center>Mostre agora seu talento. Mostre o que há de excepcional em você.
-EVENT_00_04_45_0010 = <center>Hum. Mais uma desclassificação.
-EVENT_00_04_45_0020 = <center>No fim das contas, você também é só mais uma pessoa comum.
-EVENT_00_04_45_0030 = <center>Quem não possui poderes especiais não tem o direito de ir além.
+EVENT_00_04_44_0070_01 = <center>Mostre agora seu talento. O que faz de você alguém excepcional.
+EVENT_00_04_45_0010 = <center>Hum. Você também não passou.
+EVENT_00_04_45_0020 = <center>No fim, você também é só uma pessoa comum.
+EVENT_00_04_45_0030 = <center>Quem não tem um poder especial não pode seguir adiante.
 EVENT_00_04_45_0050 = A voz dá seu veredito.<keywait>||Sem forças sequer para responder, fico de olhos no chão, sem enxergar nada.<keywait>||Até que...
 EVENT_00_04_45_0050_00 = Na minha visão, que começa a se apagar, surgem incontáveis corpos|espalhados pelo chão. Todos em silêncio.<keywait>||Devem ser pessoas que perderam a luta e tiveram suas "vidas" arrancadas.<keywait>||É isso. Todos eles morreram. E eu sou como eles.
 EVENT_00_04_45_0050_01 = Tum.|Meu coração bate.<keywait>||Com a batida vêm uma pequena dúvida e a raiva.
 EVENT_00_04_45_0050_02 = Eu tenho mesmo que morrer aqui, num lugar desses?<keywait>||Por menor que eu seja, por mais que a minha existência não valha nada, não lutei|até hoje com todas as minhas forças para viver?<keywait>||Logo agora que, em meio à rotina|que se repetia dia após dia, eu estava prestes|a tomar posse da minha própria "vida"?
-EVENT_00_04_45_0050_03 = E mesmo assim...|Tudo acaba num lugar desses?<keywait>||Não posso de jeito nenhum...
-EVENT_00_04_45_0050_04 = Aceitar isso<Voice=SC_PLYR_EVENT_00_04_45_0050_04_A>|... Bem, não tem jeito<Voice=SC_PLYR_EVENT_00_04_45_0050_04_B>
+EVENT_00_04_45_0050_03 = E mesmo assim...|Tudo acaba num lugar desses?<keywait>||Uma coisa dessas...
+EVENT_00_04_45_0050_04 = Não posso aceitar<Voice=SC_PLYR_EVENT_00_04_45_0050_04_A>|... Não, não tem outro jeito<Voice=SC_PLYR_EVENT_00_04_45_0050_04_B>
 EVENT_00_04_45_0050_05 = ... É. Por mais que eu me revolte,|por mais que eu resista,|isso não muda o fato de que sou uma pessoa sem valor.<keywait>||Então...
 EVENT_00_04_45_0050_06 = Se existe mesmo um destino, só me resta aceitá-lo.<keywait>||Provavelmente morrer aqui era o fim que me estava reservado.
 EVENT_00_04_45_0050_07 = Mas... posso mesmo deixar que acabe assim?<keywait>||Mesmo que o meu destino seja morrer, enquanto eu tiver vontade própria, não devo me levantar e lutar contra ele até o fim?<keywait>||É isso. Por isso, eu...
@@ -151,25 +151,25 @@ EVENT_00_04_48_0070 = <center>Sua existência neste mundo é extremamente incert
 EVENT_00_04_48_0080 = <center>Quem não tem um "eu" não pode participar desta guerra.|<center>Foi para isso que serviram as preliminares naquela escola.
 EVENT_00_04_48_0090 = <center>O que você deseja?|<center>E... quem é você?
 EVENT_00_04_48_0100 = Quem sou eu? Uma pergunta que vai à raiz da minha existência.<keywait>||Mas, neste momento, não consigo sequer|dizer meu próprio nome.
-EVENT_00_04_48_0110 = Pensa. Lembra.<keywait>||Quem sou eu?<keywait>||Penso com todas as minhas forças,|como quem puxa um fio invisível para junto de si.
+EVENT_00_04_48_0110 = Pensa. Lembra.<keywait>||Quem sou eu?<keywait>||Vasculho a memória em desespero,|como quem puxa um fio invisível.
 EVENT_00_04_48_0120 = De repente, faixas negras cortam minha visão. Sinto minha consciência se afastar aos poucos...
 EVENT_00_04_48_0130 = ... É isso mesmo. Se continuar assim, você vai morrer.
 EVENT_00_04_48_0140 = Imagino que já tenha entendido isso muito bem.|Mas, mesmo que desista aqui,|ninguém vai culpar você.
 EVENT_00_04_48_0150 = A escolha entre viver e morrer está em suas mãos.
-EVENT_00_04_48_0160 = Sei que é difícil, mas, de certa forma, é uma bênção.|Afinal, você tem nas próprias mãos o poder de decidir seu futuro...|Seu destino.
+EVENT_00_04_48_0160 = Sei que é difícil, mas também é uma bênção.|Você tem nas mãos o poder de decidir|seu próprio futuro... seu destino.
 EVENT_00_04_48_0170 = Então, o que vai fazer?
 EVENT_00_04_48_0170_00 = Não quero ouvir essa pergunta de novo.|Não me faça perguntas que abalem a minha decisão.<keywait>||Não preciso de opções.|Só me vem uma escolha à cabeça...
 EVENT_00_04_48_0170_00_00 = <center>Eu ainda não quero morrer...!<Voice=SC_PLYR_EVENT_00_04_48_0170_00_00>
 EVENT_00_04_48_0190 = ... Muito bem. Poderia assinar aqui, por favor?
 EVENT_00_04_49_0010 = <color=RED><fullname></color>... Recebi sua assinatura.
-EVENT_00_04_49_0020 = A batalha será longa e dolorosa,|mas, ao fim dela, um novo mundo, um futuro brilhante, espera por você.|Agora, feche os olhos...
+EVENT_00_04_49_0020 = A batalha será longa e dolorosa, mas, ao fim dela,|um mundo radiante espera por você. Um futuro de luz.|Agora, feche os olhos...
 EVENT_00_04_50_0010 = <color=RED><fullname></color>...<keywait>||Lembrei. Esse é o meu nome.<keywait>||E, no mesmo instante, tive a impressão de que a névoa branca|que me encobria a visão enfim se dissipou.
 EVENT_00_04_50_0020 = <center>Hum. Então esse é o seu nome...
 EVENT_00_04_50_0030 = <center>Agora, forme a imagem em sua mente. E chame.
 EVENT_00_04_50_0040 = Faço o que a voz manda. Imagino...<keywait>||O poder de seguir em frente.|Uma arma para abrir caminho.|E alguém para caminhar ao meu lado...
 EVENT_00_04_51_0010 = Esta é nossa primeira batalha. Dou-lhe licença para se deslumbrar comigo à vontade.
 EVENT_00_04_51_0011 = Uma boa oportunidade.|Vejamos do que meu Mestre é capaz.
-EVENT_00_04_51_0012 = Esta é nossa primeira batalha.|Seja num encontro, numa apresentação a um pretendente ou num emprego novo,|a primeira impressão é tudo...
+EVENT_00_04_51_0012 = É a nossa primeira batalha! Seja num encontro,|numa conversa com um pretendente ou no emprego novo,|o importante é começar bem...
 EVENT_00_04_51_0020 = Ora, não se aflija. Deixe a luta comigo e apenas dê as ordens.|Mesmo que não entenda no começo, logo se acostumará.
 EVENT_00_04_51_0020_00 = Basta vencer. Por ora, nada mais lhe peço.
 EVENT_00_04_51_0021 = Ora, não precisa se cobrar tanto.|Com um Mestre inexperiente, nem eu posso dar tudo de mim, mas...
@@ -186,7 +186,7 @@ EVENT_00_04_52_0022 = Mas veja bem.|Ficar apanhando de um boneco tão feio|é qu
 EVENT_00_04_52_0030 = E então? Que tal nos defendermos do próximo ataque deles?
 EVENT_00_04_52_0031 = O que acha de tentarmos nos defender do próximo ataque deles?
 EVENT_00_04_52_0032 = O que me diz?|Vamos tentar nos defender do próximo ataque do inimigo?
-EVENT_00_04_53_0010 = Humpf. Quando me dedico à defesa, um ataque desses é como a brisa a me acariciar o rosto.
+EVENT_00_04_53_0010 = Heh. Quando me dedico à defesa, um ataque desses é como uma brisa a me acariciar o rosto.
 EVENT_00_04_53_0011 = Boa decisão. Nem sempre adianta só atacar.|Às vezes é preciso se defender.|Dê as ordens conforme o rumo da luta.
 EVENT_00_04_53_0012 = Mandou bem!|Quando eu apanho, também dói, viu?|Lembre de me mandar defender também, tá?
 EVENT_00_04_53_0020 = Hehe, muito bem. Estou de excelente humor.|Já que me animei, vou lhe mostrar minha dança das rosas!
@@ -229,7 +229,7 @@ EVENT_00_04_55_0090 = <center>Entre no elevador à sua frente.|<center>Ali acaba
 EVENT_00_04_59_0010 = Com um baque surdo, o pequeno compartimento começa a se mover.<keywait>||Meus sentidos estão tão confusos que não sei dizer se estou subindo ou descendo.<keywait>||Apoio o corpo na parede e faço o possível para suportar a dor da marca na mão.
 EVENT_00_04_59_0020 = <center>Mesmo nos registros do passado, não há um só caso|<center>de alguém como você ter chegado a esta fase.
 EVENT_00_04_59_0030 = <center>Sem dúvida, a grande surpresa|<center>das preliminares foi você.
-EVENT_00_04_59_0040 = <center>Orgulhe-se. A solução que encontrou, por mais tímida|<center>que fosse, exigiu uma coragem quase insensata.
+EVENT_00_04_59_0040 = <center>Orgulhe-se. Sua saída foi covarde,|<center>mas de uma audácia temerária.
 EVENT_00_04_59_0050 = Agora que presto atenção, há algo nessa voz que me irrita.<keywait>||Pelo timbre encorpado, deve ser um homem de uns trinta e cinco anos.
 EVENT_00_04_59_0060 = <center>Hum. Quer saber quem eu sou?
 EVENT_00_04_59_0070 = <center>Fico honrado, mas sou apenas um sistema...|<center>Um simples guia.

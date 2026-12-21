@@ -1,8 +1,8 @@
 EVENT_00_02_05_0020 = Eu passo. Hoje tenho uma coisinha pra resolver.
 EVENT_00_02_05_0030 = Ah, uma coisinha, é?|Quem diz que só vai resolver uma coisinha|geralmente vai fazer algo bem interessante.
 EVENT_00_02_05_0030_00 = Bom, tanto faz. Então hoje cada um vai pro seu lado.
-EVENT_00_02_05_0030_01 = A <color=BLUE>Tigresa</color> não disse? É pra aproveitar até morrer|cada precioso intervalo de almoço da nossa juventude.|Falou, até mais!
-EVENT_00_02_05_0030_01_00 = E lá se vai o <color=BLUE>Touma</color>.<keywait>||Cada um pro seu lado, no precioso intervalo de almoço da juventude, hein?<keywait>||Por enquanto, acho que vou dar uma volta pela escola...
+EVENT_00_02_05_0030_01 = Lembra o que a <color=BLUE>Tigresa</color> disse? É pra aproveitar|cada intervalo de almoço como se fosse o último!|Falou, até mais!
+EVENT_00_02_05_0030_01_00 = E lá se vai o <color=BLUE>Touma</color>.<keywait>||Cada um pro seu lado, hein? Então é esse o precioso intervalo de almoço da juventude.<keywait>||Pra começar, vou dar uma volta pela escola...
 EVENT_00_02_09_0010 = Ainda tem muito pão de curry, pessoal!|Não precisa ter pressa.|Ah, ei, calma, nada de empurrar!
 EVENT_00_02_09_0020 = Hoje, de novo, uma multidão de alunos se acotovela|na barraca montada só para vender pão de curry.<keywait>||O aroma intenso das especiarias toma conta|da entrada da escola.<keywait>||Ah, sim. O "de sempre" de que o <color=BLUE>Touma</color> falava|só pode ser esse pão de curry.
 EVENT_00_02_09_0040_00 = Opa! Você aí, já decidiu qual sabor vai querer?|Vejamos, os pães de curry que ainda temos são...
@@ -12,7 +12,7 @@ EVENT_00_02_10_0010 = Hihi, você prefere não arriscar, hein?|Com tanto wagyu n
 EVENT_00_02_11_0010 = Ah, você tem bom olho. Esse pão põe em xeque a ideia de que todo curry precisa ser farto, suntuoso e de sabor intenso.
 EVENT_00_02_12_0010 = Que espírito de aventura! O Curry de Alto-Mar|é feito com um autêntico caldo de linguado.|Esse, sim, é um pão de curry de frutos do mar!
 EVENT_00_02_13_0010 = Hã? Tinha esse? Ah... É mesmo, na tentativa de fazer algo saudável, fizemos um com colágeno pra combater os sinais da idade...
-EVENT_00_02_14_0010 = Quanta rima forçada só para dar nome a um pão de curry.<keywait>||O gosto para escolher nomes é duvidoso,|mas o pão é bom. Não vou reclamar.
+EVENT_00_02_14_0010 = Quanta rima forçada nos nomes desses pães.<keywait>||O gosto pra dar nome é duvidoso,|mas o pão é bom. Não vou reclamar.
 EVENT_00_02_14_0010_00 = Bom, aproveite enquanto está quentinho! É o que eu gostaria de dizer, mas volte pra sua carteira e coma com bons modos, viu?
 EVENT_00_02_14_0010_01 = Seu pão de curry acabou de sair da fritura. Aproveite enquanto está quentinho! É o que eu gostaria de dizer, mas...
 EVENT_00_02_14_0010_01_00 = Nada de comer em pé. Volte pra sua carteira ou vá até o pátio e saboreie o pão com calma!
@@ -33,11 +33,11 @@ EVENT_00_02_18_0140 = Nii-san, está tudo bem? Nii... san?
 EVENT_00_02_18_0150 = E-enfim, <color=BLUE>Sakura</color>, de hoje em diante, nada de ir à casa dele. Entendeu?!
 EVENT_00_02_18_0150_00 = Eu só ajudo todo mundo porque gosto.
 EVENT_00_02_18_0150_01 = E mesmo assim... Nii-san...
-EVENT_00_02_20_0010 = <color=BLUE>Touma</color> sorri, já com o pão de curry que tratou de garantir.|Faço que sim com a cabeça e abro logo o meu embrulho.<keywait>||Respiro fundo. Que delícia, esse aroma|picante das especiarias...
+EVENT_00_02_20_0010 = O <color=BLUE>Touma</color> sorri, já de pão de curry na mão.|Faço que sim com a cabeça e abro o meu embrulho.<keywait>||O aroma picante das especiarias me invade as narinas.|Que delícia...
 EVENT_00_02_20_0020 = Quando foi mesmo que aquela moça da loja|começou a vir aqui pra escola?|Puxa, ainda bem que ela veio.
-EVENT_00_02_20_0020_00 = Enquanto fala, <color=BLUE>Touma</color> tira outro pão de curry de dentro do casaco.<keywait>||Não me diga que esse cara vai comer dois pães de curry...?
+EVENT_00_02_20_0020_00 = Enquanto fala, o <color=BLUE>Touma</color> tira mais um pão de curry de dentro do casaco.<keywait>||Não me diga que ele vai comer dois...?
 EVENT_00_02_20_0020_01 = Ah, esse aqui é pro <color=BLUE>Shinji</color>.|Ele também gosta de pão de curry, né?
 EVENT_00_02_20_0020_02 = Mas deixa isso pra lá! A gente tem é que pensar naquele aluno novo. O cara é um perigo.|Se a gente der bobeira...
 EVENT_00_02_20_0020_03 = Epa! Já acabou o intervalo?|Se eu não engolir isso logo, a <color=BLUE>Tigresa</color> vai me dar uma bronca!
-EVENT_00_02_20_0020_04 = Uma conversa à toa com um amigo.<keywait>||Nada de especial na nossa vida escolar,|mas essa também é uma página da nossa juventude.<keywait>||A vida de todo dia, por mais comum que seja,|tem valor só por ser o que é.
+EVENT_00_02_20_0020_04 = Uma conversa à toa com um amigo.<keywait>||Nada de especial na nossa vida escolar,|mas essa também é uma página da nossa juventude.<keywait>||O cotidiano tem seu valor|só por ser assim, tão comum.
 EVENT_00_02_20_0020_05 = Ah, você voltou? Senta aí, por enquanto.

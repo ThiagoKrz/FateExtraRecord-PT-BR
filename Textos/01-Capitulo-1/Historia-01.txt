@@ -3,7 +3,7 @@ EVENT_01_01_01_0020 = Uma luta pela sobrevivência entre magos.
 EVENT_01_01_01_0030 = Gira a roda do destino.
 EVENT_01_01_01_0040 = Tu, o mais fraco de todos, forja tua espada.
 EVENT_01_01_01_0050 = Para mostrar o teu valor, cultivado ao longo dessa vida.
-EVENT_01_01_01_0060 = Desprendo o corpo do colchão em que afundei e ergo a cabeça.<keywait>||Diante de mim, o mesmo quarto sem graça|que vi antes de dormir.
+EVENT_01_01_01_0060 = Sento na cama e ergo a cabeça.<keywait>||Diante de mim, o mesmo quarto sem graça|que vi antes de dormir.
 EVENT_01_01_01_0070 = Pelo visto, nada do que aconteceu até ontem foi sonho.<keywait>||Então, aquela garota de vermelho|que conheci ontem...|A <color=BLUE><servant_rank></color> também...
 EVENT_01_01_01_0071 = Pelo visto, nada do que aconteceu até ontem foi sonho.<keywait>||Então, aquele rapaz de vermelho|que conheci ontem...|O <color=BLUE><servant_rank></color> também...
 EVENT_01_01_01_0072 = Pelo visto, nada do que aconteceu até ontem foi sonho.<keywait>||Então, aquela mulher com orelhas de bicho|que conheci ontem...|A <color=BLUE><servant_rank></color> também...
@@ -21,20 +21,20 @@ EVENT_01_01_03_0011 = Ora, gostei da resposta.|Espero que continue com esse âni
 EVENT_01_01_03_0012 = Então está tudo certinho!|Na primeira batalha todo mundo fica nervoso,|mas vamos com calma.
 EVENT_01_01_04_0010 = Hã? Não me diga que ainda está meio dormindo!
 EVENT_01_01_04_0011 = Francamente.|Como é que consegue fazer uma piada dessas logo de manhã?
-EVENT_01_01_04_0012 = Ah, não... Minha personagem é tão esquecível assim? Bastou uma noite pra você esquecer de mim... Snif, snif...
+EVENT_01_01_04_0012 = Ah, não... Minha personagem tem tão pouca presença que bastou uma noite pra você se esquecer de mim...? Snif, snif...
 EVENT_01_01_04_0020 = Sou o Servo que você invocou.|Sou o Espírito Heroico que luta a seu lado, Mestre.|... E eu que passei tanto tempo explicando isso ontem!
 EVENT_01_01_04_0021 = Mas ainda é um pouco melhor do que travar de nervosismo.
 EVENT_01_01_04_0021_00 = Entendo. É natural que se sinta assim,|mas não podemos ficar aqui no quarto para sempre.
 EVENT_01_01_04_0021_01 = Também vou fazer o possível para aliviar|sua preocupação, nem que seja só um pouco.
-EVENT_01_01_04_0022 = Sou a companheira que o destino reservou pro meu Mestre...|Ontem mesmo a gente jurou, insistiu e tornou a jurar que ia passar a vida juntinho... Espiadinha.
+EVENT_01_01_04_0022 = Sou a parceira que o destino reservou pra você, Mestre...|Ainda ontem a gente jurou e tornou a jurar que ia passar a vida juntinho, lembra?... Espiadinha.
 EVENT_01_01_05_0010 = Já que atendi à sua invocação,|quero conquistar o Santo Graal a seu lado.
 EVENT_01_01_05_0011 = Você e eu temos o mesmo objetivo. Vencer juntos e conquistar o Santo Graal.
-EVENT_01_01_05_0012 = Nosso objetivo é o mesmo, Mestre. Realizar o nosso amor...|Opa, não era isso! Vencer juntos e conquistar o Santo Graal...
+EVENT_01_01_05_0012 = Nosso objetivo é o mesmo, Mestre. Viver o nosso grande amor...|Opa, não era isso! Vencer juntos e conquistar o Santo Graal...
 EVENT_01_01_05_0020 = Para tanto, primeiro terá de aprender o básico|de como agir nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021 = Para isso, primeiro você precisa aprender|a se virar nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021_00 = Não dá pra começar sem saber contra quem vamos lutar.|Vamos ao salão.
 EVENT_01_01_05_0021_01 = Vejamos de que será capaz nosso adversário da primeira rodada...
-EVENT_01_01_05_0022 = Se não quiser que a nossa história tenha um final ruim,|primeiro vai ter que aprender o básico|de como se virar na Guerra do Santo Graal...
+EVENT_01_01_05_0022 = Pra nossa história não ter um final ruim,|primeiro você precisa aprender o básico|pra se virar na Guerra do Santo Graal...
 EVENT_01_01_05_0030 = <center>Já foram anunciados os <color=RED>adversários</color> da primeira rodada.
 EVENT_01_01_05_0040 = <center>Pedimos aos participantes que consultem o <color=RED>painel</color>|<center>instalado no salão.
 EVENT_01_01_05_0040_00 = Pois bem...|Que adversário nos espera na primeira rodada?
@@ -54,9 +54,9 @@ EVENT_01_01_09_0022 = Ah, entendi.|Parece que as informações sobre os adversá
 EVENT_01_01_09_0030 = Mestre, você também participa oficialmente da disputa.|Não há nada que possa fazer?
 EVENT_01_01_09_0031 = Mas...|Sem saber quem vamos enfrentar, não dá nem pra começar.|Tem algum jeito de exibir essas informações?
 EVENT_01_01_09_0032 = Mas você também participa da Guerra do Santo Graal, Mestre.|Será que não consegue acessar o painel|de algum jeito?
-EVENT_01_01_09_0040 = Se eu ao menos soubesse como...<keywait>||Sem saber o que fazer, fico olhando distraidamente para a tela suspensa no ar.<keywait>||De repente, um tênue clarão passa pelos meus olhos...
+EVENT_01_01_09_0040 = Se eu ao menos soubesse como...<keywait>||Sem poder fazer nada, fico olhando distraidamente para a tela suspensa no ar.<keywait>||De repente, um leve brilho passa diante dos meus olhos...
 EVENT_01_01_10_0010 = Quando me viro, vejo o <color=BLUE>Shinji</color> atrás de mim.<keywait>||Meu adversário na primeira rodada...<keywait>||Sim. O nome no painel era o de ninguém menos que <color=BLUE>Matou Shinji</color>.
-EVENT_01_01_10_0020 = Hahahaha! Até que o pessoal que organiza isso aqui|leva jeito pra coisa!|Já começam a esquentar os ânimos logo na primeira rodada.
+EVENT_01_01_10_0020 = Hahahaha! Até que os organizadores|levam jeito pra coisa!|Já botaram fogo no jogo logo na primeira rodada.
 EVENT_01_01_10_0030 = Mesmo que a nossa amizade fosse de mentira,|quem diria que eu ia ter que matar até um amigo pra vencer!
 EVENT_01_01_10_0040 = Que tristeza! Como é cruel o destino!|Eu sei que todo protagonista tem que passar|por provações, mas essa dói até em mim.
 EVENT_01_01_10_0060 = Por falar nisso, soube que você passou raspando nas preliminares.|Aposto que só deixaram você passar por pena, né?
@@ -68,17 +68,17 @@ EVENT_01_01_10_0090 = Vamos, Mestre. A uma provocação se responde com outra.|R
 EVENT_01_01_10_0091 = Mestre, vai deixar ele falar assim com você?|Por que não responde à altura?
 EVENT_01_01_10_0092 = Mestre, não vai ficar aí sem dizer nada, vai?|Dê uma boa resposta pra esse sujeito!
 EVENT_01_01_10_0100 = Continua com a língua afiada, hein?<Voice=SC_PLYR_EVENT_01_01_10_0100_A>|Hoje também não cala a boca, né?<Voice=SC_PLYR_EVENT_01_01_10_0100_B>|... Como você tem passado?<Voice=SC_PLYR_EVENT_01_01_10_0100_C>
-EVENT_01_01_11_0010 = Humpf. Para de fingir que a gente se conhece.|Eu nem levo você em conta.|Vou te esmagar sem dó, ouviu?
+EVENT_01_01_11_0010 = Hunf. Para de fingir que a gente se conhece.|Você nem entra no meu radar.|Vou te esmagar sem dó, ouviu?
 EVENT_01_01_11_0020 = <center>A primeira metade da Arena da primeira rodada,|<center>o <color=RED>1º andar</color>, foi liberada.
 EVENT_01_01_11_0030 = <center>Todos os participantes têm <color=RED>três dias</color> para chegar|<center>ao ponto mais distante do andar...
 EVENT_01_01_11_0040 = <center>...e obter a <color=RED>primeira Chave Criptográfica</color>|<center>para ter direito a participar da Batalha Decisiva.
 EVENT_01_01_11_0050 = Ah, entendi. Quem não conseguir superar os desafios|da Arena em três dias tá fora.
 EVENT_01_01_11_0060 = É, até que a regra é boa.|Se a pessoa não dá conta nem da Arena,|não tem o direito de disputar a Batalha Decisiva, né?
-EVENT_01_01_11_0070 = Não tem graça nenhuma lutar contra alguém de outro nível.|Tiveram até a ideia de fazer uma peneira.|Esse pessoal entende mesmo do assunto.
-EVENT_01_01_11_0080 = Até alguém medíocre como você pode tentar, né?|Afinal, você ganhou pelo menos três dias de prazo|até a desclassificação!
-EVENT_01_01_12_0010 = Aquele almofadinha esbanja confiança.|Cada palavra que lhe sai da boca é uma aula|de como menosprezar o adversário.
+EVENT_01_01_11_0070 = Uma luta tão desigual nem faz sentido, né?|Até pensaram em fazer uma peneira.|Esse pessoal sabe o que faz.
+EVENT_01_01_11_0080 = Vai, até alguém medíocre como você|pode se debater um pouco, né? Afinal, ainda tem|pelo menos três dias até a desclassificação!
+EVENT_01_01_12_0010 = Aquele bonitão esbanja confiança.|Cada palavra que lhe sai da boca é uma aula|de como menosprezar o adversário.
 EVENT_01_01_12_0011 = Ora, ora. Parece que aquele sujeito não tem|o menor respeito pelo adversário.
-EVENT_01_01_12_0012 = Aquele Cabeça de Alga!|Como ousa chamar meu Mestre de medíocre?!|Medíocre é quem chama os outros de medíocre! Humpf!
+EVENT_01_01_12_0012 = Aquele Cabeça de Alga!|Como ousa chamar meu Mestre de medíocre?!|Medíocre é quem chama os outros de medíocre! Hunf!
 EVENT_01_01_12_0020 = Umu. Que prazer será pôr aquele presunçoso em seu devido lugar!|É um adversário digno de cruzar armas conosco.
 EVENT_01_01_12_0021 = Será que todo mundo com aquela cara acaba ficando desse jeito...?
 EVENT_01_01_12_0022 = A <color=BLUE><servant_rank></color> não fica atrás do <color=BLUE>Shinji</color> quando o assunto é trocar insultos.<keywait>||Cabeça de Alga...?|Não acho muito certo falar mal de alguém|só pela aparência...
@@ -94,10 +94,10 @@ EVENT_01_01_12_0060 = Ao menos, é o que eu gostaria de dizer...
 EVENT_01_01_12_0061 = Mas não é só isso que temos a fazer.
 EVENT_01_01_12_0062 = Bem que eu queria dizer isso, mas...
 EVENT_01_01_12_0070 = Depois lhe explicarei melhor, mas esta Guerra do Santo Graal|também é uma <color=RED>guerra de informação</color>.|Quem domina a informação domina a batalha.
-EVENT_01_01_12_0071 = Depois explico em detalhes, mas esta Guerra do Santo Graal|também é uma <color=RED>guerra de informação</color>.|Quem dominar a informação provavelmente dominará a batalha.
+EVENT_01_01_12_0071 = Depois explico em detalhes, mas esta Guerra do Santo Graal|também é uma <color=RED>guerra de informação</color>.|Quem dominar a informação deve dominar também a batalha.
 EVENT_01_01_12_0072 = Depois eu explico direitinho, mas a Guerra do Santo Graal|também é uma <color=RED>guerra de informação</color>.|Ou seja, é superimportante reunir informações sobre o inimigo!
 EVENT_01_01_12_0080 = Antes de irmos à tal Arena, que tal percorrer estas instalações e reunir <color=RED>todas as informações</color>|<color=RED>que pudermos obter hoje</color>?
-EVENT_01_01_12_0081 = Que tal dar uma volta pela igreja antes de entrar na Arena e reunir <color=RED>todas as informações que pudermos obter hoje</color>?|O que acha?
+EVENT_01_01_12_0081 = Antes de entrar na Arena, vamos dar uma volta pela igreja|e reunir <color=RED>todas as informações que pudermos obter hoje</color>?
 EVENT_01_01_12_0082 = Então, que tal a gente dar uma volta pela igreja antes de entrar na Arena e reunir <color=RED>todas as informações</color>|<color=RED>que conseguir hoje</color>?
 EVENT_01_01_13_0010 = Ah, é você...
 EVENT_01_01_13_0020 = Eu vi, hein? Seu <color=RED>adversário</color> na primeira rodada|é o <color=BLUE>Matou-kun</color>?|Você já pegou uma pedreira logo de cara.
@@ -112,13 +112,13 @@ EVENT_01_01_14_0050 = Como eu pensava... Nível 1.|Um mago de nível 1 entre os 
 EVENT_01_01_14_0060 = De todos os 128 Mestres,|aposto que ninguém é mais fraco que você.|Talvez seja por isso que sua memória não voltou.
 EVENT_01_01_14_0070 = Seu nível deve ser tão baixo que a conexão|entre o corpo e a alma ficou incompleta.|Quem sabe sua memória volta se você consertar essa conexão?
 EVENT_01_01_14_0080 = A-ah, tá!<Voice=SC_PLYR_EVENT_01_01_14_0080_A>|Por que você tá me contando isso?<Voice=SC_PLYR_EVENT_01_01_14_0080_B>|Como você sabe da minha memória?<Voice=SC_PLYR_EVENT_01_01_14_0080_C>
-EVENT_01_01_15_0010 = O que você tem é uma espécie de erro.|Já pensou? Um erro na SE.RA.PH!|Não seria divertido conseguir corrigir esse erro?
+EVENT_01_01_15_0010 = Esses sintomas são sinal de algum erro.|Já pensou? Um erro na SE.RA.PH!|Não seria divertido descobrir como corrigir isso?
 EVENT_01_01_16_0010 = Ouvi o pessoal comentando no salão.|Alguém por aí deve ter dado com a língua nos dentes.
 EVENT_01_01_17_0010 = Subir de nível é fácil.|É só derrotar os inimigos que estão na Arena|pra ganhar experiência em combate.
 EVENT_01_01_17_0020 = Lutar no mundo virtual é o melhor treino pra acostumar o corpo e a alma a essa conexão.
-EVENT_01_01_17_0030 = Bom, isso não tem relação com o objetivo da Guerra do Santo Graal.|Seria uma <color=RED>missão secundária</color>.|E aí, quer tentar?
+EVENT_01_01_17_0030 = Bom, isso foge da trama da Guerra do Santo Graal.|É o que se chama de <color=RED>missão secundária</color>.|E aí, quer tentar?
 EVENT_01_01_19_0010 = Ah, é? Então vai pedir ao <color=BLUE>Padre Kotomine</color>|pra sair da disputa?|“Minha memória não voltou, então eu desisto.”
-EVENT_01_01_19_0020 = O que a <color=BLUE>Tohsaka</color> diz me faz lembrar|da conversa de ontem com o <color=BLUE>Padre Kotomine</color>.<keywait>||Duvido que falar com o Padre Kotomine|vá melhorar a minha situação.<keywait>||Ainda tenho receio de seguir a sugestão da <color=BLUE>Tohsaka</color>,|mas, se houver uma chance de recuperar a memória,|talvez valha a pena tentar...
+EVENT_01_01_19_0020 = O que a <color=BLUE>Tohsaka</color> diz me faz lembrar|da conversa de ontem com o <color=BLUE>Padre Kotomine</color>.<keywait>||Duvido que pedir ajuda a ele|vá melhorar a minha situação.<keywait>||Ainda tenho receio de seguir a sugestão da <color=BLUE>Tohsaka</color>,|mas, se houver uma chance de recuperar a memória,|talvez valha a pena tentar...
 EVENT_01_01_19_0030 = E então, o que me diz?|Quer tentar a minha missão?
 EVENT_01_01_20_0010 = Certo. Mesmo que não funcione, se você pretende continuar lutando na Guerra do Santo Graal,|subir de nível não vai ser perda de tempo.
 EVENT_01_01_20_0020 = Deixa eu ver... Acho que lá pelo <color=RED>nível 3</color>|já dá pra saber se a sua memória vai voltar.|Quando chegar lá, vem me avisar.
@@ -138,7 +138,7 @@ EVENT_01_01_24_0010 = Eu sabia! Você quase não chama a atenção,|mas senti qu
 EVENT_01_01_25_0010 = Hehe, comigo não precisa fazer esse joguinho.|Minha relação com os Mestres|é de troca de favores.
 EVENT_01_01_26_0010 = Do outro lado do balcão, uma mulher de óculos olha para mim.<keywait>||Já vi esse rosto antes... Ah, é mesmo!<keywait>||É a freira que adora curry, aquela que vendia os famosos pães de curry na escola das preliminares.
 EVENT_01_01_26_0020 = Aquilo era só um disfarce pra passar despercebida.|Na verdade, sou a NPC responsável pela loja daqui.|Meu nome é <color=BLUE>Ciel</color>.
-EVENT_01_01_26_0030 = Aqui você pode trocar os PPT que conseguir na Arena,|ou seja, o seu dinheiro, por uma variedade de itens.
+EVENT_01_01_26_0030 = Aqui você pode comprar todo tipo de item com os PPT|que ganha na Arena. É o dinheiro daqui!
 EVENT_01_01_26_0030_00 = E tem mais! Também compramos os <color=RED>materiais de troca</color> que você obtém dos inimigos na Arena.|Venda à vontade e encha os bolsos de PPT!
 EVENT_01_01_26_0040 = O trabalho é o caminho mais curto pra vitória. Aproveite bem nossos serviços pra enfrentar seu rival de igual pra igual!
 EVENT_01_01_26_0050 = Ah, é! Hoje é a inauguração, então vou caprichar no presente. São 500 PPT!|Pode aceitar, sem cerimônia.
@@ -153,13 +153,13 @@ EVENT_01_01_30_0010 = Ah, o <color=BLUE>Shinji-kun</color> andou espalhando por 
 EVENT_01_01_30_0020 = Mas entendi, a memória ainda não voltou.|Só posso dizer que sinto muito, mas...
 EVENT_01_01_31_0010 = Eu até queria perder a memória, sabia?|Parece protagonista de jogo antigo, é tão legal!|Anda de peito estufado e não deixa nada te abalar!
 EVENT_01_01_31_0020 = Mas, poxa, logo o Shinji-kun na primeira rodada?|Pelo jeito, além de não ter memória,|você também não tem sorte, hein?
-EVENT_01_01_31_0030 = Pode não parecer, mas o <color=BLUE>Shinji-kun</color> é um <color=RED>hacker de primeira linha</color>.|Ele tem pelo menos dez títulos|em torneios clandestinos de videogame.
+EVENT_01_01_31_0030 = Pode não parecer, mas o <color=BLUE>Shinji-kun</color> é um <color=RED>hacker e tanto</color>.|Já ganhou pelo menos dez títulos|em torneios clandestinos de videogame.
 EVENT_01_01_31_0040 = Ele vive jogando no limite do que as regras permitem.|A fama é tanta que já foi barrado em alguns torneios.|Sinceramente, acho que vai ser bem difícil ganhar dele.
 EVENT_01_01_31_0050 = Pra quem perdeu a memória, deve ser difícil acreditar...|Mas eu digo isso com toda a <color=BLUE>Shinji</color>ceridade!
 EVENT_01_01_31_0060 = ............
 EVENT_01_01_31_0070 = ... A-ah, é mesmo! Se você ainda não sabe bem|o que fazer na Guerra do Santo Graal,|que tal pedir uma explicação?
 EVENT_01_01_31_0080 = Aquele padre suspeito tá <color=RED>bem em frente</color>|<color=RED>à porta da capela</color>.|Se tiver um tempinho, vai falar com ele.
-EVENT_01_01_32_0010 = Pode não parecer, mas o <color=BLUE>Matou Shinji</color> é um <color=RED>hacker de primeira linha</color>.|Até que ele é bem famoso no meio.
+EVENT_01_01_32_0010 = Pode não parecer, mas o <color=BLUE>Matou Shinji</color> é um <color=RED>hacker e tanto</color>.|Até que ele é bem conhecido no meio.
 EVENT_01_01_32_0012 = Como hoje é só o primeiro dia,|acho que já reunimos informações suficientes.
 EVENT_01_01_32_0020 = Imagino que você tenha um monte de preocupações,|mas, se não ganhar, só vai morrer, ué.|Bom, se não quiser morrer, dá o seu melhor!
 EVENT_01_01_32_0020_00 = Umu. Creio que já reunimos|informações suficientes.
@@ -202,12 +202,12 @@ EVENT_01_01_36_0040 = Ao chegar ao fundo de um andar,|você obtém uma das chave
 EVENT_01_01_36_0050 = Para abrir o novo andar no quarto dia, é preciso ter a <color=RED>primeira Chave Criptográfica</color> do andar inicial...
 EVENT_01_01_36_0060 = Para disputar a Batalha Decisiva no sétimo dia, é preciso <color=RED>ter as duas chaves</color>.
 EVENT_01_01_36_0070 = Em suma, você tem até o terceiro dia para obter a primeira Chave Criptográfica no andar inicial...
-EVENT_01_01_36_0080 = E do quarto ao sexto dia para obter a <color=RED>segunda Chave Criptográfica</color> no novo andar.|Perdeu um dos prazos, a desclassificação é imediata...
-EVENT_01_01_36_0090 = E, naquele mesmo instante, a morte digital.
+EVENT_01_01_36_0080 = E do quarto ao sexto dia para obter a <color=RED>segunda Chave Criptográfica</color> no novo andar.|Quem perder um dos prazos será desclassificado na hora...
+EVENT_01_01_36_0090 = E sofrerá morte digital ali mesmo.
 EVENT_01_01_36_0100 = É por isso que, durante o período de preparação,|nada é mais importante do que obter|as chaves do Coliseu.
 EVENT_01_01_36_0110 = Dito isso, vejamos como aproveitar|cada dia da Guerra do Santo Graal...
-EVENT_01_01_36_0120 = No primeiro dia, avance até a área segura no meio do andar inicial.|No segundo, chegue ao fundo e obtenha a primeira Chave Criptográfica.|Reserve o terceiro dia para imprevistos...
-EVENT_01_01_36_0130 = No quarto, avance até a área segura no meio do novo andar.|No quinto, chegue ao fundo e obtenha a segunda Chave Criptográfica.|Reserve o sexto dia para imprevistos...
+EVENT_01_01_36_0120 = No primeiro dia, avance até a metade do andar.|No segundo, siga até o fim e pegue a primeira|Chave Criptográfica. Deixe o terceiro dia de reserva.
+EVENT_01_01_36_0130 = No quarto dia, avance até a metade do novo andar.|No quinto, siga até o fim e pegue a segunda|Chave Criptográfica. Deixe o sexto dia de reserva.
 EVENT_01_01_36_0140 = É apenas uma sugestão,|mas eu diria que esse é o melhor modo|de organizar seu tempo.
 EVENT_01_01_36_0150 = Isso é tudo sobre como aproveitar cada dia da Guerra do Santo Graal.|Tem mais alguma pergunta?
 EVENT_01_01_36_0160 = O que é o período de preparação?<Voice=SC_PLYR_EVENT_01_01_36_0160_A>|O que é a Arena?<Voice=SC_PLYR_EVENT_01_01_36_0160_B>|Pode repetir como aproveitar cada dia?<Voice=SC_PLYR_EVENT_01_01_36_0160_C>|Já entendi.<Voice=SC_PLYR_EVENT_01_01_36_0160_D>
@@ -233,7 +233,7 @@ EVENT_01_01_41_0012 = Entendido!|Então vou mostrar meu poder mais uma vez!
 EVENT_01_01_42_0010 = Antes de apresentar minha dança,|explicarei mais uma vez como funciona o combate.
 EVENT_01_01_42_0011 = Antes da luta, vou explicar como o combate funciona.|Imagino que dispense a ajuda,|mas é melhor prevenir.
 EVENT_01_01_42_0012 = Antes da batalha, que tal um tutorial rapidinho|sobre como enfrentar o inimigo?
-EVENT_01_01_42_0020 = Na Guerra do Santo Graal, os Servos lutam obedecendo <color=RED>às ordens</color>|<color=RED>de seus Mestres</color>. E, como Mestre,|é você quem rege a batalha.
+EVENT_01_01_42_0020 = Na Guerra do Santo Graal, os Servos lutam|sob as <color=RED>ordens</color> <color=RED>de seus Mestres</color>.|E, como Mestre, é você quem rege a batalha.
 EVENT_01_01_42_0021 = Na Guerra do Santo Graal, os Servos lutam seguindo <color=RED>as ordens</color> <color=RED>de seus Mestres</color>.|Como Mestre, é você quem comanda.
 EVENT_01_01_42_0022 = Na Guerra do Santo Graal, os Servos lutam|de acordo com os comandos dos Mestres.|Quem tá com o controle na mão é você, Mestre.
 EVENT_01_01_42_0030 = Imagine um <color=RED>jogo de cartas</color>.|Cabe a você escolher o que farei|e em que ordem executarei cada ação.
@@ -253,7 +253,7 @@ EVENT_01_01_44_0030 = Como Mestre, seu dever é me fornecer energia mágica|e co
 EVENT_01_01_44_0031 = Na batalha, seu papel é traçar uma estratégia|e me fornecer energia mágica.|O meu, como Servo, é lutar diretamente contra o inimigo.
 EVENT_01_01_44_0032 = Senti sua energia mágica até nas entranhas, Mestre. A gente combina demais!
 EVENT_01_01_44_0040 = A força de um Mestre por si só não basta para vencer o inimigo.|E minha derrota será também a sua.
-EVENT_01_01_44_0041 = Exato. Para vencer, precisamos|tanto da força do Mestre quanto da do Servo.
+EVENT_01_01_44_0041 = Exato. Não há como vencer|se faltar a força do Mestre ou a do Servo.
 EVENT_01_01_44_0050 = E então, Mestre? Agora compreende o que significa|eu ser sua espada e seu escudo?
 EVENT_01_01_44_0051 = E então, Mestre?|Entendeu como funciona a nossa relação?
 EVENT_01_01_44_0060 = Acho que entendi.<Voice=SC_PLYR_EVENT_01_01_44_0060_A>|Mais ou menos...<Voice=SC_PLYR_EVENT_01_01_44_0060_B>|Nem um pouco!<Voice=SC_PLYR_EVENT_01_01_44_0060_C>
@@ -273,7 +273,7 @@ EVENT_01_01_47_0020 = Quanto mais meu Mestre evolui,|mais bela se torna a minha 
 EVENT_01_01_47_0021 = Ou seja, é o seu próprio crescimento|que vai nos dar vantagem em combate.
 EVENT_01_01_47_0022 = Isso sim é trabalho de casal! Almas gêmeas na vida e na morte!|Se isso não é ser um só corpo e uma só alma, o que é?
 EVENT_01_01_47_0030 = De agora em diante, dedique-se de corpo e alma|ao seu papel de Mestre.
-EVENT_01_01_47_0031 = Já que entendeu, faça-me um favor.|Daqui em diante, treine por iniciativa própria.
+EVENT_01_01_47_0031 = Se entendeu, já seria de grande ajuda|se começasse a treinar por conta própria.
 EVENT_01_01_47_0032 = Por isso, Mestre, capriche no treino pra subir de nível na Arena|e aumentar cada vez mais a sua energia mágica!
 EVENT_01_01_48_0010 = A meta era chegar ao nível 3, correto?
 EVENT_01_01_48_0011 = Pois bem, tínhamos que chegar ao nível 3, não era?
@@ -285,7 +285,7 @@ EVENT_01_01_49_0010 = Ora, veja só aquele ali.|Tem cara de quem dará uma boa l
 EVENT_01_01_49_0011 = Está vendo, Mestre? Sinto naquele inimigo gigantesco um poder que não sinto nos outros.
 EVENT_01_01_49_0012 = Hummm, Mestre...|Tem um inimigo ali que parece bem durão.
 EVENT_01_01_49_0020 = A julgar pelo portão vermelho atrás dele,|deve ser o <color=RED>Guardião do Portão</color>.|Não creio que possamos prosseguir sem derrotá-lo.
-EVENT_01_01_49_0021 = Provavelmente é o Guardião do Portão, encarregado|de proteger aquele portão vermelho ali atrás.|Parece que pra passar vamos ter que derrotá-lo.
+EVENT_01_01_49_0021 = Deve ser o Guardião do Portão.|Está protegendo aquele portão vermelho ali atrás.|Pelo visto, só vamos passar se o derrotarmos.
 EVENT_01_01_49_0022 = Um inimigo que protege o portão...|Deve ser o <color=RED>Guardião do Portão</color>, né?|Parece que não dá pra passar sem derrotar esse aí.
 EVENT_01_01_49_0030 = Tudo pronto, Mestre?|Se quiser atacar, dê-me a ordem!
 EVENT_01_01_49_0031 = Vamos derrotá-lo e passar pelo portão.|Quando tudo estiver pronto, dê a ordem.
@@ -304,15 +304,15 @@ EVENT_01_01_53_0011 = ... Hum?
 EVENT_01_01_53_0012 = ... Ué?
 EVENT_01_01_54_0010 = Então você deu conta daquele brutamontes?|Até que você manda bem, hein?
 EVENT_01_01_54_0010_00 = Mas que pena! Eu já tava achando que ia ter o prazer de ver você perder feio.
-EVENT_01_01_54_0020 = Depois que derrotei o inimigo, vi o <color=BLUE>Shinji</color> mais à frente.<keywait>||Ele também deve ter vindo buscar a tal primeira chave,|necessária pra disputar a Batalha Decisiva.<keywait>||Volto a encarar aquele sorriso|cheio de confiança do Shinji.
-EVENT_01_01_54_0030 = Ahahaha, não faz essa cara!|Eu não sou lerdo que nem você.|Já peguei a primeira chave faz tempo, mas...
-EVENT_01_01_54_0040 = É que uns têm mais talento que outros, né?|Mas esquenta com isso não!
+EVENT_01_01_54_0020 = Com o inimigo fora do caminho, vejo o <color=BLUE>Shinji</color> logo adiante.<keywait>||Ele também deve ter vindo buscar a tal primeira chave,|necessária para disputar a Batalha Decisiva.<keywait>||Volto a encarar aquele sorriso|cheio de confiança do Shinji.
+EVENT_01_01_54_0030 = Ahahaha, não faz essa cara!|Eu não enrolo que nem você.|Já peguei a primeira chave faz tempo, mas...
+EVENT_01_01_54_0040 = É que uns têm mais talento que outros, né?|Mas nem esquenta com isso!
 EVENT_01_01_54_0050 = Por acaso descende de alguma casa ilustre?|Que eloquência a sua, que desenvoltura|para falar do que ninguém lhe perguntou!
 EVENT_01_01_54_0051 = E é claro que não ligo. Você chegou antes de nós, é fato.|Agora, se isso é prova de talento, já é outra história.
 EVENT_01_01_54_0052 = Isso é que é duro de ouvir!|Mal a gente chega e já vem com provocação?|Como Servo, não admito que trate meu Mestre assim!
 EVENT_01_01_54_0060 = Ah, um Servo cheio de orgulho, hein?|Até que é bem melhor do que eu esperava.
 EVENT_01_01_54_0061_00 = Seu Servo tem cara de quem adora dar sermão.|Bom, pelo menos parece que dá pra contar com ele.
-EVENT_01_01_54_0062 = Uma Servo com orelhas de bicho? Essa eu não esperava.|Deve ser um Espírito Heroico bem raro, não?
+EVENT_01_01_54_0062 = Um Servo com orelhas de bicho? Essa eu não esperava.|Deve ser um Espírito Heroico bem raro, não?
 EVENT_01_01_54_0070 = Mas que pena. O meu Servo é um Espírito Heroico|de primeiríssima linha, à minha altura.|Seja lá quem você for, não chega nem aos pés dele.
 EVENT_01_01_54_0080 = Um Mestre e um Servo desse nível vão penar só pra sair daqui.|Mas vamos lá, quero ver vocês tentarem!
 EVENT_01_01_54_0090 = Se conseguirem passar deste andar,|até deixo vocês verem o meu Servo.|De prêmio, sabe?
@@ -355,9 +355,9 @@ EVENT_01_01_57_0010 = Umu. Chegamos até o nível 3.|Belo resultado!
 EVENT_01_01_57_0012 = Uma volta triunfal, já no nível 3!|Eu sabia que podia contar com você!
 EVENT_01_01_57_0020 = Também conseguimos materiais de troca dos inimigos derrotados.|Que tal uma visita à loja?
 EVENT_01_01_57_0022 = Também conseguimos materiais de troca dos inimigos, né?|Que tal dar uma passadinha na loja?
-EVENT_01_01_58_0010 = Mestre, não vai contar àquela moça...|à <color=BLUE>Tohsaka Rin</color>, que você chegou ao nível 3?
-EVENT_01_01_58_0011 = Mestre, não vai contar àquela garota...|à <color=BLUE>Tohsaka Rin</color>, que você chegou ao nível 3?
-EVENT_01_01_58_0012 = Não vai contar pra garota de cabelo preto|e duas marias-chiquinhas... pra <color=BLUE>Tohsaka Rin</color>,|que você chegou ao nível 3?
+EVENT_01_01_58_0010 = Mestre, não vai contar àquela moça...|à <color=BLUE>Tohsaka Rin</color> que chegou ao nível 3?
+EVENT_01_01_58_0011 = Mestre, não vai contar àquela garota...|à <color=BLUE>Tohsaka Rin</color> que chegou ao nível 3?
+EVENT_01_01_58_0012 = Não vai contar pra garota de cabelo preto|e marias-chiquinhas... pra <color=BLUE>Tohsaka Rin</color>|que você chegou ao nível 3?
 EVENT_01_01_58_0020 = Sua cama não vai fugir.|Pode muito bem descansar depois de falar com a moça, não acha?
 EVENT_01_01_58_0021 = É da sua memória que estamos falando, Mestre.|Por que não resolve isso ainda hoje?
 EVENT_01_01_58_0022 = Afinal, é da sua memória que se trata, Mestre.|Que tal falar com ela antes de voltar pro My Room?
@@ -372,17 +372,17 @@ EVENT_01_01_62_0020 = Desculpa ter te dado falsas esperanças,|mas agora fiquei 
 EVENT_01_01_62_0030 = Um dia você vai dar um jeito nessa história da memória.|Não adianta ficar se lamentando pra sempre.|Que tal começar a pensar em outra coisa?
 EVENT_01_01_62_0040 = Seu adversário, o <color=BLUE>Matou-kun</color>, tem talento, é verdade.|Mas é convencido e deixa muitas brechas.|Se souber aproveitar, você tem chance de ganhar.
 EVENT_01_01_62_0050 = ... Ah, é? Quem tem chance de ganhar se fizer o quê?
-EVENT_01_01_63_0010 = Quando me viro, lá está o <color=BLUE>Shinji</color>.<keywait>||Por algum motivo, o Shinji está cercado de mulheres|que parecem ser NPCs.
+EVENT_01_01_63_0010 = Quando me viro, lá está o <color=BLUE>Shinji</color>.<keywait>||Por algum motivo, ele está cercado de mulheres|que parecem ser NPCs.
 EVENT_01_01_63_0020 = O que vocês estão tramando?|Não me digam que vão unir forças!
 EVENT_01_01_63_0030 = Nada disso, <color=BLUE>Matou Shinji-kun</color>,|um dos melhores crackers da Ásia.|A gente só estava jogando conversa fora.
 EVENT_01_01_63_0040 = Vocês vão se enfrentar na primeira rodada, não é?|Eu só ia atrapalhar.|Então vou ficar de fora.
 EVENT_01_01_63_0050 = Bom, a missão que te passei termina aqui.|Obrigada pela ajuda. Bom trabalho.
 EVENT_01_01_63_0060 = Ainda tá aí se lamentando porque perdeu a memória?|Que bom, hein?|Ganhando até cafuné da <color=BLUE>Tohsaka</color>.
-EVENT_01_01_63_0070 = Humpf. A mesma cara de velório de sempre.|Isso aqui é um <color=RED>jogo</color>.|Por que você não se diverte um pouco mais?
+EVENT_01_01_63_0070 = Hunf. A mesma cara de velório de sempre.|Isso aqui é um <color=RED>jogo</color>.|Por que você não se diverte um pouco mais?
 EVENT_01_01_63_0080 = Olha só. Até essas NPCs se apegam à gente|num instante, é só reescrever o programa.|Hacker que é hacker mexe no jogo pra ficar mais divertido!
 EVENT_01_01_63_0090 = Entendi. Foi quase à força que o <color=BLUE>Shinji</color>|transformou aquelas NPCs no seu fã-clube.<keywait>||Se na escola das preliminares ele já fazia o que bem entendia,|aqui parece que perdeu de vez os limites.
 EVENT_01_01_63_0090_00 = Hã? E o que tem de errado em fazer o que me dá na telha?|Isso aqui é um jogo!
-EVENT_01_01_63_0090_01 = A vida real é um inferno. A gente tem que engolir tudo calado, né?|Se eu não puder extravasar à vontade no jogo,|aí é que eu vou acabar ficando maluco.
+EVENT_01_01_63_0090_01 = A vida real é um inferno, né? A gente tem|que engolir tudo calado. Se eu não extravasar|no mundo virtual, vou acabar ficando maluco.
 EVENT_01_01_63_0090_02 = O <color=BLUE>Shinji</color> dá de ombros.<keywait>||“Inferno” me chama a atenção, mas o que me intriga mesmo é ele repetir tanto a palavra “jogo”.<keywait>||Pensando bem, por que o <color=BLUE>Shinji</color> entrou na Guerra do Santo Graal?
 EVENT_01_01_63_0110 = Não é óbvio? Pra ser campeão, claro.
 EVENT_01_01_63_0120 = Achei esse torneio por acaso, mas olha o tamanho disso aqui!|Até as regras são bem diferentes das dos outros jogos.|Quero esse título de campeão pra mim.
@@ -393,9 +393,9 @@ EVENT_01_01_63_0160 = Não... Pensando bem, nessa história toda,|quem dá pena 
 EVENT_01_01_64_0010 = Pra quem olha de fora, é um gênio|humilhando quem mal começou a jogar.|Daqui a pouco vão dizer que eu sou infantil.
 EVENT_01_01_64_0010_00 = E vê se para de usar essa história de amnésia|pra fazer os outros terem pena de você.|O que isso tem a ver com o jogo?
 EVENT_01_01_64_0010_02 = O <color=BLUE>Shinji</color> me olha como se de fato não me entendesse.<keywait>||Sem memória, não consigo me animar pra lutar.<keywait>||... É verdade que, pra quem vai me enfrentar,|isso pode até soar como desculpa.<keywait>||Mas nem por isso eu...
-EVENT_01_01_64_0010_03 = Não precisa ter pena de mim.<Voice=SC_PLYR_EVENT_01_01_64_0010_03_A>|Não tô pedindo pena de ninguém.<Voice=SC_PLYR_EVENT_01_01_64_0010_03_B>|Eu não comecei a jogar agora.<Voice=SC_PLYR_EVENT_01_01_64_0010_03_C>
+EVENT_01_01_64_0010_03 = Eu não dou pena.<Voice=SC_PLYR_EVENT_01_01_64_0010_03_A>|Não tô me fazendo de vítima.<Voice=SC_PLYR_EVENT_01_01_64_0010_03_B>|Eu não comecei a jogar agora.<Voice=SC_PLYR_EVENT_01_01_64_0010_03_C>
 EVENT_01_01_65_0010 = Ah, é? Pois pra mim,|é exatamente o que parece.|Uma desculpinha sem graça igual a tantas outras.
-EVENT_01_01_65_0010_00 = Humpf, sei não! Já vi muita gente como você.|Na hora em que a derrota for certa,|vai fazer um escândalo daqueles. Que vergonha!
+EVENT_01_01_65_0010_00 = Hunf, sei não! Já vi muita gente como você.|Na hora em que a derrota for certa,|vai fazer um escândalo daqueles. Que vergonha!
 EVENT_01_01_65_0010_01 = Hahaha! Ah, é por aí?|Derrotou uns inimigos na Arena e já tá se achando?|Se for isso, é mais ridículo ainda.
 EVENT_01_01_65_0010_02 = Já sei. Olha, você...
 EVENT_01_01_65_0010_03 = Vai por mim.|<color=RED>Desiste</color> aqui mesmo.
@@ -483,7 +483,7 @@ EVENT_01_01_76_0032 = Do meu anime favorito aos meus segredos de beleza,|vou res
 EVENT_01_01_76_0050 = A <color=BLUE>Saber</color> abre um sorriso radiante.<keywait>||Ela costuma ter um ar meio distante,|mas também sabe sorrir assim...<keywait>||Talvez ela tenha um lado que ainda não me mostrou.|Afinal, faz tão pouco tempo|que a gente se conhece.
 EVENT_01_01_76_0050_00 = Pensando bem, só me preocupei comigo até agora e mal parei pra pensar nela.<keywait>||Se ela é um Espírito Heroico, uma heroína do passado|que gravou seu nome na história da humanidade,|em que época viveu? Que tipo de pessoa era?
 EVENT_01_01_76_0051 = O <color=BLUE><servant_rank></color> me olha com ternura.<keywait>||Pensando bem, só me preocupei comigo até agora|e mal parei pra pensar nele.<keywait>||Se ele é um Espírito Heroico, um herói do passado,|em que época viveu? Que tipo de pessoa era?
-EVENT_01_01_76_0052 = Os olhos da <color=BLUE><servant_rank></color> brilham.<keywait>||Que descontração a dela...<keywait>||Mas, antes de saber qual é o anime favorito dela|ou o segredo da sua beleza,|tenho outra pergunta.
+EVENT_01_01_76_0052 = Os olhos da <color=BLUE><servant_rank></color> brilham.<keywait>||Ela fala de tudo com a maior naturalidade...<keywait>||Mas, se posso perguntar qualquer coisa,|tem algo que quero saber mais do que o anime favorito dela|ou seus segredos de beleza.
 EVENT_01_01_76_0062 = Se a <color=BLUE><servant_rank></color> é um Espírito Heroico, uma heroína do passado,|em que época viveu? Que tipo de pessoa era?<keywait>||Ela diz que o nosso destino é um só.<keywait>||Então, em vez de usar um apelido ou um nome de guerra,|não seria melhor chamá-la pelo nome de verdade?
 EVENT_01_01_76_0070 = Quer saber meu Nome Verdadeiro?|Nada tenho de que me envergonhar.|Poderia muito bem revelá-lo a você, mas...
 EVENT_01_01_76_0071 = Meu <color=RED>Nome Verdadeiro</color>?|Desculpe, por mais que tente, não consigo me lembrar.|Parece que também perdi parte da memória.
@@ -526,6 +526,6 @@ EVENT_01_01_80_0050 = Mestre... não, Maestro.|Jamais permitirei que se arrepend
 EVENT_01_01_80_0051 = Mestre, deve ser difícil lutar sem memória.|Imagino que também tenha receio|do que vem pela frente, mas...
 EVENT_01_01_80_0052 = Mestre, há pouco eu disse uma coisa que pode ter dado a impressão de que quero me afastar...
 EVENT_01_01_80_0060 = Vençamos juntos esta Guerra do Santo Graal e tomemos o Santo Graal com as próprias mãos!
-EVENT_01_01_80_0061 = Se não tem lembranças, vamos criar algumas juntos.|Estarei com você até o último instante.
+EVENT_01_01_80_0061 = Se não tem lembranças, podemos criar as nossas.|Estarei com você até o último instante.
 EVENT_01_01_80_0062 = Não menti ontem quando disse que gosto de você.
-EVENT_01_01_80_0072 = Com o poder do meu amor, vou guiar você até o Santo Graal, Mestre.|É uma promessa. Então, por favor,|deixe que eu fique ao seu lado até o fim, tá?
+EVENT_01_01_80_0072 = Com o poder do meu amor, vou levar você|até o Santo Graal, Mestre. É uma promessa!|Então me deixe ficar ao seu lado até o fim, tá?
