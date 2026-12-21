@@ -204,19 +204,19 @@ EVENT_00_04_54_0012 = E então, e então?|Deu aquela vontade de dizer "Ainda bem
 EVENT_00_04_54_0020 = Pois bem, Mestre. De agora em diante, dê as ordens que desejar.|Sob sua regência, dançarei com toda a graça!
 EVENT_00_04_54_0021 = Então, Mestre, de agora em diante, dê as ordens que quiser.|Como seu Servo, vou obedecer.
 EVENT_00_04_54_0022 = Por fim, só mais um detalhe do meu manual de instruções.|Tenho o pavio um pouquinho curto. É bom se lembrar disso.
-EVENT_00_04_54_0022_00 = Ué, ué? Ficou com um pouquinho de medo? Meu dever é proteger <honorific m=meu amo f=minha ama> com a própria vida. Toda essa raiva é pro inimigo, viu? Pode ficar em paz!
-EVENT_00_04_54_0022_01 = Bom, agora vou fechar o bico. Daqui pra frente, <honorific m=meu amo f=minha ama>, dê as ordens que quiser, como bem entender!
+EVENT_00_04_54_0022_00 = Ué, ué? Ficou com um pouquinho de medo? Meu dever é proteger meu amo com a própria vida. Toda essa raiva é pro inimigo, viu? Pode ficar em paz!
+EVENT_00_04_54_0022_01 = Bom, agora vou fechar o bico. Daqui pra frente, <ruby=Mestre>meu amo</ruby>, dê as ordens que quiser, como bem entender!
 EVENT_00_04_55_0010 = Nada mal o seu comando. Para uma primeira batalha, saiu-se muito bem.
 EVENT_00_04_55_0011 = <color=RED>Mestre</color>, suas ordens até que foram boas.|Digamos que passou por um triz.
-EVENT_00_04_55_0012 = <honorific m=Meu amo f=Minha ama>! Que estratégia brilhante!|Graças a você, venci com só uns 5% da minha força.|Nota dez com estrelinha e medalha de primeiro lugar!
+EVENT_00_04_55_0012 = <ruby=Mestre>Meu amo</ruby>! Que estratégia brilhante!|Graças a você, venci com só uns 5% da minha força.|Nota dez com estrelinha e medalha de primeiro lugar!
 EVENT_00_04_55_0020 = Mas nem para me distrair isso serviu. Que tédio.|Fazia tanto tempo que eu não entrava em cena!|Como espera que eu me dê por satisfeita com tão pouco?
 EVENT_00_04_55_0021 = Algumas coisas ainda me preocupam,|mas vamos ver como se sai daqui em diante.
-EVENT_00_04_55_0022 = Ah, mal posso esperar pra ver o que vem por aí!|Quando olho pra você, <honorific m=meu amo f=minha ama>,|só vejo potencial!
+EVENT_00_04_55_0022 = Ah, mal posso esperar pra ver o que vem por aí!|Quando olho pra você, <ruby=Mestre>meu amo</ruby>,|só vejo potencial!
 EVENT_00_04_55_0030 = ... Pois bem.|Basta mostrar meu verdadeiro valor na fase principal.
 EVENT_00_04_55_0031 = 0.3
 EVENT_00_04_55_0040 = Vamos, Mestre. Que tipo de pessoa terá me invocado?|Quando chegarmos ao local da fase principal, quero ouvir tudo a seu respeito.
 EVENT_00_04_55_0041 = Vamos, Mestre? Quando chegarmos ao local da fase principal, me conte com calma que tipo de pessoa você é... que tipo de pessoa é o meu Mestre.
-EVENT_00_04_55_0042 = Vamos, <honorific m=Mestre f=Mestra>. Quando chegarmos|ao local da fase principal, quero saber tudinho|sobre <honorific m=esse meu amo f=essa minha ama>!
+EVENT_00_04_55_0042 = Vamos, <ruby=Mestre>meu amo</ruby>. Quando chegarmos|ao local da fase principal, quero saber tudinho|sobre esse meu amo!
 EVENT_00_04_55_0042_00 = A mulher de orelhas e cauda estranhas que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa... Mas mal consegui assimilar as palavras.
 EVENT_00_04_55_0050 = A garota que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa...|Mas mal consegui ouvir sua voz.
 EVENT_00_04_55_0051 = O rapaz que me ajudou desaparece junto com a luz.<keywait>||Parece que ele disse alguma coisa... Mas mal consegui ouvir sua voz.

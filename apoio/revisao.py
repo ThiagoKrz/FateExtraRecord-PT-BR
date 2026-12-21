@@ -58,6 +58,7 @@ PARES={
     ('転校生','レオ'):{('Leo','aluno novo')},
     ('あの男','シンジ'):{('Shinji','aquele sujeito')},
     ('奏者','マスター'):{('Mestre','Maestro')},
+    ('ご主人様','マスター'):{('Mestre','meu amo'),('Mestre','Meu amo')},
     ('閨の準備','ベッドメイク'):{('arrumo a cama','preparo o leito')},
     ('正体','なまえ'):{('nome','identidade')},
     ('魔術師','メイガス'):{('Magus','Mago'),('Magi','Magos')},

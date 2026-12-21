@@ -53,7 +53,7 @@ SCENE_01_0370_0010 = E aí, já se preparou pra ir à falência?
 SCENE_01_0370_0020 = Vamos gastar tudo até o último centavo, e em grande estilo!
 SCENE_01_0370_0030 = Chegou a hora da decisão.
 SCENE_01_0370_0031 = A batalha já começou.
-SCENE_01_0370_0032 = Por maltratar <honorific m=meu amo f=minha ama> quando mal sabia|pra que lado ir...
+SCENE_01_0370_0032 = Por maltratar meu amo quando mal sabia|pra que lado ir...
 SCENE_01_0370_0040 = Pois bem! Dancemos com todo o esplendor!
 SCENE_01_0370_0041 = Desculpe, mas vou lutar a sério.
 SCENE_01_0370_0042 = ...vou retribuir com uma porção extra!

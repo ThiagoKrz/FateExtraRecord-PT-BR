@@ -76,8 +76,8 @@ Em **NPC_01_0442_0030**, o ordinal fica fora da leitura. Escreva `segunda <ruby=
 
 Para Fantasmas Nobres, traduza o significado da base e mantenha a grafia do Nome Verdadeiro na leitura. Confira se o JP usa Rho Aias, Rho Five Aias ou Rho Seven Aias. Se o original só trouxer o nome, preserve o nome sozinho. Consulte os pares em `apoio/revisao.py`.
 
-Para **Tamamo**, preserve `<honorific m=meu amo f=minha ama>` e suas flexões. Não envolva o seletor em rubi. Em EVENT_00_05_47_0012 mantenha “O Mestre aqui é você” e “A Mestra aqui é você”.
+Para **Tamamo**, use “meu amo” para ambos os Hakunos. Em ご主人様 com leitura マスター, escreva `<ruby=Mestre>meu amo</ruby>`. Artigos e preposições ficam fora. Em EVENT_00_04_55_0042, só o primeiro chamado recebe rubi. Em EVENT_00_05_47_0012, a leitura あなた dá “você”. Mantenha “O Mestre aqui é você” e “A Mestra aqui é você”.
 
 Mantenha cor, centralização, pausas e voz nas posições exigidas pelo EN. Deixe a pontuação fora do rubi. O painel confere os pares pelo japonês de cada ID. Uma ocorrência de “Wizard” sozinha não basta. Para o apelido da Fujimura, escreva Tigresa, inclusive “Tigr...” ao interromper. Para o nome em 大河, use Taiga.
 
-Na rota da Tamamo, preserve os seletores completos, como `<honorific m=meu amo f=minha ama>`. Confira as duas opções em **Ajustar caixa, nome e variantes**. O título do contrato é Mestre ou Mestra. “Querido” e “Querida” cabem para Darling dirigido a Hakuno. Nas missões do casal, Querido é o nome do NPC.
+Para conferir uma fala nos dois gêneros, abra **Ajustar caixa, nome e variantes** e selecione **Masculino / 0** ou **Feminino / 1**. A escolha vale só para a prévia. Em EVENT_01_02_43_0082, “meu amo” fica fixo e `<honorific m=Ele f=Ela>` acompanha Hakuno. Preserve os seletores do arquivo e mantenha os rubis separados deles. O título do contrato é Mestre ou Mestra. “Querido” e “Querida” cabem para Darling dirigido a Hakuno. Nas missões do casal, Querido é o nome do NPC.

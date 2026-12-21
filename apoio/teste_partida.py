@@ -48,15 +48,39 @@ class Regras(unittest.TestCase):
             self.assertFalse(compativel(k,pt.replace(extras[0],'',1),*estrutura(en)),k)
         k='EVENT_01_02_43_0082'
         pt,en=pontos[k][2],fonte[k]['en']
-        original='<honorific m=ele f=ela>'
-        self.assertIn(original,pt)
+        original='<honorific m=Ele f=Ela>'
+        self.assertIn('E o meu amo? '+original,pt)
         self.assertFalse(compativel(k,pt.replace(original,''),*estrutura(en)))
-        self.assertFalse(compativel(k,pt.replace('à minha ama','ao meu amo'),*estrutura(en)))
-        self.assertFalse(compativel('SYS_MAP_0260',TRATAMENTOS[k][0],0,''))
+        self.assertNotIn(k,TRATAMENTOS)
+        extra=TRATAMENTOS['EVENT_01_02_40_0082'][0]
+        self.assertFalse(compativel('SYS_MAP_0260',extra,0,''))
         verificar=lambda a,b: ['tags'] if estrutura(a)!=estrutura(b) else []
         self.assertEqual(erros_patch(verificar,k,en,pt),[])
         self.assertTrue(erros_patch(verificar,k,en,pt+'<keywait>'))
-        self.assertIn('minha ama',simples(pt))
+        self.assertIn('meu amo',simples(pt))
+
+    def test_tamamo_dois_hakunos(self):
+        from revisao import RUBI, sem_rubis
+        pontos=ler()
+        fontes=referencias(pontos)
+        for k,fonte in fontes.items():
+            pt=pontos[k][2]
+            if not pt or 'ご主人様' not in fonte['jp']:
+                continue
+            self.assertNotIn('minha ama',pt.lower(),k)
+            n=sum(b=='ご主人様' and ''.join(r.split())=='マスター'
+                  for r,b in RUBI.findall(fonte['jp']))
+            self.assertEqual(n,sum(r=='Mestre' and b.lower()=='meu amo'
+                                   for r,b in RUBI.findall(pt)),k)
+        invocacao=pontos['SCENE_00_0160_0102_02'][2]
+        self.assertIn('<ruby=Mestre>meu amo</ruby>',invocacao)
+        self.assertIsNone(sem_rubis('SCENE_00_0160_0102_02',invocacao.replace('Mestre','Mestra')))
+        self.assertIn('meu amooo',pontos['BV_0330_05_0031'][2])
+        self.assertIn('<honorific m=O Mestre f=A Mestra> aqui é você',pontos['EVENT_00_05_47_0012'][2])
+        dupla=pontos['EVENT_00_04_55_0042'][2]
+        self.assertIn('Vamos, <ruby=Mestre>meu amo</ruby>.',dupla)
+        self.assertIn('esse meu amo',dupla)
+        self.assertIn('amo o <ruby=Mestre>meu amo</ruby>',pontos['EVENT_00_05_78_0082_05'][2])
 
     def test_rubis_record(self):
         from revisao import RUBI, mapa_rubis, pares_jp, sem_rubis, erros_patch

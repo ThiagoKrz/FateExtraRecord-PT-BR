@@ -21,7 +21,7 @@ SQ01_0016_0011 = Lá vai você aceitar outro pedido esquisito.|Quer virar faz-tu
 SQ01_0016_0012 = Uma “missão secundária”?|Agora sim tá começando a parecer um jogo!
 SQ01_0016_0020 = Bem, atender aos pedidos do povo é dever de quem governa.|Cuidaremos disso entre as batalhas.
 SQ01_0016_0021 = Bom, se a garota estiver certa, deve dar pra ganhar um pouco de experiência com o pedido...
-SQ01_0016_0022 = Se fizer a missão, você também ganha XP, <honorific m=meu amo f=minha ama>.|Vamos lá, com vontade!
+SQ01_0016_0022 = Se fizer a missão, você também ganha XP, <ruby=Mestre>meu amo</ruby>.|Vamos lá, com vontade!
 SQ01_0017_0010 = E aí, e aí? Achou o que eu pedi?
 SQ01_0017_0020 = As <color=RED>Conchas de Script</color> devem estar por aí na Arena. Boa sorte! São <color=RED>5</color>, hein?
 SQ01_0018_0010 = Maestro, creio que as conchas dos inimigos que a moça de cabelos prateados pediu estejam por aqui.
@@ -31,7 +31,7 @@ SQ01_0018_0011_01 = Ela queria cinco conchas, não era?
 SQ01_0018_0011_02 = Vamos vasculhar cada canto daqui, Mestre.
 SQ01_0018_0012 = Opa! Será que essas aí espalhadas pelo chão|são as Conchas de Script que a garota de cabelo prateado pediu?
 SQ01_0018_0012_00 = Ela pediu cinco conchas, né?
-SQ01_0018_0012_01 = Vamos lá, <honorific m=meu amo f=minha ama>! A gente cata|essas conchas num instante!
+SQ01_0018_0012_01 = Vamos lá, <ruby=Mestre>meu amo</ruby>! A gente cata|essas conchas num instante!
 SQ01_0018_0020 = E então? Damos uma olhada por aqui?
 SQ01_0018_0020_00 = A moça de cabelos prateados|pediu cinco conchas, não foi?
 SQ01_0018_0020_01 = Maestro, não deixemos um só canto por examinar.
@@ -48,7 +48,7 @@ SQ01_0027_0010 = Olhe, <ruby=Mestre>Maestro</ruby>! Aquele ali...
 SQ01_0027_0010_00 = Está com uma concha na cabeça?! E é enorme!
 SQ01_0027_0011 = Mas aquele ali... Mestre, olhe!
 SQ01_0027_0011_00 = Aquele inimigo tá usando uma concha na cabeça. E das grandes...
-SQ01_0027_0012 = Opa, opa! Olha só, <honorific m=meu amo f=minha ama>! Aquele ali...
+SQ01_0027_0012 = Opa, opa! Olha só, <ruby=Mestre>meu amo</ruby>! Aquele ali...
 SQ01_0027_0012_00 = Tá com uma concha enooorme na cabeça. ... Nada fofo!!
 SQ01_0027_0020 = Temos de conseguir aquela concha, custe o que custar. Vamos, <ruby=Mestre>Maestro</ruby>!
 SQ01_0027_0021 = Temos que pegar aquela concha de um jeito ou de outro. Vamos, Mestre.
@@ -110,7 +110,7 @@ SQ01_0043_0010 = Quê?! P-peraí, tá de brincadeira?|Pra que você quer essas c
 SQ01_0043_0020 = Ei, ei, e as Conchas de Script?|Vai me dar as que juntou, vai?
 SQ01_0044_0010 = A moça de cabelos prateados tem razão.|Talvez esse tipo de missão lhe caia bem.
 SQ01_0044_0011 = É, a moça até tem razão.|Esse tipo de pedido é a sua cara.
-SQ01_0044_0012 = A garota de cabelo prateado tem razão.|Essas missões são a sua cara, <honorific m=meu amo f=minha ama>.
+SQ01_0044_0012 = A garota de cabelo prateado tem razão.|Essas missões são a sua cara, meu amo.
 SQ01_0044_0020 = É mais uma forma de se aperfeiçoar.|Se tiver tempo, aceite outros pedidos.
 SQ01_0044_0021 = Encare como treino.|Se tiver tempo, aceite mais pedidos.
 SQ01_0044_0022 = Também dá pra aproveitar e treinar, né?|Quando tiver uma folguinha, que tal aceitar outro pedido?
@@ -150,7 +150,7 @@ SQ01_0061_0030 = Ora? Não me lembro deste caminho...
 SQ01_0061_0031 = Hm? Esse caminho já tava aqui antes...?
 SQ01_0061_0032 = Ué? Da última vez que a gente veio,|já tinha esse caminho...?
 SQ01_0062_0011_00 = Mestre, olhe pro chão. Tem marcas de sangue.
-SQ01_0062_0012 = <honorific m=Meu amo f=Minha ama>, olha só onde a gente tá pisando. Tem sangue no chão.
+SQ01_0062_0012 = <ruby=Mestre>Meu amo</ruby>, olha só onde a gente tá pisando. Tem sangue no chão.
 SQ01_0063_0010 = Hah! Aliança dos Fracos, hein?|É só levar o estandarte e eu ganho um prêmio?|Moleza.
 SQ01_0064_0010 = Hm? Isso que acabo de ver...
 SQ01_0064_0010_00 = Maestro, veja estas marcas de sangue no chão...
@@ -180,9 +180,9 @@ SQ01_0071_0011_04 = Não... Parece que alguma coisa atraiu todos pra cá...
 SQ01_0071_0011_05 = Acabamos com eles. Que tal pegar o tal estandarte, pra começar?
 SQ01_0071_0012 = Acheeei! Esse é o estandarte|do <color=BLUE>Mestre que se diz fracote</color>!
 SQ01_0071_0012_00 = Mas esse estandarte tá imundo...|Ou é só de mau gosto mesmo?
-SQ01_0071_0012_01 = “SOS”... Um pedido de socorro, né?|Depois a gente vê por que escreveram com sangue.|<honorific m=Meu amo f=Minha ama>, você sabe o que significa SOS?
+SQ01_0071_0012_01 = “SOS”... Um pedido de socorro, né?|Depois a gente vê por que escreveram com sangue.|<ruby=Mestre>Meu amo</ruby>, você sabe o que significa SOS?
 SQ01_0071_0012_02 = Mas... Ai!
-SQ01_0071_0012_03 = Emboscada, <honorific m=meu amo f=minha ama>!|De onde esses bichos saíram?!
+SQ01_0071_0012_03 = Emboscada, <ruby=Mestre>meu amo</ruby>!|De onde esses bichos saíram?!
 SQ01_0071_0012_04 = Não... É como se alguma coisa tivesse chamado eles aqui...
 SQ01_0071_0012_05 = Pronto, nem a emboscada deu conta da gente!|Bora pegar aquele estandarte?
 SQ01_0071_0020 = Estandarte, diziam.|Eu esperava algo mais vistoso...
@@ -213,10 +213,10 @@ SQ01_0072_0031_04 = Opa, o ataque fez você perder a confiança?|Depois dessa, a
 SQ01_0072_0031_05 = Pra começar, cada dupla de adversários tem a própria Arena.|O sistema devia impedir que terceiros|entrassem ou interferissem...
 SQ01_0072_0031_06 = Só burlar a segurança pra pôr o estandarte aqui|já seria demais pra um Mestre comum.|Aquele sujeito é mesmo um fracote?
 SQ01_0072_0032 = E os inimigos de tocaia agiram esquisito.|Pareciam programados desde o começo pra pegar a gente na hora de recolher o estandarte...
-SQ01_0072_0032_00 = E você, <honorific m=meu amo f=minha ama>? O que acha?
+SQ01_0072_0032_00 = E você, <ruby=Mestre>meu amo</ruby>? O que acha?
 SQ01_0072_0032_01 = Não tá pensando demais nisso?<Voice=SC_PLYR_SQ01_0072_0032_01_A>|Quero entrar logo na Aliança dos Fracos!<Voice=SC_PLYR_SQ01_0072_0032_01_B>|... SOS é sigla de quê?<Voice=SC_PLYR_SQ01_0072_0032_01_C>
 SQ01_0072_0032_02 = Pois é, né? Tomara que seja só isso...
-SQ01_0072_0032_03 = Ih, perdeu a confiança depois da emboscada?|Ainda dar crédito pra quem fez esse pedido... Você é gente boa até demais, <honorific m=meu amo f=minha ama>!
+SQ01_0072_0032_03 = Ih, perdeu a confiança depois da emboscada?|Ainda dar crédito pra quem fez esse pedido... Você é gente boa até demais, <ruby=Mestre>meu amo</ruby>!
 SQ01_0072_0032_04 = É isso que você quer saber?! Na verdade, SOS não é sigla de nada.|É um sinal em código Morse que...
 SQ01_0072_0032_05 = ... Peraí! Não é hora pra isso!|O resto você pesquisa depois, por favor!
 SQ01_0072_0032_06 = Pra começar, cada dupla de adversários tem a sua Arena.|Era pro sistema barrar quem é de fora|e impedir qualquer interferência...
@@ -226,7 +226,7 @@ SQ01_0072_0041 = Olha o sangue. Olha os inimigos que nos atacaram.|Não tenho d�
 SQ01_0072_0042 = Bom, tem sangue pra todo lado e ainda caímos numa emboscada.|Esse teste aí deve esconder alguma coisa...
 SQ01_0072_0050 = Maestro, assim que voltarmos à base,|aquele Mestre que se diz fracote vai ter de nos dar explicações.
 SQ01_0072_0051 = Mestre, quando voltarmos à igreja,|que tal tirar isso a limpo com o tal fracote?
-SQ01_0072_0052 = <honorific m=Meu amo f=Minha ama>, assim que voltarmos pra igreja,|que tal pôr o tal Mestre fracote contra a parede?
+SQ01_0072_0052 = <ruby=Mestre>Meu amo</ruby>, assim que voltarmos pra igreja,|que tal pôr o tal Mestre fracote contra a parede?
 SQ01_0073_0010 = Ué, que cê tá fazendo aqui?|Tá indo bem contra o <color=BLUE>Matou-kun</color>?
 SQ01_0073_0020 = Te vi falando com aquele <color=BLUE>Mestre que se diz fracote</color> outro dia. Tudo bem? Não aceitou nenhum pedido esquisito dele, né?
 SQ01_0073_0030 = Aceitei<Voice=SC_PLYR_SQ01_0073_0030_A>|Não aceitei<Voice=SC_PLYR_SQ01_0073_0030_B>|D-d-do que você tá falando?<Voice=SC_PLYR_SQ01_0073_0030_C>
@@ -251,7 +251,7 @@ SQ01_0077_0070 = Q-que papo é esse?|Chegar a uma conclusão dessas sem prova de
 SQ01_0077_0080 = Enfim, que bom que não morreu de bobeira. Continua firme, sem baixar a guarda.
 SQ01_0077_0090 = Umu. O sujeito era mesmo suspeito.|Acho sensata a sua decisão.
 SQ01_0077_0091 = Ela tem razão: aquele sujeito é suspeito.|Acho que você decidiu bem.
-SQ01_0077_0092 = O tal Mestre fracote era suspeito|da cabeça aos pés.|Foi uma boa escolha, <honorific m=meu amo f=minha ama>.
+SQ01_0077_0092 = O tal Mestre fracote era suspeito|da cabeça aos pés.|Foi uma boa escolha, <ruby=Mestre>meu amo</ruby>.
 SQ01_0077_0100 = Mas o que aquele sujeito pretendia com o pedido?
 SQ01_0077_0101 = Só fico querendo saber o que ele ganhava com isso.
 SQ01_0077_0102 = Mas o que será que ele queria, no fim das contas?
@@ -265,7 +265,7 @@ SQ01_0078_0061 = Ela tinha razão em avisar.|Mas você também não errou na dec
 SQ01_0078_0062 = Até que a <color=BLUE>Rin-san</color> tem razão em dar esse aviso, mas...
 SQ01_0078_0070 = É importante honrar a palavra. A meu ver, foi uma boa escolha. Vamos levar o estandarte a quem o pediu.
 SQ01_0078_0071 = Seja lá quem for a outra pessoa, promessa é promessa.|Não se quebra por qualquer coisa.|Vamos levar o estandarte pro sujeito.
-SQ01_0078_0072 = Não volta atrás no que promete.|É por isso que você é tão incrível, <honorific m=meu amo f=minha ama>!|Vamos levar o estandarte pro garoto.
+SQ01_0078_0072 = Não volta atrás no que promete.|É por isso que você é tão incrível, meu amo!|Vamos levar o estandarte pro garoto.
 SQ01_0079_0010 = Opa, você... Achou mesmo o estandarte? Hahaha! Não tava esperando por essa!
 SQ01_0079_0020 = Então, passa o estandarte pra cá?
 SQ01_0080_0010 = Entregar<Voice=SC_PLYR_SQ01_0080_0010_A>|Não entregar<Voice=SC_PLYR_SQ01_0080_0010_B>
@@ -349,7 +349,7 @@ SQ01_0105_0010 = Num canto da Arena, lá está ela, imponente. Uma <color=RED>es
 SQ01_0105_0020 = Mas espera... Espada de bambu não tem lâmina nem ponta afiada. Como é que essa foi se cravar numa pedra?<keywait>||Pensando bem, até o teletransporte pra Arena é um mistério... Que espada misteriosa. Misteriosa demais...!
 SQ01_0105_0030 = Hm. Faz sentido o que diz, mas não deve haver nada por trás disso. Esqueça.
 SQ01_0105_0031 = Também acho estranho.|Mas foi aquela professora que pediu.|Melhor não pensar muito.
-SQ01_0105_0032 = Hihi, você leva tudo tão a sério, <honorific m=meu amo f=minha ama>.|Aqui é um mundo virtual, lembra?|Dá pra dizer que vale quase tudo!
+SQ01_0105_0032 = Hihi, você leva tudo tão a sério, <ruby=Mestre>meu amo</ruby>.|Aqui é um mundo virtual, lembra?|Dá pra dizer que vale quase tudo!
 SQ01_0105_0040 = Mas que interessante, uma espada de treino do Oriente!|Quanto mais olho, mais estranho acho o formato.|Como é que se usa?
 SQ01_0105_0041 = ... Francamente. Já não bastavam <color=BLUE>Tohsaka Rin</color> e <color=BLUE>Matou Shinji</color>...|Pelo visto, o laço que me prende a ela|também é dos que nunca se desfazem.
 SQ01_0105_0042 = Aqui você vê até uma moça como eu,|com orelhas de bicho e rabo de verdade.|Espada de bambu cravada na pedra? Normalzinho!
@@ -364,7 +364,7 @@ SQ01_0107_0011 = Conheço a pessoa que serviu de modelo pra ela. Isso é tudo. U
 SQ01_0107_0012 = Hm, é complicado.|Os detalhes são meio delicados, então, por enquanto... sem comentários!
 SQ01_0108_0010 = Hm? E quando grita, o que acontece?|Se sai um golpe capaz de varrer tudo em volta,|então é um autêntico <color=RED>Fantasma Nobre</color>...
 SQ01_0108_0011 = Não chega a ser uma relação,|mas ainda guardo uma lembrança dela.|Enfim, não tem nada a ver com esta Guerra do Santo Graal.
-SQ01_0108_0012 = Ah! Don't touch my tail, <honorific m=meu amo f=minha ama>!|Deixa pra quando a gente estiver mais... você sabe.|E aí, bem de levinho e com carinho, por favor...!
+SQ01_0108_0012 = Ah! Don't touch my tail, meu amo!|Deixa pra quando a gente estiver mais... você sabe.|E aí, bem de levinho e com carinho, por favor...!
 SQ01_0109_0010 = Seja como for, é fascinante como vivem em outras terras.|Só de ouvir já se aprende algo novo.
 SQ01_0109_0011 = ... Opa.|Deixei no ar mais do que devia.|Desculpe. Esqueça que eu falei disso.
 SQ01_0109_0012 = Enfim, ficar cismando com regra, coerência,|realismo e essas coisas faz mal à saúde.|Espada de bambu fincada na pedra é parte do charme!

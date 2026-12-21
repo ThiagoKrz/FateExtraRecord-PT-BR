@@ -18,7 +18,7 @@ AV_0330_02_0031 = Com licença! ♡
 AV_0330_02_0032 = Derreta-se por mim.
 AV_0330_02_0040 = Será que não gosta de frio?
 AV_0330_02_0041 = Congele pra mim, tá? ♡
-AV_0330_02_0042 = Vamos, <honorific m=meu amo f=minha ama>, pra um lugar quentinho...!
+AV_0330_02_0042 = Vamos, <ruby=Mestre>meu amo</ruby>, pra um lugar quentinho...!
 AV_0330_02_0050 = Mas como queima bem, hein? ♪
 AV_0330_02_0051 = Faça o favor de virar cinzas.
 AV_0330_02_0052 = Céu em Chamas, avance!
@@ -73,22 +73,22 @@ AV_0330_11_0001_5 = Seu nome é Tamamo no Shizuishi...
 AV_0330_11_0001_6 = É o tesouro divino, o Espelho de Uka!
 AV_0330_11_0001_7 = Brincadeirinha.
 AV_0330_11_0002_1 = Deixe comigo!
-AV_0330_11_0002_2 = <honorific m=Pelo meu amo f=Pela minha ama>, uma grande barreira|que repele até a força de Tajikara!
+AV_0330_11_0002_2 = Pelo meu amo, uma grande barreira|que repele até a força de Tajikara!
 AV_0330_11_0002_3 = Purifico a impureza, expulso as maldições|e varro todo o mal de uma vez!
 AV_0330_11_0002_5 = Este é o invencível lar, doce laaar!
 AV_0330_11_0002_6 = Que tal abrirmos a Gruta Celeste?
-BV_0330_00_0050 = Mil perdões, <honorific m=meu amo f=minha ama>...
+BV_0330_00_0050 = Mil perdões, meu amo...
 BV_0330_00_0051 = Acho que... me pegaram...
 BV_0330_00_0060 = Quanta gentileza...!
 BV_0330_00_0061 = Energia a mil!
 BV_0330_00_0062 = Obrigadinha! ♪
 BV_0330_00_0063 = Vou me esforçar mais e mais!
-BV_0330_00_0064 = Seu carinho me toca o coração, <honorific m=meu amo f=minha ama>...!
+BV_0330_00_0064 = Seu carinho me toca o coração, <ruby=Mestre>meu amo</ruby>...!
 BV_0330_00_0070 = Ora!|Que pose imponente...!
 BV_0330_00_0071 = Espera aí...|Foi por mim?!
-BV_0330_00_0072 = <honorific m=Esse é o meu amo f=Essa é a minha ama>! Que maravilha!
-BV_0330_01_0000 = Chegamos ao fim.|Vamos, <honorific m=meu amo f=minha ama>, dê a ordem.
-BV_0330_02_0000 = <honorific m=Meu amo f=Minha ama>, é hora da arma secreta.
+BV_0330_00_0072 = Esse é o <ruby=Mestre>meu amo</ruby>! Que maravilha!
+BV_0330_01_0000 = Chegamos ao fim.|Vamos, <ruby=Mestre>meu amo</ruby>, dê a ordem.
+BV_0330_02_0000 = <ruby=Mestre>Meu amo</ruby>, é hora da arma secreta.
 BV_0330_03_0010 = Próximo da fila! ♪
 BV_0330_03_0011 = Castigo divino, na hora!
 BV_0330_03_0012 = Estou brilhando?
@@ -99,31 +99,31 @@ BV_0330_03_0022 = Eu espero. Quanto tempo for! Onde for!
 BV_0330_04_0010 = A vida dos humanos é mesmo passageira, né?
 BV_0330_04_0011 = Hoje eu não perco por nada! ♪
 BV_0330_04_0012 = Vamos lá, quero ouvir uns gritos mais afinados! ♪
-BV_0330_04_0013 = Assim não dá, <honorific m=meu amo f=minha ama>.
+BV_0330_04_0013 = Assim não dá, <ruby=Mestre>meu amo</ruby>.
 BV_0330_04_0014 = Sentiu o poder do amor?!
 BV_0330_04_0015 = Já tá na hora de acabar com isso, né?
-BV_0330_04_0020 = Força, <honorific m=meu amo f=minha ama>!
-BV_0330_04_0021 = Ai, ai... Estamos por um fio, <honorific m=meu amo f=minha ama>...
-BV_0330_04_0022 = “Quem anda cem léguas, na nonagésima...” Né, <honorific m=meu amo f=minha ama>?
+BV_0330_04_0020 = Força, meu amo!
+BV_0330_04_0021 = Ai, ai... Estamos por um fio, meu amo...
+BV_0330_04_0022 = “Quem anda cem léguas, na nonagésima...” Né, <ruby=Mestre>meu amo</ruby>?
 BV_0330_04_0023 = Não é hora de perder o pique!
 BV_0330_04_0024 = Ainda dá pra lutar. Ânimo!
-BV_0330_04_0025 = <honorific m=Meu amo f=Minha ama>, não desista...!
+BV_0330_04_0025 = <ruby=Mestre>Meu amo</ruby>, não desista...!
 BV_0330_05_0010 = Lá vou eu!
 BV_0330_05_0011 = Prepare-se! ♪
 BV_0330_05_0012 = Bom apetite pra mim! ♡
-BV_0330_05_0020 = <honorific m=Meu amo f=Minha ama>, às suas ordens.
-BV_0330_05_0021 = <honorific m=Meu amo f=Minha ama>, vamos resolver isso num instante!
+BV_0330_05_0020 = <ruby=Mestre>Meu amo</ruby>, às suas ordens.
+BV_0330_05_0021 = <ruby=Mestre>Meu amo</ruby>, vamos resolver isso num instante!
 BV_0330_05_0022 = Heh... Hora da caça, hein?
 BV_0330_05_0023 = Pra uma raposa, isso é café da manhã!
 BV_0330_05_0024 = Vamos resolver tudo com muita elegância!
 BV_0330_05_0030 = Ai, ai, me pegaram...!
-BV_0330_05_0031 = Ih, complicou!|Inimigo, <honorific m=meu amooo f=minha amaaa>!
+BV_0330_05_0031 = Ih, complicou!|Inimigo, meu amooo!
 BV_0330_05_0032 = Aiiii, como dóóói!
 BV_0330_05_0040 = Hmm, sinto que vem inimigo forte por aí...|Minhas orelhas até ficaram em pé!
 BV_0330_05_0041 = Esse clima me lembra a batalha decisiva de Nasuno... Todo cuidado é pouco!
-BV_0330_05_0042 = Mas é claro que quem vai vencer é <honorific m=o meu amo f=a minha ama>.
+BV_0330_05_0042 = Mas é claro que quem vai vencer é o meu amo.
 BV_0330_05_0050 = Desse tamanho e com todo esse ar de superioridade! Só pode ser o chefe da Arena.
-BV_0330_05_0051 = Vai dar tudo certo, <honorific m=meu amo f=minha ama>. Vamos fazer como sempre!
+BV_0330_05_0051 = Vai dar tudo certo, <ruby=Mestre>meu amo</ruby>. Vamos fazer como sempre!
 BV_0330_05_0060 = Uma cabeça só e um monte de caudas... É o próprio Orochi ao contrário!
 BV_0330_05_0061 = Seja cabeça ou cauda, vamos cortar o que estiver incomodando!
 BV_0330_05_0070 = Então aquele peixe é um youkai que solta raios?
@@ -131,37 +131,37 @@ BV_0330_05_0071 = Raios e a ira de uma donzela são perigosos quando se acumulam
 BV_0330_05_0090 = Isso aí tem toda a cara de fantasma! Uma assombração cibernética!!
 BV_0330_05_0091 = Xô, espírito maligno! Xô, espírito maligno!
 BV_0330_05_0100 = Oooh! Um cavaleiro dos clássicos... eu acho?!
-BV_0330_05_0101 = Vamos lá, <honorific m=meu amo f=minha ama>! Jogo limpo e muito estilo!
+BV_0330_05_0101 = Vamos lá, <ruby=Mestre>meu amo</ruby>! Jogo limpo e muito estilo!
 BV_0330_05_0110 = “Bebezinho”, é...? Que mau pressentimento...
 BV_0330_05_0111 = Tomara que seja só um neném fofo e inofensivo...
 BV_0330_05_0130 = Atrapalhar o romance de uma pessoa, ou melhor, de uma raposa... Que falta de tato!
 BV_0330_05_0131 = Vamos rachar de uma vez a cabeça dura daquela Moon Cell sem noção!
 BV_0330_06_0010 = Pode guardar todo o rancor que quiser.
 BV_0330_06_0011 = Prontinho, foi só uma coisinha de nada.
-BV_0330_06_0012 = Belas ordens, <honorific m=meu amo f=minha ama>!
+BV_0330_06_0012 = Belas ordens, meu amo!
 BV_0330_06_0013 = Bom trabalho e obrigada pelos pontos de experiência.
-BV_0330_06_0020 = Hihi, acho que <honorific m=meu amo f=minha ama> é um gênio! ♪
-BV_0330_06_0021 = <honorific m=Meu amo f=Minha ama>, vou seguir você pelo resto da vida!
+BV_0330_06_0020 = Hihi, acho que meu amo é um gênio! ♪
+BV_0330_06_0021 = <ruby=Mestre>Meu amo</ruby>, vou seguir você pelo resto da vida!
 BV_0330_06_0022 = Hehe... Volte quando tiver melhorado.
 BV_0330_06_0023 = Me subestimou só porque sou uma gracinha?
 BV_0330_06_0030 = A-achei que ia morrer...
 BV_0330_06_0031 = Foi por pouco! Baixar a guarda é um perigo.
 BV_0330_06_0032 = E-essa foi difícil, hein...?
 BV_0330_06_0033 = Eca... Sujei minha cauda...
-BV_0330_06_0040 = Belas ordens! Foi a vitória do nosso amor, <honorific m=meu amo f=minha ama>!
+BV_0330_06_0040 = Belas ordens! Foi a vitória do nosso amor, <ruby=Mestre>meu amo</ruby>!
 BV_0330_06_0050 = Hehehe, agora entendeu?|Eu até que me saio bem contra uma multidão. ♡
 BV_0330_06_0060 = Que medo daqueles raios, hein? Sapecaram um pouquinho o meu pelo fofinho, meu orgulho e alegria.
 BV_0330_06_0070 = Nem Susanoo faria melhor! Derrubamos um monstro e ainda resgatamos a princesa com estilo!
-BV_0330_06_0080 = Foi pro além pelas próprias garras! Belo exorcismo, <honorific m=meu amo f=minha ama>! ♪
+BV_0330_06_0080 = Foi pro além pelas próprias garras! Belo exorcismo, <ruby=Mestre>meu amo</ruby>! ♪
 BV_0330_06_0090 = Quem mandou apelar pra truquezinhos? A esperteza foi tanta que virou contra você!
 BV_0330_06_0100 = Entregar assim o ponto fraco de quem pôs vocês no mundo... Estão na fase da rebeldia, hein?
 BV_0330_06_0110 = E aí, gostou da nossa sintonia? Nada de ciúmes, viu?
 BV_0330_06_0120 = Uma gentileza merece outra. Mas dispenso gente suspeita de óculos escuros.
-BV_0330_06_0130 = Passamos em tudo! Sempre confiei em você, <honorific m=meu amo f=minha ama>!
-BV_0330_06_0140 = Obrigada, <honorific m=meu amo f=minha ama>. A Tamamo... é mesmo uma felizarda.
+BV_0330_06_0130 = Passamos em tudo! Sempre confiei em você, meu amo!
+BV_0330_06_0140 = Obrigada, <ruby=Mestre>meu amo</ruby>. A Tamamo... é mesmo uma felizarda.
 BV_0330_07_0010 = Vamos testar na próxima vítima! ♡
 BV_0330_07_0011 = Isso... pra mim?|Q-que emoção!
-BV_0330_07_0012 = Deve ser coisa boa.|Foi <honorific m=o meu amo f=a minha ama> que escolheu.
+BV_0330_07_0012 = Deve ser coisa boa.|Foi o <ruby=Mestre>meu amo</ruby> que escolheu.
 BV_0330_07_0020 = Até me arrepio de ver você crescer assim!
 BV_0330_07_0021 = Ahhh, é de se apaixonar.
 BV_0330_07_0022 = Aaaah! ☆ Subi de nííível!

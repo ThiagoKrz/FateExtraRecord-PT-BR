@@ -37,7 +37,7 @@ EVENT_00_05_03_0020 = Bem, eu compreendo.|Afinal, sou o gênio supremo, uma arti
 EVENT_00_05_03_0021 = Sou seu <color=RED>Servo</color>. Ou seja, você é meu Mestre e eu sou seu parceiro na <color=RED>Guerra do Santo Graal</color>.
 EVENT_00_05_03_0022 = E pensar que, nas preliminares, de mãos dadas|e corações unidos, superamos tantas dificuldades...|Fiquei um pouquinho triste.
 EVENT_00_05_03_0030 = Nem preciso dizer que sou seu Servo.|Lutarei ao seu lado na <color=RED>Guerra do Santo Graal</color>, Mestre.|Serei sua espada e seu escudo.
-EVENT_00_05_03_0032 = Mas tudo bem! Sou um Servo do tipo boa esposa. Não vou apressar <honorific m=meu amo f=minha ama>.
+EVENT_00_05_03_0032 = Mas tudo bem! Sou um Servo do tipo boa esposa. Não vou apressar <ruby=Mestre>meu amo</ruby>.
 EVENT_00_05_03_0040 = Exulte, meu Mestre! Agora que me tem como Servo,|a vitória é certa. O <color=RED>Santo Graal</color> é nosso!
 EVENT_00_05_03_0041 = Queiramos ou não, vamos passar um bom tempo juntos.|Pois bem, conto com você.
 EVENT_00_05_03_0052 = Sou sua companheira na <color=RED>Guerra do Santo Graal</color>.|Pra garantir que o <color=RED>Santo Graal</color> seja nosso,|vamos nos conhecer melhor, aos pouquinhos.
@@ -84,7 +84,7 @@ EVENT_00_05_12_0041_00 = Ora, não ouviu? Não lhe disse que estou a seu serviç
 EVENT_00_05_12_0042 = ...?!<keywait>||De repente, ouço uma voz.<keywait>||Deve ser a voz daquela mulher. Mas olho ao redor e não a vejo em lugar nenhum.<keywait>||Não me diga que... estou ouvindo coisas?!
 EVENT_00_05_12_0052 = Como expliquei há pouco, somos mais que companheiros, temos um só destino.|Mesmo que não possa me ver, estou sempre ao seu lado.
 EVENT_00_05_12_0060 = Não está ouvindo coisas. Eu não lhe disse?|Sou sua espada e seu escudo.|Mesmo que não me veja, estou de prontidão ao seu lado.
-EVENT_00_05_12_0062 = Hihihi. Levou um susto só de ouvir minha voz?|Que inocência, <honorific m=meu amo f=minha ama>! ♡
+EVENT_00_05_12_0062 = Hihihi. Levou um susto só de ouvir minha voz?|Que inocência, <ruby=Mestre>meu amo</ruby>! ♡
 EVENT_00_05_12_0070 = Não ia espairecer um pouco para espantar o sono?|Que tal conversar com algum <color=RED>conhecido</color> por aqui?
 EVENT_00_05_12_0071 = E então, Mestre? Que tal conversar com algum <color=RED>conhecido</color> por aqui para pôr as lembranças em ordem?
 EVENT_00_05_12_0072 = Parece que ainda falta um pouquinho pra cerimônia de abertura.|Que tal conversar com algum <color=RED>conhecido</color> na igreja|pra pôr as lembranças em ordem?
@@ -255,7 +255,7 @@ EVENT_00_05_44_0051 = Pelo visto, a cerimônia de abertura vai começar.|Embora 
 EVENT_00_05_44_0052 = Parece que a cerimônia de abertura vai começar.|Quanto à sua memória, vamos entrar lá no meio|da cerimônia e reclamar com a administração.
 EVENT_00_05_44_0060 = Também quero ver os espetáculos que prepararam para a cerimônia.|Já que estamos aqui, por que não vamos?
 EVENT_00_05_44_0061 = Quanto à sua memória,|talvez o discurso de abertura nos dê alguma pista.|Se isso preocupa você, quer ir até lá?
-EVENT_00_05_44_0062 = De monstros eu entendo, viu?|Conte comigo, <honorific m=meu amo f=minha ama>! Na hora de reclamar, eu viro um monstro!
+EVENT_00_05_44_0062 = De monstros eu entendo, viu?|Conte comigo, <ruby=Mestre>meu amo</ruby>! Na hora de reclamar, eu viro um monstro!
 EVENT_00_05_45_0010 = Assim se encerra a cerimônia de abertura. A primeira rodada começa <color=RED>amanhã</color>.
 EVENT_00_05_45_0020 = Matem-se à vontade. O Trono Seráfico acolherá apenas o mais forte dos desejos.
 EVENT_00_05_45_0030 = Ora, a tal cerimônia de abertura já acabou?|Sem canto nem dança?|Até o tédio tem limites!
@@ -311,7 +311,7 @@ EVENT_00_05_54_0021 = Paciência. Vamos até esse tal de "My Room"?
 EVENT_00_05_54_0022 = Que tal irmos conhecer esse lugar que chamam de "My Room"?
 EVENT_00_05_55_0010 = Hum? O que foi, Mestre?
 EVENT_00_05_55_0011 = Hum? O que foi, Mestre?|Conhece essa pessoa?
-EVENT_00_05_55_0012 = O que houve, <honorific m=meu amo f=minha ama>?|É... alguém que você conhece?
+EVENT_00_05_55_0012 = O que houve, <ruby=Mestre>meu amo</ruby>?|É... alguém que você conhece?
 EVENT_00_05_56_0010 = ... Hã?
 EVENT_00_05_56_0020 = Ué? Você é das preliminares...
 EVENT_00_05_56_0030 = Olha só, você passou nas preliminares?|Que surpresa. Achei que você ia ficar pelo caminho.
@@ -332,7 +332,7 @@ EVENT_00_05_58_0050 = Já que chegou até aqui, por que não entra,|perde e vai 
 EVENT_00_05_58_0060 = Nem se preocupa, o título já é meu.|Quando eu conseguir o Santo Graal, até deixo você tocar nele.|Pela nossa velha amizade de mentira.
 EVENT_00_05_58_0070 = Quem é aquele bonitão? Como ousa tratar|meu Mestre com tamanha grosseria? Sei que é infantil|de minha parte, mas isso não posso deixar passar!
 EVENT_00_05_58_0071 = ... <color=BLUE>Matou Shinji</color>, é?|Pelo visto, há rostos que não mudam,|não importa onde se esteja.
-EVENT_00_05_58_0072 = Grrr! Aquele sujeito de camisa aberta!|Quem ele pensa que é pra insultar <honorific m=meu amo f=minha ama>?!
+EVENT_00_05_58_0072 = Grrr! Aquele sujeito de camisa aberta!|Quem ele pensa que é pra insultar <ruby=Mestre>meu amo</ruby>?!
 EVENT_00_05_58_0080 = Falar tudo o que lhe vem à cabeça...|Que falta de arte!|Vejo que há muito a corrigir naquele homem.
 EVENT_00_05_58_0081 = Por algum motivo, aquela língua ferina|até me dá certa saudade...
 EVENT_00_05_58_0082 = Dizem que quem amaldiçoa alguém deve cavar duas covas.|Vamos devolver a ele a maldição que pôs naquelas palavras, sem tirar nem pôr!
@@ -341,7 +341,7 @@ EVENT_00_05_58_0091 = Saudade?<Voice=SC_PLYR_EVENT_00_05_58_0091_A>|Você conhec
 EVENT_00_05_58_0092 = Calma, calma<Voice=SC_PLYR_EVENT_00_05_58_0092_A>|... É o jeito dele<Voice=SC_PLYR_EVENT_00_05_58_0092_B>|Maldição? Pra que ir tão longe?!<Voice=SC_PLYR_EVENT_00_05_58_0092_C>
 EVENT_00_05_59_0010 = Hum... Ainda estou furiosa,|mas, se é o que deseja, por ora deixarei passar.
 EVENT_00_05_59_0011 = Foi só uma impressão. Nada além disso.
-EVENT_00_05_59_0012 = Ah, pra um sujeito desses, eu recomendo uma mortezinha bem rápida.|Mas, se é o que <honorific m=meu amo f=minha ama> quer, paciência.
+EVENT_00_05_59_0012 = Ah, pra um sujeito desses, eu recomendo uma mortezinha bem rápida.|Mas, se é o que <ruby=Mestre>meu amo</ruby> quer, paciência.
 EVENT_00_05_59_0020 = Pois bem, Mestre, que tal irmos direto|para esse tal de "<color=RED>My Room</color>"?|Mal posso esperar para conhecer meus aposentos.
 EVENT_00_05_59_0021 = Mas, Mestre, não estávamos a caminho do "<color=RED>My Room</color>"? Vamos aproveitar para conhecer nossos aposentos.
 EVENT_00_05_59_0022 = Então, como vai ser?|Vamos até esse tal de "<color=RED>My Room</color>"?
@@ -350,17 +350,17 @@ EVENT_00_05_60_0011 = Que quarto desolador. Talvez faça falta uma coisa ou outr
 EVENT_00_05_60_0012 = Então este é o My Room? Que lugarzinho sem graça!|Isto aqui é uma solitária ou o quê?
 EVENT_00_05_60_0020 = Bem, há certo encanto nisso.|Quanto mais sóbrio o quarto, maior o prazer de decorá-lo.|Hei de tingir estes aposentos com as minhas cores!
 EVENT_00_05_60_0021 = Seria bom se continuássemos vencendo|até nos apegarmos a este quarto miserável,|não acha, Mestre?
-EVENT_00_05_60_0022 = É neste cantinho tão especial que vamos cultivar|nosso amor. <honorific m=Meu amo f=Minha ama>, vá decorando este quarto|tão sem graça do jeitinho que você gosta!
+EVENT_00_05_60_0022 = É neste cantinho tão especial que vamos cultivar|nosso amor. <ruby=Mestre>Meu amo</ruby>, vá decorando este quarto|tão sem graça do jeitinho que você gosta!
 EVENT_00_05_60_0030 = Sabe o que percebi no nosso passeio pela igreja?|Como você sabe pouco!
 EVENT_00_05_60_0031 = Observei você na igreja. Pelo visto,|falta até o mais básico. A situação é séria.|Você ainda nem subiu no ringue.
 EVENT_00_05_60_0032 = Pois é... Fomos reclamar com aquele padre dissimulado,|mas a sua memória continua na mesma, não é?
 EVENT_00_05_60_0040 = Não gosto de preâmbulos.|Mas, para desfrutar plenamente de um espetáculo,|convém saber de antemão do que se trata.
 EVENT_00_05_60_0041 = Mas não se preocupe.|Sempre faz bem recomeçar pelo básico.|Até eu aproveito para rever a matéria.
-EVENT_00_05_60_0042 = Mas a batalha vai começar, seja qual for a nossa situação.|Imagino que isso preocupe <honorific m=meu amo f=minha ama>.
+EVENT_00_05_60_0042 = Mas a batalha vai começar, seja qual for a nossa situação.|Imagino que isso preocupe meu amo.
 EVENT_00_05_60_0050 = Então? Depois de conversar com seus conhecidos,|conseguiu entender o que é um Servo?
 EVENT_00_05_60_0051 = Então, vou perguntar de novo.|Você entende mesmo o que é um Servo?
 EVENT_00_05_60_0052 = Por isso mesmo, hoje à noite vamos ter uma aulinha|sobre a <color=RED>Guerra do Santo Graal</color>!|Pode até ser uma chatice, mas o começo é o que mais importa!
-EVENT_00_05_60_0052_00 = Primeiro, <honorific m=meu amo f=minha ama>, você já entendeu direitinho|o que somos nós, os <color=RED>Servos</color>?
+EVENT_00_05_60_0052_00 = Primeiro, meu amo, você já entendeu direitinho|o que somos nós, os <color=RED>Servos</color>?
 EVENT_00_05_60_0060 = Mais ou menos<Voice=SC_PLYR_EVENT_00_05_60_0060_A>|Tenho uma vaga ideia<Voice=SC_PLYR_EVENT_00_05_60_0060_B>|Entendi, sim<Voice=SC_PLYR_EVENT_00_05_60_0060_C>
 EVENT_00_05_60_0061 = Acho que sim<Voice=SC_PLYR_EVENT_00_05_60_0061_A>|Mais ou menos<Voice=SC_PLYR_EVENT_00_05_60_0061_B>|Entendi, sim<Voice=SC_PLYR_EVENT_00_05_60_0061_C>
 EVENT_00_05_60_0062 = Provavelmente<Voice=SC_PLYR_EVENT_00_05_60_0062_A>|Acho que sim<Voice=SC_PLYR_EVENT_00_05_60_0062_B>|Entendi, sim<Voice=SC_PLYR_EVENT_00_05_60_0062_C>
@@ -369,7 +369,7 @@ EVENT_00_05_61_0020 = Umu! Em linhas gerais, está certo. Mas acrescentarei algo
 EVENT_00_05_61_0020_00 = Todos são chamados de Servos. Mas, pelas regras da Guerra do Santo Graal original,|dividem-se em sete "<color=RED>classes</color>".
 EVENT_00_05_61_0021 = Está correto, mas vou acrescentar uma coisa.|Entender os Servos é a chave|para vencer esta Guerra do Santo Graal.
 EVENT_00_05_61_0021_00 = <center>Segundo as regras da Guerra do Santo Graal original,|<center>os Servos se dividem em sete <color=RED>classes</color>.
-EVENT_00_05_61_0022 = Que memória maravilhosa! Só podia ser <honorific m=o meu amo f=a minha ama>!|... Ainda assim, com todo o respeito,|me permita acrescentar só um detalhe.
+EVENT_00_05_61_0022 = Que memória maravilhosa! Só podia ser o <ruby=Mestre>meu amo</ruby>!|... Ainda assim, com todo o respeito,|me permita acrescentar só um detalhe.
 EVENT_00_05_61_0022_00 = A gente chama todos de Servos, mas, pelas regras da Guerra do Santo Graal original,|eles se dividem em sete <color=RED>classes</color>.
 EVENT_00_05_61_0040 = <center><color=RED>Saber</color>.
 EVENT_00_05_61_0041 = <center><color=RED>Saber</color>.
@@ -406,7 +406,7 @@ EVENT_00_05_61_0162 = <center>Saber usa espada, Lancer usa lança...|<center>Bas
 EVENT_00_05_61_0170 = Aliás, dizem que não há Servo melhor que um Saber.
 EVENT_00_05_62_0010 = Excelente.|Basta que saiba que, entre todos os Servos,|Saber é o melhor.
 EVENT_00_05_62_0011 = Então está tudo bem.|Isso nos poupa tempo.
-EVENT_00_05_62_0012 = Hehe, perdão, <honorific m=meu amo f=minha ama>.|Eu subestimei a sua inteligência.
+EVENT_00_05_62_0012 = Hehe, perdão, <ruby=Mestre>meu amo</ruby>.|Eu subestimei a sua inteligência.
 EVENT_00_05_63_0012 = Por falar nisso, talvez você me ache meio chatinha por perguntar uma coisa dessas, mas...
 EVENT_00_05_63_0020 = Pois bem, uma pergunta sem aviso prévio.|Nem preciso dizer qual é a minha classe, preciso?
 EVENT_00_05_63_0021 = Agora uma pergunta para você. Qual acha que é a minha classe?|Consegue deduzir só de olhar para os meus trajes?
@@ -416,7 +416,7 @@ EVENT_00_05_63_0031 = Archer<Voice=SC_PLYR_EVENT_00_05_63_0031_A>|Lancer<Voice=S
 EVENT_00_05_63_0032 = Caster, do tipo intelectual<Voice=SC_PLYR_EVENT_00_05_63_0032_A>|Berserker, do tipo musculoso<Voice=SC_PLYR_EVENT_00_05_63_0032_B>|Assassin, com esse ar sombrio<Voice=SC_PLYR_EVENT_00_05_63_0032_C>
 EVENT_00_05_64_0010 = Exato. Se Saber é o melhor dos Servos,|é natural que eu seja Saber.
 EVENT_00_05_64_0011 = Ora, acertou. Não sei como chegou a essa conclusão,|mas até que tem boa intuição.
-EVENT_00_05_64_0012 = Bravo, acertou em cheio!|<honorific m=Meu amo f=Minha ama> também tem um excelente poder de observação!
+EVENT_00_05_64_0012 = Bravo, acertou em cheio!|<ruby=Mestre>Meu amo</ruby> também tem um excelente poder de observação!
 EVENT_00_05_64_0020 = Umu, bela resposta.|Vejo que tem potencial.
 EVENT_00_05_64_0021 = Como você imaginou, sou Archer.|Estou classificado entre os Espíritos Heroicos que usam o arco.|Lembre-se disso.
 EVENT_00_05_64_0021_00 = Por ora, basta me chamar pelo nome da classe, <color=RED>Archer</color>. É uma espécie de tradição da Guerra do Santo Graal.
@@ -440,7 +440,7 @@ EVENT_00_05_66_0031_00 = Por ora, basta me chamar pelo nome da classe, Archer. �
 EVENT_00_05_66_0032 = Minha classe é Caster. Sou um Servo que usa maldições e se destaca nos ataques à distância. Por favor, me chame pelo nome da classe!
 EVENT_00_05_67_0010 = Passemos à próxima questão.|Já compreendeu o que é a Guerra do Santo Graal?
 EVENT_00_05_67_0011 = Próxima pergunta.|Você entende bem o que é a Guerra do Santo Graal?
-EVENT_00_05_67_0012 = Vamos à próxima!|<honorific m=Meu amo f=Minha ama>, já entendeu como funciona a Guerra do Santo Graal?
+EVENT_00_05_67_0012 = Vamos à próxima!|<ruby=Mestre>Meu amo</ruby>, já entendeu como funciona a Guerra do Santo Graal?
 EVENT_00_05_67_0020 = Ainda não<Voice=SC_PLYR_EVENT_00_05_67_0020_A>|Me explica direito<Voice=SC_PLYR_EVENT_00_05_67_0020_B>|Compreendo perfeitamente<Voice=SC_PLYR_EVENT_00_05_67_0020_C>
 EVENT_00_05_67_0021 = Ainda não<Voice=SC_PLYR_EVENT_00_05_67_0021_A>|Me explica em detalhes<Voice=SC_PLYR_EVENT_00_05_67_0021_B>|É claro!<Voice=SC_PLYR_EVENT_00_05_67_0021_C>
 EVENT_00_05_67_0022 = Ainda não<Voice=SC_PLYR_EVENT_00_05_67_0022_A>|Me explica de novo<Voice=SC_PLYR_EVENT_00_05_67_0022_B>|Com certeza!<Voice=SC_PLYR_EVENT_00_05_67_0022_C>
@@ -448,11 +448,11 @@ EVENT_00_05_68_0010 = Umu. Antes de mais nada, um aviso.|Eu mesma sei pouco sobr
 EVENT_00_05_68_0011 = Muito bem. Eu também não sei tudo|sobre a Guerra do Santo Graal,|mas vou lhe contar o que sei.
 EVENT_00_05_68_0020 = Sabe o que é o <color=RED>Santo Graal</color>, presumo?|Dizem que nele se colheu o sangue de um ser venerável|e que ele realiza todo e qualquer desejo.
 EVENT_00_05_68_0021 = Vejamos. Será melhor começar explicando o que é o <color=RED>Santo Graal</color>?
-EVENT_00_05_68_0022 = <honorific m=Meu amo f=Minha ama>, já ouviu falar do <color=RED>Santo Graal</color>?|Dizem que esse cálice recolheu o sangue de um ser venerável e realiza qualquer desejo...
+EVENT_00_05_68_0022 = <ruby=Mestre>Meu amo</ruby>, já ouviu falar do <color=RED>Santo Graal</color>?|Dizem que esse cálice recolheu o sangue de um ser venerável e realiza qualquer desejo...
 EVENT_00_05_68_0030 = O Santo Graal... Se bem me lembro,|é uma espécie de símbolo que aparece com frequência nas lendas da Europa Ocidental.<keywait>||Uma <color=RED>relíquia sagrada</color> famosa pelas histórias do rei Artur e sua busca.|Um tesouro lendário capaz de realizar qualquer milagre...<keywait>||Acho que era isso.
 EVENT_00_05_68_0040 = Ora, mesmo sem memória, conhece bem as lendas antigas!|Umu!|Isso nos poupa tempo.
 EVENT_00_05_68_0041 = Ora, se já sabe, poupa-me trabalho.|Se é verdade ou não, reza a lenda que o Santo Graal|é um milagre capaz de realizar desejos.
-EVENT_00_05_68_0042 = Ah, como <honorific m=o meu amo f=a minha ama> sabe das coisas!|Em resumo, a Guerra do Santo Graal é a disputa dos <ruby=Wizards>Magos</ruby> pela posse desse cálice.
+EVENT_00_05_68_0042 = Ah, como o meu amo sabe das coisas!|Em resumo, a Guerra do Santo Graal é a disputa dos <ruby=Wizards>Magos</ruby> pela posse desse cálice.
 EVENT_00_05_68_0050 = A Guerra do Santo Graal, em sua forma original,|era um ritual em que os <ruby=Magi>Magos</ruby> disputavam o Santo Graal,|a máquina onipotente que realiza desejos.
 EVENT_00_05_68_0051 = No passado, os <ruby=Magi>Magos</ruby> instituíram um combate com regras próprias para disputar um desses cálices.
 EVENT_00_05_68_0052 = Ah, claro que, quando falo em Santo Graal,|não estou falando do original.|Como é que o original viria parar neste mundo?
@@ -461,7 +461,7 @@ EVENT_00_05_68_0061 = A Guerra do Santo Graal deste mundo é uma imitação daqu
 EVENT_00_05_68_0062 = Mas tudo bem! Se tiver o poder de realizar desejos,|mesmo uma imitação merece, sem dúvida,|o nome de Santo Graal.
 EVENT_00_05_68_0070 = Você e os demais participantes são <ruby=Wizards>Magos</ruby> de uma nova geração.|Mesmo nesta era sem magia, ainda fazem jus ao nome.
 EVENT_00_05_68_0071 = Uma das grandes diferenças é que os participantes|não são <ruby=Magi>Magos</ruby>.
-EVENT_00_05_68_0072 = Pode até ter se esquecido, <honorific m=meu amo f=minha ama>, mas você também|veio a este mundo em busca do Santo Graal.|Você também está entre os verdadeiros <ruby=Wizards>Magos</ruby>...
+EVENT_00_05_68_0072 = Pode até ter se esquecido, meu amo, mas você também|veio a este mundo em busca do Santo Graal.|Você também está entre os verdadeiros <ruby=Wizards>Magos</ruby>...
 EVENT_00_05_68_0080 = É natural que sejam eles a participar desta nova Guerra do Santo Graal na condição de Mestres,|cada um à frente de seu Servo.
 EVENT_00_05_68_0081 = É inevitável, já que a magia se extinguiu.|Quem disputa a guerra agora domina a <ruby=hacking>magia moderna</ruby>.|São os <ruby=hackers>Magos</ruby> de hoje.
 EVENT_00_05_68_0082 = Hoje em dia, a boa e velha magia já se extinguiu.|No lugar dela, você domina a <ruby=hacking>magia de ponta</ruby>!|É a nova geração de magos!
@@ -486,8 +486,8 @@ EVENT_00_05_70_0011 = Entendo. Bem que tentei explicar da maneira mais simples p
 EVENT_00_05_70_0012 = Também não tem problema!|É só ir aprendendo aos pouquinhos comigo daqui pra frente!
 EVENT_00_05_71_0010 = Entendo. Ótimo, então.|Poderá aprender os pormenores das regras à medida que precisar deles.
 EVENT_00_05_71_0011 = Entendo. Nesse caso, tudo bem.|Vá aprendendo os detalhes das regras conforme precisar.
-EVENT_00_05_71_0012 = Aaah, adorei o entusiasmo!|Com a sua inteligência, <honorific m=meu amo f=minha ama>, eu podia ter pulado a introdução! ☆
-EVENT_00_05_71_0012_00 = Era isso que eu tinha pra explicar, <honorific m=meu amo f=minha ama>.|Tem mais alguma coisa que queira saber?
+EVENT_00_05_71_0012 = Aaah, adorei o entusiasmo!|Com a sua inteligência, meu amo, eu podia ter pulado a introdução! ☆
+EVENT_00_05_71_0012_00 = Era isso que eu tinha pra explicar, <ruby=Mestre>meu amo</ruby>.|Tem mais alguma coisa que queira saber?
 EVENT_00_05_71_0012_01 = Essas orelhas são de verdade?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_A>|Essa cauda é de verdade?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_B>|Você é uma raposa?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_C>
 EVENT_00_05_71_0012_02 = Sim! As orelhas e a cauda são partes naturais do meu corpo.|Nada de imitação, nada de cosplay!
 EVENT_00_05_71_0012_03 = Ora, o que tem de estranho em existir um Espírito Heroico que é uma raposa?|... Se você disser que é estranho, aí eu nem sei o que fazer.
@@ -496,10 +496,10 @@ EVENT_00_05_72_0011 = Pois bem, acabei me alongando,|mas era isso que eu tinha a
 EVENT_00_05_72_0012 = Bom, acabei me empolgando e falei pelos cotovelos.|Vamos encerrar a aulinha por aqui.
 EVENT_00_05_72_0020 = Por hoje, vamos descansar.|Quando terminar de se preparar para dormir, fale comigo.
 EVENT_00_05_72_0021 = Até eu cansei de tanto falar. Vamos descansar por hoje.|Quando terminar de se preparar para dormir, me avise.
-EVENT_00_05_72_0022 = Então, <honorific m=meu amo f=minha ama>, quando estiver tudo pronto pra se recolher, venha falar comigo de novo, tá?
+EVENT_00_05_72_0022 = Então, <ruby=Mestre>meu amo</ruby>, quando estiver tudo pronto pra se recolher, venha falar comigo de novo, tá?
 EVENT_00_05_73_0010 = O que foi, Mestre?|Vamos descansar por hoje?
 EVENT_00_05_73_0011 = O que foi, Mestre?|Já vai descansar?
-EVENT_00_05_73_0012 = O que houve, <honorific m=meu amo f=minha ama>?|Já vai se recolher por hoje?
+EVENT_00_05_73_0012 = O que houve, <ruby=Mestre>meu amo</ruby>?|Já vai se recolher por hoje?
 EVENT_00_05_73_0020 = Descansar<Voice=SC_PLYR_EVENT_00_05_73_0020_A>|Ainda não<Voice=SC_PLYR_EVENT_00_05_73_0020_B>
 EVENT_00_05_74_0010 = Umu. Então, sem demora, vamos ao leito.
 EVENT_00_05_74_0011 = Entendido. Então...
@@ -515,10 +515,10 @@ EVENT_00_05_76_0020 = Onde você vai descansar?<Voice=SC_PLYR_EVENT_00_05_76_002
 EVENT_00_05_76_0022 = Onde você vai descansar, Caster?<Voice=SC_PLYR_EVENT_00_05_76_0022_A>|E a sua cama, Caster?<Voice=SC_PLYR_EVENT_00_05_76_0022_B>
 EVENT_00_05_77_0010 = Hum? Aqui, é claro.|Onde mais poderia ser?
 EVENT_00_05_77_0011 = Aqui, naturalmente.|Não creio que haja outra opção.
-EVENT_00_05_77_0012 = Aaaah! Até com a cama do seu Servo você se preocupa!|Quanta gentileza, <honorific m=meu amo f=minha ama>!
+EVENT_00_05_77_0012 = Aaaah! Até com a cama do seu Servo você se preocupa!|Quanta gentileza, <ruby=Mestre>meu amo</ruby>!
 EVENT_00_05_77_0020 = Como já lhe disse, um Servo está sempre ao lado <honorific m=do seu Mestre f=da sua Mestra>.|Portanto, estes aposentos são seus e meus.
 EVENT_00_05_77_0021 = Um Servo permanece sempre ao lado de seu Mestre para protegê-lo.|Creio que já expliquei isso, não?
-EVENT_00_05_77_0022 = Como eu disse, estou sempre ao lado <honorific m=do meu amo f=da minha ama>.|Ou seja, este também é o meu quarto.
+EVENT_00_05_77_0022 = Como eu disse, estou sempre ao lado do meu amo.|Ou seja, este também é o meu quarto.
 EVENT_00_05_77_0030 = O que a garota diz me deixa sem fala.<keywait>||Já estou sem saber o que fazer num lugar tão estranho, e agora vou dividir o quarto|com uma garota que nem conheço...
 EVENT_00_05_77_0031 = O que o <color=BLUE><servant_rank></color> diz me deixa sem fala.<keywait>||Já estou sem saber o que fazer num lugar tão estranho, e agora vou dividir o quarto|com um rapaz que nem conheço...
 EVENT_00_05_77_0032 = Fico sem fala.<keywait>||Já estou sem saber o que fazer num lugar tão estranho, e agora vou dividir o quarto|com uma mulher que nem conheço...
@@ -527,7 +527,7 @@ EVENT_00_05_77_0041 = Imagino que isso incomode, mas preciso ficar aqui para gar
 EVENT_00_05_77_0042 = Ah, acabou de imaginar alguma coisa indecente?|Não se preocupe. Vou me segurar com todas as forças|e só fazer o que a classificação livre permite.
 EVENT_00_05_77_0050 = Mas, Mestre...|Pareceu-me que a falta de lembranças lhe causava certa angústia...
 EVENT_00_05_77_0051 = Mudando de assunto, Mestre...|Notei que essa perda de memória parece preocupar você...
-EVENT_00_05_77_0052 = ... Bem, brincadeiras à parte, <honorific m=meu amo f=minha ama>,|parece que a perda de memória está preocupando você.
+EVENT_00_05_77_0052 = ... Bem, brincadeiras à parte, <ruby=Mestre>meu amo</ruby>,|parece que a perda de memória está preocupando você.
 EVENT_00_05_77_0060 = Então? Acha que terá condições de lutar daqui em diante?
 EVENT_00_05_77_0061 = E então? Acha que vai conseguir lutar sem problemas daqui para a frente?
 EVENT_00_05_77_0062 = Imagino como deve ser angustiante...|E então, acha que vai conseguir lutar direitinho daqui pra frente?
@@ -546,14 +546,14 @@ EVENT_00_05_78_0032 = Ah, é? Mesmo tendo alguém tão adorável e inteligente|p
 EVENT_00_05_78_0040 = Sou, sem sombra de dúvida, o Servo que você invocou.|Alguém que partilha do seu destino.
 EVENT_00_05_78_0041 = A Guerra do Santo Graal pode parecer uma luta solitária, mas você tem pelo menos um aliado.|Seu Servo. Ou seja, eu.
 EVENT_00_05_78_0041_00 = Mas...<Voice=SC_PLYR_EVENT_00_05_78_0041_00_A>|Posso confiar em você?<Voice=SC_PLYR_EVENT_00_05_78_0041_00_B>|... Mas você é tão metido<Voice=SC_PLYR_EVENT_00_05_78_0041_00_C>
-EVENT_00_05_78_0042_00 = Pois bem, <honorific m=meu amo f=minha ama>, agora tenho uma coisa séria|e superimportante pra dizer.
+EVENT_00_05_78_0042_00 = Pois bem, <ruby=Mestre>meu amo</ruby>, agora tenho uma coisa séria|e superimportante pra dizer.
 EVENT_00_05_78_0050 = Além do mais, não há Servo que me supere.|Sou sua companheira. Pode contar comigo à vontade.
 EVENT_00_05_78_0051 = Se for difícil acreditar, tudo bem.|Eu mesmo tenho certa aversão a quem sai por aí|dizendo "confie em mim" com a maior facilidade.
 EVENT_00_05_78_0052 = Sinceramente, não tenho paciência pra joguinhos nem pra ficar sondando os outros.|Então vou dizer logo com todas as letras.
 EVENT_00_05_78_0060 = Pode me chamar de <color=RED>Saber</color>.|Só Saber, sem cerimônia. Você é meu Mestre,|por isso lhe concedo esse privilégio.
 EVENT_00_05_78_0061 = Cada um decide por si em que acreditar.|Por isso, também não pretendo dizer "confie em mim".
 EVENT_00_05_78_0061_00 = Mas, se for possível...
-EVENT_00_05_78_0062_00 = Eu... gosto de você, <honorific m=meu amo f=minha ama>.|E é amor mesmo, viu? Amor com A maiúsculo!
+EVENT_00_05_78_0062_00 = Eu... gosto de você, meu amo.|E é amor mesmo, viu? Amor com A maiúsculo!
 EVENT_00_05_78_0070 = Sei que tem seus receios, mas tranquilize-se. Somaremos vitórias lado a lado até conquistarmos o Santo Graal.|Vamos nos divertir a valer!
 EVENT_00_05_78_0071 = Tente ao menos confiar em mim. Como Servo,|protegerei meu Mestre com todas as minhas forças.|E, como companheiro, nunca vou deixar que se sinta só.
 EVENT_00_05_78_0072 = Hein?!<Voice=SC_PLYR_EVENT_00_05_78_0072_A>|<honorific m=O que deu em você de repente? f=O que foi isso de repente?><Voice=SC_PLYR_EVENT_00_05_78_0072_B>|Você me diz isso assim, do nada?!<Voice=SC_PLYR_EVENT_00_05_78_0072_C>
@@ -561,11 +561,11 @@ EVENT_00_05_78_0080 = A garota diz isso com um sorriso.<keywait>||Há sempre um 
 EVENT_00_05_78_0081 = O <color=BLUE><servant_rank></color> faz essa promessa com ternura no olhar.<keywait>||Até agora, ele sempre falou com um certo ar de superioridade, mas, nos olhos e na voz dele,|sinto uma firmeza e uma bondade genuínas.<keywait>||Tenho a impressão de que posso confiar|no que ele diz, mas...
 EVENT_00_05_78_0082 = Entendo a confusão que dá ouvir uma coisa dessas de alguém que você acabou de conhecer.|Mas, de verdade, é isso que eu sinto.
 EVENT_00_05_78_0082_00 = Primeiro, os Servos são escolhidos pela afinidade|com o Mestre. Mas, no fim das contas, o que vale|é quem o Mestre decide invocar.
-EVENT_00_05_78_0082_01 = Isso mesmo! Nosso encontro é obra do destino.|O fio vermelho me une a você, <honorific m=meu amo f=minha ama>. É meu dever|te amar e te dar todo o meu apoio!
+EVENT_00_05_78_0082_01 = Isso mesmo! Nosso encontro é obra do destino.|O fio vermelho me une a você, meu amo. É meu dever|te amar e te dar todo o meu apoio!
 EVENT_00_05_78_0082_02 = Então, preocupações desnecessárias? Não, obrigada! Vamos derrotar todos esses adversários poderosos e pôr as mãos no Santo Graal!
 EVENT_00_05_78_0082_03 = <honorific m=T-tá f=S-sim><Voice=SC_PLYR_EVENT_00_05_78_0082_03_A>|Você diz isso com tanta facilidade...<Voice=SC_PLYR_EVENT_00_05_78_0082_03_B>|Mas ainda estou com receio<Voice=SC_PLYR_EVENT_00_05_78_0082_03_C>
 EVENT_00_05_78_0082_04 = É verdade. No fim das contas, palavras são só palavras.|Por mais que eu fale de amor e destino,|talvez não consiga convencer você.
-EVENT_00_05_78_0082_05 = Por isso, vou provar nesta <ruby=batalha>Guerra do Santo Graal</ruby>|o quanto eu amo <honorific m=o meu amo f=a minha ama>!
+EVENT_00_05_78_0082_05 = Por isso, vou provar nesta <ruby=batalha>Guerra do Santo Graal</ruby>|o quanto eu amo o <ruby=Mestre>meu amo</ruby>!
 EVENT_00_05_78_0082_06 = A <color=BLUE><servant_rank></color> diz isso olhando bem nos meus olhos, mas...<keywait>||Como ela mesma disse, ouvir isso de uma mulher|com orelhas de bicho que acabei de conhecer não me convence nem um pouco.<keywait>||Além do mais, no momento, tenho algo mais urgente com que me preocupar do que essa declaração repentina.
 EVENT_00_05_78_0090 = Participar dessa tal Guerra do Santo Graal sem nem ter recuperado a memória?<keywait>||Dizem que o Santo Graal realiza desejos e que a Saber, meu Servo, é minha parceira,|mas nada disso parece real.
 EVENT_00_05_78_0091 = Participar dessa tal Guerra do Santo Graal sem nem ter recuperado a memória?<keywait>||Dizem que o Santo Graal realiza desejos e que devo lutar tendo meu Servo como parceiro,|mas ainda não consigo assimilar nada disso.

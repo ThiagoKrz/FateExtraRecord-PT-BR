@@ -15,7 +15,7 @@ CV_00_1003_0020 = O Santo Graal observa você, sua força, a essência da sua al
 CV_00_1100_0000 = ... Acabou. Sua voz não chegou a ninguém.
 CV_00_2004_0010 = Aqui, o Mestre é você.
 CV_00_2004_0011 = O Mestre é você.
-CV_00_2004_0012 = Muito bem, <honorific m=meu amo f=minha ama>, daqui pra frente...
+CV_00_2004_0012 = Muito bem, <ruby=Mestre>meu amo</ruby>, daqui pra frente...
 CV_00_2004_0020 = No ataque ou na defesa, reja-me como bem entender.
 CV_00_2004_0021 = No ataque ou na defesa, dê as ordens que quiser.
 CV_00_2004_0022 = Pode me mandar atacar ou defender à vontade!

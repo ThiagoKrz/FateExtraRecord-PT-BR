@@ -81,10 +81,10 @@ SCENE_00_0160_0082 = Direto do mausoléu de Xuanyuan,|uma esposa raposa, com ent
 SCENE_00_0160_0090 = Pois seu destino
 SCENE_00_0160_0092 = Ah, será que eu assustei você um pouquinho?
 SCENE_00_0160_0100 = começa agora!
-SCENE_00_0160_0102 = Hã... Então é você <honorific m=o meu amo f=a minha ama>, certo?
+SCENE_00_0160_0102 = Hã... Então é você o meu amo, certo?
 SCENE_00_0160_0102_01 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0102_01_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
-SCENE_00_0160_0102_02 = Oba, contrato fechado!|Conto com você, <honorific m=meu amo f=minha ama>! ♥
+SCENE_00_0160_0102_02 = Oba, contrato fechado!|Conto com você, <ruby=Mestre>meu amo</ruby>! ♥
 SCENE_00_0160_0110 = Pergunto...
 SCENE_00_0160_0111_01 = ... Que desgraça.
 SCENE_00_0160_0111_02 = Rezei para que nem por engano me invocassem,
@@ -103,10 +103,10 @@ SCENE_00_0160_0120_03 = Gostei de você. Por ora, relevarei a presunção de me 
 SCENE_00_0160_0120_04 = Muito bem, abrirei uma exceção!
 SCENE_00_0160_0120_05 = Concedo-lhe a honra de ser meu Mestre!
 SCENE_00_0160_0121 = Por via das dúvidas, vou confirmar.
-SCENE_00_0160_0122 = sempre sonhou em ser o Servo de alguém como você, <honorific m=meu amo f=minha ama>!
+SCENE_00_0160_0122 = sempre sonhou em ser o Servo de alguém como você, <ruby=Mestre>meu amo</ruby>!
 SCENE_00_0160_0130 = Sou a mais sublime das espadas e o mais perfeito dos instrumentos!
 SCENE_00_0160_0131 = Você é meu Mestre?
-SCENE_00_0160_0132 = Bem, sou um pouquinho difícil de manejar,|então talvez eu não agrade muito <honorific m=ao meu amo f=à minha ama>...
+SCENE_00_0160_0132 = Bem, sou um pouquinho difícil de manejar,|então talvez eu não agrade muito ao <ruby=Mestre>meu amo</ruby>...
 SCENE_00_0160_0140 = Até as Musas
 SCENE_00_0160_0141 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0141_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
@@ -147,7 +147,7 @@ SCENE_00_0260_0010 = <Voice=SC_SCENE_00_0260_0010><center>... Acho que tive um s
 SCENE_00_0260_0020 = Acordei. Aqui é... a enfermaria da escola?<keywait>||O que estou fazendo aqui? Ainda com a cabeça|meio confusa, tento pôr as lembranças em ordem.<page>De repente, uma cena após a outra me vem à cabeça.<page>A escola desmoronando, os bonecos que me atacaram|e a figura misteriosa que veio me salvar...<page>Claro que foi um sonho. É o que faz sentido.|Mas...<keywait>||Essas imagens são reais demais|para terem sido só um sonho...
 SCENE_00_0260_0030 = Enfim despertou.
 SCENE_00_0260_0031 = Ora, ora. Até que enfim acordou.
-SCENE_00_0260_0032 = Bom dia, <honorific m=meu amo f=minha ama>!
+SCENE_00_0260_0032 = Bom dia, meu amo!
 SCENE_00_0260_0040 = Francamente, até para a fraqueza há limites.
 SCENE_00_0260_0041 = Você não tem a menor pressa, hein?
 SCENE_00_0260_0042 = Ainda bem! Até que enfim você acordou.
@@ -160,7 +160,7 @@ SCENE_00_0260_0062 = Mas isso já passou.|Que alívio ver que você está bem!
 SCENE_00_0260_0070 = E então?
 SCENE_00_0260_0072 = Pois bem, chegou a hora de começar a fase principal!
 SCENE_00_0260_0080 = Já se sente bem?
-SCENE_00_0260_0092 = Mais uma vez, conto com você, <honorific m=meu amo f=minha ama>!
+SCENE_00_0260_0092 = Mais uma vez, conto com você, <ruby=Mestre>meu amo</ruby>!
 SCENE_00_9010_0010 = Vim atrás das duas musas da escola|e acabei no terraço.<keywait>||É proibido entrar aqui.|A porta estava destrancada, mas não há ninguém à vista.
 SCENE_00_9010_0020 = Que pôr do sol bonito...
 SCENE_00_9010_0030 = É o que as pessoas daqui devem estar pensando agora.

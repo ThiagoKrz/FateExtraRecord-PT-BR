@@ -1,7 +1,7 @@
 EVENT_01_07_01_0010 = Sétimo dia da primeira rodada da Guerra do Santo Graal.<keywait>||Só cheguei até aqui com a ajuda de <color=BLUE><servant_rank></color>.<keywait>||Chegou o dia da Batalha Decisiva.|Um de nós vai sair de cena hoje: eu ou <color=BLUE>Shinji</color>.
 EVENT_01_07_02_0010 = Enfim chegou o dia.|Como se sente, Maestro?
 EVENT_01_07_02_0011 = Chegou a hora, Mestre. Como anda o ânimo pra luta?
-EVENT_01_07_02_0012 = <honorific m=Meu amo f=Minha ama>, chegou o grande dia.|Como está o ânimo pra Batalha Decisiva?
+EVENT_01_07_02_0012 = <ruby=Mestre>Meu amo</ruby>, chegou o grande dia.|Como está o ânimo pra Batalha Decisiva?
 EVENT_01_07_02_0020 = Tô com tudo!<Voice=SC_PLYR_EVENT_01_07_02_0020_A>|Pensando bem, não tô no clima...<Voice=SC_PLYR_EVENT_01_07_02_0020_B>
 EVENT_01_07_03_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Ainda mais contra o <color=BLUE>Shinji</color>.<keywait>||Em vez de perder e aturar aquela cara de convencido,|quero dar um banho nele e ver se perde a pose.
 EVENT_01_07_03_0020 = Umu, umu. Esse é o espírito!|Vejo que não lhe falta disposição.
@@ -35,7 +35,7 @@ EVENT_01_07_05_0031_07 = Está tudo pronto.<Voice=SC_PLYR_EVENT_01_07_05_0031_07
 EVENT_01_07_05_0032_00 = Opa. Pelo visto, ainda temos um tempinho|antes da Batalha Decisiva.
 EVENT_01_07_05_0032_01 = Não esqueça: dá tempo de <color=RED>rever o equipamento</color>, <color=RED>repor os itens</color>, usar o <color=RED>Reflexo da Alma</color> e por aí vai.
 EVENT_01_07_05_0032_02 = Quando estiver tudo prontinho, é só me chamar!
-EVENT_01_07_05_0032_03 = E aí, <honorific m=meu amo f=minha ama>? Tudo pronto pra Batalha Decisiva?
+EVENT_01_07_05_0032_03 = E aí, <ruby=Mestre>meu amo</ruby>? Tudo pronto pra Batalha Decisiva?
 EVENT_01_07_05_0032_04 = Já terminei.<Voice=SC_PLYR_EVENT_01_07_05_0032_04_A>|Ainda vou me preparar.<Voice=SC_PLYR_EVENT_01_07_05_0032_04_B>
 EVENT_01_07_05_0032_05 = Entendi. Agora é só esperar|a convocação da organização.
 EVENT_01_07_05_0032_06 = Ah, entendi. Então me chame de novo|quando estiver tudo prontinho.
@@ -47,7 +47,7 @@ EVENT_01_07_07_0011 = Parece que é a nossa vez.|Vamos ao campo de batalha.
 EVENT_01_07_07_0012 = Chegou a hora, enfim.|Só de pensar em botar aquele sujeito na panela, já me coça a mão!
 EVENT_01_07_08_0010 = Um engenho para falar com quem está longe, é?|Que interessante.
 EVENT_01_07_08_0011 = Então deixaram aquele telefone antigo ali|para poder nos convocar.
-EVENT_01_07_08_0012 = <honorific m=Meu amo f=Minha ama>, aquele telefone antigo ali|não para de fazer trim-trim...
+EVENT_01_07_08_0012 = <ruby=Mestre>Meu amo</ruby>, aquele telefone antigo ali|não para de fazer trim-trim...
 EVENT_01_07_08_0020 = Maestro, não será por você que ele toca?|Por que não atende logo?
 EVENT_01_07_08_0021 = Mestre. Já terminou os preparativos, certo?|Que tal atender?
 EVENT_01_07_08_0022 = Hm? Nunca viu um telefone de disco? Tire o fone do gancho e diga “alô”. Pode ir. Não morde, não.
@@ -101,7 +101,7 @@ EVENT_01_07_24_0020 = Hm? Por que o silêncio?|Proposta assim nem dá trabalho p
 EVENT_01_07_24_0030 = Ou ficou sem voz de tanta emoção?|Se quiser, seu Servo responde por você.
 EVENT_01_07_25_0010 = Já vi muita criatura esquisita,|mas esta aqui merece uma categoria só dela.
 EVENT_01_07_25_0011 = Esse sujeito não enxerga o que tem à volta.|Aliás, nem a si mesmo enxerga.|Pode comemorar, Mestre. A primeira rodada é nossa.
-EVENT_01_07_25_0012 = ... <honorific m=meu amo f=minha ama>, você tem mesmo um coração bom.|Tratar um sujeito tão baixo como amigo...
+EVENT_01_07_25_0012 = ... meu amo, você tem mesmo um coração bom.|Tratar um sujeito tão baixo como amigo...
 EVENT_01_07_25_0020 = Retiro o que eu disse antes. Um rato falante é mesmo uma raridade.|Pena que nada do que sai da boca dele faz sentido.
 EVENT_01_07_25_0021 = ... Mas dá o que pensar.|Será que um nome tem tamanho poder sobre alguém?
 EVENT_01_07_25_0022 = Se fosse comigo, eu mandava esse sujeito pro fundo do mar assim que batesse o olho nele.|É lá que se acha alga, afinal.
@@ -126,7 +126,7 @@ EVENT_01_07_26_0020 = ... Hunf. Se tivesse se rendido numa boa,|eu até ia te po
 EVENT_01_07_26_0030 = Tá bom, você que pediu. Não vou me segurar.|Vou te mostrar o abismo que tem entre nós dois!
 EVENT_01_07_28_0010 = ... Ah, que falta de gosto. Mas que remédio?|Só você e aqueles dois terão o privilégio de testemunhar minha bravura.
 EVENT_01_07_28_0011 = De todo modo, não se distraia, Mestre.|Por menor que seja a chance, prefiro não ter de ver|aquele sujeito cantando vitória.
-EVENT_01_07_28_0012 = O Servo inimigo parece forte, sim.|Mas isso ainda é a primeira rodada.|Vamos ganhar de lavada, <honorific m=meu amo f=minha ama>!
+EVENT_01_07_28_0012 = O Servo inimigo parece forte, sim.|Mas isso ainda é a primeira rodada.|Vamos ganhar de lavada, <ruby=Mestre>meu amo</ruby>!
 EVENT_01_07_28_0020 = Hã! Quanto mais fraco o cachorro, mais ele late.|Daqui a pouco você vai ver que tem coisa que não dá pra mudar.
 EVENT_01_07_28_0030 = E não tô falando só do jogo, viu?|Vou te fazer passar tanta vergonha que você não vai nem suportar continuar vivendo!
 EVENT_01_07_28_0040 = Ora, não quer só vencer,|quer humilhar também?
@@ -177,10 +177,10 @@ EVENT_01_07_40_0031 = Se tirarmos aquela mulher do navio,|abre-se uma chance de 
 EVENT_01_07_40_0032 = Se a gente arrancar aquela mulher do navio,|acho que dá pra virar o jogo...
 EVENT_01_07_40_0040 = Maestro, tem algum plano?
 EVENT_01_07_40_0041 = Mestre, tem algum plano?
-EVENT_01_07_40_0042 = <honorific m=Meu amo f=Minha ama>, alguma ideia brilhante?
+EVENT_01_07_40_0042 = <ruby=Mestre>Meu amo</ruby>, alguma ideia brilhante?
 EVENT_01_07_41_0010 = Maestro, não se afobe. Vamos tentar seu plano mais uma vez.|E então, o que faremos?
 EVENT_01_07_41_0011 = Calma, Mestre. Vamos testar sua ideia de novo.|O que você sugere?
-EVENT_01_07_41_0012 = Calma, <honorific m=meu amo f=minha ama>. Se não deu certo, a gente tenta de outro jeito.|E agora, o que fazemos?
+EVENT_01_07_41_0012 = Calma, <ruby=Mestre>meu amo</ruby>. Se não deu certo, a gente tenta de outro jeito.|E agora, o que fazemos?
 EVENT_01_07_42_0010 = Quer que eu vá atrás do Mestre a bordo?|Entendido!
 EVENT_01_07_42_0011 = Mirar no Mestre lá em cima, é?|Entendido!
 EVENT_01_07_42_0012 = É pra ir atrás do Mestre no navio, né?|Deixe comigo!
@@ -201,10 +201,10 @@ EVENT_01_07_47_0021 = Entendi. O tesouro tá escapando pelo buraco no porão.|A 
 EVENT_01_07_47_0022 = Ah, que desperdício! ... Digo, que beleza!|A energia mágica em volta do navio tá enfraquecendo!
 EVENT_01_07_47_0030 = É a nossa chance! Maestro, qual é a ordem?
 EVENT_01_07_47_0031 = É agora, Mestre! O que eu faço?
-EVENT_01_07_47_0032 = <honorific m=Meu amo f=Minha ama>, essa é a nossa chance! Pode dar a ordem!
+EVENT_01_07_47_0032 = <ruby=Mestre>Meu amo</ruby>, essa é a nossa chance! Pode dar a ordem!
 EVENT_01_07_48_0010 = Maestro, não se precipite. Vamos pensar com calma em outro plano.|E então, o que faremos?
 EVENT_01_07_48_0011 = Sem afobação, Mestre. Pense em outro plano.|O que faremos agora?
-EVENT_01_07_48_0012 = <honorific m=Meu amo f=Minha ama>, ainda dá. Vamos pensar em outro plano!|E aí, alguma ideia?
+EVENT_01_07_48_0012 = <ruby=Mestre>Meu amo</ruby>, ainda dá. Vamos pensar em outro plano!|E aí, alguma ideia?
 EVENT_01_07_49_0010 = Hum, quer que eu faça um estrago a bordo?|Deixe comigo!
 EVENT_01_07_49_0011 = Um ataque de surpresa no convés, é? Deixa comigo!
 EVENT_01_07_49_0012 = É pra fazer um belo quebra-quebra no convés, né? Pode deixar!
@@ -213,7 +213,7 @@ EVENT_01_07_50_0011 = Tsc...! Enfraquecemos o navio, mas não o canhão.|Assim n
 EVENT_01_07_50_0012 = Grrr...! Mesmo com o navio mais fraco,|aquele canhão não deixa a gente chegar perto.
 EVENT_01_07_50_0020 = Maestro, vamos pensar mais uma vez...
 EVENT_01_07_50_0021 = Mestre, precisamos de outro plano...
-EVENT_01_07_50_0022 = <honorific m=Meu amo f=Minha ama>, melhor tentar outro plano...
+EVENT_01_07_50_0022 = <ruby=Mestre>Meu amo</ruby>, melhor tentar outro plano...
 EVENT_01_07_52_0010 = Damos cabo daquele canhão primeiro, então? Muito bem!
 EVENT_01_07_52_0011 = Primeiro o canhão, é?|Então vamos lá!
 EVENT_01_07_52_0012 = É pra acabar com o canhão, né? Então lá vou eu!
@@ -224,13 +224,13 @@ EVENT_01_07_53_0020 = Ora, ora. Não esperava que fossem no canhão. Vou ter que
 EVENT_01_07_53_0030 = Custava botar uma proteção nesse canhão?!|Aquilo tá cheio de pólvora, pô!
 EVENT_01_07_53_0040 = Umu. Que bela cara de choro!|Maestro, não vamos dar trégua a eles!
 EVENT_01_07_53_0041 = Pelo desespero deles, foi um belo baque.|Vamos, Mestre! Não dê trégua!
-EVENT_01_07_53_0042 = Hehehe. Bem feito!|Vamos, <honorific m=meu amo f=minha ama>! É hora de acabar com isso!
+EVENT_01_07_53_0042 = Hehehe. Bem feito!|Vamos, <ruby=Mestre>meu amo</ruby>! É hora de acabar com isso!
 EVENT_01_07_54_0010 = O canhão já não é problema.|Resta decidir como atacar...
 EVENT_01_07_54_0011 = Já demos cabo daquele canhão.|E agora, por onde atacamos?
 EVENT_01_07_54_0012 = O canhão era a carta na manga deles. Acabamos com ele.|Qual a próxima jogada?
 EVENT_01_07_54_0020 = O que faremos, <ruby=Mestre>Maestro</ruby>?
 EVENT_01_07_54_0021 = Mestre, dê a ordem!
-EVENT_01_07_54_0022 = E aí, <honorific m=meu amo f=minha ama>, o que vamos fazer?
+EVENT_01_07_54_0022 = E aí, <ruby=Mestre>meu amo</ruby>, o que vamos fazer?
 EVENT_01_07_55_0010 = Hum. Mas o navio continua intacto.|Não me parece sensato desafiar <color=BLUE>Rider</color> no próprio convés...
 EVENT_01_07_55_0011 = Espere, Mestre. No convés quem manda é <color=BLUE>Rider</color>.|Melhor não subir a bordo.
 EVENT_01_07_55_0012 = Calma. Pra <color=BLUE>Rider</color>, aquele navio é quase parte do corpo. Seria loucura subir a bordo.
@@ -251,7 +251,7 @@ EVENT_01_07_58_0011 = Espere, Mestre.|Se eu avançar, viro alvo do canhão.|Vamo
 EVENT_01_07_58_0012 = Espere, por favor. Se eu avançar,|vou servir de alvo pro canhão.|Melhor encerrar o turno e ver no que dá.
 EVENT_01_07_60_0010 = Hahaha! Eis a minha dança e a minha espada!|Agora sim, entrei no ritmo!
 EVENT_01_07_60_0011 = Ótimo. Tivemos de dar uma volta e tanto,|mas enfim conseguimos o que queríamos.
-EVENT_01_07_60_0012 = E aí, viu só? Nem um navio desses|resiste aos planos <honorific m=do meu amo f=da minha ama>!
+EVENT_01_07_60_0012 = E aí, viu só? Nem um navio desses|resiste aos planos do meu amo!
 EVENT_01_07_60_0020 = Há! Até que mandaram bem. Boa mira, hein.
 EVENT_01_07_60_0030 = Umu! Finalmente arrancamos aquela pirata do navio!
 EVENT_01_07_60_0031 = Pois bem. Finalmente tiramos <color=BLUE>Rider</color> do convés.
@@ -296,7 +296,7 @@ EVENT_01_07_63_0210 = Não era pra acabar assim... Que azar o meu tirar um Servo
 EVENT_01_07_63_0220 = Droga! Logo eu, perder?!|Que jogo sem graça! Sem graça!
 EVENT_01_07_63_0230 = ... Já me cansei. Vamos logo para o My Room.
 EVENT_01_07_63_0231 = Vamos, Mestre. Acabou.|Você tem mais o que fazer.
-EVENT_01_07_63_0232 = <honorific m=Meu amo f=Minha ama>, vamos deixar esse lixo pra lá e voltar logo?
+EVENT_01_07_63_0232 = <ruby=Mestre>Meu amo</ruby>, vamos deixar esse lixo pra lá e voltar logo?
 EVENT_01_07_63_0240 = Quero um banho. Só de olhar para esse papelão, parece que minhas roupas já se sujaram.
 EVENT_01_07_63_0241 = ... <color=BLUE>El Drago</color>. Eu não esperava que o famoso capitão Drake fosse uma mulher. Mas não chega a me surpreender.
 EVENT_01_07_63_0242 = Quando a gente voltar pro quarto,|vai dizer que me saí bem e fazer um cafuné, né?
@@ -376,7 +376,7 @@ EVENT_01_07_70_0021 = O que houve? Venceu a primeira rodada,|mas até de costas 
 EVENT_01_07_70_0022 = O que houve? Já voltamos pro My Room.|Então, lembra do cafuné que me prometeu? Já tá na hora...
 EVENT_01_07_70_0030 = Hm? Você...
 EVENT_01_07_70_0031 = O cansaço só bateu agora?|Se for isso, por hoje já deu. Descanse...
-EVENT_01_07_70_0032 = ... Ué? <honorific m=Meu amo f=Minha ama>?!
+EVENT_01_07_70_0032 = ... Ué? Meu amo?!
 EVENT_01_07_70_0040 = ... Está chorando?
 EVENT_01_07_70_0041 = ... Essa é nova.|Onde já se viu um Mestre chorar por derrotar o inimigo?
 EVENT_01_07_70_0042 = Você está... chorando?
@@ -385,7 +385,7 @@ EVENT_01_07_70_0060 = Se quem perde morre, como manda a regra,|não devia haver 
 EVENT_01_07_70_0070 = ... Que papelão.<keywait>||Se a <color=BLUE>Tohsaka</color> me visse agora,|aí sim ia chamar isso de fraqueza.
 EVENT_01_07_70_0080 = De fato, há certa fraqueza em você.|Alguns Servos talvez se preocupassem|com o que vem pela frente.
 EVENT_01_07_70_0081 = ... Fraqueza, é? Bem, não vou dizer algo só pra consolar você. Mas...
-EVENT_01_07_70_0082 = Fraqueza... E daí?|Se é assim que você é de verdade, <honorific m=meu amo f=minha ama>, que mal tem?
+EVENT_01_07_70_0082 = Fraqueza... E daí?|Se é assim que você é de verdade, meu amo, que mal tem?
 EVENT_01_07_70_0090 = No meu caso, nem tanto. Ainda que a amizade tenha sido passageira, morreu um amigo.|Compreendo que chore por ele e sinta sua falta.
 EVENT_01_07_70_0091 = Fraqueza não é o que vejo em você. ... Mas é só a minha opinião.
 EVENT_01_07_70_0092 = Essa história de que ter um motivo faz de alguém uma fortaleza,|de que estar pronto pra tudo é lá muito nobre...|Sei não. Parece conversa.
@@ -397,9 +397,9 @@ EVENT_01_07_70_0111 = Não gosto de me gabar, mas sou teimoso.|Pensando bem, foi
 EVENT_01_07_70_0111_00 = E logo a mim você foi invocar.|Devemos ter mais em comum do que parece.
 EVENT_01_07_70_0111_01 = Um dia, você ainda vai mostrar uma teimosia de irritar qualquer um e uma força de vontade de espantar. ... Só falta amadurecer.
 EVENT_01_07_70_0111_02 = Dessa eu não esperava.<keywait>||Já tinha reparado que o <color=BLUE><servant_rank></color> usa a ironia|pra esconder quando fica sem jeito.|Mas nunca pensei que se preocupasse tanto comigo...<keywait>||Um Mestre que fica triste por ter vencido o inimigo...|Não seria de estranhar se ele perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
-EVENT_01_07_70_0112 = No último dia das preliminares, você não lembrava de nada|nem sabia pra que lado ir. Mesmo assim, <honorific m=meu amo f=minha ama>,|confiou em mim e escolheu lutar.
-EVENT_01_07_70_0112_00 = É essa a resposta. Você tem suas fraquezas, <honorific m=meu amo f=minha ama>.|Mas é alguém que luta, que não desiste.|Alguém de coragem...
-EVENT_01_07_70_0112_01 = Então, <honorific m=meu amo f=minha ama>, continue sendo você.|Se me escolheu pra ser seu Servo,|vou dar tudo de mim pra cuidar de você!
+EVENT_01_07_70_0112 = No último dia das preliminares, você não lembrava de nada|nem sabia pra que lado ir. Mesmo assim, meu amo,|confiou em mim e escolheu lutar.
+EVENT_01_07_70_0112_00 = É essa a resposta. Você tem suas fraquezas, meu amo.|Mas é alguém que luta, que não desiste.|Alguém de coragem...
+EVENT_01_07_70_0112_01 = Então, meu amo, continue sendo você.|Se me escolheu pra ser seu Servo,|vou dar tudo de mim pra cuidar de você!
 EVENT_01_07_70_0120 = Dessa eu não esperava.<keywait>||A <color=BLUE><servant_rank></color> sempre me pareceu tão firme.|Nunca a imaginei consolando alguém.<keywait>||Um Mestre que fica triste por ter vencido o inimigo...|Não seria de estranhar se ela perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
 EVENT_01_07_70_0122 = As palavras da <color=BLUE><servant_rank></color> parecem me abraçar.<keywait>||Desde que a conheci, ela nunca deixou de me apoiar e dar coragem, com todo o carinho,|mesmo tendo <honorific m=um Mestre f=uma Mestra> sem memória.<keywait>||<honorific m=Um Mestre f=Uma Mestra> que fica triste por derrotar o inimigo...|Não seria de estranhar se ela perdesse a paciência e me largasse.<keywait>||Acabo perguntando por quê.
 EVENT_01_07_70_0130 = Gosto de quem tem um coração gentil.|Suas lágrimas não são belas, mas me comovem.
@@ -407,14 +407,14 @@ EVENT_01_07_70_0131 = Ora, Mestre. Eu disse que não falaria só pra consolar vo
 EVENT_01_07_70_0131_00 = E outra coisa... Bem, como dizer?|Lágrimas são raras num campo de batalha.|Ainda mais quando brotam da bondade.
 EVENT_01_07_70_0131_01 = Esta guerra é cruel. Com ou sem memória,|quer você desista da luta ou não,|se não matar o adversário, é você quem morre.
 EVENT_01_07_70_0131_02 = Entrou na Guerra do Santo Graal. Esse é o seu destino...|Não. O nosso. E é claro que não vou abandonar|quem firmou contrato comigo.
-EVENT_01_07_70_0132 = Não disse na primeira noite que gosto de você, <honorific m=meu amo f=minha ama>?|Pra mim, já é motivo de sobra.
+EVENT_01_07_70_0132 = Não disse na primeira noite que gosto de você, meu amo?|Pra mim, já é motivo de sobra.
 EVENT_01_07_70_0132_00 = Sou seu Servo e uma boa esposa, afinal!|Faço de tudo por quem amo.|A dois, a alegria dobra e a tristeza fica pela metade!
 EVENT_01_07_70_0140 = Pois é. Não sei bem como dizer, mas tenho a impressão de que, depois dessa luta, gosto um pouco mais de você.
 EVENT_01_07_70_0142 = Por isso... não faça essa cara, por favor.|Não quero ver outra vez o rosto triste de alguém que amei.
 EVENT_01_07_70_0150 = A <color=BLUE><servant_rank></color> ergue o peito, toda decidida.<keywait>||“Tem a impressão?” Acabo rindo.<keywait>||Ela mal entende o que está sentindo,|mas diz aquilo como quem tem certeza absoluta.
 EVENT_01_07_70_0152 = A <color=BLUE><servant_rank></color> fala com uma seriedade incomum.<keywait>||... O rosto triste de alguém que amou?<keywait>||Talvez isso venha do passado da <color=BLUE><servant_rank></color> como Espírito Heroico.<keywait>||Mas o que quis dizer com “não quero ver outra vez”...?
 EVENT_01_07_70_0160 = Umu. Assim está melhor. Esse sorriso meio bobo lhe cai muito melhor|que aquela cara séria de quem pensa demais.
-EVENT_01_07_70_0162 = Ai, <honorific m=meu amo f=minha ama>, cadê o tato?|Puxar papo de passado antes de o amor engrenar|deixa um climão, não deixa?
+EVENT_01_07_70_0162 = Ai, meu amo, cadê o tato?|Puxar papo de passado antes de o amor engrenar|deixa um climão, não deixa?
 EVENT_01_07_70_0170 = Escute, Maestro. Não é o desejo mais forte que sobrevive.|É o mais belo.
 EVENT_01_07_70_0172 = O presente importa mais que o passado.|E nossos olhos têm que mirar mais longe ainda: o amanhã!
 EVENT_01_07_70_0180 = Por menor que seja seu desejo,|mesmo que ainda nem o veja, o que resistir até o fim florescerá mais belo que todos os outros.
@@ -423,7 +423,7 @@ EVENT_01_07_70_0200 = ... Será que sou uma pessoa gentil? Foi por bondade que c
 EVENT_01_07_70_0202 = A <color=BLUE><servant_rank></color> deu um jeito de fugir do assunto|quando perguntei do passado...<keywait>||A <color=BLUE><servant_rank></color> vive me dizendo que gosta de mim.<keywait>||Mas de onde vem tanto carinho?|Dessa pergunta ela também se esquiva até hoje.
 EVENT_01_07_70_0210 = Mesmo sem se lembrar de nada, você entrou nesta guerra.|Se não matar o adversário,|quem morre é você.
 EVENT_01_07_70_0212 = Hm, deixa eu ver. Se eu enrolar mais, você é capaz de pegar birra de mim.|Então vou abrir o jogo.
-EVENT_01_07_70_0212_00 = Por que eu me apaixonei por você, <honorific m=meu amo f=minha ama>? Bem...
+EVENT_01_07_70_0212_00 = Por que eu me apaixonei por você, meu amo? Bem...
 EVENT_01_07_70_0220 = Por mais que doa, esse é o nosso destino.|E não pretendo deixar você morrer.
 EVENT_01_07_70_0222_00 = Foi amor à primeira vista. Simples assim.
 EVENT_01_07_70_0230 = Maestro, lembra da pergunta que me fez um dia?
@@ -434,11 +434,11 @@ EVENT_01_07_70_0241 = Quis saber por que eu seguia ao lado de um Mestre|sem mem�
 EVENT_01_07_70_0242 = Ah, é? Mas na vida real, gostar de alguém não costuma ser bem mais simples do que parece?
 EVENT_01_07_70_0250 = Eu estava à espera de alguém.|Do Mestre que me invocaria como seu Servo.
 EVENT_01_07_70_0251 = É simples. Nós nos entendemos. Ou melhor: já passamos por coisas parecidas.
-EVENT_01_07_70_0252 = Pra falar em termos espirituais, você tem uma alma linda, <honorific m=meu amo f=minha ama>.|Bem do jeitinho que eu gosto.
+EVENT_01_07_70_0252 = Pra falar em termos espirituais, você tem uma alma linda, meu amo.|Bem do jeitinho que eu gosto.
 EVENT_01_07_70_0260 = Ninguém vira as costas a quem tanto esperou.|Era inevitável que ficássemos lado a lado.
 EVENT_01_07_70_0261 = Em vida, eu era uma pessoa comum. Só depois virei mago.|Por isso sei pelo que você tá passando.
 EVENT_01_07_70_0261_00 = O <color=BLUE><servant_rank></color> deixa escapar aquele suspiro de sempre.<keywait>||Ele não tem muito jeito com as palavras. Talvez seja a melhor forma que encontrou de me mostrar que se importa.<keywait>||Mas o que ele quis dizer com “sei pelo que você tá passando”...?
-EVENT_01_07_70_0262 = E meus olhos não me enganaram.|Essas lágrimas no seu rosto são a prova da beleza da sua alma e da sua bondade, <honorific m=meu amo f=minha ama>.
+EVENT_01_07_70_0262 = E meus olhos não me enganaram.|Essas lágrimas no seu rosto são a prova da beleza da sua alma e da sua bondade, meu amo.
 EVENT_01_07_70_0270 = Bom, quando enfim me invocaram,|encontrei um Mestre com cara de quem não sabia onde estava e sem um pingo de energia.
 EVENT_01_07_70_0272 = ... Será que sou uma pessoa gentil? Foi por bondade que chorei?<keywait>||Não sei, mas ouvir a <color=BLUE><servant_rank></color> me acalmou.
 EVENT_01_07_70_0290 = Umu. Ainda tem muito que aprender até eu poder dizer com orgulho que é meu <ruby=Mestre>Maestro</ruby>.|A luta mal começou.

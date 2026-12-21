@@ -11,7 +11,7 @@ SERVANT_FAV_0005_0061_14 = Opa, ficou de mal comigo? Nesse caso, foi uma piada d
 SERVANT_FAV_0005_0061_15 = Quando o mau humor passar e você quiser jogar conversa fora,|volte aqui.
 SERVANT_FAV_0005_0061_16 = Entendido. Lutar o tempo todo embota a sensibilidade. Vamos bater um papo.
 SERVANT_FAV_0005_0062_11 = Ué, ué? O que aconteceu pra vir tão longe do caminho? Não me diga que... se perdeu?
-SERVANT_FAV_0005_0062_12 = Ah! Mikon! Já entendi tudo!|Você quer fazer uma pausa por aqui|e aproveitar pra bater um papinho comigo, né, <honorific m=meu amo f=minha ama>?
+SERVANT_FAV_0005_0062_12 = Ah! Mikon! Já entendi tudo!|Você quer fazer uma pausa por aqui|e aproveitar pra bater um papinho comigo, né, meu amo?
 SERVANT_FAV_0005_0062_13 = É, mais ou menos.<Voice=SC_PLYR_SERVANT_FAV_0005_0062_13_A>|Não, não é isso.<Voice=SC_PLYR_SERVANT_FAV_0005_0062_13_B>
 SERVANT_FAV_0005_0062_14 = Hein?! A-ah, é mesmo? Mas que... decepção das grandes.
 SERVANT_FAV_0005_0062_15 = Mas, mas! De vez em quando, a gente precisa respirar um pouco.|Se mudar de ideia e quiser bater um papo comigo,|volte aqui, por favor!
@@ -276,10 +276,10 @@ SERVANT_MR_0003_0021 = Quando enfrentar outros Mestres,|se a disputa se resumir 
 SERVANT_MR_0003_0022 = Parabéns por passar da primeira rodada!|Seu adversário era um sujeito comum que achava que a Guerra do Santo Graal|era brincadeira, mas, como mago, ele até que era bom...
 SERVANT_MR_0003_0030 = Se ao menos houvesse um jardim de rosas ou um banho de açafrão,|já daria um pouco mais de vida ao ambiente...
 SERVANT_MR_0003_0031 = Sendo assim, use a criatividade em combate.|Desvie a força com técnica.|Continue a se adaptar às circunstâncias.
-SERVANT_MR_0003_0032 = <honorific m=Meu amo f=Minha ama>, depois de vencer um adversário desses, mostrou que merece ser <honorific m=meu Mestre f=minha Mestra>! Vamos continuar com tudo!
+SERVANT_MR_0003_0032 = Meu amo, depois de vencer um adversário desses, mostrou que merece ser <honorific m=meu Mestre f=minha Mestra>! Vamos continuar com tudo!
 SERVANT_MR_0003_0040 = Já sei. Que tal ordenar à moça da loja|que inclua uma “Banheira gigantesca de mármore branco”|entre os móveis novos?
 SERVANT_MR_0003_0042 = ...E mais uma coisa.|Depois de tanto esforço pra vencer, nada de se atormentar|por causa de quem você derrotou, viu?
-SERVANT_MR_0003_0052 = Faz pouco tempo que estou a seu serviço, <honorific m=meu amo f=minha ama>,|mas já deu pra sentir que tipo de pessoa você é.|Não tente carregar tudo nas costas sem ajuda, tá?
+SERVANT_MR_0003_0052 = Faz pouco tempo que estou a seu serviço, <ruby=Mestre>meu amo</ruby>,|mas já deu pra sentir que tipo de pessoa você é.|Não tente carregar tudo nas costas sem ajuda, tá?
 SERVANT_MR_0004_0010 = Falta um pouco de brilho à decoração deste quarto e falta um bocado de energia mágica à minha espada. Maestro, empenhe-se mais um pouco.
 SERVANT_MR_0004_0011 = ...Vamos sair para a luta?|Por mim, tudo em ordem. Vamos, Mestre.
-SERVANT_MR_0004_0012 = Já vamos? Sim, se você me chamar, vou aonde for.|Acompanho você até o mundo dos mortos, <honorific m=meu amo f=minha ama>.
+SERVANT_MR_0004_0012 = Já vamos? Sim, se você me chamar, vou aonde for.|Acompanho você até o mundo dos mortos, <ruby=Mestre>meu amo</ruby>.
