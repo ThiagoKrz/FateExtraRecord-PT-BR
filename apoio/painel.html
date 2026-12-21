@@ -95,7 +95,13 @@ __TEMAS__
 <div class="row"><label for="pt" class="lang">PT-BR</label><small class="push" id="length"></small>
 <button id="cancel" data-icon="undo" title="Desfazer digitação"></button></div>
 <textarea rows="2" id="pt" lang="pt-BR" spellcheck="true" placeholder="Escreva sua tradução…"></textarea>
-<div class="row stats"><small id="breaks"></small><button id="level" title="Ver prévia"></button></div>
+<div class="row stats"><small id="breaks"></small><button id="level" title="Ver medidas e ajustar a prévia"></button></div>
+</div>
+<div id="inlinePreview">
+<div id="preview" hidden>
+<div class="row"><span class="lang">Prévia</span><select id="page" aria-label="Página simulada" hidden></select></div>
+<div id="stage"><canvas id="canvas" aria-label="Texto simulado na caixa"></canvas></div>
+</div>
 </div>
 <div class="row edits"><button id="toggle" data-icon="compare"><span>Comparar com o patch</span></button>
 <button id="pattern" class="push">Usar estrutura do EN</button></div>
@@ -105,8 +111,8 @@ __TEMAS__
 </section>
 <section id="continuity" hidden><div id="neighbours"></div></section>
 <section class="box" id="sim" hidden>
-<div class="row"><span class="label">Prévia da caixa</span><select aria-label="Perfil da caixa" id="profile"><option value="auto">Automático</option></select><select id="page" aria-label="Página simulada" hidden></select></div>
-<p id="measure" role="status"></p><div id="stage"><canvas id="canvas" aria-label="Texto simulado na caixa"></canvas></div><small id="legend"></small>
+<div class="row"><span class="label">Prévia da caixa</span><select aria-label="Perfil da caixa" id="profile"><option value="auto">Automático</option></select></div>
+<p id="measure" role="status"></p><div id="fullPreview"></div><small id="legend"></small>
 <details><summary>Ajustar caixa, nome e variantes</summary>
 <div class="row spec"><label>Largura <input id="width" type="number" min="16" max="5000"></label>
 <label>Linhas <input id="rows" type="number" min="1" max="24"></label>
@@ -234,7 +240,16 @@ $('allFiles').onclick=()=>{
  $('batch').value=$('owner').value=$('phase').value=$('state').value=''
  areas();filter();$('q').focus()
 }
-$('pt').oninput=()=>{msg('');update()}
+function revealPreview(){
+ const pane=$('pane'), stage=$('stage')
+ if(!stage.clientHeight)return
+ // Evita tirar o cursor de vista em falas longas.
+ const bottom=stage.getBoundingClientRect().bottom+8
+ if(bottom-$('pt').getBoundingClientRect().top<=pane.clientHeight)
+  pane.scrollTop+=Math.max(0,bottom-pane.getBoundingClientRect().bottom)
+}
+$('pt').onclick=revealPreview
+$('pt').oninput=()=>{msg('');update();revealPreview()}
 $('toggle').onclick=()=>{$('compare').hidden=!$('compare').hidden;$('toggle').lastElementChild.textContent=$('compare').hidden?'Comparar com o patch':'Ocultar comparação';update();if(!$('compare').hidden)$('compare').scrollIntoView({block:'nearest'})}
 $('cancel').onclick=()=>{$('pt').value=clean(cur[5]);msg('');update()}
 $('pattern').onclick=()=>{if(!dirty()||confirm('Substituir sua digitação pela estrutura?')){$('pt').value=clean(cur[4]).replace(/<[^<>]*>|\{[^{}\n]+\}|%\d*\$?[sdiuf]|\[[A-Z_][A-Z_0-9.:/=-]*\]|\n|[^<\n{%\[]+|./g,m=>m==='\n'||/^[<{%\[]/.test(m)?m:'');update();$('pt').focus()}}

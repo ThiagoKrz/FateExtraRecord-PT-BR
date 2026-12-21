@@ -32,7 +32,7 @@ Use **Flutuar** no Chrome ou **⋯ → Em partida**. Em janelas estreitas o modo
 
 No menu **⋯ → Tema**, escolha sistema, noturno, claro ou alto contraste com fundo preto ou branco. A preferência fica no navegador.
 
-A prévia mede a largura em pixels e o número de linhas enquanto você digita. O texto em vermelho fica além da área prevista. O aviso amarelo indica margem pequena ou uma variável que depende do jogo. Mude o perfil, a página e os exemplos de nome e habilidade se necessário. O alerta não bloqueia a gravação. Tags inválidas e quebras incompatíveis bloqueiam.
+Na aba **Fala**, a prévia aparece logo abaixo do PT-BR e acompanha a digitação. Em falas com várias páginas, use o seletor acima da caixa. A aba **Prévia** mostra a largura em pixels, o número de linhas e os ajustes da simulação. O texto em vermelho fica além da área prevista. O aviso amarelo indica margem pequena ou uma variável que depende do jogo. Mude o perfil, a página e os exemplos de nome e habilidade se necessário. O alerta não bloqueia a gravação. Tags inválidas e quebras incompatíveis bloqueiam.
 
 Os valores de referência vêm dos widgets WBP_HXCutScene da demo, nas propriedades EnglishSettings, WrapTextAt e PreviewLineNum. Diálogo usa 1.800 unidades e três linhas, combate 1.540 e uma linha, legendas cerca de 1.855 e duas linhas. O painel escolhe um perfil pelo tipo da chave. A escolha, a escala e a quebra automática são aproximações. PreviewLineNum não garante o limite em tempo de execução. A interface comum usa medidas genéricas e os rótulos de imagens usam as áreas de desenho. Confira o resultado no jogo. A Roboto Condensed local é usada quando disponível, com fonte alternativa nas demais instalações.
 

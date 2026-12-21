@@ -4,9 +4,9 @@ Abra **Abrir painel.cmd** ou use **Ctrl+Shift+B** no VS Code. Deixe o terminal a
 
 ## Onde fica cada coisa
 
-- **Fala** reúne JP, EN e PT-BR. Clique em JP ou EN para recolher a referência. Em janelas baixas o inglês começa recolhido. Em alturas menores que 465 px o japonês também começa recolhido.
+- **Fala** reúne JP, EN e PT-BR. A prévia logo abaixo do PT-BR acompanha a digitação. Quando houver várias páginas, troque de página ali mesmo. Clique em JP ou EN para recolher a referência. Em janelas baixas o inglês começa recolhido. Em alturas menores que 465 px o japonês também começa recolhido.
 - **Contexto** mostra até duas falas de cada lado. Clique no número da linha para editá-la. Abra JP em cada fala para ler o original.
-- **Prévia** exibe a caixa simulada. O indicador junto ao texto em português também abre essa aba.
+- **Prévia** mostra as medidas e permite ajustar a simulação. O indicador junto ao texto em português também abre essa aba.
 - **Detalhes** reúne ID, caminho no VS Code, link da planilha, responsável e ações da cena. A leitura automática aguarda o retorno à aba Fala.
 - A lupa abre a busca na janela pequena. **Filtros** mostra os controles de equipe, trecho e cena. O marcador fica junto às setas. O botão de janela alterna entre flutuar e voltar. O menu **⋯** reúne patch, envio e tema.
 

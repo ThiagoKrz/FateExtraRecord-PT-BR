@@ -42,6 +42,8 @@ function resetScroll(){
 }
 function tab(id){
  currentTab=id
+ const slot=$(id==='sim'?'fullPreview':'inlinePreview')
+ if($('preview').parentNode!==slot)slot.append($('preview'))
  for(const button of $('views').children){
   const active=button.dataset.show===id
   $(button.dataset.show).hidden=!active

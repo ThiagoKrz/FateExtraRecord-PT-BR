@@ -164,6 +164,22 @@ h1{font:16px Consolas;margin:0}
 #sim .label{font-weight:600}
 #profile{margin-left:auto}
 #measure{font-size:14px}
+#inlinePreview #preview{margin-top:14px}
+#inlinePreview #stage{margin:6px 0 0;border-radius:12px}
+#fullPreview .lang{display:none}
+#page{margin:0 0 6px auto;padding:4px 8px;font-size:13px}
+#inlinePreview #page{margin-bottom:0}
+@media(min-width:821px) and (max-height:900px){
+ #pane>#dialogue{padding-top:14px}
+ #english,.pt{margin-top:12px}
+ .pt{padding-block:5px 8px}
+ .stats{padding-top:5px}
+ #pt{padding-block:3px 8px}
+}
+@media(max-width:600px),(max-height:900px){
+ #inlinePreview #preview{margin-top:9px}
+ #inlinePreview #stage{padding:6px}
+}
 #stage{background:#0e1d31;border:1px solid var(--line);border-radius:6px;padding:10px 14px;margin-bottom:10px}
 #stage canvas{display:block;margin:auto;max-width:100%;height:auto}
 :root[data-theme=black] #stage{background:black}

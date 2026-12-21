@@ -136,7 +136,7 @@ function simular(){
    c.fillText(line,x,lineH*(i+0.5))
  })
  if(p.lines.length>count)$('measure').textContent+=' · prévia abreviada'
- $('stage').hidden=!v
+ $('preview').hidden=!v
 }
 $('profile').onchange=()=>{aplicar();simular()}
 for(const k of ['font','width','rows','spacing','hero','replacement','simulate','variant','page'])$(k).oninput=simular
