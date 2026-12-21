@@ -90,7 +90,7 @@ def salvar(k,prev,t):
     elif sem_rubis(k,t) is None:
         raise ValueError('Confira a grafia, a leitura e a ordem dos rubis pelo JP. Para 霊子虚構世界, use Mundo Virtual de Spiritrons. Consulte a tabela em REVISAO-EM-JOGO.md. Mantenha as cores por fora e a pontuação depois de </ruby>.')
     elif sem_tratamentos(k,t) is None:
-        raise ValueError('Preserve os tratamentos da Tamamo com as duas variantes, na ordem original.')
+        raise ValueError('Preserve as duas formas de cada seletor de gênero e a ordem em que aparecem no arquivo.')
     elif not compativel(k,t,*meta[k][1:]):
         if flexivel(k,meta[k][2],meta[k][1]):
             raise ValueError('Use até três linhas sem linhas vazias e sem adicionar comandos.')

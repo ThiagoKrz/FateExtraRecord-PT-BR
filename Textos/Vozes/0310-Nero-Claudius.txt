@@ -21,7 +21,7 @@ AV_0310_02_0042 = Vamos, quero ver você dançar!|A você, dedico esta dança de
 AV_0310_02_0050 = Ouça bem!|<ruby=Laus Saint Claudius>Império em Flor que a Donzela Canta</ruby>!
 AV_0310_02_0051 = Maestro! A você dedico esta espada!
 AV_0310_03_0010 = Dê-me forças!
-AV_0310_03_0011 = Juntos, à vitória!
+AV_0310_03_0011 = <honorific m=Juntos f=Juntas>, à vitória!
 AV_0310_03_0012 = Bela estratégia, Maestro.
 AV_0310_03_0020 = Interessante. Sigamos o destino!
 AV_0310_03_0021 = Até que me agrada esta diversão!
@@ -137,7 +137,7 @@ BV_0310_05_0101 = Que pena não termos plateia...!
 BV_0310_05_0110 = Hã? Disse “bebezinho”?
 BV_0310_05_0111 = Eu... não levo jeito com crianças. Maestro, a direção é sua!
 BV_0310_05_0130 = Vamos, Maestro...
-BV_0310_05_0131 = Mostremos àquela cabeça-dura da Moon Cell a força que aprimoramos juntos!
+BV_0310_05_0131 = Que a teimosa da Moon Cell veja a força que forjamos <honorific m=juntos f=juntas>!
 BV_0310_06_0010 = Bom trabalho.
 BV_0310_06_0011 = Lutou bem.
 BV_0310_06_0012 = A vitória é minha.
@@ -155,7 +155,7 @@ BV_0310_06_0050 = Ora, cortei todas? ...Acho que me empolguei um pouco.
 BV_0310_06_0060 = Hmm, minha mão ainda formiga. Detesto choques.
 BV_0310_06_0070 = Você é, sem dúvida, o herói. E foi pelas mãos do herói que tombou aqui o Rei Demônio!
 BV_0310_06_0080 = Usar as garras do inimigo contra ele... Genial, <ruby=Mestre>Maestro</ruby>.
-BV_0310_06_0090 = Ouço aplausos como trovões. São vozes que aclamam a nós dois...!
+BV_0310_06_0090 = Ouço aplausos como trovões. São vozes que aclamam a <honorific m=nós dois f=nós duas>...!
 BV_0310_06_0100 = Deixar que o próprio bebê lhe dê proteção... E os deveres de pai e mãe, onde ficam?
 BV_0310_06_0110 = Viu bem? Eu e meu Maestro formamos um par perfeito, não acha?
 BV_0310_06_0120 = Uma segunda vez já é demais para mim. Desapareça de uma vez.

@@ -12,7 +12,7 @@ CV_16_0002_0010 = Argh, como era de se esperar de Rin. Uma <ruby=Wizard>Maga</ru
 CV_16_0002_0011 = ...Fazem uma boa dupla. Não é de admirar que tenham chegado tão longe.
 CV_16_0002_0012 = Nossa, essa é a Rin-san! A Energia Mágica dela tá em outra escala!
 CV_16_0002_0020 = Mas, como estamos agora, não ficaremos para trás. Vamos, Maestro!
-CV_16_0002_0021 = Mas hoje podemos dizer o mesmo de nós. Vamos, Mestre!
+CV_16_0002_0021 = Mas hoje podemos dizer o mesmo de nós. Vamos, <honorific m=Mestre f=Mestra>!
 CV_16_0002_0022 = Mas agora a gente consegue acompanhar! Vamos nessa, <ruby=Mestre>meu amo</ruby>!
 CV_16_0002_0110 = Vou manter a pressão até vencer.
 CV_16_0002_0120 = Hum, não será tão fácil. Você bem sabe que não desistimos, certo?
@@ -45,7 +45,7 @@ CV_16_0012_0222 = Viu no que dá adestrar mal um cachorro? Vou fazer o favor de 
 CV_16_0021_0010 = As ondas bravias de Lochlann, hein?
 CV_16_0021_0020 = Que papo é esse? Nada de desanimar, ainda tem muita luta pela frente!
 CV_16_0021_0110 = Maestro, é a última vez que verá o rosto de sua velha amiga. Grave bem essa dança na memória.
-CV_16_0021_0111 = Mestre, está quase na hora de decidir a luta. É a última vez que vão poder conversar.
+CV_16_0021_0111 = <honorific m=Mestre f=Mestra>, a hora da decisão se aproxima. É a última chance de falar.
 CV_16_0021_0112 = Parece que chegou a hora de decidir a luta. Não quer dizer nada pra se despedir?
 CV_16_0021_0120 = Hã? Já estão cantando vitória? É esse descuido que vai custar a vida de vocês!
 CV_16_0021_0210 = Não importa quem esteja do outro lado. O Santo Graal vai ser meu.

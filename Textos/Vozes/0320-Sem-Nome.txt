@@ -59,34 +59,34 @@ AV_0320_11_0007 = Esse corpo, por certo, era feito de espadas. Unlimited Blade W
 AV_0320_11_0010 = Consegue me acompanhar?
 AV_0320_11_0011 = Está a postos?
 AV_0320_11_0012 = Hora de pôr um fim nisso!
-BV_0320_00_0050 = Mestre, me perdoe...
+BV_0320_00_0050 = <honorific m=Mestre f=Mestra>, me perdoe...
 BV_0320_00_0051 = Foi um ferimento grave...?
 BV_0320_00_0060 = Agradeço.
-BV_0320_00_0061 = Veio a calhar, Mestre.
+BV_0320_00_0061 = Veio a calhar, <honorific m=Mestre f=Mestra>.
 BV_0320_00_0062 = Ainda tenho fôlego!
-BV_0320_00_0063 = Desculpe, Mestre.
+BV_0320_00_0063 = Desculpe, <honorific m=Mestre f=Mestra>.
 BV_0320_00_0064 = Vamos corresponder às expectativas.
 BV_0320_00_0070 = Nada mal, hein?
-BV_0320_00_0071 = Está pegando o jeito, Mestre.
+BV_0320_00_0071 = Está pegando o jeito, <honorific m=Mestre f=Mestra>.
 BV_0320_00_0072 = Boa reação...!
 BV_0320_01_0000 = Muito bem, hora de decidir isto.
-BV_0320_02_0000 = Por mim, tudo certo. Estou pronto quando quiser, Mestre.
+BV_0320_02_0000 = Por mim, tudo certo. Estou pronto quando quiser, <honorific m=Mestre f=Mestra>.
 BV_0320_03_0010 = Desapareça.
 BV_0320_03_0011 = Que fácil.
 BV_0320_03_0012 = Hum...
 BV_0320_03_0013 = Como previsto.
-BV_0320_03_0020 = O que foi? Suas ordens, Mestre.
+BV_0320_03_0020 = O que foi? Suas ordens, <honorific m=Mestre f=Mestra>.
 BV_0320_03_0021 = Não se preocupe. Estou poupando energia mágica.
 BV_0320_03_0022 = Bom, pense com calma.
-BV_0320_04_0010 = Está indo bem. É com você, Mestre.
+BV_0320_04_0010 = Está indo bem. É com você, <honorific m=Mestre f=Mestra>.
 BV_0320_04_0011 = Continue assim.
 BV_0320_04_0012 = Nós ditamos o ritmo.
 BV_0320_04_0013 = Vamos manter a pressão!
-BV_0320_04_0014 = Mestre, qual é a próxima ordem?
+BV_0320_04_0014 = <honorific m=Mestre f=Mestra>, qual é a próxima ordem?
 BV_0320_04_0015 = Ora, ora, que pontualidade a deles...
 BV_0320_04_0020 = Ainda falta muita experiência.
 BV_0320_04_0021 = Estão nos pressionando. Cuidado.
-BV_0320_04_0022 = Não há como recuar. Avance, Mestre!
+BV_0320_04_0022 = Não há como recuar. Avance, <honorific m=Mestre f=Mestra>!
 BV_0320_04_0023 = Foi mal, hoje não estou no meu melhor...
 BV_0320_04_0024 = É, não se aprende da noite pro dia.
 BV_0320_04_0025 = Não vão nos dar a vitória de bandeja, hein?
@@ -94,59 +94,59 @@ BV_0320_05_0010 = Vou atacar!
 BV_0320_05_0011 = Muito bem!
 BV_0320_05_0012 = Vamos tirá-los do caminho!
 BV_0320_05_0020 = Pois bem, vamos começar.
-BV_0320_05_0021 = Suas ordens, Mestre.
+BV_0320_05_0021 = Suas ordens, <honorific m=Mestre f=Mestra>.
 BV_0320_05_0022 = Vamos corresponder às expectativas.
 BV_0320_05_0023 = Quanta ralé brotando do chão.
 BV_0320_05_0024 = Vamos resolver isso depressa.
-BV_0320_05_0030 = Sem problema. Deixe comigo, Mestre.
+BV_0320_05_0030 = Sem problema. Deixe comigo, <honorific m=Mestre f=Mestra>.
 BV_0320_05_0031 = Eu cuido disso. Fique atrás de mim.
 BV_0320_05_0032 = Tsc, nos viram!
 BV_0320_05_0040 = Parece que vai dar um belo trabalho.
-BV_0320_05_0041 = Não baixe a guarda, Mestre.
+BV_0320_05_0041 = Não baixe a guarda, <honorific m=Mestre f=Mestra>.
 BV_0320_05_0042 = Enfim, um adversário à altura.
 BV_0320_05_0050 = Não se preocupe, estou com você. Não vou deixar que seja o seu fim.
 BV_0320_05_0051 = Hora de recapitular. Lembre-se das batalhas na Arena.
 BV_0320_05_0060 = Estamos cercados de tentáculos por todos os lados.
-BV_0320_05_0061 = A tática de praxe seria reduzir o número deles primeiro. Vamos podá-los, Mestre!
+BV_0320_05_0061 = Reduzimos o número deles primeiro. À ceifa, <honorific m=Mestre f=Mestra>!
 BV_0320_05_0070 = Pelo que diz, é um peixe que dispara raios.
 BV_0320_05_0071 = Se ele se cobrir de eletricidade, vai dar trabalho. Vamos acabar logo com isso!
 BV_0320_05_0090 = Isso é... o rancor dos inimigos concentrado numa coisa só?
-BV_0320_05_0091 = Mestre, hora do exorcismo. Vamos dar um fim a essa assombração.
+BV_0320_05_0091 = <honorific m=Mestre f=Mestra>, hora do exorcismo. Vamos dar um fim a essa assombração.
 BV_0320_05_0100 = Análise estrutural... Hmm. Nem a espada nem a armadura parecem esconder truques.
-BV_0320_05_0101 = Vamos, Mestre. Que vença o mais forte, de frente e sem rodeios.
+BV_0320_05_0101 = Vamos, <honorific m=Mestre f=Mestra>. Que vença o mais forte, de frente e sem rodeios.
 BV_0320_05_0110 = “Bebezinho”, é? Será do tipo que cria lacaios?
-BV_0320_05_0111 = Então, Mestre, como vamos atacar?
+BV_0320_05_0111 = Então, <honorific m=Mestre f=Mestra>, como vamos atacar?
 BV_0320_05_0130 = Primeiro nos faz encontrar um ao outro e, bem no fim, tenta nos separar...
-BV_0320_05_0131 = Não precisamos obedecer a um criador tão egoísta. Vamos, Mestre...!
-BV_0320_06_0010 = Boas ordens, Mestre.
+BV_0320_05_0131 = Pra que obedecer a um criador egoísta? Vamos, <honorific m=Mestre f=Mestra>...!
+BV_0320_06_0010 = Boas ordens, <honorific m=Mestre f=Mestra>.
 BV_0320_06_0011 = Se tudo corresse assim, seria ótimo.
 BV_0320_06_0012 = Serviu de aquecimento...
-BV_0320_06_0013 = Não se feriu, certo, Mestre?
+BV_0320_06_0013 = Não se feriu, certo, <honorific m=Mestre f=Mestra>?
 BV_0320_06_0020 = Foi só pra testar as águas.
-BV_0320_06_0021 = Mestre, foi perfeito.
+BV_0320_06_0021 = <honorific m=Mestre f=Mestra>, foi perfeito.
 BV_0320_06_0022 = Ao próximo. Não há tempo pra descansar.
-BV_0320_06_0023 = Mostrou do que é capaz, Mestre.
+BV_0320_06_0023 = Mostrou do que é capaz, <honorific m=Mestre f=Mestra>.
 BV_0320_06_0030 = Quem diria que nos encurralariam a esse ponto...
-BV_0320_06_0031 = Que susto você me deu, Mestre...
-BV_0320_06_0032 = Se feriu, Mestre?
+BV_0320_06_0031 = Que susto você me deu, <honorific m=Mestre f=Mestra>...
+BV_0320_06_0032 = Se feriu, <honorific m=Mestre f=Mestra>?
 BV_0320_06_0033 = Puxa, essa deu trabalho.
-BV_0320_06_0040 = Bem, acho que dá pra passar de ano. Bom trabalho, Mestre.
-BV_0320_06_0050 = Na guerra, a rapidez é tudo. Boas ordens, Mestre.
-BV_0320_06_0060 = Não deu pra tirar os filés, mas você soube limpar o peixe, Mestre.
+BV_0320_06_0040 = Bem, acho que dá pra passar de ano. Bom trabalho, <honorific m=Mestre f=Mestra>.
+BV_0320_06_0050 = Na guerra, a rapidez é tudo. Boas ordens, <honorific m=Mestre f=Mestra>.
+BV_0320_06_0060 = Não deu pra tirar os filés, mas você soube limpar o peixe, <honorific m=Mestre f=Mestra>.
 BV_0320_06_0070 = Um belo exemplo de heroísmo. Eu devia aprender com você.
-BV_0320_06_0080 = Fazer das garras do inimigo uma arma... Boa estratégia. Bem pensado, Mestre.
+BV_0320_06_0080 = As garras do inimigo como arma... Bem pensado, <honorific m=Mestre f=Mestra>.
 BV_0320_06_0090 = Quer que eu projete aquela espada enorme? Ora, vou acabar com a coluna só de levantar aquilo.
 BV_0320_06_0100 = A cria deu trabalho, mas quem a pôs no mundo não vale nada. É, já era de esperar.
-BV_0320_06_0110 = Meu Mestre não sabe guardar segredos. Lutei como sempre. Era isso que queria ver?
+BV_0320_06_0110 = <honorific m=Meu Mestre f=Minha Mestra> não disfarça bem. Lutei como sempre. Era isso?
 BV_0320_06_0120 = Que insistência pra atrair freguesia. Se continuar atrás de nós, vou usar toda a força pra tirar você do caminho.
-BV_0320_06_0130 = É graças a você que posso ser quem quero ser... Obrigado, Mestre.
-BV_0320_06_0140 = Conseguimos, Mestre. Agora posso ficar tranquilo.
+BV_0320_06_0130 = É graças a você que posso ser quem quero ser... Obrigado, <honorific m=Mestre f=Mestra>.
+BV_0320_06_0140 = Conseguimos, <honorific m=Mestre f=Mestra>. Agora posso ficar tranquilo.
 BV_0320_07_0010 = Aprendemos uma boa lição.
 BV_0320_07_0011 = Vamos pensar juntos em como usar isso.
 BV_0320_07_0012 = Gostei. Escolha interessante.
 BV_0320_07_0020 = Isso mesmo. Até que melhorou um pouco.
-BV_0320_07_0021 = Ainda não. O caminho é longo, Mestre.
-BV_0320_07_0022 = Bom progresso, Mestre.
+BV_0320_07_0021 = Ainda não. O caminho é longo, <honorific m=Mestre f=Mestra>.
+BV_0320_07_0022 = Bom progresso, <honorific m=Mestre f=Mestra>.
 BV_0320_93_0010 = Vamos nessa.
-BV_0320_93_0020 = Vamos, Mestre.
+BV_0320_93_0020 = Vamos, <honorific m=Mestre f=Mestra>.
 BV_0320_93_0030 = Então, vamos?

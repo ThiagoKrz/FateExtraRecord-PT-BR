@@ -22,7 +22,7 @@ SYSTEM_0031_0012 = Conseguimos um item raro! ♡
 SYSTEM_0032_0010 = I-isso é coisa boa...!
 SYSTEM_0032_0011 = Ah, é? Parece valer bastante pela raridade.
 SYSTEM_0032_0012 = Ai, essa expectativa até ver o que tem dentro...|É bom demais!
-SYSTEM_0039_0011_03 = Que belo achado.|Vamos cuidar bem dele, Mestre.
+SYSTEM_0039_0011_03 = Que belo achado.|Vamos cuidar bem dele, <honorific m=Mestre f=Mestra>.
 SYSTEM_0043_0010 = Isto é... uma obra-prima sem igual!
 SYSTEM_0043_0012 = Ah! ☆ É super-raro!
 SYSTEM_0044_0010 = Ora, isso amplia nossas opções táticas.
@@ -122,10 +122,10 @@ SYSTEM_0141_0020_04 = Hum? Que foi? Partiremos assim que tudo estiver pronto.
 SYSTEM_0141_0020_05 = Hã? Aonde vai? Não tem ainda algo por fazer?
 SYSTEM_0141_0020_06 = Antes de partir, convém terminar o que deixou por fazer aqui.
 SYSTEM_0141_0020_07 = Hum? Que foi? Partiremos assim que tudo estiver pronto.
-SYSTEM_0141_0021_04 = O que foi, Mestre? Vamos assim que tudo estiver pronto.
+SYSTEM_0141_0021_04 = O que foi, <honorific m=Mestre f=Mestra>? Vamos assim que tudo estiver pronto.
 SYSTEM_0141_0021_05 = Hum? Aonde vai? Não tem mais nada pra fazer aqui?
 SYSTEM_0141_0021_06 = É melhor terminar o que falta antes de ir.
-SYSTEM_0141_0021_07 = O que foi, Mestre? Vamos assim que tudo estiver pronto.
+SYSTEM_0141_0021_07 = O que foi, <honorific m=Mestre f=Mestra>? Vamos assim que tudo estiver pronto.
 SYSTEM_0141_0022_04 = O que foi, meu amo? Assim que tudo estiver pronto, vamos nessa!
 SYSTEM_0141_0022_05 = Hummm? Aonde você vai? Não esqueceu de fazer alguma coisa?
 SYSTEM_0141_0022_06 = Vamos terminar o que falta antes de sair, tá?

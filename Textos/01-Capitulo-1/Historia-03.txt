@@ -1,8 +1,8 @@
 EVENT_01_03_03_0010 = Acordou, Maestro? Que manhã revigorante! Ah, como é bom dormir em forma física!
-EVENT_01_03_03_0011 = Já acordou, Mestre?|Mesmo num mundo virtual, o sono é importante.|Dormiu bem ontem?
+EVENT_01_03_03_0011 = Já acordou, <honorific m=Mestre f=Mestra>?|Mesmo num mundo virtual, o sono é importante.|Dormiu bem ontem?
 EVENT_01_03_03_0012 = Bom dia, <ruby=Mestre>meu amo</ruby>! Dormiu bem naquela cama tão espaçosa,|no maior conforto e sem nenhuma preocupação?
 EVENT_01_03_03_0020 = Mas que coragem a sua, dormir no chão!|E então, está sentindo alguma dor?
-EVENT_01_03_03_0030 = Minhas costas estão doendo.<Voice=SC_PLYR_EVENT_01_03_03_0030_A>|Olha quem pergunta!<Voice=SC_PLYR_EVENT_01_03_03_0030_B>|... T-tô muito bem!<Voice=SC_PLYR_EVENT_01_03_03_0030_C>
+EVENT_01_03_03_0030 = Minhas costas estão doendo.<Voice=SC_PLYR_EVENT_01_03_03_0030_A>|<honorific m=Logo você me pergunta isso?! f=Logo a Saber me pergunta isso?!><Voice=SC_PLYR_EVENT_01_03_03_0030_B>|... T-tô muito bem!<Voice=SC_PLYR_EVENT_01_03_03_0030_C>
 EVENT_01_03_03_0031 = Dormi muito bem.<Voice=SC_PLYR_EVENT_01_03_03_0031_A>|Dormi feito uma pedra.<Voice=SC_PLYR_EVENT_01_03_03_0031_B>|... E você, Archer, conseguiu dormir?<Voice=SC_PLYR_EVENT_01_03_03_0031_C>
 EVENT_01_03_03_0032 = Dormi, sim.<Voice=SC_PLYR_EVENT_01_03_03_0032_A>|E você, Caster?<Voice=SC_PLYR_EVENT_01_03_03_0032_B>|... Isso foi uma indireta?<Voice=SC_PLYR_EVENT_01_03_03_0032_C>
 EVENT_01_03_04_0010 = Hum, entendo. Lamento por você, mas não temos alternativa.|Encare isso como treino físico|e empenhe-se na arte de dormir no chão.
@@ -54,7 +54,7 @@ EVENT_01_03_11_0011 = Hm? Vai deixar passar uma oportunidade dessas|bem debaixo 
 EVENT_01_03_11_0012 = Quêêê?! Não tem curiosidade?|Uma fofoca sobre alguém que a gente detesta vale tanto quanto uma oferenda...
 EVENT_01_03_11_0020 = Tudo bem, serei sua cúmplice.|Vamos ouvir o que eles têm a dizer.
 EVENT_01_03_11_0021 = Se deixarem escapar alguma informação, a falha é deles.|Entendo que queira lutar de forma justa e honrada,|mas aceite que isso também faz parte da luta.
-EVENT_01_03_11_0021_00 = Vamos, Mestre.
+EVENT_01_03_11_0021_00 = Vamos, <honorific m=Mestre f=Mestra>.
 EVENT_01_03_11_0021_01 = A imprudência daquele sujeito não tem limites.|Deixar escapar informações com essa facilidade...
 EVENT_01_03_11_0022 = Estamos num campo de batalha!|Se eles falam alto o bastante pra gente ouvir, a culpa é deles.|Não precisa se preocupar.
 EVENT_01_03_11_0032 = Ah, estou aqui paradinha, sem fazer nada, e a conversa dos dois entra sozinha nos meus ouvidos...
@@ -85,7 +85,7 @@ EVENT_01_03_12_0240 = Não que eu esteja de acordo com aquela garota,|mas parece
 EVENT_01_03_12_0241 = Dizem que nunca se sabe onde se pode|encontrar uma informação.|Fizemos bem em ficar de ouvidos atentos.
 EVENT_01_03_12_0242 = O Cabeça de Alga sai por aí espalhando informações pessoais.|Ele não tem a menor noção do perigo!
 EVENT_01_03_12_0250 = Maestro, você ouviu, certo?|Ele deixou escapar a “classe” do Servo. Qual era?
-EVENT_01_03_12_0251 = Mestre, você ouviu, não é?|Segundo aquele sujeito, qual é a “classe” do Servo dele?
+EVENT_01_03_12_0251 = <honorific m=Mestre f=Mestra>, você ouviu, não é?|Segundo aquele sujeito, qual é a “classe” do Servo dele?
 EVENT_01_03_12_0252 = Meu amo, prestou bem atenção, né?|O Cabeça de Alga entregou a “classe” do Servo dele.|Qual era mesmo?
 EVENT_01_03_12_0260 = Lancer.<Voice=SC_PLYR_EVENT_01_03_12_0260_A>|Archer.<Voice=SC_PLYR_EVENT_01_03_12_0260_B>|Rider.<Voice=SC_PLYR_EVENT_01_03_12_0260_C>
 EVENT_01_03_12_0262 = Lancer.<Voice=SC_PLYR_EVENT_01_03_12_0262_A>|Caster.<Voice=SC_PLYR_EVENT_01_03_12_0262_B>|Rider.<Voice=SC_PLYR_EVENT_01_03_12_0262_C>
@@ -106,7 +106,7 @@ EVENT_01_03_13_0032_00 = Hihihi. Caster é a minha classe.|Não dá pra admitir 
 EVENT_01_03_13_0032_01 = Tente se lembrar direitinho.|O Cabeça de Alga entregou a classe do Servo dele. Qual era?
 EVENT_01_03_13_0032_02 = Lancer.<Voice=SC_PLYR_EVENT_01_03_13_0032_02_A>|Caster.<Voice=SC_PLYR_EVENT_01_03_13_0032_02_B>|Rider.<Voice=SC_PLYR_EVENT_01_03_13_0032_02_C>
 EVENT_01_03_14_0010 = Umu. Prestou muita atenção. É o que eu esperava de você, Maestro!
-EVENT_01_03_14_0011 = Sim. Exatamente.|Vejo que prestou atenção, Mestre.
+EVENT_01_03_14_0011 = Sim. Exatamente.|Vejo que prestou atenção, <honorific m=Mestre f=Mestra>.
 EVENT_01_03_14_0012 = Ouviu direitinho, hein?|Esse é o meu amo! Nada escapa a esses ouvidos!
 EVENT_01_03_15_0010 = Entre os Espíritos Heroicos da classe Rider, dizem que há quem monte cavalos, conduza bigas e até cavalgue dragões. Se soubermos o que ela monta, saberemos que tipo de Rider é.
 EVENT_01_03_15_0011 = Parece que há Espíritos Heroicos da classe Rider que montam cavalos, conduzem bigas e até cavalgam dragões. Saber o que ela monta deve nos dar uma ideia de suas características.
@@ -128,8 +128,8 @@ EVENT_01_03_19_0020 = A biblioteca é um arquivo da história da humanidade,|che
 EVENT_01_03_19_0030 = Eu adoro a biblioteca, sabe?|Ler sobre as mortes horríveis de grandes figuras da história...|Dá até um arrepio, né?
 EVENT_01_03_19_0040 = A biblioteca, esse lugar tão bacana|que dá um colorido ao dia a dia, está sempre aberta.|Faça bom proveito, YO!
 EVENT_01_03_19_0050 = O sujeito, pra lá de suspeito, até faz pose na hora do “YO!”.<keywait>||Só de repetir duas vezes que não tem nada de suspeito, já fica suspeitíssimo.<keywait>||Mas por que será que ele resolveu falar comigo assim, de repente?
-EVENT_01_03_19_0060 = Ah, nada demais. Queria saber que tipo de Mestre ia enfrentar o famoso <color=BLUE>Shinji-kun</color>, sabe?|Vim cutucar pra ver o que descobria!
-EVENT_01_03_19_0070 = E tem mais! Um Mestre sem memória? Que anomalia!|Isso me interessa MUITO, sabia?
+EVENT_01_03_19_0060 = Ah, nada demais. Queria saber que tipo de <honorific m=Mestre f=Mestra> ia enfrentar o famoso <color=BLUE>Shinji-kun</color>, sabe?|Vim cutucar pra ver o que descobria!
+EVENT_01_03_19_0070 = E tem mais! <honorific m=Um Mestre f=Uma Mestra> sem memória? Que anomalia!|Isso me interessa MUITO, sabia?
 EVENT_01_03_19_0080 = Bom, vou nessa.|Faça bom uso da biblioteca|e trate de matar o <color=BLUE>Shinji-kun</color> direitinho!
 EVENT_01_03_20_0010 = <color=BLUE>Steve Ryu</color>, hein? Nem quero pensar na possibilidade de um dia ter de enfrentar esse cara.
 EVENT_01_03_20_0020 = Claro que ele também é um hacker de fama mundial.|... Não, famoso é pouco. Os outros hackers|o admiram e sonham em ser como ele.
@@ -195,14 +195,14 @@ EVENT_01_03_32_0020 = Ainda não temos a primeira chave necessária|para partici
 EVENT_01_03_32_0021 = Ainda não conseguimos a primeira chave|que dá direito a disputar a Batalha Decisiva.|Vamos voltar pra igreja depois de achar a chave.
 EVENT_01_03_32_0022 = Hoje é o terceiro dia do período de preparação.|Vamos pegar a primeira chave|antes de voltar pra igreja.
 EVENT_01_03_33_0010 = Hoje também lutamos bem.|Voltemos para tirar essa poeira do corpo.
-EVENT_01_03_33_0011 = Entendido. Por hoje, chega.|Você lutou bem, Mestre.
+EVENT_01_03_33_0011 = Entendido. Por hoje, chega.|Você lutou bem, <honorific m=Mestre f=Mestra>.
 EVENT_01_03_33_0012 = Então, por hoje, é só.|Bom trabalho, meu amo!
 EVENT_01_03_34_0010 = ... Hã? Por que é que eu tenho que ouvir|um sermão logo de você?
 EVENT_01_03_34_0020 = Hum? Mas que algazarra é essa?|Essa voz vem da <color=RED>capela</color>...?
 EVENT_01_03_34_0021 = Que barulheira.|Essa voz veio da <color=RED>capela</color>...?
 EVENT_01_03_34_0022 = Tenho a impressão de que já ouvi essa voz...|Parece que tem alguém arrumando confusão na <color=RED>capela</color>.
 EVENT_01_03_35_0010 = Maestro, não me diga que vai|voltar para o My Room assim mesmo?
-EVENT_01_03_35_0011 = Mestre, já vai voltar pro My Room?
+EVENT_01_03_35_0011 = <honorific m=Mestre f=Mestra>, já vai voltar pro My Room?
 EVENT_01_03_35_0012 = Meu amo, já vai voltar pro My Room?
 EVENT_01_03_35_0020 = Quero saber o que é essa comoção na capela.|Vamos até lá ver o que se passa antes de voltar para o My Room.
 EVENT_01_03_35_0021 = Estou curioso pra saber o que houve na capela.|Vamos conferir antes de voltar pro My Room.
@@ -259,11 +259,11 @@ EVENT_01_03_43_0041 = Você e <color=BLUE>Matou Shinji</color> são mesmo oposto
 EVENT_01_03_43_0042 = Se é campeão de videogame|ou sopa de milho, não sei.|Mas é bem desse jeitinho que se abre uma brecha.
 EVENT_01_03_43_0050 = É verdade. O <color=BLUE>Shinji</color> me subestima tanto|que nem se dá ao trabalho de manter a guarda.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
 EVENT_01_03_43_0052 = Brecha...<keywait>||O <color=BLUE>Shinji</color> me subestima tanto|que nem se dá ao trabalho de manter a guarda.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
-EVENT_01_03_43_0060 = Umu. Sua derrota seria a minha.|Cumpra seu dever como Mestre e não manche|meu glorioso histórico de batalhas.
-EVENT_01_03_43_0061 = Sim. Se você perder, Mestre, não terei|cumprido a minha parte do contrato.|É o que quero evitar.
+EVENT_01_03_43_0060 = Umu. Sua derrota seria a minha.|Cumpra seu dever como <honorific m=Mestre f=Mestra> e não manche|meu glorioso histórico de batalhas.
+EVENT_01_03_43_0061 = Sim. Se você perder, <honorific m=Mestre f=Mestra>, não terei|cumprido a minha parte do contrato.|É o que quero evitar.
 EVENT_01_03_43_0062 = Ai! Que charme essa sua carinha pensativa!|Vou seguir você sem dar um pio, meu amo!
-EVENT_01_03_43_0070 = O glorioso histórico de batalhas de <color=BLUE><servant_name></color>...<keywait>||Não sei seu Nome Verdadeiro, mas, se é um Espírito Heroico,|<color=BLUE><servant_name></color> deve ter sido uma heroína de renome.<keywait>||Por que é tão dedicada a um Mestre sem memória,|em quem não há muito motivo para confiar?
-EVENT_01_03_43_0071 = Cumprir o contrato...<keywait>||Ele diz que é pouco conhecido, mas, se é um Espírito Heroico,|<color=BLUE><servant_name></color> deve ter feito algo notável.<keywait>||Por que é tão dedicado a um Mestre sem memória,|em quem não há muito motivo para confiar?
+EVENT_01_03_43_0070 = O glorioso histórico de batalhas de <color=BLUE><servant_name></color>...<keywait>||Não sei seu Nome Verdadeiro, mas, se é um Espírito Heroico,|<color=BLUE><servant_name></color> deve ter sido uma heroína de renome.<keywait>||Por que é tão dedicada a <honorific m=um Mestre f=uma Mestra> sem memória,|em quem não há muito motivo para confiar?
+EVENT_01_03_43_0071 = Cumprir o contrato...<keywait>||Ele diz que é pouco conhecido, mas, se é um Espírito Heroico,|<color=BLUE><servant_name></color> deve ter feito algo notável.<keywait>||Por que é tão dedicado a <honorific m=um Mestre f=uma Mestra> sem memória,|em quem não há muito motivo para confiar?
 EVENT_01_03_43_0072 = <color=BLUE><servant_rank></color> diz isso aos pulinhos.<keywait>||Não sei seu Nome Verdadeiro, mas, se é um Espírito Heroico,|<color=BLUE><servant_name></color> deve ter sido uma heroína de renome.<keywait>||Por que é tão dedicada a <honorific m=um Mestre f=uma Mestra> sem memória,|em quem não há muito motivo para confiar?
 EVENT_01_03_43_0080 = Ora, é assim que sempre foi entre Mestre e Servo. Que há de mais natural?
 EVENT_01_03_43_0081 = Por quê? É assim que funciona entre Mestre e Servo. Eu sabia disso quando firmei o contrato.
@@ -288,7 +288,7 @@ EVENT_01_03_45_0011 = Entendi. Quando for dormir,|é só me chamar.
 EVENT_01_03_45_0012 = Entendi. Quando quiser se recolher,|é só me chamar de novo.
 EVENT_01_03_46_0010 = E então, Maestro?|Vamos nos recolher por hoje?
 EVENT_01_03_46_0010_00 = Descansar.<Voice=SC_PLYR_EVENT_01_03_46_0010_00_A>|Ainda não.<Voice=SC_PLYR_EVENT_01_03_46_0010_00_B>
-EVENT_01_03_46_0011 = Que foi, Mestre? Vai descansar agora?
+EVENT_01_03_46_0011 = Que foi, <honorific m=Mestre f=Mestra>? Vai descansar agora?
 EVENT_01_03_46_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Vai se recolher por hoje?
 EVENT_01_03_47_0010 = Concordo com <color=BLUE><servant_name></color> e me sento na cama.<keywait>||Amanhã é o quarto dia. Enfim chegamos à metade do <ruby=Moratorium>período de preparação</ruby>.|Melhor descansar bem hoje.<keywait>||Então...
 EVENT_01_03_47_0011 = Concordo com <color=BLUE><servant_name></color>|e me sento na cama.<keywait>||Será que <color=BLUE><servant_name></color>|vai dormir na cadeira outra vez?<keywait>||Por mais que ele seja meu Servo, não me parece justo ficar com a única cama.<keywait>||Nesse caso...
@@ -300,7 +300,7 @@ EVENT_01_03_48_0010 = Um momento. Vai se deitar na cama|como se fosse a coisa ma
 EVENT_01_03_48_0011 = Agradeço a consideração, mas dormir no chão não vai ajudar você a recuperar as forças.|Como seu Servo, não posso fazer vista grossa.
 EVENT_01_03_48_0012 = Não precisa dessa cerimônia.|Quanto a quem dorme onde, resolvemos com calma.
 EVENT_01_03_49_0010 = Umu. Que bela atitude! Tem meu louvor.|É assim que se porta o meu Maestro.
-EVENT_01_03_49_0011 = Claro que pode.|Você é o Mestre. Durma sem cerimônia.
+EVENT_01_03_49_0011 = Claro que pode.|Você é <honorific m=o Mestre f=a Mestra>. Durma sem cerimônia.
 EVENT_01_03_49_0012 = Sim, faça isso, por favor.|Quanto a quem dorme onde, resolvemos com calma.
 EVENT_01_03_50_0010 = Só há uma cama. Se eu dormisse no chão, cinquenta milhões de súditos se lamentariam.|Não se esqueça disso esta noite.
 EVENT_01_03_50_0011 = Mas, pensando bem... se isso pesa mesmo na sua consciência...

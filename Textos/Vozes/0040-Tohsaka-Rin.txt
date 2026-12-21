@@ -50,18 +50,18 @@ BV_0040_04_0012 = Vamos lá, continuando.
 BV_0040_04_0020 = Vamos com cuidado, combinado?
 BV_0040_04_0021 = É, não dá pra se comparar a um Servo...
 BV_0040_04_0022 = Pega um pouco mais leve, vai!
-BV_0040_05_0020 = Vamos começar, Mestre.
+BV_0040_05_0020 = Vamos começar, <honorific m=Mestre f=Mestra>.
 BV_0040_05_0021 = Agora é pra valer!
 BV_0040_05_0022 = Tudo bem, a gente dá um jeito.
 BV_0040_05_0030 = Baixei a guarda...
 BV_0040_05_0031 = Ah, não! Odeio quando isso acontece!
 BV_0040_05_0032 = Calma, vai ficar tudo bem!
 BV_0040_06_0010 = Conseguimos!
-BV_0040_06_0011 = Deu boas ordens, Mestre.
+BV_0040_06_0011 = Deu boas ordens, <honorific m=Mestre f=Mestra>.
 BV_0040_06_0012 = Vamos, temos que nos apressar.
 BV_0040_06_0020 = Que vitória elegante!
 BV_0040_06_0021 = Foi moleza!
-BV_0040_06_0022 = Hehe, você leva jeito pra Mestre.
+BV_0040_06_0022 = Hehe, você leva jeito pra <honorific m=Mestre f=Mestra>.
 BV_0040_06_0030 = Essa foi por pouco!
 BV_0040_06_0031 = Ufa, foi por um triz.
 BV_0040_06_0032 = Tudo bem com você? Vamos pra próxima.

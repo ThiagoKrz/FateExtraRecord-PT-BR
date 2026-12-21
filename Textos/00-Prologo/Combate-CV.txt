@@ -8,13 +8,13 @@ CV_00_0004_0010 = Ah... Ah... Vai deixar um hacker classe S morrer? Que desperd�
 CV_00_0004_0020 = ... Continue.
 CV_00_0100_0000 = Argh... Ei... Tá de brincadeira, né...?
 CV_00_1000_0010 = Comecemos. O Graal vê você, ouve sua voz e sente seus anseios...
-CV_00_1000_0020 = Você é o último candidato. Desejo-lhe boa sorte.
+CV_00_1000_0020 = Você é <honorific m=o último candidato f=a última candidata>. Desejo-lhe boa sorte.
 CV_00_1002_0010 = Vamos, continue.
-CV_00_1003_0010 = O Graal pergunta. Quem é você? O que o traz aqui? O que deseja?
+CV_00_1003_0010 = O Graal pergunta. Quem é você? A que veio? O que deseja?
 CV_00_1003_0020 = O Santo Graal observa você, sua força, a essência da sua alma.
 CV_00_1100_0000 = ... Acabou. Sua voz não chegou a ninguém.
-CV_00_2004_0010 = Aqui, o Mestre é você.
-CV_00_2004_0011 = O Mestre é você.
+CV_00_2004_0010 = Aqui, <honorific m=o Mestre f=a Mestra> é você.
+CV_00_2004_0011 = <honorific m=O Mestre f=A Mestra> é você.
 CV_00_2004_0012 = Muito bem, <ruby=Mestre>meu amo</ruby>, daqui pra frente...
 CV_00_2004_0020 = No ataque ou na defesa, reja-me como bem entender.
 CV_00_2004_0021 = No ataque ou na defesa, dê as ordens que quiser.

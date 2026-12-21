@@ -95,7 +95,7 @@ EVENT_00_01_33_0200 = Faço que sim com a cabeça para o <color=BLUE>Shinji</col
 EVENT_00_01_33_0210 = Quem sabe, se eu fizer o que o <color=BLUE>Shinji</color> sugeriu e for <honorific m=lavar o rosto f=beber água>,|consiga despertar de vez.<keywait>||Se bem me lembro, tem um bebedouro no corredor...
 EVENT_00_01_33_0220 = Se a <color=BLUE>Tigresa</color> te der uma bronca,|não diga que eu não avisei.|Que tal ir <honorific m=lavar o rosto f=beber água> antes da chamada?
 EVENT_00_01_34_0010 = <honorific m=Junto um pouco de água nas mãos e lavo o rosto. f=Viro a torneira para cima e bebo água direto da bica.><keywait>||A água está mais fria do que eu imaginava. Até que ajudou.
-EVENT_00_01_34_0020 = Na frente da torneira, volto a pensar no que o <color=BLUE>Shinji</color>|me disse há pouco.<keywait>||"Aproveite a juventude como todo mundo faz|no ensino médio."
+EVENT_00_01_34_0020 = Enquanto <honorific m=lavo o rosto f=bebo água>, lembro do que o <color=BLUE>Shinji</color>|me disse há pouco.<keywait>||"Aproveite a juventude como todo mundo faz|no ensino médio."
 EVENT_00_01_34_0030 = Dar o sangue nas atividades do clube, viver um amor de tirar o fôlego...|Essa vida de estudante não tem nada a ver comigo.<keywait>||De manhã, vou para a escola mordiscando uma torrada queimada|e passo as aulas lutando contra a fome e o sono.<keywait>||Quando me dou conta, a aula acabou e o dia também.|É a própria definição de uma rotina sem graça.
 EVENT_00_01_34_0040 = E não tenho do que reclamar.<keywait>||Ficar em segundo plano e deixar os outros brilharem.|Esse papel combina comigo.<keywait>||Pelo menos,|deveria combinar.
 EVENT_00_01_34_0050 = Hm? O que está fazendo aí?

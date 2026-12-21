@@ -26,7 +26,7 @@ def flexivel(k,tags,quebras):
 
 ALTERNATIVAS=json.loads((ROOT/'apoio/quebras.json').read_bytes())
 
-# O JP distingue o tratamento pessoal da Caster do título do contrato.
+# O PT-BR pode exigir concordância com Hakuno mesmo quando o JP e o EN não variam.
 # Só os seletores PT-BR catalogados por ID podem ser extras em relação ao EN.
 TRATAMENTOS=json.loads((ROOT/'apoio/tratamentos.json').read_bytes())
 

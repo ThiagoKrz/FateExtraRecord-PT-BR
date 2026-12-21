@@ -38,7 +38,7 @@ AV_0050_10_0000_03 = assim embaixo como em cima,
 AV_0050_10_0000_04 = reproduza-a aqui e agora.
 BV_0050_00_0050 = Peço... perdão...
 BV_0050_00_0051 = Por favor... fuja, mesmo que só você consiga.
-BV_0050_00_0060 = Muito obrigada, Mestre.
+BV_0050_00_0060 = Muito obrigada, <honorific m=Mestre f=Mestra>.
 BV_0050_00_0061 = Isso me dá... confiança!
 BV_0050_00_0062 = Extremamente eficaz.
 BV_0050_00_0070 = Admirável...!
@@ -49,8 +49,8 @@ BV_0050_03_0011 = Entidade hostil eliminada.
 BV_0050_03_0012 = Perfeito.
 BV_0050_03_0013 = Como calculei.
 BV_0050_03_0020 = Está refletindo?
-BV_0050_03_0021 = Já é hora de dar as ordens, Mestre.
-BV_0050_03_0022 = Qual será o próximo passo, Mestre?
+BV_0050_03_0021 = Já é hora de dar as ordens, <honorific m=Mestre f=Mestra>.
+BV_0050_03_0022 = Qual será o próximo passo, <honorific m=Mestre f=Mestra>?
 BV_0050_03_1020 = Parece que as estrelas ainda brilham.
 BV_0050_03_1021 = Talvez seja bom refletir um pouco.
 BV_0050_03_1022 = Tudo está em constante transformação.
@@ -61,16 +61,16 @@ BV_0050_04_0020 = Está sendo... uma luta difícil.
 BV_0050_04_0021 = A resistência superou as previsões.
 BV_0050_04_0022 = Vamos reformular o plano.
 BV_0050_05_0020 = Ativar modo de combate.
-BV_0050_05_0021 = Vamos começar, Mestre.
+BV_0050_05_0021 = Vamos começar, <honorific m=Mestre f=Mestra>.
 BV_0050_05_0022 = Vou proteger meus amigos.
 BV_0050_05_0030 = Mantenhamos a calma e interceptemos o ataque.
 BV_0050_05_0031 = Imprevisto detectado. Vou tomar providências.
 BV_0050_05_0032 = Baixei a guarda.
 BV_0050_06_0010 = Assim se encerra o combate.
-BV_0050_06_0011 = Um bom resultado, Mestre.
+BV_0050_06_0011 = Um bom resultado, <honorific m=Mestre f=Mestra>.
 BV_0050_06_0012 = Experimento de validação... concluído.
 BV_0050_06_0020 = Uma vitória magnífica.
-BV_0050_06_0021 = Suas ordens foram excelentes, Mestre.
+BV_0050_06_0021 = Suas ordens foram excelentes, <honorific m=Mestre f=Mestra>.
 BV_0050_06_0022 = Combustão completa. Nem cinzas restam.
 BV_0050_06_0030 = Parece que subestimei um pouco o adversário.
 BV_0050_06_0031 = O inimigo era mais forte do que previ.

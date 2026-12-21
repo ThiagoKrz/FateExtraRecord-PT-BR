@@ -34,7 +34,35 @@ class Regras(unittest.TestCase):
         self.assertFalse(compativel('SYS_MAP_0260','a\nb',0,''))
         self.assertFalse(compativel('SCENE_00_0010_0010','X',*estrutura('a<keywait>')))
 
-    def test_seletores_da_caster(self):
+    def test_concordancia_com_hakuno(self):
+        import re
+        pontos=ler()
+        def variantes(chave):
+            texto=pontos[chave][2]
+            return [re.sub(r'<honorific m=([^<>]+?) f=([^<>]+)>',lambda m:m[i],texto)
+                    for i in (1,2)]
+        for chave,m,f in [
+            ('BV_0040_05_0020','Mestre','Mestra'),
+            ('BV_0050_05_0021','Mestre','Mestra'),
+            ('EVENT_00_01_34_0020','lavo o rosto','bebo água'),
+            ('EVENT_01_03_03_0030','Logo você','Logo a Saber'),
+            ('NPC_01_0325_0020_00','o Mestre sem memória','a Mestra sem memória'),
+            ('SQ01_0050_0020','um Mestre fracote','uma Mestra fracota'),
+            ('SERVANT_FAV_0001_0012_01','um pelo outro','uma pela outra'),
+        ]:
+            masc,fem=variantes(chave)
+            self.assertIn(m,masc,chave)
+            self.assertIn(f,fem,chave)
+        for texto in variantes('SERVANT_FAV_0001_0012_01'):
+            self.assertIn('<ruby=Mestre>meu amo</ruby>',texto)
+        for texto in variantes('NPC_01_0325_0020_00'):
+            self.assertIn('eu sou o Mestre com memória ruim',texto)
+        self.assertEqual('Moratorium',pontos['BATTLE_BUFF_2430'][2])
+        for i,simbolo in enumerate('αβγδεζηθικλμνξ',1):
+            chave=f'ITEM_0003_{i:04d}'
+            self.assertEqual('Chave Criptográfica '+simbolo,pontos[chave][2],chave)
+
+    def test_seletores_adicionais(self):
         from revisao import TRATAMENTOS, erros_patch, simples
         pontos=ler()
         fonte=referencias(pontos)

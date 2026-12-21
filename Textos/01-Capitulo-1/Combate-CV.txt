@@ -28,7 +28,7 @@ CV_01_0011_0010 = Hahaha! Pelo visto, o cabo da Boa Esperança ainda tá longe!
 CV_01_0011_0020 = Hunf! Hei de partir esse mastro antes que chegue ao destino!
 CV_01_0011_0021 = A bússola pifou? Se puder naufragar, agradeço.
 CV_01_0011_0022 = Hunf! Vamos afundar esse navio antes que chegue ao destino!
-CV_01_0011_0110 = Serva destemida, Mestre covarde... Escolheu mal a quem servir?
+CV_01_0011_0110 = Servo destemido, Mestre covarde... Escolheu mal a quem servir?
 CV_01_0011_0111 = Drake serviu à rainha da época. Esperava mais classe.
 CV_01_0011_0112 = Você não é comerciante? Por que não vai vender pimenta?
 CV_01_0011_0120 = Hã? Cada um escolhe seu parceiro. Não se meta, ouviu?
@@ -41,7 +41,7 @@ CV_01_0011_0222 = Isso, isso, muito bem! Continue assim até ir à falência, po
 CV_01_0012_0010 = Se rendem? Quero até a roupa do corpo! Aí deixo vocês irem!
 CV_01_0012_0020 = Você só pensa em dinheiro mesmo, hein?!
 CV_01_0012_0110 = Não afunda! E quando afunda, dá tudo errado... Odeio navios!
-CV_01_0012_0111 = Mestre, se continuarmos assim, vamos ter um probleminha.
+CV_01_0012_0111 = <honorific m=Mestre f=Mestra>, se continuarmos assim, vamos ter um probleminha.
 CV_01_0012_0112 = Meu amo, os ataques da dupla do Cabeça de Alga|estão causando cada vez mais estragos.
 CV_01_0012_0120 = Hã? Que conversa é essa? Tem alguma lembrança ruim de navio, é?
 CV_01_0012_0121 = Atacar é importante, mas não se esqueça de recuperar o HP.
@@ -65,7 +65,7 @@ CV_01_0022_0020 = Só agora perceberam que eu tô em outro nível?!
 CV_01_0022_0110 = Heh, e aí? Não foi por sorte que afundei a Armada Invencível.
 CV_01_0022_0120 = Se não querem que a viagem acabe aqui, lutem com todas as forças!
 CV_01_0022_0210 = No meu tempo não havia tiros de canhão. Que método bárbaro!
-CV_01_0022_0211 = Tudo bem, Mestre? Duas pistolas e canhões de bordo... Isso é sério.
+CV_01_0022_0211 = Tudo bem, <honorific m=Mestre f=Mestra>? Duas pistolas e canhões de bordo... Isso é sério.
 CV_01_0022_0212 = Ah, pra uma beldade soltar faíscas, basta uma piscadela!
 CV_01_0022_0220 = Mas que espetáculo! Um dia também quero tentar!
 CV_01_0022_0221 = Ora, os projéteis não eram privilégio dos Archers?
@@ -88,14 +88,14 @@ CV_01_8100_0010 = O ataque, a inscrição sinistra no estandarte... Algo não se
 CV_01_8100_0011 = Duvido que esse inimigo seja o guardião do estandarte, mas...
 CV_01_8100_0012 = Atacar assim pelas costas, de surpresa! Detesto inimigos covardes!
 CV_01_8100_0020 = Não pode ser... Será que esse inimigo...?
-CV_01_8100_0021 = Há algo diferente nesse inimigo. Cuidado, Mestre.
+CV_01_8100_0021 = Há algo diferente nesse inimigo. Cuidado, <honorific m=Mestre f=Mestra>.
 CV_01_8100_0022 = Vamos dar uma surra nesse inimigo sem educação!
 CV_01_9000_0010 = Hum. Tem cara de quem vai dar trabalho.
-CV_01_9000_0011 = Parece mais forte que os outros inimigos. Cuidado, Mestre.
+CV_01_9000_0011 = Parece mais forte que os outros inimigos. Cuidado, <honorific m=Mestre f=Mestra>.
 CV_01_9000_0012 = Pode se achar, mas é um fracote. Vamos dar cabo dele! ☆
 CV_01_9100_0010 = Um Guardião do Portão num ponto vital? Umu, bom trabalho!
 CV_01_9100_0011 = Um Guardião do Portão... Pelo visto, não será o último.
 CV_01_9100_0012 = Um guardião? Que exagero! Será que têm algo a esconder?
 CV_01_9200_0010 = Para avançar, teremos de derrotá-lo. Vamos, <ruby=Mestre>Maestro</ruby>!
-CV_01_9200_0011 = Não dá pra seguir em frente sem derrotá-lo. Vamos, Mestre!
+CV_01_9200_0011 = Não dá pra seguir em frente sem derrotá-lo. Vamos, <honorific m=Mestre f=Mestra>!
 CV_01_9200_0012 = Ele de novo? Bom, um guarda cheio de truques seria pior...

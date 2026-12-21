@@ -134,7 +134,7 @@ BATTLE_COMMAND_TEXT_0211 = Ataque o <color=YELLOW>Mestre</color> a bordo.
 BATTLE_COMMAND_TEXT_0212 = Destrua o <color=YELLOW>canhão</color>.
 BATTLE_COMMAND_TEXT_0213 = Salte para o <color=YELLOW>convés</color>.
 BATTLE_COMMAND_TEXT_0214 = Destrua o <color=YELLOW>leme</color> do navio.
-BATTLE_COMMAND_TEXT_0215 = Ataque a <color=YELLOW>Serva</color> a bordo.
+BATTLE_COMMAND_TEXT_0215 = Ataque o <color=YELLOW>Servo</color> a bordo.
 BATTLE_COMMAND_TEXT_0216 = Ataque o <color=YELLOW>Mestre</color> a bordo.
 BATTLE_COMMAND_TEXT_0217 = Salte para o <color=YELLOW>convés</color>.
 BATTLE_COMMAND_TEXT_0270 = O próximo <color=YELLOW>Comando de CHAIN</color> que você usar será ativado <color=YELLOW>duas vezes</color>.

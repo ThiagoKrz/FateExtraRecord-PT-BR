@@ -88,10 +88,10 @@ NPC_01_0016_0010_06 = Não sei se foi por causa da tensão extrema ou se os Selo
 NPC_01_0016_0010_07 = Fico aliviada de ver que agora parece estar tudo bem. Se voltar a se sentir mal, não hesite em me procurar, viu?
 NPC_01_0017_0010 = Vou me apresentar de novo. Esta é a enfermaria da igreja.|Eu sou <color=BLUE>Matou Sakura</color>, a NPC da administração responsável por ela.
 NPC_01_0017_0010_00 = A enfermaria está aberta a todos, mas o atendimento é exclusivo para humanos.|Não temos como tratar Servos aqui.
-NPC_01_0017_0010_01 = Se o seu Servo não estiver bem,|cabe a você, como Mestre, cuidar dele, viu?
+NPC_01_0017_0010_01 = Se o seu Servo não estiver bem,|cabe a você, como <honorific m=Mestre f=Mestra>, cuidar dele, viu?
 NPC_01_0018_0010 = Vou me apresentar de novo. Esta é a enfermaria da igreja.|Eu sou <color=BLUE>Matou Sakura</color>, a NPC da administração responsável por ela.
 NPC_01_0018_0010_00 = A enfermaria está aberta a todos, mas o atendimento é exclusivo para humanos.|Não temos como tratar Servos aqui.
-NPC_01_0018_0010_01 = Se o seu Servo não estiver bem,|cabe a você, como Mestre, cuidar dele, viu?
+NPC_01_0018_0010_01 = Se o seu Servo não estiver bem,|cabe a você, como <honorific m=Mestre f=Mestra>, cuidar dele, viu?
 NPC_01_0018_0010_02 = O <color=BLUE>Matou Shinji-san</color>,|que fazia o papel de meu irmão mais velho|na escola das preliminares, é o seu adversário, não é?
 NPC_01_0018_0010_03 = Só que esse parentesco fazia parte do nosso papel.|Até sinto uma espécie de ligação com ele,|mas não tenho nenhum sentimento especial por ele.
 NPC_01_0018_0010_04 = Imagino que não seja preciso dizer isso, mas não se preocupe comigo.|Pode lutar sem se conter, viu?
@@ -101,7 +101,7 @@ NPC_01_0018_0010_07 = Imagino que não seja preciso dizer isso, mas não se preo
 NPC_01_0019_0010_02 = Ah, é você. Mais tarde explicarei as regras da Guerra do Santo Graal e como deverá passar seus dias aqui.
 NPC_01_0019_0010_03 = Primeiro, acesse a tela no salão e verifique quem será seu adversário.
 NPC_01_0024_0020_00 = Finalmente vai começar a Guerra do Santo Graal.|Mal posso esperar pra ver que <ruby=Wizards>Magos</ruby> de primeira vou encontrar por aqui.
-NPC_01_0033_0010_00 = Com licença, você é um dos Mestres que vão participar da Guerra do Santo Graal?|Esta é a loja que inauguramos hoje, mas...
+NPC_01_0033_0010_00 = Com licença, você vai disputar a Guerra do Santo Graal como <honorific m=Mestre f=Mestra>?|Esta é a loja que inauguramos hoje, mas...
 NPC_01_0033_0010_01 = Hoje começa a primeira rodada.|Confira seu adversário na tela do salão e depois volte aqui!
 NPC_01_0033_0010_02 = Refeitório, hein? Já que vim parar num mundo digital,|até que não seria má ideia comer até não aguentar mais, né?
 NPC_01_0039_0030_00 = Quando o sistema da biblioteca caiu, achei que era o fim do mundo. Que alívio ver que já consertaram tudo.
@@ -183,7 +183,7 @@ NPC_01_0324_0010 = Já soube? Dizem que na Arena, do primeiro andar|em diante, a
 NPC_01_0324_0020 = Só que, na verdade, estamos indo pro centro da Lua.|Bom, não faço ideia do que isso quer dizer nem por que é assim!
 NPC_01_0325_0010 = Hum? Eu já vi a sua cara na escola das preliminares... Ou pelo menos acho que vi.
 NPC_01_0325_0020 = No corredor, na sala de aula ou quem sabe no terraço... Hum, não lembro.
-NPC_01_0325_0020_00 = Ah, não esquenta! Se você é o Mestre sem memória,|eu sou o Mestre com memória ruim!
+NPC_01_0325_0020_00 = Ah, não esquenta! Se você é <honorific m=o Mestre f=a Mestra> sem memória,|eu sou o Mestre com memória ruim!
 NPC_01_0327_0010 = “Viver ou morrer, eis a questão.” Conhece essa frase famosa, né?|Pra mim, nem tem o que pensar. É viver e pronto.
 NPC_01_0327_0020 = Agora, carne ou peixe? Essa, sim, é uma questão das mais difíceis.|... E aí, você vai de quê?
 NPC_01_0328_0010 = Quando você vai comer e te perguntam se quer a porção normal ou a grande,|dá uma dúvida danada, né?
@@ -217,7 +217,7 @@ NPC_01_0344_0010 = Além de dar apoio ao <color=BLUE>meu amor</color> na batalha
 NPC_01_0344_0020 = Claro que dá trabalho, mas, se o <color=BLUE>meu amor</color> fica contente, eu não ligo.|A felicidade do <color=BLUE>meu amor</color> é a minha felicidade.
 NPC_01_0344_0020_00 = Passei tanto tempo investigando o adversário do <color=BLUE>meu amor</color>|que não sobrou tempo pra investigar o meu...
 NPC_01_0344_0020_01 = Bom, tirei um Servo poderoso,|então por enquanto devo ficar bem.
-NPC_01_0346_0010 = Hum. Você também é um Mestre que tem um Servo, é?|... Não se aproxime. Não temos o que conversar.
+NPC_01_0346_0010 = Hum. Você também é <honorific m=um Mestre f=uma Mestra> que tem um Servo, é?|... Não se aproxime. Não temos o que conversar.
 NPC_01_0346_0020 = Aqui somos todos inimigos.|É bom você se dar conta disso também.
 NPC_01_0347_0010 = Será que você sai por aí puxando papo com qualquer um desse jeito?|... Tem cada Mestre excêntrico por aqui.
 NPC_01_0347_0020 = Pra ser bem franco, você está incomodando. Não fale mais comigo.
@@ -453,7 +453,7 @@ NPC_01_0471_0010 = Já tentei um monte de vezes, mas essa porta não abre de jei
 NPC_01_0471_0020 = Que mundo digital é esse que não deixa a gente se desconectar?|Eu... tô começando a ficar com medo.
 NPC_01_0472_0010 = Enfim, a fase principal da Guerra do Santo Graal.|Até eu me surpreendo de ter passado nas preliminares|com as memórias seladas.
 NPC_01_0472_0020 = ... Hehehe, sou mesmo uma hacker de primeira linha, à altura dos melhores do mundo.|Meu talento chega a me assustar.
-NPC_01_0474_0010 = Ah, você também é um Mestre. A fase principal mal começou,|então ainda tem Mestre de todo tipo, né?
+NPC_01_0474_0010 = Ah, você também é <honorific m=um Mestre f=uma Mestra>. A fase principal mal começou,|então ainda tem Mestre de todo tipo, né?
 NPC_01_0474_0010_00 = Você parece estar bem longe daqui,|mas, se quiser continuar na disputa,|é bom se concentrar.
 NPC_01_0476_0010 = O <color=BLUE>Matou-kun</color> também parece estar desesperado.|Bem a cara dele recorrer a esses truquezinhos.
 NPC_01_0476_0020 = Se a organização implicar com o que ele anda fazendo,|a penalidade vai ser bem pesada.
@@ -572,7 +572,7 @@ NPC_01_0549_0010 = No mundo real, eu sou uma <ruby=Wizard>Maga</ruby> até que c
 NPC_01_0549_0020 = Sou o que o povo chama de “procurada pela polícia”.|E aí, não é incrível?
 NPC_01_0550_0010 = O Santo Graal, a máquina onipotente que realiza desejos, hein?|O que você vai pedir se conseguir o Graal?
 NPC_01_0550_0020 = Acho que eu vou pedir “uma vida tranquila”.|Cansei dessa vida de fugitiva.
-NPC_01_0551_0010 = Boas-vindas à SE.RA.PH, Mestre humano.|Está se divertindo na Guerra do Santo Graal?
+NPC_01_0551_0010 = Boas-vindas à SE.RA.PH, <honorific m=Mestre humano f=Mestra humana>.|Está se divertindo na Guerra do Santo Graal?
 NPC_01_0551_0020 = Vou poupar os detalhes,|mas um dos grandes objetivos da Guerra do Santo Graal|é “observar” a luta dos seres humanos pela sobrevivência.
 NPC_01_0551_0020_00 = A SE.RA.PH me criou como NPC da administração.|De agora em diante, também vou observar vocês com toda a atenção.
 NPC_01_0552_0010 = Se os humanos temem a morte, por que tantos|Mestres se reúnem na Guerra do Santo Graal?

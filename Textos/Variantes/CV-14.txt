@@ -16,7 +16,7 @@ CV_14_0002_0110 = Maldita Berserker! Essa selvageria... Não me agrada!
 CV_14_0002_0111 = Berserker, hein? Ainda bem que não me manifestei nessa classe.
 CV_14_0002_0112 = Deve ser bom ser Berserker, com toda essa liberdade... Não que seja do meu gosto.
 CV_14_0002_0120 = Não é questão de gostar ou não. Basta aceitar. Assim é a figura de Deus!
-CV_14_0002_0210 = Arrepende-te, Serva da espada rubra! Confessa aqui os teus pecados!
+CV_14_0002_0210 = Arrepende-te, Servo da espada rubra! Confessa aqui os teus pecados!
 CV_14_0002_0211 = Arrepende-te, Servo do arco rubro! Confessa aqui os teus pecados!
 CV_14_0002_0212 = Cuidado, <ruby=Mestre>meu amo</ruby>! Eu sabia! Aquela ali é da minha espécie!
 CV_14_0002_0220 = Oh? Quer que eu revele meus pecados? Será que seu deus dará conta deles?
@@ -25,7 +25,7 @@ CV_14_0002_0222 = <growl>14378</growl>
 CV_14_0011_0010 = ...Devagar, devagar demais...!
 CV_14_0011_0020 = Argh, ó Vayu! Sopra a meu favor!
 CV_14_0011_0110 = Cada um é livre para crer no que quiser, mas não admito imposições. Sobretudo em matéria de deuses!
-CV_14_0011_0111 = Pois bem, já não está na hora de parar de confundir meu Mestre?
+CV_14_0011_0111 = Pois bem, já não está na hora de parar de confundir <honorific m=meu Mestre f=minha Mestra>?
 CV_14_0011_0112 = Francamente, logo na minha frente você vem pregar a fé? Errou feio de público!
 CV_14_0011_0120 = Silêncio, seus ateus! Vamos lá, é hora do show!
 CV_14_0011_0210 = Ainda que me rejeitem, me desprezem e eu perca tudo, jamais abandonarei meu Deus...!
@@ -37,8 +37,8 @@ CV_14_0012_0020 = Gahaha! Tudo por obra de meu Deus! Que nervos!
 CV_14_0012_0110 = Quem descuida do treino vai para o inferno ainda em vida...
 CV_14_0012_0120 = Assim são os Seis Caminhos. Saibam que a preguiça é pecado, o pior de todos os males!
 CV_14_0012_0210 = Grr, de fato detesto Berserkers. Agem sem pé nem cabeça, e não há como lhes ler o pensamento!
-CV_14_0012_0211 = Tanto o Mestre quanto a Serva resolvem tudo na força bruta, é? Isso também dá trabalho.
-CV_14_0012_0212 = Ai, que situação... Tanto o Mestre quanto a Serva só têm músculos na cabeça... Me poupem!
+CV_14_0012_0211 = Mestre e Servo só na força bruta, é? Vai dar trabalho.
+CV_14_0012_0212 = Ah, não! Mestre e Servo só têm músculos na cabeça?!
 CV_14_0012_0220 = Guá-hahaha! Não há como perdermos!
 CV_14_0021_0010 = Maldito demônio celestial, por que não entendes?!
 CV_14_0021_0020 = Por tua culpa, a redenção dos pecados vai demorar mais uns três dias, sabias?!
@@ -50,7 +50,7 @@ CV_14_0021_0210 = Pedro, Davi e Arjuna também já caíram de joelhos. Maaaas...
 CV_14_0021_0220 = Ergueram-se de novo e foram escolhidos por Deus. Assim também há de ser com Gatou Monji!!
 CV_14_0022_0010 = Nuaaaah! Deus é demais!
 CV_14_0022_0020 = Ugh, que golpe pesado! Maestro, fique de olho também na vida que nos resta.
-CV_14_0022_0021 = Argh, que ataque incômodo. Mestre, fique de olho também na vida que resta.
+CV_14_0022_0021 = Argh, que ataque irritante! <honorific m=Mestre f=Mestra>, olho na vida restante!
 CV_14_0022_0022 = Aiii, como doeu! <ruby=Mestre>Meu amo</ruby>, não perca de vista a vida que nos resta!
 CV_14_0022_0110 = Dança e destrói o mundo, e com essa mesma dança cria o mundo...
 CV_14_0022_0120 = Meu Deus é como Shiva! Não! É um deus onipotente, superior até a Shivaaa!
@@ -63,10 +63,10 @@ CV_14_0099_0020 = <growl>12578</growl>
 CV_14_0099_1010 = Impossível! Imperdoável! Eu me recusoooo a aceitar!
 CV_14_0099_1020 = Por que não partem desta para melhor com um golpe divino, seus ímpios?!
 CV_14_0100_0010 = Isto é... uma técnica que manipula a gravidade do planeta?
-CV_14_0100_0011 = Uma técnica que manipula a gravidade do planeta... E agora, Mestre?
+CV_14_0100_0011 = Uma técnica que manipula a gravidade do planeta... E agora, <honorific m=Mestre f=Mestra>?
 CV_14_0100_0012 = Mexeu com a gravidade do planeta! E agora, <ruby=Mestre>meu amo</ruby>?
 CV_14_0101_0010 = Reuniu a força e a devolveu ao adversário? Muito bem, <ruby=Mestre>Maestro</ruby>.
-CV_14_0101_0011 = Reunir a força e devolvê-la ao adversário... Você tem talento, Mestre.
+CV_14_0101_0011 = Reunir a força e devolvê-la ao adversário... Você tem talento, <honorific m=Mestre f=Mestra>.
 CV_14_0101_0012 = Juntou as forças e devolveu o golpe! Bravo, <ruby=Mestre>meu amo</ruby>!
 CV_14_0102_0010 = A gravidade do planeta se intensificou ainda mais. Que técnica... insolente!
 CV_14_0102_0011 = A gravidade do planeta ficou ainda mais forte. Isso complica as coisas...

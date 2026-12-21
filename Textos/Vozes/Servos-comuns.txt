@@ -1,4 +1,4 @@
-SERVANT_FAV_0002_0041 = Imagino que seja o seu caso também, Mestre,|mas eu tenho certa ligação com esse tipo de ambiente.
+SERVANT_FAV_0002_0041 = Imagino que seja o seu caso também, <honorific m=Mestre f=Mestra>,|mas eu tenho certa ligação com esse tipo de ambiente.
 SERVANT_FAV_0009_0051_00_05 = Já percebeu como é difícil|me fazer mudar de atitude, não?
 SERVANT_FAV_0012_0012_00 = De olhos no livro que tem nas mãos, <color=BLUE><servant_rank></color> murmura alguma coisa.<keywait>||Mesmo com a Batalha Decisiva do sétimo dia sempre na cabeça, consigo relaxar quando estamos a sós.<keywait>||Nesse tempo todo, passei a confiar tanto em <color=BLUE><servant_rank></color> que a presença dela já virou a coisa mais natural do mundo. E então...
 SERVANT_FAV_0015_0071_17 = Com um resmungo, <color=BLUE><servant_rank></color> cruza os braços e me dá as costas, como quem não admite discussão.<keywait>||Até o pouco que vejo do seu rosto, de perfil, deixa claro que não vai abrir a boca.<keywait>||...Droga, escapou de mim.

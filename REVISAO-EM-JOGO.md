@@ -72,6 +72,8 @@ Escolha **Rubi no PT-BR** para ver as falas já marcadas. Em **Rubi no JP**, con
 | 刺し穿つ死棘の槍 | `<ruby=Gáe Bolg>Lança Farpada que Perfura com a Morte</ruby>` |
 | 熾天覆う七つの円環 com leitura ロー・アイアス | `<ruby=Rho Aias>Sete Anéis que Embalam os Céus Ardentes</ruby>` |
 
+Quando トリガーキー aparece sozinho, use Chave Criptográfica sem rubi. No inventário, mantenha a letra grega em cada nome, de Chave Criptográfica α até Chave Criptográfica ξ.
+
 Em **NPC_01_0442_0030**, o ordinal fica fora da leitura. Escreva `segunda <ruby=Trigger Key>Chave Criptográfica</ruby>`. O título **Mundo Virtual de Spiritrons** mantém as maiúsculas mesmo sem rubi em MINIGAME_TEXT_0001. Preserve “mundo virtual” quando for uma descrição comum.
 
 Para Fantasmas Nobres, traduza o significado da base e mantenha a grafia do Nome Verdadeiro na leitura. Confira se o JP usa Rho Aias, Rho Five Aias ou Rho Seven Aias. Se o original só trouxer o nome, preserve o nome sozinho. Consulte os pares em `apoio/revisao.py`.
@@ -79,5 +81,11 @@ Para Fantasmas Nobres, traduza o significado da base e mantenha a grafia do Nome
 Para **Tamamo**, use “meu amo” para ambos os Hakunos. Em ご主人様 com leitura マスター, escreva `<ruby=Mestre>meu amo</ruby>`. Artigos e preposições ficam fora. Em EVENT_00_04_55_0042, só o primeiro chamado recebe rubi. Em EVENT_00_05_47_0012, a leitura あなた dá “você”. Mantenha “O Mestre aqui é você” e “A Mestra aqui é você”.
 
 Mantenha cor, centralização, pausas e voz nas posições exigidas pelo EN. Deixe a pontuação fora do rubi. O painel confere os pares pelo japonês de cada ID. Uma ocorrência de “Wizard” sozinha não basta. Para o apelido da Fujimura, escreva Tigresa, inclusive “Tigr...” ao interromper. Para o nome em 大河, use Taiga.
+
+### Gênero de Hakuno
+
+Identifique quem fala e a quem cada palavra se refere. Mesmo quando JP e EN trazem uma única forma, o português pode exigir artigo, pronome, título ou adjetivo diferente. Por exemplo, em NPC_01_0325_0020_00, `<honorific m=o Mestre f=a Mestra> sem memória` se refere a Hakuno. O NPC continua dizendo “eu sou o Mestre com memória ruim”. Na rota da Tamamo, o casal pode dizer “um pelo outro” ou “uma pela outra” sem mudar “meu amo”.
+
+Mantenha **Servo** como termo de classe, inclusive para mulheres. Use **Mestre/Mestra** segundo a pessoa a quem o título se refere. Em trechos exclusivos de uma rota, escreva a forma correspondente. Em falas comuns, preserve os seletores. Só cadastre em `apoio/tratamentos.json` os seletores adicionais do PT-BR, pela chave e na ordem do texto. Não coloque seletores dentro de rubis.
 
 Para conferir uma fala nos dois gêneros, abra **Ajustar caixa, nome e variantes** e selecione **Masculino / 0** ou **Feminino / 1**. A escolha vale só para a prévia. Em EVENT_01_02_43_0082, “meu amo” fica fixo e `<honorific m=Ele f=Ela>` acompanha Hakuno. Preserve os seletores do arquivo e mantenha os rubis separados deles. O título do contrato é Mestre ou Mestra. “Querido” e “Querida” cabem para Darling dirigido a Hakuno. Nas missões do casal, Querido é o nome do NPC.
