@@ -92,6 +92,46 @@ class Regras(unittest.TestCase):
         self.assertTrue(erros_patch(verificar,k,en,pt.split('<Voice=')[0]))
         self.assertNotIn('<ruby=',pontos['ITEM_0007_0021'][2])
 
+    def test_leituras_por_contexto(self):
+        from revisao import RUBI, sem_rubis
+        pontos=ler()
+        for k,pares in {
+            'NPC_01_0377_0020':[('Wizard','Mago'),('Magus','Mago'),('Caster','Mago')],
+            'EVENT_00_01_53_0080':[('Chappy','cachorro')],
+            'EVENT_00_05_30_0100':[('SE.RA.PH','Mundo Virtual de Spiritrons')],
+            'NPC_01_0418_0010':[('Moratorium','Período de preparação'),('Trigger Key','Chave Criptográfica')],
+            'EVENT_01_01_36_0120':[('Primary Trigger','primeira Chave Criptográfica')],
+            'EVENT_01_02_30_0130':[('Secondary Trigger','segunda Chave Criptográfica')],
+            'BATTLE_COMMAND_0090':[('Unlimited Blade Works','Criação Infinita de Espadas')],
+            'BATTLE_COMMAND_0752':[('Gáe Bolg','Lança Farpada que Perfura com a Morte')],
+            'CV_16_0099_2050':[('Rho Aias','Sete Anéis que Embalam os Céus Ardentes')],
+        }.items():
+            pt=pontos[k][2]
+            self.assertEqual(RUBI.findall(pt),pares,k)
+            self.assertIsNotNone(sem_rubis(k,pt),k)
+            self.assertIsNone(sem_rubis(k,pt.replace('<ruby=', '<ruby=X',1)),k)
+        for k,original,errado in [
+            ('EVENT_01_01_36_0120','Primary Trigger','Secondary Trigger'),
+            ('EVENT_00_05_30_0100','Mundo Virtual','mundo virtual'),
+            ('NPC_01_0418_0010','Moratorium','Moratória'),
+            ('CV_16_0099_2050','Rho Aias','Rho Seven Aias'),
+        ]:
+            self.assertIsNone(sem_rubis(k,pontos[k][2].replace(original,errado)),k)
+        self.assertIn('Mundo Virtual de Spiritrons',pontos['MINIGAME_TEXT_0001'][2])
+        self.assertNotIn('<ruby=',pontos['MINIGAME_TEXT_0001'][2])
+
+    def test_spiritrons_e_seletores(self):
+        from revisao import sem_rubis
+        termo='Mundo Virtual de Spiritrons'
+        for k in ('EVENT_04_05_53_0010_170','EVENT_04_15_58_0070'):
+            self.assertEqual(sem_rubis(k,f'<ruby=SE.RA.PH>{termo}</ruby>'),termo)
+            self.assertIsNone(sem_rubis(k,termo))
+        self.assertIsNone(sem_rubis('MINIGAME_TEXT_0001',termo.lower()))
+        self.assertIsNone(sem_rubis('EVENT_06_05_32_0040_152','<ruby=Wizard>Mago</ruby>'))
+        seletor='<honorific m=meu amo f=minha ama>'
+        self.assertIsNone(sem_rubis('EVENT_00_05_78_0082_05',
+            f'<ruby=batalha>Guerra do Santo Graal</ruby> <ruby=Mestre>{seletor}</ruby>'))
+
     def test_tratamento(self):
         pontos=ler()
         for key,pair in referencias(pontos).items():

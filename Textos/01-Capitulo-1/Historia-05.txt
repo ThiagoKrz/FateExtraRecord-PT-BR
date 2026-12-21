@@ -106,7 +106,7 @@ EVENT_01_05_27_0040 = Hunf! Sou comerciante, antes de mais nada.|Quanto mais din
 EVENT_01_05_27_0050 = Hoje em dia nem burro trabalha de graça.|Contar com a boa vontade alheia já saiu de moda, não acha?
 EVENT_01_05_27_0060 = Mais adiante, vejo o <color=BLUE>Shinji</color> sentado no chão com o Servo dele.<keywait>||Parece que os dois estão discutindo...
 EVENT_01_05_27_0060_00 = Ah! V-você!
-EVENT_01_05_27_0070 = J-já chegou até aqui?|E o que houve com o Shinji, a Muralha Genial?!
+EVENT_01_05_27_0070 = J-já chegou até aqui?|E o que houve com a <ruby=Shinji the Genius Wall>Muralha Genial do Shinji</ruby>?!
 EVENT_01_05_27_0080 = Derrubei!<Voice=SC_PLYR_EVENT_01_05_27_0080_A>|... Er, como é que é?<Voice=SC_PLYR_EVENT_01_05_27_0080_B>|Ah, aquilo!<Voice=SC_PLYR_EVENT_01_05_27_0080_C>
 EVENT_01_05_28_0010 = Hahaha! Nem pra ganhar tempo|serviram seus truquezinhos.|No fim só juntou essa mixaria de tesouro.
 EVENT_01_05_28_0020 = Hum? Juntando tesouros, é?|Isso eu não posso deixar passar.
@@ -135,7 +135,7 @@ EVENT_01_05_28_0140 = Beleza. Vou fazer valer o que você me paga.|Só não me v
 EVENT_01_05_29_0010 = <color=BLUE>Rider</color>, que ataque foi esse?|Não me diz que tá pegando leve!
 EVENT_01_05_29_0020 = Eu não falei que era pra acabar com isso aqui?|Nada de se poupar, hein?
 EVENT_01_05_29_0030 = Não tô poupando nada, não.|Só que, desse jeito, meu poder de fogo não rende.
-EVENT_01_05_29_0040 = Você gastou o <color=RED>tesouro</color> naquela invenção, o Shinji the World.|Pra mim, só sobrou uma ninharia de energia mágica.
+EVENT_01_05_29_0040 = Você gastou o <color=RED><ruby=energia mágica>tesouro</ruby></color> naquela invenção, o Shinji the World.|Aí só sobrou uma ninharia pra mim.
 EVENT_01_05_29_0050 = V-você tá dizendo que esse fiasco é culpa minha?!
 EVENT_01_05_29_0060 = Eu não disse naaada disso.|Mas, se foi o que você entendeu, é porque a carapuça serviu, né?
 EVENT_01_05_29_0070 = Eu é que tô passando vontade aqui.|Mas não esquenta, virjão.
@@ -169,7 +169,7 @@ EVENT_01_05_32_0010 = Ngh... Então esse é o Fantasma Nobre dela...!
 EVENT_01_05_32_0011 = Tsc... Então esse era o Fantasma Nobre dela...!
 EVENT_01_05_32_0012 = Então foi esse o Fantasma Nobre da inimiga...! Que queima de fogos, hein...!
 EVENT_01_05_32_0020 = Ei, <color=BLUE>Rider</color>!|Aquele espetáculo todo pra causar só esse tantinho de dano?|Só pode ser brincadeira!
-EVENT_01_05_32_0030 = Joguei até o tesouro que a gente juntou na fornalha,|mas esse foi o limite.|A energia mágica que servia de combustível só deu pra isso.
+EVENT_01_05_32_0030 = Joguei até o tesouro que a gente juntou na fornalha,|mas esse foi o limite.|Era toda a <ruby=combustível>energia mágica</ruby> que eu tinha.
 EVENT_01_05_32_0040 = Hunf... Deixa pra lá. Olha que figura patética!|Mal se aguenta de pé, hein?
 EVENT_01_05_32_0050 = Achei que você até levava jeito, mas é puro amadorismo.|Nunca foi páreo pra mim!
 EVENT_01_05_32_0060 = Hahaha! Entendeu agora?|Tem diferença de talento que esforço nenhum apaga!
@@ -182,7 +182,7 @@ EVENT_01_05_32_0091 = Um Fantasma Nobre desse porte...|Ela só pode ser um Servo
 EVENT_01_05_32_0092 = Não é qualquer Servo que usa um Fantasma Nobre desse porte...|Talvez ela seja um Espírito Heroico bem famoso.
 EVENT_01_05_32_0100 = Custa-me admitir, mas vale o mesmo para o bonitão.|Subestimei-o pelo jeito infantil, mas...|Se é Mestre de tamanha heroína, não há de ser tolo.
 EVENT_01_05_32_0101 = ... E ainda tem <color=BLUE>Matou Shinji</color>. Quem tem uma heroína dessas|a seu serviço não é um mago qualquer.|Pelo visto, subestimamos o sujeito.
-EVENT_01_05_32_0102 = E o Mestre dela, o Cabeça de Alga,|não vive só de conversa.|Mesmo depois de gastar tanta energia mágica ontem!
+EVENT_01_05_32_0102 = E o Mestre dela, o Cabeça de Alga,|não vive só de conversa.|Mesmo depois de gastar tanta <ruby=recurso>energia mágica</ruby> ontem!
 EVENT_01_05_32_0110 = É raro ver a <color=BLUE><servant_rank></color> demonstrar tanta inquietação.<keywait>||Eu também baixei a guarda|ao ver como o <color=BLUE>Shinji</color> levava tudo na brincadeira.<keywait>||Mas aqueles dois são mais fortes que nós.|Foi o que a luta de agora me mostrou.<keywait>||Não tenho a menor chance de vencer se continuar pensando assim.
 EVENT_01_05_32_0111 = Faço que sim com a cabeça ao ouvir o <color=BLUE><servant_rank></color>.<keywait>||De tanto ver o <color=BLUE>Shinji</color> se descuidar, também achei que a luta seria mais fácil.<keywait>||Mas aqueles dois são mais fortes que nós. Ficou bem claro com a luta de agora.<keywait>||Se continuar pensando assim, não vou conseguir vencer.
 EVENT_01_05_32_0112 = A <color=BLUE><servant_rank></color> faz bico, descontente.<keywait>||De tanto ver o <color=BLUE>Shinji</color> se descuidar,|também achei que a luta seria mais fácil.<keywait>||Aqueles dois, porém, são muito mais fortes que nós.|A luta de agora me fez sentir isso na pele.<keywait>||Se continuar pensando assim, duvido que consiga vencê-los.
@@ -208,10 +208,10 @@ EVENT_01_05_34_0011 = Também sou um Servo.|É claro que tenho meu próprio Fant
 EVENT_01_05_34_0012 = Claro que também tenho uma superarma suprema!|Perigosíssima. E intocável!
 EVENT_01_05_34_0020 = Mas ainda não posso usá-lo.|Por ora, não tenho energia mágica suficiente.
 EVENT_01_05_34_0021 = Com a energia mágica que recebo agora, é impossível.|Se o nível de um certo mago fosse mais alto,|talvez a conversa fosse outra.
-EVENT_01_05_34_0022 = Só que ela é tão poderosa|que gasta energia mágica como nenhuma outra.|Receio que não dê pra usar agora.
+EVENT_01_05_34_0022 = Só que ela é tão poderosa|que gasta <ruby=recurso>energia mágica</ruby> como nenhuma outra.|Receio que não dê pra usar agora.
 EVENT_01_05_35_0010 = Umu. Nem a minha arte secreta suprema|pode ser usada por ora.|Ainda não recebo energia mágica o bastante.
 EVENT_01_05_35_0011 = Infelizmente, não recebo energia mágica suficiente.|Se o nível de um certo mago fosse mais alto,|talvez a conversa fosse outra.
-EVENT_01_05_35_0012 = Humm, não acho que dê pra usar agora.|Meu Fantasma Nobre é tão poderoso|que exige uma quantidade absurda de energia mágica.
+EVENT_01_05_35_0012 = Humm, não acho que dê pra usar agora.|Meu Fantasma Nobre é tão poderoso|que exige uma quantidade absurda de <ruby=recurso>energia mágica</ruby>.
 EVENT_01_05_36_0010 = Bem, esqueça meu Fantasma Nobre por ora.|Hei de usá-lo quando chegar a hora.
 EVENT_01_05_36_0011 = Bem, não adianta falar de uma arma que ainda não dá pra usar.|Mais importante que isso...
 EVENT_01_05_36_0012 = Quando você ficar mais forte, <honorific m=meu amo f=minha ama>,|vou estrear meu Fantasma Nobre com todo o estrondo!|Então...
@@ -244,7 +244,7 @@ EVENT_01_05_38_0021 = O Servo é da classe <color=RED>Rider</color> e usa uma <c
 EVENT_01_05_38_0022 = O Servo é da classe <color=RED>Rider</color> e usa uma <color=RED>colubrina</color>.|Seu Fantasma Nobre é uma <color=RED>frota de navios</color>...
 EVENT_01_05_38_0030 = A julgar também pelo jeito de falar, é sem dúvida|uma <color=RED>marinheira</color> versada em combate naval.
 EVENT_01_05_38_0030_00 = ... Seja como for, não esperávamos|ver o Fantasma Nobre da inimiga tão cedo.
-EVENT_01_05_38_0030_00_00 = Descobrimos algo valioso, Maestro.|Continuemos assim a nos preparar para a batalha.
+EVENT_01_05_38_0030_00_00 = Descobrimos algo valioso, <ruby=Mestre>Maestro</ruby>.|Continuemos assim a nos preparar para a batalha.
 EVENT_01_05_38_0030_01 = Corremos riscos, mas valeu cruzar armas com ela.
 EVENT_01_05_38_0031 = Pelo jeito de falar e pela roupa,|deve ser uma <color=RED>marinheira</color> experiente em combate naval.
 EVENT_01_05_38_0031_00 = Muito bem. Esse confronto nos rendeu|uma pista inesperada.
@@ -265,7 +265,7 @@ EVENT_01_05_39_0020_04 = <center>Enfim chegaste, algoz que desafias os sete mare
 EVENT_01_05_39_0020_05 = <center>Queres a prova de que aqui chegaste?|<center>Então luta, arrebata-a e abre teu próprio caminho.
 EVENT_01_05_39_0020_06 = Um inimigo que entende a língua humana...|Emana mais energia mágica que os demais.|Deve ser o chefe desta Arena.
 EVENT_01_05_39_0020_07 = A tal prova de que chegamos até aqui|há de ser a segunda chave.|Parece que temos de vencê-lo para seguir adiante.
-EVENT_01_05_39_0020_08 = E então, Maestro? Vamos desafiá-lo agora?
+EVENT_01_05_39_0020_08 = E então, <ruby=Mestre>Maestro</ruby>? Vamos desafiá-lo agora?
 EVENT_01_05_39_0022_06 = Um inimigo que fala? Que raro!|Com esse jeito pomposo de falar,|deve ser o chefe da Arena, né?
 EVENT_01_05_39_0022_07 = Prova de que chegamos até aqui, ou algo assim...|Pelo visto,|ele está falando da segunda chave.
 EVENT_01_05_39_0022_08 = O que fazemos, <honorific m=meu amo f=minha ama>? Vamos partir pra cima dele?
@@ -347,7 +347,7 @@ EVENT_01_05_52_0032 = Se a gente achasse outro jeito de investigar, já ajudava.
 EVENT_01_05_53_0010 = Muito bem.|Quando quiser descansar, é só me chamar de novo.
 EVENT_01_05_53_0011 = Certo. Quando quiser descansar,|me chame de novo.
 EVENT_01_05_53_0012 = Certo! Quando for dormir,|me chama de novo, tá?
-EVENT_01_05_54_0010 = E então, Maestro? Se já fez o que precisava,|que tal nos recolhermos por hoje?
+EVENT_01_05_54_0010 = E então, <ruby=Mestre>Maestro</ruby>? Se já fez o que precisava,|que tal nos recolhermos por hoje?
 EVENT_01_05_54_0010_00 = Descansar.<Voice=SC_PLYR_EVENT_01_05_54_0010_00_A>|Ainda não.<Voice=SC_PLYR_EVENT_01_05_54_0010_00_B>
 EVENT_01_05_54_0011 = O que foi, Mestre? Se já fez tudo o que precisava,|vamos descansar por hoje?
 EVENT_01_05_54_0012 = Oi, <honorific m=meu amo f=minha ama>.|Já quer ir dormir?

@@ -65,7 +65,7 @@ CV_14_0099_1020 = Por que não partem desta para melhor com um golpe divino, seu
 CV_14_0100_0010 = Isto é... uma técnica que manipula a gravidade do planeta?
 CV_14_0100_0011 = Uma técnica que manipula a gravidade do planeta... E agora, Mestre?
 CV_14_0100_0012 = Mexeu com a gravidade do planeta! E agora, <honorific m=meu amo f=minha ama>?
-CV_14_0101_0010 = Reuniu a força e a devolveu ao adversário? Muito bem, Mestre.
+CV_14_0101_0010 = Reuniu a força e a devolveu ao adversário? Muito bem, <ruby=Mestre>Maestro</ruby>.
 CV_14_0101_0011 = Reunir a força e devolvê-la ao adversário... Você tem talento, Mestre.
 CV_14_0101_0012 = Juntou as forças e devolveu o golpe! Bravo, <honorific m=meu amo f=minha ama>!
 CV_14_0102_0010 = A gravidade do planeta se intensificou ainda mais. Que técnica... insolente!

@@ -44,13 +44,13 @@ SQ01_0026_0012_00 = Ela pediu cinco. Ainda falta achar uma pela Arena, mas...
 SQ01_0026_0030 = ... Hã?
 SQ01_0026_0031 = ... Hm?
 SQ01_0026_0032 = ... Hmm?
-SQ01_0027_0010 = Olhe, Maestro! Aquele ali...
+SQ01_0027_0010 = Olhe, <ruby=Mestre>Maestro</ruby>! Aquele ali...
 SQ01_0027_0010_00 = Está com uma concha na cabeça?! E é enorme!
 SQ01_0027_0011 = Mas aquele ali... Mestre, olhe!
 SQ01_0027_0011_00 = Aquele inimigo tá usando uma concha na cabeça. E das grandes...
 SQ01_0027_0012 = Opa, opa! Olha só, <honorific m=meu amo f=minha ama>! Aquele ali...
 SQ01_0027_0012_00 = Tá com uma concha enooorme na cabeça. ... Nada fofo!!
-SQ01_0027_0020 = Temos de conseguir aquela concha, custe o que custar. Vamos, Maestro!
+SQ01_0027_0020 = Temos de conseguir aquela concha, custe o que custar. Vamos, <ruby=Mestre>Maestro</ruby>!
 SQ01_0027_0021 = Temos que pegar aquela concha de um jeito ou de outro. Vamos, Mestre.
 SQ01_0027_0022 = Tá até parecendo que quer dar a concha pra gente! E, se não quiser, a gente toma!
 SQ01_0031_0010 = Muito bem, a quinta concha! Já temos o que a moça pediu.
@@ -292,7 +292,7 @@ SQ01_0081_0170 = Claro que eu ainda vou continuar vencendo. Quero continuar brin
 SQ01_0082_0010 = Ué, por quê?|Pra que você quer ficar com ele?
 SQ01_0082_0020 = Anda, me dá o estandarte, vai?
 SQ01_0083_0010 = Ah, é! Tinha um SOS escrito com sangue no estandarte que você me trouxe, né?
-SQ01_0083_0020 = Só de pôr um objeto na Arena de outra pessoa já se gasta uma baita quantidade de energia mágica. Por isso uso sempre o mesmo estandarte...
+SQ01_0083_0020 = Só de pôr um objeto na Arena de outra pessoa já se gasta uma baita quantidade de <ruby=recurso>energia mágica</ruby>. Por isso uso sempre o mesmo estandarte...
 SQ01_0083_0030 = Deve ter ficado em cache a mensagem do Mestre que matei na armadilha da outra vez.
 SQ01_0083_0040 = Mas era muito burro. Como se rabiscar o estandarte na hora da morte fosse fazer alguém aparecer pra salvar o coitado!
 SQ01_0083_0040_00 = Hihihi! É por isso que ver alguém morrer é tão engraçado. Um fracote esperneando até o fim é ridículo demais!
@@ -333,7 +333,7 @@ SQ01_0096_0030 = É, mais ou menos.<Voice=SC_PLYR_SQ01_0096_0030_A>|A gente tá 
 SQ01_0097_0010 = Nossa, quanta hesitação!|Será que o amor do <color=BLUE>Matou-kun</color>...|não é correspondido?
 SQ01_0098_0010 = Sim, a professora sabe disso muito bem.|Mas vocês dois são meus alunos.|Fico triste de ver vocês assim.
 SQ01_0099_0010 = Claro que sim!|Vocês dois são meus alunos.|A professora da turma quer ver os dois se dando bem, ora!
-SQ01_0100_0010 = Ele é do contra, mas parece que gosta de você.|Pelo menos durante o período de preparação,|vê se vocês dois se dão bem, tá?
+SQ01_0100_0010 = Ele é do contra, mas parece que gosta de você.|Pelo menos durante o <ruby=Moratorium>período de preparação</ruby>,|vê se vocês dois se dão bem, tá?
 SQ01_0100_0020 = Opa, fugi do assunto! Deixa você e o <color=BLUE>Matou-kun</color> pra depois. A professora tá com um probleminha...
 SQ01_0100_0030 = Minha querida <color=RED>espada de bambu</color> tava no depósito.|Parece que foi teletransportada pra Arena.|E até agora, nem sinal dela.
 SQ01_0100_0040 = Aí pensei: será que você não podia procurar|a minha espada na sua Arena também?
@@ -341,7 +341,7 @@ SQ01_0100_0050 = E aí? Vai aceitar o pedido da professora|e <color=RED>procurar
 SQ01_0101_0010 = Obrigadaaa! Assim você deixa a professora feliz!|Vou te dar uns pontinhos extras na nota de comportamento...|Só não conta pra ninguém!
 SQ01_0101_0020 = A preparação pra primeira rodada vai até o <color=RED>6º dia</color>!|Até lá, acha minha <color=RED>espada de bambu</color> na Arena e traz pra mim, tá?
 SQ01_0102_0010 = Aaah, por quê?|Você é do tipo que precisa dizer não pelo menos uma vez, é?
-SQ01_0102_0020 = Aaaai! Será que não tem ninguém|que faça um favorzinho pra professora|antes do fim da preparação...?
+SQ01_0102_0020 = Aaaai! Será que não tem ninguém|que faça um favorzinho pra professora|até o fim do <ruby=Moratorium>período de preparação</ruby>...?
 SQ01_0103_0010 = Ah! Voltou pra ouvir o que a professora tava pedindo?
 SQ01_0103_0020 = Sei que no meio do torneio você tem mil coisas pra fazer,|mas será que dá pra procurar minha espada de bambu?
 SQ01_0104_0010 = Conto com você! Procura a <color=RED>espada de bambu</color> na Arena <color=RED>durante a primeira rodada</color> e traz pra mim!

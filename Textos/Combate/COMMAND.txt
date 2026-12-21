@@ -36,8 +36,8 @@ BATTLE_COMMAND_0039 = Dança das rosas
 BATTLE_COMMAND_0051 = Capricho do destino
 BATTLE_COMMAND_0054 = Espada de ouro “Totalidade”
 BATTLE_COMMAND_0055 = Espada de ouro “Aniquilação”
-BATTLE_COMMAND_0057 = Aestus Domus Aurea
-BATTLE_COMMAND_0058 = Laus Saint Claudius
+BATTLE_COMMAND_0057 = <ruby=Aestus Domus Aurea>Teatro Dourado da Sedução</ruby>
+BATTLE_COMMAND_0058 = <ruby=Laus Saint Claudius>Império em Flor que a Donzela Canta</ruby>
 BATTLE_COMMAND_0059 = Invictus Spiritus
 BATTLE_COMMAND_0060 = Projeção, iniciar
 BATTLE_COMMAND_0061 = Talho
@@ -46,8 +46,8 @@ BATTLE_COMMAND_0063 = Chuva de flechas
 BATTLE_COMMAND_0064 = Tiro de precisão
 BATTLE_COMMAND_0065 = Reserva de energia mágica
 BATTLE_COMMAND_0066 = Projeção de arco e flecha
-BATTLE_COMMAND_0067 = Caladbolg II
-BATTLE_COMMAND_0068 = Hrunting
+BATTLE_COMMAND_0067 = <ruby=Caladbolg II>Falsa Espada Espiral</ruby>
+BATTLE_COMMAND_0068 = <ruby=Hrunting>Cão de Caça da Planície Rubra</ruby>
 BATTLE_COMMAND_0069 = Invicto em mil batalhas
 BATTLE_COMMAND_0070 = Tática de reserva
 BATTLE_COMMAND_0071 = Energia mágica de reserva
@@ -68,8 +68,8 @@ BATTLE_COMMAND_0085 = Shuriken de Iga
 BATTLE_COMMAND_0086 = Ridill
 BATTLE_COMMAND_0087 = Azoth
 BATTLE_COMMAND_0088 = Arco longo mata-gigantes
-BATTLE_COMMAND_0089 = Rho Five Aias
-BATTLE_COMMAND_0090 = Unlimited Blade Works
+BATTLE_COMMAND_0089 = <ruby=Rho Five Aias>Cinco Anéis que Embalam os Céus Ardentes</ruby>
+BATTLE_COMMAND_0090 = <ruby=Unlimited Blade Works>Criação Infinita de Espadas</ruby>
 BATTLE_COMMAND_0091 = Talismã explosivo alquímico
 BATTLE_COMMAND_0092 = Talismã de explosão instantânea
 BATTLE_COMMAND_0093 = Golpe no pulso
@@ -89,7 +89,7 @@ BATTLE_COMMAND_0110 = Higanbana Sesshōseki
 BATTLE_COMMAND_0111 = Chuva de cristais de gelo
 BATTLE_COMMAND_0113 = Labareda
 BATTLE_COMMAND_0115 = Nevasca
-BATTLE_COMMAND_0116 = Suiten Nikkō Amaterasu Yano Shizuishi
+BATTLE_COMMAND_0116 = <ruby=Suiten Nikkō Amaterasu Yano Shizuishi>Água e Céu, Sol de Amaterasu — Pedra que Serena Oito Campos</ruby>
 BATTLE_COMMAND_0117 = Ataque extra
 BATTLE_COMMAND_0118 = Ataque pelas costas
 BATTLE_COMMAND_0119 = Onda de pulso
@@ -203,7 +203,7 @@ BATTLE_COMMAND_0352 = Barragem em espiral
 BATTLE_COMMAND_0353 = Colubrina
 BATTLE_COMMAND_0355 = Resistir à tempestade
 BATTLE_COMMAND_0356 = Converter o tesouro em energia mágica!
-BATTLE_COMMAND_0358 = Golden Wild Hunt
+BATTLE_COMMAND_0358 = <ruby=Golden Wild Hunt>A Corça Dourada e a Noite de Tormenta</ruby>
 BATTLE_COMMAND_0359 = Fogo à vontade!
 BATTLE_COMMAND_0360 = Converter o tesouro em energia mágica!
 BATTLE_COMMAND_0361 = Lançar bomba
@@ -261,7 +261,7 @@ BATTLE_COMMAND_0425 = Disparo triplo
 BATTLE_COMMAND_0426 = Flecha envenenada com teixo
 BATTLE_COMMAND_0427 = Laço de trepadeiras
 BATTLE_COMMAND_0428 = O Rei Sem Rosto
-BATTLE_COMMAND_0434 = Yew Bow
+BATTLE_COMMAND_0434 = <ruby=Yew Bow>Arco da Oração</ruby>
 BATTLE_COMMAND_0435 = CALL DirectAttack
 BATTLE_COMMAND_0436 = CALL SkillBreak
 BATTLE_COMMAND_0439 = Névoa venenosa
@@ -307,7 +307,7 @@ BATTLE_COMMAND_0488 = Trovão de Júpiter
 BATTLE_COMMAND_0489 = Faísca elétrica
 BATTLE_COMMAND_0494 = Adivinha sem resposta
 BATTLE_COMMAND_0497 = Estrelinha dos desejos do fim
-BATTLE_COMMAND_0498 = Queen’s Glass Game
+BATTLE_COMMAND_0498 = <ruby=Queen’s Glass Game>Moto-Perpétuo — Império das Meninas</ruby>
 BATTLE_COMMAND_0499 = Ainda não brinquei o bastante!
 BATTLE_COMMAND_0501 = Presente de aniversário sem nome
 BATTLE_COMMAND_0502 = Soldados, socorro!
@@ -360,7 +360,7 @@ BATTLE_COMMAND_0588 = Erguer a espada em juramento
 BATTLE_COMMAND_0590 = Golpe do juramento
 BATTLE_COMMAND_0591 = Órbita celeste / Alquimia
 BATTLE_COMMAND_0594 = Força diamantina
-BATTLE_COMMAND_0600 = Ni no Uchi Irazu
+BATTLE_COMMAND_0600 = <ruby=Ni no Uchi Irazu>Um Golpe Basta</ruby>
 BATTLE_COMMAND_0610 = Assassin duplo
 BATTLE_COMMAND_0611 = Lança drenante
 BATTLE_COMMAND_0612 = Espinho venenoso
@@ -407,7 +407,7 @@ BATTLE_COMMAND_0660 = Martelo do trovão
 BATTLE_COMMAND_0661 = Martelada
 BATTLE_COMMAND_0664 = Tiro certeiro sem arco
 BATTLE_COMMAND_0665 = Rugido da bravura temerária
-BATTLE_COMMAND_0666 = God Force
+BATTLE_COMMAND_0666 = <ruby=God Force>Cinco Armas do Deus da Guerra</ruby>
 BATTLE_COMMAND_0668 = Ordem de troca de arma / Onipotência
 BATTLE_COMMAND_0669 = Ordem de troca de arma / Manopla
 BATTLE_COMMAND_0670 = Ordem de troca de arma / Sabre
@@ -441,7 +441,7 @@ BATTLE_COMMAND_0710 = Bênção dos espíritos
 BATTLE_COMMAND_0711 = Marca da Távola Redonda
 BATTLE_COMMAND_0712 = Juramento de proteção
 BATTLE_COMMAND_0713 = Fulgores da espada leal
-BATTLE_COMMAND_0714 = Excalibur Galatine
+BATTLE_COMMAND_0714 = <ruby=Excalibur Galatine>Espada Giratória da Vitória</ruby>
 BATTLE_COMMAND_0715 = procedure sanction(30)
 BATTLE_COMMAND_0717 = procedure buff(AT)
 BATTLE_COMMAND_0718 = procedure buff(HL & GD)
@@ -470,7 +470,7 @@ BATTLE_COMMAND_0748 = Ath nGabla
 BATTLE_COMMAND_0749 = Arremesso da lança rubra
 BATTLE_COMMAND_0750 = Primeiro martelo / Destino que perfura o fado
 BATTLE_COMMAND_0751 = Lança do meio / Sina que perfura o veredito
-BATTLE_COMMAND_0752 = Gáe Bolg
+BATTLE_COMMAND_0752 = <ruby=Gáe Bolg>Lança Farpada que Perfura com a Morte</ruby>
 BATTLE_COMMAND_0753 = Reflexo de assalto
 BATTLE_COMMAND_0756 = Onda de choque
 BATTLE_COMMAND_0758 = Garrada
@@ -485,7 +485,7 @@ BATTLE_COMMAND_0770 = Samadhi
 BATTLE_COMMAND_0771 = Palma da misericórdia
 BATTLE_COMMAND_0772 = Ascensão dos pés do Dharma
 BATTLE_COMMAND_0773 = Chakravartin / Ativação
-BATTLE_COMMAND_0774 = Amita Amitabha
+BATTLE_COMMAND_0774 = <ruby=Amita Amitabha>Reencarnação que Retorna ao Uno</ruby>
 BATTLE_COMMAND_0775 = Tempus, edax, rerum,
 BATTLE_COMMAND_0776 = Cogito, ergo, sum,
 BATTLE_COMMAND_0778 = Golpes encadeados
@@ -536,7 +536,7 @@ BATTLE_COMMAND_0919 = Shuriken de Iga
 BATTLE_COMMAND_0920 = Ridill
 BATTLE_COMMAND_0921 = Azoth
 BATTLE_COMMAND_0922 = Arco longo mata-gigantes
-BATTLE_COMMAND_0923 = Rho Seven Aias
+BATTLE_COMMAND_0923 = <ruby=Rho Seven Aias>Sete Anéis que Embalam os Céus Ardentes</ruby>
 BATTLE_COMMAND_0928 = Resíduo
 BATTLE_COMMAND_0933 = Weapon.Drone.Attack();
 BATTLE_COMMAND_0934 = Code.GuardBreak();
@@ -590,7 +590,7 @@ BATTLE_COMMAND_1004 = Rito de expurgo
 BATTLE_COMMAND_1005 = Fervor da fé
 BATTLE_COMMAND_1006 = Preparativos contra a rebelião
 BATTLE_COMMAND_1007 = Sanguis Drain
-BATTLE_COMMAND_1008 = Kazikli Bey
+BATTLE_COMMAND_1008 = <ruby=Kazikli Bey>Fortaleza das Estacas</ruby>
 BATTLE_COMMAND_1009 = Criação de Território / Domínio do Empalamento
 BATTLE_COMMAND_1010 = Falta sangue...
 BATTLE_COMMAND_1011 = Lança que se enrosca

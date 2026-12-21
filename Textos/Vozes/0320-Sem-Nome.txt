@@ -42,14 +42,14 @@ AV_0320_05_0050 = Sangue dos Volsungos, torne-se a ponta da minha flecha.
 AV_0320_05_0051 = Agora, liberto o poder de matar dragões!
 AV_0320_05_0060 = Dê-me a força da flecha que fundou uma nação!
 AV_0320_05_0061 = Arco do herói, atravesse as fileiras inimigas!
-AV_0320_05_0070 = Minha estrutura se retorce em delírio... Caladbolg!
-AV_0320_05_0071 = Retorça-se, espada espiral... Atravesse-o, Caladbolg!
-AV_0320_05_0080 = Crave os dentes,|Hrunting!
+AV_0320_05_0070 = Minha estrutura se retorce em delírio... <ruby=Caladbolg>Falsa Espada Espiral</ruby>!
+AV_0320_05_0071 = Retorça-se, espada espiral... Atravesse-o, <ruby=Caladbolg>Falsa Espada Espiral</ruby>!
+AV_0320_05_0080 = Crave os dentes,|<ruby=Hrunting>Cão de Caça da Planície Rubra</ruby>!
 AV_0320_05_0081 = Corra pelos campos vermelhos, cão de caça escarlate!
 AV_0320_05_0090 = Muralha inexpugnável, proteção de Aias!
 AV_0320_05_0091 = Orgulho de Aias, habite este corpo!
-AV_0320_05_0100 = Sete pétalas, sejam meu escudo! Rho Aias!
-AV_0320_05_0101 = Guardião de Troia, seja meu escudo! Rho Aias!
+AV_0320_05_0100 = Escudo de sete pétalas! <ruby=Rho Aias>Sete Anéis que Embalam os Céus Ardentes</ruby>!
+AV_0320_05_0101 = Escudo de Troia! <ruby=Rho Aias>Sete Anéis que Embalam os Céus Ardentes</ruby>!
 AV_0320_10_0000 = Trace, on...! Com este golpe... acabou!
 AV_0320_11_0000 = Meu corpo é feito de espadas.
 AV_0320_11_0001 = Esse corpo é de ferro e fogo. Não escolhe o campo de batalha.

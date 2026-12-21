@@ -20,7 +20,7 @@ EVENT_01_07_05_0030 = <center>Os participantes serão convocados em ordem.|<cent
 EVENT_01_07_05_0030_00 = Hum. Parece que ainda resta algum tempo|antes da Batalha Decisiva.
 EVENT_01_07_05_0030_01 = <color=RED>Rever o equipamento</color>, <color=RED>repor as provisões</color>,|<color=RED>Reflexo da Alma</color>... Ainda temos o que fazer|antes da Batalha Decisiva.
 EVENT_01_07_05_0030_02 = Assim que estiver tudo pronto,|volte a falar comigo.
-EVENT_01_07_05_0030_03 = Diga, Maestro:|já se preparou para a Batalha Decisiva?
+EVENT_01_07_05_0030_03 = Diga, <ruby=Mestre>Maestro</ruby>:|já se preparou para a Batalha Decisiva?
 EVENT_01_07_05_0030_04 = Já está tudo pronto.<Voice=SC_PLYR_EVENT_01_07_05_0030_04_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_01_07_05_0030_04_B>
 EVENT_01_07_05_0030_05 = Umu. Aguardemos a convocação da organização.
 EVENT_01_07_05_0030_05_00 = Triiiim!|O telefone antigo no quarto começa a tocar do nada.<keywait>||Será que é agora...?
@@ -82,7 +82,7 @@ EVENT_01_07_20_0010 = Hahaha! Escolha inteligente. É assim que se faz!
 EVENT_01_07_21_0010 = Ué? Pra que ficar tão na defensiva? Poxa, somos amigos.|Vai, vou te contar mesmo assim.
 EVENT_01_07_22_0010 = Até fico meio sem jeito de tocar no assunto, mas...
 EVENT_01_07_22_0020 = ... Escuta. Você não topa perder de propósito?
-EVENT_01_07_22_0030 = Pra que desperdiçar? Todo mundo sabe que eu ganho de lavada.|Mesmo assim, vou gastar um tiquinho de energia mágica.
+EVENT_01_07_22_0030 = Pra que desperdiçar? Todo mundo sabe que eu ganho de lavada.|Mesmo assim, vou gastar um tiquinho de <ruby=recurso>energia mágica</ruby>.
 EVENT_01_07_22_0040 = Em combate, o segredo é guardar forças.|Se eu já tenho a vitória garantida,|pra que gastar uma carta à toa?
 EVENT_01_07_22_0050 = Ora, ora! Ouvir isso de você, <color=BLUE>Shinjiii</color>,|que torrou energia mágica a torto e a direito... Que poder de persuasão!
 EVENT_01_07_22_0060 = C-cala a boca! Fica quieta!
@@ -120,7 +120,7 @@ EVENT_01_07_25_0120 = Nós dois somos bandidos, não somos?|A graça de ser band
 EVENT_01_07_25_0130 = Fogos que não estouram não animam ninguém.|Se é bandido como eu, trate de fazer barulho!
 EVENT_01_07_25_0140 = Quem é bandido aqui?!|N-não me põe no mesmo saco que você, sua cabeça de músculo!
 EVENT_01_07_25_0150 = Gostei do desaforo, <color=BLUE>Shinji</color>.|Pra um bandidinho de meia-tigela, você até que leva jeito!
-EVENT_01_07_25_0160 = Se tiver fibra pra bancar o que diz,|você é Mestre pra pôr a mão no tesouro, o Santo Graal.|Vamos lá. Mostre seu melhor!
+EVENT_01_07_25_0160 = Se tiver fibra pra bancar o que diz,|você é Mestre pra pôr a mão no <ruby=tesouro>Santo Graal</ruby>.|Vamos lá. Mostre seu melhor!
 EVENT_01_07_26_0010 = Clanc!|O elevador para com um baque surdo.<keywait>||Pelo visto, enquanto eu ouvia <color=BLUE>Shinji</color>, chegamos ao fim da viagem.
 EVENT_01_07_26_0020 = ... Hunf. Se tivesse se rendido numa boa,|eu até ia te poupar do golpe final.
 EVENT_01_07_26_0030 = Tá bom, você que pediu. Não vou me segurar.|Vou te mostrar o abismo que tem entre nós dois!
@@ -139,18 +139,18 @@ EVENT_01_07_28_0100 = Sorte é a única coisa que eu guardo.|A graça é gastar 
 EVENT_01_07_28_0110 = Ainda mais agora, na reta final.|É a hora da verdade...
 EVENT_01_07_29_0010 = Hunf, até que vocês dão pro gasto.|Comecei a me empolgar. Só um pouquinho.
 EVENT_01_07_29_0020 = <color=BLUE>Rider</color>, prepare o Fantasma Nobre!
-EVENT_01_07_29_0030 = Hahaha! Rumo certo, capitão?|Só me dá um tempinho pra carregar os canhões com energia mágica!
+EVENT_01_07_29_0030 = Hahaha! Rumo certo, capitão?|Só me dá um tempinho pra carregar os canhões com <ruby=munição>energia mágica</ruby>!
 EVENT_01_07_29_0040 = Beleza!|Enquanto isso eu roubo a cena!
 EVENT_01_07_30_0010 = Mas que tiro mixuruca foi esse?!|Você tá a fim de lutar ou não?!
-EVENT_01_07_30_0020 = Vontade eu tenho de sobra. O que me falta é energia mágica.|Foi o máximo que deu.
-EVENT_01_07_30_0030 = Hã? A energia mágica vem de mim, sabia?|Não tem como...
+EVENT_01_07_30_0020 = Vontade eu tenho de sobra. O que me falta é <ruby=combustível>energia mágica</ruby>.|Foi o máximo que deu.
+EVENT_01_07_30_0030 = Hã? A <ruby=recurso>energia mágica</ruby> vem de mim, sabia?|Não tem como...
 EVENT_01_07_30_0040 = Você fez capanga a rodo e saiu atirando sem dó antes da Batalha Decisiva... Vai dizer que não lembra?
 EVENT_01_07_30_0050 = Ah, qual é? A gente torrou tudo com gosto.|E essa emoção de ficar à beira da falência? Vai dizer que não é divertida?
 EVENT_01_07_30_0060 = ... Droga! Tanto faz. Fantasma Nobre não é a única carta que eu tenho!
 EVENT_01_07_31_0010 = Hum. Ora, se não é o fedelho do Shinji the Universe.|Não tem mesmo um pingo de imaginação.
 EVENT_01_07_31_0011 = Francamente, até aqui o Shinji the World?|Esse cara não aprende.
 EVENT_01_07_31_0012 = Eca. De novo os mini Cabeças de Alga.|Já deu, né?!
-EVENT_01_07_31_0020 = Hahaha, <color=BLUE>Shinji</color>! Tá com tempo pra brincar logo agora?|Não quer mandar essa energia mágica pro lado de cá, não?
+EVENT_01_07_31_0020 = Hahaha, <color=BLUE>Shinji</color>! Tá com tempo pra brincar logo agora?|Não quer mandar essa <ruby=combustível>energia mágica</ruby> pro lado de cá, não?
 EVENT_01_07_31_0030 = Isso não é brincadeira. Vou fazer esses dois apanharem tanto|que nunca mais vão abrir a boca pra me desafiar!
 EVENT_01_07_31_0040 = ... Hunf. Ai, ai...
 EVENT_01_07_37_0010 = Já sei! Ei, <color=BLUE>Rider</color>, não dá pra usar aquela coisa?
@@ -228,7 +228,7 @@ EVENT_01_07_53_0042 = Hehehe. Bem feito!|Vamos, <honorific m=meu amo f=minha ama
 EVENT_01_07_54_0010 = O canhão já não é problema.|Resta decidir como atacar...
 EVENT_01_07_54_0011 = Já demos cabo daquele canhão.|E agora, por onde atacamos?
 EVENT_01_07_54_0012 = O canhão era a carta na manga deles. Acabamos com ele.|Qual a próxima jogada?
-EVENT_01_07_54_0020 = O que faremos, Maestro?
+EVENT_01_07_54_0020 = O que faremos, <ruby=Mestre>Maestro</ruby>?
 EVENT_01_07_54_0021 = Mestre, dê a ordem!
 EVENT_01_07_54_0022 = E aí, <honorific m=meu amo f=minha ama>, o que vamos fazer?
 EVENT_01_07_55_0010 = Hum. Mas o navio continua intacto.|Não me parece sensato desafiar <color=BLUE>Rider</color> no próprio convés...
@@ -441,7 +441,7 @@ EVENT_01_07_70_0261_00 = O <color=BLUE><servant_rank></color> deixa escapar aque
 EVENT_01_07_70_0262 = E meus olhos não me enganaram.|Essas lágrimas no seu rosto são a prova da beleza da sua alma e da sua bondade, <honorific m=meu amo f=minha ama>.
 EVENT_01_07_70_0270 = Bom, quando enfim me invocaram,|encontrei um Mestre com cara de quem não sabia onde estava e sem um pingo de energia.
 EVENT_01_07_70_0272 = ... Será que sou uma pessoa gentil? Foi por bondade que chorei?<keywait>||Não sei, mas ouvir a <color=BLUE><servant_rank></color> me acalmou.
-EVENT_01_07_70_0290 = Umu. Ainda tem muito que aprender até eu poder dizer com orgulho que é meu Maestro.|A luta mal começou.
+EVENT_01_07_70_0290 = Umu. Ainda tem muito que aprender até eu poder dizer com orgulho que é meu <ruby=Mestre>Maestro</ruby>.|A luta mal começou.
 EVENT_01_07_70_0291 = Desculpe. Falei como se houvesse algo mais aí.|... História antiga só dá sono.|Concentre-se no que tem pela frente.
 EVENT_01_07_70_0292 = Na Guerra do Santo Graal, perdeu, acabou.|Então vamos lutar lado a lado até o fim, pra sair com vida.
 EVENT_01_07_70_0300 = Pois bem. Quando você provar seu valor em combate,|revelarei meu Nome Verdadeiro.

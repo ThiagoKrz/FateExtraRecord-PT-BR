@@ -41,6 +41,6 @@ AV_0340_11_0010_5 = Foi mal, mas esta aqui... não erra nunca!
 AV_0340_12_0010 = Hora de usar meu trunfo...!
 AV_0340_12_0020 = Esse coração...
 AV_0340_12_0030 = é meu!
-AV_0340_12_0040 = Gáe Bolg!!
+AV_0340_12_0040 = <ruby=Gáe Bolg>Lança Farpada que Perfura com a Morte</ruby>!!
 BV_0340_00_0060 = Haha, tô com pena de vocês.
 BV_0340_00_0061 = Deixo os detalhes do apoio por sua conta!

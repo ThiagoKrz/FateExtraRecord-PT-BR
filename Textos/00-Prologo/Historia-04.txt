@@ -27,7 +27,7 @@ EVENT_00_04_06_0070_06_03 = Ficar na sala<Voice=SC_PLYR_EVENT_00_04_06_0070_06_0
 EVENT_00_04_06_0070_06_04 = Estremeço com a escolha que fiz.<keywait>||O medo e a ansiedade me invadem.<keywait>||Mas, ao mesmo tempo, sinto nascer em mim,|sabe-se lá de onde, uma mistura de expectativa, euforia e até uma pontinha de superioridade.<keywait>||A custo, consigo mover as pernas.|Primeiro, sair desta sala...!
 EVENT_00_04_06_0100 = Ei! O que você tá fazendo?!
 EVENT_00_04_06_0110 = Para de ficar aí de bobeira! Vamos dar o fora daqui, anda!
-EVENT_00_04_06_0110_00 = A voz do meu amigo <color=BLUE>Touma</color> ressoa nos meus ouvidos.<keywait>||É isso mesmo. Não posso continuar aqui, nessa mesma rotina.<keywait>||Ainda não entendi a situação. Não faço ideia do que está acontecendo|nem do que vai acontecer daqui em diante.<keywait>||Mesmo assim...
+EVENT_00_04_06_0110_00 = A voz do meu <color=BLUE><ruby=Touma>amigo</ruby></color> ressoa nos meus ouvidos.<keywait>||É isso mesmo. Não posso continuar aqui, nessa mesma rotina.<keywait>||Ainda não entendi a situação. Não faço ideia do que está acontecendo|nem do que vai acontecer daqui em diante.<keywait>||Mesmo assim...
 EVENT_00_04_06_0110_00_00 = Vamos.<keywait>||Não posso trair esse despertar...!
 EVENT_00_04_06_0140 = Vamos dar o fora daqui! Vem atrás de mim!
 EVENT_00_04_06_0140_00 = Acho que não é por aqui que eu devo ir.<keywait>||Preciso alcançar o <color=BLUE>Touma</color>. Ele subiu a escada!
@@ -74,7 +74,7 @@ EVENT_00_04_20_0100 = Bom, até que faz sentido. Pra começo de conversa, a gent
 EVENT_00_04_20_0110 = Depois da aula, você saía pela porta da frente e, quando via, já tava na sala, né?|Toda manhã eu te via dormindo na carteira.
 EVENT_00_04_20_0120 = É que a gente nunca voltava pra casa. Chegava na porta e pronto, o dia acabava.|Aí era só recomeçar na sala de aula.
 EVENT_00_04_20_0130 = Pra entrar num ciberespaço de alto nível,|você sincroniza por completo a sua consciência|com o seu avatar na rede...
-EVENT_00_04_20_0140 = Qualquer hacker do nível de um <ruby=Wizard>Mago</ruby> vive|fazendo isso. Só que aqui a coisa é bem diferente. O lado|virtual tomou conta do lado real...
+EVENT_00_04_20_0140 = Qualquer hacker do nível de um <ruby=Wizard>Mago</ruby> vive|fazendo isso. Só que aqui a coisa é bem diferente. O lado|<ruby=ON>virtual</ruby> tomou conta do lado <ruby=OFF>real</ruby>...
 EVENT_00_04_20_0150 = E você, sabe como fazer logout?|Sabe como tá o seu corpo de carne e osso?
 EVENT_00_04_20_0160 = Logout? Corpo de carne e osso?<keywait>||O <color=BLUE>Touma</color> dispara um termo estranho atrás do outro.<keywait>||Não entendo nada do que ele diz.|Do que é que ele está falando...?
 EVENT_00_04_20_0170 = A gente se mata pelo <color=RED>Santo Graal</color>, que realiza|qualquer desejo. As preliminares são aqui na escola.|E é por aqui que se entra no torneio.
@@ -83,7 +83,7 @@ EVENT_00_04_20_0190 = Somos inimigos até a morte.
 EVENT_00_04_20_0200 = Entendeu? Então...
 EVENT_00_04_20_0210 = Quanto menos rivais no meu caminho daqui pra frente, melhor.|... Não acha?
 EVENT_00_04_21_0010 = ... Acordo de novo.<keywait>||Parece que, depois da queda, voltei ao ponto de partida, dentro da escola.<keywait>||Sacudo a cabeça para não perder a consciência.
-EVENT_00_04_21_0020 = Não consigo tirar da cabeça a mudança repentina do meu amigo <color=BLUE>Touma</color>.|As palavras que ele disse.<keywait>||Ainda não entendi o que houve, mas preciso voltar ao terraço.<keywait>||Preciso ver com meus próprios olhos qual é a verdade...
+EVENT_00_04_21_0020 = Não consigo tirar da cabeça a mudança repentina do meu <color=BLUE><ruby=Touma>amigo</ruby></color>.|As palavras que ele disse.<keywait>||Ainda não entendi o que houve, mas preciso voltar ao terraço.<keywait>||Preciso ver com meus próprios olhos qual é a verdade...
 EVENT_00_04_23_0010 = Chego ao terraço da escola e subo a longa escada até o fim.<keywait>||Mas nem sinal do <color=BLUE>Touma</color>.<keywait>||Diante de mim há uma porta. Aonde será que ela leva...?
 EVENT_00_04_32_0010 = Diante de mim se estende um espaço sem vida.<keywait>||Faz frio. Há no ar uma tensão tão aguda que chega a rasgar a pele.<keywait>||Que lugar é este...?
 EVENT_00_04_32_0010_00 = <center>Mais alguém aspira ao posto de Mestre.|<center>Parabéns por chegar até aqui.

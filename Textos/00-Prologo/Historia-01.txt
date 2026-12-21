@@ -180,7 +180,7 @@ EVENT_00_01_53_0040 = Então aquela é a <color=BLUE>Rani</color>...<keywait>||T
 EVENT_00_01_53_0050 = "Os seus astros têm um alinhamento muito interessante", é...?
 EVENT_00_01_53_0060 = Ei, ei, isso aí não é uma daquelas coisas que vivem acontecendo nos mangás e nos animes?
 EVENT_00_01_53_0070 = Sabe quando, sem motivo nenhum, alguém diz que achou você interessante, que foi com a sua cara,|e aí você ganha um tratamento todo especial?
-EVENT_00_01_53_0080 = Isso! Tipo "O Chappy, meu cachorro, não vai com a cara de ninguém, mas, por algum motivo, com você...". É disso que eu tô falando!
+EVENT_00_01_53_0080 = Isso! Tipo "Meu <ruby=Chappy>cachorro</ruby> não vai com a cara de ninguém, mas, por algum motivo, com você...". É disso que eu tô falando!
 EVENT_00_01_53_0090 = Hã? Até parece que iam dar a essa figura aí tratamento de protagonista! Foi só coincidência, coincidência!
 EVENT_00_01_53_0100 = Bom, de qualquer jeito,|deu pra ver a <color=BLUE>Rani</color> também.|É disso que eu tô falando! Mandou bem, clube de jornalismo!
 EVENT_00_01_53_0100_00 = <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color>. Pronto, conseguimos ver as duas.
@@ -235,6 +235,6 @@ EVENT_00_01_66_0010_02 = A vida escolar é repleta de experiências que só se p
 EVENT_00_01_66_0010_03 = Quanto a você...
 EVENT_00_01_66_0010_04 = O problema é que ainda não sei bem|de que lado você está.|Vejo que ainda preciso apurar meu olhar.
 EVENT_00_01_66_0010_05 = Perdoe a indelicadeza. Parece que tenho uma queda por coisas instáveis. Acho isso fascinante.
-EVENT_00_01_66_0010_06 = As palavras inesperadas do aluno novo, o <color=BLUE>Leo</color>, me pegam de surpresa.<keywait>||De que lado?|Fascinante?|Instável?<keywait>||Do que é que ele está falando...?
+EVENT_00_01_66_0010_06 = O que o <color=BLUE><ruby=Leo>aluno novo</ruby></color> diz de repente me pega de surpresa.<keywait>||De que lado?|Fascinante?|Instável?<keywait>||Do que é que ele está falando...?
 EVENT_00_01_66_0010_07 = Claro que ainda não sei o que o futuro nos reserva.|Mas...
 EVENT_00_01_66_0010_08 = Tenho a impressão de que vou encontrar você de novo.

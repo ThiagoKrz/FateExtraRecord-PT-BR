@@ -2,7 +2,7 @@ SERVANT_FAV_0005_0060_11 = Hum. Mais uma vez, viemos parar bem longe do caminho.
 SERVANT_FAV_0005_0060_12 = ...Ah, já sei. Quer esquecer a luta por um momento e conversar comigo, não é?|E então, Maestro, acertei em cheio?
 SERVANT_FAV_0005_0060_13 = É, mais ou menos.<Voice=SC_PLYR_SERVANT_FAV_0005_0060_13_A>|Não, não é isso.<Voice=SC_PLYR_SERVANT_FAV_0005_0060_13_B>
 SERVANT_FAV_0005_0060_14 = Hum, é mesmo? ...Que falta de graça.
-SERVANT_FAV_0005_0060_15 = Mestre, não precisa fazer cerimônia. Se mudar de ideia, volte aqui.
+SERVANT_FAV_0005_0060_15 = <ruby=Mestre>Maestro</ruby>, não precisa fazer cerimônia. Se mudar de ideia, volte aqui.
 SERVANT_FAV_0005_0060_16 = Hehe. Mas que Maestro incorrigível.|Bem, se é o que deseja, aceito o desafio.|Então vamos conversar um pouco.
 SERVANT_FAV_0005_0061_11 = O que houve, Mestre?|De novo, viemos parar bem longe do caminho.|Não me diga que se perdeu?
 SERVANT_FAV_0005_0061_12 = Bom, é uma sorte que não haja inimigos por perto.|Que tal fazermos uma pausa e conversarmos um pouco?

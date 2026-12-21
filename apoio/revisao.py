@@ -47,6 +47,62 @@ PARES={
     ('魔術師','ウィザード'):{('Wizard','Mago'),('Wizard','Maga'),('Wizards','Magos'),('Wizards','Magas')},
     ('最上級のハッカー','ウィザード'):{('Wizard','Hacker de Primeira Classe')},
     ('視力','ひかり'):{('luz','visão')},
+    ('霊子虚構世界','ＳＥ．ＲＡ．ＰＨ'):{('SE.RA.PH','Mundo Virtual de Spiritrons')},
+    ('霊子虚構世界','セラフ'):{('SE.RA.PH','Mundo Virtual de Spiritrons')},
+    ('猶予期間','モラトリアム'):{('Moratorium','período de preparação'),('Moratorium','Período de preparação')},
+    ('暗号鍵','トリガーキー'):{('Trigger Key','Chave Criptográfica')},
+    ('１つ目の暗号鍵','プライマリトリガー'):{('Primary Trigger','primeira Chave Criptográfica')},
+    ('２つ目の暗号鍵','セカンダリトリガー'):{('Secondary Trigger','segunda Chave Criptográfica')},
+    ('犬','チャッピー'):{('Chappy','cachorro')},
+    ('友人','トウマ'):{('Touma','amigo')},
+    ('転校生','レオ'):{('Leo','aluno novo')},
+    ('あの男','シンジ'):{('Shinji','aquele sujeito')},
+    ('奏者','マスター'):{('Mestre','Maestro')},
+    ('閨の準備','ベッドメイク'):{('arrumo a cama','preparo o leito')},
+    ('正体','なまえ'):{('nome','identidade')},
+    ('魔術師','メイガス'):{('Magus','Mago'),('Magi','Magos')},
+    ('魔術師','ハッカー'):{('hacker','Mago'),('hackers','Magos')},
+    ('魔術師','キャスター'):{('Caster','Mago')},
+    ('現代の魔術','ハッキング'):{('hacking','magia moderna')},
+    ('最先端の魔術','ハッキング'):{('hacking','magia de ponta')},
+    ('電脳','オン'):{('ON','virtual')},
+    ('現実','オフ'):{('OFF','real')},
+    ('聖杯','ムーンセル'):{('Moon Cell','Santo Graal')},
+    ('電脳死','ゲームオーバー'):{('GAME OVER','morte digital')},
+    ('失格','ゲームオーバー'):{('GAME OVER','desclassificação')},
+    ('やり直し','コンテニュー'):{('CONTINUE','tentar de novo')},
+    ('聖杯戦争','ころしあい'):{('matança','Guerra do Santo Graal')},
+    ('聖杯戦争','このゲーム'):{('este jogo','Guerra do Santo Graal')},
+    ('聖杯戦争','たたかい'):{('batalha','Guerra do Santo Graal')},
+    ('聖杯','オタカラ'):{('tesouro','Santo Graal')},
+    ('シンジの天才的な壁','シンジ・ザ・ジーニアスウォール'):{('Shinji the Genius Wall','Muralha Genial do Shinji')},
+    ('お宝','まりょく'):{('energia mágica','tesouro')},
+    ('魔力','ねんりょう'):{('combustível','energia mágica')},
+    ('魔力','タマ'):{('munição','energia mágica')},
+    ('魔力','リソース'):{('recurso','energia mágica')},
+    # Fantasmas Nobres. A mesma base pode ter leituras diferentes.
+    ('無限の剣製','アンリミテッド・ブレイドワークス'):{('Unlimited Blade Works','Criação Infinita de Espadas')},
+    ('刺し穿つ死棘の槍','ゲイ・ボルク'):{('Gáe Bolg','Lança Farpada que Perfura com a Morte')},
+    ('熾天覆う七つの円環','ロー・アイアス'):{('Rho Aias','Sete Anéis que Embalam os Céus Ardentes')},
+    ('熾天覆う七つの円環','ロー・セブン・アイアス'):{('Rho Seven Aias','Sete Anéis que Embalam os Céus Ardentes')},
+    ('熾天覆う五つの円環','ロー・ファイブ・アイアス'):{('Rho Five Aias','Cinco Anéis que Embalam os Céus Ardentes')},
+    ('招き蕩う黄金劇場','アエストゥス・ドムス・アウレア'):{('Aestus Domus Aurea','Teatro Dourado da Sedução')},
+    ('黄金鹿と嵐の夜','ゴールデン・ワイルドハント'):{('Golden Wild Hunt','A Corça Dourada e a Noite de Tormenta')},
+    ('祈りの弓','イー・バウ'):{('Yew Bow','Arco da Oração')},
+    ('永久機関・少女帝国','クイーンズ・グラスゲーム'):{('Queen’s Glass Game','Moto-Perpétuo — Império das Meninas')},
+    ('血の姉妹','プルート・ディ・シェヴェスタァ'):{('Blut die Schwester','Irmãs de Sangue')},
+    ('无二打','にのうちいらず'):{('Ni no Uchi Irazu','Um Golpe Basta')},
+    ('軍神五兵','ゴッド・フォース'):{('God Force','Cinco Armas do Deus da Guerra')},
+    ('軍神五兵','ゴッドフォース'):{('God Force','Cinco Armas do Deus da Guerra')},
+    ('転輪する勝利の剣','エクスカリバー・ガラティーン'):{('Excalibur Galatine','Espada Giratória da Vitória')},
+    ('転輪する勝利の剣','ガラティーン'):{('Galatine','Espada Giratória da Vitória')},
+    ('串刺城塞','カズィクル・ベイ'):{('Kazikli Bey','Fortaleza das Estacas')},
+    ('一に還る転生','アミタ・アミターバ'):{('Amita Amitabha','Reencarnação que Retorna ao Uno')},
+    ('童女謳う華の帝政','ラウス・セント・クラウディウス'):{('Laus Saint Claudius','Império em Flor que a Donzela Canta')},
+    ('赤原猟犬','フルンディング'):{('Hrunting','Cão de Caça da Planície Rubra')},
+    ('偽・螺旋剣','カラドボルグⅡ'):{('Caladbolg II','Falsa Espada Espiral')},
+    ('偽・螺旋剣','カラドボルグ'):{('Caladbolg','Falsa Espada Espiral')},
+    ('水天日光天照八野鎮石','すいてんにっこうあまてらすやのしずいし'):{('Suiten Nikkō Amaterasu Yano Shizuishi','Água e Céu, Sol de Amaterasu — Pedra que Serena Oito Campos')},
 }
 
 def pares_jp(jp):
@@ -67,6 +123,9 @@ def mapa_rubis():
     return resultado
 
 def sem_rubis(k,t):
+    # Nesses dois textos 霊子虚構世界 vem sem leitura no JP.
+    if k in ('MINIGAME_TEXT_0001','EVENT_06_05_32_0040_152') and t and 'Mundo Virtual de Spiritrons' not in t:
+        return None
     esperados=mapa_rubis().get(k,())
     if not esperados and '<ruby' not in t and '</ruby' not in t:return t
     pares=RUBI.findall(t)

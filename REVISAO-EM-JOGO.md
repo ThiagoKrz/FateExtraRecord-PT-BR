@@ -60,6 +60,23 @@ Escolha **Rubi no PT-BR** para ver as falas já marcadas. Em **Rubi no JP**, con
 | O mesmo termo no plural | `<ruby=Wizards>Magos</ruby>` ou `<ruby=Wizards>Magas</ruby>` |
 | 最上級のハッカー com leitura ウ ィ ザ ー ド | `<color=RED><ruby=Wizard>Hacker de Primeira Classe</ruby></color>` |
 | 視力 com leitura ひかり | `<ruby=luz>visão</ruby>` |
+| 霊子虚構世界 com leitura ＳＥ．ＲＡ．ＰＨ ou セラフ | `<ruby=SE.RA.PH>Mundo Virtual de Spiritrons</ruby>` |
+| 猶予期間 com leitura モラトリアム | `<ruby=Moratorium>período de preparação</ruby>` (maiúscula no início da frase) |
+| 暗号鍵 com leitura トリガーキー | `<ruby=Trigger Key>Chave Criptográfica</ruby>` |
+| １つ目の暗号鍵 com leitura プライマリトリガー | `<ruby=Primary Trigger>primeira Chave Criptográfica</ruby>` |
+| ２つ目の暗号鍵 com leitura セカンダリトリガー | `<ruby=Secondary Trigger>segunda Chave Criptográfica</ruby>` |
+| 魔術師 conforme a leitura | `<ruby=Magus>Mago</ruby>`, `<ruby=Magi>Magos</ruby>`, `<ruby=Caster>Mago</ruby>` ou `<ruby=hacker>Mago</ruby>` |
+| 犬 com leitura チャッピー | `<ruby=Chappy>cachorro</ruby>` |
+| 奏者 com leitura マスター | `<ruby=Mestre>Maestro</ruby>` |
+| 無限の剣製 | `<ruby=Unlimited Blade Works>Criação Infinita de Espadas</ruby>` |
+| 刺し穿つ死棘の槍 | `<ruby=Gáe Bolg>Lança Farpada que Perfura com a Morte</ruby>` |
+| 熾天覆う七つの円環 com leitura ロー・アイアス | `<ruby=Rho Aias>Sete Anéis que Embalam os Céus Ardentes</ruby>` |
+
+Em **NPC_01_0442_0030**, o ordinal fica fora da leitura. Escreva `segunda <ruby=Trigger Key>Chave Criptográfica</ruby>`. O título **Mundo Virtual de Spiritrons** mantém as maiúsculas mesmo sem rubi em MINIGAME_TEXT_0001. Preserve “mundo virtual” quando for uma descrição comum.
+
+Para Fantasmas Nobres, traduza o significado da base e mantenha a grafia do Nome Verdadeiro na leitura. Confira se o JP usa Rho Aias, Rho Five Aias ou Rho Seven Aias. Se o original só trouxer o nome, preserve o nome sozinho. Consulte os pares em `apoio/revisao.py`.
+
+Para **Tamamo**, preserve `<honorific m=meu amo f=minha ama>` e suas flexões. Não envolva o seletor em rubi. Em EVENT_00_05_47_0012 mantenha “O Mestre aqui é você” e “A Mestra aqui é você”.
 
 Mantenha cor, centralização, pausas e voz nas posições exigidas pelo EN. Deixe a pontuação fora do rubi. O painel confere os pares pelo japonês de cada ID. Uma ocorrência de “Wizard” sozinha não basta. Para o apelido da Fujimura, escreva Tigresa, inclusive “Tigr...” ao interromper. Para o nome em 大河, use Taiga.
 

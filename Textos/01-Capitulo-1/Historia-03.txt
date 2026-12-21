@@ -43,7 +43,7 @@ EVENT_01_03_09_0010 = Enquanto ando pela igreja, vejo a <color=BLUE>Tohsaka</col
 EVENT_01_03_09_0020 = Uma reunião secreta num lugar destes?|Hum, que interessante.
 EVENT_01_03_09_0021 = Ora, parece que estão tratando|de um assunto bem particular.
 EVENT_01_03_09_0022 = Mikon!|Minhas orelhinhas de raposa captaram um sinal!|É a nossa chance de conseguir informações!
-EVENT_01_03_09_0030 = Nunca se sabe o que pode surgir dessa conversa.|Vamos ficar de ouvidos atentos por um instante.|De acordo, Maestro?
+EVENT_01_03_09_0030 = Nunca se sabe o que pode surgir dessa conversa.|Vamos ficar de ouvidos atentos por um instante.|De acordo, <ruby=Mestre>Maestro</ruby>?
 EVENT_01_03_09_0031 = Vamos escutar um pouco o que eles dizem. De acordo?
 EVENT_01_03_09_0032 = <honorific m=Meu amo f=Minha ama>, vamos ouvir a conversa dos dois às escondidas, como quem não quer nada.|... Tudo bem, né?
 EVENT_01_03_09_0040 = Entendi.<Voice=SC_PLYR_EVENT_01_03_09_0040_A>|... É feio ouvir a conversa dos outros.<Voice=SC_PLYR_EVENT_01_03_09_0040_B>
@@ -149,7 +149,7 @@ EVENT_01_03_23_0010 = É mesmo? Ótimo. Parece ter havido uma falha na devoluç�
 EVENT_01_03_24_0010 = Entendo. Mas terá de se acostumar.|Parece ter havido uma falha na devolução das suas memórias,|mas agora já não é possível interromper a guerra.
 EVENT_01_03_25_0010 = ... É uma boa oportunidade.|Vou lhe apresentar as instalações da igreja,|a base de vocês.
 EVENT_01_03_25_0020 = Primeiro, a <color=RED>biblioteca</color>. É um local criado para facilitar|o acesso aos dados arquivados pela SE.RA.PH...
-EVENT_01_03_25_0030 = O que vê são livros enfileirados, mas o conteúdo é um conjunto de dados digitais. Ao pegar um livro,|você usa suas habilidades de hacker para acessar esses dados.
+EVENT_01_03_25_0030 = O que vê são livros enfileirados, mas o conteúdo é um conjunto de dados digitais. Ao pegar um livro,|você usa suas habilidades de <ruby=hacker>Mago</ruby> para acessar esses dados.
 EVENT_01_03_25_0040 = Em seguida, a <color=RED>enfermaria</color>.|É onde os Mestres recebem tratamento|em caso de imprevistos.
 EVENT_01_03_25_0050 = No dia a dia, é no My Room que recupera as forças.|A enfermaria é de uso exclusivo dos Mestres|e só atende emergências.
 EVENT_01_03_25_0060 = A igreja também tem um <color=RED>jardim botânico</color>.|De pouco serve em combate, mas...
@@ -165,7 +165,7 @@ EVENT_01_03_26_0020 = Por favor.<Voice=SC_PLYR_EVENT_01_03_26_0020_A>|Já entend
 EVENT_01_03_27_0010 = Entendo. Se precisar de uma explicação,|fale comigo de novo.
 EVENT_01_03_28_0010 = Entendo. Então vou explicar mais uma vez|as instalações da igreja.
 EVENT_01_03_28_0020 = Primeiro, a <color=RED>biblioteca</color>. É um local criado para facilitar|o acesso aos dados arquivados pela SE.RA.PH...
-EVENT_01_03_28_0030 = O que vê são livros enfileirados, mas o conteúdo é um conjunto de dados digitais. Ao pegar um livro,|você usa suas habilidades de hacker para acessar esses dados.
+EVENT_01_03_28_0030 = O que vê são livros enfileirados, mas o conteúdo é um conjunto de dados digitais. Ao pegar um livro,|você usa suas habilidades de <ruby=hacker>Mago</ruby> para acessar esses dados.
 EVENT_01_03_28_0040 = Em seguida, a <color=RED>enfermaria</color>.|É onde os Mestres recebem tratamento|em caso de imprevistos.
 EVENT_01_03_28_0050 = No dia a dia, é no My Room que recupera as forças.|A enfermaria é de uso exclusivo dos Mestres|e só atende emergências.
 EVENT_01_03_28_0060 = A igreja também tem um <color=RED>jardim botânico</color>.|De pouco serve em combate, mas...
@@ -222,7 +222,7 @@ EVENT_01_03_36_0120 = O que houve com o mundo real?<Voice=SC_PLYR_EVENT_01_03_36
 EVENT_01_03_37_0010 = Ah, é, você perdeu a memória.|De certa forma, até invejo você por não conhecer o inferno que é a realidade.
 EVENT_01_03_38_0010 = Opa, não foi nada. Responder a uma pergunta com outra...|Pelo visto, você ainda tá dormindo em pé, como sempre.
 EVENT_01_03_39_0010 = Olha só! Até que você entende das coisas, hein?|Quando essa luta acabar,|posso até brincar com você de novo!
-EVENT_01_03_40_0010 = Mas, deixando isso pra lá,|amanhã é o quarto dia do período de preparação, né?|Ouvi dizer que no quarto dia abre um andar novo.
+EVENT_01_03_40_0010 = Mas, deixando isso pra lá,|amanhã é o quarto dia do <ruby=Moratorium>período de preparação</ruby>, né?|Ouvi dizer que no quarto dia abre um andar novo.
 EVENT_01_03_40_0020 = Amanhã vou fazer você se divertir bastante.|Pode ir se animando!
 EVENT_01_03_41_0010 = Ouvi dizer que os japoneses eram muito educados,|mas pelo visto isso varia de pessoa para pessoa.
 EVENT_01_03_41_0020 = Cabe a cada um decidir se acredita ou não em algo.|E, naturalmente, há também quem prefira viver sem acreditar em coisa alguma. Contudo...
@@ -290,7 +290,7 @@ EVENT_01_03_46_0010 = E então, Maestro?|Vamos nos recolher por hoje?
 EVENT_01_03_46_0010_00 = Descansar.<Voice=SC_PLYR_EVENT_01_03_46_0010_00_A>|Ainda não.<Voice=SC_PLYR_EVENT_01_03_46_0010_00_B>
 EVENT_01_03_46_0011 = Que foi, Mestre? Vai descansar agora?
 EVENT_01_03_46_0012 = O que foi, <honorific m=meu amo f=minha ama>?|Vai se recolher por hoje?
-EVENT_01_03_47_0010 = Concordo com <color=BLUE><servant_name></color> e me sento na cama.<keywait>||Amanhã é o quarto dia. Enfim chegamos à metade do período de preparação.|Melhor descansar bem hoje.<keywait>||Então...
+EVENT_01_03_47_0010 = Concordo com <color=BLUE><servant_name></color> e me sento na cama.<keywait>||Amanhã é o quarto dia. Enfim chegamos à metade do <ruby=Moratorium>período de preparação</ruby>.|Melhor descansar bem hoje.<keywait>||Então...
 EVENT_01_03_47_0011 = Concordo com <color=BLUE><servant_name></color>|e me sento na cama.<keywait>||Será que <color=BLUE><servant_name></color>|vai dormir na cadeira outra vez?<keywait>||Por mais que ele seja meu Servo, não me parece justo ficar com a única cama.<keywait>||Nesse caso...
 EVENT_01_03_47_0012 = Concordo com <color=BLUE><servant_name></color> e me sento na cama.<keywait>||Será que <color=BLUE><servant_name></color> vai se sentar ao meu lado e me ver dormir outra vez?<keywait>||Assim fica difícil pegar no sono. Por mais que eu seja <honorific m=o Mestre f=a Mestra> e ela, meu Servo, não me parece justo ficar com a única cama.<keywait>||Nesse caso...
 EVENT_01_03_47_0020 = Dormir na cama.<Voice=SC_PLYR_EVENT_01_03_47_0020_A>|Dormir no chão.<Voice=SC_PLYR_EVENT_01_03_47_0020_B>

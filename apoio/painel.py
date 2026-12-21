@@ -88,7 +88,7 @@ def salvar(k,prev,t):
     if rel.startswith('Imagens/'):
         if '\n' in t:raise ValueError('O rótulo da imagem ocupa uma só linha.')
     elif sem_rubis(k,t) is None:
-        raise ValueError('Confira o rubi pelo JP. Use <ruby=Wizard>Mago</ruby>, Maga, Magos ou Magas (Wizards no plural), Hacker de Primeira Classe ou <ruby=luz>visão</ruby>, conforme a fala.')
+        raise ValueError('Confira a grafia, a leitura e a ordem dos rubis pelo JP. Para 霊子虚構世界, use Mundo Virtual de Spiritrons. Consulte a tabela em REVISAO-EM-JOGO.md. Mantenha as cores por fora e a pontuação depois de </ruby>.')
     elif sem_tratamentos(k,t) is None:
         raise ValueError('Preserve os tratamentos da Tamamo com as duas variantes, na ordem original.')
     elif not compativel(k,t,*meta[k][1:]):

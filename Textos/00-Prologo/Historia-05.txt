@@ -115,7 +115,7 @@ EVENT_00_05_17_0020 = Ah, já sei! Quer repassar as informações, né?|Se fizer
 EVENT_00_05_17_0030 = Por favor<Voice=SC_PLYR_EVENT_00_05_17_0030_A>|... Pode deixar, já sei<Voice=SC_PLYR_EVENT_00_05_17_0030_B>
 EVENT_00_05_18_0010 = Um Servo é um <color=RED>Espírito Heroico do passado</color> invocado pra dar a vitória ao seu Mestre nesta Guerra do Santo Graal.
 EVENT_00_05_18_0020 = Quem se destaca em vida como herói ou grande figura|da história e é reverenciado pelas gerações seguintes|se torna um Espírito Heroico.
-EVENT_00_05_18_0030 = Pois então, com o poder do Santo Graal, a Moon Cell,|dá pra recriar esses Espíritos Heroicos em formato digital.|É isso que são os Servos deste mundo.
+EVENT_00_05_18_0030 = Pois então, com o poder do <ruby=Moon Cell>Santo Graal</ruby>,|dá pra recriar esses Espíritos Heroicos em formato digital.|É isso que são os Servos deste mundo.
 EVENT_00_05_18_0040 = E aí?|Já dá pra imaginar que tipo de herói pode virar Servo?
 EVENT_00_05_18_0050 = ... Tipo Tokugawa Ieyasu?<Voice=SC_PLYR_EVENT_00_05_18_0050_A>|Alguém como Napoleão?<Voice=SC_PLYR_EVENT_00_05_18_0050_B>|Que tal Francisco Xavier?<Voice=SC_PLYR_EVENT_00_05_18_0050_C>|Não sei<Voice=SC_PLYR_EVENT_00_05_18_0050_D>
 EVENT_00_05_18_0051 = ... Tipo Oda Nobunaga?<Voice=SC_PLYR_EVENT_00_05_18_0051_A>|Alguém como Jeanne d'Arc?<Voice=SC_PLYR_EVENT_00_05_18_0051_B>|Que tal Francisco Xavier?<Voice=SC_PLYR_EVENT_00_05_18_0051_C>|Não sei<Voice=SC_PLYR_EVENT_00_05_18_0051_D>
@@ -136,7 +136,7 @@ EVENT_00_05_22_0030_00 = Nossa, que resposta seca! Mas deixa disso, vai.|É bom 
 EVENT_00_05_24_0010 = Bom, vamos usar nossos Servos pra lutar até a morte,|mas sem perder a amizade, hein?|Afinal, foi pra isso que a gente veio até aqui.
 EVENT_00_05_24_0020 = Sou a <color=BLUE>Kiriko Arkham</color>. Na minha modesta opinião,|a grande favorita ao título, a mulher mais perto do Santo Graal.|Prazer em te conhecer!
 EVENT_00_05_25_0010 = Um Servo é um <color=RED>Espírito Heroico do passado</color> invocado pra dar a vitória ao seu Mestre nesta Guerra do Santo Graal.
-EVENT_00_05_25_0020 = Pois então, com o poder do Santo Graal, a Moon Cell, dá pra recriar esses Espíritos Heroicos em formato digital. É isso que são os Servos deste mundo.
+EVENT_00_05_25_0020 = Pois então, com o poder do <ruby=Moon Cell>Santo Graal</ruby>, dá pra recriar esses Espíritos Heroicos em formato digital. É isso que são os Servos deste mundo.
 EVENT_00_05_25_0030 = E quem invoca um Servo e passa a comandá-lo|é o que a gente chama de Mestre.|Ou seja, você.
 EVENT_00_05_25_0040 = Aposto que você tá com um monte de preocupações,|mas eu também tô cheia de dúvidas.|Acho que é só ir pegando o jeito aos poucos!
 EVENT_00_05_26_0010 = Ah! Você!|Você era da minha turma, né?
@@ -167,11 +167,11 @@ EVENT_00_05_30_0060 = C-cala a boca! Eu também erro de vez em quando, tá?|E pa
 EVENT_00_05_30_0070 = A <color=BLUE>Tohsaka Rin</color> fica com o rosto vermelho enquanto conversa com alguém que não consigo ver.<keywait>||Se está aqui, ela também deve ser uma das participantes.|Imagino que esteja conversando com um desses tais Servos.<keywait>||Mas o que será que ela quis dizer com "examinar o personagem"...?
 EVENT_00_05_30_0080 = É vício da profissão. Não tem outro <color=RED>mundo virtual</color>|com modelos de personagens tão detalhados assim.|Que hacker eu seria se não fosse investigar?
 EVENT_00_05_30_0090 = E, cá entre nós, você também não ajuda.|Como é que um Mestre chama tão pouca atenção quanto um figurante qualquer?
-EVENT_00_05_30_0100 = Mesmo sem chamar a atenção, se conseguiu entrar na <color=RED>SE.RA.PH</color>, deve ter bastante talento como hacker, não é?
+EVENT_00_05_30_0100 = Você mal chama a atenção, mas, pra entrar no <color=RED><ruby=SE.RA.PH>Mundo Virtual de Spiritrons</ruby></color>, tem que ser uma fera como hacker, né?
 EVENT_00_05_30_0110 = SE.RA.PH?<Voice=SC_PLYR_EVENT_00_05_30_0110_A>|S-sim, claro...!<Voice=SC_PLYR_EVENT_00_05_30_0110_B>
 EVENT_00_05_31_0010 = Hein? Vai dizer que não conhece a SE.RA.PH?|Tá falando sério?
 EVENT_00_05_31_0020 = Pra resumir, estamos num <color=RED>mundo fictício criado por meios digitais</color>.
-EVENT_00_05_31_0030 = Como <color=RED>hackers de Spiritrons</color>, acessamos a SE.RA.PH, o mundo virtual de Spiritrons,|pra participar da Guerra do Santo Graal.
+EVENT_00_05_31_0030 = Como <color=RED>hackers de Spiritrons</color>, acessamos o <ruby=SE.RA.PH>Mundo Virtual de Spiritrons</ruby>|pra participar da Guerra do Santo Graal.
 EVENT_00_05_31_0040 = SE.RA.PH... Este lugar é um mundo fictício criado por meios digitais?|É difícil acreditar assim, de uma hora para outra...<keywait>||Será que é como deixar o corpo de carne e osso para trás|e entrar no mundo de um jogo com um corpo provisório?
 EVENT_00_05_31_0050 = Pode pensar assim, sim...|Mas por que tanta insegurança?
 EVENT_00_05_31_0060 = ... Você é uma figura. Até parece que perdeu a memória.|Ainda não caiu a ficha de que entrou numa guerra, né?
@@ -180,12 +180,12 @@ EVENT_00_05_32_0020 = ... Mas você é uma figura. Até parece que perdeu a mem�
 EVENT_00_05_33_0010 = A voz dela, até então preocupada, de repente fica fria.<keywait>||Como se acabasse de se lembrar de que a pessoa à sua frente|é sua inimiga na disputa pelo Santo Graal.
 EVENT_00_05_33_0020 = Pelas regras da Guerra do Santo Graal, só quem vencer no fim pode sair daqui.|É proibido sair antes disso.
 EVENT_00_05_33_0040 = Que pena.|Com tão pouca determinação, já dá pra ver que você vai cair logo de cara.
-EVENT_00_05_33_0050 = Vê se faz o possível pra evitar o pior fim de jogo que existe. A morte digital.
+EVENT_00_05_33_0050 = Vê se faz de tudo pra escapar de uma <ruby=GAME OVER>morte digital</ruby> bem cruel.
 EVENT_00_05_34_0010 = Estamos num <color=RED>mundo fictício criado por meios digitais</color>.
-EVENT_00_05_34_0020 = Como <color=RED>hackers de Spiritrons</color>, acessamos a SE.RA.PH, o mundo virtual de Spiritrons, pra participar da Guerra do Santo Graal.
+EVENT_00_05_34_0020 = Como <color=RED>hackers de Spiritrons</color>, acessamos o <ruby=SE.RA.PH>Mundo Virtual de Spiritrons</ruby> pra participar da Guerra do Santo Graal.
 EVENT_00_05_34_0030 = Pelas regras da Guerra do Santo Graal, só quem vencer no fim pode sair daqui.|É proibido sair antes disso.
 EVENT_00_05_34_0040 = Só uma pessoa vai sobreviver.|Todo mundo que você vê aqui é seu inimigo. Ou você mata, ou morre.
-EVENT_00_05_34_0050 = Vê se faz o possível pra evitar o pior fim de jogo que existe. A morte digital.
+EVENT_00_05_34_0050 = Vê se faz de tudo pra escapar de uma <ruby=GAME OVER>morte digital</ruby> bem cruel.
 EVENT_00_05_35_0010 = Você...
 EVENT_00_05_35_0020 = Uma garota fala em tom monocórdio e me lança um olhar frio.<keywait>||É a <color=BLUE>Rani VIII</color>, uma das duas musas da escola.|Quem diria que ela também viria parar aqui...
 EVENT_00_05_35_0030 = Vejo que você também passou nas preliminares. Meus parabéns.
@@ -292,7 +292,7 @@ EVENT_00_05_51_0020 = A administração não se responsabiliza|pela decisão que
 EVENT_00_05_51_0030 = Por precaução, pergunto mais uma vez.|Insiste em se retirar da Guerra do Santo Graal?
 EVENT_00_05_51_0040 = Pensando bem, vou ficar<Voice=SC_PLYR_EVENT_00_05_51_0040_A>|Insisto em me retirar<Voice=SC_PLYR_EVENT_00_05_51_0040_B>
 EVENT_00_05_52_0010 = Respondo ao padre com um aceno de cabeça.<keywait>||Tenho um mau pressentimento,|mas não posso participar de uma luta que nem sequer entendo.
-EVENT_00_05_52_0020 = Entendo. Então, para você, a jornada acaba aqui.|É o fim do jogo. Sua morte digital.
+EVENT_00_05_52_0020 = Entendo. Então, para você, a jornada acaba aqui.|O que espera por você aqui é a <ruby=GAME OVER>morte digital</ruby>.
 EVENT_00_05_52_0030 = Não deverá sentir dor. Agora, feche os olhos...
 EVENT_00_05_52_0040 = Ao ouvir as palavras do padre,|minhas pálpebras se fecham contra a minha vontade.
 EVENT_00_05_52_0050 = A mais completa escuridão cobre tudo à minha frente.<keywait>||Tento abrir os olhos, mas minhas pálpebras já não se erguem.
@@ -391,9 +391,9 @@ EVENT_00_05_61_0101 = <center>E, por fim, <color=RED>Berserker</color>.
 EVENT_00_05_61_0102 = <center>E, por fim, <color=RED>Berserker</color>.
 EVENT_00_05_61_0110 = Quais eram mesmo as outras?|Bem, devem ser classes sem importância.
 EVENT_00_05_61_0120 = Só Saber importa.|Grave bem isso.
-EVENT_00_05_61_0130 = Pelo visto, a ideia era usar modelos para ocultar o nome dos Espíritos Heroicos e aliviar o fardo da invocação...
-EVENT_00_05_61_0131 = Ao que parece, as classes são modelos que ocultam a identidade dos Espíritos Heroicos|e aliviam o fardo da invocação...
-EVENT_00_05_61_0132 = Essas classes são modelos que servem pra esconder a identidade dos Espíritos Heroicos|e aliviar o peso da invocação...
+EVENT_00_05_61_0130 = Pelo visto, a ideia era usar modelos para ocultar a <ruby=nome>identidade</ruby> dos Espíritos Heroicos e aliviar o fardo da invocação...
+EVENT_00_05_61_0131 = Ao que parece, as classes são modelos que ocultam a <ruby=nome>identidade</ruby> dos Espíritos Heroicos|e aliviam o fardo da invocação...
+EVENT_00_05_61_0132 = Essas classes são modelos que servem pra esconder a <ruby=nome>identidade</ruby> dos Espíritos Heroicos|e aliviar o peso da invocação...
 EVENT_00_05_61_0140 = Bem, deixemos isso de lado.
 EVENT_00_05_61_0141 = Não creio que precise conhecer|esses detalhes agora.
 EVENT_00_05_61_0142 = Bom, não se preocupe com essa parte. Só vai complicar a explicação.
@@ -453,18 +453,18 @@ EVENT_00_05_68_0030 = O Santo Graal... Se bem me lembro,|é uma espécie de sím
 EVENT_00_05_68_0040 = Ora, mesmo sem memória, conhece bem as lendas antigas!|Umu!|Isso nos poupa tempo.
 EVENT_00_05_68_0041 = Ora, se já sabe, poupa-me trabalho.|Se é verdade ou não, reza a lenda que o Santo Graal|é um milagre capaz de realizar desejos.
 EVENT_00_05_68_0042 = Ah, como <honorific m=o meu amo f=a minha ama> sabe das coisas!|Em resumo, a Guerra do Santo Graal é a disputa dos <ruby=Wizards>Magos</ruby> pela posse desse cálice.
-EVENT_00_05_68_0050 = A Guerra do Santo Graal, em sua forma original,|era um ritual em que os magos disputavam o Santo Graal,|a máquina onipotente que realiza desejos.
-EVENT_00_05_68_0051 = No passado, os magos instituíram um combate com regras próprias para disputar um desses cálices.
+EVENT_00_05_68_0050 = A Guerra do Santo Graal, em sua forma original,|era um ritual em que os <ruby=Magi>Magos</ruby> disputavam o Santo Graal,|a máquina onipotente que realiza desejos.
+EVENT_00_05_68_0051 = No passado, os <ruby=Magi>Magos</ruby> instituíram um combate com regras próprias para disputar um desses cálices.
 EVENT_00_05_68_0052 = Ah, claro que, quando falo em Santo Graal,|não estou falando do original.|Como é que o original viria parar neste mundo?
 EVENT_00_05_68_0060 = Ouvi dizer que esta Guerra do Santo Graal tomou por modelo a batalha travada|numa cidade chamada Fuyuki, com diversas alterações.
 EVENT_00_05_68_0061 = A Guerra do Santo Graal deste mundo é uma imitação daquela batalha.|Só que algumas regras mudaram.
 EVENT_00_05_68_0062 = Mas tudo bem! Se tiver o poder de realizar desejos,|mesmo uma imitação merece, sem dúvida,|o nome de Santo Graal.
 EVENT_00_05_68_0070 = Você e os demais participantes são <ruby=Wizards>Magos</ruby> de uma nova geração.|Mesmo nesta era sem magia, ainda fazem jus ao nome.
-EVENT_00_05_68_0071 = Uma das grandes diferenças é que os participantes|não são magos.
+EVENT_00_05_68_0071 = Uma das grandes diferenças é que os participantes|não são <ruby=Magi>Magos</ruby>.
 EVENT_00_05_68_0072 = Pode até ter se esquecido, <honorific m=meu amo f=minha ama>, mas você também|veio a este mundo em busca do Santo Graal.|Você também está entre os verdadeiros <ruby=Wizards>Magos</ruby>...
 EVENT_00_05_68_0080 = É natural que sejam eles a participar desta nova Guerra do Santo Graal na condição de Mestres,|cada um à frente de seu Servo.
-EVENT_00_05_68_0081 = É inevitável, já que a magia se extinguiu.|Em seu lugar, temos os hackers,|que dominam a magia moderna, o hacking.
-EVENT_00_05_68_0082 = Hoje em dia, a boa e velha magia já se extinguiu.|No lugar dela, você domina a magia de ponta, o hacking!|É a nova geração de magos!
+EVENT_00_05_68_0081 = É inevitável, já que a magia se extinguiu.|Quem disputa a guerra agora domina a <ruby=hacking>magia moderna</ruby>.|São os <ruby=hackers>Magos</ruby> de hoje.
+EVENT_00_05_68_0082 = Hoje em dia, a boa e velha magia já se extinguiu.|No lugar dela, você domina a <ruby=hacking>magia de ponta</ruby>!|É a nova geração de magos!
 EVENT_00_05_68_0090 = Se bem me lembro, a <color=BLUE>Rani</color> disse que só hackers de elite|participam da Guerra do Santo Graal.<keywait>||Hoje, tanta coisa é criada e gerida com dados...|E se um hacker desses puder controlar tudo ao redor?<keywait>||Talvez até dê para chamar isso de Magia Verdadeira.|Faz sentido chamarem esses hackers de <ruby=Wizards>Magos</ruby>.
 EVENT_00_05_68_0100 = Magia Verdadeira e magia se parecem,|mas são coisas distintas... Bem, deixemos isso de lado.|Em linhas gerais, compreendeu bem.
 EVENT_00_05_68_0101 = Há uma distinção entre Magia Verdadeira e magia,|mas vamos deixar isso de lado.|Em linhas gerais, você entendeu.
@@ -565,7 +565,7 @@ EVENT_00_05_78_0082_01 = Isso mesmo! Nosso encontro é obra do destino.|O fio ve
 EVENT_00_05_78_0082_02 = Então, preocupações desnecessárias? Não, obrigada! Vamos derrotar todos esses adversários poderosos e pôr as mãos no Santo Graal!
 EVENT_00_05_78_0082_03 = <honorific m=T-tá f=S-sim><Voice=SC_PLYR_EVENT_00_05_78_0082_03_A>|Você diz isso com tanta facilidade...<Voice=SC_PLYR_EVENT_00_05_78_0082_03_B>|Mas ainda estou com receio<Voice=SC_PLYR_EVENT_00_05_78_0082_03_C>
 EVENT_00_05_78_0082_04 = É verdade. No fim das contas, palavras são só palavras.|Por mais que eu fale de amor e destino,|talvez não consiga convencer você.
-EVENT_00_05_78_0082_05 = Por isso, vou provar nesta Guerra do Santo Graal|o quanto eu amo <honorific m=o meu amo f=a minha ama>!
+EVENT_00_05_78_0082_05 = Por isso, vou provar nesta <ruby=batalha>Guerra do Santo Graal</ruby>|o quanto eu amo <honorific m=o meu amo f=a minha ama>!
 EVENT_00_05_78_0082_06 = A <color=BLUE><servant_rank></color> diz isso olhando bem nos meus olhos, mas...<keywait>||Como ela mesma disse, ouvir isso de uma mulher|com orelhas de bicho que acabei de conhecer não me convence nem um pouco.<keywait>||Além do mais, no momento, tenho algo mais urgente com que me preocupar do que essa declaração repentina.
 EVENT_00_05_78_0090 = Participar dessa tal Guerra do Santo Graal sem nem ter recuperado a memória?<keywait>||Dizem que o Santo Graal realiza desejos e que a Saber, meu Servo, é minha parceira,|mas nada disso parece real.
 EVENT_00_05_78_0091 = Participar dessa tal Guerra do Santo Graal sem nem ter recuperado a memória?<keywait>||Dizem que o Santo Graal realiza desejos e que devo lutar tendo meu Servo como parceiro,|mas ainda não consigo assimilar nada disso.

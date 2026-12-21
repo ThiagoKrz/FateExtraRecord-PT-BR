@@ -74,7 +74,7 @@ CV_01_1000_0000 = Poxa, e eu que esperava tanto de vocês...
 CV_01_1000_0010 = Foi mal, Shinji...
 CV_01_2002_0010 = A SE.RA.PH tá se metendo na luta...? Que saco.
 CV_01_2002_0020 = Que nada, é só acabar logo com isso.
-CV_01_3000_0010 = Shinji, passa o tesouro de energia mágica! Vão ver só!
+CV_01_3000_0010 = Shinji, manda pra cá o <ruby=energia mágica>tesouro</ruby> que juntou! Vão ver só!
 CV_01_3000_0020 = Ora, que interessante. O que pretende fazer com esse tesouro?
 CV_01_3000_0021 = Vai mostrar o jogo? Aceito o desafio.
 CV_01_3000_0022 = Vai ter espetáculo? Só aviso que não pago ingresso!
@@ -96,6 +96,6 @@ CV_01_9000_0012 = Pode se achar, mas é um fracote. Vamos dar cabo dele! ☆
 CV_01_9100_0010 = Um Guardião do Portão num ponto vital? Umu, bom trabalho!
 CV_01_9100_0011 = Um Guardião do Portão... Pelo visto, não será o último.
 CV_01_9100_0012 = Um guardião? Que exagero! Será que têm algo a esconder?
-CV_01_9200_0010 = Para avançar, teremos de derrotá-lo. Vamos, Maestro!
+CV_01_9200_0010 = Para avançar, teremos de derrotá-lo. Vamos, <ruby=Mestre>Maestro</ruby>!
 CV_01_9200_0011 = Não dá pra seguir em frente sem derrotá-lo. Vamos, Mestre!
 CV_01_9200_0012 = Ele de novo? Bom, um guarda cheio de truques seria pior...

@@ -68,8 +68,8 @@ CV_16_0099_1120 = Calma, Lancer! Foi pura sorte, já falei!
 CV_16_0099_2010 = Lá vou eu, mocinha.
 CV_16_0099_2020 = Esse coração...
 CV_16_0099_2030 = é meu!
-CV_16_0099_2040 = Gáe Bolg!!
-CV_16_0099_2050 = Rho Aias!
+CV_16_0099_2040 = <ruby=Gáe Bolg>Lança Farpada que Perfura com a Morte</ruby>!!
+CV_16_0099_2050 = <ruby=Rho Aias>Sete Anéis que Embalam os Céus Ardentes</ruby>!
 CV_16_0099_2060 = O quê...?!
 CV_16_0099_2080 = Heh, até que você manda bem!
 CV_16_0101_0010 = Tô te dando trabalho, Mestra.

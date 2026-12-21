@@ -22,8 +22,8 @@ AV_0420_10_0010_01 = Leo.
 AV_0420_10_0010_03 = Às suas ordens.
 AV_0420_10_0010_04 = Esta espada é o reflexo do sol.
 AV_0420_10_0010_05 = A outra espada sagrada do planeta...
-AV_0420_10_0010_06 = Excalibur Galatine!!
-AV_0420_10_0010_07 = Excalibur Galatine!!
+AV_0420_10_0010_06 = <ruby=Excalibur Galatine>Espada Giratória da Vitória</ruby>!!
+AV_0420_10_0010_07 = <ruby=Excalibur Galatine>Espada Giratória da Vitória</ruby>!!
 AV_0420_10_0010_08 = Noite, recua diante deste esplendor.
 AV_0420_10_0010_09 = É a proteção imutável que ilumina a terra!
 BV_0420_00_0060 = Por favor, deixe essa brincadeira por minha conta.

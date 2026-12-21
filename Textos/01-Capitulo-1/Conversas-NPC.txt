@@ -177,8 +177,8 @@ NPC_01_0320_0020 = Nos tempos atuais, em que o mana se esgotou,|só aqui é poss
 NPC_01_0320_0020_00 = Bem que os outros participantes podiam lutar|por razões tão nobres quanto as minhas.
 NPC_01_0322_0010 = Que expressão mais apática.|Por acaso não compreende a honra|que é participar desta guerra?
 NPC_01_0322_0020 = ... Como? Nem sequer tem memória?|Francamente. A presença de gente como você|rebaixa o nível da Guerra do Santo Graal.
-NPC_01_0323_0010 = Já soube? Parece que, pra disputar a Batalha Decisiva do sétimo dia,|tem que pegar as Chaves Criptográficas na Arena.
-NPC_01_0323_0020 = Exigem bastante, né? Dizem que, se não conseguir, é morte digital, game over...|Quantas vezes será que dá pra continuar?
+NPC_01_0323_0010 = Já soube? Parece que, pra disputar a Batalha Decisiva do sétimo dia,|tem que pegar a <ruby=Trigger Key>Chave Criptográfica</ruby> na Arena.
+NPC_01_0323_0020 = Exigem bastante, né? Dizem que, se não conseguir, é <ruby=GAME OVER>morte digital</ruby>...|Quantas vezes será que dá pra <ruby=CONTINUE>tentar de novo</ruby>?
 NPC_01_0324_0010 = Já soube? Dizem que na Arena, do primeiro andar|em diante, a gente vai chegando cada vez mais perto|da superfície do mar...
 NPC_01_0324_0020 = Só que, na verdade, estamos indo pro centro da Lua.|Bom, não faço ideia do que isso quer dizer nem por que é assim!
 NPC_01_0325_0010 = Hum? Eu já vi a sua cara na escola das preliminares... Ou pelo menos acho que vi.
@@ -252,7 +252,7 @@ NPC_01_0368_0010 = Todos aqui são hackers de renome, mas...
 NPC_01_0368_0020 = Os Mestres de elite como eu, dá pra contar nos dedos.|Não é arrogância, é um fato objetivo.
 NPC_01_0368_0020_00 = Claro que nem por isso pretendo baixar a guarda.|Vou sempre usar toda a minha força pra esmagar o inimigo.
 NPC_01_0370_0010 = Parece que abrir um novo andar no quarto dia é regra na Guerra do Santo Graal.|Como vai a exploração?
-NPC_01_0370_0010_00 = Como bom membro da elite, já consegui a Chave Criptográfica.|É melhor você se apressar também, para evitar a desclassificação.
+NPC_01_0370_0010_00 = Como bom membro da elite, já consegui a <ruby=Trigger Key>Chave Criptográfica</ruby>.|É melhor você se apressar também, para evitar a desclassificação.
 NPC_01_0371_0010 = Um participante disse que veio da Itália. Eu sou do norte da Europa.|Você... é do Oriente?
 NPC_01_0371_0020 = Os avatares genéricos são todos parecidos|e todo mundo se entende sem problema...|Mas parece que, na verdade, tem gente de vários países aqui.
 NPC_01_0371_0020_00 = ... Mas como traduzem tudo tão depressa?|Mesmo num mundo virtual,|o mistério só aumenta.
@@ -264,7 +264,7 @@ NPC_01_0375_0020 = ... Ei, não é que eu esteja fazendo aquilo!|Só tô aqui de
 NPC_01_0376_0010 = Uuugh... T-t-tem gente!
 NPC_01_0376_0020 = Mas aqui é o mundo digital... Quem diria que|aquilo ia dar esse problema e eu não ia conseguir sair?|Grrr... Será que vou perder aqui mesmo...?
 NPC_01_0377_0010 = Aqui, “mago” é como chamam|um hacker de Spiritrons de primeiríssima linha.
-NPC_01_0377_0020 = Só que a mesma palavra pode designar um <ruby=Wizard>Mago</ruby>|ou um Magus. E entre os Servos tem a classe Caster, que também quer dizer mago.
+NPC_01_0377_0020 = Só que a mesma palavra pode designar um <ruby=Wizard>Mago</ruby> ou um <ruby=Magus>Mago</ruby>.|E entre os Servos ainda tem a classe <ruby=Caster>Mago</ruby>.
 NPC_01_0377_0030 = Hummmm... Já embaralhou tudo na minha cabeça!
 NPC_01_0378_0010 = Onde é que eu tô mesmo? No mundo virtual ou no mundo real?|É tudo tão realista que já embaralhou minha cabeça!
 NPC_01_0378_0020 = Ah, dizem que, se você responder a alguém que fala dormindo,|a pessoa não consegue mais voltar do mundo dos sonhos.|Será que é verdade?
@@ -295,8 +295,8 @@ NPC_01_0395_0010 = Livro só com texto é bom, mas, pra mim,|um mangá é tão m
 NPC_01_0395_0020 = Tem história que de tão complicada não entra na minha cabeça só com texto.|Com desenhos e diálogos, dá pra entender tudinho...
 NPC_01_0395_0030 = Vou usar este “História Mundial em Mangá” como referência|pra descobrir o Nome Verdadeiro do Servo inimigo.
 NPC_01_0396_0010 = Bom trabalho. Terminou de explorar a Arena?|Eu sou do tipo noturno, acabei de acordar.
-NPC_01_0396_0020 = Uááá... Ainda tô com sono,|mas, se eu não pegar a primeira Chave Criptográfica|até o terceiro dia, é desclassificação, game over, né?
-NPC_01_0396_0030 = Vou agora pra Arena pegar a Chave Criptográfica num instante. Perder por falta sem nem chegar à Batalha Decisiva é muito feio.
+NPC_01_0396_0020 = Uááá... Ainda tô com sono,|mas, se eu não pegar a primeira <ruby=Trigger Key>Chave Criptográfica</ruby>|até o terceiro dia, é <ruby=GAME OVER>desclassificação</ruby>, né?
+NPC_01_0396_0030 = Vou agora pra Arena pegar a <ruby=Trigger Key>Chave Criptográfica</ruby> num instante. Perder por falta sem nem chegar à Batalha Decisiva é muito feio.
 NPC_01_0397_0010 = Acabou de voltar da Arena?|Eu sou do tipo noturno, só agora chegou a minha hora de ir pra lá.
 NPC_01_0397_0020 = Em geral, só dá pra entrar na Arena uma vez por dia.|Se eu for agora, sobra tão pouco tempo...|O certo mesmo era ir logo de manhã, né?
 NPC_01_0398_0010 = Na Guerra do Santo Graal, a gente mata e morre de verdade.|Por isso eu não dou as costas pra ninguém.
@@ -308,7 +308,7 @@ NPC_01_0400_0010 = Só uma pessoa vence a Guerra do Santo Graal.|Ou seja, mesmo 
 NPC_01_0400_0020 = Por isso não faço dupla com ninguém.|Vou seguir meu próprio caminho e lutar sozinho até o fim.
 NPC_01_0401_0010 = Na Guerra do Santo Graal, é matar ou morrer.|Um Mestre deve seguir seu próprio caminho e lutar sozinho até o fim.
 NPC_01_0401_0020 = Mas o Servo é seu parceiro. Ele é a única exceção.|Trate bem o seu Servo, ouviu?
-NPC_01_0402_0010 = Pegar a Chave Criptográfica na Arena... Até o fim do terceiro dia...|Se não pegar, é morte digital, game over...
+NPC_01_0402_0010 = Pegar a <ruby=Trigger Key>Chave Criptográfica</ruby> na Arena... Até o fim do terceiro dia...|Se não pegar, é <ruby=GAME OVER>morte digital</ruby>...
 NPC_01_0402_0020 = Ai, ai... É tanta regra pra decorar|que a minha cabeça vai explodir!
 NPC_01_0403_0010 = Hummm, hummm... Como será que eu faço pra dar as ordens certas pro meu Servo na hora da luta...?
 NPC_01_0403_0020 = Se demoro demais pra escolher entre atacar e defender, levo bronca do meu Servo.|Acho que o jeito é ir me acostumando aos poucos...
@@ -339,12 +339,12 @@ NPC_01_0414_0010 = Cada um tem uma história de como soube da Guerra do Santo Gr
 NPC_01_0414_0020 = No começo achei que fosse spam, mas aí percebi que uma parte estava em código.|Fui resolvendo os enigmas e vim parar aqui.
 NPC_01_0414_0020_00 = Quando me inscrevi nas preliminares, tinha um aviso que dizia “Morrer aqui equivale a morrer no mundo real”... Era só pra assustar, né?
 NPC_01_0415_0010 = Ah, como é que eu vou lutar daqui pra frente...?
-NPC_01_0415_0020 = Quem diria que a Arena era tão perigosa...|Desse jeito, antes de chegar perto da Chave Criptográfica,|vou morrer nas mãos de um inimigo no meio do caminho!
+NPC_01_0415_0020 = Quem diria que a Arena era tão perigosa...|Desse jeito, antes de chegar perto da <ruby=Trigger Key>Chave Criptográfica</ruby>,|vou morrer nas mãos de um inimigo no meio do caminho!
 NPC_01_0416_0010 = Mesmo com o Servo protegendo a gente,|dá medo de entrar numa luta, né?
 NPC_01_0416_0020 = Mesmo nós, <ruby=Wizards>Magos</ruby>, temos um corpo de carne e osso como qualquer pessoa.|Só de pensar em levar uma bala perdida, me dá um arrepio.
 NPC_01_0417_0010 = Já passamos da metade da primeira rodada.|Daqui a pouco é a Batalha Decisiva, né?|Pra falar a verdade, só consigo sentir medo.
 NPC_01_0417_0020 = Todo mundo me assusta dizendo que é pra matar de verdade, que nossa vida tá em jogo...|O que vai ser da gente?
-NPC_01_0418_0010 = Período de preparação antes da Batalha Decisiva?|Chave Criptográfica pra ter direito a lutar? Francamente! Pra que tanta complicação?
+NPC_01_0418_0010 = <ruby=Moratorium>Período de preparação</ruby> antes da Batalha Decisiva?|<ruby=Trigger Key>Chave Criptográfica</ruby> pra ter direito a lutar? Francamente! Pra que tanta complicação?
 NPC_01_0418_0020 = No mundo real, a gente é hacker de primeira linha.|Que diabos a organização quer de nós?
 NPC_01_0419_0010 = Treinar pra se aperfeiçoar na Arena? Que preguiça.
 NPC_01_0419_0020 = Já somos hackers de primeira linha. A essa altura, quase nem tem mais o que melhorar... Bom, talvez no seu caso seja diferente.
@@ -352,7 +352,7 @@ NPC_01_0420_0010 = Pensando bem, a Guerra do Santo Graal acontece num espaço vi
 NPC_01_0420_0020 = Então não preciso me preocupar com boas maneiras, né?|Quer saber? Vou até sentar no chão!
 NPC_01_0421_0010 = Meu Servo é teimoso pra caramba.|Nem a mim, que sou o Mestre dele, ele obedece direito.
 NPC_01_0421_0020 = Francamente, pra que tanta vontade própria... Parece que, por mais que esteja a serviço da gente, um Servo não é uma simples ferramenta.
-NPC_01_0422_0010 = Tá curtindo essa matança que chamam de Guerra do Santo Graal,|aqui nesta terra sem lei que é o ciberespaço?
+NPC_01_0422_0010 = Tá curtindo essa <ruby=matança>Guerra do Santo Graal</ruby>,|aqui nesta terra sem lei que é o ciberespaço?
 NPC_01_0422_0020 = Eu, é claro, tô me divertindo como nunca.|Sempre sonhei em participar de um jogo mortal num lugar desses!
 NPC_01_0423_0010 = Já soube? Ainda estamos na primeira rodada e parece que vários Mestres de peso já foram assassinados.
 NPC_01_0423_0020 = Hahaha, tá ficando divertido.|Afinal, que graça tem matar uns aos outros|se não der aquele frio na barriga?
@@ -394,7 +394,7 @@ NPC_01_0441_0020 = Esse jeito de falar... Não me diga!|Você já participou de 
 NPC_01_0441_0030 = Hehehehehe. É claro que não, né?|... Só tô fazendo pose de veterano!
 NPC_01_0442_0010 = Vejamos... Desde a manhã da abertura, tremo de empolgação só de pensar na luta. Será que já passou?
 NPC_01_0442_0020 = ... Não, ainda não. Então ainda não é hora de lutar.|Vou ficar quietinho até essa tremedeira de empolgação passar.
-NPC_01_0442_0030 = Ei... Para de tremer de medo e vai logo buscar|a segunda Chave Criptográfica, ou vai ter uma morte digital, viu?
+NPC_01_0442_0030 = Ei... Para de tremer de medo e vai logo buscar|a segunda <ruby=Trigger Key>Chave Criptográfica</ruby>, ou vai ter uma morte digital, viu?
 NPC_01_0442_0030_00 = Vim aqui fazer uma pesquisa e dei de cara com a biblioteca nesse estado. Mas que inconveniência.
 NPC_01_0442_0030_01 = Só tem uma pessoa de quem eu suspeito... Bom, só suspeitar não resolve nada, né?
 NPC_01_0443_0010 = Ouvi por aí que escolhem o Servo|pela afinidade que ele tem com o Mestre.
@@ -414,7 +414,7 @@ NPC_01_0449_0020 = Mas passar tempo demais avaliando também é um problema.|Pre
 NPC_01_0450_0010 = Sabe, eu... Quando a Guerra do Santo Graal acabar,|vou me declarar pra pessoa de quem sempre gostei!
 NPC_01_0450_0020 = Q-que olhar é esse?! Isso não é uma daquelas falas de quem vai morrer, não!|É uma declaração de intenções!
 NPC_01_0452_0010 = No mundo real, eu sou uma hacker até que conhecida, sabe?|Não dá pra sair por aí mostrando o rosto.
-NPC_01_0452_0020 = Por isso continuo usando o avatar da escola das preliminares.|E ainda economizo energia mágica!
+NPC_01_0452_0020 = Por isso continuo usando o avatar da escola das preliminares.|E ainda economizo <ruby=recurso>energia mágica</ruby>!
 NPC_01_0453_0010 = De qualquer ângulo que você olhe, eu sou uma mocinha na flor da idade, né?|Até a minha voz é uma gracinha!
 NPC_01_0453_0020 = Mas desculpa, viu? Por trás disso aqui tem uma tia de quase sessenta anos. Hehehe, esses avatares ainda vão partir muito coração!
 NPC_01_0455_0010 = Sou uma super-hacker de altíssimo calibre, já trabalhei no mundo todo, mas...|não tô me sentindo muito bem.
@@ -426,7 +426,7 @@ NPC_01_0458_0020 = Ah, é? Então já percebeu que o meu Servo|tá atrás de voc
 NPC_01_0458_0030 = Só não te mato aqui porque não quero mostrar minhas cartas pros outros Mestres.|Se fosse em outro lugar, já tinha te matado.
 NPC_01_0458_0040 = N-não brinca comigo! Só pode atacar o adversário|no sétimo dia, na Batalha Decisiva.|Isso é contra as regras!
 NPC_01_0458_0050 = Regras?|Com essa ingenuidade toda, já dá pra saber quem vai perder.
-NPC_01_0460_0010 = Chamam de período de preparação pra Batalha Decisiva, mas é uma matança em que vale tudo.|Intriga, ataque surpresa, emboscada...
+NPC_01_0460_0010 = Chamam de <ruby=Moratorium>período de preparação</ruby> pra Batalha Decisiva, mas é uma matança em que vale tudo.|Intriga, ataque surpresa, emboscada...
 NPC_01_0460_0020 = Que maravilha! Era isso que eu queria.|Matar de verdade, nada de joguinho.
 NPC_01_0461_0010 = Você sabia? Na mesma Arena só podem entrar|você e seu adversário.
 NPC_01_0461_0010_00 = A Arena é a mesma pra todo mundo. Mas parece que o sistema dá um jeito de impedir que você encontre alguém além do seu adversário.
@@ -443,7 +443,7 @@ NPC_01_0466_0010 = Perto do inferno que é o mundo real,|este mundo virtual é o
 NPC_01_0466_0020 = As fontes de energia se esgotando, comida em falta,|a cidade sempre cinzenta e pelas ruas|só gente que já esqueceu como se sorri...
 NPC_01_0466_0020_00 = Este mundo virtual, onde dá pra esquecer uma realidade tão dura, é mesmo a última utopia que restou à humanidade, né?
 NPC_01_0467_0010 = Quer dizer que a pessoa que eu vou enfrentar|também vai estar na Arena, né?
-NPC_01_0467_0020 = Se a gente se encontrar na Arena... será que eu posso tomar coragem e matar logo essa pessoa, mesmo no período de preparação?
+NPC_01_0467_0020 = Se a gente se encontrar na Arena... será que eu posso tomar coragem e matar logo essa pessoa, mesmo no <ruby=Moratorium>período de preparação</ruby>?
 NPC_01_0468_0010 = Daqui, olhando os Mestres que vão pra Arena, dá pra separar todos eles em alguns grupos.
 NPC_01_0468_0020 = Tem quem esteja morrendo de medo da Guerra do Santo Graal.|Tem quem esteja se divertindo pra valer, como num jogo.|E tem quem esteja indo pra matar ou morrer mesmo...
 NPC_01_0468_0030 = Já você... acho que é do tipo|que nem entendeu o que tá acontecendo.

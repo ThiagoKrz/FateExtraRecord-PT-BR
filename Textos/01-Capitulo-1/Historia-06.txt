@@ -1,4 +1,4 @@
-EVENT_01_06_01_0010 = Amanhece. Sento na cama.<keywait>||Se bem me lembro, a Batalha Decisiva contra o <color=BLUE>Shinji</color> é no sétimo dia.<keywait>||Então hoje é o último dia que temos pra nos preparar...
+EVENT_01_06_01_0010 = Amanhece. Sento na cama.<keywait>||Se bem me lembro, a Batalha Decisiva contra o <color=BLUE>Shinji</color> é no sétimo dia.<keywait>||Então hoje é o último dia do <ruby=Moratorium>período de preparação</ruby>...
 EVENT_01_06_02_0010 = É amanhã, enfim, a Batalha Decisiva contra aquele bonitão.
 EVENT_01_06_02_0011 = Mestre, amanhã é o grande dia:|a Batalha Decisiva contra <color=BLUE>Matou Shinji</color>.
 EVENT_01_06_02_0012 = <honorific m=Meu amo f=Minha ama>, amanhã a gente acerta as contas|com o Cabeça de Alga.|É hoje ou nunca pra se preparar!
@@ -99,7 +99,7 @@ EVENT_01_06_21_0021_02 = E aí, Mestre?|Já podemos partir pra luta?
 EVENT_01_06_21_0021_03 = Tudo pronto!<Voice=SC_PLYR_EVENT_01_06_21_0021_03_A>|... Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_01_06_21_0021_03_B>
 EVENT_01_06_21_0030 = Atacar.<Voice=SC_PLYR_EVENT_01_06_21_0030_A>|... Espera um pouco.<Voice=SC_PLYR_EVENT_01_06_21_0030_B>
 EVENT_01_06_21_0030_00 = Aquele inimigo... Tem uma energia mágica que nenhum dos outros tinha.|Só pode ser o chefe da Arena.
-EVENT_01_06_21_0030_01 = E então, Maestro? Atacamos agora?
+EVENT_01_06_21_0030_01 = E então, <ruby=Mestre>Maestro</ruby>? Atacamos agora?
 EVENT_01_06_21_0030_02 = Atacar.<Voice=SC_PLYR_EVENT_01_06_21_0030_02_A>|... Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_01_06_21_0030_02_B>
 EVENT_01_06_21_0032 = Atacar.<Voice=SC_PLYR_EVENT_01_06_21_0032_02_A>|... Espera um pouco.<Voice=SC_PLYR_EVENT_01_06_21_0032_02_B>
 EVENT_01_06_21_0032_00 = Aquele grandalhão tem cara de chefe da Arena.|Aposto que só dá pra passar se a gente derrubar ele!
@@ -131,19 +131,19 @@ EVENT_01_06_27_0022 = Pode lutar pra subir de nível|ou me levar pra um encontro
 EVENT_01_06_28_0010 = Vai voltar à base já? Ainda falta a segunda chave!
 EVENT_01_06_28_0011 = Espere, Mestre. Vai voltar pra igreja sem a segunda chave?
 EVENT_01_06_28_0012 = Espere um pouco. Ainda não pegamos a segunda chave.
-EVENT_01_06_28_0020 = Hoje é o último dia de preparação.|Vamos explorar só mais um pouco|e pegar a segunda chave.
-EVENT_01_06_28_0021 = Hoje é o último dia de preparação.|Se a gente deixar passar, perde a chance de pegar a chave.|Vamos voltar a explorar.
-EVENT_01_06_28_0022 = Hoje acaba o período de preparação.|Eu sei que bate um cansaço,|mas vamos pegar a chave antes de voltar pra igreja.
+EVENT_01_06_28_0020 = Hoje termina o <ruby=Moratorium>período de preparação</ruby>.|Vamos explorar só mais um pouco|e pegar a segunda chave.
+EVENT_01_06_28_0021 = Hoje termina o <ruby=Moratorium>período de preparação</ruby>.|Se a gente deixar passar, perde a chance de pegar a chave.|Vamos voltar a explorar.
+EVENT_01_06_28_0022 = Hoje acaba o <ruby=Moratorium>período de preparação</ruby>.|Eu sei que bate um cansaço,|mas vamos pegar a chave antes de voltar pra igreja.
 EVENT_01_06_31_0010 = Muito bem. Amanhã, enfim, a Batalha Decisiva.|Assim que voltarmos à base, investigamos a inimiga.
 EVENT_01_06_31_0011 = Pronto. A Batalha Decisiva é amanhã.|Quando chegarmos à igreja, vamos atrás de informações sobre a inimiga.
 EVENT_01_06_31_0012 = Bom trabalho no último dia de Arena!|Quando voltarmos pra igreja, vamos descobrir o Nome Verdadeiro da inimiga!
 EVENT_01_06_33_0010 = Muito bem. Chegamos a salvo à base.
 EVENT_01_06_33_0011 = Ótimo. Chegamos a salvo à igreja.
 EVENT_01_06_33_0012 = Ufa! Voltamos pra igreja em segurança.
-EVENT_01_06_33_0020 = Esta noite termina o período de preparação da primeira rodada. A exploração da Arena acaba aqui. Você se empenhou muito nestes seis dias.
-EVENT_01_06_33_0021 = Hoje acaba o período de preparação da primeira rodada.|Com isso,|nosso tempo na Arena também acabou.
-EVENT_01_06_33_0022 = Hoje acaba o período de preparação da primeira rodada.|É o fim da exploração da Arena.|Boa, <honorific m=meu amo f=minha ama>! Foram seis dias de muito trabalho!
-EVENT_01_06_33_0030 = Muito bem, Maestro.|Para a Batalha Decisiva de amanhã, só falta|juntar as pistas que temos sobre a inimiga.
+EVENT_01_06_33_0020 = Esta noite termina o <ruby=Moratorium>período de preparação</ruby> da primeira rodada. A exploração da Arena acaba aqui. Você se empenhou muito nestes seis dias.
+EVENT_01_06_33_0021 = Hoje acaba o <ruby=Moratorium>período de preparação</ruby> da primeira rodada.|Com isso,|nosso tempo na Arena também acabou.
+EVENT_01_06_33_0022 = Hoje acaba o <ruby=Moratorium>período de preparação</ruby> da primeira rodada.|É o fim da exploração da Arena.|Boa, <honorific m=meu amo f=minha ama>! Foram seis dias de muito trabalho!
+EVENT_01_06_33_0030 = Muito bem, <ruby=Mestre>Maestro</ruby>.|Para a Batalha Decisiva de amanhã, só falta|juntar as pistas que temos sobre a inimiga.
 EVENT_01_06_33_0031 = Você mandou bem nestes seis dias, Mestre.|Agora é juntar as pistas sobre a inimiga|pra Batalha Decisiva de amanhã.
 EVENT_01_06_33_0032 = Agora só falta descobrir o Nome Verdadeiro da inimiga|pra Batalha Decisiva de amanhã!
 EVENT_01_06_34_0010 = A biblioteca é o lugar ideal para juntar as pistas.
@@ -201,7 +201,7 @@ EVENT_01_06_42_0102 = Será que o navio do diário não é justamente o Fantasma
 EVENT_01_06_42_0110 = Muito bem. Comece pelos livros|que falam do que acabamos de descobrir.
 EVENT_01_06_42_0111 = Certo. Antes de tentar descobrir o Nome Verdadeiro,|vamos ler os livros que têm a ver com a pista.
 EVENT_01_06_42_0112 = Pegamos uma pista importante! Antes de tentar descobrir|o Nome Verdadeiro, vamos ler um livro sobre o navio!
-EVENT_01_06_43_0010 = E então, Maestro? Vamos juntar as pistas e tentar descobrir o Nome Verdadeiro da inimiga?
+EVENT_01_06_43_0010 = E então, <ruby=Mestre>Maestro</ruby>? Vamos juntar as pistas e tentar descobrir o Nome Verdadeiro da inimiga?
 EVENT_01_06_43_0011 = E aí, Mestre?|Vamos juntar as pistas que temos|e tentar descobrir o Nome Verdadeiro?
 EVENT_01_06_43_0012 = E então, <honorific m=meu amo f=minha ama>? Vamos juntar o que já sabemos e tentar achar o Nome Verdadeiro dela?
 EVENT_01_06_43_0020 = Investigar o Nome Verdadeiro.<Voice=SC_PLYR_EVENT_01_06_43_0020_A>|... Espera um pouco.<Voice=SC_PLYR_EVENT_01_06_43_0020_B>
@@ -220,9 +220,9 @@ EVENT_01_06_47_0012 = Pode deixar! Vamos começar...
 EVENT_01_06_48_0010 = Nestes seis dias, você lutou muito bem|e investigou a fundo a inimiga.
 EVENT_01_06_48_0011 = Vale dizer de novo: mesmo sem memória,|você se saiu bem nas lutas destes seis dias.
 EVENT_01_06_48_0012 = Você trabalhou duro nesses seis dias!|Mesmo sem conhecer o lugar,|descobriu bastante coisa sobre a inimiga.
-EVENT_01_06_48_0020 = É para isto que nos preparamos.|Relembremos o que vimos até aqui|e revelemos o Nome Verdadeiro do Servo inimigo.
-EVENT_01_06_48_0021 = É pra isso que nos preparamos.|Vamos juntar todas as pistas|e desvendar o Nome Verdadeiro dela.
-EVENT_01_06_48_0022 = Todo esse preparo vai valer a pena agora!|Vamos relembrar o que aconteceu|e descobrir o Nome Verdadeiro dela!
+EVENT_01_06_48_0020 = Eis o fruto de todo o <ruby=Moratorium>período de preparação</ruby>.|Relembremos o que vimos até aqui|e revelemos o Nome Verdadeiro do Servo inimigo.
+EVENT_01_06_48_0021 = Foi pra isso que serviu o <ruby=Moratorium>período de preparação</ruby>.|Vamos juntar todas as pistas|e desvendar o Nome Verdadeiro dela.
+EVENT_01_06_48_0022 = É agora que o <ruby=Moratorium>período de preparação</ruby> vai valer a pena!|Vamos relembrar o que aconteceu|e descobrir o Nome Verdadeiro dela!
 EVENT_01_06_48_0030 = Sigo a sugestão de <color=BLUE><servant_rank></color> e repasso a primeira rodada desde o começo.
 EVENT_01_06_48_0040 = Meu adversário é <color=BLUE>Matou Shinji</color>, tido como um dos melhores hackers da Ásia.<keywait>||Nas preliminares da Academia Tsukumihara, ele fazia o papel do meu amigo.<keywait>||Ele me deu um baile com todo tipo de armadilha. Mesmo assim, é difícil odiá-lo.
 EVENT_01_06_48_0050 = Difícil de odiar, é? É, nisso concordo. Talvez por isso tenha baixado tanto a guarda...
@@ -363,7 +363,7 @@ EVENT_01_06_65_0012 = De todo modo, já sabemos|quem é a nossa adversária.|Que
 EVENT_01_06_65_0020 = O Nome Verdadeiro revela como ela luta.|Assim seremos mais eficientes em combate|e teremos <color=RED>mais</color> <color=RED>ações por turno</color>.
 EVENT_01_06_65_0021 = Com o Nome Verdadeiro, sabemos o que ela tem na manga.|Se anteciparmos os movimentos dela em combate,|teremos <color=RED>mais ações por turno</color>.
 EVENT_01_06_65_0022 = Agora que sabemos o Nome Verdadeiro dela,|dá pra entender como ela luta e agir com mais eficiência.|E a gente ainda ganha <color=RED>mais ações por turno</color>!
-EVENT_01_06_65_0030 = Fez bem em juntar as pistas, Maestro.|Essa tal biblioteca nos foi bem útil. Seria tolice não aproveitar.
+EVENT_01_06_65_0030 = Fez bem em juntar as pistas, <ruby=Mestre>Maestro</ruby>.|Essa tal biblioteca nos foi bem útil. Seria tolice não aproveitar.
 EVENT_01_06_65_0031 = Nada mal, Mestre. Juntou bem as pistas.|Você sabe bastante coisa, pelo visto.|Conto com você nas próximas rodadas.
 EVENT_01_06_65_0032 = Mas que erudição!|Espero que use esse talento de detetive|nas próximas batalhas também.
 EVENT_01_06_65_0040 = Nas próximas rodadas, voltaremos às pistas na véspera da Batalha Decisiva, <color=RED>na noite do sexto dia</color>.
@@ -431,9 +431,9 @@ EVENT_01_06_73_0042 = E tem mais um ponto a seu favor, <honorific m=meu amo f=mi
 EVENT_01_06_73_0050 = A <color=BLUE><servant_rank></color> diz isso com um olhar afetuoso.<keywait>||Essa história de empenho e coragem me parece exagero,|mas é bom ouvir um elogio da <color=BLUE><servant_rank></color>.
 EVENT_01_06_73_0051 = O <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||A língua continua afiada, mas a expressão é suave e a voz, calma.<keywait>||Até esse sujeito sarcástico, à sua maneira, parece elogiar|o esforço de quem ainda está aprendendo a ser Mestre.
 EVENT_01_06_73_0052 = A <color=BLUE><servant_rank></color> diz isso com um olhar afetuoso.<keywait>||Essa história de nunca desistir me parece exagero, mas o elogio da <color=BLUE><servant_rank></color> me deixa feliz de verdade... eu acho.
-EVENT_01_06_73_0060 = No começo do período de preparação,|a aflição parecia tomar conta de você...
-EVENT_01_06_73_0061 = No começo do período de preparação,|dava pra ver que a ansiedade estava tomando conta...
-EVENT_01_06_73_0062 = No começo do período de preparação,|era tanta aflição e tanta dúvida|que pensar em lutar parecia impossível...
+EVENT_01_06_73_0060 = No começo do <ruby=Moratorium>período de preparação</ruby>,|a aflição parecia tomar conta de você...
+EVENT_01_06_73_0061 = No começo do <ruby=Moratorium>período de preparação</ruby>,|dava pra ver que a ansiedade estava tomando conta...
+EVENT_01_06_73_0062 = No começo do <ruby=Moratorium>período de preparação</ruby>,|era tanta aflição e tanta dúvida|que pensar em lutar parecia impossível...
 EVENT_01_06_73_0070 = Diga-me:|já decidiu se quer lutar?
 EVENT_01_06_73_0071 = E agora?|Já decidiu se vai lutar?
 EVENT_01_06_73_0072 = E agora?|Já se decidiu a lutar?

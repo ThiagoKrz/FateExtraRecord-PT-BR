@@ -12,17 +12,17 @@ AV_0400_03_0011 = O banquete começa agora!
 AV_0400_03_0012 = Farei desta terra o jardim do expurgo!
 AV_0400_10_0000_02 = Esposa minha, com o sangue deste sacrifício...
 AV_0400_10_0000_03 = sacia tua sede!
-AV_0400_10_0000_05 = Kazikli Bey!!
+AV_0400_10_0000_05 = <ruby=Kazikli Bey>Fortaleza das Estacas</ruby>!!
 AV_0400_10_0000_07 = Carne e sangue já não me bastam.
 AV_0400_10_0000_08 = Só o próprio inferno é castigo à altura de tamanha impiedade!
 AV_0400_10_0000_09 = Mesmo na morte, podes me amaldiçoar.
-AV_0400_10_0000_11 = Kazikli Bey!!
+AV_0400_10_0000_11 = <ruby=Kazikli Bey>Fortaleza das Estacas</ruby>!!
 AV_0400_11_0010_01 = Aplicarei agora o castigo divino!!!
 AV_0400_11_0010_02 = Arrependei-vos!!!
-AV_0400_11_0010_03 = Kazikli Bey!!
+AV_0400_11_0010_03 = <ruby=Kazikli Bey>Fortaleza das Estacas</ruby>!!
 AV_0400_11_0020_01 = Esposa minha, com o sangue deste sacrifício,
 AV_0400_11_0020_02 = sacia tua sede!
-AV_0400_11_0020_03 = Kazikli Bey!!
+AV_0400_11_0020_03 = <ruby=Kazikli Bey>Fortaleza das Estacas</ruby>!!
 BV_0400_00_0060 = Ah, eis o amor de Deus!
 BV_0400_00_0061 = Esposa minha, por ti ofereço este meu corpo!
 BV_0400_00_0070 = Alegra-te! Isso também é amor!

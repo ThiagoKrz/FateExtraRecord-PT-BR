@@ -1,4 +1,4 @@
-MINIGAME_TEXT_0001 = Sistema autônomo de observação planetária|Boas-vindas à SE.RA.PH, mundo virtual de Spiritrons.
+MINIGAME_TEXT_0001 = Sistema autônomo de observação planetária|Boas-vindas à SE.RA.PH, Mundo Virtual de Spiritrons.
 MINIGAME_TEXT_0002 = Ciclo operacional atual nº 19872364375.
 MINIGAME_TEXT_0003 = Nos termos do Tratado de Proteção às Civilizações Nativas,|iniciaremos a devolução do Registro de Fronteira cedido|e a limpeza dos registros de Spiritrons.
 MINIGAME_TEXT_0004 = Inspeção dos dados adquiridos — negativa|Exame do processo de crescimento — negativo|Avaliação do nível de combate — EXTRA

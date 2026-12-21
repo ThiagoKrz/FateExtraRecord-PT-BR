@@ -5,7 +5,7 @@ EVENT_01_04_02_0020 = O andar anterior já começava a me entediar.|Deixe comigo
 EVENT_01_04_02_0021 = A paisagem pouco importa no treino,|mas não quero que acabe se entediando aqui.|Quem sabe uma mudança de ares lhe faça bem.
 EVENT_01_04_02_0022 = Em jogos assim, quanto mais longe a gente vai,|mais fortes ficam os inimigos.|Mas, comigo ao seu lado, não há com que se preocupar!
 EVENT_01_04_02_0030 = <center>A segunda metade da Arena da primeira rodada,|<center>o <color=RED>2º andar</color>, foi liberada.
-EVENT_01_04_02_0040 = <center>Todos os participantes têm três dias para chegar ao fundo do andar|<center>e obter a <color=RED>segunda Chave Criptográfica</color>.
+EVENT_01_04_02_0040 = <center>Todos os participantes têm três dias para chegar ao fundo do andar|<center>e obter a <color=RED><ruby=Secondary Trigger>segunda Chave Criptográfica</ruby></color>.
 EVENT_01_04_03_0010 = Um novo andar! Meu coração até dispara.|Assim que terminarmos de reunir informações, vamos até lá.
 EVENT_01_04_03_0011 = Então cada rodada tem duas metades.|Vamos lá assim que terminarmos de reunir informações.
 EVENT_01_04_03_0012 = Ao ataque, rumo ao andar novo! Antes disso, porém,|nosso dever de toda manhã: coletar informações! ☆
@@ -49,10 +49,10 @@ EVENT_01_04_11_0020 = Será que você já se acostumou com as lutas|e tá começ
 EVENT_01_04_11_0030 = Isso mesmo.<Voice=SC_PLYR_EVENT_01_04_11_0030_A>|Não é nada disso.<Voice=SC_PLYR_EVENT_01_04_11_0030_B>
 EVENT_01_04_12_0010 = Ora, ora! Quanta confiança|pra um Mestre que nem memória tem...!
 EVENT_01_04_13_0010 = Ora, que modéstia! Quer dizer que os bons escondem o jogo? Logo você, um Mestre que nem memória tem...!
-EVENT_01_04_14_0010 = Se você está aqui agora, é porque conseguiu|a primeira Chave Criptográfica.
-EVENT_01_04_14_0030 = O prazo é até <color=RED>a véspera da Batalha Decisiva</color>. Faltam três dias.|Você precisa pegar a <color=RED>segunda Chave Criptográfica</color> no 2º andar.|Pelo que ouvi, quem não conseguir vai ser desclassificado.
+EVENT_01_04_14_0010 = Se você está aqui agora, é porque conseguiu|a <ruby=Primary Trigger>primeira Chave Criptográfica</ruby>.
+EVENT_01_04_14_0030 = O prazo é até <color=RED>a véspera da Batalha Decisiva</color>. Faltam três dias.|Você precisa pegar a <color=RED><ruby=Secondary Trigger>segunda Chave Criptográfica</ruby></color> no 2º andar.|Pelo que ouvi, quem não conseguir vai ser desclassificado.
 EVENT_01_04_14_0040 = Bom, você nem tem memória mesmo. Se quiser desistir por aqui, é só se trancar no My Room em vez de ir pra Arena!
-EVENT_01_04_15_0010 = O prazo é até a véspera da Batalha Decisiva. Faltam três dias.|Você precisa pegar a <color=RED>segunda Chave Criptográfica</color> no 2º andar.|Pelo que ouvi, quem não conseguir vai ser desclassificado.
+EVENT_01_04_15_0010 = O prazo é até a véspera da Batalha Decisiva. Faltam três dias.|Você precisa pegar a <color=RED><ruby=Secondary Trigger>segunda Chave Criptográfica</ruby></color> no 2º andar.|Pelo que ouvi, quem não conseguir vai ser desclassificado.
 EVENT_01_04_15_0020 = Bom, você nem tem memória mesmo. Se quiser desistir por aqui, é só se trancar no My Room em vez de ir pra Arena!
 EVENT_01_04_17_0010 = Eis o novo território.|Hum, comparado ao andar de ontem...
 EVENT_01_04_17_0011 = Então este é o novo andar. Até que a vista não é ruim.
@@ -87,7 +87,7 @@ EVENT_01_04_21_0012 = Botar o próprio nome bem na frente... Que mau gosto!|Ou s
 EVENT_01_04_21_0012_00 = Seja como for, confiança de verdade ele tem. Todo cuidado é pouco.
 EVENT_01_04_21_0020 = ... Não, não é hora de falar nisso.
 EVENT_01_04_23_0020 = Kekeke! BOOOOMBAAAA!!
-EVENT_01_04_24_0010 = Desvie, Maestro! É uma bomba!
+EVENT_01_04_24_0010 = Desvie, <ruby=Mestre>Maestro</ruby>! É uma bomba!
 EVENT_01_04_24_0011 = Desvie, Mestre! Uma bomba!
 EVENT_01_04_24_0012 = Cuidado! É uma bomba!
 EVENT_01_04_25_0010 = BOOOOMBAAAA!!
@@ -200,11 +200,11 @@ EVENT_01_04_51_0022 = Será que não tem algum jeito...?
 EVENT_01_04_53_0010 = Hahaha! Excelente!|Quem diria, tanta ousadia com essa carinha!
 EVENT_01_04_53_0011 = Heh. Nada mal.|Derrubar um navio foi uma ideia ousada.
 EVENT_01_04_53_0012 = Que jeito espalhafatoso de abrir caminho...|Mil e duzentos pontos pela ousadia!
-EVENT_01_04_53_0020 = Caminho aberto. Vamos, Maestro!
+EVENT_01_04_53_0020 = Caminho aberto. Vamos, <ruby=Mestre>Maestro</ruby>!
 EVENT_01_04_53_0021 = Pronto, temos passagem.|Vamos em frente.
 EVENT_01_04_53_0022 = Caminho livre! Vamos, <honorific m=meu amo f=minha ama>!
 EVENT_01_04_54_0010 = Iááá! Daqui vocês não passam!
-EVENT_01_04_55_0010 = Que falta de imaginação! Sua vez, Maestro!
+EVENT_01_04_55_0010 = Que falta de imaginação! Sua vez, <ruby=Mestre>Maestro</ruby>!
 EVENT_01_04_55_0011 = Outra parede? Mestre, é sua vez!
 EVENT_01_04_55_0012 = Pirâmide humana de nooovo?|É só pôr essas algas na água que elas se multiplicam...
 EVENT_01_04_55_0022 = É com você, <honorific m=meu amo f=minha ama>!
@@ -219,7 +219,7 @@ EVENT_01_04_58_0012 = Ali! O Cabeça de Alga em miniatura com as bombas!
 EVENT_01_04_58_0020 = Maestro, conto com você.
 EVENT_01_04_58_0021 = Mestre, deixo isso com você.
 EVENT_01_04_58_0022 = <honorific m=Meu amo f=Minha ama>, dê uma lição nele!
-EVENT_01_04_59_0010 = Muito bem. Eu esperava isso de você, Maestro.
+EVENT_01_04_59_0010 = Muito bem. Eu esperava isso de você, <ruby=Mestre>Maestro</ruby>.
 EVENT_01_04_59_0011 = Ótimo. Belo trabalho, Mestre.
 EVENT_01_04_59_0012 = Deletou com estilo! Muito bem!
 EVENT_01_04_59_0020 = Aquela armadilha é coisa de criança,|mas já começa a ter sua graça.
@@ -233,17 +233,17 @@ EVENT_01_04_60_0020 = Kekekekêêê! Olha só do que um gêêênio é capaz!!
 EVENT_01_04_60_0030 = Oh! Que espetáculo! Esses soldadinhos empilhados até que parecem arte.|Excelente! Merecem aplausos!
 EVENT_01_04_60_0030_00 = Calma lá!<Voice=SC_PLYR_EVENT_01_04_60_0030_00_A>|Pior que é...<Voice=SC_PLYR_EVENT_01_04_60_0030_00_B>|Temos que dar um jeito nisso!<Voice=SC_PLYR_EVENT_01_04_60_0030_00_C>
 EVENT_01_04_60_0030_01 = Hum. Tem razão.|Não há nenhum moleque das bombas por perto.|Não podemos esperar que se ataquem...
-EVENT_01_04_60_0031 = Ora, a muralha de palhaços... digo, de <color=BLUE>Shinjis</color>.|Empilhados assim, até que dão um espetáculo.|Que belo desperdício de energia mágica.
+EVENT_01_04_60_0031 = Ora, a muralha de palhaços... digo, de <color=BLUE>Shinjis</color>.|Empilhados assim, até que dão um espetáculo.|Que belo desperdício de <ruby=recurso>energia mágica</ruby>.
 EVENT_01_04_60_0031_00 = Temos que dar um jeito!<Voice=SC_PLYR_EVENT_01_04_60_0031_00_A>|Também quero fazer isso!<Voice=SC_PLYR_EVENT_01_04_60_0031_00_B>|<givenname> the Illusion!<Voice=SC_PLYR_EVENT_01_04_60_0031_00_C>
 EVENT_01_04_60_0031_01 = Ora, Mestre. Não vá pegar as manias desse sujeito.|É cansativo até pra mim lidar com duas crianças.
 EVENT_01_04_60_0031_02 = Temos que fazer alguma coisa.|Mas não vejo o moleque das bombas por perto.|Não dá pra contar com fogo amigo.
 EVENT_01_04_60_0032 = Hm. É um monte de lixo, pra dizer o mínimo.
 EVENT_01_04_60_0042 = Sem o Cabeça de Alga das bombas, nada de fogo amigo.|E agora, <honorific m=meu amo f=minha ama>?
 EVENT_01_04_60_0052 = Eu dou um jeito.<Voice=SC_PLYR_EVENT_01_04_60_0052_A>|Dá um jeito pra mim, Caster?<Voice=SC_PLYR_EVENT_01_04_60_0052_B>|Vou me juntar a eles.<Voice=SC_PLYR_EVENT_01_04_60_0052_C>
-EVENT_01_04_60_0062 = Mas, maaas... personagens digitais assim|são especialidade de hacker, né?|Quero tanto ver <honorific m=meu amo f=minha ama> em ação...!
+EVENT_01_04_60_0062 = Mas, maaas... personagens digitais assim|são especialidade de <ruby=hacker>Mago</ruby>, né?|Quero tanto ver <honorific m=meu amo f=minha ama> em ação...!
 EVENT_01_04_60_0072 = Se-se juntar a eles? Naquela pirâmide humana?|Mas que ideia mais absurda...|Digo, uma ideia digna de Copérnico...
 EVENT_01_04_60_0082 = Ai! Quanta firmeza!|Adoro quem chega dizendo "vem comigo"!|Não vou tirar os olhos de você, <honorific m=meu amo f=minha ama>!
-EVENT_01_04_61_0020 = E então, Maestro? O que faremos?
+EVENT_01_04_61_0020 = E então, <ruby=Mestre>Maestro</ruby>? O que faremos?
 EVENT_01_04_61_0021 = Pois bem. O que vai fazer, Mestre?
 EVENT_01_04_61_0022 = O resto é com você, <honorific m=meu amo f=minha ama>!
 EVENT_01_04_62_0010 = Kekeke! Incompetente, incompetente, incompeteeeente!|Isso aí nem coça!
@@ -253,7 +253,7 @@ EVENT_01_04_62_0022 = Nem você consegue derrubar isso, <honorific m=meu amo f=m
 EVENT_01_04_62_0030 = Que faremos?|Não podemos avançar sem derrubar a muralha...
 EVENT_01_04_62_0031 = Nesse caso, só nos resta procurar outro jeito...
 EVENT_01_04_62_0032 = Mas não é hora de ficar admirando.|Precisamos de outro jeito.
-EVENT_01_04_62_0050 = ... Hum? O que foi, Maestro?
+EVENT_01_04_62_0050 = ... Hum? O que foi, <ruby=Mestre>Maestro</ruby>?
 EVENT_01_04_62_0051 = ... Hm? Que foi, Mestre?
 EVENT_01_04_62_0052 = Por que está olhando pro navio?|Acendeu uma luzinha aí?
 EVENT_01_04_63_0010 = Hum...
@@ -300,7 +300,7 @@ EVENT_01_04_86_0010 = Muito bem. Voltamos ao My Room sãos e salvos.
 EVENT_01_04_86_0011 = Mais um dia em que conseguimos|voltar pro My Room.
 EVENT_01_04_86_0020 = Foi divertido, mas aqueles moleques me cansaram.|Não vejo a hora de me jogar na cama.
 EVENT_01_04_86_0021 = Quem diria que iam nos bombardear na Arena.|Mesmo em miniatura,|ele continua tão irritante quanto sempre.
-EVENT_01_04_86_0022 = Aquelas bombas na Arena deram trabalho, hein?|Mas ele já gastou tanta energia mágica|logo no começo...
+EVENT_01_04_86_0022 = Aquelas bombas na Arena deram trabalho, hein?|Mas ele já gastou tanta <ruby=recurso>energia mágica</ruby>|logo no começo...
 EVENT_01_04_86_0030 = A partir desta noite, temos duas camas.|Agora você também poderá descansar à vontade.
 EVENT_01_04_86_0031 = Por sorte, de hoje em diante temos duas camas.|Aí dá pra recuperar as forças|depois do cansaço da Arena.
 EVENT_01_04_86_0032 = Se continuar assim vai perder o fôlego logo.|Quanto a nós,|vamos no nosso ritmo.

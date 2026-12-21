@@ -32,9 +32,9 @@ SYSTEM_0045_0010 = Uma tática nova? Excelente!
 SYSTEM_0045_0011 = Quem diria que um baú de tesouro nos renderia uma tática.
 SYSTEM_0045_0012 = Chegamos à era em que até tática se tira de baú...!
 SYSTEM_0047_0010 = Não me diga que pretende voltar à base assim mesmo!
-SYSTEM_0047_0020 = Hoje é o terceiro dia de preparação. Voltemos à base depois de obter a <color=RED>primeira chave</color>.
+SYSTEM_0047_0020 = Hoje é o terceiro dia do <ruby=Moratorium>período de preparação</ruby>. Voltemos à base depois de obter a <color=RED>primeira chave</color>.
 SYSTEM_0048_0010 = Maestro, não me diga que pretende voltar à base assim mesmo!
-SYSTEM_0048_0020 = Hoje é o último dia de preparação. Antes de voltar à base, peguemos a <color=RED>segunda chave</color> no fundo da Arena.
+SYSTEM_0048_0020 = Hoje termina o <ruby=Moratorium>período de preparação</ruby>. Antes de voltar à base, peguemos a <color=RED>segunda chave</color> no fundo da Arena.
 SYSTEM_0049_0010 = Hum. Acaso pretende revelar o Nome Verdadeiro do inimigo assim mesmo?
 SYSTEM_0049_0020 = Ainda não leu os livros que dão pistas sobre o Nome Verdadeiro do inimigo, não é? Vamos lê-los antes de organizar as informações.
 SYSTEM_0087_0010 = Que mar desolado...

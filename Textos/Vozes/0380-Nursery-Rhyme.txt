@@ -20,7 +20,7 @@ AV_0380_10_0000_00 = Pula, pula pelo prado de todas as cores.
 AV_0380_10_0000_01 = Jogo de rei, casas brancas e pretas.
 AV_0380_10_0000_02 = Corre, corre pelo labirinto de espelhos.
 AV_0380_10_0000_03 = Adeus, coelhinho coitado! ♪
-AV_0380_10_0000_04 = Queen’s Glass Game!
+AV_0380_10_0000_04 = <ruby=Queen’s Glass Game>Moto-Perpétuo — Império das Meninas</ruby>!
 AV_0380_10_0100 = Feliz pra sempre, pra seeempre!
 AV_0380_10_0110 = Vou repetir quantas vezes quiser.
 AV_0380_10_0120 = Vamos nos divertir!

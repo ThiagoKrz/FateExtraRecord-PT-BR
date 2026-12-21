@@ -90,25 +90,25 @@ EVENT_01_02_27_0010 = No anúncio de ontem, expliquei como transcorre a Guerra d
 EVENT_01_02_27_0020 = Se quiser saber mais detalhes,|posso lhe dar uma explicação mais completa.
 EVENT_01_02_27_0030 = E então?|Há algo que queira perguntar?
 EVENT_01_02_27_0040 = O que é o período de preparação?<Voice=SC_PLYR_EVENT_01_02_27_0040_A>|O que é a Arena?<Voice=SC_PLYR_EVENT_01_02_27_0040_B>|Como aproveito cada dia?<Voice=SC_PLYR_EVENT_01_02_27_0040_C>|Não tenho perguntas.<Voice=SC_PLYR_EVENT_01_02_27_0040_D>
-EVENT_01_02_28_0010 = Hum. Quer saber sobre o <color=RED>período de preparação</color>?
+EVENT_01_02_28_0010 = Hum. Quer saber sobre o <color=RED><ruby=Moratorium>período de preparação</ruby></color>?
 EVENT_01_02_28_0020 = A Guerra do Santo Graal tem <color=RED>sete rodadas</color> ao todo.|Cada uma dura <color=RED>sete dias</color>.
-EVENT_01_02_28_0030 = Do primeiro ao sexto dia,|temos o <color=RED>período de preparação</color>|para a Batalha Decisiva do sétimo dia.
-EVENT_01_02_28_0040 = Use esse tempo para se fortalecer,|conhecer seu adversário e estreitar os laços|com seu Servo antes da Batalha Decisiva.
+EVENT_01_02_28_0030 = Do primeiro ao sexto dia,|temos o <color=RED><ruby=Moratorium>período de preparação</ruby></color>|para a Batalha Decisiva do sétimo dia.
+EVENT_01_02_28_0040 = Use o <ruby=Moratorium>período de preparação</ruby> para se fortalecer,|conhecer seu adversário e estreitar os laços|com seu Servo antes da Batalha Decisiva.
 EVENT_01_02_28_0050 = Preste atenção à passagem do tempo.|Depois que entrar na Arena e voltar aqui à igreja,|<color=RED>um dia inteiro terá se passado</color>.
 EVENT_01_02_28_0060 = A rigor, o dia só termina quando você descansa no My Room,|mas só pode entrar na Arena uma vez por dia.
-EVENT_01_02_28_0070 = Para aproveitar bem o período de preparação,|convém permanecer na Arena até concluir|tudo o que tem a fazer lá.
-EVENT_01_02_28_0080 = O tempo de preparação é limitado.|Use-o com cuidado e proveito, tendo em vista|a Batalha Decisiva do sétimo dia.
-EVENT_01_02_28_0090 = Isso é tudo sobre o período de preparação.|Tem mais alguma pergunta?
+EVENT_01_02_28_0070 = Para aproveitar bem o <ruby=Moratorium>período de preparação</ruby>,|convém permanecer na Arena até concluir|tudo o que tem a fazer lá.
+EVENT_01_02_28_0080 = O <ruby=Moratorium>período de preparação</ruby> é limitado.|Use-o com cuidado e proveito, tendo em vista|a Batalha Decisiva do sétimo dia.
+EVENT_01_02_28_0090 = Isso é tudo sobre o <ruby=Moratorium>período de preparação</ruby>.|Tem mais alguma pergunta?
 EVENT_01_02_28_0100 = Pode repetir a parte do período de preparação?<Voice=SC_PLYR_EVENT_01_02_28_0100_A>|O que é a Arena?<Voice=SC_PLYR_EVENT_01_02_28_0100_B>|Como aproveito cada dia?<Voice=SC_PLYR_EVENT_01_02_28_0100_C>|Já entendi.<Voice=SC_PLYR_EVENT_01_02_28_0100_D>
 EVENT_01_02_29_0010 = Hum. Quer saber sobre a <color=RED>Arena</color>, correto?
-EVENT_01_02_29_0020 = Na Guerra do Santo Graal, a Arena é um local|de treinamento criado para que os participantes se fortaleçam durante o período de preparação.
+EVENT_01_02_29_0020 = Na Guerra do Santo Graal, a Arena é um local|de treinamento criado para que os participantes se fortaleçam durante o <ruby=Moratorium>período de preparação</ruby>.
 EVENT_01_02_29_0030 = Na Arena há objetos hostis,|os chamados inimigos, programados|para atacar qualquer intruso...
 EVENT_01_02_29_0040 = Ao derrotar esses inimigos, os participantes|podem elevar seu nível como magos.
 EVENT_01_02_29_0050 = A Arena muda de aspecto a cada rodada. Em cada uma, há dois andares.
 EVENT_01_02_29_0060 = Por exemplo, na primeira rodada, a Arena compreende|o 1º e o 2º andares...
 EVENT_01_02_29_0070 = Na segunda, o 3º e o 4º,|e assim por diante, até o último, o 14º andar.
-EVENT_01_02_29_0080 = A liberação dos andares segue|o calendário do período de preparação...
-EVENT_01_02_29_0090 = O último dos dois andares só é liberado|no <color=RED>4º dia</color> do período de preparação.|Na primeira rodada, é o 2º andar.
+EVENT_01_02_29_0080 = A liberação dos andares segue|o calendário do <ruby=Moratorium>período de preparação</ruby>...
+EVENT_01_02_29_0090 = O último dos dois andares só é liberado|no <color=RED>4º dia</color> do <ruby=Moratorium>período de preparação</ruby>.|Na primeira rodada, é o 2º andar.
 EVENT_01_02_29_0100 = Em suma, por mais depressa que avance pela Arena,|terá de esperar até o quarto dia|para passar de um andar ao outro.
 EVENT_01_02_29_0110 = Além disso, cada dupla de adversários|tem sua própria Arena. Lá dentro,|não encontrará os demais participantes.
 EVENT_01_02_29_0120 = No seu caso, por exemplo, existe uma Arena|reservada a você e a <color=BLUE>Matou Shinji</color>...
@@ -116,23 +116,23 @@ EVENT_01_02_29_0130 = Lá só estarão você, <color=BLUE>Matou Shinji</color>|e
 EVENT_01_02_29_0140 = Isso é tudo sobre a Arena.|Tem mais alguma pergunta?
 EVENT_01_02_29_0150 = O que é o período de preparação?<Voice=SC_PLYR_EVENT_01_02_29_0150_A>|Pode repetir a parte da Arena?<Voice=SC_PLYR_EVENT_01_02_29_0150_B>|Como aproveito cada dia?<Voice=SC_PLYR_EVENT_01_02_29_0150_C>|Já entendi.<Voice=SC_PLYR_EVENT_01_02_29_0150_D>
 EVENT_01_02_30_0010 = Hum. Quer saber <color=RED>como aproveitar</color> <color=RED>cada dia</color>|da Guerra do Santo Graal?
-EVENT_01_02_30_0020 = Antes de mais nada, sua prioridade nos seis dias do período de preparação deve ser obter|as <color=RED>duas chaves do Coliseu</color>.
+EVENT_01_02_30_0020 = Antes de mais nada, sua prioridade nos seis dias do <ruby=Moratorium>período de preparação</ruby> deve ser obter|as <color=RED>duas chaves do Coliseu</color>.
 EVENT_01_02_30_0030 = Em cada rodada, há uma chave no ponto mais distante de cada um dos dois andares da Arena...
 EVENT_01_02_30_0040 = Ao chegar ao fundo de um andar,|você obtém uma das chaves do Coliseu.
-EVENT_01_02_30_0050 = Para abrir o novo andar no quarto dia, é preciso ter a <color=RED>primeira Chave Criptográfica</color> do andar inicial...
+EVENT_01_02_30_0050 = Para abrir o novo andar no quarto dia, é preciso ter a <color=RED><ruby=Primary Trigger>primeira Chave Criptográfica</ruby></color> do andar inicial...
 EVENT_01_02_30_0060 = Para disputar a Batalha Decisiva no sétimo dia, é preciso <color=RED>ter as duas chaves</color>.
-EVENT_01_02_30_0070 = Em suma, você tem até o terceiro dia para obter a <color=RED>primeira Chave Criptográfica</color> no andar inicial...
-EVENT_01_02_30_0080 = E do quarto ao sexto dia para obter a <color=RED>segunda Chave Criptográfica</color> no novo andar.|Quem perder um dos prazos será desclassificado na hora...
+EVENT_01_02_30_0070 = Em suma, você tem até o terceiro dia para obter a <color=RED><ruby=Primary Trigger>primeira Chave Criptográfica</ruby></color> no andar inicial...
+EVENT_01_02_30_0080 = E do quarto ao sexto dia para obter a <color=RED><ruby=Secondary Trigger>segunda Chave Criptográfica</ruby></color> no novo andar.|Quem perder um dos prazos será desclassificado na hora...
 EVENT_01_02_30_0090 = E sofrerá morte digital ali mesmo.
-EVENT_01_02_30_0100 = É por isso que, durante o período de preparação,|nada é mais importante do que obter|as chaves do Coliseu.
+EVENT_01_02_30_0100 = É por isso que, durante o <ruby=Moratorium>período de preparação</ruby>,|nada é mais importante do que obter|as chaves do Coliseu.
 EVENT_01_02_30_0110 = Dito isso, vejamos como aproveitar|cada dia da Guerra do Santo Graal...
-EVENT_01_02_30_0120 = No primeiro dia, avance até a metade do andar.|No segundo, siga até o fim e pegue a primeira|Chave Criptográfica. Deixe o terceiro dia de reserva.
-EVENT_01_02_30_0130 = No quarto dia, avance até a metade do novo andar.|No quinto, siga até o fim e pegue a segunda|Chave Criptográfica. Deixe o sexto dia de reserva.
+EVENT_01_02_30_0120 = No primeiro dia, avance até a metade do andar.|No segundo, vá ao fim buscar a <ruby=Primary Trigger>primeira Chave Criptográfica</ruby>.|Deixe o terceiro dia de reserva.
+EVENT_01_02_30_0130 = No quarto dia, avance até a metade do novo andar.|No quinto, vá ao fim buscar a <ruby=Secondary Trigger>segunda Chave Criptográfica</ruby>.|Deixe o sexto dia de reserva.
 EVENT_01_02_30_0140 = É apenas uma sugestão,|mas eu diria que esse é o melhor modo|de organizar seu tempo.
 EVENT_01_02_30_0150 = Isso é tudo sobre como aproveitar cada dia da Guerra do Santo Graal.|Tem mais alguma pergunta?
 EVENT_01_02_30_0160 = O que é o período de preparação?<Voice=SC_PLYR_EVENT_01_02_30_0160_A>|O que é a Arena?<Voice=SC_PLYR_EVENT_01_02_30_0160_B>|Pode repetir como aproveitar cada dia?<Voice=SC_PLYR_EVENT_01_02_30_0160_C>|Já entendi.<Voice=SC_PLYR_EVENT_01_02_30_0160_D>
 EVENT_01_02_31_0010 = Entendo. Muito bem.
-EVENT_01_02_31_0020 = Então aproveite bem o período de preparação|para que, no dia da Batalha Decisiva,|não tenha do que se arrepender.
+EVENT_01_02_31_0020 = Então aproveite bem o <ruby=Moratorium>período de preparação</ruby>|para que, no dia da Batalha Decisiva,|não tenha do que se arrepender.
 EVENT_01_02_32_0010 = O que buscamos é um programa apimentado, certo?
 EVENT_01_02_32_0011 = Temos que coletar Programas de especiarias, certo?
 EVENT_01_02_32_0012 = Era pra conseguir dois Programas de especiarias|com os inimigos, né?
@@ -184,7 +184,7 @@ EVENT_01_02_40_0030 = O clima é de briga.|Basta uma faísca.<keywait>||Mas, se 
 EVENT_01_02_40_0040 = Não tem importância. É uma ótima ocasião para conhecer o adversário.|Vamos cruzar espadas com ele.
 EVENT_01_02_40_0041 = Não, talvez seja nossa chance de conseguir informações sobre o inimigo. Vamos lutar.
 EVENT_01_02_40_0042 = Você leva as regras a sério demais, <honorific m=meu amo f=minha ama>!|Já que eles estão loucos pra brigar,|vamos dar uma boa surra nos dois!
-EVENT_01_02_40_0050 = Se a gente resolver isso agora, o resto do período de preparação vai ser um desperdício,|mas até que não seria uma má ideia.
+EVENT_01_02_40_0050 = Se a gente resolver isso agora, o resto do <ruby=Moratorium>período de preparação</ruby> vai ser um desperdício,|mas até que não seria uma má ideia.
 EVENT_01_02_40_0060 = Vamos lá! Mostra do que você é capaz!
 EVENT_01_02_40_0070 = Hum? Que som é esse?
 EVENT_01_02_40_0070_00 = <center>Detectado um <color=RED>duelo particular</color> entre Mestres.
@@ -197,7 +197,7 @@ EVENT_01_02_40_0082 = Ignore esse aviso, <honorific m=meu amo f=minha ama>! Voc�
 EVENT_01_02_41_0010 = C-como assim?! A gente levou dano|de alguém que mal sabe jogar...?
 EVENT_01_02_41_0020 = Ei! Não tem uma carta na manga?! Algum golpe pra fazer esses dois engolirem o que disseram?!
 EVENT_01_02_41_0030 = Opa! Tá liberado, então?|Claro que tenho. Um que vai cair como uma luva.
-EVENT_01_02_41_0040 = ... Sinto que vem aí um golpe poderoso.|Maestro, temos que resistir a qualquer custo!
+EVENT_01_02_41_0040 = ... Sinto que vem aí um golpe poderoso.|<ruby=Mestre>Maestro</ruby>, temos que resistir a qualquer custo!
 EVENT_01_02_41_0041 = ... Essa sensação... Vem aí um golpe poderoso.|Mestre, vamos aguentar firme!
 EVENT_01_02_41_0041_00 = Entendo. Foi por isso que <color=RED>o combate terminou em três turnos</color>.|É uma regra incômoda, mas é bom guardar na memória.
 EVENT_01_02_41_0042 = Ai, complicou. <honorific m=Meu amo f=Minha ama>, lá vem um golpe dos grandes.|Dê um jeito de aguentar firme, por favor!
@@ -214,7 +214,7 @@ EVENT_01_02_43_0070 = Ora, bonitão, onde foi parar|toda aquela confiança de h�
 EVENT_01_02_43_0071 = Heh. Se uma lutinha dessas basta pra pôr você em pânico,|até dá vontade de rir desse título de campeão dos games.
 EVENT_01_02_43_0072 = Hihihi. É isso que acontece|quando se subestima <honorific m=o meu amo f=a minha ama>.
 EVENT_01_02_43_0080 = Quanto mais meu Maestro treina, mais forte <honorific m=ele f=ela> fica.|E mais ainda à medida que se estreitam nossos laços.|Aproveite seus dias de glória enquanto pode.
-EVENT_01_02_43_0081 = Com o treino ao longo do período de preparação,|meu Mestre vai ficar ainda mais forte.|É bom ir se preparando pra descer do trono.
+EVENT_01_02_43_0081 = Com o treino ao longo do <ruby=Moratorium>período de preparação</ruby>,|meu Mestre vai ficar ainda mais forte.|É bom ir se preparando pra descer do trono.
 EVENT_01_02_43_0082 = E quanto <honorific m=ao meu amo f=à minha ama>, <honorific m=ele f=ela> ainda vai ficar muuuito mais forte.|Da próxima vez, a gente vai te fazer passar por coisa bem pior, hein?
 EVENT_01_02_43_0090 = Ha! Puseram o dedo na ferida, hein, <color=BLUE>Shinji</color>?|E aí, que tal experimentar um pouquinho|desse tal de aperfeiçoamento pessoal?
 EVENT_01_02_43_0100 = N-não brinca comigo! Não preciso disso! Eu sou um gênio, sabia?|Se esforçar é coisa de idiota!
@@ -273,7 +273,7 @@ EVENT_01_02_47_0032 = ... Bom, falando sério,|pra mim, o mais importante|pra co
 EVENT_01_02_47_0040 = Estude as guerras do passado.|A própria história atesta a importância da informação.|Quem domina a informação domina a guerra.
 EVENT_01_02_47_0041 = Basta olhar a história das guerras para ver que a vitória|sempre coube a quem dominava a informação.|Em qualquer época, em qualquer lugar.
 EVENT_01_02_47_0042 = Afinal, em todas as guerras e disputas políticas,|em qualquer época e lugar, quem venceu foi quem soube usar|o maior volume de informações a seu favor.
-EVENT_01_02_48_0010 = Escute, Maestro. Como já mencionei ontem,|esta Guerra do Santo Graal também é uma <color=RED>guerra de informação</color>.
+EVENT_01_02_48_0010 = Escute, <ruby=Mestre>Maestro</ruby>. Como já mencionei ontem,|esta Guerra do Santo Graal também é uma <color=RED>guerra de informação</color>.
 EVENT_01_02_48_0011 = Veja bem, Mestre. Como lhe disse ontem,|esta Guerra do Santo Graal também é uma <color=RED>guerra de informação</color>.
 EVENT_01_02_48_0012 = <honorific m=Meu amo f=Minha ama>, como eu disse ontem,|a Guerra do Santo Graal também é uma <color=RED>guerra de informação</color>.
 EVENT_01_02_48_0020 = E uma informação se destaca entre todas as outras.|O <color=RED>Nome Verdadeiro</color> do Servo inimigo.|Descobri-lo será um atalho para a vitória.
@@ -324,7 +324,7 @@ EVENT_01_02_51_0042 = Mesmo que sejam só pedacinhos, se juntarmos bastante info
 EVENT_01_02_51_0050 = Aprimore suas habilidades. Reúna informações|sobre a inimiga. Continue a se empenhar|nessas duas tarefas em nome da nossa vitória.
 EVENT_01_02_51_0051 = Treinar e reunir informações sobre a inimiga...|É bastante coisa pra fazer,|mas conto com seu empenho, hein?
 EVENT_01_02_51_0052 = Daqui pra frente, continue de olho na inimiga|e vá juntando pistas que levem|ao Nome Verdadeiro dela, tá?
-EVENT_01_02_52_0010 = Bela dança, Maestro!
+EVENT_01_02_52_0010 = Bela dança, <ruby=Mestre>Maestro</ruby>!
 EVENT_01_02_52_0011 = Foi uma luta muito proveitosa.|Belo trabalho, Mestre.
 EVENT_01_02_52_0012 = <honorific m=Meu amo f=Minha ama>, ótima análise!|... Se bem que, na hora daquele tiro de canhão, levei um susto.
 EVENT_01_02_52_0020 = Também conseguimos informações sobre a inimiga.|Mais uma batalha com excelentes resultados!
@@ -527,7 +527,7 @@ EVENT_01_02_89_0062 = Bom, depois de tudo que aconteceu hoje,|o cansaço já dev
 EVENT_01_02_89_0062_00 = É mesmo.<Voice=SC_PLYR_EVENT_01_02_89_0062_00_A>|Ainda está cedo.<Voice=SC_PLYR_EVENT_01_02_89_0062_00_B>
 EVENT_01_02_90_0010 = Umu. Então, por hoje, vamos nos recolher.
 EVENT_01_02_90_0011 = Sim. É a decisão mais sensata.
-EVENT_01_02_90_0012 = Sim! Então pode deixar que eu preparo a cama...
+EVENT_01_02_90_0012 = Sim! Então pode deixar que eu <ruby=arrumo a cama>preparo o leito</ruby>...
 EVENT_01_02_91_0010 = Entendo. Quando quiser descansar,|é só me chamar de novo.
 EVENT_01_02_91_0011 = Entendido. Quando terminar de se arrumar pra dormir,|fale comigo de novo.
 EVENT_01_02_91_0012 = Opa, é mesmo? Então, quando for se deitar,|é só falar comigo de novo.
