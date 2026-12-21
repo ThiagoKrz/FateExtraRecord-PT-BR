@@ -444,9 +444,9 @@ EVENT_01_06_76_0010 = Por que entrei nessa luta? Por que tenho que lutar?|Agora 
 EVENT_01_06_77_0010 = Entendo. Cada um tem suas razões para lutar.|Se quer vencer a batalha que tem pela frente,|por ora, basta.
 EVENT_01_06_77_0011 = Entendo. Se tem disposição pra lutar,|por ora, basta.
 EVENT_01_06_77_0012 = Entendi. Se está com coragem pra encarar a luta,|por enquanto tá ótimo.
-EVENT_01_06_77_0020 = De todo modo, amanhã precisamos vencer. O bonitão vive de guarda baixa e é de uma imprudência sem igual, mas como Wizard é dos bons...
-EVENT_01_06_77_0021 = De todo modo, amanhã precisamos vencer.|<color=BLUE>Shinji</color> pode ser leviano,|mas seu talento como Wizard é inegável.
-EVENT_01_06_77_0022 = Seja como for, amanhã a gente vence!|O Cabeça de Alga pode até ser um ótimo Wizard,|mas com a gente em dupla vai ser moleza, <honorific m=meu amo f=minha ama>!
+EVENT_01_06_77_0020 = De todo modo, amanhã precisamos vencer. O bonitão vive de guarda baixa e é de uma imprudência sem igual, mas como <ruby=Wizard>Mago</ruby> é dos bons...
+EVENT_01_06_77_0021 = De todo modo, amanhã precisamos vencer.|<color=BLUE>Shinji</color> pode ser leviano,|mas seu talento como <ruby=Wizard>Mago</ruby> é inegável.
+EVENT_01_06_77_0022 = Seja como for, amanhã a gente vence!|O Cabeça de Alga pode até ser um ótimo <ruby=Wizard>Mago</ruby>,|mas com a gente em dupla vai ser moleza, <honorific m=meu amo f=minha ama>!
 EVENT_01_06_77_0030 = Amanhã é sua primeira Batalha Decisiva.|Não baixe a guarda.|Conto com você como Mestre.
 EVENT_01_06_77_0031 = Se não dermos tudo de nós, não vamos vencer.|Amanhã, quero ver o que você aprendeu|com todo esse esforço.
 EVENT_01_06_77_0040 = <color=BLUE><servant_rank></color> me olha com toda a seriedade.<keywait>||Tem razão. Se não dermos tudo de nós,|não vamos vencer <color=BLUE>Shinji</color> e seu Servo.<keywait>||Volto a encarar <color=BLUE><servant_rank></color> e faço que sim.

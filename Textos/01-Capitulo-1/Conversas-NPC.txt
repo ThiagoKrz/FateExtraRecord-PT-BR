@@ -10,7 +10,7 @@ NPC_01_0002_0070 = Mesmo se a mamãe disser que já chega, mesmo se o papai mand
 NPC_01_0002_0080 = Porque a diversão vai durar pra sempre, pra sempre.
 NPC_01_0003_0010 = Meu rei, o que está observando?|Os participantes ainda lhe despertam o interesse?
 NPC_01_0003_0020 = Não. Vim para a Guerra do Santo Graal ansioso por ver que tipo de pessoas encontraria aqui...
-NPC_01_0003_0030 = Mas parece que são todos Wizards típicos,|exatamente como li nos relatórios.
+NPC_01_0003_0030 = Mas parece que são todos <ruby=Wizards>Magos</ruby> típicos,|exatamente como li nos relatórios.
 NPC_01_0003_0030_00 = Esperava que alguém escolhido como Mestre me mostrasse possibilidades que eu jamais havia imaginado.|Os desejos nem sempre se realizam, não é?
 NPC_01_0005_0010 = Mas não havia motivo para tanto pessimismo.|Aquela massa de trigo que vi na loja,|recheada de macarrão oriental frito...
 NPC_01_0005_0010_00 = Aquilo é... perigosíssimo.
@@ -20,7 +20,7 @@ NPC_01_0005_0040 = Mas aqui não há quem me repreenda.|Posso dizer que é a pri
 NPC_01_0005_0040_00 = Vamos comprar um mais tarde. Sem falta.|O cartão Gold dos Harwey vai cantar.|Prove um também, <color=BLUE>Gawain</color>.
 NPC_01_0005_0040_01 = Cartão Gold?!|Ah, não. Não foi nada.|É claro que o acompanharei, meu senhor.
 NPC_01_0006_0010_01 = A Guerra do Santo Graal... Vim ansioso por conhecer os outros participantes,|mas estou achando tudo um pouco monótono.
-NPC_01_0006_0010_02 = São todos Wizards típicos, exatamente como li nos relatórios.|Achei que um campo de batalha reunisse|gente mais interessante...
+NPC_01_0006_0010_02 = São todos <ruby=Wizards>Magos</ruby> típicos, exatamente como li nos relatórios.|Achei que um campo de batalha reunisse|gente mais interessante...
 NPC_01_0008_0010 = Quem diria que eu ia encontrar o <color=BLUE>Leo</color> em pessoa num lugar desses...|Acho que vou pedir um autógrafo!
 NPC_01_0008_0020 = É melhor não. Aquele Servo de armadura até parece calmo,|mas dá pra sentir daqui a sede de sangue dele.
 NPC_01_0008_0020_00 = Grrr... Então pelo menos um aperto de mão...!
@@ -100,7 +100,7 @@ NPC_01_0018_0010_06 = Só que esse parentesco fazia parte do nosso papel.|Até s
 NPC_01_0018_0010_07 = Imagino que não seja preciso dizer isso, mas não se preocupe comigo.|Pode lutar sem se conter, viu?
 NPC_01_0019_0010_02 = Ah, é você. Mais tarde explicarei as regras da Guerra do Santo Graal e como deverá passar seus dias aqui.
 NPC_01_0019_0010_03 = Primeiro, acesse a tela no salão e verifique quem será seu adversário.
-NPC_01_0024_0020_00 = Finalmente vai começar a Guerra do Santo Graal.|Mal posso esperar pra ver que Wizards de primeira vou encontrar por aqui.
+NPC_01_0024_0020_00 = Finalmente vai começar a Guerra do Santo Graal.|Mal posso esperar pra ver que <ruby=Wizards>Magos</ruby> de primeira vou encontrar por aqui.
 NPC_01_0033_0010_00 = Com licença, você é um dos Mestres que vão participar da Guerra do Santo Graal?|Esta é a loja que inauguramos hoje, mas...
 NPC_01_0033_0010_01 = Hoje começa a primeira rodada.|Confira seu adversário na tela do salão e depois volte aqui!
 NPC_01_0033_0010_02 = Refeitório, hein? Já que vim parar num mundo digital,|até que não seria má ideia comer até não aguentar mais, né?
@@ -114,7 +114,7 @@ NPC_01_0039_0030_06 = Ajudou a pôr a biblioteca de volta no ar? Você tem um co
 NPC_01_0039_0030_07 = Sei lá, é só uma ideia, mas... Que tal atender aos pedidos dos outros Mestres? Acho que combina tanto com você...
 NPC_01_0285_0010 = Hehehe. Se eu ganhar essa Guerra do Santo Graal,|viro celebridade num piscar de olhos.
 NPC_01_0285_0020 = Não, melhor ainda, posso até virar o dono do mundo...!|Eu vou conseguir, ah, se vou!
-NPC_01_0286_0010 = Droga... Meu adversário é um Wizard fera,|daqueles que já ficaram entre os primeiros|em um monte de campeonatos de hacking...
+NPC_01_0286_0010 = Droga... Meu adversário é um <ruby=Wizard>Mago</ruby> fera,|daqueles que já ficaram entre os primeiros|em um monte de campeonatos de hacking...
 NPC_01_0286_0020 = Mas espera aí! Se eu derrotar um cara desses, minha fama vai pras alturas, né?|... Eu vou conseguir, ah, se vou!
 NPC_01_0289_0010 = Como foi que você ficou sabendo da Guerra do Santo Graal?|Eu... foi por acaso!
 NPC_01_0289_0020 = Fui seguindo uns links suspeitos na internet e por acaso achei uma informação. Aí, por acaso, descobri onde ficava isto aqui.
@@ -123,7 +123,7 @@ NPC_01_0290_0010 = Por acaso ouvi dizer que você não se lembra de nada de ante
 NPC_01_0290_0020 = Se não tem memória, quer dizer que entrou na Guerra do Santo Graal por acaso?|Será que existe um acaso desses...?
 NPC_01_0291_0010 = Ufa, então esta é a Guerra do Santo Graal|e aqui é a SE.RA.PH, o que há de melhor em mundos virtuais? Que lugar incrível...
 NPC_01_0291_0020 = Pensando bem, vim parar tão longe de casa.|Será que a minha mãe tá bem...?
-NPC_01_0292_0010 = Wizards de primeira se matando pelo Santo Graal,|a máquina onipotente que realiza desejos, é?
+NPC_01_0292_0010 = <ruby=Wizards>Magos</ruby> de primeira se matando pelo Santo Graal,|a máquina onipotente que realiza desejos, é?
 NPC_01_0292_0020 = Como se não bastasse o mundo real,|vêm até o mundo digital pra se matar...|O ser humano é mesmo um bicho idiota, né?
 NPC_01_0293_0010 = Gente, me escutem! Tem alguma coisa errada com essa luta.|Tenho certeza de que estão enganando a gente!
 NPC_01_0293_0020 = Tem alguém por trás disso! A SE.RA.PH, o Santo Graal, é tudo mentira!|Acordem, pessoal!
@@ -142,7 +142,7 @@ NPC_01_0298_0010 = Juntou as informações sobre o Servo|que eu vou enfrentar, c
 NPC_01_0298_0020 = S-sim. Só um pouquinho, mas...
 NPC_01_0298_0030 = Pô, você não serve pra nada! Onde já se viu|um caçula melhor que o irmão mais velho?|Faça sua parte, irmãozinho! Trate de me fazer ganhar!
 NPC_01_0300_0010 = Opa! Eu vi você na escola das preliminares!|Você vivia correndo atrás das duas musas da escola,|não era?
-NPC_01_0300_0020 = O <color=BLUE>Mizomoe Touma</color>, que andava com você,|não passou nas preliminares?|Ele até que tinha certo renome como Wizard.
+NPC_01_0300_0020 = O <color=BLUE>Mizomoe Touma</color>, que andava com você,|não passou nas preliminares?|Ele até que tinha certo renome como <ruby=Wizard>Mago</ruby>.
 NPC_01_0301_0010 = Tá indo bem a investigação do seu adversário?|Eu também tava procurando nos livros a identidade do meu,|mas ainda tem muita coisa que não consegui descobrir.
 NPC_01_0301_0020 = Ia ser uma mão na roda se o meu adversário|fosse tão tagarela quanto o <color=BLUE>Shinji</color>.
 NPC_01_0303_0010 = Ei, me conta, onde apareceu o seu Selo de Comando?
@@ -264,7 +264,7 @@ NPC_01_0375_0020 = ... Ei, não é que eu esteja fazendo aquilo!|Só tô aqui de
 NPC_01_0376_0010 = Uuugh... T-t-tem gente!
 NPC_01_0376_0020 = Mas aqui é o mundo digital... Quem diria que|aquilo ia dar esse problema e eu não ia conseguir sair?|Grrr... Será que vou perder aqui mesmo...?
 NPC_01_0377_0010 = Aqui, “mago” é como chamam|um hacker de Spiritrons de primeiríssima linha.
-NPC_01_0377_0020 = Só que um mago também pode ser um Wizard|ou um Magus, e entre os Servos ainda tem a classe Caster, que também quer dizer mago.
+NPC_01_0377_0020 = Só que a mesma palavra pode designar um <ruby=Wizard>Mago</ruby>|ou um Magus. E entre os Servos tem a classe Caster, que também quer dizer mago.
 NPC_01_0377_0030 = Hummmm... Já embaralhou tudo na minha cabeça!
 NPC_01_0378_0010 = Onde é que eu tô mesmo? No mundo virtual ou no mundo real?|É tudo tão realista que já embaralhou minha cabeça!
 NPC_01_0378_0020 = Ah, dizem que, se você responder a alguém que fala dormindo,|a pessoa não consegue mais voltar do mundo dos sonhos.|Será que é verdade?
@@ -341,7 +341,7 @@ NPC_01_0414_0020_00 = Quando me inscrevi nas preliminares, tinha um aviso que di
 NPC_01_0415_0010 = Ah, como é que eu vou lutar daqui pra frente...?
 NPC_01_0415_0020 = Quem diria que a Arena era tão perigosa...|Desse jeito, antes de chegar perto da Chave Criptográfica,|vou morrer nas mãos de um inimigo no meio do caminho!
 NPC_01_0416_0010 = Mesmo com o Servo protegendo a gente,|dá medo de entrar numa luta, né?
-NPC_01_0416_0020 = A gente pode até ser Wizard, mas o corpo é igual ao de qualquer pessoa de carne e osso.|Só de pensar em levar uma bala perdida, me dá um arrepio.
+NPC_01_0416_0020 = Mesmo nós, <ruby=Wizards>Magos</ruby>, temos um corpo de carne e osso como qualquer pessoa.|Só de pensar em levar uma bala perdida, me dá um arrepio.
 NPC_01_0417_0010 = Já passamos da metade da primeira rodada.|Daqui a pouco é a Batalha Decisiva, né?|Pra falar a verdade, só consigo sentir medo.
 NPC_01_0417_0020 = Todo mundo me assusta dizendo que é pra matar de verdade, que nossa vida tá em jogo...|O que vai ser da gente?
 NPC_01_0418_0010 = Período de preparação antes da Batalha Decisiva?|Chave Criptográfica pra ter direito a lutar? Francamente! Pra que tanta complicação?
@@ -380,7 +380,7 @@ NPC_01_0434_0010 = Nada como o som da água... Que paz...|Queria ficar ouvindo p
 NPC_01_0434_0020 = Se quer água, na Arena tem até dizer chega.|Que tal ir logo pra lá?|... Bom, por mim, pode ficar e desistir também.
 NPC_01_0435_0010 = O senhor é o hacker que ficou em segundo lugar no campeonato de hacking da Espanha, não é?
 NPC_01_0435_0020 = Opa! Você tá bem informada, hein?|Não levei o título naquele campeonato, mas até que fiquei famoso.
-NPC_01_0435_0030 = Hehehe, a Guerra do Santo Graal faz jus à fama.|Vejo que conta com a participação de Wizards ilustres.
+NPC_01_0435_0030 = Hehehe, a Guerra do Santo Graal faz jus à fama.|Vejo que conta com a participação de <ruby=Wizards>Magos</ruby> ilustres.
 NPC_01_0436_0010 = E como vai a disputa?|Para um hacker do seu renome, o adversário da primeira rodada não deve ser páreo, certo?
 NPC_01_0436_0020 = É-é, claro. Ainda não descobri|o Nome Verdadeiro do Servo inimigo, mas um cara desses eu tiro de letra!
 NPC_01_0437_0010 = Que espaço imersivo! O know-how em energia mágica e controle eletrônico em perfeita fusão,|um verdadeiro mariage entre Mistério e ciência!
@@ -436,7 +436,7 @@ NPC_01_0462_0020 = Confiar o próprio destino a uma criança daquelas...|Como de
 NPC_01_0463_0010 = Esta biblioteca, administrada pela Moon Cell, reúne os dados de todos os livros que a humanidade escreveu desde os primórdios da história.
 NPC_01_0463_0020 = Ou seja, toda a sabedoria humana está reunida nesta biblioteca.|Não dá pra deixar de aproveitar, né?
 NPC_01_0464_0010 = Mandaram ir buscar a <color=RED>chave</color>, mas e agora? Essa história de Arena me dá um certo medo.
-NPC_01_0464_0020 = Haha, que papo é esse?|Você também é uma Wizard de primeira, não é? Confie mais em você.
+NPC_01_0464_0020 = Haha, que papo é esse?|Você também é uma <ruby=Wizard>Maga</ruby> de primeira, não é? Confie mais em você.
 NPC_01_0464_0030 = Mas a Arena tá cheia de objetos hostis, os inimigos.|Não me dá muita vontade de ir.
 NPC_01_0464_0040 = Hum. Ao contrário de mim, parece que vocês não têm muita habilidade.|... Por que entraram nesta guerra?
 NPC_01_0466_0010 = Perto do inferno que é o mundo real,|este mundo virtual é o paraíso.
@@ -448,7 +448,7 @@ NPC_01_0468_0010 = Daqui, olhando os Mestres que vão pra Arena, dá pra separar
 NPC_01_0468_0020 = Tem quem esteja morrendo de medo da Guerra do Santo Graal.|Tem quem esteja se divertindo pra valer, como num jogo.|E tem quem esteja indo pra matar ou morrer mesmo...
 NPC_01_0468_0030 = Já você... acho que é do tipo|que nem entendeu o que tá acontecendo.
 NPC_01_0470_0010 = O Santo Graal, é? Não me interesso por uma coisa tão duvidosa,|mas quero saber até onde consigo chegar.
-NPC_01_0470_0020 = Vou vencer a fase principal e provar|que sou uma Wizard de primeira.|Juro em nome do meu avô, que foi hacker!
+NPC_01_0470_0020 = Vou vencer a fase principal e provar|que sou uma <ruby=Wizard>Maga</ruby> de primeira.|Juro em nome do meu avô, que foi hacker!
 NPC_01_0471_0010 = Já tentei um monte de vezes, mas essa porta não abre de jeito nenhum.|Parece que não tem mesmo como escapar da SE.RA.PH.
 NPC_01_0471_0020 = Que mundo digital é esse que não deixa a gente se desconectar?|Eu... tô começando a ficar com medo.
 NPC_01_0472_0010 = Enfim, a fase principal da Guerra do Santo Graal.|Até eu me surpreendo de ter passado nas preliminares|com as memórias seladas.
@@ -487,7 +487,7 @@ NPC_01_0498_0020 = ... Ah, não liga. Só tô falando|o que parece combinar com 
 NPC_01_0500_0010 = Todo mundo que usa aquele elevador pra ir pro My Room participa da Guerra do Santo Graal, né?
 NPC_01_0500_0020 = Parecem todos tão fortes. Preciso me esforçar também.
 NPC_01_0503_0010 = Por mais que chamem de Guerra do Santo Graal, é só um jogo. Quem perde sai e pronto. Se a coisa ficar feia, é só cortar a conexão...
-NPC_01_0503_0020 = É, resolvi levar numa boa.|Mal dá pra me chamar de Wizard. Não adianta ficar quebrando a cabeça.
+NPC_01_0503_0020 = É, resolvi levar numa boa.|Mal dá pra me chamar de <ruby=Wizard>Maga</ruby>. Não adianta ficar quebrando a cabeça.
 NPC_01_0506_0010 = É verdade que você perdeu a memória?|Será que as lembranças somem tão fácil assim...?
 NPC_01_0506_0020 = Se quiser, posso te dar uma boa pancada na cabeça.|Nessas horas o melhor é dar um estímulo, né?
 NPC_01_0507_0010 = Ah, do outro lado tem alguém que usa duas pistolas? De figuras históricas, as primeiras que me vêm à cabeça são...
@@ -568,7 +568,7 @@ NPC_01_0547_0030 = ... Zzz... Zzz... Zzz... Zzz...
 NPC_01_0548_0010 = Um mundo virtual é como um sonho.|Será que o ser humano consegue sonhar dentro de um sonho?
 NPC_01_0548_0020 = Estou fazendo uma experiência comigo mesma pra descobrir... Por pura necessidade, viu?!
 NPC_01_0548_0030 = ... Zzz... Zzz... Zzz... Zzz...
-NPC_01_0549_0010 = No mundo real, eu sou uma Wizard até que conhecida.|Tem mandado de prisão contra mim em vários países.
+NPC_01_0549_0010 = No mundo real, eu sou uma <ruby=Wizard>Maga</ruby> até que conhecida.|Tem mandado de prisão contra mim em vários países.
 NPC_01_0549_0020 = Sou o que o povo chama de “procurada pela polícia”.|E aí, não é incrível?
 NPC_01_0550_0010 = O Santo Graal, a máquina onipotente que realiza desejos, hein?|O que você vai pedir se conseguir o Graal?
 NPC_01_0550_0020 = Acho que eu vou pedir “uma vida tranquila”.|Cansei dessa vida de fugitiva.

@@ -47,7 +47,7 @@ EVENT_01_05_09_0020 = <color=BLUE>Leo</color>...! Já esperava que os Harwey man
 EVENT_01_05_09_0030 = Alguém observa o <color=BLUE>Leo</color> de longe. É a <color=BLUE>Tohsaka</color>.<keywait>||A voz é só um murmúrio abafado. Mas a <color=BLUE>Tohsaka</color> olha pro garoto como se quisesse matá-lo.
 EVENT_01_05_09_0040 = O Santo Graal, capaz de realizar qualquer desejo...|Então é verdade que a <color=RED>Plutocracia da Europa Ocidental</color> teme a SE.RA.PH.
 EVENT_01_05_09_0050 = Mas quem diria que ele viria lutar em pessoa?|... Ótimo. Vou acertar aqui no céu|as contas que ficaram lá na Terra.
-EVENT_01_05_09_0060 = Agora ficou interessante.|Como Wizard, ainda levo vantagem!
+EVENT_01_05_09_0060 = Agora ficou interessante.|Como <ruby=Wizard>Maga</ruby>, ainda levo vantagem!
 EVENT_01_05_09_0070 = Será que, na frente do <color=BLUE>Leo</color>, ela nem me enxerga?<keywait>||Sem nem me cumprimentar, <color=BLUE>Tohsaka</color> solta um “vamos lá”|pra si mesma e vai embora.
 EVENT_01_05_09_0080 = <color=BLUE>Leo</color>... Ainda sei tão pouco sobre ele, mas não parece ser só um ex-colega de turma.
 EVENT_01_05_10_0010 = Ouvi sua conversa com <color=BLUE>Leo</color>.|Então vocês eram da mesma turma nas preliminares.

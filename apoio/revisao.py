@@ -41,8 +41,48 @@ def sem_tratamentos(k,t):
         inicio=pos+len(tag)
     return ''.join(partes)+t[inicio:]
 
+# Pares autorizados para Record. Um Wizard isolado não determina o texto-base.
+RUBI=re.compile(r'<ruby=([^<>\r\n]+)>([^<>\r\n]+)</ruby>')
+PARES={
+    ('魔術師','ウィザード'):{('Wizard','Mago'),('Wizard','Maga'),('Wizards','Magos'),('Wizards','Magas')},
+    ('最上級のハッカー','ウィザード'):{('Wizard','Hacker de Primeira Classe')},
+    ('視力','ひかり'):{('luz','visão')},
+}
+
+def pares_jp(jp):
+    for leitura,base in RUBI.findall(jp):
+        leitura=''.join(leitura.split())
+        if leitura=='ウイザード':leitura='ウィザード'
+        if (base,leitura) in PARES:yield PARES[base,leitura]
+
+@functools.lru_cache(maxsize=1)
+def mapa_rubis():
+    resultado={}
+    with (ROOT/'apoio/referencias.jsonl').open(encoding='utf-8-sig') as arquivo:
+        for linha in arquivo:
+            if '<ruby=' not in linha:continue
+            k,jp,_=json.loads(linha)
+            pares=list(pares_jp(jp))
+            if pares:resultado[k]=pares
+    return resultado
+
+def sem_rubis(k,t):
+    esperados=mapa_rubis().get(k,())
+    if not esperados and '<ruby' not in t and '</ruby' not in t:return t
+    pares=RUBI.findall(t)
+    if len(pares)!=len(esperados) or any(p not in opcoes for p,opcoes in zip(pares,esperados)):
+        return None
+    base=RUBI.sub(r'\2',t)
+    if re.search(r'</?ruby\b',base,re.I):return None
+    return base
+
+def base_controles(k,t):
+    # Verifique os pares antes de retirar seletores, sem aceitar rubis aninhados.
+    base=sem_rubis(k,t)
+    return None if base is None else sem_tratamentos(k,base)
+
 def compativel(k,t,quebras,tags):
-    base=sem_tratamentos(k,t)
+    base=base_controles(k,t)
     if base is None:return False
     n,assinatura=estrutura(base)
     if assinatura!=tags:return False
@@ -52,8 +92,10 @@ def compativel(k,t,quebras,tags):
     return flexivel(k,tags,quebras) and n<=2 and all(l.strip() for l in t.split('\n'))
 
 def erros_patch(verificar,k,en,pt):
-    base=sem_tratamentos(k,pt)
-    if base is None:return ['tratamento']
+    # A compilação integral também passa aqui os textos EN sem tradução.
+    if en==pt:return verificar(en,pt)
+    base=base_controles(k,pt)
+    if base is None:return ['tratamento ou rubi']
     problemas=verificar(en,base)
     if problemas==['quebras'] and compativel(k,pt,*estrutura(en)):
         return []
@@ -104,6 +146,7 @@ def ler(root=ROOT):
     return pontos
 
 def simples(t):
+    t=RUBI.sub(r' \2 \1 ',t)
     t=re.sub(r'<honorific m=([^<>]+?) f=([^<>]+)>',r' \1 \2 ',t)
     t=re.sub(r'<[^>]*>',' ',t)
     t=unicodedata.normalize('NFD',t.casefold())

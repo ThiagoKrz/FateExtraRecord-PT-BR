@@ -1,8 +1,8 @@
 SQ01_0001_0010 = Opa! Olha o Mestre sem memória! Continua com a mesma cara de Mestre sem memória, hein?
-SQ01_0001_0020 = Pergunta surpresa! O que é mais importante|pra um Wizard que vive no mundo virtual?
+SQ01_0001_0020 = Pergunta surpresa! O que é mais importante|pra um <ruby=Wizard>Mago</ruby> que vive no mundo virtual?
 SQ01_0001_0030 = Energia mágica pra comandar Espíritos Heroicos.<Voice=SC_PLYR_SQ01_0001_0030_A>|Garra pra aguentar qualquer dificuldade.<Voice=SC_PLYR_SQ01_0001_0030_B>|Preparo físico pra sair de qualquer aperto.<Voice=SC_PLYR_SQ01_0001_0030_C>|Apetite pra comer até a última migalha.<Voice=SC_PLYR_SQ01_0001_0030_D>
 SQ01_0005_0010 = Bééé! A resposta certa era “o <color=RED>Artefato Místico</color> que você equipa”! Aaah, não foi dessa vez!
-SQ01_0005_0020 = <color=BLUE>Kiriko</color> diz isso com um sorrisinho de quem aprontou.<keywait>||Um momento. Nenhuma opção dizia "Artefato Místico". Essa modalidade de golpe é nova!<keywait>||Mas, pensando bem... Desde quando um Artefato Místico é o que mais importa pra um Wizard?
+SQ01_0005_0020 = <color=BLUE>Kiriko</color> diz isso com um sorrisinho de quem aprontou.<keywait>||Um momento. Nenhuma opção dizia "Artefato Místico". Essa modalidade de golpe é nova!<keywait>||Mas, pensando bem... Desde quando um Artefato Místico é o que mais importa pra um Mago?
 SQ01_0005_0030 = Ué, que cara é essa? Não vai me dizer que nunca ouviu falar de Artefato Místico?!
 SQ01_0005_0040 = Não sei.<Voice=SC_PLYR_SQ01_0005_0040_A>|Sei sim, pô!<Voice=SC_PLYR_SQ01_0005_0040_B>|Se liga no som!<Voice=SC_PLYR_SQ01_0005_0040_C>
 SQ01_0006_0010 = Hahaha! Que sinceridade! Artefato Místico é um <color=RED>acessório</color>. Equipou? Pode usar o <color=RED>Code Cast</color> dele!

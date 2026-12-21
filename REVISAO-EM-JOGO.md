@@ -49,3 +49,18 @@ Abra a [planilha de revisão](https://docs.google.com/spreadsheets/d/1G22ASNigXn
 8. Se o envio falhar, preserve a pasta e a branch. Envie os arquivos de texto modificados ou um diff com a base usada. Um pacote de jogo pode misturar versões e não traz o histórico.
 
 As atualizações da planilha são manuais. O painel lê os dados quando solicitado, sem gravar no Google. Se os nomes das áreas ou trechos forem alterados, confira os links dos arquivos e o mapeamento em apoio/divisao.json antes de distribuir uma nova versão.
+
+## Rubis e tratamentos
+
+Escolha **Rubi no PT-BR** para ver as falas já marcadas. Em **Rubi no JP**, confira o texto de baixo e a leitura acima. A busca aceita os dois. Para editar, use a marcação nativa do jogo. A prévia desenha a leitura sobre a base e estima a quebra. Confira a altura e a cor no jogo com o idioma inglês.
+
+| No japonês | No campo PT-BR |
+|---|---|
+| 魔術師 com leitura ウィザード ou ウイザード | `<ruby=Wizard>Mago</ruby>` ou `<ruby=Wizard>Maga</ruby>` |
+| O mesmo termo no plural | `<ruby=Wizards>Magos</ruby>` ou `<ruby=Wizards>Magas</ruby>` |
+| 最上級のハッカー com leitura ウ ィ ザ ー ド | `<color=RED><ruby=Wizard>Hacker de Primeira Classe</ruby></color>` |
+| 視力 com leitura ひかり | `<ruby=luz>visão</ruby>` |
+
+Mantenha cor, centralização, pausas e voz nas posições exigidas pelo EN. Deixe a pontuação fora do rubi. O painel confere os pares pelo japonês de cada ID. Uma ocorrência de “Wizard” sozinha não basta. Para o apelido da Fujimura, escreva Tigresa, inclusive “Tigr...” ao interromper. Para o nome em 大河, use Taiga.
+
+Na rota da Tamamo, preserve os seletores completos, como `<honorific m=meu amo f=minha ama>`. Confira as duas opções em **Ajustar caixa, nome e variantes**. O título do contrato é Mestre ou Mestra. “Querido” e “Querida” cabem para Darling dirigido a Hakuno. Nas missões do casal, Querido é o nome do NPC.

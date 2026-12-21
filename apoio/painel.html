@@ -66,7 +66,7 @@ __TEMAS__
 <select id="scope" aria-label="Capítulo ou área"><option value="">Todos os capítulos e áreas</option></select>
 <select id="fileFilter" aria-label="Trecho no GitHub"><option value="">Todos os trechos</option></select>
 <select id="sceneFilter" aria-label="Cena"><option value="">Todas as cenas</option></select>
-<select id="state" aria-label="Filtro"><option value="">Todos os textos</option><option value="pt">Com tradução</option><option value="blank">Sem tradução</option><option value="changed">Diferentes do último patch</option><option value="choices">Escolhas e respostas selecionáveis</option><option value="honor">Conferir -kun em nomes</option><option value="objects">Retomadas e posse · conferir</option><option value="ruby">JP com ruby</option><option value="flex">Quebras editáveis</option><option value="session">Editados nesta sessão</option></select>
+<select id="state" aria-label="Filtro"><option value="">Todos os textos</option><option value="pt">Com tradução</option><option value="blank">Sem tradução</option><option value="changed">Diferentes do último patch</option><option value="choices">Escolhas e respostas selecionáveis</option><option value="honor">Conferir -kun em nomes</option><option value="objects">Retomadas e posse · conferir</option><option value="ruby">Rubi no JP</option><option value="rubypt">Rubi no PT-BR</option><option value="flex">Quebras editáveis</option><option value="session">Editados nesta sessão</option></select>
 </div>
 <div class="row"><small id="count"></small><button type="button" class="link push" id="allFiles">Buscar em tudo</button></div></div><div id="list"></div></aside>
 
@@ -166,7 +166,11 @@ let data=[],hits=[],cur=null,lim=100,pending=false,timer,session=new Set()
 const changed=r=>r[6]!==null && clean(r[5])!==clean(r[6]), dirty=()=>cur&&$('pt').value!==clean(cur[5])
 const confirmMove=()=>!pending&&(!dirty()||confirm('Descartar a digitação ainda não salva?'))
 function msg(s,bad=false){$('msg').className=bad?'error':'status';$('msg').textContent=s}
-function index(r){r[9]=norm([r[0],r[1],...r.slice(3,6).flatMap(variantes).map(visible),r[7],board[r[1]].area,board[r[1]].trecho].join(' '))}
+function index(r){
+ const textos=r.slice(3,6).flatMap(variantes)
+ const leituras=textos.flatMap(s=>Array.from(s.matchAll(/<ruby=([^<>]+)>/g),m=>m[1]))
+ r[9]=norm([r[0],r[1],...textos.map(visible),...leituras,r[7],board[r[1]].area,board[r[1]].trecho].join(' '))
+}
 function list(){
  let frag=document.createDocumentFragment()
  for(let r of hits.slice(0,lim)){

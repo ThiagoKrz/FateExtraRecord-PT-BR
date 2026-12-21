@@ -133,6 +133,7 @@ function checkState(st,r){
  case 'honor':return kun(r)
  case 'objects':return retoma(r)
  case 'ruby':return ruby(r)
+ case 'rubypt':return r[5].includes('<ruby=')
  case 'flex':return r[12]
  default:return session.has(r[0])
  }

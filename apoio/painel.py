@@ -4,7 +4,7 @@ from pathlib import Path
 import envio, planilha, patch, ocr, subprocess
 import csv, gzip, hashlib, io, json, re, secrets, sys, tempfile, threading, time, webbrowser
 from originais import Locres
-from revisao import ROOT, ler, codigo, mostrar, ALTERNATIVAS, cenas, compativel, flexivel, sem_tratamentos
+from revisao import ROOT, ler, codigo, mostrar, ALTERNATIVAS, cenas, compativel, flexivel, sem_tratamentos, sem_rubis
 
 A=ROOT/'apoio'
 LOCAL=ROOT/'.local'
@@ -87,6 +87,8 @@ def salvar(k,prev,t):
     if any(ord(c)<32 and c not in '\n\r' or c in '\u2028\u2029\x85' for c in t) or '\r' in t.replace('\r\n',''):raise ValueError('Controle inválido.')
     if rel.startswith('Imagens/'):
         if '\n' in t:raise ValueError('O rótulo da imagem ocupa uma só linha.')
+    elif sem_rubis(k,t) is None:
+        raise ValueError('Confira o rubi pelo JP. Use <ruby=Wizard>Mago</ruby>, Maga, Magos ou Magas (Wizards no plural), Hacker de Primeira Classe ou <ruby=luz>visão</ruby>, conforme a fala.')
     elif sem_tratamentos(k,t) is None:
         raise ValueError('Preserve os tratamentos da Tamamo com as duas variantes, na ordem original.')
     elif not compativel(k,t,*meta[k][1:]):

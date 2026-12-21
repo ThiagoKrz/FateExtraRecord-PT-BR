@@ -524,7 +524,7 @@ NPC_00_0278_0020_109 = Parece que ali na frente tem um jardim interno, um tal de
 NPC_00_0278_0020_11 = Fizeram umas preliminares tão elaboradas, mas, pelo visto, quem passou pra fase principal nem é grande coisa.
 NPC_00_0278_0020_110 = Já vasculhei cada canto. Quer saber como é o jardim botânico?|É o seguinte...
 NPC_00_0278_0020_111 = Bem, se ainda não foi investigar,|é melhor conferir com seus próprios olhos.
-NPC_00_0278_0020_112 = Ai, e agora? Ter que lutar com tantos Wizards assim...|Já tô começando a passar mal.
+NPC_00_0278_0020_112 = Ai, e agora? Ter que lutar com tantos <ruby=Wizards>Magos</ruby> assim...|Já tô começando a passar mal.
 NPC_00_0278_0020_113 = Que coisa terrível. Não se esforce, é melhor desistir logo.|... Hihihi.
 NPC_00_0278_0020_114 = Hunf. De onde tirou que tem essa intimidade comigo?
 NPC_00_0278_0020_115 = Os participantes da Guerra do Santo Graal são inimigos. Eu e você também, é claro. Se entendeu, vá embora.
@@ -536,14 +536,14 @@ NPC_00_0278_0020_11_00 = Eu acabo com essa gente num instante.|Hehe, mal posso e
 NPC_00_0278_0020_12 = Com essa cara, parece que você precisa de alguém pra cuidar de você.|Que tal ser <honorific m=meu irmãozinho f=minha irmãzinha>?
 NPC_00_0278_0020_120 = É claro que sabe o que quero dizer com "varrer do mapa", não?|Quero dizer "matar".
 NPC_00_0278_0020_121 = <color=BLUE>Tohsaka Rin</color>, <color=BLUE>Rani VIII</color>...|Nenhum dos nomes cotados para a vitória|compareceu à cerimônia de abertura.
-NPC_00_0278_0020_121_00 = Que ar de superioridade... Que gente irritante.|Vou varrer esses Wizards arrogantes do mapa!
+NPC_00_0278_0020_121_00 = Que ar de superioridade... Que gente irritante.|Vou varrer esses <ruby=Wizards>Magos</ruby> arrogantes do mapa!
 NPC_00_0278_0020_123 = Estou rezando!
 NPC_00_0278_0020_124 = Para que o teto da igreja desabe|e todos aqui passem desta para melhor.|Assim o Santo Graal será meu!
 NPC_00_0278_0020_125 = O Santo Graal, a máquina onipotente que realiza desejos...|Ouvindo a explicação aqui, tudo parece mais real...
 NPC_00_0278_0020_125_00 = Vou rezar aqui até de manhã.|Meu Deus, meu Buda, meu <color=BLUE>Padre</color> <color=BLUE>Kotomine-sama</color>, por favor, concedam-me o Santo Graal!
 NPC_00_0278_0020_127 = Finalmente no palco da tão sonhada Guerra do Santo Graal.|Ohoho, que emoção!
 NPC_00_0278_0020_128 = Mas confesso que não esperava ver|algo como um Servo surgir no fim das preliminares.
-NPC_00_0278_0020_129 = Recriar os heróis da história da humanidade e fazer com que lutem como armas dos Wizards...|Que ideia elaborada!
+NPC_00_0278_0020_129 = Recriar os heróis da história da humanidade e fazer com que lutem como armas dos <ruby=Wizards>Magos</ruby>...|Que ideia elaborada!
 NPC_00_0278_0020_12_00 = Se nós, Mestres, juntarmos forças, podemos derrotar nossos adversários com mais eficiência, né?|Bom, pense nisso.
 NPC_00_0278_0020_130 = Quem diria que ia ter até cerimônia de abertura?|Essa eu não esperava.
 NPC_00_0278_0020_130_00 = Amanhã a luta começa pra valer... Deve vir coisa ainda mais inesperada que a cerimônia.|Ohoho, mal posso esperar!
@@ -551,7 +551,7 @@ NPC_00_0278_0020_132 = Então todos aqui no salão conseguiram escapar|da Academ
 NPC_00_0278_0020_133 = Mas que caras mais despreocupadas.|Duvido muito que entendam o verdadeiro sentido desta luta.
 NPC_00_0278_0020_134 = Há 128 Mestres na fase principal.|Duvido muito que todos tenham comparecido à cerimônia de abertura.
 NPC_00_0278_0020_134_00 = Duvido que dê pra vencer sem nem ouvir|as regras básicas... Pelo visto, tem muito Mestre|por aí fingindo que tá tudo sob controle.
-NPC_00_0278_0020_136 = Wizards de primeiríssima linha reunidos em busca do Santo Graal.|Vendo assim, é um espetáculo, né?
+NPC_00_0278_0020_136 = <ruby=Wizards>Magos</ruby> de primeiríssima linha reunidos em busca do Santo Graal.|Vendo assim, é um espetáculo, né?
 NPC_00_0278_0020_137 = Hehehe. Só de pensar em enfrentar esse pessoal, meus dedos já estalam de vontade.|Se eu não segurar com a outra mão, vai dar pra ouvir de longe!
 NPC_00_0278_0020_138 = Veio tanta gente pra cerimônia de abertura, né?|... Só que todo mundo foi embora|num piscar de olhos.
 NPC_00_0278_0020_138_00 = São 128 participantes. Então também são 128 Servos.|Hehe, mal posso esperar pra enfrentar|os grandes nomes da história!
@@ -601,7 +601,7 @@ NPC_00_0278_0020_27 = Então esta é a SE.RA.PH...|Ainda não consigo acreditar 
 NPC_00_0278_0020_28 = Se isso existe, a história do Santo Graal que realiza qualquer desejo também deve ser verdade.
 NPC_00_0278_0020_29 = Guhihi, agora eu me animei!|Vou conseguir o Santo Graal e pedir juventude e vida eternas!
 NPC_00_0278_0020_30 = Depois de tantas e tantas tentativas e erros,|enfim cheguei até aqui...
-NPC_00_0278_0020_31 = A Guerra do Santo Graal, o ápice da carreira de um Wizard...|Ah, nem sei como descrever a emoção de estar neste palco!
+NPC_00_0278_0020_31 = A Guerra do Santo Graal, o ápice da carreira de um <ruby=Wizard>Mago</ruby>...|Ah, nem sei como descrever a emoção de estar neste palco!
 NPC_00_0278_0020_32 = Procurei por toda parte e não vi nada que parecesse uma saída.|Este espaço parece completamente fechado.
 NPC_00_0278_0020_33 = Só resta essa porta enorme... Aonde será que ela leva?
 NPC_00_0278_0020_34 = Você sabe?
@@ -623,7 +623,7 @@ NPC_00_0278_0020_48 = Mas ouvi dizer que todos os participantes são hackers de 
 NPC_00_0278_0020_49 = Hehehe. De primeiríssima linha? Estão falando de mim?|A participação de um Mestre famoso como eu é a prova de que esta batalha é pra valer.
 NPC_00_0278_0020_50 = Isto aqui tem toda a cara de uma loja,|mas não tem ninguém atendendo.
 NPC_00_0278_0020_51 = Não me diga... Será que dá pra pegar o que quiser de graça?|Faz o teste aí pra mim.
-NPC_00_0278_0020_52 = Hein? P-peraí! Todo mundo aqui é Wizard?!|Ninguém me falou nada!
+NPC_00_0278_0020_52 = Hein? P-peraí! Todo mundo aqui é <ruby=Wizard>Mago</ruby>?!|Ninguém me falou nada!
 NPC_00_0278_0020_53 = E ainda tenho que arriscar a vida|lutando contra todo mundo aqui?!|Disso também não me avisaram! Não me avisaram!
 NPC_00_0278_0020_57 = Que tipo de Servo você tirou?|Foi um herói poderoso mesmo?
 NPC_00_0278_0020_58 = Hihihi. Acha que eu vou contar assim, tão fácil?|Quem é que vai mostrar as cartas antes da luta?

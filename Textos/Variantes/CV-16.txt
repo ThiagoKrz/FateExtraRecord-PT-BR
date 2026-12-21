@@ -8,7 +8,7 @@ CV_16_0001_0110 = Não quero saber de zebra. Nada de pegar leve, Lancer! Vamos c
 CV_16_0001_0120 = Eu sabia. Não foi por sorte que vocês chegaram até aqui.
 CV_16_0001_0210 = Já cheguei a deter mil inimigos sozinho. Será que tô ficando enferrujado?
 CV_16_0001_0220 = Mas quer saber? Numa boa briga, nada como um duelo um contra um...!
-CV_16_0002_0010 = Argh, como era de se esperar de Rin. Uma Wizard de primeira!
+CV_16_0002_0010 = Argh, como era de se esperar de Rin. Uma <ruby=Wizard>Maga</ruby> de primeira!
 CV_16_0002_0011 = ...Fazem uma boa dupla. Não é de admirar que tenham chegado tão longe.
 CV_16_0002_0012 = Nossa, essa é a Rin-san! A Energia Mágica dela tá em outra escala!
 CV_16_0002_0020 = Mas, como estamos agora, não ficaremos para trás. Vamos, Maestro!

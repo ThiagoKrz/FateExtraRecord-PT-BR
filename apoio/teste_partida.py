@@ -58,6 +58,40 @@ class Regras(unittest.TestCase):
         self.assertTrue(erros_patch(verificar,k,en,pt+'<keywait>'))
         self.assertIn('minha ama',simples(pt))
 
+    def test_rubis_record(self):
+        from revisao import RUBI, mapa_rubis, pares_jp, sem_rubis, erros_patch
+        pontos=ler()
+        fontes=referencias(pontos)
+        for k,esperados in mapa_rubis().items():
+            pt=pontos[k][2]
+            if pt:
+                self.assertIsNotNone(sem_rubis(k,pt),k)
+                self.assertEqual(len(RUBI.findall(pt)),len(esperados))
+        for k,base,leitura in [
+            ('EVENT_00_01_20_0010_08','Mago','Wizard'),
+            ('EVENT_00_04_14_0060','Hacker de Primeira Classe','Wizard'),
+            ('EVENT_00_01_20_0010_22','visão','luz'),
+            ('EVENT_00_01_20_0010_23','visão','luz'),
+            ('NPC_01_0549_0010','Maga','Wizard'),
+            ('EVENT_00_05_68_0112','Mago','Wizard'),
+        ]:
+            pt=pontos[k][2]
+            en=fontes[k]['en']
+            tag=f'<ruby={leitura}>{base}</ruby>'
+            self.assertIn(tag,pt)
+            self.assertTrue(compativel(k,pt,*estrutura(en)))
+            for invalido in [tag+tag,base,'<ruby=luz>Mago</ruby>',tag[:-1],tag+'<keywait>']:
+                self.assertFalse(compativel(k,pt.replace(tag,invalido),*estrutura(en)),k)
+        self.assertFalse(compativel('SYS_MAP_0260','<ruby=Wizard>Mago</ruby>',0,''))
+        self.assertFalse(list(pares_jp('<ruby=ウィザード>霊子ハッカー</ruby>')))
+        k='EVENT_00_01_20_0010_22'
+        pt=pontos[k][2]
+        en=fontes[k]['en']
+        verificar=lambda a,b: ['tags'] if estrutura(a)!=estrutura(b) else []
+        self.assertEqual(erros_patch(verificar,k,en,pt),[])
+        self.assertTrue(erros_patch(verificar,k,en,pt.split('<Voice=')[0]))
+        self.assertNotIn('<ruby=',pontos['ITEM_0007_0021'][2])
+
     def test_tratamento(self):
         pontos=ler()
         for key,pair in referencias(pontos).items():

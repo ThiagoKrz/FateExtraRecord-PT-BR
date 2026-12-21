@@ -80,18 +80,39 @@ function simular(){
  const wrap=$('simulate').checked
  function layout(text){
    return clean(text).split(/<(?:keywait|page)>/gi).map((s,i)=>i?s.replace(/^\n{1,2}/,''):s).filter((s,i,a)=>i===0||s.trim()||i<a.length-1).map(s=>{
-     const lines=[]
-     for(let line of expand(s).split('\n')){
-       if(!wrap||measure(line)<=width){lines.push(line);continue}
+     // Uma leitura acompanha a base inteira, inclusive quando há espaços nela.
+     const rubis=[], linhasRuby=[], lines=[]
+     const marcado=s.replace(/<ruby=([^<>\n]+)>([^<>\n]+)<\/ruby>/g,(tag,rt,base,pos)=>{
+       const red=s.slice(0,pos).endsWith('<color=RED>')
+       const indice=rubis.push({rt,base,red})-1
+       return '\uE000'+indice+'\uE001'
+     })
+     function texto(line,marcas){
+       if(!rubis.length)return line
+       let delta=0
+       return line.replace(/\uE000(\d+)\uE001/g,(token,n,pos)=>{
+         const r=rubis[n]
+         if(!r)return token
+         if(marcas)marcas.push({...r,inicio:pos+delta})
+         delta+=r.base.length-token.length
+         return r.base
+       })
+     }
+     for(let line of expand(marcado).split('\n')){
+       if(!wrap||measure(texto(line))<=width){lines.push(line);continue}
        let part=''
        for(const w of line.match(/\S+\s*|\s+/g)||['']){
-         if(part.trim()&&measure((part+w).trimEnd())>width){lines.push(part.trimEnd());part=w}
+         if(part.trim()&&measure(texto((part+w).trimEnd()))>width){lines.push(part.trimEnd());part=w}
          else part+=w
        }
        lines.push(part.trimEnd())
      }
+     for(let i=0;i<lines.length;i++){
+       linhasRuby[i]=[]
+       lines[i]=texto(lines[i],linhasRuby[i])
+     }
      let sizes=lines.map(measure)
-     return {lines,sizes,peak:Math.max(...sizes),center:s.includes('<center>')}
+     return {lines,linhasRuby,sizes,peak:Math.max(...sizes),center:s.includes('<center>')}
    })
  }
  const pages=layout(v),flags=[dyn,groups,special],orig=layout(cur[4])
@@ -115,12 +136,15 @@ function simular(){
  }else if(near)advice.push('Margem inferior a 10%')
  if(flags[0])advice.push('valores simulados')
  if(flags[1])advice.push('variante simulada')
+ if(p.linhasRuby.some(l=>l.length))advice.push('rubi simulado')
  if(flags[2])advice.push('estilo especial')
  $('measure').textContent=v?[p.lines.length+' / '+max+' linhas',Math.ceil(p.peak)+' / '+width+' px',...advice].join(' · '):'Digite o PT-BR para simular a caixa.'
  const sample=orig[ix]||orig[0]
  const source=metric?'Imagem · ajuste automático do desenho':config[preset][4]
  $('legend').textContent=source+' · '+(metric?'fonte aproximada':okFonte?'Roboto Condensed local':'fonte aproximada')+' · '+size+' px'+(cur[4]?' · EN estimado em '+sample.lines.length+' linha(s)':'')+'. '+(preset==='livre'&&!metric?'Medidas genéricas. Ajuste para a tela. ':'')+'Prévia estimada. Confira a quebra no jogo.'
- let lineH=Math.ceil(size*1.26),count=Math.min(Math.max(max,p.lines.length),max+3)
+ const comRubi=p.linhasRuby.some(l=>l.length)
+ const topo=comRubi?Math.ceil(size*.5):0
+ let lineH=Math.ceil(size*1.26)+topo,count=Math.min(Math.max(max,p.lines.length),max+3)
  const scale=Math.min(3,Math.max(1,1200/width),4000/width,2500/(count*lineH+16))
  canvas.width=Math.ceil((width+8)*scale);canvas.height=Math.ceil((count*lineH+12)*scale)
  c.scale(scale,scale);c.translate(4,5);c.font=font;c.textBaseline='middle'
@@ -133,7 +157,22 @@ function simular(){
    let exceeded=i>=max||p.sizes[i]>width+.1
    c.fillStyle=exceeded?danger:white?'#090909':'#fff'
    let x=p.center?Math.max(0,(width-p.sizes[i])/2):0
-   c.fillText(line,x,lineH*(i+0.5))
+   const y=lineH*(i+0.5)+topo/2
+   c.fillText(line,x,y)
+   for(const {rt,base,inicio,red} of p.linhasRuby[i]){
+     const left=x+c.measureText(line.slice(0,inicio)).width
+     const span=c.measureText(base).width
+     c.save()
+     if(red&&!exceeded){
+       c.fillStyle=white?'#b90019':'#ff9a97'
+       c.fillText(base,left,y)
+     }
+     c.font=font.replace(/^\d+(?:\.\d+)?px/,Math.round(size*.46)+'px')
+     if('letterSpacing' in c)c.letterSpacing='0px'
+     c.textAlign='center'
+     c.fillText(rt,left+span/2,lineH*i+topo*.55,span)
+     c.restore()
+   }
  })
  if(p.lines.length>count)$('measure').textContent+=' · prévia abreviada'
  $('preview').hidden=!v

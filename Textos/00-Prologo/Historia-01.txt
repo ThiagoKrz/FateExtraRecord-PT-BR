@@ -31,7 +31,7 @@ EVENT_00_01_16_0010_02 = Lutar|Observar mais um pouco
 EVENT_00_01_16_0010_03 = |||||<center><color=DARKGRAY_01>"Realizarei qualquer desejo que você tiver."</color><Voice=SC_EVENT_00_01_16_0010_03>
 EVENT_00_01_16_0010_04 = Se alguém te dissesse isso, o que você pediria?<keywait>||Dinheiro pra passar a vida sem trabalhar?|Ou o poder de ficar invisível?<keywait>||Quem sabe trazer alguém de volta à vida?|Ou fazer quem você ama se apaixonar por você?|Cada um tem seu desejo.
 EVENT_00_01_16_0010_05 = Mas de uma coisa eu tenho certeza.<keywait>||"Se tem um desejo que você quer realizar a todo custo,|faça o que for preciso."<keywait>||Foi por isso que, pra chegar até aqui,|derrubei meu melhor amigo. Matei ele.
-EVENT_00_01_16_0010_06 = Uma utopia criada na rede. Um mundo virtual tão avançado|que, pra entrar, a gente conecta a própria alma.<keywait>||Foi pelos olhos do meu avatar que eu vi o mundo|pela primeira vez na vida.<keywait>||Por que "pela primeira vez"?<keywait>||Porque, no mundo real, meus olhos nunca viram a luz.|Nasci cego.
+EVENT_00_01_16_0010_06 = Uma utopia criada na rede. Um mundo virtual tão avançado|que, pra entrar, a gente conecta a própria alma.<keywait>||Foi pelos olhos do meu avatar que eu vi o mundo|pela primeira vez na vida.<keywait>||Por que "pela primeira vez"?<keywait>||Porque, no mundo real,|eu já nasci sem "<ruby=luz>visão</ruby>".
 EVENT_00_01_16_0010_07 = <center>O que houve, candidato a Mestre?
 EVENT_00_01_16_0010_08 = <center>Você abriu caminho.|<center>Agora, prossiga.
 EVENT_00_01_16_0010_09 = Heh. Quanta gente veio me dar as boas-vindas|desta vez.|Que foi? Estão de guarda no portão?
@@ -45,7 +45,7 @@ EVENT_00_01_20_0010_04 = |||<center>"O vencedor receberá o <color=RED>Santo Gra
 EVENT_00_01_20_0010_05 = Eu vivia naquele mundo virtual. Foi lá que um dia ouvi essa história.<keywait>||Só mais um boato que corria pelos cantos mais escuros da rede...|Mesmo assim, não conseguia pensar em outra coisa.<keywait>||... Claro, né? Se eu ganhasse, meu desejo se realizaria.
 EVENT_00_01_20_0010_06 = Isso mesmo. O único desejo de alguém|que nasceu sem enxergar.
 EVENT_00_01_20_0010_07 = Eu vou realizar meu desejo, custe o que custar.|E, para isso, eu...
-EVENT_00_01_20_0010_08 = <center>Lutou admiravelmente.|<center>Você está entre a elite dos hackers, um <color=RED>Mago (Wizard)</color>.
+EVENT_00_01_20_0010_08 = <center>Lutou admiravelmente.|<center>Você está entre a elite dos hackers, um <color=RED><ruby=Wizard>Mago</ruby></color>.
 EVENT_00_01_20_0010_09 = <center>Seu destino está logo ali.|<center>Agora, siga em direção à luz no fim do caminho.
 EVENT_00_01_20_0010_10 = !! Isso é...
 EVENT_00_01_20_0010_11 = ... Que jeito de morrer, hein?|Pelo visto, não é tão fácil chegar à fase principal.
@@ -60,8 +60,8 @@ EVENT_00_01_20_0010_18 = <center>Quem não tem um poder especial não pode segui
 EVENT_00_01_20_0010_19 = Uma pessoa comum? Não tenho nada de especial?|Tsc... Cala a boca. Só agora vem me dizer isso?|Eu também queria que me tratassem como todo mundo.
 EVENT_00_01_20_0010_20 = Só que nunca foi assim. Por isso eu vim até aqui. Foi por isso que eu dei tudo de mim pra chegar até aqui.
 EVENT_00_01_20_0010_21 = Ah, droga... Eu queria tanto pôr as mãos no Santo Graal...|Realizar... o meu único desejo...
-EVENT_00_01_20_0010_22 = ||||<center>"Quero que tire a luz dos olhos de todo mundo."<Voice=SC_EVENT_00_01_20_0010_22>
-EVENT_00_01_20_0010_23 = Ia ser demais, hein? Um mundo em que ninguém enxergasse.
+EVENT_00_01_20_0010_22 = ||||<center>"Quero que tire a '<ruby=luz>visão</ruby>' de todo mundo."<Voice=SC_EVENT_00_01_20_0010_22>
+EVENT_00_01_20_0010_23 = Não seria ótimo? Um mundo sem <ruby=luz>visão</ruby>.
 EVENT_00_01_20_0010_24 = Se ninguém enxergasse, não haveria preconceito,|discriminação nem julgamentos à primeira vista.|E ninguém teria que ver tanta sujeira. Não seria o mundo ideal?
 EVENT_00_01_20_0010_25 = E tem mais...
 EVENT_00_01_20_0010_26 = O mundo que a gente tem na cabeça é muito mais bonito|que o mundo que a gente vê com os próprios olhos.|Era assim que eu queria que o mundo fosse.

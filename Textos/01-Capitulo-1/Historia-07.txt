@@ -390,7 +390,7 @@ EVENT_01_07_70_0090 = No meu caso, nem tanto. Ainda que a amizade tenha sido pas
 EVENT_01_07_70_0091 = Fraqueza não é o que vejo em você. ... Mas é só a minha opinião.
 EVENT_01_07_70_0092 = Essa história de que ter um motivo faz de alguém uma fortaleza,|de que estar pronto pra tudo é lá muito nobre...|Sei não. Parece conversa.
 EVENT_01_07_70_0100 = Ainda mais porque, assim como você,|ele não achava que morrer aqui era morrer de verdade.
-EVENT_01_07_70_0101 = Escute, Mestre. Dizem que, quando um Wizard invoca|um Servo, a escolha recai sobre um Espírito Heroico|com quem ele tem afinidade.
+EVENT_01_07_70_0101 = Escute, Mestre. Dizem que, quando um <ruby=Wizard>Mago</ruby> invoca|um Servo, a escolha recai sobre um Espírito Heroico|com quem ele tem afinidade.
 EVENT_01_07_70_0102 = Não é questão de lógica nem do que a gente diz.|É como o corpo reage ao que acontece bem na nossa frente.|Pra mim, isso é que mostra o que a gente tem por dentro.
 EVENT_01_07_70_0110 = Não chego a simpatizar com ele,|mas seu fim foi de dar pena.
 EVENT_01_07_70_0111 = Não gosto de me gabar, mas sou teimoso.|Pensando bem, foi só por não ceder no que acreditava|que acabei me tornando um Espírito Heroico.

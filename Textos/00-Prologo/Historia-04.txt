@@ -45,7 +45,7 @@ EVENT_00_04_14_0020 = Tem alguma coisa aqui. Tenho a impressão de que tô vendo
 EVENT_00_04_14_0030 = É...|Eu... eu devia conseguir ver.
 EVENT_00_04_14_0040 = Quando eu burlei a segurança do banco, quando entrei no servidor do governo...|Das duas vezes eu consegui ver, não foi?
 EVENT_00_04_14_0050 = ... Isso. Seja uma escada ou um sistema de segurança,|eu consigo ver assim, como se estivesse bem na minha frente.
-EVENT_00_04_14_0060 = Isso... Foi por isso que me chamavam de|<color=RED>Hacker de Primeira Classe (Wizard)</color>.
+EVENT_00_04_14_0060 = Isso... Foi por isso que me chamavam de|<color=RED><ruby=Wizard>Hacker de Primeira Classe</ruby></color>.
 EVENT_00_04_14_0060_00 = Hahaha! Ah, então era isso!|Lembrei... Lembrei de tudo! Hahahahahahaha!
 EVENT_00_04_14_0060_00_00 = ......
 EVENT_00_04_14_0060_02 = ... Ah, que saco. Preliminares, essa rotina de mentira na escola... Pra que tanta volta?
@@ -74,7 +74,7 @@ EVENT_00_04_20_0100 = Bom, até que faz sentido. Pra começo de conversa, a gent
 EVENT_00_04_20_0110 = Depois da aula, você saía pela porta da frente e, quando via, já tava na sala, né?|Toda manhã eu te via dormindo na carteira.
 EVENT_00_04_20_0120 = É que a gente nunca voltava pra casa. Chegava na porta e pronto, o dia acabava.|Aí era só recomeçar na sala de aula.
 EVENT_00_04_20_0130 = Pra entrar num ciberespaço de alto nível,|você sincroniza por completo a sua consciência|com o seu avatar na rede...
-EVENT_00_04_20_0140 = Qualquer hacker do nível de um Mago (Wizard) vive|fazendo isso. Só que aqui a coisa é bem diferente. O lado|virtual tomou conta do lado real...
+EVENT_00_04_20_0140 = Qualquer hacker do nível de um <ruby=Wizard>Mago</ruby> vive|fazendo isso. Só que aqui a coisa é bem diferente. O lado|virtual tomou conta do lado real...
 EVENT_00_04_20_0150 = E você, sabe como fazer logout?|Sabe como tá o seu corpo de carne e osso?
 EVENT_00_04_20_0160 = Logout? Corpo de carne e osso?<keywait>||O <color=BLUE>Touma</color> dispara um termo estranho atrás do outro.<keywait>||Não entendo nada do que ele diz.|Do que é que ele está falando...?
 EVENT_00_04_20_0170 = A gente se mata pelo <color=RED>Santo Graal</color>, que realiza|qualquer desejo. As preliminares são aqui na escola.|E é por aqui que se entra no torneio.
@@ -103,7 +103,7 @@ EVENT_00_04_34_0030_01_06 = Os Comandos obtidos foram adicionados ao baralho.
 EVENT_00_04_34_0030_01_07 = Os Comandos obtidos foram adicionados ao baralho.
 EVENT_00_04_35_0010 = A custo, avanço pelo piso em ruínas.|Vejo uma parede translúcida que emite|uma luz vermelha e algo sinistro com forma humana.<keywait>||O que é aquilo?!
 EVENT_00_04_35_0020 = <center>É um objeto hostil. Um inimigo programado|<center>para atacar os participantes.
-EVENT_00_04_35_0030 = <center>Elimine-o com seus poderes de <color=RED>Mago (Wizard)</color>.
+EVENT_00_04_35_0030 = <center>Elimine-o com seus poderes de <color=RED><ruby=Wizard>Mago</ruby></color>.
 EVENT_00_04_35_0040 = Lutar<Voice=SC_PLYR_EVENT_00_04_35_0040_A>|Não lutar agora<Voice=SC_PLYR_EVENT_00_04_35_0040_B>
 EVENT_00_04_35_0040_00 = Sei por instinto que não vou poder seguir em frente|sem derrotar esse tal inimigo.<keywait>||Mas como vou criar coragem para lutar se nem sei o que é aquilo...?
 EVENT_00_04_35_0040_01 = <center>Hum. Vejo que age com cautela.|<center>Quando se decidir, enfrente-o.
@@ -118,7 +118,7 @@ EVENT_00_04_38_0030_03 = <center>Pois bem, o que vai fazer?
 EVENT_00_04_39_0010 = Lutar<Voice=SC_PLYR_EVENT_00_04_39_0010_A>|Ainda não lutar<Voice=SC_PLYR_EVENT_00_04_39_0010_B>
 EVENT_00_04_39_0010_00 = <center>Então se recusa a lutar?|<center>Muito bem.
 EVENT_00_04_39_0010_01 = <center>Mas resta pouco tempo.|<center>Quando se decidir, elimine o inimigo à sua frente.
-EVENT_00_04_42_0020 = <center>Lutou admiravelmente, <color=RED>Wizard</color>.|<center>Você está entre os hackers da mais alta categoria.
+EVENT_00_04_42_0020 = <center>Lutou admiravelmente, <color=RED><ruby=Wizard>Mago</ruby></color>.|<center>Você está entre a elite dos hackers.
 EVENT_00_04_42_0040 = <center>Seu destino está logo ali.|<center>Siga em direção à luz.
 EVENT_00_04_43_0010 = Chego a um salão. Há um aluno caído no chão.<keywait>||Meu amigo. Aquele que me ajudou e depois me derrubou.|É o <color=BLUE>Touma</color>.<keywait>||Chamo por ele. Nenhuma resposta. Tento acordá-lo.|Basta encostar nele para perceber. Está frio.
 EVENT_00_04_43_0020 = Ao sentir aquele frio, perco a cor.<keywait>||Não consigo entender o que estou vendo.|Entro em pânico.

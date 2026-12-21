@@ -46,7 +46,7 @@ EVENT_00_03_03_0150_14 = Ei, <color=BLUE>Leo-kun</color>, o que você vai fazer 
 EVENT_00_03_03_0150_15 = Agradeço o convite.|Mas esta é a primeira vez que frequento uma escola.|Pensei em dar uma volta para conhecer o lugar hoje.
 EVENT_00_03_03_0150_16 = Com licença, então.
 EVENT_00_03_03_0150_17 = ... Não fui com a cara dele. Acabou de chegar e já se acha.|"Agradeço o convite." Quem ele pensa que é?
-EVENT_00_03_03_0150_18 = Ô, <color=BLUE>Shinjiii</color>!|Para de ficar de mau humor vai.
+EVENT_00_03_03_0150_18 = Ô, <color=BLUE>Shinjiii</color>!|Para de ficar de mau humor, vai.
 EVENT_00_03_03_0150_19 = Francamente, ficar com ciúme do aluno novo?|Que papelão, hein?
 EVENT_00_03_03_0150_20 = Quem entra de repente na conversa é um colega.|Um amigo que estuda na minha turma desde o segundo ano...<keywait>||Isso, o nome dele é <color=BLUE>Mizomoe Touma</color>.<keywait>||Cada um de nós tem um jeito diferente,|mas por algum motivo eu, o <color=BLUE>Shinji</color> e o <color=BLUE>Touma</color> nos damos bem e passamos o tempo juntos.
 EVENT_00_03_03_0150_21 = E aí? O que vai ser pro almoço?|Hoje é quarta, bem que a gente podia ir atrás daquilo de sempre...

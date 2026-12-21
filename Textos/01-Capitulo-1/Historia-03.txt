@@ -249,7 +249,7 @@ EVENT_01_03_43_0010 = Aquele bonitão está tão embriagado com o próprio talen
 EVENT_01_03_43_0011 = <color=BLUE>Matou Shinji</color> confia ainda mais no próprio poder|do que eu imaginava.
 EVENT_01_03_43_0012 = Só fiquei um pouquinho curiosa...|Por que aquele Cabeça de Alga é tão agressivo?
 EVENT_01_03_43_0020 = Bem, é o que costuma acontecer com quem|descobre o próprio talento tão cedo.|... Até que entendo como ele se sente.
-EVENT_01_03_43_0021 = Só de estar na Guerra do Santo Graal,|já dá pra saber que ele é um gênio como Wizard.|Mas essa arrogância vai fazê-lo avaliar mal a situação.
+EVENT_01_03_43_0021 = Só de estar na Guerra do Santo Graal,|já dá pra saber que ele é um gênio como <ruby=Wizard>Mago</ruby>.|Mas essa arrogância vai fazê-lo avaliar mal a situação.
 EVENT_01_03_43_0022 = Imagino que tenha alguma insegurança|guardada bem lá no fundo.
 EVENT_01_03_43_0030 = Se nunca teve um adulto por perto para repreendê-lo,|chego a sentir pena dele.
 EVENT_01_03_43_0031 = Na minha opinião, combate exige calma e humildade.|Nisso, você passa.

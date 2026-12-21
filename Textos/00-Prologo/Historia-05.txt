@@ -213,13 +213,13 @@ EVENT_00_05_39_0030 = Hihihi. É bom se preparar cedo para a luta,|mas, pelo men
 EVENT_00_05_39_0040 = Poder participar, enfim, daquela tão sonhada Guerra do Santo Graal...|Pensar no longo caminho até aqui não mexe com você?
 EVENT_00_05_39_0050 = A propósito, por qual rota você entrou?|Eu invadi pela rota UHX1148...
 EVENT_00_05_39_0060 = Rota?<Voice=SC_PLYR_EVENT_00_05_39_0060_A>|Invadiu?<Voice=SC_PLYR_EVENT_00_05_39_0060_B>|Não sei<Voice=SC_PLYR_EVENT_00_05_39_0060_C>
-EVENT_00_05_40_0010 = ... Entendo. Como sou sua <color=RED>inimiga</color>,|não vai me revelar nada a seu respeito.|Hihihi. Você não dá brecha, hein, Wizard?
+EVENT_00_05_40_0010 = ... Entendo. Como sou sua <color=RED>inimiga</color>,|não vai me revelar nada a seu respeito.|Hihihi. Que astúcia! Faz jus ao título de <ruby=Wizard>Mago</ruby>.
 EVENT_00_05_40_0020 = Nesse caso, vou seguir seu exemplo.|Contato desnecessário só abre brechas.
-EVENT_00_05_40_0030 = Adeus, Wizard. Pelo visto, você não dá brecha mesmo.|Não temos mais o que conversar.
-EVENT_00_05_41_0010 = Como sou sua <color=RED>inimiga</color>,|não vai me revelar nada a seu respeito.|Hihihi. Você não dá brecha, hein, Wizard?
+EVENT_00_05_40_0030 = Adeus. Sua astúcia faz jus ao título de <ruby=Wizard>Mago</ruby>.|Não temos mais o que conversar.
+EVENT_00_05_41_0010 = Como sou sua <color=RED>inimiga</color>,|não vai me revelar nada a seu respeito.|Hihihi. Que astúcia! Faz jus ao título de <ruby=Wizard>Mago</ruby>.
 EVENT_00_05_41_0020 = Nesse caso, vou seguir seu exemplo.|Contato desnecessário só abre brechas.
 EVENT_00_05_42_0010 = Termino de falar com alguns conhecidos e olho ao redor.<keywait>||Já devo ter percorrido o lugar inteiro. Só reconheci esses poucos rostos.
-EVENT_00_05_42_0020 = Aprendi algumas coisas sobre os tais Servos.<keywait>||Mas, quanto mais ouço, menos entendo.<keywait>||<color=RED>Wizard</color>, <color=RED>SE.RA.PH</color>, <color=RED>hacker de Spiritrons</color>...|Nunca ouvi esses termos. Não consigo acompanhar.
+EVENT_00_05_42_0020 = Aprendi algumas coisas sobre os tais Servos.<keywait>||Mas, quanto mais ouço, menos entendo.<keywait>||<color=RED><ruby=Wizard>Mago</ruby></color>, <color=RED>SE.RA.PH</color>, <color=RED>hacker de Spiritrons</color>...|Nunca ouvi esses termos. Não consigo acompanhar.
 EVENT_00_05_42_0030 = Pelo visto, terminou de conversar com seus conhecidos.|Também gravei bem o rosto dos Mestres que iremos enfrentar.
 EVENT_00_05_42_0031 = Pelo visto, conseguiu falar com seus conhecidos.|Só que agora eles também são nossos inimigos.
 EVENT_00_05_42_0032 = Parece que conseguiu falar com seus conhecidos.|Bom, mais cedo ou mais tarde,|todos vão virar nossos inimigos.
@@ -247,7 +247,7 @@ EVENT_00_05_44_0011 = Calma, não precisa mostrar os dentes. Não falei por mal.
 EVENT_00_05_44_0012 = Brincadeirinha!|Se a causa fosse algo desse tipo,|seria bem a minha especialidade, mas...
 EVENT_00_05_44_0020 = Que faremos então?|Se ao menos houvesse uma maneira de recuperar suas lembranças...
 EVENT_00_05_44_0021 = Sinceramente, qualquer Servo com um pingo de juízo faria uma careta ao ver que lhe coube|um Mestre tão problemático.
-EVENT_00_05_44_0021_00 = Mas eu sou um pouco do contra. Entre um Wizard feito e acabado, sem mais nada a aprender,|e um Mestre como você, prefiro mil vezes...
+EVENT_00_05_44_0021_00 = Mas eu sou um pouco do contra. Entre um <ruby=Wizard>Mago</ruby> feito e acabado, sem mais nada a aprender,|e um Mestre como você, prefiro mil vezes...
 EVENT_00_05_44_0030 = <center>Vamos dar início à cerimônia de abertura|<center>da Guerra do Santo Graal.
 EVENT_00_05_44_0040 = <center>Pedimos a todos os participantes|<center>que se reúnam imediatamente no salão.
 EVENT_00_05_44_0050 = Parece que já vai começar a tal cerimônia de abertura.|Talvez o que disserem lá esclareça alguma coisa.
@@ -317,7 +317,7 @@ EVENT_00_05_56_0020 = Ué? Você é das preliminares...
 EVENT_00_05_56_0030 = Olha só, você passou nas preliminares?|Que surpresa. Achei que você ia ficar pelo caminho.
 EVENT_00_05_56_0040 = Mal nos encontramos e ele já vem sem dó.|Só podia ser o <color=BLUE>Matou Shinji</color>.<keywait>||Apesar do jeito grosseiro de falar, é o amigo com quem passei os dias na escola|e com quem até fui procurar as duas musas...<keywait>||Sinto tanto alívio ao reencontrar meu amigo que, quando dou por mim,|já estou apertando a mão dele com força entre as minhas.
 EVENT_00_05_56_0050 = M-mas o que é isso? Para!|V-você me faz passar cada vergonha...
-EVENT_00_05_56_0060 = Bom, até faz sentido você ter passado nas preliminares.|Se escolheram você pra andar comigo, é porque também deve|estar entre os melhores Wizards do mundo.
+EVENT_00_05_56_0060 = Bom, até faz sentido você ter passado nas preliminares.|Se escolheram você pra andar comigo, é porque também deve|estar entre os melhores <ruby=Wizards>Magos</ruby> do mundo.
 EVENT_00_05_56_0070 = Tá na cara que você não chega aos meus pés, mas até que foi divertido ser seu amigo.|Então acho que pelo menos um parabéns você merece.
 EVENT_00_05_56_0080 = E aí? O que foi? Nas preliminares já dava pra ver|de longe que você não sabia o que tava fazendo.|E agora tá com mais cara de principiante ainda.
 EVENT_00_05_56_0090 = Parece que... perdi a memória<Voice=SC_PLYR_EVENT_00_05_56_0090_A>|Não consigo lembrar de nada...<Voice=SC_PLYR_EVENT_00_05_56_0090_B>|... Não tá exagerando um pouco?<Voice=SC_PLYR_EVENT_00_05_56_0090_C>
@@ -452,26 +452,26 @@ EVENT_00_05_68_0022 = <honorific m=Meu amo f=Minha ama>, já ouviu falar do <col
 EVENT_00_05_68_0030 = O Santo Graal... Se bem me lembro,|é uma espécie de símbolo que aparece com frequência nas lendas da Europa Ocidental.<keywait>||Uma <color=RED>relíquia sagrada</color> famosa pelas histórias do rei Artur e sua busca.|Um tesouro lendário capaz de realizar qualquer milagre...<keywait>||Acho que era isso.
 EVENT_00_05_68_0040 = Ora, mesmo sem memória, conhece bem as lendas antigas!|Umu!|Isso nos poupa tempo.
 EVENT_00_05_68_0041 = Ora, se já sabe, poupa-me trabalho.|Se é verdade ou não, reza a lenda que o Santo Graal|é um milagre capaz de realizar desejos.
-EVENT_00_05_68_0042 = Ah, como <honorific m=o meu amo f=a minha ama> sabe das coisas!|Em resumo, a Guerra do Santo Graal é a disputa dos Wizards pela posse desse cálice.
+EVENT_00_05_68_0042 = Ah, como <honorific m=o meu amo f=a minha ama> sabe das coisas!|Em resumo, a Guerra do Santo Graal é a disputa dos <ruby=Wizards>Magos</ruby> pela posse desse cálice.
 EVENT_00_05_68_0050 = A Guerra do Santo Graal, em sua forma original,|era um ritual em que os magos disputavam o Santo Graal,|a máquina onipotente que realiza desejos.
 EVENT_00_05_68_0051 = No passado, os magos instituíram um combate com regras próprias para disputar um desses cálices.
 EVENT_00_05_68_0052 = Ah, claro que, quando falo em Santo Graal,|não estou falando do original.|Como é que o original viria parar neste mundo?
 EVENT_00_05_68_0060 = Ouvi dizer que esta Guerra do Santo Graal tomou por modelo a batalha travada|numa cidade chamada Fuyuki, com diversas alterações.
 EVENT_00_05_68_0061 = A Guerra do Santo Graal deste mundo é uma imitação daquela batalha.|Só que algumas regras mudaram.
 EVENT_00_05_68_0062 = Mas tudo bem! Se tiver o poder de realizar desejos,|mesmo uma imitação merece, sem dúvida,|o nome de Santo Graal.
-EVENT_00_05_68_0070 = Dizem que você e os demais participantes são Wizards.|Magos de uma nova geração, ainda dignos desse nome mesmo nesta era em que a magia se extinguiu.
+EVENT_00_05_68_0070 = Você e os demais participantes são <ruby=Wizards>Magos</ruby> de uma nova geração.|Mesmo nesta era sem magia, ainda fazem jus ao nome.
 EVENT_00_05_68_0071 = Uma das grandes diferenças é que os participantes|não são magos.
-EVENT_00_05_68_0072 = Pode até ter se esquecido, <honorific m=meu amo f=minha ama>, mas você também|veio a este mundo em busca do Santo Graal.|Você é <honorific m=um Wizard f=uma Wizard> de verdade...
+EVENT_00_05_68_0072 = Pode até ter se esquecido, <honorific m=meu amo f=minha ama>, mas você também|veio a este mundo em busca do Santo Graal.|Você também está entre os verdadeiros <ruby=Wizards>Magos</ruby>...
 EVENT_00_05_68_0080 = É natural que sejam eles a participar desta nova Guerra do Santo Graal na condição de Mestres,|cada um à frente de seu Servo.
 EVENT_00_05_68_0081 = É inevitável, já que a magia se extinguiu.|Em seu lugar, temos os hackers,|que dominam a magia moderna, o hacking.
 EVENT_00_05_68_0082 = Hoje em dia, a boa e velha magia já se extinguiu.|No lugar dela, você domina a magia de ponta, o hacking!|É a nova geração de magos!
-EVENT_00_05_68_0090 = Se bem me lembro, a <color=BLUE>Rani</color> disse que só hackers de elite|participam da Guerra do Santo Graal.<keywait>||Hoje, tanta coisa é criada e gerida com dados...|E se um hacker desses puder controlar tudo ao redor?<keywait>||Talvez até dê para chamar isso de Magia Verdadeira.|Faz sentido chamarem esses hackers de Wizards.
+EVENT_00_05_68_0090 = Se bem me lembro, a <color=BLUE>Rani</color> disse que só hackers de elite|participam da Guerra do Santo Graal.<keywait>||Hoje, tanta coisa é criada e gerida com dados...|E se um hacker desses puder controlar tudo ao redor?<keywait>||Talvez até dê para chamar isso de Magia Verdadeira.|Faz sentido chamarem esses hackers de <ruby=Wizards>Magos</ruby>.
 EVENT_00_05_68_0100 = Magia Verdadeira e magia se parecem,|mas são coisas distintas... Bem, deixemos isso de lado.|Em linhas gerais, compreendeu bem.
 EVENT_00_05_68_0101 = Há uma distinção entre Magia Verdadeira e magia,|mas vamos deixar isso de lado.|Em linhas gerais, você entendeu.
 EVENT_00_05_68_0102 = Magia Verdadeira e magia são coisas diferentes, sabe...|Mas se a gente for se preocupar com cada detalhe, já era!|Do jeito que você entendeu está ótimo!
 EVENT_00_05_68_0110 = Esta Guerra do Santo Graal parece ter suas próprias regras,|mas, em suma, basta continuar vencendo.|É só isso. Simples, não?
 EVENT_00_05_68_0111 = São duelos, um após o outro. Quem ficar de pé|até o fim chega ao Santo Graal. Vitória ou derrota.|Não se pode desistir no meio do caminho.
-EVENT_00_05_68_0112 = Cada Wizard, ao lado do Servo que comanda,|enfrenta um adversário num duelo.|Quem perde fica sem os <color=RED>Selos de Comando</color> e sai da disputa...
+EVENT_00_05_68_0112 = Cada <ruby=Wizard>Mago</ruby>, ao lado do Servo que comanda,|enfrenta um adversário num duelo.|Quem perde fica sem os <color=RED>Selos de Comando</color> e sai da disputa...
 EVENT_00_05_68_0120 = E então? Já compreende o que é a Guerra do Santo Graal?
 EVENT_00_05_68_0121 = Essa é a Guerra do Santo Graal.|Parece mais um duelo do que uma guerra,|mas é tão simples que dá para entender de imediato, não acha?
 EVENT_00_05_68_0122 = Essa é a Guerra do Santo Graal.|E então, deu pra entender?

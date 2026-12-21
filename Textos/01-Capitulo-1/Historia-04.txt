@@ -113,13 +113,13 @@ EVENT_01_04_32_0022 = <honorific m=Meu amo f=Minha ama>, à esquerda!
 EVENT_01_04_33_0010 = Hm. Esse tipo de inimigo eu deixo contigo!
 EVENT_01_04_33_0011 = Parece que agora é com você. Cuide disso pra mim.
 EVENT_01_04_33_0012 = Muito bem! Agora é a sua vez, <honorific m=meu amo f=minha ama>!
-EVENT_01_04_34_0010 = Muito bem. Você desfez o programa daquele moleque insolente.|Mesmo sem memória,|você ainda leva jeito pra Wizard.
+EVENT_01_04_34_0010 = Muito bem. Você desfez o programa daquele moleque insolente.|Mesmo sem memória,|você ainda tem talento de <ruby=Wizard>Mago</ruby>.
 EVENT_01_04_34_0011 = Acabou com aquele bombardeiro irritante. Nada mal.
 EVENT_01_04_34_0011_00 = ......
 EVENT_01_04_34_0011_01 = Já entendi que não dá.|Também entendi por que você se dá tão bem com aquele sujeito.
 EVENT_01_04_34_0012 = Bravo! Deletou o mini Cabeça de Alga das bombas!|Sabia que ia conseguir, <honorific m=meu amo f=minha ama>. Belo hack!
 EVENT_01_04_34_0020 = Então essa era a armadilha do bonitão, o Shinji the Wild...|Como está? Não se feriu?
-EVENT_01_04_34_0021 = É mesmo, Mestre. Sem memória ou não, você também é um Wizard.|Será que não consegue fazer uma armadilha parecida?
+EVENT_01_04_34_0021 = É isso, Mestre. Até sem memória, você tem poderes de <ruby=Wizard>Mago</ruby>.|Será que não consegue fazer uma armadilha parecida?
 EVENT_01_04_34_0022 = Acho que a gente passou|por aquele inferno de jogo retrô em pixel art.|Não se machucou, <honorific m=meu amo f=minha ama>?
 EVENT_01_04_34_0030 = Sim, tô bem.<Voice=SC_PLYR_EVENT_01_04_34_0030_A>|... É Shinji the World!<Voice=SC_PLYR_EVENT_01_04_34_0030_B>|Que perigo esse Shinji the Field!<Voice=SC_PLYR_EVENT_01_04_34_0030_C>
 EVENT_01_04_34_0031 = É que eu perdi a memória...<Voice=SC_PLYR_EVENT_01_04_34_0031_A>|C-c-c-consigo!<Voice=SC_PLYR_EVENT_01_04_34_0031_B>|<givenname> the Universe!<Voice=SC_PLYR_EVENT_01_04_34_0031_C>
