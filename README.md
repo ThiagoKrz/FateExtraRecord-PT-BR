@@ -4,7 +4,17 @@ Tradução de fãs em português brasileiro para a demo de PC, build 26911277. A
 
 [Como colaborar](#revisão-em-equipe) · [Divisão da revisão](REVISORES.md) · [JP e EN incluídos](#referências)
 
-**Início rápido no VS Code** — Clone o projeto, crie sua branch pelo nome da branch no canto inferior esquerdo e aperte **Ctrl+Shift+B**. O painel abre no navegador com os três idiomas. Busque `EVENT_00_01_01_0010` para conferir. Basta ter Git e Python 3.10+ no PATH. Você pode revisar sem instalar a demo.
+## Comece aqui
+
+No VS Code, use **Ctrl+Shift+P → Git: Clone** e cole `https://github.com/ThiagoKrz/FateExtraRecord-PT-BR.git`. Abra a pasta e pressione **Ctrl+Shift+B**. Também dá para abrir **Abrir painel.cmd**. Deixe o terminal aberto. Para enviar mudanças, configure seu nome e e-mail no Git e entre na conta do GitHub com acesso ao repositório.
+
+1. **Atualizar equipe** consulta a planilha. Reserve o trecho no Google Sheets e confira as variantes da cena.
+2. **Ler falas** no Chrome ou Edge permite escolher a janela da demo. Deixe a fala aparecer por inteiro. **Flutuar** mantém o editor por cima. Use **Área da fala** para ajustar o recorte e resolver empates.
+3. Confira o JP, consulte o EN e edite PT-BR. **Ctrl+S** salva no computador. A leitura espera quando há uma edição pendente.
+4. Feche a demo e escolha **Patch de teste → Recompilar e instalar**. Confirme a pasta e abra o jogo em inglês. Para desfazer, feche a demo e clique em **Restaurar anterior**.
+5. **Enviar revisão** mostra os arquivos e sugere uma branch. Confira o diff no VS Code, confirme e mande ao Thiago o link que aparecer. O patch de teste fica no computador.
+
+Você pode revisar sem o jogo. A busca manual funciona com palavras nos três idiomas ou um ID como `EVENT_00_01_01_0010`. O leitor e o instalador são para Windows. A revisão pelo ZIP funciona localmente. Para enviar pelo painel use o clone oficial.
 
 ## Durante a partida
 
@@ -16,7 +26,7 @@ Use **Flutuar** no Chrome ou **Em partida** em uma janela estreita. **Seguir cen
 2. Clique em **Atualizar equipe** para consultar as reservas. A busca começa na aba **Demo**. Use **Todas as abas** para localizar uma fala em qualquer pasta. Busque três ou quatro palavras da tela. A busca aceita japonês, inglês, português e ID. Ignora acentos e quebras. Confirme a pasta, a cena e a variante se houver repetições.
 3. Leia JP, consulte EN para os comandos e edite PT-BR. Use Enter para quebrar uma linha. Preserve comandos, variáveis e pausas. Onde o painel indica **livre**, use até três linhas. Nas demais falas siga as contagens indicadas. Em **Comparar com o patch**, confira a diferença. Salve pelo botão ou com **Ctrl+S**.
 4. O caminho em cima da fala abre a linha no VS Code. Use **Alt+↓** e **Alt+↑** para navegar nos resultados. Se outro editor alterar a mesma linha, copie sua proposta e reinicie o painel. Depois de trocar de branch ou receber mudanças, reinicie também.
-5. Para testar as mudanças, peça a recompilação a quem monta o patch. Salvar no painel só edita os arquivos. O patch deve ser instalado com o jogo fechado. As prévias das imagens mostram a última renderização.
+5. A montagem local valida os textos e reutiliza as artes publicadas. Rótulos de imagem alterados precisam ser renderizados pela equipe antes de instalar. Consulte o guia acima para os requisitos do leitor e do patch.
 
 ## Tema e tamanho da caixa
 
@@ -40,6 +50,10 @@ Use **Ctrl+Shift+F** com um trecho curto. Cada linha contém uma chave, um espa�
 | Imagens | Rótulos de 44 faixas e 29 tutoriais. Uma palavra de uma faixa pode controlar três camadas de cor. |
 
 ## Revisão em equipe
+
+O painel envia alterações de textos e rótulos no clone oficial. Confira o que alterou em **Controle do Código-Fonte** no VS Code. Para começar uma nova frente depois da integração, volte à main atualizada com a pasta limpa e reinicie o painel.
+
+### Alternativa manual pelo Git
 
 1. Combine o trecho com o responsável e confira [REVISORES.md](REVISORES.md). Se você tiver permissão de escrita, clone este repositório. Caso contrário, faça um fork pelo GitHub e clone o seu fork.
 2. Crie sua própria branch a partir da `main` atualizada. Troque `seu-nome` e `prologo` pelo seu apelido e pela sua parte. Se for um fork, sincronize a `main` com o projeto antes de começar.
@@ -72,4 +86,4 @@ Execute `python -X utf8 apoio/revisao.py` ou a tarefa **Validar textos e imagens
 
 O painel e a busca por terminal consultam as 45.809 entradas de texto em japonês e inglês da demo 26911277 pelo ID. O arquivo `apoio/referencias.jsonl` é somente para consulta. A tarefa **Validar textos e imagens** verifica a integridade dele. Edite apenas os campos PT-BR.
 
-Os 454 rótulos de imagens são separados. As prévias de imagens e a comparação com o patch dependem dos arquivos da máquina de montagem. Mantenha pacotes, arquivos binários originais, artes, modelos, trilhas, dublagem, fontes e backups fora do Git. A lista de inclusão é fechada. Não use git add -f. Para adicionar arquivos ao projeto, revise a lista e o catálogo primeiro.
+Os 454 rótulos de imagens são separados. As prévias de imagens dependem dos arquivos da máquina de montagem. A comparação de textos usa o patch reconhecido na Steam quando disponível. Mantenha pacotes, arquivos binários originais, artes, modelos, trilhas, dublagem, fontes e backups fora do Git. A lista de inclusão é fechada. Não use git add -f. Para adicionar arquivos ao projeto, revise a lista e o catálogo primeiro.

@@ -1,7 +1,7 @@
-"""Revisão local, restrita ao computador do revisor. A única gravação é uma linha PT-BR."""
+"""Revisão local, restrita ao computador do revisor. Leitor, teste de patch e entrega de textos."""
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-import planilha
+import envio, planilha, patch, ocr, subprocess
 import csv, gzip, hashlib, io, json, re, secrets, sys, tempfile, threading, time, webbrowser
 from originais import Locres
 from revisao import ROOT, ler, codigo, mostrar, ALTERNATIVAS, cenas, compativel, flexivel
@@ -42,7 +42,9 @@ def estado():
     from revisao import referencias
     fontes=referencias(pontos)
     contexto={k:'  ·  '.join(s for s in campos if s and s not in ('None','base','TALKER')) for k,campos in cenas().items()}
-    patch=ler_json(R/'progresso.json')
+    import patch as pacote
+    instalado=pacote.textos_instalados()
+    patch=instalado or ler_json(R/'progresso.json')
     imagens=ler_json(A/'imagens.json')
     arte={}
     for row in ler_json(R/'ui-equipe/faixas.json'):
@@ -71,7 +73,9 @@ def estado():
         par=fontes.get(k,{})
         jp=par.get('jp','')
         en=par.get('en','')
-        dados.append([k,rel,n,jp,en,t,patch.get(k,'' if patch else None),contexto.get(k,''),meta[k][1],None,medidas.get(k),cenas().get(k),flexivel(k,meta[k][2],meta[k][1]),sum(a.count('\n') for a in ALTERNATIVAS[k]) if k in ALTERNATIVAS else None])
+        ref=patch.get(k,'' if patch else None)
+        if instalado and not t and ref==en:ref=''
+        dados.append([k,rel,n,jp,en,t,ref,contexto.get(k,''),meta[k][1],None,medidas.get(k),cenas().get(k),flexivel(k,meta[k][2],meta[k][1]),sum(a.count('\n') for a in ALTERNATIVAS[k]) if k in ALTERNATIVAS else None])
     return pontos,meta,dados,imagens
 
 def salvar(k,prev,t):
@@ -145,7 +149,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.permitido():return self.send_error(403)
         if self.path=='/':
-            return self.responder((A/'painel.html').read_bytes().replace(b'__TEMAS__',(A/'temas.css').read_bytes()).replace(b'__PARTIDA__',(A/'partida.js').read_bytes()).replace(b'__SIMULADOR__',(A/'simular.js').read_bytes()).replace(b'__CHAVE__',TOKEN.encode()).replace(b'__RAIZ__',ROOT.as_uri()[len('file:///'):].encode()),'text/html; charset=utf-8')
+            return self.responder((A/'painel.html').read_bytes().replace(b'__JOGO__',(A/'jogo.js').read_bytes()).replace(b'__TEMAS__',(A/'temas.css').read_bytes()).replace(b'__PARTIDA__',(A/'partida.js').read_bytes()).replace(b'__SIMULADOR__',(A/'simular.js').read_bytes()).replace(b'__CHAVE__',TOKEN.encode()).replace(b'__RAIZ__',ROOT.as_uri()[len('file:///'):].encode()),'text/html; charset=utf-8')
         if self.path=='/fonte':
             p=B/'originais/Record/Content/Record/UI/Font/Font_Alphabet/FONT_RobotoCondensed_Regular.ufont'
             if p.is_file():
@@ -153,6 +157,8 @@ class Handler(BaseHTTPRequestHandler):
                 if hashlib.sha256(buf).hexdigest()=='2af71369b6e1ab597407c5d720ca6e3fcf33554762c14953aa21dbb8667c55f0':
                     return self.responder(buf,'font/ttf')
             return self.send_error(404)
+        if self.path=='/pasta' and self.headers.get('X-Local')==TOKEN:
+            return self.responder(json.dumps({'pasta':patch.detectar()}).encode())
         if self.path=='/divisao' and self.headers.get('X-Local')==TOKEN:
             with LOCK:arquivos=planilha.catalogo(pontos)
             return self.responder(json.dumps(dict(arquivos=arquivos,url=planilha.PLANILHA)).encode(),z=True)
@@ -171,15 +177,36 @@ class Handler(BaseHTTPRequestHandler):
             if buf:return self.responder(buf,'image/png')
         self.send_error(404)
     def do_POST(self):
-        if not self.permitido() or self.path!='/salvar' or self.headers.get('Origin')!='http://'+host or self.headers.get('X-Local')!=TOKEN:
+        if not self.permitido() or self.path not in ('/salvar','/conferir','/publicar','/ocr/pt','/ocr/ja','/instalar','/restaurar') or self.headers.get('Origin')!='http://'+host or self.headers.get('X-Local')!=TOKEN:
             return self.send_error(403)
         try:
             size=int(self.headers.get('Content-Length','0'))
+            if self.path.startswith('/ocr/'):
+                if not 0<size<=8_000_000:raise ValueError('Reduza a área selecionada.')
+                texto=ocr.reconhecer(self.rfile.read(size),self.path[5:])
+                return self.responder(json.dumps({'texto':texto}).encode())
             if not 0<size<150000:raise ValueError('Tamanho inválido.')
             obj=json.loads(self.rfile.read(size))
+            if self.path in ('/conferir','/publicar'):
+                with LOCK:
+                    resposta=envio.verificar(pontos) if self.path=='/conferir' else envio.enviar(pontos,obj)
+                return self.responder(json.dumps(resposta).encode())
+            if self.path in ('/instalar','/restaurar'):
+                if not patch.LOCK.acquire(blocking=False):raise ValueError('Outra instalação está em andamento.')
+                try:
+                    with LOCK:
+                        texto=patch.aplicar(self.path[1:],obj['pasta'],pontos)
+                        atual=patch.textos_instalados(obj['pasta'])
+                        for row in dados:
+                            if row[1].startswith('Textos/'):
+                                row[6]=atual.get(row[0],'')
+                                if not row[5] and row[6]==row[4]:row[6]=''
+                        refs={r[0]:r[6] for r in dados if r[6] and r[1].startswith('Textos/')}
+                    return self.responder(json.dumps({'texto':texto,'refs':refs}).encode(),z=True)
+                finally:patch.LOCK.release()
             with LOCK:t=salvar(obj['id'],obj['antes'],obj['texto'])
             self.responder(json.dumps({'texto':t}).encode())
-        except (OSError,ValueError,TypeError,KeyError) as exc:
+        except (OSError,ValueError,TypeError,KeyError,subprocess.SubprocessError,AttributeError) as exc:
             self.responder(json.dumps({'erro':str(exc)}).encode(),status=409)
 
 if __name__=='__main__':

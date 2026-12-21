@@ -69,3 +69,29 @@ aside{overflow:auto}
 #sync{font-size:12px}
 .playing #assignment{padding:6px 8px}
 @media(max-height:720px){.tools{gap:4px}.tools select{padding:5px}}
+#jp rt{font-size:.68em;color:var(--sub)}
+#gameStrip{display:flex;align-items:center;gap:8px;padding:6px 16px;height:48px;background:var(--panel);border-bottom:1px solid var(--line)}
+#gameStrip button{font-size:13px;padding:7px 12px}
+#ocrState{order:3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#package,#sendReview{order:4}
+#sendState,#gitFiles{overflow-wrap:anywhere}
+#sendState a{color:var(--accent)}
+@media(max-width:540px){#sendReview span{display:none}}
+#readScreen,#install,#publish{background:var(--accent);color:var(--on)}
+.floatingBox{position:fixed;top:115px;right:16px;z-index:5;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 40px #0004;padding:16px;width:min(500px,96vw);max-height:calc(100dvh - 135px);overflow:auto;line-height:1.4}
+.floatingBox .row{flex-wrap:wrap}
+.floatingBox input:not([type=checkbox]),#cropCanvas{width:100%;margin:8px 0;touch-action:none}
+#cropCanvas{cursor:crosshair}
+#lastRead{white-space:pre-wrap;color:var(--sub)}
+#alternatives button{white-space:normal;display:block;text-align:left;width:100%;margin:3px 0}
+#workspace:not(.playing) .app{height:calc(100dvh - 112px)}
+.playing .app{height:calc(100dvh - 93px)}
+@media(max-width:850px){
+ #workspace:not(.playing) .app{height:auto}
+ #gameStrip{flex-wrap:wrap;gap:4px;padding:4px 8px;height:68px}
+ #gameStrip button{padding:7px 6px;font-size:12px}
+ #ocrState{width:100%;order:5}
+ .playing .app{height:calc(100dvh - 113px)}
+ .floatingBox{right:2vw}
+}
+@media(max-width:400px){#gameStrip{height:auto}#gameStrip button{font-size:11px;padding:6px 4px}}

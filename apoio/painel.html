@@ -7,6 +7,34 @@
 __TEMAS__
 </style>
 <div id="workspace"><header><b>Fate Café</b><span>Fate/EXTRA Record &nbsp; / &nbsp; Revisão</span><small id="summary">Abrindo os arquivos locais...</small><button id="float" hidden title="Manter o painel sobre o jogo em modo janela">Flutuar</button><button id="compact">Em partida</button><select aria-label="Tema" id="theme"><option value="system">Tema do sistema</option><option value="night">Noturno</option><option value="day">Claro</option><option value="black">Alto contraste · preto</option><option value="white">Alto contraste · branco</option></select></header>
+<div id="gameStrip"><button id="readScreen">Ler falas</button><button id="pauseRead" hidden>Pausar</button><button id="crop">Área da fala</button>
+<button id="package" class="push">Patch de teste</button><button id="sendReview">Enviar<span> revisão</span></button>
+<small id="ocrState" role="status">Leitura desligada</small></div>
+<section id="readerConfig" class="floatingBox" hidden>
+<div class="row"><b>Área da fala</b><button id="doneCrop" class="push">Pronto</button></div>
+<p>Escolha a janela da demo ao iniciar a leitura. Arraste na prévia para delimitar a caixa. Só o recorte vai ao leitor local do Windows.</p>
+<div class="row"><select id="region" aria-label="Recorte"><option value="bottom">Diálogo na parte inferior</option><option value="full">Tela inteira</option><option value="custom" disabled>Área personalizada</option></select>
+<select id="language" aria-label="Idioma do jogo"><option value="pt">PT-BR / EN</option><option value="ja">JP</option></select></div>
+<canvas id="cropCanvas" hidden></canvas>
+<label><input type="checkbox" id="autoFollow" checked> Abrir automaticamente falas com correspondência única</label>
+<p id="lastRead"></p><div id="alternatives"></div>
+</section>
+<section id="sendBox" class="floatingBox" hidden>
+<div class="row"><b>Enviar revisão · GitHub</b><button id="closeSend" class="push">Fechar</button></div>
+<p id="sendState" role="status"></p>
+<div id="sendDetails" hidden>
+<label>Branch da revisão<input id="branchName" spellcheck="false"></label>
+<ul id="gitFiles"></ul>
+<p>Confira as diferenças no VS Code. O botão publica todos os arquivos listados em uma branch pública. Depois, mande o link ao Thiago para abrir o PR.</p>
+<button id="publish">Confirmar e publicar</button>
+</div></section>
+<section id="patchBox" class="floatingBox" hidden>
+<div class="row"><b>Patch de teste · Steam</b><button id="closePatch" class="push">Fechar</button></div>
+<p>Salve as alterações e feche a demo. O painel vai validar os textos, guardar a versão anterior e instalar na pasta abaixo.</p>
+<label>Pasta da demo<input id="gameFolder" placeholder="Pasta que contém Record.exe"></label>
+<p>Na primeira vez, o painel baixa o repak do GitHub e, se preciso, a base do Fate Café. Os arquivos são verificados antes do uso. As imagens são as da versão publicada.</p>
+<button id="install">Recompilar e instalar</button> <button id="undoInstall">Restaurar anterior</button>
+<p id="installState" role="status"></p></section>
 <div class="app"><div id="bar"><button id="find">Buscar</button><button id="back" title="Linha anterior do arquivo">↑</button><span id="position"></span><button id="forward" title="Próxima linha do arquivo">↓</button><button id="resume">Retomar</button></div><aside><div class="tools">
 <input id="q" type="search" aria-label="Buscar trecho ou chave" placeholder="Buscar em JP, EN, PT-BR ou pelo ID">
 <div class="row teamrow"><select id="batch" aria-label="Aba da planilha"><option value="Demo">Demo</option><option>Compartilhados</option><option>Imagens</option><option>Pós-demo</option><option value="">Todas as abas</option></select>
@@ -30,7 +58,8 @@ __TEMAS__
 <details id="continuity"><summary>Antes e depois · conferir referências</summary>
 <small>Ordem do arquivo. Confira o ramo, quem fala e se o objeto já apareceu. O dono já foi revelado?</small>
 <div id="neighbours"></div></details><div id="photos"></div>
-<section id="sources"><div class="box"><div class="label">JP · JAPONÊS</div><p class="copy" id="jp" lang="ja"></p></div>
+<section id="sources"><div class="box"><div class="label">JP · JAPONÊS</div><p class="copy" id="jp" lang="ja"></p>
+<details id="rawJp" hidden><summary>Ver as marcações do JP</summary><p id="jpTags" class="copy" lang="ja"></p></details></div>
 <div class="box"><div class="label">EN · INGLÊS</div><p class="copy" id="en" lang="en"></p></div></section>
 <div class="box pt"><div class="row"><label for="pt" class="label">PT-BR · SUA REVISÃO</label><span id="level" class="push"></span><small id="length"></small></div>
 <textarea rows="2" id="pt" spellcheck="true" placeholder="Digite a tradução aqui"></textarea>
@@ -86,7 +115,7 @@ function show(r){
  list();navigation(r);if(!r)return
  const [id,path,line,jp,en,pt,ref,context]=r
  $('path').textContent=path+' · linha '+line;$('path').href='vscode://file/__RAIZ__/'+path+':'+line;$('id').textContent=id;$('context').textContent=context||'Sem identificação de cena'
- $('jp').textContent=jp||'Fonte JP indisponível neste computador';$('en').textContent=en||'Fonte EN indisponível neste computador'
+ japanese(jp);$('en').textContent=en||'Fonte EN indisponível neste computador'
  $('pt').value=clean(pt);$('compare').hidden=true;$('toggle').disabled=ref===null;$('toggle').textContent='Comparar com o patch'
  $('pattern').hidden=!!pt||!en;$('prev').disabled=hits.indexOf(r)<1;$('next').disabled=hits.indexOf(r)===hits.length-1
  let art=path.startsWith('Imagens/');$('sources').hidden=art;$('photos').replaceChildren()
@@ -125,7 +154,7 @@ async function save(){
  try{
   let res=await fetch('/salvar',{method:'POST',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({id:cur[0],antes:cur[5],texto:$('pt').value})})
   let j=await res.json();if(!res.ok)throw Error(j.erro||'Não foi possível salvar.')
-  if(!cur[5])board[cur[1]].pt++;cur[5]=j.texto;assignment(cur);index(cur);session.add(cur[0]);list();msg('Salvo no arquivo PT-BR.');$('pattern').hidden=true
+  if(!cur[5])board[cur[1]].pt++;cur[5]=j.texto;lexicon=null;assignment(cur);index(cur);session.add(cur[0]);list();msg('Salvo no arquivo PT-BR.');$('pattern').hidden=true
  }catch(e){msg(e.message,true)}finally{pending=false;$('pt').readOnly=false;update()}
 }
 function step(by){if(!cur||!confirmMove())return;let i=hits.indexOf(cur)+by;if(!hits[i])return;lim=Math.max(lim,i+1);show(hits[i]);view.querySelector('.active')?.scrollIntoView({block:'nearest'})}
@@ -143,7 +172,7 @@ $('cancel').onclick=()=>{$('pt').value=clean(cur[5]);msg('');update()}
 $('pattern').onclick=()=>{if(!dirty()||confirm('Substituir sua digitação pela estrutura?')){$('pt').value=clean(cur[4]).replace(/<[^<>]*>|\{[^{}\n]+\}|%\d*\$?[sdiuf]|\[[A-Z_][A-Z_0-9.:/=-]*\]|\n|[^<\n{%\[]+|./g,m=>m==='\n'||/^[<{%\[]/.test(m)?m:'');update();$('pt').focus()}}
 $('copy').onclick=async()=>{await view.defaultView.navigator.clipboard.writeText(cur[0]);msg('ID copiado.')}
 $('save').onclick=save
-window.onbeforeunload=e=>{if(dirty()){e.preventDefault();e.returnValue=''}}
+window.onbeforeunload=e=>{if(dirty()||installing){e.preventDefault();e.returnValue=''}}
 function keys(e){if(e.altKey&&['PageUp','PageDown'].includes(e.key)){e.preventDefault();moveLine(e.key==='PageDown'?1:-1);return}if(e.ctrlKey&&e.key.toLowerCase()==='s'){e.preventDefault();save()}if(e.altKey&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(e.key==='ArrowDown'?1:-1)}}
 document.addEventListener('keydown',keys)
 Promise.all(['/dados','/divisao'].map(path=>fetch(path,{headers:H}).then(x=>x.json()))).then(([rows,division])=>{
@@ -158,4 +187,5 @@ Promise.all(['/dados','/divisao'].map(path=>fetch(path,{headers:H}).then(x=>x.js
 }).catch(e=>{$('info').textContent='Falha ao carregar. Reinicie o painel. '+e.message})
 __SIMULADOR__
 __PARTIDA__
+__JOGO__
 </script></html>

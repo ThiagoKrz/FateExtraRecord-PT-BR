@@ -303,3 +303,10 @@
 !/apoio/quebras.json
 !/apoio/divisao.json
 !/apoio/planilha.py
+
+!/apoio/ocr.py
+!/apoio/leitor.ps1
+!/apoio/jogo.js
+!/apoio/patch.py
+!/apoio/teste_patch.py
+!/apoio/envio.py
