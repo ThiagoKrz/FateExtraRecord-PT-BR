@@ -8,7 +8,7 @@ EVENT_00_04_04_0020 = B-bom, vamos continuar de onde paramos.|Abram o livro na p
 EVENT_00_04_04_0030 = Sem mais nem menos, o <color=BLUE>Leo</color> mata aula na frente de todo mundo.<keywait>||Mesmo assim, a professora nem tenta ir atrás dele. Não dá o menor sinal de irritação.|Na turma, ninguém diz uma palavra.<keywait>||O dia está prestes a seguir seu curso, como se nada tivesse acontecido bem diante dos nossos olhos.
 EVENT_00_04_04_0030_00 = Isso... Por mais que eu pense, tem alguma coisa errada.<keywait>|Mas...
 EVENT_00_04_04_0030_01 = Evitar problemas e imprevistos. Seguir a rotina, dia após dia.<keywait>||Esse jeito de levar a vida|já veio instalado em mim...
-EVENT_00_04_06_0010 = Quando dou por mim, já é fim de tarde.<keywait>||Diante da mesa, a <color=BLUE>Fujimura-sensei</color> dá os avisos|de fim de aula no tom de sempre.
+EVENT_00_04_06_0010 = Quando percebi, já era o fim de tarde.<keywait>||Diante da mesa, a <color=BLUE>Fujimura-sensei</color> dá os avisos|de fim de aula no tom de sempre.
 EVENT_00_04_06_0010_00 = A sala está quase vazia.|Nem o <color=BLUE>Shinji</color>, nem o <color=BLUE>Touma</color>, nem o <color=BLUE>Leo</color> estão aqui.<keywait>||Provavelmente a <color=BLUE>Tohsaka Rin</color>, a <color=BLUE>Rani</color> e todas as outras|"pessoas especiais" também já se foram.<keywait>||E eu, o que devo fazer...?
 EVENT_00_04_06_0020 = Pronto.|Por hoje, acabaram as aulas.
 EVENT_00_04_06_0030 = É isso aí, vocês ouviram! Depois de vários dias, as preliminares acabam hoje.|Parabéns pelo esforço, pessoal!
@@ -37,7 +37,7 @@ EVENT_00_04_06_0140_03 = Acho que não é por aqui que eu devo ir.<keywait>||Pre
 EVENT_00_04_06_0140_04 = Acho que não é por aqui que eu devo ir.<keywait>||Preciso alcançar o <color=BLUE>Touma</color>. Ele subiu a escada!
 EVENT_00_04_13_0010 = Estranho.|A "saída" devia estar bem aqui...
 EVENT_00_04_13_0010_00 = Já faz uns dias que eu tô investigando isso.|Você já tinha se tocado?|Que esse mundo todo pode ser de mentira?
-EVENT_00_04_13_0020 = É que eu não conseguia deixar de me preocupar com você...|A saída é aqui, tenho certeza.|Por que a gente não foge junto?
+EVENT_00_04_13_0020 = Eu não conseguia parar de me preocupar com você.|Tenho certeza de que a saída é aqui. Já que a gente|se encontrou, vamos fugir juntos?
 EVENT_00_04_13_0020_00 = ... Hã?
 EVENT_00_04_13_0020_00_00 = Acho melhor não voltar para o prédio da escola agora.<keywait>||Vou continuar atrás do <color=BLUE>Touma</color>...!
 EVENT_00_04_14_0010 = Ei, não tem alguma coisa estranha aqui?
@@ -45,14 +45,14 @@ EVENT_00_04_14_0020 = Tem alguma coisa aqui. Tenho a impressão de que tô vendo
 EVENT_00_04_14_0030 = É...|Eu... eu devia conseguir ver.
 EVENT_00_04_14_0040 = Quando eu burlei a segurança do banco, quando entrei no servidor do governo...|Das duas vezes eu consegui ver, não foi?
 EVENT_00_04_14_0050 = ... Isso. Seja uma escada ou um sistema de segurança,|eu consigo ver assim, como se estivesse bem na minha frente.
-EVENT_00_04_14_0060 = Isso... Foi por isso que me chamavam de <color=RED>Wizard</color>,|um hacker de primeira linha.
+EVENT_00_04_14_0060 = Isso... Foi por isso que me chamavam de|<color=RED>Hacker de Primeira Classe (Wizard)</color>.
 EVENT_00_04_14_0060_00 = Hahaha! Ah, então era isso!|Lembrei... Lembrei de tudo! Hahahahahahaha!
 EVENT_00_04_14_0060_00_00 = ......
 EVENT_00_04_14_0060_02 = ... Ah, que saco. Preliminares, essa rotina de mentira na escola... Pra que tanta volta?
 EVENT_00_04_14_0060_03 = A risada do <color=BLUE>Touma</color> ecoa pelo terraço.<keywait>||E, de repente, o tom da voz dele muda. Parece até outra pessoa...
 EVENT_00_04_14_0060_04 = Achei, achei. Tá, já saquei o truque.|Francamente, isso aí só engana criança.
 EVENT_00_04_14_0070 = ... Que foi?|Você vem também?
-EVENT_00_04_15_0010 = A um sinal do <color=BLUE>Touma</color>, concentro a atenção. Uma estrutura gigantesca surge diante de mim.<keywait>||Uma escada que se estende até o céu...?|Mas o que é isso?!
+EVENT_00_04_15_0010 = A convite do <color=BLUE>Touma</color>, me concentro. Uma estrutura gigantesca surge diante de mim.<keywait>||Isso é... uma escada que sobe até o céu?|Mas o que é...!?
 EVENT_00_04_15_0020 = Ah, então você também conseguiu ver.
 EVENT_00_04_15_0030 = E aí? Vai ou não vai?|Bom, se não quiser, deixa pra lá.
 EVENT_00_04_15_0030_00 = ... Hã?
@@ -64,7 +64,7 @@ EVENT_00_04_19_0020 = Com a escola desmoronando ao meu lado,|consigo, a muito cu
 EVENT_00_04_20_0010 = Ei, tem uma coisa que eu queria te perguntar.
 EVENT_00_04_20_0020 = A gente caiu na mesma turma no segundo ano|e desde então sempre se deu bem.|Até as matérias optativas a gente escolheu junto.
 EVENT_00_04_20_0030 = Só que eu não sei nada sobre você.|Estranho, né? Somos amigos. Melhores amigos, até.
-EVENT_00_04_20_0040 = Me diz uma coisa.
+EVENT_00_04_20_0040 = Ei, me diz uma coisa.
 EVENT_00_04_20_0050 = Você... como é que você se chama?
 EVENT_00_04_20_0060 = Nome?<keywait>||O meu nome?
 EVENT_00_04_20_0070 = ......<keywait>||Agora que ele falou...<keywait>||Eu...|Quem sou eu?
@@ -74,17 +74,17 @@ EVENT_00_04_20_0100 = Bom, até que faz sentido. Pra começo de conversa, a gent
 EVENT_00_04_20_0110 = Depois da aula, você saía pela porta da frente e, quando via, já tava na sala, né?|Toda manhã eu te via dormindo na carteira.
 EVENT_00_04_20_0120 = É que a gente nunca voltava pra casa. Chegava na porta e pronto, o dia acabava.|Aí era só recomeçar na sala de aula.
 EVENT_00_04_20_0130 = Pra entrar num ciberespaço de alto nível,|você sincroniza por completo a sua consciência|com o seu avatar na rede...
-EVENT_00_04_20_0140 = Qualquer hacker do nível de um Wizard vive fazendo isso.|Só que aqui a coisa é bem diferente.|O lado virtual tomou conta do lado real...
+EVENT_00_04_20_0140 = Qualquer hacker do nível de um Mago (Wizard) vive|fazendo isso. Só que aqui a coisa é bem diferente. O lado|virtual tomou conta do lado real...
 EVENT_00_04_20_0150 = E você, sabe como fazer logout?|Sabe como tá o seu corpo de carne e osso?
 EVENT_00_04_20_0160 = Logout? Corpo de carne e osso?<keywait>||O <color=BLUE>Touma</color> dispara um termo estranho atrás do outro.<keywait>||Não entendo nada do que ele diz.|Do que é que ele está falando...?
 EVENT_00_04_20_0170 = A gente se mata pelo <color=RED>Santo Graal</color>, que realiza|qualquer desejo. As preliminares são aqui na escola.|E é por aqui que se entra no torneio.
-EVENT_00_04_20_0180 = ... É isso.|Melhores amigos? A gente nunca foi.
-EVENT_00_04_20_0190 = Somos inimigos. Estamos aqui pra matar um ao outro.
+EVENT_00_04_20_0180 = ... É isso.|Nós nunca fomos melhores amigos.
+EVENT_00_04_20_0190 = Somos inimigos até a morte.
 EVENT_00_04_20_0200 = Entendeu? Então...
 EVENT_00_04_20_0210 = Quanto menos rivais no meu caminho daqui pra frente, melhor.|... Não acha?
 EVENT_00_04_21_0010 = ... Acordo de novo.<keywait>||Parece que, depois da queda, voltei ao ponto de partida, dentro da escola.<keywait>||Sacudo a cabeça para não perder a consciência.
 EVENT_00_04_21_0020 = Não consigo tirar da cabeça a mudança repentina do meu amigo <color=BLUE>Touma</color>.|As palavras que ele disse.<keywait>||Ainda não entendi o que houve, mas preciso voltar ao terraço.<keywait>||Preciso ver com meus próprios olhos qual é a verdade...
-EVENT_00_04_23_0010 = Chego ao terraço da escola e subo a longa escada até o fim.<keywait>||Mas nem sinal do <color=BLUE>Touma</color>.<keywait>||Diante de mim há uma portinha. Aonde será que ela leva...?
+EVENT_00_04_23_0010 = Chego ao terraço da escola e subo a longa escada até o fim.<keywait>||Mas nem sinal do <color=BLUE>Touma</color>.<keywait>||Diante de mim há uma porta. Aonde será que ela leva...?
 EVENT_00_04_32_0010 = Diante de mim se estende um espaço sem vida.<keywait>||Faz frio. Há no ar uma tensão tão aguda que chega a rasgar a pele.<keywait>||Que lugar é este...?
 EVENT_00_04_32_0010_00 = <center>Mais alguém aspira ao posto de Mestre.|<center>Parabéns por chegar até aqui.
 EVENT_00_04_32_0010_00_00 = <center>Hum.|<center>Então ainda havia quem aspirasse ao posto de Mestre.
@@ -103,7 +103,7 @@ EVENT_00_04_34_0030_01_06 = Os Comandos obtidos foram adicionados ao baralho.
 EVENT_00_04_34_0030_01_07 = Os Comandos obtidos foram adicionados ao baralho.
 EVENT_00_04_35_0010 = A custo, avanço pelo piso em ruínas.|Vejo uma parede translúcida que emite|uma luz vermelha e algo sinistro com forma humana.<keywait>||O que é aquilo?!
 EVENT_00_04_35_0020 = <center>É um objeto hostil. Um inimigo programado|<center>para atacar os participantes.
-EVENT_00_04_35_0030 = <center>Elimine-o com seus poderes de <color=RED>Wizard</color>.
+EVENT_00_04_35_0030 = <center>Elimine-o com seus poderes de <color=RED>Mago (Wizard)</color>.
 EVENT_00_04_35_0040 = Lutar<Voice=SC_PLYR_EVENT_00_04_35_0040_A>|Não lutar agora<Voice=SC_PLYR_EVENT_00_04_35_0040_B>
 EVENT_00_04_35_0040_00 = Sei por instinto que não vou poder seguir em frente|sem derrotar esse tal inimigo.<keywait>||Mas como vou criar coragem para lutar se nem sei o que é aquilo...?
 EVENT_00_04_35_0040_01 = <center>Hum. Vejo que age com cautela.|<center>Quando se decidir, enfrente-o.
@@ -111,7 +111,7 @@ EVENT_00_04_35_0040_02 = O tal inimigo me barra o caminho.|Acho que só vou pass
 EVENT_00_04_35_0040_03 = Lutar<Voice=SC_PLYR_EVENT_00_04_35_0040_03_A>|Não lutar agora<Voice=SC_PLYR_EVENT_00_04_35_0040_03_B>
 EVENT_00_04_38_0010 = De algum jeito, consegui derrotar o inimigo à minha frente.<keywait>||Aquele estranho boneco que me atacou já era uma surpresa.|Mais surpreendente ainda foi eu ter conseguido lutar.<keywait>||Que poder é esse? O que é, afinal, esse tal inimigo? E...
 EVENT_00_04_38_0030 = <center>Só resta você entre os que aspiram ao posto de Mestre.|<center>Não há tempo para ficar aí sem fazer nada.
-EVENT_00_04_38_0030_00 = <center>O local das preliminares está prestes a ser apagado|<center>por completo. Apresse-se.
+EVENT_00_04_38_0030_00 = <center>O local das preliminares está prestes a ser|<center>apagado por completo. Apresse-se.
 EVENT_00_04_38_0030_01 = <center>De todos os aspirantes a Mestre, só falta você.|<center>Logo adiante fica o ponto final das preliminares.
 EVENT_00_04_38_0030_02 = <center>Derrote o inimigo à sua frente e se abrirá|<center>o caminho para a entrada da <color=RED>Guerra do Santo Graal</color>.
 EVENT_00_04_38_0030_03 = <center>Pois bem, o que vai fazer?

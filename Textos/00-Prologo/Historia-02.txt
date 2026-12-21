@@ -6,21 +6,21 @@ EVENT_00_02_05_0030_01_00 = E lá se vai o <color=BLUE>Touma</color>.<keywait>||
 EVENT_00_02_09_0010 = Ainda tem muito pão de curry, pessoal!|Não precisa ter pressa.|Ah, ei, calma, nada de empurrar!
 EVENT_00_02_09_0020 = Hoje, de novo, uma multidão de alunos se acotovela|na barraca montada só para vender pão de curry.<keywait>||O aroma intenso das especiarias toma conta|da entrada da escola.<keywait>||Ah, sim. O "de sempre" de que o <color=BLUE>Touma</color> falava|só pode ser esse pão de curry.
 EVENT_00_02_09_0040_00 = Opa! Você aí, já decidiu qual sabor vai querer?|Vejamos, os pães de curry que ainda temos são...
-EVENT_00_02_09_0050 = Curry de Arrasar, Curry de Encantar, Curry de Alto-Mar e Curry pra Não Enrugar. Qual vai levar?
-EVENT_00_02_09_0060 = Curry de Arrasar<Voice=SC_PLYR_EVENT_00_02_09_0060_A>|Curry de Encantar<Voice=SC_PLYR_EVENT_00_02_09_0060_B>|Curry de Alto-Mar<Voice=SC_PLYR_EVENT_00_02_09_0060_C>|Curry pra Não Enrugar<Voice=SC_PLYR_EVENT_00_02_09_0060_D>
+EVENT_00_02_09_0050 = Curry Delicioso, Curry Gracioso, Curry Gelatinoso e Curry Deleitoso. Qual vai levar?
+EVENT_00_02_09_0060 = Curry Delicioso<Voice=SC_PLYR_EVENT_00_02_09_0060_A>|Curry Gracioso<Voice=SC_PLYR_EVENT_00_02_09_0060_B>|Curry Gelatinoso<Voice=SC_PLYR_EVENT_00_02_09_0060_C>|Curry Deleitoso<Voice=SC_PLYR_EVENT_00_02_09_0060_D>
 EVENT_00_02_10_0010 = Hihi, você prefere não arriscar, hein?|Com tanto wagyu no recheio, esse pão de curry|é mesmo de arrasar. Um clássico delicioso!
-EVENT_00_02_11_0010 = Ah, você tem bom olho. Esse pão põe em xeque a ideia de que todo curry precisa ser farto, suntuoso e de sabor intenso.
-EVENT_00_02_12_0010 = Que espírito de aventura! O Curry de Alto-Mar|é feito com um autêntico caldo de linguado.|Esse, sim, é um pão de curry de frutos do mar!
-EVENT_00_02_13_0010 = Hã? Tinha esse? Ah... É mesmo, na tentativa de fazer algo saudável, fizemos um com colágeno pra combater os sinais da idade...
+EVENT_00_02_11_0010 = Ah, você tem bom olho. Esse pão desafia a ideia de que todo curry convencional precisa ser extravagante, abundante e de sabor intenso.
+EVENT_00_02_12_0010 = Que espírito de aventura! O Curry Gelatinoso|é feito com um autêntico caldo de linguado.|Esse, sim, é um pão de curry de frutos do mar!
+EVENT_00_02_13_0010 = Hã? Tinha esse? Ah... É mesmo, na tentativa de fazer algo saudável, fiz um com colágeno pra combater os sinais da idade...
 EVENT_00_02_14_0010 = Quanta rima forçada nos nomes desses pães.<keywait>||O gosto pra dar nome é duvidoso,|mas o pão é bom. Não vou reclamar.
 EVENT_00_02_14_0010_00 = Bom, aproveite enquanto está quentinho! É o que eu gostaria de dizer, mas volte pra sua carteira e coma com bons modos, viu?
 EVENT_00_02_14_0010_01 = Seu pão de curry acabou de sair da fritura. Aproveite enquanto está quentinho! É o que eu gostaria de dizer, mas...
 EVENT_00_02_14_0010_01_00 = Nada de comer em pé. Volte pra sua carteira ou vá até o pátio e saboreie o pão com calma!
 EVENT_00_02_18_0010 = Soube que você anda faltando ao treino da manhã no clube de arco e flecha.
-EVENT_00_02_18_0020 = Não me diga que foi à casa daquele cara de novo.
+EVENT_00_02_18_0020 = Não me diga que foi na casa daquele cara de novo.
 EVENT_00_02_18_0030 = Ouço a voz ríspida do <color=BLUE>Shinji</color>.<keywait>||Ele está falando com uma aluna de cabelo comprido. Ela é...<keywait>||Isso, é a irmã mais nova dele, a <color=BLUE>Matou Sakura</color>.
 EVENT_00_02_18_0040 = Sim. Fui ajudar o Senpai lá na casa dele. Mas é que...
-EVENT_00_02_18_0050 = ... Hã? É sua obrigação como caloura?|Francamente, você é tão antiquada.
+EVENT_00_02_18_0050 = ... Hã? Vai falar que é sua obrigação como caloura?|Honestamente, você é tão antiquada.
 EVENT_00_02_18_0060 = Aquele... Qual era o nome dele mesmo? Se ele se machucou sozinho, que se vire.
 EVENT_00_02_18_0070 = Onde já se viu, obrigar a minha irmã|a faltar ao treino da manhã...
 EVENT_00_02_18_0080 = Não foi nada disso... Eu só ajudo todo mundo porque gosto.

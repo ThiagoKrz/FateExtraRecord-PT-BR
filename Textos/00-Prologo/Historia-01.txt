@@ -45,7 +45,7 @@ EVENT_00_01_20_0010_04 = |||<center>"O vencedor receberá o <color=RED>Santo Gra
 EVENT_00_01_20_0010_05 = Eu vivia naquele mundo virtual. Foi lá que um dia ouvi essa história.<keywait>||Só mais um boato que corria pelos cantos mais escuros da rede...|Mesmo assim, não conseguia pensar em outra coisa.<keywait>||... Claro, né? Se eu ganhasse, meu desejo se realizaria.
 EVENT_00_01_20_0010_06 = Isso mesmo. O único desejo de alguém|que nasceu sem enxergar.
 EVENT_00_01_20_0010_07 = Eu vou realizar meu desejo, custe o que custar.|E, para isso, eu...
-EVENT_00_01_20_0010_08 = <center>Lutou admiravelmente.|<center>Você é um <color=RED>Wizard</color>, um hacker da mais alta categoria.
+EVENT_00_01_20_0010_08 = <center>Lutou admiravelmente.|<center>Você está entre a elite dos hackers, um <color=RED>Mago (Wizard)</color>.
 EVENT_00_01_20_0010_09 = <center>Seu destino está logo ali.|<center>Agora, siga em direção à luz no fim do caminho.
 EVENT_00_01_20_0010_10 = !! Isso é...
 EVENT_00_01_20_0010_11 = ... Que jeito de morrer, hein?|Pelo visto, não é tão fácil chegar à fase principal.
@@ -110,15 +110,15 @@ EVENT_00_01_35_0080 = Ah. Não, foi falta de consideração da minha parte.|Afin
 EVENT_00_01_35_0100 = Vamos, está na hora de voltar à sala.|Tenha um ótimo dia e nada de arrependimentos!
 EVENT_00_01_35_0100_00 = Vamos, está na hora de voltar à sala.|Tenha um ótimo dia e nada de arrependimentos!
 EVENT_00_01_36_0010 = Você continua com a mesma cara de sono.|<honorific m=Você lavou o rosto mesmo? f=Você foi mesmo beber água?>
-EVENT_00_01_36_0020 = Esse cara...|Volto me sentindo bem melhor e é assim que ele me recebe?<keywait>||Mas o <color=BLUE>Shinji</color> é sempre assim.|Ainda outro dia, por exemplo...
-EVENT_00_01_36_0030_00 = A <color=BLUE>Fujimura-sensei</color> entra na sala|acompanhada de um garoto loiro.<keywait>||Um rapaz estrangeiro tão bonito que parece saído de uma pintura.<keywait>||Com a chegada desse aluno novo, que veio romper|a rotina da escola, a turma...
-EVENT_00_01_40_0010 = O intervalo do almoço passa sem nada de especial.<keywait>||Chega ao fim mais uma aula banal, dessas que tenho a impressão de já ter ouvido em algum lugar.<keywait>||Quando o sinal anuncia o fim das aulas,|os alunos se dispersam em pequenos grupos.
+EVENT_00_01_36_0020 = Esse cara...|Volto me sentindo bem melhor e é assim que ele me recebe?<keywait>||Mas o <color=BLUE>Shinji</color> é sempre assim.|Por exemplo, no outro dia, ele...
+EVENT_00_01_36_0030_00 = A <color=BLUE>Fujimura-sensei</color> entra na sala|acompanhada de um garoto loiro.<keywait>||Um rapaz estrangeiro tão bonito que parece ter vindo de uma pintura.<keywait>||Com a chegada desse aluno novo, que veio romper|a rotina da escola, a turma...
+EVENT_00_01_40_0010 = O intervalo do almoço passa sem nada de especial.<keywait>||Chega ao fim mais uma aula banal, dessas que tenho a impressão de já ter ouvido antes.<keywait>||Quando o sinal anuncia o fim das aulas,|os alunos se dispersam em pequenos grupos.
 EVENT_00_01_40_0020 = Ufa... Até que enfim me livrei da rotina.
 EVENT_00_01_40_0030 = Dá trabalho ser estudante, hein?|Só porque é obrigatório,|a gente tem que aguentar essas aulas chatas.
 EVENT_00_01_40_0040 = E aí, tem planos pra hoje depois da aula?|Um encontro, quem sabe?
 EVENT_00_01_40_0050 = Haha, brincadeira! Até parece que você ia ter um compromisso tão interessante assim!
 EVENT_00_01_40_0070 = Que nada! Vai dizer que é tão difícil assim ter uma ou duas pessoas a fim de sair com essa figura aí?
-EVENT_00_01_40_0090 = Hã? Um encontro? Com quem não tem o menor entusiasmo|pela vida de estudante? Impossível!
+EVENT_00_01_40_0090 = Hã? Um encontro? Com quem não tem o menor entusiasmo pela vida de estudante?|Tá aí algo completamente impossível.
 EVENT_00_01_40_0100 = Nunca se sabe, hein? Com essa cara de quem não liga,|talvez até tenha mais interesse em namoro|do que todo mundo aqui.
 EVENT_00_01_40_0110 = E você, <color=BLUE>Shinji</color>? Fala, fala, mas e aí?|Tá de olho na <color=RED>Tohsaka Rin</color>, né?
 EVENT_00_01_40_0120 = ... De olho? Vê se não fala desse jeito esquisito.
@@ -131,14 +131,14 @@ EVENT_00_01_40_0190 = A <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color>
 EVENT_00_01_40_0200 = A <color=BLUE>Tohsaka</color> é bonita e talentosa, tudo bem,|mas a <color=BLUE>Rani</color> tem um charme exótico|que também não dá pra ignorar.
 EVENT_00_01_40_0230 = Já sei! Que tal nós três irmos ver as duas agora?|Faz tempo que eu não encho os olhos com tanta beleza!
 EVENT_00_01_40_0240 = Ir ver a <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color>? Pra mim elas dão bola, claro.|Mas pra essa figura aí elas não vão dar a menor bola.
-EVENT_00_01_40_0250 = E daí se não derem bola? É só admirar de loooonge!|Eu quero um pouco de emoção nessa rotina sem graaaça!
+EVENT_00_01_40_0250 = E daí se não derem bola? É só admirar de longe, entendeu!? Eu quero um pouco de emoção nessa rotina sem graça alguma!
 EVENT_00_01_40_0260 = Vai, agora até você quer saber como são as duas, né?|Vamos lá ver as duas musas da escola, vamos?
 EVENT_00_01_40_0270 = Não vou<Voice=SC_PLYR_EVENT_00_01_40_0270_A>|Não me interessa<Voice=SC_PLYR_EVENT_00_01_40_0270_B>|Fica pra outra hora<Voice=SC_PLYR_EVENT_00_01_40_0270_C>
-EVENT_00_01_41_0010 = Recuso sem hesitar o convite do <color=BLUE>Touma</color>.<keywait>||Não que eu não tenha curiosidade de conhecer|as duas musas da escola, mas...<keywait>||Evito ao máximo tudo que foge à rotina.|Essa é a regra para passar o ensino médio em paz.
-EVENT_00_01_41_0020 = Ahhh, que desânimo!|Isso lá é jeito de alguém da nossa idade?!|Ou já desistiu de viver?
+EVENT_00_01_41_0010 = Recuso sem hesitar o convite do <color=BLUE>Touma</color>.<keywait>||Não que eu não tenha curiosidade de conhecer|as duas musas da escola, mas...<keywait>||Evito ao máximo tudo que foge da rotina.|Essa é a regra para passar o ensino médio em paz.
+EVENT_00_01_41_0020 = Ahhh, que desânimo!|Isso lá é jeito de alguém da nossa idade?!|Ou o quê? Você já desistiu de viver?
 EVENT_00_01_41_0020_00 = Morrer de amores pela musa da escola e se contorcer só de imaginar os dois no maior chamego... Isso é que é curtir a juventude no ensino médio!
 EVENT_00_01_41_0030 = Você não tem nada pra fazer depois da aula mesmo! Vamos lá ver a Tohsaka e a Rani! Vai? Vai? Vaaaaai?!
-EVENT_00_01_41_0040 = O <color=BLUE>Touma</color> me encara com tanto fervor|que chega a sufocar.<keywait>||E agora...?<keywait>||Tenho lá minhas ressalvas quanto às ideias do Touma, mas, com ele insistindo tanto,|talvez o estranho seja eu continuar batendo o pé.<keywait>||Neste caso...
+EVENT_00_01_41_0040 = O <color=BLUE>Touma</color> me encara com tanto fervor|que chega a sufocar.<keywait>||E agora...?<keywait>||Tenho lá minhas ressalvas quanto às ideias do Touma, mas, com ele insistindo tanto, talvez o estranho seja eu|continuar batendo o pé.<keywait>||Neste caso...
 EVENT_00_01_41_0050 = Mesmo assim, não vou<Voice=SC_PLYR_EVENT_00_01_41_0050_A>|... Vamos ver?<Voice=SC_PLYR_EVENT_00_01_41_0050_B>
 EVENT_00_01_42_0010 = Por que tanta teimosia?! Por favor! Se eu for pra casa sem ver as duas, só vou conseguir dormir de noite, de tarde e de manhã!
 EVENT_00_01_42_0020 = Vai, por favor! Vamos lá ver a Tohsaka e a Rani! Vai? Vai? Vaaaaaai?!
@@ -152,7 +152,7 @@ EVENT_00_01_47_0020 = À procura das tais musas da escola,|vim parar no terraço
 EVENT_00_01_47_0030 = Que pôr do sol bonito...
 EVENT_00_01_47_0040 = É o que as pessoas daqui devem estar pensando agora.
 EVENT_00_01_47_0050 = É mesmo uma linda paisagem.|Mas não tem vida nenhuma.
-EVENT_00_01_47_0060 = Um mundo fácil de engolir.|A garantia de uma paz tediosa.
+EVENT_00_01_47_0060 = Um mundo extremamente palatável.|A promessa de uma paz tediosa.
 EVENT_00_01_47_0070 = Um futuro em que só anoitece...
 EVENT_00_01_48_0010 = ... O rosto dela está perto demais!<keywait>||De repente, a garota misteriosa vem até mim, envolve meu rosto com as mãos macias e encosta a bochecha na minha.<keywait>||M-mas o que é que está a-a-acontecendo?!
 EVENT_00_01_48_0040_00 = Hehe. Desculpe.|É que achei engraçada a sua expressão.
@@ -160,7 +160,7 @@ EVENT_00_01_48_0040_01 = Como é a primeira vez, por hoje é melhor evitar conta
 EVENT_00_01_49_0010 = Hããã?! Q-que história foi essa?!|Por que ela fez carinho no seu rosto?!
 EVENT_00_01_49_0020 = O que deu na <color=BLUE>Tohsaka</color> pra tocar em você, que não chama a atenção de ninguém? Se era pra tocar em alguém, que tocasse em mim!
 EVENT_00_01_49_0030 = Pelo visto, aquela era a <color=BLUE>Tohsaka Rin</color>.<keywait>||É tão bonita quanto dizem.<keywait>||Os traços delicados revelam uma vontade de ferro,|e é difícil desviar o olhar daqueles olhos grandes.<keywait>||Acho que entendo por que a chamam de uma das duas musas da escola.
-EVENT_00_01_49_0040 = Como há pouco, sinto um dedo tocar minha bochecha.<keywait>||Um dedo grosso...|Nada de fino e macio como o de antes. Este é grosso e ossudo.<keywait>||Quem está tocando a minha bochecha é o <color=BLUE>Touma</color>!
+EVENT_00_01_49_0040 = Assim como agora há pouco, sinto um dedo tocar minha bochecha.<keywait>||Um dedo pesado...|Nada de fino e macio como o de antes. Este é pesado e ossudo.<keywait>||Quem está tocando a minha bochecha é o <color=BLUE>Touma</color>!
 EVENT_00_01_49_0050 = Ah, é que... já que eu tive a chance,|pensei em aproveitar pra ter um contato indireto...
 EVENT_00_01_49_0050_00 = Contato indireto.<keywait>||Como é que ele diz uma coisa dessas com a cara tão séria?<keywait>||Que eu saiba, o que existe é beijo indireto. Contato indireto?
 EVENT_00_01_50_0010 = B-bom, de qualquer forma, você conseguiu ver a <color=BLUE>Tohsaka</color>.|Até que se saiu bem, considerando que é você.
@@ -185,7 +185,7 @@ EVENT_00_01_53_0090 = Hã? Até parece que iam dar a essa figura aí tratamento 
 EVENT_00_01_53_0100 = Bom, de qualquer jeito,|deu pra ver a <color=BLUE>Rani</color> também.|É disso que eu tô falando! Mandou bem, clube de jornalismo!
 EVENT_00_01_53_0100_00 = <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color>. Pronto, conseguimos ver as duas.
 EVENT_00_01_53_0100_01 = E aí? O que achou das duas musas da Academia Tsukumihara?|Uma beleza, hein?
-EVENT_00_01_53_0100_02 = A pergunta do <color=BLUE>Touma</color> me faz recordar o instante em que vi cada uma delas pela primeira vez.<keywait>||O encontro com as duas musas da escola...|Um pequeno toque de cor nos meus dias sempre iguais.<keywait>||Fugiu um pouco à rotina, mas, de vez em quando,|talvez isso não seja tão ruim assim...
+EVENT_00_01_53_0100_02 = A pergunta do <color=BLUE>Touma</color> me faz recordar o instante em que vi cada uma delas pela primeira vez.<keywait>||O encontro com as duas musas da escola...|Um pequeno toque de cor nos meus dias sempre iguais.<keywait>||Fugiu um pouco da rotina, mas, de vez em quando,|talvez isso não seja tão ruim assim...
 EVENT_00_01_53_0100_03 = Ei... E essa carinha de quem gostou, hein?|Só porque tocaram um pouquinho no seu rosto!
 EVENT_00_01_53_0100_04 = Ah, que coisa mais sem graça!|Isso é perda de tempo. Vou pra casa!
 EVENT_00_01_53_0100_05 = É, tem razão. Já tá na hora da saída mesmo. Vamos pra casa?
@@ -206,7 +206,7 @@ EVENT_00_01_57_0020 = Qual é, <color=BLUE>Shinji</color>? Ainda tá remoendo is
 EVENT_00_01_57_0030 = Olha aqui, eu faço o maior sucesso com as meninas.|Se aquelas duas não enxergam o meu charme, é porque não têm bom gosto.
 EVENT_00_01_57_0040 = Ah, claaaaro. O <color=BLUE>Shinji-kun</color> faz o maior sucesso com as meninas.|A <color=BLUE>Tohsaka</color> tá caidinha por ele, né?
 EVENT_00_01_57_0050 = S-seu...!|Se continuar tirando sarro de mim desse jeito...!
-EVENT_00_01_58_0010 = Tá bom, tá bom. Já vão trancar a entrada da escola.|Por hoje chega, vamos pra casa!
+EVENT_00_01_58_0010 = Tá bom, tá bom. Já vão trancar o portão da escola.|Por hoje chega, vamos pra casa!
 EVENT_00_01_59_0010 = Ué, não é o Issei?
 EVENT_00_01_60_0010 = Ora, mas se não é o trio inseparável do 2º A!|Ainda não foram para casa?
 EVENT_00_01_60_0020 = ... Que trio o quê? Já cansei de dizer que não quero|que me ponha no mesmo saco que esses dois.
@@ -222,8 +222,8 @@ EVENT_00_01_62_0060 = <color=BLUE>Tohsaka Rin</color> e <color=BLUE>Rani VIII</c
 EVENT_00_01_62_0070 = Você já teve algum contato com as duas?
 EVENT_00_01_62_0080 = Contato...<keywait>||Os dedos da <color=BLUE>Tohsaka</color> e da <color=BLUE>Rani</color> roçando a minha bochecha.|Ainda sinto o toque com toda a nitidez.<keywait>||Não tenho nada de especial. Todo mundo sabe disso, até eu.|Quem diria que as duas musas da escola iam me tratar daquele jeito...
 EVENT_00_01_62_0080_00 = Não...|Deve ter sido só coincidência.<keywait>||Evito problemas e imprevistos. Sigo a rotina, dia após dia.<keywait>||Ficar pensando em bobagens nunca acaba bem.|É melhor deixar isso para lá.
-EVENT_00_01_62_0080_01 = Muito bem.|Assim é que eu reconheço você.
-EVENT_00_01_62_0080_02 = Então, pare de perder tempo e vá logo para casa.|Já deu a hora da saída, sabia?
+EVENT_00_01_62_0080_01 = Muito bem.|É isso que eu espero de você.
+EVENT_00_01_62_0080_02 = Então, pare de perder tempo e vá logo para casa.|Já passou da hora de ir embora, sabia?
 EVENT_00_01_62_0080_03 = Ponho a mão na porta da escola para ir embora.<keywait>||Assim que eu sair, meu papel de estudante da Academia Tsukumihara|deve se encerrar por hoje. E agora...<keywait>
 EVENT_00_01_62_0080_04 = Vamos, vamos. Chega de ficar aí à toa. Já deu a hora de ir para casa, sabia?
 EVENT_00_01_63_0020 = Ir para casa<Voice=SC_PLYR_EVENT_00_01_63_0020_A>|Ficar na escola<Voice=SC_PLYR_EVENT_00_01_63_0020_B>
@@ -231,7 +231,7 @@ EVENT_00_01_65_0010 = Não sei por quê, mas hoje seria uma pena|ir embora assim
 EVENT_00_01_66_0010 = Sinto alívio com a minha escolha. Ou melhor,|com o fato de ter cumprido meu papel por hoje.<keywait>||Preciso dormir bem esta noite e me preparar para a rotina de amanhã...
 EVENT_00_01_66_0010_00 = Ora...|Já está de saída?
 EVENT_00_01_66_0010_01 = Se bem me lembro, nós somos da mesma turma, certo?
-EVENT_00_01_66_0010_02 = Conversar com pessoas da minha idade é só um exemplo.|A vida escolar é repleta de experiências|que só se pode ter aqui.
+EVENT_00_01_66_0010_02 = A vida escolar é repleta de experiências que só se pode|ter aqui. Conversar com pessoas da minha idade é um|exemplo disso.
 EVENT_00_01_66_0010_03 = Quanto a você...
 EVENT_00_01_66_0010_04 = O problema é que ainda não sei bem|de que lado você está.|Vejo que ainda preciso apurar meu olhar.
 EVENT_00_01_66_0010_05 = Perdoe a indelicadeza. Parece que tenho uma queda por coisas instáveis. Acho isso fascinante.
