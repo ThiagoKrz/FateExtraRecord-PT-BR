@@ -1,6 +1,6 @@
 EVENT_01_03_03_0010 = Acordou, Maestro? Que manhã revigorante! Ah, como é bom dormir em forma física!
 EVENT_01_03_03_0011 = Já acordou, Mestre?|Mesmo num mundo virtual, o sono é importante.|Dormiu bem ontem?
-EVENT_01_03_03_0012 = Bom dia, Mestre! Dormiu bem naquela cama tão espaçosa,|no maior conforto e sem nenhuma preocupação?
+EVENT_01_03_03_0012 = Bom dia, Mestre!|Dormiu bem naquela cama tão espaçosa, no maior conforto e sem nenhuma preocupação?
 EVENT_01_03_03_0020 = Mas que coragem a sua, dormir no chão!|E então, está sentindo alguma dor?
 EVENT_01_03_03_0030 = Minhas costas estão doendo.<Voice=SC_PLYR_EVENT_01_03_03_0030_A>|Olha quem pergunta!<Voice=SC_PLYR_EVENT_01_03_03_0030_B>|... T-tô muito bem!<Voice=SC_PLYR_EVENT_01_03_03_0030_C>
 EVENT_01_03_03_0031 = Dormi muito bem.<Voice=SC_PLYR_EVENT_01_03_03_0031_A>|Dormi feito uma pedra.<Voice=SC_PLYR_EVENT_01_03_03_0031_B>|... E você, Archer, conseguiu dormir?<Voice=SC_PLYR_EVENT_01_03_03_0031_C>
@@ -78,7 +78,7 @@ EVENT_01_03_12_0170 = <color=BLUE>Shinji</color> não consegue disfarçar o nerv
 EVENT_01_03_12_0180 = Bom, e daí que você ficou sabendo?|Nem é certo que nós dois vamos nos enfrentar!
 EVENT_01_03_12_0190 = ... Hm?
 EVENT_01_03_12_0200 = Ei, você...!|Não me diga que ficou aí olhando esse tempo todo?!|Belo passatempo o seu, ouvir a conversa dos outros.
-EVENT_01_03_12_0210 = Bom, seja lá o que tiver ouvido,|alguém como você nunca vai conseguir deter o meu Servo!
+EVENT_01_03_12_0210 = Bom, seja lá o que tiver ouvido, alguém como você nunca vai conseguir deter o meu Servo!
 EVENT_01_03_12_0220 = ... Francamente.|Tem muito Mestre por aí de guarda baixa.
 EVENT_01_03_12_0220_00 = Aquele bonitão... Deixar escapar informações|com tamanha facilidade...
 EVENT_01_03_12_0240 = Não que eu esteja de acordo com aquela garota,|mas parece que esse sujeito não entende o valor das informações na Guerra do Santo Graal.
@@ -113,9 +113,9 @@ EVENT_01_03_15_0011 = Parece que há Espíritos Heroicos da classe Rider que mon
 EVENT_01_03_15_0012 = Dizem que há Riders que montam cavalos, conduzem bigas e até cavalgam dragões! Se descobrirmos o que ela monta, saberemos mais sobre ela!
 EVENT_01_03_15_0020 = Muito bem. Continuemos a examinar cada informação sobre o adversário|até desvendar o Nome Verdadeiro do Servo inimigo.
 EVENT_01_03_15_0021 = Ótimo. Estamos indo muito bem.|Agora já sabemos o que investigar em seguida.|Estamos um passo mais perto do Nome Verdadeiro do Servo inimigo.
-EVENT_01_03_15_0022 = Já demos um passo à frente! Vamos continuar nesse ritmo|e desvendar um segredo do Servo inimigo atrás do outro!
+EVENT_01_03_15_0022 = Já demos um passo à frente!|Vamos continuar nesse ritmo e desvendar um segredo do Servo inimigo atrás do outro!
 EVENT_01_03_15_0030 = YEAH! Juntando informações sobre o inimigo, é?|Você também não perde uma, hein?
-EVENT_01_03_15_0040 = Me viro na direção da voz|e dou de cara com um sujeito suspeito de óculos escuros.<keywait>||Será que ele também é um dos participantes?|Não me lembro de já ter falado com ele...
+EVENT_01_03_15_0040 = Me viro na direção da voz e dou de cara|com um sujeito suspeito de óculos escuros.<keywait>||Será que ele também é um dos participantes?|Não me lembro de já ter falado com ele...
 EVENT_01_03_15_0050 = Opa, não precisa ficar na defensiva desse jeito.|Sou <color=BLUE>Steve Ryu</color>. Não tenho nada de suspeito, viu?
 EVENT_01_03_15_0060 = Eu não tenho nada de suspeito mesmo, então me chama por um apelido estiloso, vai. Que tal <color=BLUE>Su-chan</color> ou <color=BLUE>Ryu-Ryu</color>?
 EVENT_01_03_15_0070 = E aí? O que pretende fazer com a informação que acabou de conseguir sobre o seu adversário?
@@ -141,15 +141,15 @@ EVENT_01_03_21_0012 = Aquele sujeito suspeito de óculos escuros...
 EVENT_01_03_21_0020 = No fundo, todos os Mestres aqui reunidos são inimigos.|Cuidado para não baixar demais a guarda.
 EVENT_01_03_21_0021 = Por mais simpáticos que pareçam,|todos os Mestres que encontrar aqui são inimigos.
 EVENT_01_03_21_0021_00 = Tome muito cuidado.
-EVENT_01_03_21_0022 = Ele parecia do tipo que vive sem dar satisfação a ninguém,|mas não baixou a guarda nem por um segundo.
+EVENT_01_03_21_0022 = Ele parecia do tipo que vive|sem dar satisfação a ninguém, mas não baixou a guarda nem por um segundo.
 EVENT_01_03_21_0022_00 = Aqui só tem gente esquisita, excêntrica e cheia de truques.|Tome cuidado com aquele senhor também, tá?
 EVENT_01_03_22_0010 = Já se passaram três dias desde a abertura da Guerra do Santo Graal.|E então? Já se acostumou a lutar?
 EVENT_01_03_22_0020 = Já me acostumei.<Voice=SC_PLYR_EVENT_01_03_22_0020_A>|Ainda não.<Voice=SC_PLYR_EVENT_01_03_22_0020_B>|Já virou rotina!<Voice=SC_PLYR_EVENT_01_03_22_0020_C>
 EVENT_01_03_23_0010 = É mesmo? Ótimo. Parece ter havido uma falha na devolução das suas memórias,|mas agora já não é possível interromper a guerra.
-EVENT_01_03_24_0010 = Entendo. Mas terá de se acostumar.|Parece ter havido uma falha na devolução das suas memórias,|mas agora já não é possível interromper a guerra.
+EVENT_01_03_24_0010 = Entendo. Mas terá de se acostumar.|Parece ter havido uma falha|na devolução das suas memórias, mas agora já não é possível interromper a guerra.
 EVENT_01_03_25_0010 = ... É uma boa oportunidade.|Vou lhe apresentar as instalações da igreja,|a base de vocês.
 EVENT_01_03_25_0020 = Primeiro, a <color=RED>biblioteca</color>. É um local criado para facilitar|o acesso aos dados arquivados pela SE.RA.PH...
-EVENT_01_03_25_0030 = O que vê são livros enfileirados, mas o conteúdo é um conjunto de dados digitais. Ao pegar um livro,|você usa suas habilidades de hacker para acessar esses dados.
+EVENT_01_03_25_0030 = O que vê são livros enfileirados, mas o conteúdo é um conjunto de dados digitais.|Ao pegar um livro, você usa suas habilidades de hacker para acessar esses dados.
 EVENT_01_03_25_0040 = Em seguida, a <color=RED>enfermaria</color>.|É onde os Mestres recebem tratamento|em caso de imprevistos.
 EVENT_01_03_25_0050 = No dia a dia, é no My Room que recupera as forças.|A enfermaria é de uso exclusivo dos Mestres|e só atende emergências.
 EVENT_01_03_25_0060 = A igreja também tem um <color=RED>jardim botânico</color>.|De pouco serve em combate, mas...
@@ -159,13 +159,13 @@ EVENT_01_03_25_0090 = Salvo raras exceções, a porta da capela permanece fechad
 EVENT_01_03_25_0100 = Ao fundo da capela há um elevador|que leva ao Coliseu, palco da Batalha Decisiva...
 EVENT_01_03_25_0110 = Na manhã do sétimo dia, os dois adversários|e seus respectivos Servos se reúnem aqui|e seguem para o local da batalha.
 EVENT_01_03_25_0110_00 = A propósito, não há imagens de culto na capela.|A rigor, isto aqui nem sequer é uma igreja.|É um espaço que acolhe todas as religiões.
-EVENT_01_03_25_0120 = ... De minha parte, é tudo. Aproveite bem seu tempo aqui na base|e prepare-se para a Batalha Decisiva que se aproxima.
+EVENT_01_03_25_0120 = ... De minha parte, é tudo.|Aproveite bem seu tempo aqui na base e prepare-se para a Batalha Decisiva que se aproxima.
 EVENT_01_03_26_0010 = O que houve?|Precisa que eu lhe explique as instalações outra vez?
 EVENT_01_03_26_0020 = Por favor.<Voice=SC_PLYR_EVENT_01_03_26_0020_A>|Já entendi.<Voice=SC_PLYR_EVENT_01_03_26_0020_B>
 EVENT_01_03_27_0010 = Entendo. Se precisar de uma explicação,|fale comigo de novo.
 EVENT_01_03_28_0010 = Entendo. Então vou explicar mais uma vez|as instalações da igreja.
 EVENT_01_03_28_0020 = Primeiro, a <color=RED>biblioteca</color>. É um local criado para facilitar|o acesso aos dados arquivados pela SE.RA.PH...
-EVENT_01_03_28_0030 = O que vê são livros enfileirados, mas o conteúdo é um conjunto de dados digitais. Ao pegar um livro,|você usa suas habilidades de hacker para acessar esses dados.
+EVENT_01_03_28_0030 = O que vê são livros enfileirados, mas o conteúdo é um conjunto de dados digitais.|Ao pegar um livro, você usa suas habilidades de hacker para acessar esses dados.
 EVENT_01_03_28_0040 = Em seguida, a <color=RED>enfermaria</color>.|É onde os Mestres recebem tratamento|em caso de imprevistos.
 EVENT_01_03_28_0050 = No dia a dia, é no My Room que recupera as forças.|A enfermaria é de uso exclusivo dos Mestres|e só atende emergências.
 EVENT_01_03_28_0060 = A igreja também tem um <color=RED>jardim botânico</color>.|De pouco serve em combate, mas...
@@ -175,11 +175,11 @@ EVENT_01_03_28_0090 = Salvo raras exceções, a porta da capela permanece fechad
 EVENT_01_03_28_0100 = Ao fundo da capela há um elevador|que leva ao Coliseu, palco da Batalha Decisiva...
 EVENT_01_03_28_0110 = Na manhã do sétimo dia, os dois adversários|e seus respectivos Servos se reúnem aqui|e seguem para o local da batalha.
 EVENT_01_03_28_0110_00 = A propósito, não há imagens de culto na capela.|A rigor, isto aqui nem sequer é uma igreja.|É um espaço que acolhe todas as religiões.
-EVENT_01_03_28_0120 = ... De minha parte, é tudo. Aproveite bem seu tempo aqui na base|e prepare-se para a Batalha Decisiva que se aproxima.
+EVENT_01_03_28_0120 = ... De minha parte, é tudo.|Aproveite bem seu tempo aqui na base e prepare-se para a Batalha Decisiva que se aproxima.
 EVENT_01_03_30_0010 = Já temos em mãos a primeira chave necessária|para participar da Batalha Decisiva.
 EVENT_01_03_30_0011 = Já conseguimos a primeira chave de que precisamos|pra disputar a Batalha Decisiva.
 EVENT_01_03_30_0012 = Já conseguimos a primeira chave!
-EVENT_01_03_30_0020 = Hoje, exploremos a Arena|sem maiores preocupações.
+EVENT_01_03_30_0020 = Hoje, exploremos a Arena sem maiores preocupações.
 EVENT_01_03_30_0021 = Hoje vamos aproveitar a Arena só pra treinar.
 EVENT_01_03_30_0022 = Hoje vamos passear pela Arena|na maior tranquilidade, como se fosse uma excursão!
 EVENT_01_03_31_0010 = Ainda não obtivemos a primeira chave necessária|para participar da Batalha Decisiva...
@@ -228,7 +228,7 @@ EVENT_01_03_41_0010 = Ouvi dizer que os japoneses eram muito educados,|mas pelo 
 EVENT_01_03_41_0020 = Cabe a cada um decidir se acredita ou não em algo.|E, naturalmente, há também quem prefira viver sem acreditar em coisa alguma. Contudo...
 EVENT_01_03_41_0030 = Seja o que for, é inadmissível rejeitar|aquilo em que o próximo crê ou aquilo que ama.
 EVENT_01_03_41_0030_00 = Ainda assim... fico feliz por haver um lugar de oração até mesmo numa instalação como esta,|que nos serve de base para a guerra.
-EVENT_01_03_41_0030_01 = Talvez seja para acolher toda e qualquer prece que deixam o altar vazio.|Mas aquele a quem dirigimos nossas orações está em nosso coração.|Isso me basta.
+EVENT_01_03_41_0030_01 = Talvez seja para acolher toda e qualquer prece que deixam o altar vazio.|Mas aquele a quem dirigimos nossas orações está em nosso coração. Isso me basta.
 EVENT_01_03_41_0030_02 = O <color=BLUE>Matou-kun</color> é incrível, né?|Peitar assim um Mestre com uma cara de poucos amigos daquelas...
 EVENT_01_03_41_0030_03 = Pois é. Ele fala e age feito criança, mas tem coragem, isso tem.
 EVENT_01_03_41_0030_04 = Aquele velho parece tranquilo, mas tem uma presença e tanto. Nem se compara aos outros participantes.
@@ -256,7 +256,7 @@ EVENT_01_03_43_0031 = Na minha opinião, combate exige calma e humildade.|Nisso,
 EVENT_01_03_43_0032 = Ele precisa viver se gabando de que é forte.|Se não se põe acima dos outros, perde a confiança.|No fundo, ainda é uma criança.
 EVENT_01_03_43_0040 = Quem sabe uma derrota daquelas, sem deixar dúvida, não lhe ensine uma lição? Seria para o próprio bem dele.
 EVENT_01_03_43_0041 = Você e <color=BLUE>Matou Shinji</color> são mesmo opostos.|Vamos mostrar a ele quem merece vencer como Mestre.
-EVENT_01_03_43_0042 = Se é campeão de videogame|ou sopa de milho, não sei.|Mas é bem desse jeitinho que se abre uma brecha.
+EVENT_01_03_43_0042 = Se é campeão de videogame ou sopa de milho, não sei.|Mas é bem desse jeitinho que se abre uma brecha.
 EVENT_01_03_43_0050 = É verdade. O <color=BLUE>Shinji</color> me subestima tanto|que nem parece se precaver contra mim.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
 EVENT_01_03_43_0052 = Brecha...<keywait>||O <color=BLUE>Shinji</color> me subestima tanto|que nem parece se precaver contra mim.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
 EVENT_01_03_43_0060 = Umu. Sua derrota seria a minha.|Cumpra seu dever como Mestre e não manche|meu glorioso histórico de batalhas.
@@ -305,4 +305,4 @@ EVENT_01_03_49_0012 = Sim, faça isso, por favor.|Quanto a quem dorme onde, reso
 EVENT_01_03_50_0010 = Só há uma cama. Se eu dormisse no chão, cinquenta milhões de súditos se lamentariam.|Não se esqueça disso esta noite.
 EVENT_01_03_50_0011 = Mas, pensando bem... se isso pesa mesmo na sua consciência...
 EVENT_01_03_50_0021 = Podia falar um pouco menos enquanto dorme.|Ontem falou com tanta naturalidade|que cheguei a pensar em responder.
-EVENT_01_03_50_0021_00 = Esta noite, em vez de se preocupar com as minhas costas,|eu agradeceria se prestasse mais atenção no que diz enquanto dorme.
+EVENT_01_03_50_0021_00 = Esta noite, em vez de se preocupar com as minhas costas, eu agradeceria se prestasse mais atenção no que diz enquanto dorme.

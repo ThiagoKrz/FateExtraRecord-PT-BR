@@ -11,7 +11,7 @@ SERVANT_FAV_0001_0010_01_01 = Maestro, já que viemos até um lugar como este,|q
 SERVANT_FAV_0001_0010_01_02 = Sim, vamos conversar.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_01_02_A>|Agora não dá.<Voice=SC_PLYR_SERVANT_FAV_0001_0010_01_02_B>
 SERVANT_FAV_0001_0010_02 = Umu. Mal nos conhecemos.|Esqueçamos a batalha por um instante.|Uma boa conversa nos ajudará a nos entender melhor.
 SERVANT_FAV_0001_0010_02_00 = Pensando bem, talvez não seja má ideia conversar com ela agora.<keywait>||Sem memória, fui parar nesta Guerra do Santo Graal.|E logo me deram a <color=BLUE><servant_rank></color> como Serva.<keywait>||Já conheço um pouco o temperamento dela,|mas mal sei quem ela é de verdade.
-SERVANT_FAV_0001_0010_02_01 = Muito bem. Então fique à vontade|por uns instantes...
+SERVANT_FAV_0001_0010_02_01 = Muito bem. Então fique à vontade por uns instantes...
 SERVANT_FAV_0001_0010_03 = ............
 SERVANT_FAV_0001_0011 = Hm...?
 SERVANT_FAV_0001_0011_00 = Viemos longe, hein? O que chamou sua atenção por aqui?
@@ -130,7 +130,7 @@ SERVANT_FAV_0004_0010_00 = ... Aspecto?<Voice=SC_PLYR_SERVANT_FAV_0004_0010_00_A
 SERVANT_FAV_0004_0011_00 = Não, não estou falando do significado do cenário,|e sim de quem o preparou.
 SERVANT_FAV_0004_0011_01 = Se foi obra do próprio Santo Graal, deve ter sido mera coincidência. Mas...
 SERVANT_FAV_0004_0011_02 = Se alguém age em nome do Santo Graal, a coisa muda de figura. Aí já tem alguém manipulando o que devia ser uma simples disputa pela sobrevivência.
-SERVANT_FAV_0004_0011_03 = Alguém que execute a vontade do Graal... Será que ele está falando daquele padre?<keywait>||É verdade que o padre tem um ar de vilão,|uma certa perversidade, como se em outro palco ele fosse o grande manipulador por trás de tudo...
+SERVANT_FAV_0004_0011_03 = Alguém que execute a vontade do Graal... Será que ele está falando daquele padre?<keywait>||É verdade que o padre tem um ar de vilão, uma certa perversidade, como se em outro palco ele fosse o grande manipulador por trás de tudo...
 SERVANT_FAV_0004_0011_04 = Hahaha, perversidade, é?|Boa intuição, mas errou o alvo.|Aquele padre é só um NPC.
 SERVANT_FAV_0004_0011_05 = Sei que fui eu quem levantou a hipótese, mas não pode haver um representante do Santo Graal.
 SERVANT_FAV_0004_0011_06 = Quem representasse o Graal seria seu dono.|E, se o Graal tivesse dono,|não haveria Guerra do Santo Graal.
@@ -148,7 +148,7 @@ SERVANT_FAV_0004_0070 = Pela posição que ocupava, esforcei-me para que meu sex
 SERVANT_FAV_0004_0070_00 = No fundo, uma donzela?<Voice=SC_PLYR_SERVANT_FAV_0004_0070_00_A>|Que surpresa!<Voice=SC_PLYR_SERVANT_FAV_0004_0070_00_B>|Ah, é assim...<Voice=SC_PLYR_SERVANT_FAV_0004_0070_00_C>
 SERVANT_FAV_0004_0080 = As palavras da <color=BLUE><servant_rank></color> me surpreendem.<keywait>||Pela postura imponente e pelo jeito destemido de agir, achei que ela valorizasse a ferocidade acima de tudo...
 SERVANT_FAV_0004_0090 = Talvez seja um desejo dispensável pra quem luta, mas ouvir aquele “quero ser uma donzela” me fez relaxar um pouco.<keywait>||Em vez da guerreira que só diz “Lute! Derrote o inimigo!”, acho que vi um pouco do lado humano da <color=BLUE><servant_rank></color>.
-SERVANT_FAV_0004_0100 = Por fim, a alma. Trata-se da “inclinação” que está na raiz do ser,|num plano distinto do corpo e da mente.
+SERVANT_FAV_0004_0100 = Por fim, a alma. Trata-se da “inclinação” que está na raiz do ser, num plano distinto do corpo e da mente.
 SERVANT_FAV_0004_0110 = Umu. Até eu me admiro, mas gosto dos dois.|Não me limito a um sexo só.
 SERVANT_FAV_0004_0110_00 = Como é que é?!<Voice=SC_PLYR_SERVANT_FAV_0004_0110_00_A>|... Gosta?<Voice=SC_PLYR_SERVANT_FAV_0004_0110_00_B>|Gostei!<Voice=SC_PLYR_SERVANT_FAV_0004_0110_00_C>
 SERVANT_FAV_0004_0130 = Dizem que os heróis são dados aos prazeres do amor!|Belos rapazes são ótimos. Belas moças são ainda melhores.|Seja o que for, se é belo, eu adoro!
@@ -231,11 +231,11 @@ SERVANT_FAV_0005_0061_08_36 = Só que, se perdermos logo na primeira rodada, nã
 SERVANT_FAV_0005_0061_09_00 = Você passou a entender melhor seu Servo!
 SERVANT_FAV_0005_0062_04 = É claro que, por mim, ficava aqui de papo com você pra sempre, Mestre, mas...
 SERVANT_FAV_0005_0062_04_00 = É justamente porque o tempo é curto que o próximo papo vai pegar fogo! ... E outra, isto aqui não é uma visual novel!
-SERVANT_FAV_0005_0062_04_01 = Tenho certeza de que ainda teremos outras oportunidades.|Se a gente se desviar do caminho de novo na próxima rodada,|vamos falar mais um monte de sacanagens... digo, bobagens!
+SERVANT_FAV_0005_0062_04_01 = Tenho certeza de que ainda teremos outras oportunidades. Se a gente se desviar do caminho de novo|na próxima rodada, vamos falar mais um monte de sacanagens... digo, bobagens!
 SERVANT_FAV_0005_0062_05 = Você passou a entender melhor seu Servo!
 SERVANT_FAV_0005_0062_06 = Ai, que bom ouvir isso!|Eu também tenho vontade de ficar de papo|com você pra sempre, Mestre, mas...
 SERVANT_FAV_0005_0062_07 = É justamente porque o tempo é curto que o próximo papo vai pegar fogo! ... E outra, isto aqui não é uma visual novel!
-SERVANT_FAV_0005_0062_07_00 = Tenho certeza de que ainda teremos outras oportunidades.|Se a gente se desviar do caminho de novo na próxima rodada,|vamos falar mais um monte de sacanagens... digo, bobagens!
+SERVANT_FAV_0005_0062_07_00 = Tenho certeza de que ainda teremos outras oportunidades. Se a gente se desviar do caminho de novo|na próxima rodada, vamos falar mais um monte de sacanagens... digo, bobagens!
 SERVANT_FAV_0005_0062_08 = Você passou a entender melhor seu Servo!
 SERVANT_MR_0001_0010 = Que foi? Por que tanta inquietação?|Estes são os nossos aposentos, o My Room.|Relaxe um pouco. Siga meu exemplo.
 SERVANT_MR_0001_0011 = Hum. Para uma base, acho que serve.|Ainda deixa a desejar em matéria de conforto,|mas não estamos em posição de exigir luxo.

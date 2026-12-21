@@ -7,7 +7,7 @@ EVENT_00_04_04_0010 = Ah, hã...
 EVENT_00_04_04_0020 = B-bom, vamos continuar de onde paramos.|Abram o livro na página 86...
 EVENT_00_04_04_0030 = Sem mais nem menos, o <color=BLUE>Leo</color> mata aula na frente de todo mundo.<keywait>||Mesmo assim, a professora nem tenta ir atrás dele. Não dá o menor sinal de irritação.|Na turma, ninguém diz uma palavra.<keywait>||O dia está prestes a seguir seu curso, como se nada tivesse acontecido bem diante dos nossos olhos.
 EVENT_00_04_04_0030_00 = Isso... Por mais que eu pense, tem alguma coisa errada.<keywait>|Mas...
-EVENT_00_04_04_0030_01 = Evitar problemas e imprevistos. Seguir a rotina, dia após dia.<keywait>||Esse foi o jeito de levar a vida|que instalaram em mim de antemão...
+EVENT_00_04_04_0030_01 = Evitar problemas e imprevistos. Seguir a rotina, dia após dia.<keywait>||Esse foi o jeito de levar a vida que instalaram em mim de antemão...
 EVENT_00_04_06_0010 = Quando dou por mim, já é fim de tarde.<keywait>||Diante da mesa, a <color=BLUE>Fujimura-sensei</color> dá os avisos|de fim de aula no tom de sempre.
 EVENT_00_04_06_0010_00 = A sala está quase vazia.|Nem o <color=BLUE>Shinji</color>, nem o <color=BLUE>Touma</color>, nem o <color=BLUE>Leo</color> estão aqui.<keywait>||Provavelmente a <color=BLUE>Tohsaka Rin</color>, a <color=BLUE>Rani</color> e todas as outras|"pessoas especiais" também já se foram.<keywait>||E eu, o que devo fazer...?
 EVENT_00_04_06_0020 = Pronto.|Por hoje, acabaram as aulas.
@@ -27,7 +27,7 @@ EVENT_00_04_06_0070_06_03 = Ficar na sala<Voice=SC_PLYR_EVENT_00_04_06_0070_06_0
 EVENT_00_04_06_0070_06_04 = Estremeço com a escolha que fiz.<keywait>||O medo e a ansiedade me invadem.<keywait>||Mas, ao mesmo tempo, sinto nascer em mim,|sabe-se lá de onde, uma mistura de expectativa, euforia e até uma pontinha de superioridade.<keywait>||A custo, consigo mover as pernas.|Primeiro, sair desta sala...!
 EVENT_00_04_06_0100 = Ei! O que você tá fazendo?!
 EVENT_00_04_06_0110 = Para de ficar aí de bobeira! Vamos dar o fora daqui, anda!
-EVENT_00_04_06_0110_00 = A voz do meu amigo <color=BLUE>Touma</color> ressoa nos meus ouvidos.<keywait>||É isso mesmo. Não posso continuar aqui, nessa mesma rotina.<keywait>||Ainda não entendi a situação. Não faço ideia do que está acontecendo|nem do que vai acontecer daqui em diante.<keywait>||Mesmo assim...
+EVENT_00_04_06_0110_00 = A voz do meu amigo <color=BLUE>Touma</color> ressoa nos meus ouvidos.<keywait>||É isso mesmo. Não posso continuar aqui, nessa mesma rotina.<keywait>||Ainda não entendi a situação.|Não faço ideia do que está acontecendo nem do que vai acontecer daqui em diante.<keywait>||Mesmo assim...
 EVENT_00_04_06_0110_00_00 = Vamos.<keywait>||Não posso trair esse despertar...!
 EVENT_00_04_06_0140 = Vamos dar o fora daqui! Vem atrás de mim!
 EVENT_00_04_06_0140_00 = Acho que não é por aqui que eu devo ir.<keywait>||Preciso alcançar o <color=BLUE>Touma</color>. Ele subiu a escada!
@@ -44,7 +44,7 @@ EVENT_00_04_14_0010 = Ei, não tem alguma coisa estranha aqui?
 EVENT_00_04_14_0020 = Tem alguma coisa aqui. Tenho a impressão de que tô vendo alguma coisa...
 EVENT_00_04_14_0030 = É...|Eu... eu devia conseguir ver.
 EVENT_00_04_14_0040 = Quando eu burlei a segurança do banco, quando entrei no servidor do governo...|Das duas vezes eu consegui ver, não foi?
-EVENT_00_04_14_0050 = ... Isso. Seja uma escada ou um sistema de segurança,|eu consigo ver assim, como se estivesse bem na minha frente.
+EVENT_00_04_14_0050 = ... Isso. Seja uma escada ou um sistema de segurança, eu consigo ver assim,|como se estivesse bem na minha frente.
 EVENT_00_04_14_0060 = Isso... Foi por isso que me chamavam de <color=RED>Wizard</color>,|um hacker de primeira linha.
 EVENT_00_04_14_0060_00 = Hahaha! Ah, então era isso!|Lembrei... Lembrei de tudo! Hahahahahahaha!
 EVENT_00_04_14_0060_00_00 = ......
@@ -129,7 +129,7 @@ EVENT_00_04_45_0010 = <center>Hum. Mais uma desclassificação.
 EVENT_00_04_45_0020 = <center>No fim das contas, você também é só mais uma pessoa comum.
 EVENT_00_04_45_0030 = <center>Quem não possui poderes especiais não tem o direito de ir além.
 EVENT_00_04_45_0050 = A voz dá seu veredito.<keywait>||Sem forças sequer para responder, fico de olhos no chão, sem enxergar nada.<keywait>||Até que...
-EVENT_00_04_45_0050_00 = Na minha visão, que começa a se apagar, surgem incontáveis corpos|espalhados pelo chão. Todos em silêncio.<keywait>||Devem ser pessoas que perderam a luta e tiveram suas "vidas" arrancadas.<keywait>||É isso. Todos eles morreram. E eu sou como eles.
+EVENT_00_04_45_0050_00 = Na minha visão, que começa a se apagar, surgem incontáveis corpos espalhados pelo chão.|Todos em silêncio.<keywait>||Devem ser pessoas que perderam a luta e tiveram suas "vidas" arrancadas.<keywait>||É isso. Todos eles morreram. E eu sou como eles.
 EVENT_00_04_45_0050_01 = Tum.|Meu coração bate.<keywait>||Com a batida vêm uma pequena dúvida e a raiva.
 EVENT_00_04_45_0050_02 = Eu tenho mesmo que morrer aqui, num lugar desses?<keywait>||Por menor que eu seja, por mais que a minha existência não valha nada, não lutei|até hoje com todas as minhas forças para viver?<keywait>||Logo agora que, em meio à rotina|que se repetia dia após dia, eu estava prestes|a tomar posse da minha própria "vida"?
 EVENT_00_04_45_0050_03 = E mesmo assim...|Tudo acaba num lugar desses?<keywait>||Não posso de jeito nenhum...
@@ -144,7 +144,7 @@ EVENT_00_04_46_0030_02 = Mas... nem isso faz mais sentido. A tênue luz que rest
 EVENT_00_04_48_0010 = É isso. Não posso deixar que acabe assim.<keywait>||A dor que percorre meu corpo inteiro já ultrapassou o limite do suportável.|Dizer que chega a sair faísca dos meus olhos seria pouco.<keywait>||Sinto os próprios olhos em chamas.|A partir da ponta dos dedos, vão me cortando os cinco sentidos, um a um.<keywait>||Mas...
 EVENT_00_04_48_0020 = Tenho medo.|Medo da dor.|Medo de perder os sentidos.<keywait>||... E, mais do que tudo,|tenho medo de desaparecer em vão.
 EVENT_00_04_48_0030 = É errado eu desaparecer aqui.|É errado, insiste minha consciência em meio à estática.<keywait>||Se desapareço aqui, de que valeu aquele despertar?<keywait>||Se desapareço aqui... para que vivemos até agora, eu e todos eles?
-EVENT_00_04_48_0030_00 = ... Levanta. Pode continuar com medo.|Pode continuar doendo.<keywait>||Mesmo assim, preciso pensar mais uma vez.<keywait>||Afinal, estas mãos ainda não lutaram uma única vez|por vontade própria...!
+EVENT_00_04_48_0030_00 = ... Levanta. Pode continuar com medo.|Pode continuar doendo.<keywait>||Mesmo assim, preciso pensar mais uma vez.<keywait>||Afinal, estas mãos ainda não lutaram uma única vez por vontade própria...!
 EVENT_00_04_48_0050 = <center>... Hum.|<center>Como custa a desistir.
 EVENT_00_04_48_0060 = <center>Mas o que mais você pode fazer?
 EVENT_00_04_48_0070 = <center>Sua existência neste mundo é extremamente incerta.|<center>Duvido que até você saiba quem é.
@@ -162,8 +162,8 @@ EVENT_00_04_48_0170_00 = Não quero ouvir essa pergunta de novo.|Não me faça p
 EVENT_00_04_48_0170_00_00 = <center>Eu ainda não quero morrer...!<Voice=SC_PLYR_EVENT_00_04_48_0170_00_00>
 EVENT_00_04_48_0190 = ... Muito bem. Poderia assinar aqui, por favor?
 EVENT_00_04_49_0010 = <color=RED><fullname></color>... Recebi sua assinatura.
-EVENT_00_04_49_0020 = A batalha será longa e dolorosa,|mas, ao fim dela, um novo mundo, um futuro brilhante, espera por você.|Agora, feche os olhos...
-EVENT_00_04_50_0010 = <color=RED><fullname></color>...<keywait>||Lembrei. Esse é o meu nome.<keywait>||E, no mesmo instante, tive a impressão de que a névoa branca|que me encobria a visão enfim se dissipou.
+EVENT_00_04_49_0020 = A batalha será longa e dolorosa, mas, ao fim dela, um novo mundo, um futuro brilhante, espera por você.|Agora, feche os olhos...
+EVENT_00_04_50_0010 = <color=RED><fullname></color>...<keywait>||Lembrei. Esse é o meu nome.<keywait>||E, no mesmo instante,|tive a impressão de que a névoa branca que me encobria a visão enfim se dissipou.
 EVENT_00_04_50_0020 = <center>Hum. Então esse é o seu nome...
 EVENT_00_04_50_0030 = <center>Agora, forme a imagem em sua mente. E chame.
 EVENT_00_04_50_0040 = Faço o que a voz manda. Imagino...<keywait>||O poder de seguir em frente.|Uma arma para abrir caminho.|E alguém para caminhar ao meu lado...

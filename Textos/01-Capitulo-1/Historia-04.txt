@@ -5,7 +5,7 @@ EVENT_01_04_02_0020 = O andar anterior já começava a me entediar.|Deixe comigo
 EVENT_01_04_02_0021 = A paisagem pouco importa no treino,|mas nem você aguenta ficar sempre no mesmo lugar.|Espero que o novo andar mude um pouco os ares.
 EVENT_01_04_02_0022 = Em jogos assim, quanto mais longe a gente vai,|mais fortes ficam os inimigos.|Mas, comigo ao seu lado, não há com que se preocupar!
 EVENT_01_04_02_0030 = <center>A segunda metade da Arena da primeira rodada,|<center>o <color=RED>2º andar</color>, foi liberada.
-EVENT_01_04_02_0040 = <center>Todos os participantes têm três dias para chegar ao fundo do andar|<center>e obter a <color=RED>segunda Chave Criptográfica</color>.
+EVENT_01_04_02_0040 = <center>Todos os participantes têm três dias para chegar ao|<center>fundo do andar e obter a <color=RED>segunda Chave Criptográfica</color>.
 EVENT_01_04_03_0010 = Um novo andar, é? Até me anima.|Assim que terminarmos de reunir informações, vamos até lá.
 EVENT_01_04_03_0011 = Então cada rodada tem duas metades.|Vamos lá assim que terminarmos de reunir informações.
 EVENT_01_04_03_0012 = Ao ataque, rumo ao andar novo! Antes disso, porém,|nosso dever de toda manhã: coletar informações! ☆
@@ -27,7 +27,7 @@ EVENT_01_04_07_0051 = Ah, já ajuda poder comprar móveis.|Uma mesa e umas cadei
 EVENT_01_04_07_0052 = De cama eu não preciso,|mas até que é bom poder comprar móveis e enfeites.|Que tal torrar de uma vez os PPT que a gente tem?
 EVENT_01_04_07_0070 = Ah, é que... A loja recebe móveis novos aos poucos,|conforme as rodadas avançam.
 EVENT_01_04_07_0080 = Além dos consumíveis,|vou trazer cada vez mais móveis para a loja.|Quando juntar uns PPT, passe por aqui!
-EVENT_01_04_07_0080_00 = Desculpe a pergunta à queima-roupa, mas você entende mesmo|o que é o <color=RED>Selo de Comando</color> gravado na sua mão?
+EVENT_01_04_07_0080_00 = Desculpe a pergunta à queima-roupa,|mas você entende mesmo o que é o <color=RED>Selo de Comando</color> gravado na sua mão?
 EVENT_01_04_07_0080_01 = C-claro que sim...!<Voice=SC_PLYR_EVENT_01_04_07_0080_01_A>|O que é um Selo de Comando mesmo?<Voice=SC_PLYR_EVENT_01_04_07_0080_01_B>
 EVENT_01_04_07_0080_02 = Nossa, isso não soou nada convincente.|É um assunto importante, então vou explicar de novo.
 EVENT_01_04_07_0080_03 = Ah, eu bem que suspeitava. É um assunto importante, então vou explicar de novo.
@@ -50,7 +50,7 @@ EVENT_01_04_11_0030 = Isso mesmo.<Voice=SC_PLYR_EVENT_01_04_11_0030_A>|Não é n
 EVENT_01_04_12_0010 = Ora, ora! Quanta confiança|pra um Mestre que nem memória tem...!
 EVENT_01_04_13_0010 = Ora, que modéstia! Quer dizer que os bons escondem o jogo? Logo você, um Mestre que nem memória tem...!
 EVENT_01_04_14_0010 = Se você está aqui agora, é porque conseguiu|a primeira Chave Criptográfica.
-EVENT_01_04_14_0030 = O prazo é até <color=RED>a véspera da Batalha Decisiva</color>. Faltam três dias.|Você precisa pegar a <color=RED>segunda Chave Criptográfica</color> no 2º andar.|Pelo que ouvi, quem não conseguir vai ser desclassificado.
+EVENT_01_04_14_0030 = O prazo é até <color=RED>a véspera da Batalha Decisiva</color>. Faltam três dias. Você precisa pegar a <color=RED>segunda Chave Criptográfica</color> no 2º andar. Pelo que ouvi, quem não conseguir vai ser desclassificado.
 EVENT_01_04_14_0040 = Bom, você nem tem memória mesmo. Se quiser desistir por aqui, é só se trancar no My Room em vez de ir pra Arena!
 EVENT_01_04_15_0010 = O prazo é até a véspera da Batalha Decisiva. Faltam três dias.|Você precisa pegar a <color=RED>segunda Chave Criptográfica</color> no 2º andar.|Pelo que ouvi, quem não conseguir vai ser desclassificado.
 EVENT_01_04_15_0020 = Bom, você nem tem memória mesmo. Se quiser desistir por aqui, é só se trancar no My Room em vez de ir pra Arena!
@@ -307,7 +307,7 @@ EVENT_01_04_86_0032 = Se continuar assim vai perder o fôlego logo.|Quanto a nó
 EVENT_01_04_86_0040 = Maestro, que tal deixar a conversa pra depois|e nos recolhermos por hoje?
 EVENT_01_04_86_0040_00 = Descansar.<Voice=SC_PLYR_EVENT_01_04_86_0040_00_A>|Ainda não.<Voice=SC_PLYR_EVENT_01_04_86_0040_00_B>
 EVENT_01_04_86_0041 = Pois bem, Mestre.|Agora que temos uma segunda cama,|que tal encerrar por aqui e descansar?
-EVENT_01_04_86_0042 = Sendo assim, Mestre, que tal descansar por hoje|pra recuperar bem as forças|e se preparar pra amanhã?
+EVENT_01_04_86_0042 = Sendo assim, Mestre, que tal descansar por hoje|pra recuperar bem as forças e se preparar pra amanhã?
 EVENT_01_04_87_0010 = Muito bem. Então vamos logo para a cama!
 EVENT_01_04_87_0011 = Sim. É o mais sensato...
 EVENT_01_04_87_0012 = Sim. Mas, antes de ir pra cama,|vamos fazer uma reunião de família|pra discutir a questão de onde dormir...
@@ -326,7 +326,7 @@ EVENT_01_04_90_0020 = <color=BLUE><servant_rank></color> abre um sorriso ao ver 
 EVENT_01_04_90_0021 = <color=BLUE><servant_rank></color> olha pra cama com um sorriso satisfeito.<keywait>||Dormiu na cadeira sem reclamar até agora. Será que também estava querendo uma cama?
 EVENT_01_04_90_0022 = <color=BLUE><servant_rank></color> diz isso com os cantos da boca caídos.<keywait>||Com duas camas, ela finalmente vai poder parar de dormir em pé.|Era pra estar feliz, não era?<keywait>||Além disso...|mesmo que ainda houvesse uma cama só, eu não pretendia dividir a minha com ela.
 EVENT_01_04_90_0031 = Descansar também é tarefa de campo de batalha.|Que guerreiro não fica contente|de poder recuperar as forças?
-EVENT_01_04_90_0031_00 = Aos poucos, transforme este My Room|numa oficina de mago|à altura do campo de batalha.
+EVENT_01_04_90_0031_00 = Aos poucos, transforme este My Room|numa oficina de mago à altura do campo de batalha.
 EVENT_01_04_90_0031_01 = Apesar do sorriso, <color=BLUE><servant_rank></color> fala num tom de absoluta seriedade.<keywait>||Como guerreiro, ele parece ter uma opinião muito clara sobre como o My Room deve ser.<keywait>||E o que eu digo a ele é...
 EVENT_01_04_90_0032 = Ah, Mestre, que frieza!|Eu adoro gente tsundere,|mas bem que podia caprichar um pouco mais no dere.
 EVENT_01_04_90_0032_00 = Com uma cama só, vai que a gente acabava|dormindo junto sem querer, né?|Com duas, as chances despencam...
@@ -345,7 +345,7 @@ EVENT_01_04_91_0031 = <color=BLUE><servant_rank></color> diz isso e dá de ombro
 EVENT_01_04_91_0031_00 = Um quarto estiloso, é?|Se servir pra guerra, tudo bem.|Mas não soa meio pose?
 EVENT_01_04_91_0031_01 = Bom, o quarto é seu.|Pode deixar com um ar sombrio ou bem pop,|como preferir.
 EVENT_01_04_91_0031_02 = <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||Como Servo, ele sempre faz questão de me dar a palavra final por eu ser Mestre.<keywait>||Mas, que eu saiba, ele também mora aqui.|Já que dividimos o quarto, será que ele não quer nada?
-EVENT_01_04_92_0010 = Hum? Já está falando dormindo,|e nem se deitou?
+EVENT_01_04_92_0010 = Hum? Já está falando dormindo, e nem se deitou?
 EVENT_01_04_92_0011 = Hum. Agradeço, mas...|Não está dizendo isso só por minha causa, está?
 EVENT_01_04_92_0012 = Ah! Q-quase sentei sem pensar.|Mas eu não sou cachorro, viu?
 EVENT_01_04_92_0020 = Temos duas camas.|Não há por que dividir uma só.|Deixe para falar disparates quando dormir.
@@ -361,7 +361,7 @@ EVENT_01_04_93_0012_00 = Nós mal nos conhecemos, Mestre.|Só queria ficar mais 
 EVENT_01_04_93_0012_01 = Se você não quiser, penso em outro jeito.|O importante é ficarmos mais em sintonia|e fortes o bastante pra chegar à final!
 EVENT_01_04_93_0020 = Naturalmente, quem vai testar|o conforto da cama nova sou eu.
 EVENT_01_04_93_0021 = Quero pedir a cama nova pra mim.|Por ser novinha em folha,|o certo talvez fosse ficar com o Mestre, mas...
-EVENT_01_04_93_0022 = Entendi. Quando enfrentamos o primeiro inimigo, <color=BLUE><servant_rank></color> me disse que os Servos lutam|com a energia mágica do Mestre.<keywait>||Nesse caso, fortalecer nosso vínculo e aumentar a nossa afinidade deve mesmo ser importante.<keywait>||Pelo visto, <color=BLUE><servant_rank></color> não tinha nenhuma segunda intenção estranha.
+EVENT_01_04_93_0022 = Entendi. Quando enfrentamos o primeiro inimigo, <color=BLUE><servant_rank></color> me disse que os Servos lutam com a energia mágica do Mestre.<keywait>||Nesse caso, fortalecer nosso vínculo e aumentar a nossa afinidade deve mesmo ser importante.<keywait>||Pelo visto, <color=BLUE><servant_rank></color> não tinha nenhuma segunda intenção estranha.
 EVENT_01_04_93_0030 = Quanto a você, fique na cama antiga,|em meio ao perfume que deixei lá,|e sonhe com rosas.
 EVENT_01_04_93_0031 = Se lutarmos até a final,|vamos morar aqui por um bom tempo.|Já que é assim, queria uma cama só minha.
 EVENT_01_04_93_0032 = Brincadeirinha!|Nada do que eu disse é mentira.|Mas tenho segundas intenções de sobra, Mestre!

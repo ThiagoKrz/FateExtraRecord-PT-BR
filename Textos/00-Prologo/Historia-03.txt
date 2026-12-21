@@ -34,7 +34,7 @@ EVENT_00_03_03_0150_02 = Vamos aproveitar mais um dia feliz na escola,|como faze
 EVENT_00_03_03_0150_03 = Bom, vamos continuar de onde paramos.|Estávamos vendo as condicionais|e o uso do past perfect, certo?
 EVENT_00_03_03_0150_04 = As condicionais são aquelas frases simples|em que a gente usa o "if".|Isso vocês já sabem, né? Já estão no ensino médio!
 EVENT_00_03_03_0150_05 = Nas condicionais, a gente usa o past perfect|pra imaginar o que teria acontecido se as coisas|tivessem sido diferentes lá no passado...
-EVENT_00_03_03_0150_06 = Hoje, como sempre, a Tai... a <color=BLUE>Fujimura-sensei</color> está dando aula.<keywait>||A marca registrada da nossa professora de inglês,|mais conhecida como Tigresa, é sair do assunto num instante.
+EVENT_00_03_03_0150_06 = Hoje, como sempre, a Tai... a <color=BLUE>Fujimura-sensei</color> está dando aula.<keywait>||A marca registrada da nossa professora de inglês, mais conhecida como Tigresa, é sair do assunto num instante.
 EVENT_00_03_03_0150_07 = Por exemplo, se a professora de vocês tivesse sido uma beleza de ofuscar a vista,|até hoje estaria com a vida ganha e cheia de pretendentes... Que tal?
 EVENT_00_03_03_0150_08 = Ah, mas isso nem é hipótese, muito menos coisa do passado.|É a mais pura verdade até hoje! Ahaha, perdão, perdão!
 EVENT_00_03_03_0150_09 = Anotem bem, que essa parte é importante.|Vai cair na prova, podem ter certeza. Ahahaha!
@@ -65,7 +65,7 @@ EVENT_00_03_11_0020 = E aí? E aí?
 EVENT_00_03_12_0010 = No corredor, vejo um garoto loiro|cercado por alguns alunos.<keywait>||É o <color=BLUE>Leo</color>, o aluno novo que chegou hoje de manhã.
 EVENT_00_03_12_0020 = Ei, me conta, e essa roupa?|Que laço mais fofo! Onde você comprou?
 EVENT_00_03_12_0030 = Onde... eu comprei? Foi o alfaiate lá de casa que a fez sob medida.|Nunca comprei uma peça de roupa na vida.
-EVENT_00_03_12_0040 = Na verdade, eu também queria usar o mesmo uniforme que vocês,|mas não consegui obter os dados necessários|com antecedência.
+EVENT_00_03_12_0040 = Na verdade, eu também queria|usar o mesmo uniforme que vocês, mas não consegui obter os dados necessários|com antecedência.
 EVENT_00_03_12_0050 = Já sei. Se gostou da minha roupa,|será que aceitaria trocar seu uniforme por ela?
 EVENT_00_03_12_0060 = Hein?! Sério? Aaaaaaaaaah!!
 EVENT_00_03_12_0060_00 = Andei sem rumo pela escola. Tirando a chegada do <color=BLUE>Leo</color>,|foi um dia como outro qualquer.<keywait>||Pensando bem, até o alvoroço que a chegada inesperada|de um aluno novo provoca faz parte da rotina.<keywait>||Como é bom passar o dia em paz.|Agora é voltar para a sala e devorar o pão de curry de sempre...
@@ -117,7 +117,7 @@ EVENT_00_03_33_0010 = Que bom.|Eu não queria que ninguém se ferisse.
 EVENT_00_03_34_0010 = ... Como assim, o que estou fazendo?|É exatamente o que está vendo.
 EVENT_00_03_35_0010 = Preocupar-se com os outros antes de pensar em si...|Você é uma pessoa curiosa.
 EVENT_00_03_36_0010 = ... Eu esperava que o impacto destruísse a parede.|Este lugar é bem resistente.
-EVENT_00_03_36_0020 = Ao ouvir o que a <color=BLUE>Rani</color> diz, fico em guarda por instinto.<keywait>||Que o impacto destruísse a parede?|Não me diga que quem fez isso foi a <color=BLUE>Rani</color>?!<keywait>||Se foi ela, então aquele tremor violento|de agora há pouco também...
+EVENT_00_03_36_0020 = Ao ouvir o que a <color=BLUE>Rani</color> diz, fico em guarda por instinto.<keywait>||Que o impacto destruísse a parede?|Não me diga que quem fez isso foi a <color=BLUE>Rani</color>?!<keywait>||Se foi ela, então aquele tremor violento de agora há pouco também...
 EVENT_00_03_36_0030 = Será um sinal? Sinto o cintilar das estrelas.|Com muito mais intensidade do que antes.
 EVENT_00_03_36_0040 = É possível que nos encontremos mais uma vez.|Se for o caso, até lá.
 EVENT_00_03_36_0040_00 = Cruzei com o <color=BLUE>Shinji</color>, com a <color=BLUE>Rani</color>|e com uma mulher misteriosa que nunca tinha visto.<keywait>||Ouvi palavras difíceis de entender.<keywait>||Vi cenas impossíveis no meu dia a dia.<keywait>||O que... é isso...?
@@ -125,7 +125,7 @@ EVENT_00_03_36_0040_01 = Enquanto tento juntar as peças, uma dor começa a late
 EVENT_00_03_36_0040_02 = Sair da escola e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_A>|Ir logo pra casa e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_B>|Pegar o caminho de casa e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_C>|Sair pela porta da frente e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_D>|Fechar os olhos sem pensar em nada e ter o mesmo amanhã de sempre<Voice=SC_PLYR_EVENT_00_03_36_0040_02_E>
 EVENT_00_03_36_0040_03 = ... É isso.<keywait>||Sou só uma engrenagem que mantém a rotina em movimento.|Foi um erro sair da sala na hora daquele impacto.<keywait>||Agora é só seguir a minha inabalável "vontade"...
 EVENT_00_03_36_0040_04 = Nisso, toca o sinal.|É como se dissesse "Pronto, pode ir para casa".<keywait>||Se eu sair da escola e pegar o caminho de casa,|o dia vai reiniciar e tudo vai voltar à rotina de sempre.<keywait>||Vou pegar a mochila na sala e ir para casa o mais depressa possível...
-EVENT_00_03_36_0040_05 = A dor de cabeça volta de tempos em tempos, como um aviso.<keywait>||É como se tentasse me prender à força|na rotina de sempre.
+EVENT_00_03_36_0040_05 = A dor de cabeça volta de tempos em tempos, como um aviso.<keywait>||É como se tentasse me prender à força na rotina de sempre.
 EVENT_00_03_36_0040_06 = Mas que mal há nisso?<keywait>||Nada acontece, nada muda.|Uma vida comum assim é justamente o que eu quero...|Pelo menos, deveria ser.<keywait>||Agora é só sair pela porta da frente|e deixar que venha mais um dia de paz...
 EVENT_00_03_45_0010 = A muito custo, chego à entrada da escola.<keywait>||Que alívio... Agora posso chegar ao amanhã.<keywait>||E agora, vou...
 EVENT_00_03_45_0010_00 = Ir pra casa agora<Voice=SC_PLYR_EVENT_00_03_45_0010_00_A>|Ainda não ir pra casa<Voice=SC_PLYR_EVENT_00_03_45_0010_00_B>
@@ -170,7 +170,7 @@ EVENT_00_03_51_0010_01 = Não sei de que lado você tá|e nem faço ideia do que
 EVENT_00_03_51_0010_02 = Agora você tá numa noite que nem devia existir.|Quer dizer que a linha de chegada tá logo ali.|Bom, daqui pra frente é com você.
 EVENT_00_03_51_0010_02_00 = E aí? O que vai fazer?|Desse jeito, vão te marcar como uma anomalia e aí é morte digital na certa...
 EVENT_00_03_51_0010_02_01 = O que eu faço?<Voice=SC_PLYR_EVENT_00_03_51_0010_02_01_A>|... Dá um jeito nisso!<Voice=SC_PLYR_EVENT_00_03_51_0010_02_01_B>
-EVENT_00_03_51_0010_02_02 = ... Hum, deixa eu pensar. Morrer assim é tão sem graça|que dá até pena...|Quer que eu finja que sou o sistema e resolva isso pra você?
+EVENT_00_03_51_0010_02_02 = ... Hum, deixa eu pensar.|Morrer assim é tão sem graça que dá até pena...|Quer que eu finja que sou o sistema|e resolva isso pra você?
 EVENT_00_03_51_0010_02_03 = Bom, vou trazer pra cá|a sequência de encerramento do dia|e, enquanto isso, reconstruir a janela de confirmação...
 EVENT_00_03_51_0010_02_04 = Prontinho! Quando aparecerem as opções,|escolhe "Sim", tá?
 EVENT_00_03_51_0010_02_04_00 = Deseja encerrar o dia?

@@ -39,5 +39,5 @@ EVENT_00_02_20_0020_00 = Enquanto fala, <color=BLUE>Touma</color> tira outro pã
 EVENT_00_02_20_0020_01 = Ah, esse aqui é pro <color=BLUE>Shinji</color>.|Ele também gosta de pão de curry, né?
 EVENT_00_02_20_0020_02 = Mas deixa isso pra lá! A gente tem é que pensar naquele aluno novo. O cara é um perigo.|Se a gente der bobeira...
 EVENT_00_02_20_0020_03 = Epa! Já acabou o intervalo?|Se eu não engolir isso logo, a <color=BLUE>Tigresa</color> vai me dar uma bronca!
-EVENT_00_02_20_0020_04 = Uma conversa à toa com um amigo.<keywait>||Nada de especial na nossa vida escolar,|mas essa também é uma página da nossa juventude.<keywait>||A vida de todo dia, por mais comum que seja,|tem valor só por ser o que é.
+EVENT_00_02_20_0020_04 = Uma conversa à toa com um amigo.<keywait>||Nada de especial na nossa vida escolar,|mas essa também é uma página da nossa juventude.<keywait>||A vida de todo dia, por mais comum que seja, tem valor só por ser o que é.
 EVENT_00_02_20_0020_05 = Ah, você voltou? Senta aí, por enquanto.

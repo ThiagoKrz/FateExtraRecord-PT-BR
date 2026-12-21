@@ -29,7 +29,7 @@ SQ01_0018_0011 = Mestre, parece que as conchas que a garota de cabelo prateado p
 SQ01_0018_0011_00 = E então? Vamos procurar?
 SQ01_0018_0011_01 = Ela queria cinco conchas, não era?
 SQ01_0018_0011_02 = Vamos vasculhar cada canto daqui, Mestre.
-SQ01_0018_0012 = Opa! Será que essas aí espalhadas pelo chão|são as Conchas de Script que a garota de cabelo prateado pediu?
+SQ01_0018_0012 = Opa! Será que essas aí espalhadas pelo chão são|as Conchas de Script que a garota de cabelo prateado pediu?
 SQ01_0018_0012_00 = Ela pediu cinco conchas, né?
 SQ01_0018_0012_01 = Vamos lá, Mestre! A gente cata|essas conchas num instante!
 SQ01_0018_0020 = E então? Damos uma olhada por aqui?
@@ -83,7 +83,7 @@ SQ01_0034_0021 = Talvez seja o que anda na moda entre os inimigos.|Isso se eles 
 SQ01_0034_0022 = ...Mas pegar no pé do gosto dos outros, digo,|dos inimigos, não é muito elegante, né?|Ainda assim, brega é brega.
 SQ01_0035_0010 = Seja como for, já temos o que ela pediu.|Quando houver ocasião,|levaremos à moça de cabelos prateados.
 SQ01_0035_0011 = Enfim, já temos as conchas.|Entregamos pra garota quando der.
-SQ01_0035_0012 = Bom, as conchas a gente já tem.|Quando der, vamos levar|pra garota de cabelo prateado.
+SQ01_0035_0012 = Bom, as conchas a gente já tem.|Quando der, vamos levar pra garota de cabelo prateado.
 SQ01_0037_0010 = Uau! Você trouxe mesmo as Conchas de Script?
 SQ01_0037_0020 = Uma, duas... Cinco certinhas!|Valeu mesmo por juntar todas.|Agora passa pra cá, vaaai!
 SQ01_0038_0010 = Entregar<Voice=SC_PLYR_SQ01_0038_0010_A>|Não entregar<Voice=SC_PLYR_SQ01_0038_0010_B>
@@ -101,9 +101,9 @@ SQ01_0042_0020 = O Shinji-kun joga bem, isso é verdade.|Mas dizem que ele xinga
 SQ01_0042_0030 = Aí foi perdendo espaço e acabou|entrando nuns campeonatos barra-pesada.|No circuito clandestino, ninguém liga pro caráter de ninguém.
 SQ01_0042_0040 = No campeonato em que eu vi o Shinji, ele tava se achando.|Batia no peito e dizia:|“Tirando eu, aqui é tudo incompetente!” Mas...
 SQ01_0042_0050 = Também tinha um ar meio solitário, sabe?|Deu a impressão de que o garoto só queria uns amigos.|Mas sei lá, vai ver é coisa minha.
-SQ01_0042_0060 = Campeonatos barra-pesada, é? Se for contar todos eles,|a Guerra do Santo Graal deve ser o pior de todos.<keywait>||Então é aqui que enfrento <color=BLUE>Shinji</color>,|o hacker genial que anda sozinho...
+SQ01_0042_0060 = Campeonatos barra-pesada, é? Se for contar todos eles,|a Guerra do Santo Graal deve ser o pior de todos.<keywait>||Então é aqui que enfrento <color=BLUE>Shinji</color>, o hacker genial que anda sozinho...
 SQ01_0042_0070 = Pronto, essa foi a “recompensa em forma de história”|por completar a missão.|E aí, e aí? Deu até pra se emocionar, né?
-SQ01_0042_0080 = Quando você ajuda alguém, ganha uma <color=RED>recompensa material</color>,|como o Artefato Místico que eu te dei, e uma <color=RED>recompensa</color>|<color=RED>em forma de história</color>, como a que acabou de ouvir.
+SQ01_0042_0080 = Quando você ajuda alguém,|ganha uma <color=RED>recompensa material</color>, como o Artefato Místico que eu te dei, e uma <color=RED>recompensa</color>|<color=RED>em forma de história</color>, como a que acabou de ouvir.
 SQ01_0042_0090 = Pensando bem, talvez esse seja o papel certo pra um mago de primeira viagem que nem você.
 SQ01_0042_0100 = Ainda vai ter Mestre e NPC|com serviço pra pedir por aí.|Sobrou um tempinho? Aceita mais uma missão!
 SQ01_0043_0010 = Quê?! P-peraí, tá de brincadeira?|Pra que você quer essas conchas?!
@@ -204,7 +204,7 @@ SQ01_0072_0030_03 = Umu... Eu me empolguei com a recompensa também,|mas não de
 SQ01_0072_0030_04 = O ataque lhe tirou a coragem?|É verdade que ainda precisa ficar mais forte,|mas não sei se convém juntar-se àquela gente.
 SQ01_0072_0030_05 = Pra começar, há uma Arena pra cada dupla.|O sistema devia impedir terceiros de entrar ou interferir...
 SQ01_0072_0030_06 = Entrar e deixar o estandarte aqui já seria|uma façanha fora do alcance de um Mestre comum.|Aquele sujeito é mesmo um fracote?
-SQ01_0072_0031 = E aqueles inimigos agiram de um jeito estranho.|Parecia que alguém os tinha deixado ali|pra pegar a gente na hora em que viesse buscar o estandarte...
+SQ01_0072_0031 = E aqueles inimigos agiram de um jeito estranho.|Parecia que alguém os tinha deixado ali pra pegar a gente na hora em que viesse buscar o estandarte...
 SQ01_0072_0031_00 = E você, Mestre? O que acha?
 SQ01_0072_0031_01 = Não tá pensando demais nisso?<Voice=SC_PLYR_SQ01_0072_0031_01_A>|Será que era uma armadilha?<Voice=SC_PLYR_SQ01_0072_0031_01_B>|Quero entrar logo na Aliança dos Fracos!<Voice=SC_PLYR_SQ01_0072_0031_01_C>
 SQ01_0072_0031_02 = Hm. Melhor se for só isso...
@@ -224,7 +224,7 @@ SQ01_0072_0032_07 = Um Mestre comum não ia conseguir passar|pela segurança só
 SQ01_0072_0040 = Seja como for, tem sangue espalhado|e ainda tinha inimigos de tocaia.|Esse teste de admissão não podia ser mais suspeito...
 SQ01_0072_0041 = Olha o sangue. Olha os inimigos que nos atacaram.|Não tenho dúvida de que há algo por trás do pedido.
 SQ01_0072_0042 = Bom, tem sangue pra todo lado e ainda caímos numa emboscada.|Esse teste aí deve esconder alguma coisa...
-SQ01_0072_0050 = Maestro, assim que voltarmos à base,|aquele Mestre que se diz fracote vai ter de nos dar explicações.
+SQ01_0072_0050 = Maestro, assim que voltarmos à base, aquele Mestre que se diz fracote vai ter de nos dar explicações.
 SQ01_0072_0051 = Mestre, quando voltarmos à igreja,|que tal tirar isso a limpo com o tal fracote?
 SQ01_0072_0052 = Mestre, assim que voltarmos pra igreja,|que tal pôr o tal fracote contra a parede?
 SQ01_0073_0010 = Ué, que cê tá fazendo aqui?|Tá indo bem contra o <color=BLUE>Matou-kun</color>?
@@ -236,7 +236,7 @@ SQ01_0076_0010 = Tem Mestre por aí dizendo que ele é golpista.|Pelo que ouvi,|
 SQ01_0076_0020 = O truque é assim: ele vê um Mestre com cara de fraco e manda buscar um estandarte. Aí...
 SQ01_0076_0030 = O estandarte tem um sinal que atrai inimigos. Eles matam quem caiu na conversa.|Não sei por que ele faz isso, mas é mais ou menos o que dizem.
 SQ01_0076_0030_00 = Que Mestre esquisito, né?|Ele deve ter escolhido um canto nos limites da Arena,|onde a proteção é menor...
-SQ01_0076_0030_01 = Pôr um estandarte na Arena de outra pessoa parece simples,|mas é uma daquelas coisas que chegam a quebrar as regras.|Só não entendo por que ele faria isso.
+SQ01_0076_0030_01 = Pôr um estandarte na Arena de outra pessoa parece simples, mas é uma daquelas coisas que chegam a quebrar as regras.|Só não entendo por que ele faria isso.
 SQ01_0076_0040 = E aí, você trouxe o estandarte, né?|Pode ter algum vírus estranho lá dentro,|ou até um transmissor escondido.
 SQ01_0076_0050 = Se quiser, eu dou um fim nisso...|E aí? Vai cumprir o que prometeu pra ele|ou vai deixar o estandarte comigo?
 SQ01_0076_0060 = A <color=BLUE>Tohsaka</color> tem razão. Esse pedido é bem suspeito.|É só olhar o SOS no estandarte.<keywait>||Por outro lado, o rapaz não parecia ter má índole.<keywait>||E, além de tudo, dei minha palavra.|Difícil decidir. Mas vou...
@@ -251,7 +251,7 @@ SQ01_0077_0070 = Q-que papo é esse?|Chegar a uma conclusão dessas sem prova de
 SQ01_0077_0080 = Enfim, que bom que não morreu de bobeira. Continua firme, sem baixar a guarda.
 SQ01_0077_0090 = Umu. O sujeito era mesmo suspeito.|Acho sensata a sua decisão.
 SQ01_0077_0091 = Ela tem razão: aquele sujeito é suspeito.|Acho que você decidiu bem.
-SQ01_0077_0092 = O tal Mestre fracote era suspeito|da cabeça aos pés.|Foi uma boa escolha, Mestre.
+SQ01_0077_0092 = O tal Mestre fracote era suspeito da cabeça aos pés.|Foi uma boa escolha, Mestre.
 SQ01_0077_0100 = Mas o que aquele sujeito pretendia com o pedido?
 SQ01_0077_0101 = Só fico querendo saber o que ele ganhava com isso.
 SQ01_0077_0102 = Mas o que será que ele queria, no fim das contas?
@@ -305,10 +305,10 @@ SQ01_0084_0020 = Mas... se existe um caso em que os meios|acabaram virando o fim
 SQ01_0084_0021 = A Guerra do Santo Graal atrai todo tipo de gente.|E cada um vem atrás de uma coisa.
 SQ01_0084_0022 = Bom, se me permite a opinião,|tanto a armadilha quanto o plano foram bem fraquinhos.
 SQ01_0085_0010 = Ué, não achou o estandarte?|Eu sabia que você era fracote, mas não a esse ponto...!
-SQ01_0085_0020 = Aliás, chegou mesmo a procurar?|Se tivesse ido buscar de verdade,|nem teria voltado...
+SQ01_0085_0020 = Aliás, chegou mesmo a procurar?|Se tivesse ido buscar de verdade, nem teria voltado...
 SQ01_0085_0030 = Ah, tanto faz. Gente forte que nem você não passa no teste da Aliança dos Fracos. Vai, sai daqui.
 SQ01_0086_0010 = Ah, aí está você! Oiê!
-SQ01_0086_0020 = Quem estava na sala dos portões|era ninguém menos que a <color=BLUE>Tigresa</color>, também conhecida como Fujimura-sensei.<keywait>||...Não, pera. É o contrário.|A Fujimura-sensei, também conhecida como Tigresa.<keywait>||Até onde sei, só a dupla da rodada e seus Servos podem entrar na Arena.|O que a Fujimura-sensei tá fazendo aqui...?
+SQ01_0086_0020 = Quem estava na sala dos portões era ninguém menos que a <color=BLUE>Tigresa</color>, também conhecida como Fujimura-sensei.<keywait>||...Não, pera. É o contrário.|A Fujimura-sensei, também conhecida como Tigresa.<keywait>||Até onde sei, só a dupla da rodada e seus Servos podem entrar na Arena.|O que a Fujimura-sensei tá fazendo aqui...?
 SQ01_0086_0030 = É que a professora precisava falar com você.|Aí me concentrei beeem forte e... zup! Passei direto!|Será que a minha vontade falou mais alto?
 SQ01_0086_0040 = Não tem como.<Voice=SC_PLYR_SQ01_0086_0040_A>|Conveniente até demais.<Voice=SC_PLYR_SQ01_0086_0040_B>|Lá vem o papo de acreditar de coração!<Voice=SC_PLYR_SQ01_0086_0040_C>
 SQ01_0087_0010 = Ué, por que não? Você faz pouco da força de vontade da gente.|Às vezes, sabia que ela vai mais longe|até do que a ciência da SE.RA.PH?
@@ -343,7 +343,7 @@ SQ01_0101_0020 = Conto com você! Até o <color=RED>6º dia</color>,|fim da prep
 SQ01_0102_0010 = Aaah, por quê?|Você é do tipo que precisa dizer não pelo menos uma vez, é?
 SQ01_0102_0020 = Aaaai! Será que não tem ninguém|que faça um favorzinho pra professora|antes do fim da preparação...?
 SQ01_0103_0010 = Ah! Voltou pra ouvir o que a professora tava pedindo?
-SQ01_0103_0020 = Sei que você tá no meio do torneio e cheio de coisa pra fazer,|mas será que dá pra achar a minha espada de bambu?
+SQ01_0103_0020 = Sei que você tá no meio do torneio|e cheio de coisa pra fazer, mas será que dá pra achar a minha espada de bambu?
 SQ01_0104_0010 = Conto com você! Procura a <color=RED>espada de bambu</color> na Arena <color=RED>durante a primeira rodada</color> e traz pra mim!
 SQ01_0105_0010 = Olho de relance pra um canto da Arena. Lá está ela, toda imponente: uma <color=RED>espada de bambu</color> cravada numa pedra.<keywait>||De propósito ou por acaso, até um raio de luz cai do céu bem em cima dela...<keywait>||Do jeito que tá fincada, é só puxar que me coroam rei, aposto.<keywait>||Deve ser a espada da <color=BLUE>Fujimura-sensei</color>.
 SQ01_0105_0020 = Mas espera... Espada de bambu não tem lâmina nem ponta afiada. Como foi parar dentro de uma pedra?<keywait>||Aliás, como veio parar na Arena por teletransporte? Tem coisa estranha aí. Estranha demais...!
@@ -356,7 +356,7 @@ SQ01_0105_0042 = Aqui você consegue até perceber alguém como eu,|com orelhas 
 SQ01_0105_0050 = No ombro, pra intimidar.<Voice=SC_PLYR_SQ01_0105_0050_A>|Com a ponta, pra coçar as costas.<Voice=SC_PLYR_SQ01_0105_0050_B>|Grita “Excalibuuuur!”<Voice=SC_PLYR_SQ01_0105_0050_C>
 SQ01_0105_0051 = Que laço é esse?<Voice=SC_PLYR_SQ01_0105_0051_A>|Você conhece a professora?<Voice=SC_PLYR_SQ01_0105_0051_B>|O que vocês são um do outro?<Voice=SC_PLYR_SQ01_0105_0051_C>
 SQ01_0105_0052 = É assim que funciona?<Voice=SC_PLYR_SQ01_0105_0052_A>|Aliás, Caster, você é meio humana, meio fera?<Voice=SC_PLYR_SQ01_0105_0052_B>|Posso puxar seu rabo?<Voice=SC_PLYR_SQ01_0105_0052_C>
-SQ01_0106_0010 = Ora! Em seu país, essa espada de treino|é a arma típica dos professores carrascos e dos delinquentes?|Mas... de onde tiraram essa ideia?
+SQ01_0106_0010 = Ora! Em seu país, essa espada de treino é a arma típica dos professores carrascos e dos delinquentes?|Mas... de onde tiraram essa ideia?
 SQ01_0106_0011 = Não dá pra pôr em poucas palavras, mas guardo esse laço com carinho. A pessoa que serviu de modelo pra ela era alguém e tanto. Não tem nada a ver com esta guerra, porém.
 SQ01_0106_0012 = E como! ...Só que tem um certo público que cai matando quando eu falo essas coisas... Vou pegar leve daqui pra frente, tá? ♡
 SQ01_0107_0010 = ...Hm? Está falando sério?|É grande demais pra coçar as costas.|Está tirando sarro de mim, não está?
