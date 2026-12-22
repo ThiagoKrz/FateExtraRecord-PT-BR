@@ -1,9 +1,9 @@
 EVENT_00_01_01_0010 = Sonhei com uma queda.
-EVENT_00_01_01_0020 = Deve ter sido porque, ao contemplar o céu, vi o azul|profundo, a mesma tonalidade que o oceano.
+EVENT_00_01_01_0020 = Deve ter sido porque, ao contemplar o céu, vi o azul|profundo, na mesma tonalidade que o oceano.
 EVENT_00_01_01_0030 = Com um brilho opaco, a arca perdeu altitude e foi afundando lentamente.
 EVENT_00_01_01_0040 = Voava como se nadasse. Como se afogasse.|Ao vê-la, muitos a confundiram com a eternidade.
 EVENT_00_01_01_0050 = Era como um satélite, uma máquina que dá voltas em torno do planeta.
-EVENT_00_01_01_0060 = Que no silêncio do espaço, eternamente observa, desatento, uma civilização humana congelada.
+EVENT_00_01_01_0060 = Que no silêncio do espaço, de forma desatenta e eterna, observa uma civilização humana congelada.
 EVENT_00_01_01_0060_00 = Acho que não é por aqui.
 EVENT_00_01_01_0060_00_00 = Bom, vamos lá...
 EVENT_00_01_01_0060_00_01 = Opa, o que temos aqui...
