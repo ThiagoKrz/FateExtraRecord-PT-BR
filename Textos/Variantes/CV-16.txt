@@ -10,7 +10,7 @@ CV_16_0001_0210 = Já cheguei a deter mil inimigos sozinho. Será que tô ficand
 CV_16_0001_0220 = Mas quer saber? Numa boa briga, nada como um duelo um contra um...!
 CV_16_0002_0010 = Argh, como era de se esperar de Rin. Uma <ruby=Wizard>Maga</ruby> de primeira!
 CV_16_0002_0011 = ...Fazem uma boa dupla. Não é de admirar que tenham chegado tão longe.
-CV_16_0002_0012 = Nossa, essa é a Rin-san! A Energia Mágica dela tá em outra escala!
+CV_16_0002_0012 = Nossa, essa é a Rin-san! A energia mágica dela tá em outra escala!
 CV_16_0002_0020 = Mas, como estamos agora, não ficaremos para trás. Vamos, Maestro!
 CV_16_0002_0021 = Mas hoje podemos dizer o mesmo de nós. Vamos, <honorific m=Mestre f=Mestra>!
 CV_16_0002_0022 = Mas agora a gente consegue acompanhar! Vamos nessa, <ruby=Mestre>meu amo</ruby>!
@@ -32,7 +32,7 @@ CV_16_0011_0112 = É bem o que eu esperava de um Servo da classe Caster. Belos t
 CV_16_0011_0120 = Pode fazer o estrago que quiser, Lancer!
 CV_16_0011_0121 = Vamos atacar sem dar trégua, Lancer!
 CV_16_0011_0122 = Vamos ter que vencer na marra, Lancer!
-CV_16_0011_0210 = A coisa tá feia! Manda Energia Mágica pra cá, Mestra!
+CV_16_0011_0210 = A coisa tá feia! Manda energia mágica pra cá, Mestra!
 CV_16_0011_0220 = Nem precisa pedir!
 CV_16_0012_0010 = Também já matei meu melhor amigo. Em combate, nada de piedade, mocinha.
 CV_16_0012_0020 = ...Eu sei. Vamos continuar pressionando, Lancer!
