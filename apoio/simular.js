@@ -76,8 +76,9 @@ function mostrarRubis(v){
   }
   const status=view.createElement('small')
   const igual=info.instalado&&clean(cur[6]||'')===v
-  status.className='push '+(igual?'status':'')
-  status.textContent=!info.instalado?'Patch não detectado':igual?'No patch instalado':'Fala diferente do patch'
+  status.className='push '+(igual&&info.interfaceRubis?'status':'')
+  status.textContent=!info.instalado?'Patch não detectado':!info.interfaceRubis?'Atualize o patch':igual?'Rubi no patch':'Fala diferente do patch'
+  status.title=info.interfaceRubis?'A versão instalada inclui rubis nos diálogos e no histórico. Confira o encaixe no jogo.':'Feche a demo e use Patch de teste → Recompilar e instalar para incluir a interface de rubis.'
   box.append(status)
   return
  }

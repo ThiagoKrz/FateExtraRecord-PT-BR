@@ -73,6 +73,18 @@ class TesteLocal(unittest.TestCase):
             with self.assertRaises(ValueError):patch.ferramentas(destino)
             self.assertFalse(base.exists())
 
+    def test_interface_de_rubis(self):
+        self.assertEqual(len(patch.INTERFACE_RUBIS),6)
+        self.assertEqual({Path(k).stem for k in patch.INTERFACE_RUBIS},
+                         {'WBP_HXCutScene_MessageWindow','WBP_Log_Entry_Item','WBP_Log_Entry_Item_ListView'})
+        item=self.root/'item.uexp'
+        self.trocar(patch,INTERFACE_RUBIS={item.name:patch.sha(b'valido')})
+        with self.assertRaises(ValueError):patch.verificar_rubis(self.root)
+        item.write_bytes(b'valido')
+        patch.verificar_rubis(self.root)
+        item.write_bytes(b'alterado')
+        with self.assertRaises(ValueError):patch.verificar_rubis(self.root)
+
     def test_instalacao(self):
         destino=self.root/patch.NOME
         base=b'PT-BR'

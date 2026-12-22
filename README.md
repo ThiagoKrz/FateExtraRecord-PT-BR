@@ -4,6 +4,10 @@ Tradução de fãs em português brasileiro para a demo de PC, build 26911277. A
 
 [Como colaborar](#revisão-em-equipe) · [Divisão da revisão](REVISORES.md) · [JP e EN incluídos](#referências)
 
+## Atualização para quem já está revisando
+
+Podem continuar as revisões. Salvem as alterações na própria branch, usem **Atualizar com a main** e reabram o painel. Com a demo fechada, cliquem em **Patch de teste → Recompilar e instalar**. Abram o jogo em inglês. Os rubis dos diálogos e do histórico estão incluídos no mesmo pacote. Se a leitura ficar cortada ou sumir, enviem o ID da fala e um print da caixa inteira.
+
 ## Comece aqui
 
 No VS Code, use **Ctrl+Shift+P → Git: Clone** e cole `https://github.com/ThiagoKrz/FateExtraRecord-PT-BR.git`. Abra a pasta e pressione **Ctrl+Shift+B**. Também dá para abrir **Abrir painel.cmd**. Deixe o terminal aberto. Para enviar mudanças, configure seu nome e e-mail no Git e entre na conta do GitHub com acesso ao repositório.

@@ -246,7 +246,7 @@ async function runPatch(action){
    const instalado=Object.keys(obj.refs).length>0
    for(const r of data)if(latinPath.test(r[1])){
     r[6]=obj.refs[r[0]]||''
-    if(r[14])r[14].instalado=instalado
+    if(r[14])Object.assign(r[14],{instalado,interfaceRubis:!!obj.interfaceRubis})
    }
    lexicon=null;if(cur)$('toggle').disabled=cur[6]===null;list();update()
   }

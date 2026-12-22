@@ -10,10 +10,19 @@ from revisao import ler, referencias
 NOME='Record-WindowsNoEditor_PTBR_P.pak'
 ASSET='Record/Content/Localization/Game/en/Game.locres'
 PAKS=Path('Record/Content/Paks')
-PUBLICO='bb8f6bcbad9d30a812d2ce489580f5d3177e82bfa069f7ea44795461cc27012e'
-INSTALADOR='b62482bfc26a9c8f021da21b31d46e2815567c18011a1430ab769293b4963b0b'
-TEXTO_BASE='63f59fc264ef9f8dcfddd287d4c0db6c6dda67b7f7b6a06ab4d8b711102a47f3'
-ANTIGOS={'f21c08d21a57b861c0fbe4254eb1bf60d676528af3b8ca30029f9248354faa34',
+PUBLICO='0c0b95b459cd0c848af4f0bc3252eed91c5e6298e1240c1a8e4a7896885ae2a5'
+INSTALADOR='98053159b853c6c7be7838140985a01086a29cd565bd81bb7a7eb81f02239d32'
+TEXTO_BASE='cce592f138171caf9d9ce72a35195a92f0ec25f073df3dbbd6c957fff9b9fb98'
+INTERFACE_RUBIS={
+    "Record/Content/Record/UI/UMG/CutScene/WBP_HXCutScene_MessageWindow.uasset": "5eee9bd4bed59be5abebffce18a7e27d63f52d1bbd2679809eedd6d9097b21bd",
+    "Record/Content/Record/UI/UMG/CutScene/WBP_HXCutScene_MessageWindow.uexp": "0bb86f5cd3d5bfcf1198b696e8f4f4f2c904da5ba86998b496c01ea1525c4d7e",
+    "Record/Content/Record/UI/UMG/Out/LogWindow/Blueprint/Child/WBP_Log_Entry_Item.uasset": "9d0aa6fe5b0ccb60f89ca28d65810ce28a02a4da656f3f8fe7495c22a90f754f",
+    "Record/Content/Record/UI/UMG/Out/LogWindow/Blueprint/Child/WBP_Log_Entry_Item.uexp": "3b5938f544805f8403a41cfb0ba3f3a6732f0800fb784333e198be8efa7f5572",
+    "Record/Content/Record/UI/UMG/Out/LogWindow/Blueprint/Child/WBP_Log_Entry_Item_ListView.uasset": "ddfc12b3f62821d637365f626bc41438acc11752f00f7789174f16013b121902",
+    "Record/Content/Record/UI/UMG/Out/LogWindow/Blueprint/Child/WBP_Log_Entry_Item_ListView.uexp": "fe30b699b68faa3dd17fc9afe145916b23c8d312052eb6f3c4813115b4275b08"
+}
+ANTIGOS={'bb8f6bcbad9d30a812d2ce489580f5d3177e82bfa069f7ea44795461cc27012e',
+         'f21c08d21a57b861c0fbe4254eb1bf60d676528af3b8ca30029f9248354faa34',
          'd809644942c8ee948357ef7ac2f929d659d82aefe515a5895cdd4c0e91eb54f3',
          '3d770b511dfcd856e1309d7d736961860c730641435d8519c119bc2e6d6786c2',
          '08c20ed1b2bd5e300741dbe6d259c86df9fd2b6ae5361ae046c4e1e31ecf34c3',
@@ -128,6 +137,12 @@ def localizar(base,pontos):
     return bytes(buf)
 
 
+def verificar_rubis(pasta):
+    for caminho,digest in INTERFACE_RUBIS.items():
+        exigir(hash_arquivo(pasta/caminho)==digest,
+               'A interface de rubis do diálogo ou do histórico não confere. Nada foi instalado.')
+
+
 def compilar(destino,pontos):
     arte=sorted((k,t) for k,(rel,n,t) in pontos.items() if rel.startswith('Imagens/'))
     exigir(sha(json.dumps(arte).encode())==ARTE,'Há rótulos de imagem alterados. Peça a renderização das artes antes de instalar.')
@@ -143,6 +158,7 @@ def compilar(destino,pontos):
         volta=Path(tmp)/'volta'
         pacote=Path(tmp)/NOME
         executar('unpack',base,'-o',stage,'-q')
+        verificar_rubis(stage)
         arquivo=stage/ASSET
         original=arquivo.read_bytes()
         revisado=localizar(original,pontos)
@@ -157,7 +173,7 @@ def compilar(destino,pontos):
         def assinatura(d):
             return {p.relative_to(d):sha(p.read_bytes()) for p in d.rglob('*') if p.is_file()}
         arquivos=assinatura(stage)
-        exigir(len(arquivos)==147 and assinatura(volta)==arquivos,'A releitura do PAK falhou.')
+        exigir(assinatura(volta)==arquivos,'A releitura do PAK falhou.')
         return pacote.read_bytes()
 
 
@@ -215,6 +231,11 @@ def historico(destino):
     return CACHE/(identificador+'.json')
 
 
+class TextosInstalados(dict):
+    # Mantém a comparação da fala separada da versão da interface.
+    rubis=False
+
+
 def textos_instalados(pasta=''):
     # Os builds do painel e do site usam V11 sem compressão. Nunca ler o PAK da Steam.
     pasta=pasta.strip().strip('"') or detectar()
@@ -222,15 +243,18 @@ def textos_instalados(pasta=''):
     try:
         arquivo=validar(Path(pasta))
         registro=historico(arquivo)
-        known=json.loads(registro.read_bytes()).get('gerados',[]) if registro.exists() else []
-        if hash_arquivo(arquivo) not in {PUBLICO,*ANTIGOS,*known}:return {}
+        estado=json.loads(registro.read_bytes()) if registro.exists() else {}
+        digest=hash_arquivo(arquivo)
+        if digest not in {PUBLICO,*ANTIGOS,*estado.get('gerados',[])}:return {}
         pak=arquivo.read_bytes()
         inicio=pak.index(MAGIC)
         _,tamanho,original,metodo=struct.unpack_from('<qqqi',pak,inicio-53)
         if metodo or tamanho!=original:return {}
         loc=Locres(pak[inicio:inicio+tamanho])
         if len(loc.values)!=45812:return {}
-        return {k[1]:t for k,t in loc.values.items()}
+        textos=TextosInstalados((k[1],t) for k,t in loc.values.items())
+        textos.rubis=digest==PUBLICO or (digest==estado.get('atual') and estado.get('base')==PUBLICO)
+        return textos
     except (OSError,ValueError,struct.error):return {}
 
 

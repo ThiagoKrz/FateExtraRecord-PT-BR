@@ -142,6 +142,7 @@ class Regras(unittest.TestCase):
         self.assertEqual(linha[5].count('\n'),2)
         self.assertIn(('Wizards','Magos'),linha[14]['pares'][0])
         self.assertIsInstance(linha[14]['instalado'],bool)
+        self.assertIsInstance(linha[14]['interfaceRubis'],bool)
         self.assertEqual(len(indice['EVENT_00_01_16_0010_06']),14)
         self.assertFalse(any('C Magos (Wizards)' in t for _,_,t in pontos.values()))
 

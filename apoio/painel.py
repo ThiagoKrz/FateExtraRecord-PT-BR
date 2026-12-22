@@ -78,7 +78,7 @@ def estado():
         if instalado and not t and ref==en:ref=''
         dados.append([k,rel,n,jp,en,t,ref,contexto.get(k,''),meta[k][1],None,medidas.get(k),cenas().get(k),flexivel(k,meta[k][2],meta[k][1]),sum(a.count('\n') for a in ALTERNATIVAS[k]) if k in ALTERNATIVAS else None])
         if k in rubis and not leitura_em_prosa(k,t):
-            dados[-1].append(dict(pares=[sorted(pares) for pares in rubis[k]],instalado=bool(instalado)))
+            dados[-1].append(dict(pares=[sorted(pares) for pares in rubis[k]],instalado=bool(instalado),interfaceRubis=getattr(instalado,'rubis',False)))
     return pontos,meta,dados,imagens
 
 def salvar(k,prev,t):
@@ -217,10 +217,10 @@ class Handler(BaseHTTPRequestHandler):
                         for row in dados:
                             if row[1].startswith('Textos/'):
                                 row[6]=atual.get(row[0],'')
-                                if len(row)>14:row[14]['instalado']=bool(atual)
+                                if len(row)>14:row[14].update(instalado=bool(atual),interfaceRubis=getattr(atual,'rubis',False))
                                 if not row[5] and row[6]==row[4]:row[6]=''
                         refs={r[0]:r[6] for r in dados if r[6] and r[1].startswith('Textos/')}
-                    return self.responder(json.dumps({'texto':texto,'refs':refs}).encode(),z=True)
+                    return self.responder(json.dumps({'texto':texto,'refs':refs,'interfaceRubis':getattr(atual,'rubis',False)}).encode(),z=True)
                 finally:patch.LOCK.release()
             with LOCK:t=salvar(obj['id'],obj['antes'],obj['texto'])
             self.responder(json.dumps({'texto':t}).encode())
