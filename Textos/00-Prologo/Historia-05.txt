@@ -1,29 +1,29 @@
 EVENT_00_05_01_0010 = O céu arde.
 EVENT_00_05_01_0020 = |As casas derretem.
-EVENT_00_05_01_0030 = |As pessoas estão esmagadas.
+EVENT_00_05_01_0030 = |As pessoas são esmagadas.
 EVENT_00_05_01_0040 = |As estradas estão intransitáveis.
-EVENT_00_05_01_0050 = Aqui nasce a luta.|É a esta paisagem que retorno quando me reerguo.
+EVENT_00_05_01_0050 = Esta é a origem do conflito.|Este é o retorno da minha lembrança mais marcante.
 EVENT_00_05_01_0060 = |Aqui, só "eu" sobrevivi.
 EVENT_00_05_01_0070 = Não se lembre / <color=DARKGRAY_01>Não se esqueça.</color>|O esquecimento é a suprema salvação e o pior dos pecados.|Não se esqueça.
 EVENT_00_05_01_0080 = |Foi do inferno que nasceu "<SwitchText=Target>".
-EVENT_00_05_01_0090 = Este é um sonho abominável.|Uma lembrança de infância. Algo que aconteceu em algum lugar, em toda parte,
-EVENT_00_05_01_0100 = e que aconteceu aqui, de verdade.
+EVENT_00_05_01_0090 = Este é um sonho abominável.|Aconteceu em um lugar, poderia ter sido qualquer lugar,
+EVENT_00_05_01_0100 = e que aconteceu aqui: nesta memória da minha infância.
 EVENT_00_05_01_0110 = Muito sangue correu.|Ouvi ecoarem vozes carregadas de rancor.
 EVENT_00_05_01_0120 = |A vida se apaga. É mais fácil do que se imagina.|Assim se vão parentes, amigos, vizinhos cujo nome nem sei.||Soldados de fuzil em punho, famílias tentando sobreviver,
 EVENT_00_05_01_0130 = todos se debateram até o fim, numa luta feia e tenaz.|E, no último instante, pararam de respirar com o rosto sereno.
-EVENT_00_05_01_0140 = Por mais que tentasse, não conseguia aceitar aquilo.|A pergunta não me deixava. Por quê?
+EVENT_00_05_01_0140 = Por mais que tentasse, não conseguia aceitar aquilo.|"Por quê?" A pergunta não me deixava.
 EVENT_00_05_01_0150 = |Seja uma guerra ou uma catástrofe natural,|por que acontecem tragédias assim?|Por que não consigo salvar ninguém?
 EVENT_00_05_01_0160 = |Não. Antes de tudo...|Por que o mundo permite este inferno?
 EVENT_00_05_01_0170 = ... Cai uma chuva mansa.||Tudo o que tinha forma, tudo o que tinha vida se foi.|Restou uma única pessoa.
-EVENT_00_05_01_0180 = |A impotência, o desespero... Vou perdendo os sentidos.|No peito, a dúvida, a raiva e...
+EVENT_00_05_01_0180 = |Em meio à impotência e o desespero, o sentido se esvai.|No peito, a dúvida, a raiva e...
 EVENT_00_05_01_0190 = Sinto a chuva no rosto e fecho os olhos.|Os vestígios de tanta gente, de tantas vidas, de tanto tempo...|Tudo desapareceu sem deixar rastro.
-EVENT_00_05_01_0200 = |Mesmo à beira da morte,|ergui a cabeça diante daquelas vidas perdidas.|Não aceito.
+EVENT_00_05_01_0200 = |Mesmo à beira da morte,|ergui a cabeça diante daquelas vidas perdidas.|"Não aceito", eu pensei.
 EVENT_00_05_01_0210 = Se... se me fosse dada mais uma vida,|desta vez, desta vez sim, eu jamais...
 EVENT_00_05_01_0220 = |Mas não há segunda vez.|Em pouco tempo, a chuva lavou a terra calcinada.
 EVENT_00_05_01_0230 = <color=DARKGRAY_01>Não se esqueça.</color>
 EVENT_00_05_01_0240 = |<color=DARKGRAY_01>Foi do inferno que "eu" nasci.</color>
-EVENT_00_05_01_0250 = |<color=DARKGRAY_01>Do que isso significa...</color>
-EVENT_00_05_01_0260 = |<color=DARKGRAY_01>Por favor, não se esqueça.</color>
+EVENT_00_05_01_0250 = |<color=DARKGRAY_01>Por favor, não se esqueça...</color>
+EVENT_00_05_01_0260 = |<color=DARKGRAY_01>Do que isso significa.</color>
 EVENT_00_05_02_0010 = De repente, surge uma silhueta ao lado da cama.|Aquela figura me marcou tanto que eu a reconheceria em qualquer lugar.<keywait>||É a garota de vermelho vivo que vi naquela hora.<keywait>||Mas quem será ela...?
 EVENT_00_05_02_0011 = De repente, surge uma silhueta ao lado da cama.|Aquela figura me marcou tanto que eu a reconheceria em qualquer lugar.<keywait>||É o rapaz de cabelos prateados e trajes escarlates.<keywait>||Mas quem será ele...?
 EVENT_00_05_02_0012 = De repente, surge uma silhueta ao lado da cama.|Aquela figura me marcou tanto que eu a reconheceria em qualquer lugar.<keywait>||Olhando bem, vejo que as orelhas e a cauda de animal|nascem do próprio corpo dela.<keywait>||Não parece ser uma fantasia. Quem será ela...?
@@ -60,14 +60,14 @@ EVENT_00_05_03_0120 = A irmã mais nova do Shinji...?<Voice=SC_PLYR_EVENT_00_05_
 EVENT_00_05_04_0010 = Sim. Mas esse era só o meu papel nas preliminares.|O <color=BLUE>Matou Shinji-san</color> e eu não somos irmãos de verdade.
 EVENT_00_05_05_0010 = Fico um pouquinho triste que tenha se esquecido.|Eu fazia o papel de irmã mais nova do <color=BLUE>Matou Shinji-san</color>.|Meu nome é <color=BLUE>Matou Sakura</color>.
 EVENT_00_05_06_0010 = Enfim, que bom que você melhorou. Você desmaiou assim que chegou ao local da fase principal. Fiquei preocupada, sabia?
-EVENT_00_05_06_0020 = Eu, Matou Sakura, sou uma IA criada para administrar este lugar.|Se tiver alguma dificuldade ou se não entender alguma coisa,|por favor, pode me falar.
+EVENT_00_05_06_0020 = Eu, Matou Sakura, sou uma IA criada para administrar este lugar. Se tiver alguma dificuldade ou se não entender alguma coisa, por favor, pode me falar.
 EVENT_00_05_06_0030 = Quem era aquela garota de vermelho?<Voice=SC_PLYR_EVENT_00_05_06_0030_A>|Uma IA da administração?<Voice=SC_PLYR_EVENT_00_05_06_0030_B>|Onde estou?<Voice=SC_PLYR_EVENT_00_05_06_0030_C>
 EVENT_00_05_06_0031 = Quem era aquele cara metido?<Voice=SC_PLYR_EVENT_00_05_06_0031_A>|Uma IA da administração?<Voice=SC_PLYR_EVENT_00_05_06_0031_B>|Onde estou?<Voice=SC_PLYR_EVENT_00_05_06_0031_C>
 EVENT_00_05_06_0032 = Quem era aquela mulher com orelhas de bicho?<Voice=SC_PLYR_EVENT_00_05_06_0032_A>|Uma IA da administração?<Voice=SC_PLYR_EVENT_00_05_06_0032_B>|Onde estou?<Voice=SC_PLYR_EVENT_00_05_06_0032_C>
 EVENT_00_05_07_0010 = Uma garota de vermelho...|Está falando do seu Servo?|Não foi você que a invocou no fim das preliminares?
 EVENT_00_05_07_0011 = Um cara metido...|Será que está falando do seu Servo?|Não foi você que o invocou no fim das preliminares?
 EVENT_00_05_07_0012 = Orelhas de bicho...|Está falando do seu Servo?|Não foi você que a invocou no fim das preliminares?
-EVENT_00_05_08_0010 = Que dúvida curiosa.|Achei que todos soubessem que, fora os participantes,|todas as pessoas daqui são personalidades virtuais...
+EVENT_00_05_08_0010 = Mas que pergunta mais curiosa.|Achei que todos soubessem que, fora os participantes,|todas as pessoas daqui são personalidades virtuais...
 EVENT_00_05_09_0010 = Aqui é a base de operações da fase principal|da Guerra do Santo Graal.|Você não veio por conta própria depois das preliminares?
 EVENT_00_05_10_0010 = ... Fisicamente, já está tudo bem, mas você ainda parece|um pouco <color=BLUE><honorific m=confuso f=confusa>, <familyname>-san</color>.
 EVENT_00_05_10_0020 = Ainda falta um pouco para a <color=RED>cerimônia de abertura</color>.|Que tal dar uma volta por aqui para espairecer?

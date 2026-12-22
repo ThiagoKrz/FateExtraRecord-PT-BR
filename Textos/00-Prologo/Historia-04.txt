@@ -131,7 +131,7 @@ EVENT_00_04_45_0030 = <center>Quem não tem um poder especial não pode seguir a
 EVENT_00_04_45_0050 = A voz dá seu veredito.<keywait>||Sem forças sequer para responder, fico de olhos no chão, sem enxergar nada.<keywait>||Até que...
 EVENT_00_04_45_0050_00 = Na minha visão, que começa a se apagar, surgem incontáveis corpos|espalhados pelo chão. Todos em silêncio.<keywait>||Devem ser pessoas que perderam a luta e tiveram suas "vidas" arrancadas.<keywait>||É isso. Todos eles morreram. E eu sou como eles.
 EVENT_00_04_45_0050_01 = Tum.|Meu coração bate.<keywait>||Com a batida vêm uma pequena dúvida e a raiva.
-EVENT_00_04_45_0050_02 = Eu tenho mesmo que morrer aqui, num lugar desses?<keywait>||Por menor que eu seja, por mais que a minha existência não valha nada, não lutei|até hoje com todas as minhas forças para viver?<keywait>||Logo agora que, em meio à rotina|que se repetia dia após dia, eu estava prestes|a tomar posse da minha própria "vida"?
+EVENT_00_04_45_0050_02 = Eu tenho mesmo que morrer aqui, num lugar desses?<keywait>||Por menor que eu seja, por mais que a minha existência não valha nada, não lutei até hoje com todas as minhas forças para viver?<keywait>||Logo agora que, em meio à rotina|que se repetia dia após dia, eu estava prestes|a tomar posse da minha própria "vida"?
 EVENT_00_04_45_0050_03 = E mesmo assim...|Tudo acaba num lugar desses?<keywait>||Uma coisa dessas...
 EVENT_00_04_45_0050_04 = Não posso aceitar<Voice=SC_PLYR_EVENT_00_04_45_0050_04_A>|... Não, não tem outro jeito<Voice=SC_PLYR_EVENT_00_04_45_0050_04_B>
 EVENT_00_04_45_0050_05 = ... É. Por mais que eu me revolte,|por mais que eu resista,|isso não muda o fato de que sou uma pessoa sem valor.<keywait>||Então...
@@ -141,9 +141,9 @@ EVENT_00_04_46_0030 = Não quero desistir<Voice=SC_PLYR_EVENT_00_04_46_0030_A>|.
 EVENT_00_04_46_0030_00 = ... É melhor acabar aqui mesmo.|Não tenho forças nem vontade de seguir adiante.<keywait>||Então...|Fecho os olhos devagar, em silêncio.<keywait>||Para alguém tão comum quanto eu, sem nenhuma qualidade especial, esse é o melhor caminho.
 EVENT_00_04_46_0030_01 = Minha consciência vai se apagando...<keywait>||Penso no futuro em que eu teria insistido um pouco mais.|No amanhã que poderia ter existido.
 EVENT_00_04_46_0030_02 = Mas... nem isso faz mais sentido. A tênue luz que restava na escuridão se apaga ao longe.<keywait>||Então, aqui, eu...
-EVENT_00_04_48_0010 = É isso. Não posso deixar que acabe assim.<keywait>||A dor que percorre meu corpo inteiro já ultrapassou o limite do suportável.|Dizer que chega a sair faísca dos meus olhos seria pouco.<keywait>||Sinto os próprios olhos em chamas.|A partir da ponta dos dedos, vão me cortando os cinco sentidos, um a um.<keywait>||Mas...
+EVENT_00_04_48_0010 = É isso. Não posso deixar que acabe assim.<keywait>||A dor que percorre meu corpo inteiro já ultrapassou o limite do suportável.|Dizer que chega a sair faísca dos meus olhos seria pouco.<keywait>||Sinto os próprios olhos em chamas.|A partir da ponta dos dedos, os meus cinco sentidos começam a se esvair.<keywait>||Mas...
 EVENT_00_04_48_0020 = Tenho medo.|Medo da dor.|Medo de perder os sentidos.<keywait>||... E, mais do que tudo,|tenho medo de desaparecer em vão.
-EVENT_00_04_48_0030 = É errado eu desaparecer aqui.|É errado, insiste minha consciência em meio à estática.<keywait>||Se desapareço aqui, de que valeu aquele despertar?<keywait>||Se desapareço aqui... para que vivemos até agora, eu e todos eles?
+EVENT_00_04_48_0030 = É errado eu desaparecer aqui.|"É errado", insiste minha consciência em meio à estática.<keywait>||Se desaparecer aqui, de que valeu aquele despertar?<keywait>||Se eu desaparecer aqui... para que vivi até este momento?
 EVENT_00_04_48_0030_00 = ... Levanta. Pode continuar com medo.|Pode continuar doendo.<keywait>||Mesmo assim, preciso pensar mais uma vez.<keywait>||Afinal, estas mãos ainda não lutaram uma única vez|por vontade própria...!
 EVENT_00_04_48_0050 = <center>... Hum.|<center>Como custa a desistir.
 EVENT_00_04_48_0060 = <center>Mas o que mais você pode fazer?
@@ -151,8 +151,8 @@ EVENT_00_04_48_0070 = <center>Sua existência neste mundo é extremamente incert
 EVENT_00_04_48_0080 = <center>Quem não tem um "eu" não pode participar desta guerra.|<center>Foi para isso que serviram as preliminares naquela escola.
 EVENT_00_04_48_0090 = <center>O que você deseja?|<center>E... quem é você?
 EVENT_00_04_48_0100 = Quem sou eu? Uma pergunta que vai à raiz da minha existência.<keywait>||Mas, neste momento, não consigo sequer|dizer meu próprio nome.
-EVENT_00_04_48_0110 = Pensa. Lembra.<keywait>||Quem sou eu?<keywait>||Vasculho a memória em desespero,|como quem puxa um fio invisível.
-EVENT_00_04_48_0120 = De repente, faixas negras cortam minha visão. Sinto minha consciência se afastar aos poucos...
+EVENT_00_04_48_0110 = Pense. Lembre-se.<keywait>||Quem sou eu?<keywait>||Vasculho a memória em desespero,|como quem puxa um fio invisível.
+EVENT_00_04_48_0120 = De repente, minha visão escurece. Sinto minha consciência se afastar aos poucos...
 EVENT_00_04_48_0130 = ... É isso mesmo. Se continuar assim, você vai morrer.
 EVENT_00_04_48_0140 = Imagino que já tenha entendido isso muito bem.|Mas, mesmo que desista aqui,|ninguém vai culpar você.
 EVENT_00_04_48_0150 = A escolha entre viver e morrer está em suas mãos.
@@ -192,7 +192,7 @@ EVENT_00_04_53_0012 = Mandou bem!|Quando eu apanho, também dói, viu?|Lembre de
 EVENT_00_04_53_0020 = Hehe, muito bem. Estou de excelente humor.|Já que me animei, vou lhe mostrar minha dança das rosas!
 EVENT_00_04_53_0020_00 = Amo tudo o que é belo. As rosas, em especial, me arrebatam e me dão força. Concedo-lhe uma Rosa. Experimente usá-la.
 EVENT_00_04_53_0021 = Muito bem. Agora vamos ver se você entende um pouco melhor como tirar proveito de um Servo como eu.
-EVENT_00_04_53_0021_00 = À medida que a batalha avança, posso criar armas poderosas. Faça outra coisa por um instante para ganhar tempo.
+EVENT_00_04_53_0021_00 = À medida que a batalha avança, posso criar armas poderosas. Escolha outras ações até o momento chegar.
 EVENT_00_04_53_0021_01 = Trace, on. Pronto. Com a energia mágica que preparei, consegui criar uma arma.
 EVENT_00_04_53_0021_02 = A arma que surge varia a cada vez. Pode dar um pouco de trabalho, mas procure usar a arma certa para cada situação.
 EVENT_00_04_53_0022 = Pois bem! Se eu continuar tão sem graça,|daqui a pouco você volta pra tela de seleção de Servo.|Está na hora de mostrar do que sou capaz!
@@ -202,7 +202,7 @@ EVENT_00_04_54_0010 = Nada mal. Aliás, muito bem!|Já está pegando o jeito de 
 EVENT_00_04_54_0011 = Ótimo. Você está pegando o jeito. Continue assim.
 EVENT_00_04_54_0012 = E então, e então?|Deu aquela vontade de dizer "Ainda bem que escolhi você!"?
 EVENT_00_04_54_0020 = Pois bem, <honorific m=Mestre f=Mestra>. De agora em diante, dê as ordens que desejar.|Sob sua regência, dançarei com toda a graça!
-EVENT_00_04_54_0021 = Então, <honorific m=Mestre f=Mestra>, de agora em diante, dê as ordens que quiser.|Como seu Servo, vou obedecer.
+EVENT_00_04_54_0021 = Então, <honorific m=Mestre f=Mestra>, de agora em diante, dê as ordens que quiser. Como seu Servo, vou obedecer.
 EVENT_00_04_54_0022 = Por fim, só mais um detalhe do meu manual de instruções.|Tenho o pavio um pouquinho curto. É bom se lembrar disso.
 EVENT_00_04_54_0022_00 = Ué, ué? Ficou com um pouquinho de medo? Meu dever é proteger meu amo com a própria vida. Toda essa raiva é pro inimigo, viu? Pode ficar em paz!
 EVENT_00_04_54_0022_01 = Bom, agora vou fechar o bico. Daqui pra frente, <ruby=Mestre>meu amo</ruby>, dê as ordens que quiser, como bem entender!
@@ -215,21 +215,21 @@ EVENT_00_04_55_0022 = Ah, mal posso esperar pra ver o que vem por aí!|Quando ol
 EVENT_00_04_55_0030 = ... Pois bem.|Basta mostrar meu verdadeiro valor na fase principal.
 EVENT_00_04_55_0031 = 0.3
 EVENT_00_04_55_0040 = Vamos, <honorific m=Mestre f=Mestra>. Que tipo de pessoa terá me invocado?|Quando chegarmos ao local da fase principal, quero ouvir tudo a seu respeito.
-EVENT_00_04_55_0041 = Vamos, <honorific m=Mestre f=Mestra>? Quando chegarmos ao local da fase principal, me conte com calma que tipo de pessoa você é... que tipo de pessoa é <honorific m=o meu Mestre f=a minha Mestra>.
+EVENT_00_04_55_0041 = Vamos, <honorific m=Mestre f=Mestra>? Quando chegarmos ao local da fase principal, me conte com calma que tipo de pessoa é <honorific m=o meu Mestre f=a minha Mestra>.
 EVENT_00_04_55_0042 = Vamos, <ruby=Mestre>meu amo</ruby>. Quando chegarmos|ao local da fase principal, quero saber tudinho|sobre esse meu amo!
 EVENT_00_04_55_0042_00 = A mulher de orelhas e cauda estranhas que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa... Mas mal consegui assimilar as palavras.
 EVENT_00_04_55_0050 = A garota que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa...|Mas mal consegui ouvir sua voz.
 EVENT_00_04_55_0051 = O rapaz que me ajudou desaparece junto com a luz.<keywait>||Parece que ele disse alguma coisa... Mas mal consegui ouvir sua voz.
-EVENT_00_04_55_0060 = A marca gravada na minha mão esquerda arde.<keywait>||O calor, que aumentou pouco a pouco durante a luta, agora é uma dor insuportável.|Queima minha consciência até deixar tudo branco.
-EVENT_00_04_55_0060_00 = <center>O que está gravado em sua mão esquerda é o "<color=RED>Selo de Comando</color>"...
+EVENT_00_04_55_0060 = A marca gravada na minha mão esquerda arde.<keywait>||O calor, que aumentou pouco a pouco durante a luta, agora é uma dor insuportável e|queima minha consciência até deixar tudo em branco.
+EVENT_00_04_55_0060_00 = <center>O que está gravado em sua mão esquerda são os "<color=RED>Selos de Comando</color>"...
 EVENT_00_04_55_0060_01 = <center>É a marca do contrato com seu Servo e a prova|<center>de que você participa da Guerra do Santo Graal.
 EVENT_00_04_55_0060_02 = <center>Quando perder todos os Selos de Comando,|<center>você morrerá e sua existência voltará ao nada.
 EVENT_00_04_55_0070 = <center>Vamos, você que, entre feridas e incertezas,|<center>chegou até aqui.
 EVENT_00_04_55_0090 = <center>Entre no elevador à sua frente.|<center>Ali acabam as preliminares e começa a verdadeira batalha da fase principal.
-EVENT_00_04_59_0010 = Com um baque surdo, o pequeno compartimento começa a se mover.<keywait>||Meus sentidos estão tão confusos que não sei dizer se estou subindo ou descendo.<keywait>||Apoio o corpo na parede e faço o possível para suportar a dor da marca na mão.
+EVENT_00_04_59_0010 = Com um baque abafado, o pequeno compartimento começa a se mover.<keywait>||Meus sentidos estão tão confusos que não sei dizer se estou subindo ou descendo.<keywait>||Apoio o corpo na parede e faço o possível para suportar a dor da marca na mão.
 EVENT_00_04_59_0020 = <center>Mesmo nos registros do passado, não há um só caso|<center>de alguém como você ter chegado a esta fase.
 EVENT_00_04_59_0030 = <center>Sem dúvida, a grande surpresa|<center>das preliminares foi você.
-EVENT_00_04_59_0040 = <center>Orgulhe-se. Sua saída foi covarde,|<center>mas de uma audácia temerária.
+EVENT_00_04_59_0040 = <center>Orgulhe-se. Sua saída foi tímida,|<center>mas de uma audácia temerária.
 EVENT_00_04_59_0050 = Agora que presto atenção, há algo nessa voz que me irrita.<keywait>||Pelo timbre encorpado, deve ser um homem de uns trinta e cinco anos.
 EVENT_00_04_59_0060 = <center>Hum. Quer saber quem eu sou?
 EVENT_00_04_59_0070 = <center>Fico honrado, mas sou apenas um sistema...|<center>Um simples guia.
@@ -239,5 +239,5 @@ EVENT_00_04_59_0100 = <center>Bem... deixemos de lado a minha pessoa.
 EVENT_00_04_59_0110 = <center>Alegre-se, jovem soldado.
 EVENT_00_04_59_0120 = <center>A rotina que se repete sem mudar, que gira sem jamais se cansar...
 EVENT_00_04_59_0130 = <center>Ao decidir dar as costas a ela e seguir em frente,|<center>você conquistou o direito de sobreviver.
-EVENT_00_04_59_0140 = <center>E, ao mesmo tempo, conquistou o direito de disputar|<center>a máquina onipotente que realiza desejos.
-EVENT_00_04_59_0150 = <center>Hum.|<center>Parece que chegamos ao destino.
+EVENT_00_04_59_0140 = <center>E, ao mesmo tempo, conquistou o direito de disputar|<center>o dispositivo onipotente que realiza desejos.
+EVENT_00_04_59_0150 = <center>Hum.|<center>Parece que chegou ao seu destino.
