@@ -24,6 +24,8 @@ O seletor acima do JP troca de modo e vale também na janela flutuante. A fala a
 - **Por arquivo** é o padrão. As setas percorrem as linhas do arquivo.
 - **História** segue os eventos na ordem do jogo e passa de um arquivo para outro. Em **Rota**, escolha Saber, Archer ou Caster e Rin ou Rani. Também dá para ir direto a um capítulo ou a uma cena.
 
+Na prévia, uma fala exclusiva usa o Servo da cena. Nas falas compartilhadas, **História** segue a rota ativa. Fora da sequência, inclusive em **Por arquivo**, use o seletor ao lado de **Prévia** para comparar os Servos disponíveis. Essa escolha não altera a rota nem o texto. Em **Ajustar caixa, nome e variantes**, a opção de gênero continua controlando Hakuno separadamente.
+
 Nas escolhas, clique em uma resposta para seguir só aquele ramo. Clique de novo para mostrar todos. Sem resposta marcada, os ramos aparecem em sequência.
 
 **Ler falas** funciona nos dois modos. Em **História**, uma fala repetida abre na ocorrência da rota mais próxima do ponto atual. Se a fala só existir em outra rota, o painel troca a rota e avisa. NPCs, combate e menus ficam fora da sequência. Clique em **Voltar à história** para retomar o ponto.

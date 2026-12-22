@@ -41,7 +41,7 @@ EVENT_02_01_06_0032 = O Santo Graal...|Um artefato onipotente, capaz de realizar
 EVENT_02_01_06_0040 = <center>Foram anunciados os confrontos|<center>da segunda rodada.
 EVENT_02_01_06_0050 = <center>Pedimos aos participantes que consultem a <color=RED>tela</color>|<center>no salão.
 EVENT_02_01_07_0010 = Maestro, é hora de mudar de ânimo.|Não dá vontade de saber quem será nosso próximo adversário?
-EVENT_02_01_07_0011 = Primeiro, vamos conferir nosso adversário.|Mestre, é hora de virar a página.
+EVENT_02_01_07_0011 = Primeiro, vamos conferir nosso adversário.|<honorific m=Mestre f=Mestra>, é hora de virar a página.
 EVENT_02_01_07_0012 = Quem será que a gente vai enfrentar na segunda rodada?|Tomara que seja alguém que dê pra ver o ponto fraco só de olhar.
 EVENT_02_01_08_0010 =
 EVENT_02_01_09_0010 =

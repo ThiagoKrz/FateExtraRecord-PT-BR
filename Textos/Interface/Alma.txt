@@ -32,7 +32,7 @@ SYS_SOUL_VOICE_1000 = Por acaso... está em dúvida sobre quais poderes|fortalec
 SYS_SOUL_VOICE_1010 = Nesse caso, fortaleça o que mais lhe agrada.|Pelo menos assim não vai se arrepender, vai?
 SYS_SOUL_VOICE_1020 = O pão de curry da loja... Que sabor chocante.|Parecia atingir a língua e ir direto ao cérebro.
 SYS_SOUL_VOICE_1030 = Como será o pão de yakisoba...?|A comida do mundo virtual é mesmo curiosa.
-SYS_SOUL_VOICE_1040 = Você ainda tem muito a aprender sobre magia.|E pensar que é um Mestre convocado pela Lua.
+SYS_SOUL_VOICE_1040 = Você ainda tem muito a aprender sobre magia.|E pensar que é <honorific m=um Mestre convocado f=uma Mestra convocada> pela Lua.
 SYS_SOUL_VOICE_1050 = Parece que até a sua sombra partilha das dúvidas da sua alma. Fica dando voltas e mais voltas...
 SYS_SOUL_VOICE_1051 = ... Hihi. Até parece a valsa de um gatinho.|Será que um dia você vai crescer de vez?
 SYS_SOUL_VOICE_1060 = Uma coisa me chamou a atenção quando nos conhecemos.|A cor da sua alma tem um quê de antigamente.

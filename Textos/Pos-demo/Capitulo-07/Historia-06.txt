@@ -649,7 +649,7 @@ EVENT_07_06_50_1861 =
 EVENT_07_06_50_1871 =
 EVENT_07_06_50_1881 =
 EVENT_07_06_50_1891 =
-EVENT_07_06_50_1901 = O sorriso sereno dá lugar àquela expressão de sempre,|tão cortês quanto sarcástica.<keywait>||... Droga. Justo agora, no fim, eu tinha que estragar tudo.|Nem precisava ter perguntado se ele está feliz.<keywait>||Obrigado a firmar contrato com um Mestre tão inexperiente quanto eu,|ele já deve estar farto de...
+EVENT_07_06_50_1901 = O sorriso sereno dá lugar àquela expressão de sempre,|tão cortês quanto sarcástica.<keywait>||... Droga. Justo agora, no fim, eu tinha que estragar tudo.|Nem precisava ter perguntado se ele está feliz.<keywait>||Obrigado a firmar contrato com <honorific m=um Mestre f=uma Mestra> tão inexperiente quanto eu,|ele já deve estar farto de...
 EVENT_07_06_50_1911 =
 EVENT_07_06_50_1921 =
 EVENT_07_06_50_1931 =

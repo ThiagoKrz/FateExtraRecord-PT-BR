@@ -106,6 +106,27 @@ function mostrarRubis(v){
  hint.textContent=info.pares.map(opts=>opts.map(([rt,base])=>base+' ('+rt+')').join(' / ')).join(' → ')
  box.append(apply,hint)
 }
+let escolhaPrevia=0
+$('previewServo').onchange=()=>{
+ escolhaPrevia=Number($('previewServo').value)
+ simular()
+}
+function servoDaPrevia(r,texto){
+ const campo=$('previewServo'),permitidos=servosDaFala(r)
+ const opcoes=[1,2,4].filter(s=>permitidos&s)
+ const seguir=emSequencia(r)
+ if(seguir)escolhaPrevia=0
+ const servo=opcoes.find(s=>s===escolhaPrevia)||opcoes.find(s=>s===servoAtual())||opcoes[0]
+ campo.hidden=seguir||opcoes.length===1||!/<servant(?:_(?:rank|name|fullname)>| )/i.test(texto)
+ if(!campo.hidden){
+   if(Number(campo.dataset.servos)!==permitidos){
+     campo.replaceChildren(...opcoes.map(s=>new Option(nomesServo[s],s)))
+     campo.dataset.servos=permitidos
+   }
+   campo.value=servo
+ }
+ return servo
+}
 function simular(){
  if(!cur)return
  if(keyAtual!==cur[0]){
@@ -117,12 +138,14 @@ function simular(){
  c.font=font
  if('letterSpacing' in c)c.letterSpacing='0px'
  let measure=t=>c.measureText(t).width+Math.max(0,[...t].length-1)*gap
+ const servo=servoDaPrevia(cur,v)
  let dyn=false,groups=false,special=false
  function expand(text){
    return text.replace(/<growl>.*?<\/growl>/gi,'♪').replace(/<(honorific|heroine|servant) ([^>]*)>/gi,(all,tag,opts)=>{
      const a=opts.split(/(?:^| )[mf012]=/).slice(1)
      if(!a.length)return ''
-     if(tag!=='honorific'&&emSequencia(cur))return a[tag==='servant'?Math.log2(servoAtual()):parceiraAtual()]??a[0]
+     if(tag==='servant')return a[Math.log2(servo)]??a[0]
+     if(tag==='heroine'&&emSequencia(cur))return a[parceiraAtual()]??a[0]
      groups=true
      if($('variant').value==='max')return a.reduce((l,r)=>measure(l)>measure(r)?l:r)
      return a[+$('variant').value]??a[0]
@@ -135,7 +158,12 @@ function simular(){
      if(x==='familyname')return name.split(' ')[0]
      if(x==='fullname')return name
      if(x.startsWith('img=')||x==='icon')return '◆'
-     if(x.includes('servant'))return 'Tamamo-no-Mae'
+     // As falas com servant_name no capítulo 1 ainda ocultam o Nome Verdadeiro.
+     if(x==='servant_rank'||x==='servant_name')return nomesServo[servo]
+     if(x==='servant_fullname'){
+       const id={1:'0310',2:'0320',4:'0330'}[servo]
+       return byId.get('CHARA_NAME_'+id)?.[5]||nomesServo[servo]
+     }
      if(/num|count|turn|max|^%|^\d+$/.test(x))return '999'
      return $('replacement').value.trim()||'Efeito especial'
    })

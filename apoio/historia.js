@@ -11,6 +11,18 @@ const naHistoria=r=>!!r&&eventoDe.get(r[0])?.tipo===0
 const emSequencia=r=>emHistoria()&&naHistoria(r)
 const permite=r=>!!(mascaras.get(r[0])&rotaAtual())
 const opcoesDe=r=>dadosHistoria.escolhas[r[0]]
+// Falas soltas de afinidade sem entrada em cenas.tsv, identificadas pelo diálogo.
+const afinidadesAvulsas={SERVANT_FAV_0012_0012_00:4,SERVANT_FAV_0015_0071_17:2,SERVANT_FAV_0021_0020:1}
+function servosDaFala(r){
+ const m=mascaras.get(r[0])
+ if(m)return (m|m>>3)&7 // junta as possibilidades de Rin e Rani
+ const variante=r[11]?.[1]
+ if(variante==='Emi')return 2
+ if(variante==='Tam')return 4
+ // A coluna base também contém falas comuns nas missões.
+ if(variante==='base'&&r[0].startsWith('SERVANT_FAV_'))return 1
+ return afinidadesAvulsas[r[0]]||7
+}
 const lembrar=(nome,valor)=>{document.cookie='record_'+nome+'='+encodeURIComponent(valor)+'; SameSite=Strict; Path=/; Max-Age=31536000'}
 const lembrado=nome=>{
  const v=document.cookie.match(new RegExp('(?:^|; )record_'+nome+'=([^;]+)'))?.[1]

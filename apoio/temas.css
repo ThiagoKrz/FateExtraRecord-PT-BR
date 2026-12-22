@@ -172,8 +172,9 @@ h1{font:16px Consolas;margin:0}
 #inlinePreview #preview{margin-top:14px}
 #inlinePreview #stage{margin:6px 0 0;border-radius:12px}
 #fullPreview .lang{display:none}
-#page{margin:0 0 6px auto;padding:4px 8px;font-size:13px}
-#inlinePreview #page{margin-bottom:0}
+#page,#previewServo{margin:0 0 6px auto;padding:4px 8px;font-size:13px}
+#previewServo:not([hidden]) + #page{margin-left:0}
+#inlinePreview :is(#page,#previewServo){margin-bottom:0}
 @media(min-width:821px) and (max-height:900px){
  #pane>#dialogue{padding-top:14px}
  #english,.pt{margin-top:12px}

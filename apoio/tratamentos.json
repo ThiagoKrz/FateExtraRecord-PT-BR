@@ -333,6 +333,8 @@
   "EVENT_01_07_70_0250": ["<honorific m=Do Mestre f=Da Mestra>"],
   "EVENT_01_07_70_0270": ["<honorific m=um Mestre f=uma Mestra>"],
   "EVENT_01_21_01_0010": ["<honorific m=o Mestre f=a Mestra>"],
+  "EVENT_02_01_07_0011": ["<honorific m=Mestre f=Mestra>"],
+  "EVENT_07_06_50_1901": ["<honorific m=um Mestre f=uma Mestra>"],
   "NPC_01_0017_0010_01": ["<honorific m=Mestre f=Mestra>"],
   "NPC_01_0018_0010_01": ["<honorific m=Mestre f=Mestra>"],
   "NPC_01_0033_0010_00": ["<honorific m=Mestre f=Mestra>"],
@@ -362,8 +364,11 @@
   "SERVANT_FAV_0005_0061_08_26": ["<honorific m=Mestre f=Mestra>"],
   "SERVANT_FAV_0005_0061_08_29": ["<honorific m=Mestre f=Mestra>"],
   "SERVANT_FAV_0005_0061_08_32": ["<honorific m=Mestre f=Mestra>"],
+  "SERVANT_FAV_0005_0061_11": ["<honorific m=Mestre f=Mestra>"],
+  "SERVANT_FAV_0005_0061_14": ["<honorific m=Mestre f=Mestra>"],
   "SERVANT_MR_0001_0021": ["<honorific m=Mestre f=Mestra>"],
   "SERVANT_MR_0003_0032": ["<honorific m=meu Mestre f=minha Mestra>"],
+  "SERVANT_MR_0004_0011": ["<honorific m=Mestre f=Mestra>"],
   "SQ01_0001_0010": ["<honorific m=o Mestre f=a Mestra>", "<honorific m=Mestre f=Mestra>"],
   "SQ01_0018_0011": ["<honorific m=Mestre f=Mestra>"],
   "SQ01_0018_0011_02": ["<honorific m=Mestre f=Mestra>"],
@@ -384,5 +389,6 @@
   "SQ01_0089_0011_01": ["<honorific m=Mestre f=Mestra>"],
   "SYSTEM_0039_0011_03": ["<honorific m=Mestre f=Mestra>"],
   "SYSTEM_0141_0021_04": ["<honorific m=Mestre f=Mestra>"],
-  "SYSTEM_0141_0021_07": ["<honorific m=Mestre f=Mestra>"]
+  "SYSTEM_0141_0021_07": ["<honorific m=Mestre f=Mestra>"],
+  "SYS_SOUL_VOICE_1040": ["<honorific m=um Mestre convocado f=uma Mestra convocada>"]
 }

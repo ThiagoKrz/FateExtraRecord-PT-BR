@@ -4,10 +4,10 @@ SERVANT_FAV_0005_0060_13 = É, mais ou menos.<Voice=SC_PLYR_SERVANT_FAV_0005_006
 SERVANT_FAV_0005_0060_14 = Hum, é mesmo? ...Que falta de graça.
 SERVANT_FAV_0005_0060_15 = <ruby=Mestre>Maestro</ruby>, não precisa fazer cerimônia. Se mudar de ideia, volte aqui.
 SERVANT_FAV_0005_0060_16 = Hehe. Mas que Maestro incorrigível.|Bem, se é o que deseja, aceito o desafio.|Então vamos conversar um pouco.
-SERVANT_FAV_0005_0061_11 = O que houve, Mestre?|De novo, viemos parar bem longe do caminho.|Não me diga que se perdeu?
+SERVANT_FAV_0005_0061_11 = O que houve, <honorific m=Mestre f=Mestra>?|De novo, viemos parar bem longe do caminho.|Não me diga que se perdeu?
 SERVANT_FAV_0005_0061_12 = Bom, é uma sorte que não haja inimigos por perto.|Que tal fazermos uma pausa e conversarmos um pouco?
 SERVANT_FAV_0005_0061_13 = Vamos, sim.<Voice=SC_PLYR_SERVANT_FAV_0005_0061_13_A>|Só me perdi. Vou voltar.<Voice=SC_PLYR_SERVANT_FAV_0005_0061_13_B>
-SERVANT_FAV_0005_0061_14 = Opa, ficou de mal comigo? Nesse caso, foi uma piada de mau gosto. Desculpe, Mestre.
+SERVANT_FAV_0005_0061_14 = Opa, ficou de mal comigo? Nesse caso, foi uma piada de mau gosto. Desculpe, <honorific m=Mestre f=Mestra>.
 SERVANT_FAV_0005_0061_15 = Quando o mau humor passar e você quiser jogar conversa fora,|volte aqui.
 SERVANT_FAV_0005_0061_16 = Entendido. Lutar o tempo todo embota a sensibilidade. Vamos bater um papo.
 SERVANT_FAV_0005_0062_11 = Ué, ué? O que aconteceu pra vir tão longe do caminho? Não me diga que... se perdeu?
@@ -281,5 +281,5 @@ SERVANT_MR_0003_0040 = Já sei. Que tal ordenar à moça da loja|que inclua uma 
 SERVANT_MR_0003_0042 = ...E mais uma coisa.|Depois de tanto esforço pra vencer, nada de se atormentar|por causa de quem você derrotou, viu?
 SERVANT_MR_0003_0052 = Faz pouco tempo que estou a seu serviço, <ruby=Mestre>meu amo</ruby>,|mas já deu pra sentir que tipo de pessoa você é.|Não tente carregar tudo nas costas sem ajuda, tá?
 SERVANT_MR_0004_0010 = Falta um pouco de brilho à decoração deste quarto e falta um bocado de energia mágica à minha espada. Maestro, empenhe-se mais um pouco.
-SERVANT_MR_0004_0011 = ...Vamos sair para a luta?|Por mim, tudo em ordem. Vamos, Mestre.
+SERVANT_MR_0004_0011 = ...Vamos sair para a luta?|Por mim, tudo em ordem. Vamos, <honorific m=Mestre f=Mestra>.
 SERVANT_MR_0004_0012 = Já vamos? Sim, se você me chamar, vou aonde for.|Acompanho você até o mundo dos mortos, <ruby=Mestre>meu amo</ruby>.
