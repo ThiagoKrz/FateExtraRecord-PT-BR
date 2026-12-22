@@ -160,12 +160,12 @@ NPC_00_0199_0010_00 = E olha que eu fico firme e forte vendo vídeos|até tarde 
 NPC_00_0200_0010 = O aluno novo se chama <color=BLUE>Leo</color>, né? Que garoto elegante.|Dá pra ver a classe dele dos pés à cabeça.
 NPC_00_0200_0020 = Disse que ia dar uma volta pela escola|e subiu as escadas...
 NPC_00_0201_0010 = Ei, ouviu a música nova do Gonzalets?|Boa, né?
-NPC_00_0201_0020 = Pois é. Um som de vanguarda que mistura vários estilos.|Achei a produção da faixa superoriginal!
+NPC_00_0201_0020 = Sim. É um som de vanguarda, um crossover de vários gêneros.|A produção de faixa é tão única e original!
 NPC_00_0201_0020_00 = ... Foi mal. Não entendi nada do que você disse.
 NPC_00_0202_0010 = Ei, você. Lembra do que aconteceu entre acordar hoje de manhã e chegar na escola?
 NPC_00_0202_0020 = Hã? Que pergunta é essa? Claro que lembro!
 NPC_00_0202_0020_00 = Pois eu... não lembro! Minha teoria é que eu me arrumei e vim pra escola no piloto automático! Não sou demais?
-NPC_00_0203_0010 = As provas tão chegando, então pensei em ir à biblioteca,|mas não consigo entrar...
+NPC_00_0203_0010 = Como as provas estão chegando, pensei em ir à|biblioteca, mas não consigo entrar...
 NPC_00_0203_0010_00 = Vim até aqui pra ler mangá de figuras históricas... Ah, pra estudar, claro!
 NPC_00_0204_0010 = Como é bom vir pra escola, né? Quero ficar aqui pra sempre!
 NPC_00_0204_0020 = Eu também! A escola é tão divertida.|Quero ficar aqui pra sempre!
@@ -181,7 +181,7 @@ NPC_00_0209_0030 = ... Ué? Quantos anos a gente tem mesmo?
 NPC_00_0210_0010 = Sabe a menina da comissão de saúde?|Ela usa manga comprida até no verão.|Nunca vi ela de manga curta.
 NPC_00_0210_0020 = Sei. Ela usa blusa de manga comprida até no verão, né?|Pelo que dizem, o irmão mais velho maltrata ela.
 NPC_00_0210_0030 = Que horror... Mas o que isso tem a ver com manga comprida ou curta?
-NPC_00_0210_0030_00 = Tem uma garota na minha turma que lê a sorte. Dizem que ela acerta em cheio.
+NPC_00_0210_0030_00 = Na minha turma tem uma garota que lê a sorte. Dizem que ela é extremamente certeira.
 NPC_00_0210_0030_00_00 = Justo no dia em que ela leu a minha, passei mal por causa de um ovo que comi em casa... Uma coisa não tem nada a ver com a outra, né?
 NPC_00_0210_0030_01 = Todo mundo perdendo a cabeça pelo aluno novo.|Que gente mais fácil de impressionar.
 NPC_00_0210_0030_01_00 = ... Mas também não custa nada dar uma olhadinha só pra conferir, né? Claro, só pra conferir.
@@ -209,7 +209,7 @@ NPC_00_0212_0020 = ... Se bem que tem muita gente que acha ele um tremendo|certi
 NPC_00_0213_0010 = Ufa, que cansaço.|O trem tava lotado hoje, né?
 NPC_00_0213_0040 = T-tava?|Agora que você falou, acho que tava lotado... Ou será que tava até meio vazio?
 NPC_00_0213_0050 = Hum, por que será? Eu também não lembro muito bem...
-NPC_00_0214_0010 = Ouvi dizer que nessa turma|tem alguém que é fera em ler a sorte.|Foi por isso que eu vim...
+NPC_00_0214_0010 = Vim até aqui porque ouvi dizer|que nesta turma tem uma pessoa|que é especializada em ler a sorte...
 NPC_00_0214_0020 = Será que faltou hoje?
 NPC_00_0215_0010 = Incrível, <color=BLUE>Rani-san</color>!|Acertou em cheio de novo!
 NPC_00_0215_0020 = Queria saber ler a sorte com tanta precisão assim.
@@ -487,8 +487,8 @@ NPC_00_0277_0020 = Tô ouvindo vozes! Uma diz, "Fica aqui mesmo", e a outra diz,
 NPC_00_0277_0030 = Aaah! O que é que eu... faço?!
 NPC_00_0278_0010 = A-a-agora mesmo a <color=BLUE>Rani-san</color> encostou só de leve na parede. Aí... aí...!!
 NPC_00_0278_0010_00 = Nenhuma resposta.<keywait>||Não pode ser... Será que morreu...?
-NPC_00_0278_0010_01 = Sacudo o corpo, mas não há reação.<keywait>||Parece que...|já morreu.
-NPC_00_0278_0010_02 = Chamo, mas não há resposta.<keywait>||Parece que...|já não respira.
+NPC_00_0278_0010_01 = Chacoalho o corpo dele, mas não há reação.<keywait>||Pelo visto...|Ele já deu seu último suspiro.
+NPC_00_0278_0010_02 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Ele já não está mais respirando.
 NPC_00_0278_0020 = O que tá acontecendo? Eu... tô com medo...!
 NPC_00_0278_0020_01 = Nenhuma resposta.<keywait>||Não pode ser... Será que morreu...?
 NPC_00_0278_0020_02 = Encerrada a etapa das preliminares na Academia Tsukumihara.|Os NPCs figurantes serão apagados agora.
@@ -524,7 +524,7 @@ NPC_00_0278_0020_109 = Parece que ali na frente tem um jardim interno, um tal de
 NPC_00_0278_0020_11 = Fizeram umas preliminares tão elaboradas, mas, pelo visto, quem passou pra fase principal nem é grande coisa.
 NPC_00_0278_0020_110 = Já vasculhei cada canto. Quer saber como é o jardim botânico?|É o seguinte...
 NPC_00_0278_0020_111 = Bem, se ainda não foi investigar,|é melhor conferir com seus próprios olhos.
-NPC_00_0278_0020_112 = Ai, e agora? Ter que lutar com tantos <ruby=Wizards>Magos</ruby> assim...|Já tô começando a passar mal.
+NPC_00_0278_0020_112 = Ai, e agora? Ter que lutar com tantos|<ruby=Wizards>Magos</ruby> assim...|Já tô começando a passar mal.
 NPC_00_0278_0020_113 = Que coisa terrível. Não se esforce, é melhor desistir logo.|... Hihihi.
 NPC_00_0278_0020_114 = Hunf. De onde tirou que tem essa intimidade comigo?
 NPC_00_0278_0020_115 = Os participantes da Guerra do Santo Graal são inimigos. Eu e você também, é claro. Se entendeu, vá embora.
@@ -583,9 +583,9 @@ NPC_00_0278_0020_161 = Mas que susto você me deu!|Por sua causa, respingou na m
 NPC_00_0278_0020_164 = É você mesma, <color=BLUE>meu amor</color>! Sou eu, <color=BLUE>seu querido</color>!
 NPC_00_0278_0020_165 = Eu sabia que era você, <color=BLUE>querido</color>! Tinha certeza de que a gente ia se encontrar de novo!
 NPC_00_0278_0020_165_00 = É claro! Somos um casal unido pelo destino.|Vamos cultivar nosso amor eterno aqui na SE.RA.PH!
-NPC_00_0278_0020_166 = Sacudo o corpo, mas não há reação.<keywait>||Parece que...|já morreu.
-NPC_00_0278_0020_167 = Chamo, mas não há resposta.<keywait>||Parece que...|já não respira.
-NPC_00_0278_0020_168 = Chamo, mas não há resposta.<keywait>||Parece que...|já morreu.
+NPC_00_0278_0020_166 = Chacoalho o corpo dele, mas não há reação.<keywait>||Pelo visto...|Ele já deu seu último suspiro.
+NPC_00_0278_0020_167 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Ele já não está mais respirando.
+NPC_00_0278_0020_168 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Ele já deu seu último suspiro.
 NPC_00_0278_0020_169 = Ela também já está morta.<keywait>||Será que não sobrou ninguém com vida...?
 NPC_00_0278_0020_17 = "Ler é tomar para si,|sem esforço, aquilo que outro|descobriu a duras penas."
 NPC_00_0278_0020_18 = É um ditado antigo,|mas daqui a milênios ainda vai ser verdade.
@@ -691,7 +691,7 @@ NPC_00_0285_0010 = Ataques a esmo, sumiços misteriosos,|uma porta pra outro mun
 NPC_00_0285_0020 = Já reparou que todos os boatos desta escola|têm a ver com gente desaparecendo?
 NPC_00_0286_0010 = <color=BLUE>Matou Shinji</color>, é...?
 NPC_00_0286_0020 = Tenho certeza de que já ouvi esse nome. Eu... em algum lugar...
-NPC_00_0287_0010 = Eu também vim pedir pra ela ler a minha sorte,|pra saber se eu e ele temos futuro, mas...
+NPC_00_0287_0010 = Eu também vim até aqui pra pedir uma previsão|sobre o meu futuro com ela, mas...
 NPC_00_0287_0020 = Entrar na sala de outra turma, ainda mais na dos veteranos...|Tem que ter muita coragem, né?
 NPC_00_0290_0010 = Já pensou que tudo neste mundo|pode ser uma ilusão?
 NPC_00_0290_0020 = ... Acho que você nunca pensou nisso.|Tá com a maior cara de quem não tem uma preocupação na vida.

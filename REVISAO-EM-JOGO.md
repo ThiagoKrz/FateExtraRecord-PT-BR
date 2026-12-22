@@ -54,6 +54,10 @@ As atualizações da planilha são manuais. O painel lê os dados quando solicit
 
 Escolha **Rubi no PT-BR** para ver as falas já marcadas. Em **Rubi no JP**, confira o texto de baixo e a leitura acima. A busca aceita os dois. Para editar, use a marcação nativa do jogo. A prévia desenha a leitura sobre a base e estima a quebra. Confira a altura e a cor no jogo com o idioma inglês.
 
+Na demo em inglês, a abertura exibiu **Wizards** acima de **Magos** com `<ruby=Wizards>Magos</ruby>`. A caixa da Mestra apavorada e o histórico ainda precisam de conferência no jogo.
+
+No PT-BR, clique no rubi abaixo do texto para selecionar a marcação e abrir a página correspondente da prévia. Se faltar um rubi previsto, selecione a palavra ou expressão em PT-BR e clique em **Aplicar à seleção**. O painel também aceita a seleção inteira de `Magos (Wizards)`. Salve a fala. **No patch instalado** confirma que o texto da fala coincide com o arquivo lido pelo painel. Confira a exibição em jogo depois de recompilar.
+
 | No japonês | No campo PT-BR |
 |---|---|
 | 魔術師 com leitura ウィザード ou ウイザード | `<ruby=Wizard>Mago</ruby>` ou `<ruby=Wizard>Maga</ruby>` |

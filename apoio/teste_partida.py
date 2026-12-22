@@ -133,6 +133,18 @@ class Regras(unittest.TestCase):
         self.assertIn('esse meu amo',dupla)
         self.assertIn('amo o <ruby=Mestre>meu amo</ruby>',pontos['EVENT_00_05_78_0082_05'][2])
 
+    def test_rubi_npc_no_painel(self):
+        pontos,_,rows,_=estado()
+        indice={r[0]:r for r in rows}
+        k='NPC_00_0278_0020_112'
+        linha=indice[k]
+        self.assertIn('\r\n<ruby=Wizards>Magos</ruby>',linha[5])
+        self.assertEqual(linha[5].count('\n'),2)
+        self.assertIn(('Wizards','Magos'),linha[14]['pares'][0])
+        self.assertIsInstance(linha[14]['instalado'],bool)
+        self.assertEqual(len(indice['EVENT_00_01_16_0010_06']),14)
+        self.assertFalse(any('C Magos (Wizards)' in t for _,_,t in pontos.values()))
+
     def test_rubis_record(self):
         from revisao import RUBI, mapa_rubis, pares_jp, sem_rubis, erros_patch
         pontos=ler()
@@ -141,7 +153,12 @@ class Regras(unittest.TestCase):
             pt=pontos[k][2]
             if pt:
                 self.assertIsNotNone(sem_rubis(k,pt),k)
-                self.assertEqual(len(RUBI.findall(pt)),len(esperados))
+                if k=='EVENT_00_01_16_0010_06' and '<ruby=' not in pt:
+                    self.assertIn('meus olhos nunca viram a luz.',pt)
+                    self.assertIsNone(sem_rubis(k,pt.replace('a luz','o dia')))
+                    self.assertIsNone(sem_rubis(k,'<ruby=errado>teste</ruby>'+pt))
+                else:
+                    self.assertEqual(len(RUBI.findall(pt)),len(esperados))
         for k,base,leitura in [
             ('EVENT_00_01_20_0010_08','Mago','Wizard'),
             ('EVENT_00_04_14_0060','Hacker de Primeira Classe','Wizard'),

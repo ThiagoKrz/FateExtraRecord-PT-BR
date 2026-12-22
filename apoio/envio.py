@@ -31,7 +31,7 @@ def historico_seguro(base,head,permitidos):
     for commit in git('rev-list','--merges',intervalo).splitlines():
         pais=git('show','-s','--format=%P',commit).split()
         if (len(pais)!=2 or git('merge-base',pais[1],'origin/main')!=pais[1]
-                or git('merge-tree','--write-tree',*pais)!=git('rev-parse',commit+'^{tree}')):
+                or git('merge-tree','--write-tree',*pais)!=git('log','-1','--format=%T',commit)):
             raise ValueError('Há uma mesclagem manual. Confira o histórico pelo VS Code.')
     historico=set(git('log','--no-merges','--no-renames','-z','--format=','--name-only',intervalo).split('\0'))-{''}
     if historico-permitidos:

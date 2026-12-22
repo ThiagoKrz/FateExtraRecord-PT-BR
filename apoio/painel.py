@@ -39,8 +39,9 @@ def base():
 def estado():
     pontos=ler()
     meta={k:reg for linhas in ler_json(A/'estrutura.json').values() for k,*reg in linhas}
-    from revisao import referencias
+    from revisao import referencias, mapa_rubis, leitura_em_prosa
     fontes=referencias(pontos)
+    rubis=mapa_rubis()
     contexto={k:'  ·  '.join(s for s in campos if s and s not in ('None','base','TALKER')) for k,campos in cenas().items()}
     import patch as pacote
     instalado=pacote.textos_instalados()
@@ -76,6 +77,8 @@ def estado():
         ref=patch.get(k,'' if patch else None)
         if instalado and not t and ref==en:ref=''
         dados.append([k,rel,n,jp,en,t,ref,contexto.get(k,''),meta[k][1],None,medidas.get(k),cenas().get(k),flexivel(k,meta[k][2],meta[k][1]),sum(a.count('\n') for a in ALTERNATIVAS[k]) if k in ALTERNATIVAS else None])
+        if k in rubis and not leitura_em_prosa(k,t):
+            dados[-1].append(dict(pares=[sorted(pares) for pares in rubis[k]],instalado=bool(instalado)))
     return pontos,meta,dados,imagens
 
 def salvar(k,prev,t):
@@ -214,6 +217,7 @@ class Handler(BaseHTTPRequestHandler):
                         for row in dados:
                             if row[1].startswith('Textos/'):
                                 row[6]=atual.get(row[0],'')
+                                if len(row)>14:row[14]['instalado']=bool(atual)
                                 if not row[5] and row[6]==row[4]:row[6]=''
                         refs={r[0]:r[6] for r in dados if r[6] and r[1].startswith('Textos/')}
                     return self.responder(json.dumps({'texto':texto,'refs':refs}).encode(),z=True)

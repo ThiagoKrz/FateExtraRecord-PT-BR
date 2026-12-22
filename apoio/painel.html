@@ -96,6 +96,7 @@ __TEMAS__
 <div class="row"><label for="pt" class="lang">PT-BR</label><small class="push" id="length"></small>
 <button id="cancel" data-icon="undo" title="Desfazer digitação"></button></div>
 <textarea rows="2" id="pt" lang="pt-BR" spellcheck="true" placeholder="Escreva sua tradução…"></textarea>
+<div id="rubyTools" hidden></div>
 <div class="row stats"><small id="breaks"></small><button id="level" title="Ver medidas e ajustar a prévia"></button></div>
 </div>
 <div id="inlinePreview">
@@ -225,6 +226,7 @@ function update(){
  $('length').textContent=v.length+' caracteres';$('breaks').textContent=n+' / '+(cur[12]?2:cur[8]+(cur[13]!=null?' ou '+cur[13]:''))+' quebras'+(cur[12]?' · livre':'')
  $('breaks').className=(cur[12]?n<=2:n===cur[8]||n===cur[13])?'':'error'
  fitEditor()
+ mostrarRubis(v)
  simular();$('cancel').disabled=!dirty()||pending;$('save').disabled=!dirty()||pending
  if(!$('compare').hidden){
   let a=clean(cur[6]||cur[4]),i=0,j=0

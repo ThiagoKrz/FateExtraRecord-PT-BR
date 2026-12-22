@@ -44,6 +44,67 @@ function aplicar(){
 function limitado(id){
  let e=$(id);return Math.min(+e.max,Math.max(+e.min,Number(e.value)||+e.min))
 }
+// A lista de pares vem do mesmo catálogo JP usado ao salvar e empacotar.
+function mostrarRubis(v){
+ const box=$('rubyTools'),info=cur[14],editor=$('pt')
+ box.hidden=!info
+ box.replaceChildren()
+ if(!info)return
+ const tags=s=>[...s.matchAll(/<ruby=([^<>\r\n]+)>([^<>\r\n]+)<\/ruby>/g)]
+ const matches=tags(v)
+ const valido=matches.length===info.pares.length&&info.pares.every((opts,i)=>
+  opts.some(([rt,base])=>rt===matches[i][1]&&base===matches[i][2]))&&
+  !/<\/?ruby\b/i.test(v.replace(/<ruby=[^<>\r\n]+>[^<>\r\n]+<\/ruby>/g,''))
+ const label=view.createElement('small')
+ label.textContent='Rubi'
+ box.append(label)
+ function ir(pos,fim){
+  editor.focus()
+  editor.setSelectionRange(pos,fim)
+  const pagina=v.slice(0,pos).split(/<(?:keywait|page)>/i).length-1
+  if(pagina<$('page').options.length)$('page').selectedIndex=pagina
+  simular();revealPreview()
+ }
+ if(valido){
+  for(const m of matches){
+   const b=view.createElement('button')
+   japaneseInto(b,m[0])
+   b.title='Localizar '+m[2]+' com leitura '+m[1]
+   b.setAttribute('aria-label',b.title)
+   b.onclick=()=>ir(m.index,m.index+m[0].length)
+   box.append(b)
+  }
+  const status=view.createElement('small')
+  const igual=info.instalado&&clean(cur[6]||'')===v
+  status.className='push '+(igual?'status':'')
+  status.textContent=!info.instalado?'Patch não detectado':igual?'No patch instalado':'Fala diferente do patch'
+  box.append(status)
+  return
+ }
+ const apply=view.createElement('button')
+ apply.textContent='Aplicar à seleção'
+ apply.disabled=pending
+ apply.title='Selecione o termo em PT-BR sem as tags'
+ apply.onclick=()=>{
+  const a=editor.selectionStart,b=editor.selectionEnd,term=v.slice(a,b)
+  const i=matches.filter(m=>m.index<a).length
+  const opts=info.pares[i]||[]
+  const pair=opts.find(([rt,base])=>term===base||term===base+' ('+rt+')')
+  const prefix=v.slice(0,a)
+  if(!pair||prefix.lastIndexOf('<')>prefix.lastIndexOf('>')||prefix.lastIndexOf('<ruby=')>prefix.lastIndexOf('</ruby>')){
+   msg(opts.length?'Selecione o termo fora das tags. Opções para este rubi — '+opts.map(o=>o[1]).join(', ')+'.':'Confira a ordem e remova tags extras.',true)
+   return
+  }
+  const tag='<ruby='+pair[0]+'>'+pair[1]+'</ruby>'
+  editor.setRangeText(tag,a,b,'select')
+  msg('Rubi aplicado. Confira a prévia e salve.')
+  update();ir(a,a+tag.length)
+ }
+ const hint=view.createElement('small')
+ hint.className='warn'
+ hint.textContent=info.pares.map(opts=>opts.map(([rt,base])=>base+' ('+rt+')').join(' / ')).join(' → ')
+ box.append(apply,hint)
+}
 function simular(){
  if(!cur)return
  if(keyAtual!==cur[0]){

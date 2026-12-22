@@ -243,7 +243,11 @@ async function runPatch(action){
   const obj=await res.json()
   status.textContent=res.ok?obj.texto:obj.erro
   if(res.ok&&obj.refs){
-   for(const r of data)if(latinPath.test(r[1]))r[6]=obj.refs[r[0]]||''
+   const instalado=Object.keys(obj.refs).length>0
+   for(const r of data)if(latinPath.test(r[1])){
+    r[6]=obj.refs[r[0]]||''
+    if(r[14])r[14].instalado=instalado
+   }
    lexicon=null;if(cur)$('toggle').disabled=cur[6]===null;list();update()
   }
  }catch{status.textContent='Sem resposta. Confira o terminal e o arquivo antes de repetir.'}

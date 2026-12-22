@@ -133,10 +133,16 @@ def mapa_rubis():
             if pares:resultado[k]=pares
     return resultado
 
+def leitura_em_prosa(k,t):
+    # A revisão humana expressa 視力 (ひかり) sem marcação neste parágrafo.
+    return (k=='EVENT_00_01_16_0010_06' and t.endswith('meus olhos nunca viram a luz.\r\nEu nasci cego.')
+            and not re.search(r'</?ruby\b',t,re.I))
+
 def sem_rubis(k,t):
     # Nesses dois textos 霊子虚構世界 vem sem leitura no JP.
     if k in ('MINIGAME_TEXT_0001','EVENT_06_05_32_0040_152') and t and 'Mundo Virtual de Spiritrons' not in t:
         return None
+    if leitura_em_prosa(k,t):return t
     esperados=mapa_rubis().get(k,())
     if not esperados and '<ruby' not in t and '</ruby' not in t:return t
     pares=RUBI.findall(t)

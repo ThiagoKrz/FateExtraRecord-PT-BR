@@ -123,6 +123,11 @@ rt{font-size:.67em;color:var(--sub)}
 #en{font-size:17px;line-height:1.55}
 .pt{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 18px 13px;margin-top:26px}
 .pt:focus-within{border-color:var(--accent)}
+#rubyTools:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding-bottom:10px}
+#rubyTools small{font-size:12px;overflow-wrap:anywhere}
+#rubyTools button{max-width:100%;white-space:normal;overflow-wrap:anywhere;background:var(--soft);color:var(--accent);font-size:14px;padding:5px 9px}
+#rubyTools button:hover{background:var(--sel)}
+#rubyTools rt{font-size:11px;color:var(--fg)}
 #pt{
  width:100%;display:block;resize:none;outline:none;overflow:auto;min-height:96px;
  background:none;border:0;padding:6px 0 14px;font:18px/1.55 "Segoe UI Variable Text","Segoe UI",sans-serif
