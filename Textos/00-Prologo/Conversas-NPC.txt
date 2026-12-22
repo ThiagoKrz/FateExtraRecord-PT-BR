@@ -487,8 +487,8 @@ NPC_00_0277_0020 = Tô ouvindo vozes! Uma diz, "Fica aqui mesmo", e a outra diz,
 NPC_00_0277_0030 = Aaah! O que é que eu... faço?!
 NPC_00_0278_0010 = A-a-agora mesmo a <color=BLUE>Rani-san</color> encostou só de leve na parede. Aí... aí...!!
 NPC_00_0278_0010_00 = Nenhuma resposta.<keywait>||Não pode ser... Será que morreu...?
-NPC_00_0278_0010_01 = Chacoalho o corpo dele, mas não há reação.<keywait>||Pelo visto...|Ele já deu seu último suspiro.
-NPC_00_0278_0010_02 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Ele já não está mais respirando.
+NPC_00_0278_0010_01 = Chacoalho o corpo dele, mas não há reação.<keywait>||Pelo visto...|Já deu seu último suspiro.
+NPC_00_0278_0010_02 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Já não está mais respirando.
 NPC_00_0278_0020 = O que tá acontecendo? Eu... tô com medo...!
 NPC_00_0278_0020_01 = Nenhuma resposta.<keywait>||Não pode ser... Será que morreu...?
 NPC_00_0278_0020_02 = Encerrada a etapa das preliminares na Academia Tsukumihara.|Os NPCs figurantes serão apagados agora.
@@ -541,7 +541,7 @@ NPC_00_0278_0020_123 = Estou rezando!
 NPC_00_0278_0020_124 = Para que o teto da igreja desabe|e todos aqui passem desta para melhor.|Assim o Santo Graal será meu!
 NPC_00_0278_0020_125 = O Santo Graal, a máquina onipotente que realiza desejos...|Ouvindo a explicação aqui, tudo parece mais real...
 NPC_00_0278_0020_125_00 = Vou rezar aqui até de manhã.|Meu Deus, meu Buda, meu <color=BLUE>Padre</color> <color=BLUE>Kotomine-sama</color>, por favor, concedam-me o Santo Graal!
-NPC_00_0278_0020_127 = Finalmente no palco da tão sonhada Guerra do Santo Graal.|Ohoho, que emoção!
+NPC_00_0278_0020_127 = Finalmente no palco da tão sonhada Guerra do Santo Graal. Ohoho, que emoção!
 NPC_00_0278_0020_128 = Mas confesso que não esperava ver|algo como um Servo surgir no fim das preliminares.
 NPC_00_0278_0020_129 = Recriar os heróis da história da humanidade e fazer com que lutem como armas dos <ruby=Wizards>Magos</ruby>...|Que ideia elaborada!
 NPC_00_0278_0020_12_00 = Se nós, Mestres, juntarmos forças, podemos derrotar nossos adversários com mais eficiência, né?|Bom, pense nisso.
@@ -583,9 +583,9 @@ NPC_00_0278_0020_161 = Mas que susto você me deu!|Por sua causa, respingou na m
 NPC_00_0278_0020_164 = É você mesma, <color=BLUE>meu amor</color>! Sou eu, <color=BLUE>seu querido</color>!
 NPC_00_0278_0020_165 = Eu sabia que era você, <color=BLUE>querido</color>! Tinha certeza de que a gente ia se encontrar de novo!
 NPC_00_0278_0020_165_00 = É claro! Somos um casal unido pelo destino.|Vamos cultivar nosso amor eterno aqui na SE.RA.PH!
-NPC_00_0278_0020_166 = Chacoalho o corpo dele, mas não há reação.<keywait>||Pelo visto...|Ele já deu seu último suspiro.
-NPC_00_0278_0020_167 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Ele já não está mais respirando.
-NPC_00_0278_0020_168 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Ele já deu seu último suspiro.
+NPC_00_0278_0020_166 = Chacoalho o corpo dele, mas não há reação.<keywait>||Pelo visto...|Já deu seu último suspiro.
+NPC_00_0278_0020_167 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Já não está mais respirando.
+NPC_00_0278_0020_168 = Chamo, mas não há resposta.<keywait>||Pelo visto...|Já deu seu último suspiro.
 NPC_00_0278_0020_169 = Ela também já está morta.<keywait>||Será que não sobrou ninguém com vida...?
 NPC_00_0278_0020_17 = "Ler é tomar para si,|sem esforço, aquilo que outro|descobriu a duras penas."
 NPC_00_0278_0020_18 = É um ditado antigo,|mas daqui a milênios ainda vai ser verdade.
@@ -602,15 +602,15 @@ NPC_00_0278_0020_28 = Se isso existe, a história do Santo Graal que realiza qua
 NPC_00_0278_0020_29 = Guhihi, agora eu me animei!|Vou conseguir o Santo Graal e pedir juventude e vida eternas!
 NPC_00_0278_0020_30 = Depois de tantas e tantas tentativas e erros,|enfim cheguei até aqui...
 NPC_00_0278_0020_31 = A Guerra do Santo Graal, o ápice da carreira de um <ruby=Wizard>Mago</ruby>...|Ah, nem sei como descrever a emoção de estar neste palco!
-NPC_00_0278_0020_32 = Procurei por toda parte e não vi nada que parecesse uma saída.|Este espaço parece completamente fechado.
+NPC_00_0278_0020_32 = Procurei por toda parte e não vi nada que parecesse uma saída. Este espaço parece completamente fechado.
 NPC_00_0278_0020_33 = Só resta essa porta enorme... Aonde será que ela leva?
 NPC_00_0278_0020_34 = Você sabe?
 NPC_00_0278_0020_35 = Sei<Voice=SC_PLYR_NPC_00_0278_0020_35_A>|Não sei<Voice=SC_PLYR_NPC_00_0278_0020_35_B>|... O quê?<Voice=SC_PLYR_NPC_00_0278_0020_35_C>
 NPC_00_0278_0020_36 = É mesmo? Mas eu ainda nem disse nada...
-NPC_00_0278_0020_37 = Sempre quis fazer isso!!
+NPC_00_0278_0020_37 = Sabe, eu sempre quis falar algo assim!!
 NPC_00_0278_0020_38 = Ao todo, 128 participantes passaram nas preliminares e chegaram à fase principal da Guerra do Santo Graal.
 NPC_00_0278_0020_39 = Pelo visto, nem todos estão aqui,|mas, olhando daqui, é bastante gente, né?
-NPC_00_0278_0020_40 = Ah! Você respondeu à minha pergunta com outra pergunta!|Estragou tudo! Numa hora dessas, o certo é fingir|que sabe e escolher "Sei"!
+NPC_00_0278_0020_40 = Ah! Você respondeu à minha pergunta com outra pergunta! Estragou tudo! Numa hora dessas, o certo é fingir que sabe e escolher "Sei"!
 NPC_00_0278_0020_41 = Vamos, vamos, faça de novo. Fale comigo mais uma vez!
 NPC_00_0278_0020_42 = Agora que entrei na Guerra do Santo Graal, vou vencer de qualquer maneira.|E com a maior pontuação da história.
 NPC_00_0278_0020_43 = Que ambição, hein? Eu não dou a mínima pra pontuação. Ainda mais com tanto rival por aqui.
@@ -622,7 +622,7 @@ NPC_00_0278_0020_47 = Seja como for, aqui só tem gente que parece fraca e com a
 NPC_00_0278_0020_48 = Mas ouvi dizer que todos os participantes são hackers de primeiríssima linha.|Eu... acho que tô com medo.
 NPC_00_0278_0020_49 = Hehehe. De primeiríssima linha? Estão falando de mim?|A participação de um Mestre famoso como eu é a prova de que esta batalha é pra valer.
 NPC_00_0278_0020_50 = Isto aqui tem toda a cara de uma loja,|mas não tem ninguém atendendo.
-NPC_00_0278_0020_51 = Não me diga... Será que dá pra pegar o que quiser de graça?|Faz o teste aí pra mim.
+NPC_00_0278_0020_51 = Não me diga... Será que dá pra pegar o que quiser de graça? Ei, você... faz o teste aí pra mim.
 NPC_00_0278_0020_52 = Hein? P-peraí! Todo mundo aqui é <ruby=Wizard>Mago</ruby>?!|Ninguém me falou nada!
 NPC_00_0278_0020_53 = E ainda tenho que arriscar a vida|lutando contra todo mundo aqui?!|Disso também não me avisaram! Não me avisaram!
 NPC_00_0278_0020_57 = Que tipo de Servo você tirou?|Foi um herói poderoso mesmo?
@@ -636,12 +636,12 @@ NPC_00_0278_0020_64 = Parecem livros comuns nas prateleiras, mas, pelo visto, s�
 NPC_00_0278_0020_65 = Parece que é só abrir o livro pra ter acesso imediato aos dados. Que tecnologia incrível!
 NPC_00_0278_0020_66 = Manter em funcionamento um espaço virtual|onde tudo parece tão real aos cinco sentidos...|Fico preocupada só de pensar em como administram isso.
 NPC_00_0278_0020_67 = Já entrei em vários mundos virtuais, mas só aqui|tive a sensação de estar em carne e osso.|Heh, mal posso esperar pra ver do que sou capaz.
-NPC_00_0278_0020_68 = A Guerra do Santo Graal é um torneio com 128 participantes.|Pelo que dizem, cada rodada dura sete dias.
-NPC_00_0278_0020_69 = Se chegar à final, seu corpo lá na Terra vai ficar largado por uns 50 dias.|Como você se preparou pra isso?
+NPC_00_0278_0020_68 = A Guerra do Santo Graal é um torneio com 128 participantes. Pelo que dizem, cada rodada dura sete dias.
+NPC_00_0278_0020_69 = Se chegar à final, seu corpo lá na Terra vai ficar largado por uns 50 dias. Como você se preparou pra isso?
 NPC_00_0278_0020_70 = ... Quer saber? Deixa pra lá.|É o tipo de pergunta que estraga o clima, né?
 NPC_00_0278_0020_71 = Ah! É você!! Lembra de mim?
 NPC_00_0278_0020_72 = Lembro<Voice=SC_PLYR_NPC_00_0278_0020_72_A>|Não lembro<Voice=SC_PLYR_NPC_00_0278_0020_72_B>
-NPC_00_0278_0020_73 = É mesmo? Lembra de quê?|Fingi que a gente se conhecia, mas não lembro de você, não.
+NPC_00_0278_0020_73 = É mesmo? Lembra de quê? Fingi que a gente se conhecia, mas não lembro de você, não.
 NPC_00_0278_0020_74 = Francamente, respondeu qualquer coisa.|Daqui pra frente, quando aparecerem opções,|escolha com sinceridade... Entendeu?
 NPC_00_0278_0020_75 = Ora, ora! Uma resposta sensata.|É a primeira vez que a gente se vê. Claro que não ia lembrar.
 NPC_00_0278_0020_76 = Eu só quis te testar. Daqui pra frente, quando aparecerem opções, continue escolhendo com sinceridade... Entendeu?
