@@ -183,7 +183,7 @@ SCENE_00_9030_0010 = <center>Participantes, sou <color=BLUE>Kotomine</color>,|<c
 SCENE_00_9030_0020 = <center>Dou início à cerimônia de abertura|<center>da Guerra do Santo Graal.
 SCENE_00_9030_0030 = <center>Descobrir o portão oculto, enfrentar a burocracia da inscrição,|<center>passar por preliminares implacáveis...
 SCENE_00_9030_0040 = <center>Depois de tantas provações,|<center>chegaram à fase principal.
-SCENE_00_9030_0050 = <center>128 Mestres, cada um com um herói da humanidade como Servo,|<center>se enfrentam num torneio de duelos até a morte.
+SCENE_00_9030_0050 = <center>128 Mestres, cada um com um herói da humanidade como|<center> Servo, se enfrentam num torneio de duelos até a morte.
 SCENE_00_9030_0060 = <center>Essa é a Guerra do Santo Graal.
 SCENE_00_9030_0070 = <center>Dos 128, apenas um sairá vitorioso e receberá|<center>o poder de alterar o mundo à sua vontade.
 SCENE_00_9030_0080 = <center>Em outras palavras, o vencedor poderá se tornar um deus.|<center>Aqui, chamamos esse poder de Santo Graal.
