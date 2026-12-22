@@ -30,16 +30,26 @@ ALTERNATIVAS=json.loads((ROOT/'apoio/quebras.json').read_bytes())
 # Só os seletores PT-BR catalogados por ID podem ser extras em relação ao EN.
 TRATAMENTOS=json.loads((ROOT/'apoio/tratamentos.json').read_bytes())
 
+# A redação de cada variante é livre. O catálogo define quantos seletores
+# adicionais podem ser retirados antes de comparar os comandos com o EN.
+SELETOR=re.compile(r'<honorific m=([^<>=\r\n|{}]+?) f=([^<>=\r\n|{}]+)>')
+INICIO_SELETOR=re.compile(r'<\s*/?\s*honorific\b',re.I)
+
 def sem_tratamentos(k,t):
-    inicio=0
-    partes=[]
-    for tag in TRATAMENTOS.get(k,()):
-        pos=t.find(tag,inicio)
-        if pos<0:
+    extras=len(TRATAMENTOS.get(k,()))
+    if not extras and 'honorific' not in t.lower():return t
+    seletores=[]
+    for inicio in INICIO_SELETOR.finditer(t):
+        m=SELETOR.match(t,inicio.start())
+        if not m or any(not v.strip() or TAGS.search(v) for v in m.groups()):
             return None
-        partes.append(t[inicio:pos])
-        inicio=pos+len(tag)
-    return ''.join(partes)+t[inicio:]
+        seletores.append(m)
+    if len(seletores)<extras:return None
+    # Na fala mista EVENT_00_05_30_0040 o seletor nativo vem primeiro.
+    # Os nativos continuam na assinatura estrutural, como no original.
+    for m in reversed(seletores[len(seletores)-extras:]):
+        t=t[:m.start()]+t[m.end():]
+    return t
 
 # Pares autorizados para Record. Um Wizard isolado não determina o texto-base.
 RUBI=re.compile(r'<ruby=([^<>\r\n]+)>([^<>\r\n]+)</ruby>')

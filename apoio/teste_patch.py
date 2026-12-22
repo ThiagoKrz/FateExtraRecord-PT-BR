@@ -17,6 +17,24 @@ class TesteLocal(unittest.TestCase):
         mock.start()
         self.addCleanup(mock.stop)
 
+    def test_salvar_seletores_editados(self):
+        import painel
+        k='EVENT_00_04_55_0041'
+        rel='fala.txt'
+        antes='Vamos, <honorific m=Mestre f=Mestra>? Quem é <honorific m=o meu Mestre f=a minha Mestra>?'
+        depois='Vamos, <honorific m=Mestre f=Mestra>? Que tipo de <honorific m=rapaz você, o meu Mestre f=senhorita você, a minha Mestra> é?'
+        linha=lambda t:(k+' = '+t+'\r\n').encode('utf-8-sig')
+        arquivo=self.root/rel
+        arquivo.write_bytes(linha(antes))
+        with substituir.multiple(painel,create=True,ROOT=self.root,LOCAL=self.root/'.local',
+                pontos={k:(rel,1,antes)},meta={k:[1,0,'']},indice={k:[None]*6}):
+            self.assertEqual(painel.salvar(k,antes,depois),depois)
+            self.assertEqual(arquivo.read_bytes(),linha(depois))
+            with self.assertRaises(ValueError):
+                painel.salvar(k,depois,depois.replace(' f=Mestra',''))
+            self.assertEqual(arquivo.read_bytes(),linha(depois))
+            self.assertEqual(painel.salvar(k,depois,antes),antes)
+
     def test_recorte(self):
         for buf in [b'',b'GIF',b'\x89PNG\r\n\x1a\n'+b'\xff'*16]:
             with self.assertRaises(ValueError):ocr.reconhecer(buf,'pt')

@@ -63,7 +63,7 @@ class Regras(unittest.TestCase):
             self.assertEqual('Chave Criptográfica '+simbolo,pontos[chave][2],chave)
 
     def test_seletores_adicionais(self):
-        from revisao import TRATAMENTOS, erros_patch, simples
+        from revisao import TRATAMENTOS, SELETOR, erros_patch, simples
         pontos=ler()
         fonte=referencias(pontos)
         for k,extras in TRATAMENTOS.items():
@@ -73,7 +73,10 @@ class Regras(unittest.TestCase):
                 self.assertRegex(tag,r'^<honorific m=[^<>]+ f=[^<>]+>$',k)
             self.assertTrue(compativel(k,pt,*estrutura(en)),k)
             self.assertFalse(compativel(k,pt+extras[0],*estrutura(en)),k)
-            self.assertFalse(compativel(k,pt.replace(extras[0],'',1),*estrutura(en)),k)
+            atual=list(SELETOR.finditer(pt))[-len(extras)]
+            self.assertFalse(compativel(k,pt[:atual.start()]+pt[atual.end():],*estrutura(en)),k)
+            editado=SELETOR.sub('<honorific m=um rapaz, aqui f=uma senhorita, aqui>',pt)
+            self.assertTrue(compativel(k,editado,*estrutura(en)),k)
         k='EVENT_01_02_43_0082'
         pt,en=pontos[k][2],fonte[k]['en']
         original='<honorific m=Ele f=Ela>'
@@ -86,6 +89,26 @@ class Regras(unittest.TestCase):
         self.assertEqual(erros_patch(verificar,k,en,pt),[])
         self.assertTrue(erros_patch(verificar,k,en,pt+'<keywait>'))
         self.assertIn('meu amo',simples(pt))
+
+    def test_edicao_de_genero(self):
+        from revisao import TRATAMENTOS, erros_patch, sem_tratamentos
+        k='EVENT_00_04_55_0041'
+        novo=('Vamos, <honorific m=Mestre f=Mestra>? Quando chegarmos ao local da fase principal, '
+              'me conte com calma que tipo de <honorific m=rapaz você, o meu Mestre f=senhorita você, a minha Mestra> é.')
+        verificar=lambda a,b: [] if estrutura(a)==estrutura(b) else ['tags']
+        self.assertTrue(compativel(k,novo,0,''))
+        self.assertEqual(erros_patch(verificar,k,'Come, Master.',novo),[])
+        for invalido in ('','<honorific m= f=Ela>','<honorific m=Ele f= >','<honorific f=Ela m=Ele>',
+                         '<honorific m=Ele f=Ela f=Outra>', '<honorific m=Ele f=Ela 0=A>',
+                         '<honorific m=Ele f=Ela','<honorific m=Ele f=E\nla>',
+                         '<honorific m=<keywait> f=Ela>','<honorific m=%s f=Ela>',
+                         '<honorific m=Ele f={nome}>','<honorific m=Ele f=Ela><keywait>'):
+            proposta=novo.replace(TRATAMENTOS[k][0],invalido)
+            self.assertFalse(compativel(k,proposta,0,''),invalido)
+            self.assertTrue(erros_patch(verificar,k,'Come, Master.',proposta),invalido)
+        misto='<honorific m=Ele mesmo f=Ela mesma> <honorific m=um f=uma> <honorific m=dele f=dela>'
+        self.assertEqual(sem_tratamentos('EVENT_00_05_30_0040',misto),'<honorific m=Ele mesmo f=Ela mesma>  ')
+        self.assertIsNone(sem_tratamentos('EVENT_01_02_43_0082','<honorific m= f=Ela>'))
 
     def test_tamamo_dois_hakunos(self):
         from revisao import RUBI, sem_rubis

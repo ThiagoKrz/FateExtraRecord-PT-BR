@@ -90,7 +90,7 @@ def salvar(k,prev,t):
     elif sem_rubis(k,t) is None:
         raise ValueError('Confira a grafia, a leitura e a ordem dos rubis pelo JP. Para 霊子虚構世界, use Mundo Virtual de Spiritrons. Consulte a tabela em REVISAO-EM-JOGO.md. Mantenha as cores por fora e a pontuação depois de </ruby>.')
     elif sem_tratamentos(k,t) is None:
-        raise ValueError('Preserve as duas formas de cada seletor de gênero e a ordem em que aparecem no arquivo.')
+        raise ValueError('Edite as duas opções no formato <honorific m=masculino f=feminino>. Mantenha a quantidade de seletores, m= antes de f= e as duas opções preenchidas, sem comandos ou quebras internas.')
     elif not compativel(k,t,*meta[k][1:]):
         if flexivel(k,meta[k][2],meta[k][1]):
             raise ValueError('Use até três linhas sem linhas vazias e sem adicionar comandos.')
