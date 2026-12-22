@@ -17,6 +17,19 @@ Abra **Abrir painel.cmd** ou use **Ctrl+Shift+B** no VS Code. Deixe o terminal a
 3. Use **Área da fala** para ver o trecho lido e as sugestões, desenhar a caixa na prévia ou escolher tela inteira. A seleção inicial usa a parte inferior da janela. Para japonês, escolha **JP** e tenha o OCR japonês instalado no Windows. PT-BR e EN usam o leitor de português ou inglês disponível. Confira os pacotes de idioma do Windows se o leitor falhar.
 4. Para frases repetidas, curtas ou incompletas, escolha uma sugestão ou use **Buscar**. **Pausar** mantém a janela compartilhada. **Parar** encerra a captura. A edição não salva suspende a leitura. Para ficar em um trecho após salvar, pause ou desmarque a abertura automática.
 
+## Escolher o modo de navegação
+
+O seletor acima do JP troca de modo e vale também na janela flutuante. A fala aberta continua a mesma. O navegador guarda o modo, a rota e o último ponto da história.
+
+- **Por arquivo** é o padrão. As setas percorrem as linhas do arquivo.
+- **História** segue os eventos na ordem do jogo e passa de um arquivo para outro. Em **Rota**, escolha Saber, Archer ou Caster e Rin ou Rani. Também dá para ir direto a um capítulo ou a uma cena.
+
+Nas escolhas, clique em uma resposta para seguir só aquele ramo. Clique de novo para mostrar todos. Sem resposta marcada, os ramos aparecem em sequência.
+
+**Ler falas** funciona nos dois modos. Em **História**, uma fala repetida abre na ocorrência da rota mais próxima do ponto atual. Se a fala só existir em outra rota, o painel troca a rota e avisa. NPCs, combate e menus ficam fora da sequência. Clique em **Voltar à história** para retomar o ponto.
+
+A ordem vem das tabelas de eventos da demo 26911277. Algumas cenas não têm posição confirmada e ficam no fim da lista de cenas do capítulo. Os capítulos posteriores à demo ainda não foram conferidos em jogo.
+
 ## Revisar com contexto
 
 1. Clique em **Buscar**. Escolha a aba, o capítulo ou a área e o trecho. A busca começa em **Todas as abas**. Depois de seguir uma cena ou reconhecer uma fala na tela, digitar outra busca volta a pesquisar em todas as abas. Os filtros que você escolher manualmente continuam valendo. Para remover os filtros de trecho e capítulo, use **Buscar em tudo**. Escolha a ocorrência pelo arquivo, cena e variante. Compare JP, EN e PT-BR.

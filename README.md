@@ -14,6 +14,7 @@ No VS Code, use **Ctrl+Shift+P → Git: Clone** e cole `https://github.com/Thiag
 
 1. **Atualizar equipe** consulta a planilha. Reserve o trecho no Google Sheets e confira as variantes da cena.
 2. **Ler falas** no Chrome ou Edge permite escolher a janela da demo. Deixe a fala aparecer por inteiro. **Flutuar** mantém o editor por cima. Use **Área da fala** para ajustar o recorte e resolver empates.
+   O painel abre em **Por arquivo**. Mude para **História** para seguir a ordem do jogo por rota. Os dois modos acompanham a leitura e a janela flutuante. [Veja como usar](REVISAO-EM-JOGO.md#escolher-o-modo-de-navegação).
 3. Confira o JP, consulte o EN e edite PT-BR. **Ctrl+S** salva no computador. A leitura espera quando há uma edição pendente.
 4. Feche a demo e escolha **⋯ → Patch de teste → Recompilar e instalar**. Confirme a pasta e abra o jogo em inglês. Para desfazer, feche a demo e clique em **Restaurar anterior**.
 5. **⋯ → Enviar revisão** mostra os arquivos e sugere uma branch. Confira o diff no VS Code, confirme e mande ao Thiago o link que aparecer. O patch de teste fica no computador.

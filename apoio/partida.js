@@ -92,18 +92,18 @@ function actor(r){
  const name=r[11]?.[3]
  return byId.get(r[11]?.[4])?.[5]||byId.get(names.get(name))?.[5]||(!name||['None','TALKER','base'].includes(name)?'':name)
 }
-function labelScene(r,arr){
+function labelScene(r,numero,total){
  const a=board[r[1]]
  $('chapter').textContent=a.area
  $('sectionName').textContent=a.trecho
  $('speaker').textContent=actor(r)
- $('track').firstElementChild.style.width=(100*r[2]/arr.length)+'%'
+ $('track').firstElementChild.style.width=(100*numero/total)+'%'
  $('pin').setAttribute('aria-pressed',marker===r)
  icon($('pin'),'pin',marker===r?'Ponto marcado':'Marcar ponto')
 }
 function linePreview(other,r){
  const part=view.createElement('article'),label=view.createElement('button')
- label.textContent=[other===r?'Fala atual':other[2],actor(other)].filter(Boolean).join('  ·  ')
+ label.textContent=[other===r?'Fala atual':emSequencia(r)?board[other[1]].trecho+' '+other[2]:other[2],actor(other)].filter(Boolean).join('  ·  ')
  label.title=other[0]
  label.onclick=()=>{if(other===cur)tab('dialogue');else if(confirmMove())focusFile(other,false)}
  part.append(label)
@@ -257,18 +257,23 @@ function syncMarker(){
  $('resume').title=marker?.[0]||'Use Marcar ponto na fala que deseja retomar'
 }
 function navigation(r){
- const arr=r?files.get(r[1]):[]
- $('position').textContent=r?r[2]+' / '+arr.length:'—'
- $('back').disabled=!r||r[2]<=1
- $('forward').disabled=!r||r[2]>=arr.length
+ const seq=emSequencia(r)&&trajeto(r)
+ const arr=seq?seq.linhas:r?files.get(r[1]):[],pos=seq?seq.pos:r?r[2]-1:0
+ const numero=seq?pos-seq.ini+1:pos+1,total=seq?seq.fim-seq.ini:arr.length
+ $('position').textContent=r?numero+' / '+total:'—'
+ $('back').disabled=!r||pos<1
+ $('forward').disabled=!r||pos>=arr.length-1
+ icon($('back'),'back',seq?'Fala anterior da história':'Linha anterior do arquivo')
+ icon($('forward'),'forward',seq?'Próxima fala da história':'Próxima linha do arquivo')
  if(!r)return
+ mostrarHistoria(r)
  assignment(r)
  $('follow').textContent=scene(r)?'Seguir cena':'Seguir arquivo'
- labelScene(r,arr)
+ labelScene(r,numero,total)
  const alerts=[]
  const box=$('neighbours')
  box.replaceChildren()
- for(const other of arr.slice(Math.max(0,r[2]-3),r[2]+2))box.append(linePreview(other,r))
+ for(const other of arr.slice(Math.max(0,pos-2),pos+3))box.append(linePreview(other,r))
  if(kun(r))alerts.push('Confira se 君 ou くん é tratamento ou pronome.')
  if(ruby(r))alerts.push('Ruby no JP. Confira a leitura e o sentido.')
  if(/マイルーム/.test(r[3])&&!r[5].includes('My Room'))alerts.push('My Room · conferir nome da função e possessivos.')
@@ -288,6 +293,7 @@ function buscaAmpla(){
  areas()
 }
 function focusFile(r,onlyScene){
+ if(emSequencia(r))return seguirHistoria(r)
  clearTimeout(timer)
  focoAutomatico=true
  $('owner').value=$('phase').value=$('state').value=$('q').value=''
@@ -300,7 +306,8 @@ function focusFile(r,onlyScene){
  view.querySelector('.active')?.scrollIntoView({block:'nearest'})
 }
 function moveLine(d){
- const r=cur&&files.get(cur[1])[cur[2]-1+d]
+ const seq=emSequencia(cur)&&trajeto(cur)
+ const r=seq?seq.linhas[seq.pos+d]:cur&&files.get(cur[1])[cur[2]-1+d]
  if(r&&confirmMove())focusFile(r,false)
 }
 $('back').onclick=()=>moveLine(-1)

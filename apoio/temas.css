@@ -289,3 +289,18 @@ h1{font:16px Consolas;margin:0}
  .stats{padding-top:4px}
  #feedback span{padding:2px 0}
 }
+
+/* Modo História */
+#journey{margin-bottom:12px;min-width:0}
+#journey select,#journey button{font-size:13px;min-width:0;min-height:32px;padding:5px 8px}
+#journey [hidden]{display:none}
+#orderMode{color:var(--accent);font-weight:600}
+#storyBack{color:var(--accent)}
+#routePrefs summary{color:var(--accent);font-weight:600;padding:4px 0}
+#storyRoute{font-weight:400;color:var(--sub);padding-left:5px}
+.storyGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:6px;margin:2px 0 4px}
+#routePrefs .storyGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.storyGrid select{width:100%;text-overflow:ellipsis}
+#decisions{display:grid;gap:4px}
+#journey #decisions button{justify-content:flex-start;text-align:left;white-space:normal;border-left:2px solid var(--accent);color:var(--accent);background:var(--soft)}
+#journey #decisions button:hover,#journey #decisions button[aria-pressed=true]{background:var(--sel);color:var(--fg)}

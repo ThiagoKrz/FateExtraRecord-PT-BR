@@ -311,3 +311,6 @@
 !/apoio/patch.py
 !/apoio/teste_patch.py
 !/apoio/envio.py
+!/apoio/historia.js
+!/apoio/historia.json
+!/apoio/teste_historia.py

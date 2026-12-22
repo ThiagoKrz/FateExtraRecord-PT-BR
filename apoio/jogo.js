@@ -90,11 +90,11 @@ function locate(text,lang){
    if(!rec||rec.score<score)ranked.set(part.r,{r:part.r,score})
   }
  }
- return [...ranked.values()].sort((a,b)=>b.score-a.score).slice(0,8)
+ return [...ranked.values()].sort((a,b)=>b.score-a.score).slice(0,40)
 }
 function acceptReading(text,lang){
  $('lastRead').textContent=text.slice(-350)||'Sem texto legível neste recorte.'
- const matches=text.trim()?locate(text,lang):[]
+ const matches=text.trim()?desempatar(locate(text,lang)):[]
  const box=$('alternatives')
  box.replaceChildren()
  for(const m of matches.slice(0,5)){
@@ -112,7 +112,7 @@ function acceptReading(text,lang){
   return
  }
  if(dirty()||pending||installing){lastSuggestion='';ocrMessage('Edição em andamento · leitura em espera');return}
- if(currentTab!=='dialogue'||!$('toolsMenu').hidden){lastSuggestion='';return}
+ if(currentTab!=='dialogue'||$('routePrefs').open||!$('toolsMenu').hidden){lastSuggestion='';return}
  if(!$('autoFollow').checked||!$('readerConfig').hidden||!$('patchBox').hidden||!$('sendBox').hidden||(view.hasFocus()&&(view.activeElement===$('pt')||view.activeElement===$('q')))||$('workspace').classList.contains('searching')){
   ocrMessage('Sugestão · '+key)
   return

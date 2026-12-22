@@ -16,7 +16,7 @@ LOCK=threading.Lock()
 HASH={'ja':'0cd13fdf28bd88a9fbeaff6e9f77b9a76360f3f48db6e16d974b629c7e171064',
       'en':'ca0e90459c1509c375a943310c31019937687e63a57cda766e397e1492da60ac'}
 def versao():
-    arquivos=('painel.py','envio.py','revisao.py','patch.py','painel.html','jogo.js','simular.js','partida.js')
+    arquivos=('painel.py','envio.py','revisao.py','patch.py','painel.html','jogo.js','simular.js','partida.js','historia.js','historia.json','temas.css')
     return tuple(hashlib.sha256((A/nome).read_bytes()).digest() for nome in arquivos)
 
 
@@ -174,7 +174,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.permitido():return self.send_error(403)
         if self.path=='/':
-            return self.responder((A/'painel.html').read_bytes().replace(b'__JOGO__',(A/'jogo.js').read_bytes()).replace(b'__TEMAS__',(A/'temas.css').read_bytes()).replace(b'__PARTIDA__',(A/'partida.js').read_bytes()).replace(b'__SIMULADOR__',(A/'simular.js').read_bytes()).replace(b'__CHAVE__',TOKEN.encode()).replace(b'__RAIZ__',ROOT.as_uri()[len('file:///'):].encode()),'text/html; charset=utf-8')
+            return self.responder((A/'painel.html').read_bytes().replace(b'__JOGO__',(A/'jogo.js').read_bytes()).replace(b'__TEMAS__',(A/'temas.css').read_bytes()).replace(b'__ORDEM__',(A/'historia.js').read_bytes().replace(b'__HISTORIA__',(A/'historia.json').read_bytes())).replace(b'__PARTIDA__',(A/'partida.js').read_bytes()).replace(b'__SIMULADOR__',(A/'simular.js').read_bytes()).replace(b'__CHAVE__',TOKEN.encode()).replace(b'__RAIZ__',ROOT.as_uri()[len('file:///'):].encode()),'text/html; charset=utf-8')
         if self.path=='/fonte':
             p=B/'originais/Record/Content/Record/UI/Font/Font_Alphabet/FONT_RobotoCondensed_Regular.ufont'
             if p.is_file():

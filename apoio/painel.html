@@ -84,6 +84,16 @@ __TEMAS__
 <div id="track"><div></div></div>
 <div id="pane">
 <section id="dialogue">
+<div id="journey">
+<div class="row"><select id="orderMode" aria-label="Modo de navegação" title="Modo de navegação"><option value="arquivo">Por arquivo</option><option value="historia">História</option></select>
+<button id="storyBack" hidden>Voltar à história</button></div>
+<div id="storyBox" hidden>
+<details id="routePrefs"><summary>Rota <span id="storyRoute"></span></summary>
+<div class="storyGrid"><select id="route" aria-label="Servo"><option value="1">Saber</option><option value="2">Archer</option><option value="4">Caster</option></select>
+<select id="heroine" aria-label="Parceira"><option value="0">Rin</option><option value="1">Rani</option></select></div></details>
+<div class="storyGrid"><select id="storyChapter" aria-label="Capítulo da história"></select><select id="storyScene" aria-label="Cena da história"></select></div>
+<small id="storyNote"></small><div id="decisions"></div>
+</div></div>
 <div id="photos"></div>
 <section id="sources">
 <details id="japanese" open><summary class="lang" title="Mostrar ou recolher o japonês"><span>JP</span><strong id="speaker"></strong></summary>
@@ -191,7 +201,7 @@ function filter(){
  let query=norm($('q').value),st=$('state').value
  hits=data.filter(r=>matchesGroup(r)&&(!query||r[9].includes(query))&&(!st||(st==='pt'?!!r[5]:st==='blank'?!r[5]:st==='changed'?changed(r):checkState(st,r))))
  lim=100
- if(!dirty()&&!pending){tab('dialogue');show(hits[0]||null);$('list').scrollTop=0}else list()
+ if(!dirty()&&!pending&&!emHistoria()){tab('dialogue');show(hits[0]||null);$('list').scrollTop=0}else list()
 }
 function show(r){
  cur=r;$('info').hidden=!!r;$('editor').hidden=!r;$('info').textContent='Nenhum resultado. Tente um trecho menor, limpe os filtros ou selecione Todas as abas.'
@@ -277,7 +287,7 @@ $('save').onclick=save
 window.onbeforeunload=e=>{if(dirty()||installing){e.preventDefault();e.returnValue=''}}
 function keys(e){
  if(installing){if(e.ctrlKey&&e.key.toLowerCase()==='s')e.preventDefault();return}
- if(e.key==='Escape'){dismiss();return}if(e.altKey&&['PageUp','PageDown'].includes(e.key)){e.preventDefault();moveLine(e.key==='PageDown'?1:-1);return}if(e.ctrlKey&&e.key.toLowerCase()==='s'){e.preventDefault();save()}if(e.altKey&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(e.key==='ArrowDown'?1:-1)}}
+ if(e.key==='Escape'){dismiss();$('routePrefs').open=false;return}if(e.altKey&&['PageUp','PageDown'].includes(e.key)){e.preventDefault();moveLine(e.key==='PageDown'?1:-1);return}if(e.ctrlKey&&e.key.toLowerCase()==='s'){e.preventDefault();save()}if(e.altKey&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(e.key==='ArrowDown'?1:-1)}}
 document.addEventListener('keydown',keys)
 Promise.all(['/dados','/divisao'].map(path=>fetch(path,{headers:H}).then(x=>x.json()))).then(([rows,division])=>{
  board=division.arquivos;sheetUrl=division.url
@@ -287,9 +297,12 @@ Promise.all(['/dados','/divisao'].map(path=>fetch(path,{headers:H}).then(x=>x.js
  data.sort((a,b)=>order.get(a[1])-order.get(b[1])||a[2]-b[2])
  $('summary').textContent=nf(data.length)+' entradas · JP e EN incluídos'
  prepare()
- filter()
+ prepararHistoria()
+ if(emHistoria())seguirHistoria(inicioHistoria())
+ else filter()
 }).catch(e=>{$('info').textContent='Falha ao carregar. Reinicie o painel. '+e.message})
 __SIMULADOR__
 __PARTIDA__
+__ORDEM__
 __JOGO__
 </script></html>

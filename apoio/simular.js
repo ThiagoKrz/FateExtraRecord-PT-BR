@@ -122,6 +122,7 @@ function simular(){
    return text.replace(/<growl>.*?<\/growl>/gi,'♪').replace(/<(honorific|heroine|servant) ([^>]*)>/gi,(all,tag,opts)=>{
      const a=opts.split(/(?:^| )[mf012]=/).slice(1)
      if(!a.length)return ''
+     if(tag!=='honorific'&&emSequencia(cur))return a[tag==='servant'?Math.log2(servoAtual()):parceiraAtual()]??a[0]
      groups=true
      if($('variant').value==='max')return a.reduce((l,r)=>measure(l)>measure(r)?l:r)
      return a[+$('variant').value]??a[0]
