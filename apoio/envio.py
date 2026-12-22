@@ -24,6 +24,65 @@ def diff(*args):
     return set(git('diff','--no-ext-diff','--name-only','-z',*args).split('\0'))-{''}
 
 
+def historico_seguro(base,head,permitidos):
+    # Uma sincronização limpa pode trazer código da main. Só aceitamos merges
+    # cujo segundo pai veio da main e cuja árvore é a integração sem edições.
+    intervalo=base+'..'+head
+    for commit in git('rev-list','--merges',intervalo).splitlines():
+        pais=git('show','-s','--format=%P',commit).split()
+        if (len(pais)!=2 or git('merge-base',pais[1],'origin/main')!=pais[1]
+                or git('merge-tree','--write-tree',*pais)!=git('rev-parse',commit+'^{tree}')):
+            raise ValueError('Há uma mesclagem manual. Confira o histórico pelo VS Code.')
+    historico=set(git('log','--no-merges','--no-renames','-z','--format=','--name-only',intervalo).split('\0'))-{''}
+    if historico-permitidos:
+        raise ValueError('A branch contém outros tipos de alteração. Confira pelo VS Code.')
+
+
+def atualizar(snapshot):
+    if not (ROOT/'.git').exists():
+        raise ValueError('Abra o clone do GitHub. O ZIP não permite atualizar a branch.')
+    if git('remote','get-url','--all','origin') not in ORIGENS:
+        raise ValueError('A atualização só está disponível no clone oficial do projeto.')
+    branch=git('branch','--show-current')
+    if branch!='main' and not branch.startswith('revisao/'):
+        raise ValueError('Selecione a main ou sua branch revisao/ no VS Code.')
+    head=git('rev-parse','HEAD')
+    def conferir():
+        if git('branch','--show-current')!=branch or git('rev-parse','HEAD')!=head:
+            raise ValueError('A branch mudou. Reinicie o painel antes de atualizar.')
+        if git('ls-files','-u') or any((ROOT/'.git'/flag).exists() for flag in
+                ('MERGE_HEAD','CHERRY_PICK_HEAD','rebase-merge','rebase-apply','REVERT_HEAD','sequencer')):
+            raise ValueError('Há uma operação do Git em andamento. Confira o VS Code.')
+        if diff('--cached'):
+            raise ValueError('Há arquivos preparados para commit. Finalize o commit no VS Code e tente de novo.')
+    conferir()
+    git('fetch','--no-tags','origin','refs/heads/main:refs/remotes/origin/main')
+    alvo=git('rev-parse','origin/main')
+    base=git('merge-base',head,alvo)
+    conferir()
+    if base==alvo:
+        return dict(branch=branch,mudou=False,commit=head[:8])
+    permitidos={p for p,_,_ in snapshot.values()}
+    if branch=='main' and head!=base:
+        raise ValueError('A main tem commits locais. Confira o histórico pelo VS Code.')
+    if head!=base:
+        historico_seguro(base,head,permitidos)
+        try:git('merge-tree','--write-tree',head,alvo)
+        except ValueError as e:
+            raise ValueError('Não foi possível mesclar automaticamente. Confira possíveis conflitos no VS Code. Sua branch foi preservada.') from e
+    locais=diff('HEAD')
+    if locais-permitidos or ler()!=snapshot:
+        raise ValueError('Há alterações fora do painel. Confira o VS Code e reinicie o painel.')
+    if locais & diff('--no-renames',base,alvo):
+        raise ValueError('A main também mudou um arquivo que você editou. Salve sua revisão em um commit pelo VS Code e tente de novo.')
+    conferir()
+    try:
+        git('merge','--no-autostash','--no-edit','--ff-only' if head==base else '--no-ff',alvo)
+    except ValueError as e:
+        raise ValueError('O Git interrompeu a atualização. Confira a branch e os arquivos no VS Code antes de continuar.') from e
+    return dict(branch=branch,mudou=True,commit=git('rev-parse','--short','HEAD'))
+
+
 def verificar(snapshot):
     if not (ROOT/'.git').exists():
         raise ValueError('Abra o projeto clonado pelo Git. O ZIP permite revisar e instalar localmente.')
@@ -50,11 +109,7 @@ def verificar(snapshot):
         raise ValueError('Há arquivos alterados fora da tradução. Confira e separe as mudanças pelo VS Code.')
     # Verificar também commits intermediários, mesmo se algum arquivo tiver sido revertido.
     if head!=base:
-        if git('rev-list','--merges',base+'..HEAD'):
-            raise ValueError('A branch tem merges. Confira o histórico e envie pelo VS Code.')
-        historico=set(git('log','--no-renames','-z','--format=','--name-only',base+'..HEAD').split('\0'))-{''}
-        if historico-permitidos:
-            raise ValueError('A branch contém outros tipos de alteração. Envie pelo VS Code.')
+        historico_seguro(base,head,permitidos)
     anteriores=diff(base,'HEAD')
     arquivos=sorted(anteriores|novos)
     if not arquivos:raise ValueError('Não há alterações de texto ou imagem para enviar.')

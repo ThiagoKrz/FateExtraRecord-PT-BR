@@ -23,7 +23,7 @@ Você pode revisar sem o jogo. A busca manual funciona com palavras nos três id
 Use **Flutuar** no Chrome ou **⋯ → Em partida**. Em janelas estreitas o modo de partida é automático. **Seguir cena** reúne entradas do mesmo trecho. Em **Contexto**, confira o contexto do objeto e quem está falando.
 
 1. Abra **Abrir painel.cmd** e mantenha a janela do terminal aberta. No VS Code também funciona **Ctrl+Shift+B** com a pasta deste repositório aberta.
-2. Clique em **Atualizar equipe** para consultar as reservas. A busca começa na aba **Demo**. Use **Todas as abas** para localizar uma fala em qualquer pasta. Busque três ou quatro palavras da tela. A busca aceita japonês, inglês, português e ID. Ignora acentos e quebras. Confirme a pasta, a cena e a variante se houver repetições.
+2. Clique em **Atualizar equipe** para consultar as reservas. A busca começa em **Todas as abas**, inclusive os arquivos de pós-demo. Para limitar os resultados, selecione uma aba. Busque três ou quatro palavras da tela. A busca aceita japonês, inglês, português e ID. Ignora acentos e quebras. Confirme a pasta, a cena e a variante se houver repetições.
 3. Leia JP, consulte EN para os comandos e edite PT-BR. Use Enter para quebrar uma linha. Preserve comandos, variáveis e pausas. Onde o painel indica **livre**, use até três linhas. Nas demais falas siga as contagens indicadas. Em **Comparar com o patch**, confira a diferença. Salve pelo botão ou com **Ctrl+S**.
 4. O caminho em **Detalhes** abre a linha no VS Code. Use **Alt+↓** e **Alt+↑** para navegar nos resultados. Se outro editor alterar a mesma linha, copie sua proposta e reinicie o painel. Depois de trocar de branch ou receber mudanças, reinicie também.
 5. A montagem local valida os textos e reutiliza as artes publicadas. Rótulos de imagem alterados precisam ser renderizados pela equipe antes de instalar. Consulte o guia acima para os requisitos do leitor e do patch.
@@ -48,6 +48,15 @@ Use **Ctrl+Shift+F** com um trecho curto. Cada linha contém uma chave, um espa�
 | Textos/Vozes e Variantes | Falas por código de personagem e conversas CV de outras variantes |
 | Textos/Pos-demo | Capítulos 02 a 08, incluindo a transição |
 | Imagens | Rótulos de 44 faixas e 29 tutoriais. Uma palavra de uma faixa pode controlar três camadas de cor. |
+
+## Atualizar a branch sem usar o terminal
+
+1. Salve a fala atual e feche outros painéis da mesma cópia.
+2. Clique em **⋯ → Atualizar com a main** e confirme. O painel busca a versão do GitHub e incorpora as alterações na branch aberta. Ele não publica sua revisão nem troca de branch. **Atualizar equipe** continua consultando apenas a planilha.
+3. Se já estiver atualizado, continue na mesma aba. Ao receber mudanças pelo **Abrir painel.cmd**, espere a nova aba abrir e feche a anterior. A captura do jogo precisa ser iniciada novamente.
+4. Se a main também mudou um arquivo com edições locais, o painel interrompe a operação. Confira e faça um commit das suas alterações na sua branch pelo VS Code antes de tentar de novo. Se houver conflito entre commits, peça ajuda para comparar as duas versões. Não descarte a sua revisão.
+
+**Se ainda não aparecer o botão**, feche o painel e abra a pasta do clone no VS Code. Confira sua branch no canto inferior esquerdo. Use **Ctrl+Shift+P → Git: Pull from... → origin → main**. Se o VS Code avisar sobre um conflito ou uma alteração local, não descarte os arquivos. Confira as diferenças antes de prosseguir. Quando terminar, reabra o painel.
 
 ## Revisão em equipe
 

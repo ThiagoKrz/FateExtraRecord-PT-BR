@@ -253,8 +253,40 @@ $('install').onclick=()=>runPatch('instalar')
 $('undoInstall').onclick=()=>runPatch('restaurar')
 
 let preview
+$('updateMain').onclick=async()=>{
+ if(installing)return
+ const state=$('sendState')
+ $('gitTitle').textContent='Atualizar com a main'
+ $('patchBox').hidden=$('readerConfig').hidden=$('sendDetails').hidden=true
+ $('sendBox').hidden=false
+ preview=null
+ if(dirty()||pending){state.textContent='Salve a fala antes de atualizar.';return}
+ if(!view.defaultView.confirm('Trazer a main para a branch atual? Nenhuma revisão será publicada. Se houver novidades, o painel vai reiniciar.')){$('sendBox').hidden=true;return}
+ installing=true
+ $('workspace').inert=true
+ $('closeSend').disabled=true
+ state.textContent='Consultando a main no GitHub…'
+ let mudou=false
+ try{
+  const res=await fetch('/atualizar',{method:'POST',headers:{...H,'Content-Type':'application/json'},body:'{}'})
+  const result=await res.json()
+  if(!res.ok){state.textContent=result.erro;return}
+  mudou=result.mudou
+  if(!mudou){state.textContent=result.branch+' já inclui a main.';return}
+  window.onbeforeunload=null
+  const message=result.reiniciar?'O painel vai reabrir. Pode fechar esta aba.':'Feche esta aba e abra Abrir painel.cmd novamente.'
+  if(capture)stopReading()
+  $('closeSend').hidden=true
+  $('sendBox').hidden=false
+  state.textContent=result.branch+' atualizada com a main ('+result.commit+'). '+message
+ }catch{state.textContent='Sem resposta. Reinicie o painel e confira a branch no VS Code.'}
+ finally{
+  if(!mudou){installing=false;$('workspace').inert=false;$('closeSend').disabled=false}
+ }
+}
 async function gitStep(send){
  if(installing)return
+ $('gitTitle').textContent='Enviar revisão · GitHub'
  const state=$('sendState'),branch=$('branchName')
  $('patchBox').hidden=$('readerConfig').hidden=true
  $('sendBox').hidden=false

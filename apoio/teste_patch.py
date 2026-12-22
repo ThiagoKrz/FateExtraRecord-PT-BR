@@ -99,6 +99,70 @@ class TesteLocal(unittest.TestCase):
         self.assertFalse(destino.exists())
 
     @unittest.skipUnless(shutil.which('git'),'Git indisponível')
+    def test_atualizar_main(self):
+        repo=self.root/'equipe'
+        repo.mkdir()
+        remoto=(self.root/'remoto.git').as_posix()
+        path='Textos/Fala.txt'
+        fala=repo/path
+        fala.parent.mkdir()
+        pontos=lambda:{'ID':(path,1,fala.read_text('utf8'))}
+        self.trocar(envio,ROOT=repo,ler=pontos,referencias=lambda _:None,ORIGENS={remoto})
+        git=envio.git
+        git('init','-b','main')
+        git('init','--bare','-b','main',remoto)
+        git('config','user.name','Teste local')
+        git('config','user.email','teste@example.invalid')
+        git('config','commit.gpgsign','false')
+        git('remote','add','origin',remoto)
+        def gravar(arquivo,valor):
+            arquivo.write_text(valor,encoding='utf8')
+            git('add',arquivo.relative_to(repo).as_posix())
+            git('commit','-m',valor)
+        gravar(fala,'primeira')
+        git('push','-u','origin','main')
+        branch='revisao/PH'
+        git('branch',branch)
+        gravar(repo/'painel','novo painel')
+        git('push','origin','main')
+        git('switch',branch)
+        fala.write_text('texto salvo',encoding='utf8')
+        self.assertTrue(envio.atualizar(pontos())['mudou'])
+        self.assertEqual(fala.read_text('utf8'),'texto salvo')
+        self.assertEqual(git('branch','--show-current'),branch)
+        self.assertEqual(git('rev-parse','HEAD'),git('rev-parse','origin/main'))
+        self.assertFalse(envio.atualizar(pontos())['mudou'])
+        gravar(fala,'revisão local')
+        git('switch','main')
+        gravar(repo/'painel','outra atualização')
+        git('push','origin','main')
+        git('switch',branch)
+        self.assertTrue(envio.atualizar(pontos())['mudou'])
+        self.assertEqual(envio.verificar(pontos())['arquivos'],[path])
+        self.assertEqual(git('ls-remote','--heads','origin','refs/heads/'+branch),'')
+        git('switch','main')
+        gravar(fala,'versão da equipe')
+        git('push','origin','main')
+        git('switch',branch)
+        head=git('rev-parse','HEAD')
+        with self.assertRaisesRegex(ValueError,'conflitos'):
+            envio.atualizar(pontos())
+        self.assertEqual(git('rev-parse','HEAD'),head)
+        self.assertEqual(git('status','--porcelain'),'')
+        self.assertEqual(fala.read_text('utf8'),'revisão local')
+        git('switch','-c','revisao/outra','main~1')
+        fala.write_text('rascunho',encoding='utf8')
+        with self.assertRaisesRegex(ValueError,'também mudou'):
+            envio.atualizar(pontos())
+        self.assertEqual(fala.read_text('utf8'),'rascunho')
+        git('add',path)
+        with self.assertRaisesRegex(ValueError,'preparados'):
+            envio.atualizar(pontos())
+        git('remote','set-url','origin','https://example.invalid/fork')
+        with self.assertRaisesRegex(ValueError,'oficial'):
+            envio.atualizar(pontos())
+
+    @unittest.skipUnless(shutil.which('git'),'Git indisponível')
     def test_envio(self):
         repo=self.root/'equipe'
         repo.mkdir()

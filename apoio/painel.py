@@ -181,7 +181,7 @@ class Handler(BaseHTTPRequestHandler):
             if buf:return self.responder(buf,'image/png')
         self.send_error(404)
     def do_POST(self):
-        if not self.permitido() or self.path not in ('/salvar','/conferir','/publicar','/ocr/pt','/ocr/ja','/instalar','/restaurar') or self.headers.get('Origin')!='http://'+host or self.headers.get('X-Local')!=TOKEN:
+        if not self.permitido() or self.path not in ('/salvar','/conferir','/publicar','/atualizar','/ocr/pt','/ocr/ja','/instalar','/restaurar') or self.headers.get('Origin')!='http://'+host or self.headers.get('X-Local')!=TOKEN:
             return self.send_error(403)
         try:
             size=int(self.headers.get('Content-Length','0'))
@@ -191,6 +191,16 @@ class Handler(BaseHTTPRequestHandler):
                 return self.responder(json.dumps({'texto':texto}).encode())
             if not 0<size<150000:raise ValueError('Tamanho inválido.')
             obj=json.loads(self.rfile.read(size))
+            if self.path=='/atualizar':
+                with LOCK:
+                    resposta=envio.atualizar(pontos)
+                    if resposta['mudou']:
+                        self.server.reiniciar='--reiniciar' in sys.argv
+                        resposta['reiniciar']=self.server.reiniciar
+                        try:self.responder(json.dumps(resposta).encode())
+                        finally:self.server.shutdown()
+                        return
+                return self.responder(json.dumps(resposta).encode())
             if self.path in ('/conferir','/publicar'):
                 with LOCK:
                     resposta=envio.verificar(pontos) if self.path=='/conferir' else envio.enviar(pontos,obj)
@@ -222,3 +232,4 @@ if __name__=='__main__':
         if '--sem-abrir' not in sys.argv:webbrowser.open('http://'+host+'/')
         try:server.serve_forever()
         except KeyboardInterrupt:pass
+    if getattr(server,"reiniciar",False):sys.exit(42)

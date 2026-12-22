@@ -10,6 +10,10 @@
         "utf8",
         "apoio/painel.py"
       ],
+      "windows": {
+        "command": "cmd.exe",
+        "args": ["/d", "/c", "Abrir painel.cmd"]
+      },
       "problemMatcher": [],
       "group": {
         "kind": "build",

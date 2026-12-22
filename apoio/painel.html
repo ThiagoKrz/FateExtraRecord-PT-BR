@@ -23,6 +23,7 @@ __TEMAS__
 </header>
 <div id="toolsMenu" class="floatingBox" hidden>
 <button id="package" data-icon="package">Patch de teste</button>
+<button id="updateMain" data-icon="sync">Atualizar com a main</button>
 <button id="sendReview" data-icon="send">Enviar revisão</button>
 <button id="resume" data-icon="resume">Retomar marcador</button>
 <button id="compact" data-icon="compact"><span>Em partida</span></button>
@@ -38,7 +39,7 @@ __TEMAS__
 <p id="lastRead"></p><div id="alternatives"></div>
 </section>
 <section id="sendBox" class="floatingBox" hidden>
-<div class="row"><b>Enviar revisão · GitHub</b><button id="closeSend" class="push">Fechar</button></div>
+<div class="row"><b id="gitTitle">Enviar revisão · GitHub</b><button id="closeSend" class="push">Fechar</button></div>
 <p id="sendState" role="status"></p>
 <div id="sendDetails" hidden>
 <label>Branch da revisão<input id="branchName" spellcheck="false"></label>
@@ -58,7 +59,7 @@ __TEMAS__
 <aside><div class="tools">
 <div class="row"><input id="q" type="search" aria-label="Buscar trecho ou chave" placeholder="Buscar fala ou ID">
 <button id="filters" data-icon="filters" title="Filtros e equipe" aria-controls="filterBody" aria-expanded="false"><span>Filtros</span></button></div>
-<div class="row teamrow"><select id="batch" aria-label="Aba da planilha"><option value="Demo">Demo</option><option>Compartilhados</option><option>Imagens</option><option>Pós-demo</option><option value="">Todas as abas</option></select>
+<div class="row teamrow"><select id="batch" aria-label="Aba da planilha"><option value="" selected>Todas as abas</option><option value="Demo">Demo</option><option>Compartilhados</option><option>Imagens</option><option>Pós-demo</option></select>
 <button id="refresh" title="Consultar a planilha pública sem enviar dados locais">Atualizar equipe</button></div>
 <div id="filterBody" hidden>
 <small id="sync" role="status">Modo local · consulte a equipe antes de reservar</small>
@@ -246,12 +247,15 @@ async function save(){
 }
 function step(by){if(!cur||!confirmMove())return;let i=hits.indexOf(cur)+by;if(!hits[i])return;lim=Math.max(lim,i+1);show(hits[i]);view.querySelector('.active')?.scrollIntoView({block:'nearest'})}
 $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
-$('q').oninput=()=>{clearTimeout(timer);timer=setTimeout(filter,150)}
+$('q').oninput=()=>{
+ clearTimeout(timer)
+ if(focoAutomatico&&$('q').value.trim())buscaAmpla()
+ timer=setTimeout(filter,150)
+}
 $('state').onchange=filter
 $('allFiles').onclick=()=>{
  clearTimeout(timer)
- $('batch').value=$('owner').value=$('phase').value=$('state').value=''
- areas();filter();$('q').focus()
+ buscaAmpla();filter();$('q').focus()
 }
 function revealPreview(){
  const pane=$('pane'), stage=$('stage')

@@ -1,5 +1,6 @@
 // Controles vetoriais locais, inclusive na janela flutuante.
 const icons={
+ sync:'M20 11a8 8 0 0 0-14-4L3 10m0-6v6h6M4 13a8 8 0 0 0 14 4l3-3m0 6v-6h-6',
  search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0m-2 5 6 6',
  close:'M5 5l14 14M19 5 5 19',
  crop:'M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5m4-4h10m-10 4h6',
@@ -230,6 +231,7 @@ function prepare(){
   const m=scenes.get(r[1]),s=scene(r)
   if(s)m.set(s,(m.get(s)||0)+1)
  }
+ $('batch').value=''
  options('phase',['Livre','Em tradução','Em revisão','Em teste','PR pendente','Concluído','Bloqueado'].map(x=>[x,x]))
  areas()
  $('refresh').onclick=()=>{
@@ -237,6 +239,8 @@ function prepare(){
   $('filters').setAttribute('aria-expanded',true)
   refresh()
  }
+ for(const id of ['batch','scope','owner','phase','state','fileFilter','sceneFilter'])
+  $(id).addEventListener('change',()=>{focoAutomatico=false})
  $('batch').onchange=()=>{areas();filter()}
  $('owner').onchange=$('phase').onchange=()=>{fileOptions();filter()}
  $('scope').onchange=()=>{fileOptions();filter()}
@@ -276,8 +280,16 @@ function showSelected(r){
  $('workspace').classList.remove('searching')
  tab('dialogue');show(r)
 }
+// A leitura da tela e a navegação limitam os resultados à cena temporariamente.
+let focoAutomatico=false
+function buscaAmpla(){
+ focoAutomatico=false
+ $('batch').value=$('owner').value=$('phase').value=$('state').value=''
+ areas()
+}
 function focusFile(r,onlyScene){
  clearTimeout(timer)
+ focoAutomatico=true
  $('owner').value=$('phase').value=$('state').value=$('q').value=''
  $('batch').value=board[r[1]].aba;areas();$('scope').value=board[r[1]].area
  fileOptions();$('fileFilter').value=r[1];sceneOptions()
