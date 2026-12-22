@@ -511,30 +511,30 @@ NPC_00_0278_0020_08_03 = Encerrada a etapa das preliminares na Academia Tsukumih
 NPC_00_0278_0020_08_04 = Repetindo. Encerrada a etapa das preliminares na Academia Tsukumihara. Os NPCs figurantes serão apagados agora.
 NPC_00_0278_0020_09 = Pois bem, a fase principal vai começar.|Desde a primeira rodada, vamos inovar proativamente em combates de alta performance.
 NPC_00_0278_0020_10 = Quanta palavra bonita pra se exibir...|Eu mereço os parabéns por dar ouvidos a um Mestre tão esquisito.
-NPC_00_0278_0020_100 = Parece que eu tô aqui todo compenetrado|admirando o jardim botânico, né?
-NPC_00_0278_0020_101 = Mas estes olhos só enxergam a linda garota em frente às flores.|Ah, quem será ela?!
+NPC_00_0278_0020_100 = Parece que eu estou apenas admirando|o jardim botânico, né?
+NPC_00_0278_0020_101 = Mas estes olhos só enxergam a linda garota em frente às flores. Ah, quem será ela?!
 NPC_00_0278_0020_102 = Não me diga...|Não vai me matar de inveja dizendo que conhece aquela beldade, vai?
 NPC_00_0278_0020_103 = No salão tem gente batendo o maior papo,|fazendo amizade e tudo mais...
 NPC_00_0278_0020_104 = Eu evito me envolver com os outros o máximo possível.|Porque depois dói.
 NPC_00_0278_0020_105 = Será que eles sabem?|Que são inimigos e vão ter que matar uns aos outros?
-NPC_00_0278_0020_106 = Deixa eu conferir o visual. Só porque é um mundo virtual...|Não, é justamente por ser um mundo virtual|que a aparência importa, né?
+NPC_00_0278_0020_106 = Deixa eu arrumar essa parte. E fazer assim...|Só porque é um mundo virtual... Não, é justamente por ser um mundo virtual que a aparência importa, né?
 NPC_00_0278_0020_107 = É só ajeitar o cabelo atrás da orelha, assim...|Ai, não fica bom de jeito nenhum!
 NPC_00_0278_0020_108 = Então... que tal usar o espelho do banheiro em vez da fonte?
 NPC_00_0278_0020_109 = Parece que ali na frente tem um jardim interno, um tal de jardim botânico. Senti uma carga e tanto de íons negativos.
 NPC_00_0278_0020_11 = Fizeram umas preliminares tão elaboradas, mas, pelo visto, quem passou pra fase principal nem é grande coisa.
-NPC_00_0278_0020_110 = Já vasculhei cada canto. Quer saber como é o jardim botânico?|É o seguinte...
+NPC_00_0278_0020_110 = Já vasculhei cada canto. Quer saber como é o jardim botânico? É o seguinte...
 NPC_00_0278_0020_111 = Bem, se ainda não foi investigar,|é melhor conferir com seus próprios olhos.
 NPC_00_0278_0020_112 = Ai, e agora? Ter que lutar com tantos|<ruby=Wizards>Magos</ruby> assim...|Já tô começando a passar mal.
 NPC_00_0278_0020_113 = Que coisa terrível. Não se esforce, é melhor desistir logo.|... Hihihi.
 NPC_00_0278_0020_114 = Hunf. De onde tirou que tem essa intimidade comigo?
 NPC_00_0278_0020_115 = Os participantes da Guerra do Santo Graal são inimigos. Eu e você também, é claro. Se entendeu, vá embora.
-NPC_00_0278_0020_116 = Ouvir as palavras do padre na cerimônia me fez cair na real de novo.|Todo mundo aqui é meu inimigo.
+NPC_00_0278_0020_116 = Ouvir as palavras do padre na cerimônia me fez cair na real de novo. Todo mundo aqui é meu inimigo.
 NPC_00_0278_0020_116_00 = Se entendeu, não venha puxar conversa comigo.|Veja se põe na cabeça que aqui é o campo de batalha|da Guerra do Santo Graal.
 NPC_00_0278_0020_118 = Hahaha! Os participantes parecem lixo daqui de cima!|Não acha?!
-NPC_00_0278_0020_119 = Meu Servo e eu logo vamos varrer do mapa|aquela gente lá embaixo.|Ou seja, é tudo lixo.
+NPC_00_0278_0020_119 = Meu Servo e eu logo vamos varrer do mapa|aquela gente lá embaixo. Ou seja, são todos lixo!
 NPC_00_0278_0020_11_00 = Eu acabo com essa gente num instante.|Hehe, mal posso esperar pela primeira rodada.
-NPC_00_0278_0020_12 = Com essa cara, parece que você precisa de alguém pra cuidar de você.|Que tal ser <honorific m=meu irmãozinho f=minha irmãzinha>?
-NPC_00_0278_0020_120 = É claro que sabe o que quero dizer com "varrer do mapa", não?|Quero dizer "matar".
+NPC_00_0278_0020_12 = Com essa cara, parece que você precisa de alguém pra|cuidar de você. Que tal ser <honorific m=meu irmãozinho f=minha irmãzinha>?
+NPC_00_0278_0020_120 = É claro que sabe o que quero dizer com "varrer do mapa", não? Quero dizer "matar".
 NPC_00_0278_0020_121 = <color=BLUE>Tohsaka Rin</color>, <color=BLUE>Rani VIII</color>...|Nenhum dos nomes cotados para a vitória|compareceu à cerimônia de abertura.
 NPC_00_0278_0020_121_00 = Que ar de superioridade... Que gente irritante.|Vou varrer esses <ruby=Wizards>Magos</ruby> arrogantes do mapa!
 NPC_00_0278_0020_123 = Estou rezando!
@@ -551,17 +551,17 @@ NPC_00_0278_0020_132 = Então todos aqui no salão conseguiram escapar|da Academ
 NPC_00_0278_0020_133 = Mas que caras mais despreocupadas.|Duvido muito que entendam o verdadeiro sentido desta luta.
 NPC_00_0278_0020_134 = Há 128 Mestres na fase principal.|Duvido muito que todos tenham comparecido à cerimônia de abertura.
 NPC_00_0278_0020_134_00 = Duvido que dê pra vencer sem nem ouvir|as regras básicas... Pelo visto, tem muito Mestre|por aí fingindo que tá tudo sob controle.
-NPC_00_0278_0020_136 = <ruby=Wizards>Magos</ruby> de primeiríssima linha reunidos em busca do Santo Graal.|Vendo assim, é um espetáculo, né?
-NPC_00_0278_0020_137 = Hehehe. Só de pensar em enfrentar esse pessoal, meus dedos já estalam de vontade.|Se eu não segurar com a outra mão, vai dar pra ouvir de longe!
+NPC_00_0278_0020_136 = <ruby=Wizards>Magos</ruby> de primeiríssima linha reunidos em busca do Santo Graal. Vendo assim, é um espetáculo, né?
+NPC_00_0278_0020_137 = Hehehe. Só de pensar em enfrentar esse pessoal, meus dedos já estalam de vontade. Se eu não segurar com a outra mão, vai dar pra ouvir de longe!
 NPC_00_0278_0020_138 = Veio tanta gente pra cerimônia de abertura, né?|... Só que todo mundo foi embora|num piscar de olhos.
 NPC_00_0278_0020_138_00 = São 128 participantes. Então também são 128 Servos.|Hehe, mal posso esperar pra enfrentar|os grandes nomes da história!
 NPC_00_0278_0020_14 = Cerimônia de abertura... Que coisa mais ridícula.|Desde quando a gente precisa de cerimônia|pra sair se matando?
-NPC_00_0278_0020_140 = Só quem vencer vai levar o Santo Graal,|a máquina onipotente capaz de realizar qualquer desejo, é?
+NPC_00_0278_0020_140 = Só quem vencer vai levar o Santo Graal, a máquina onipotente capaz de realizar qualquer desejo, é?
 NPC_00_0278_0020_141 = Isso quer dizer que todo mundo aqui tá no meu caminho...
 NPC_00_0278_0020_142 = Será que essa não é a minha chance?|Se eu jogar uma bomba aqui no salão,|já tiro um monte de gente do caminho de uma vez, né?
 NPC_00_0278_0020_143 = Será que o Santo Graal tá mesmo|com aquele padre suspeito, o tal de <color=BLUE>Kotomine</color>?
 NPC_00_0278_0020_143_00 = Então, então... é só dar um aperto nele,|fazer umas ameaças e tomar o Santo Graal à força?
-NPC_00_0278_0020_143_01 = ... Se bem que aquele padre tem uma cara de ser forte pra caramba.|Acho que o jeito é matar todos os participantes mesmo...!
+NPC_00_0278_0020_143_01 = ... Se bem que aquele padre tem uma cara de ser forte pra caramba. Acho que o jeito é matar todos os participantes mesmo...!
 NPC_00_0278_0020_145 = Hihihi, magnífico, magnífico!|Esta biblioteca é um tesouro de livros raros.|Uma verdadeira mina de ouro!
 NPC_00_0278_0020_146 = Provavelmente reuniram os dados de livros|do mundo inteiro pra montar este acervo.|Eu não esperava menos da SE.RA.PH, nem da Moon Cell!
 NPC_00_0278_0020_147 = Vou devorar romances proibidos e mangás fora de catálogo, um atrás do outro. Nem todo o tempo do mundo vai bastar!
@@ -577,7 +577,7 @@ NPC_00_0278_0020_154_00 = Conferir o visual é muito mais importante que a cerim
 NPC_00_0278_0020_156 = Qual é?!|Não venha falar comigo bem na hora que eu tô fazendo aquilo!
 NPC_00_0278_0020_157 = Opa?! Aqui é o banheiro masculino!|O que uma garota tá fazendo aqui?!
 NPC_00_0278_0020_159 = Ah, olha aí! Respingou na minha mão!
-NPC_00_0278_0020_16 = Não é óbvio? Só vim conferir quem está na disputa|e decidir o que vou fazer|pra dar um fim em cada um.
+NPC_00_0278_0020_16 = Não é óbvio? Só vim conferir quem está na disputa|e decidir o que vou fazer pra dar um fim em cada um.
 NPC_00_0278_0020_160 = ... Bom, a aparência dos participantes é só um avatar.|Se na verdade você for um garoto,|acho que tudo bem.
 NPC_00_0278_0020_161 = Mas que susto você me deu!|Por sua causa, respingou na minha mão!
 NPC_00_0278_0020_164 = É você mesma, <color=BLUE>meu amor</color>! Sou eu, <color=BLUE>seu querido</color>!
@@ -601,7 +601,7 @@ NPC_00_0278_0020_27 = Então esta é a SE.RA.PH...|Ainda não consigo acreditar 
 NPC_00_0278_0020_28 = Se isso existe, a história do Santo Graal que realiza qualquer desejo também deve ser verdade.
 NPC_00_0278_0020_29 = Guhihi, agora eu me animei!|Vou conseguir o Santo Graal e pedir juventude e vida eternas!
 NPC_00_0278_0020_30 = Depois de tantas e tantas tentativas e erros,|enfim cheguei até aqui...
-NPC_00_0278_0020_31 = A Guerra do Santo Graal, o ápice da carreira de um <ruby=Wizard>Mago</ruby>...|Ah, nem sei como descrever a emoção de estar neste palco!
+NPC_00_0278_0020_31 = A Guerra do Santo Graal, o ápice da carreira de um <ruby=Wizard>Mago</ruby>... Ah, nem sei como descrever a emoção de estar neste palco!
 NPC_00_0278_0020_32 = Procurei por toda parte e não vi nada que parecesse uma saída. Este espaço parece completamente fechado.
 NPC_00_0278_0020_33 = Só resta essa porta enorme... Aonde será que ela leva?
 NPC_00_0278_0020_34 = Você sabe?
@@ -612,14 +612,14 @@ NPC_00_0278_0020_38 = Ao todo, 128 participantes passaram nas preliminares e che
 NPC_00_0278_0020_39 = Pelo visto, nem todos estão aqui,|mas, olhando daqui, é bastante gente, né?
 NPC_00_0278_0020_40 = Ah! Você respondeu à minha pergunta com outra pergunta! Estragou tudo! Numa hora dessas, o certo é fingir que sabe e escolher "Sei"!
 NPC_00_0278_0020_41 = Vamos, vamos, faça de novo. Fale comigo mais uma vez!
-NPC_00_0278_0020_42 = Agora que entrei na Guerra do Santo Graal, vou vencer de qualquer maneira.|E com a maior pontuação da história.
+NPC_00_0278_0020_42 = Agora que entrei na Guerra do Santo Graal, vou vencer de qualquer maneira. E com a maior pontuação da história.
 NPC_00_0278_0020_43 = Que ambição, hein? Eu não dou a mínima pra pontuação. Ainda mais com tanto rival por aqui.
 NPC_00_0278_0020_43_00 = ... Droga! Ninguém me avisou que seriam 127 rivais!
 NPC_00_0278_0020_44 = Esse seu rosto é igual ao que você tem no mundo real?|Ou é um avatar?
 NPC_00_0278_0020_45 = Eu uso avatar, é claro.|Faço o maior sucesso no mundo real.|Acha mesmo que eu teria essa cara de figurante?
-NPC_00_0278_0020_46 = A Guerra do Santo Graal é praticamente uma lenda na internet.|Então é assim que ela é...|Como será o sistema de batalha?
-NPC_00_0278_0020_47 = Seja como for, aqui só tem gente que parece fraca e com a guarda baixa.|Essa... já é minha.
-NPC_00_0278_0020_48 = Mas ouvi dizer que todos os participantes são hackers de primeiríssima linha.|Eu... acho que tô com medo.
+NPC_00_0278_0020_46 = A Guerra do Santo Graal é praticamente uma lenda na internet. Então é assim que ela é... Como será o sistema de batalha?
+NPC_00_0278_0020_47 = Seja como for, aqui só tem gente que parece fraca e com a guarda baixa. Já consigo sentir a vitória.
+NPC_00_0278_0020_48 = Mas ouvi dizer que todos os participantes são hackers de primeiríssima linha. Eu... acho que tô com medo.
 NPC_00_0278_0020_49 = Hehehe. De primeiríssima linha? Estão falando de mim?|A participação de um Mestre famoso como eu é a prova de que esta batalha é pra valer.
 NPC_00_0278_0020_50 = Isto aqui tem toda a cara de uma loja,|mas não tem ninguém atendendo.
 NPC_00_0278_0020_51 = Não me diga... Será que dá pra pegar o que quiser de graça? Ei, você... faz o teste aí pra mim.
@@ -645,12 +645,12 @@ NPC_00_0278_0020_73 = É mesmo? Lembra de quê? Fingi que a gente se conhecia, m
 NPC_00_0278_0020_74 = Francamente, respondeu qualquer coisa.|Daqui pra frente, quando aparecerem opções,|escolha com sinceridade... Entendeu?
 NPC_00_0278_0020_75 = Ora, ora! Uma resposta sensata.|É a primeira vez que a gente se vê. Claro que não ia lembrar.
 NPC_00_0278_0020_76 = Eu só quis te testar. Daqui pra frente, quando aparecerem opções, continue escolhendo com sinceridade... Entendeu?
-NPC_00_0278_0020_77 = Nunca imaginei que tivessem apagado nossas lembranças e nos jogado|na Academia Tsukumihara pra disputar as preliminares...
+NPC_00_0278_0020_77 = Nunca imaginei que tivessem apagado nossas lembranças e nos jogado na Academia Tsukumihara pra disputar as preliminares...
 NPC_00_0278_0020_78 = Será que... querem que a gente ache que acordou,|mas, na verdade, o sonho é este mundo aqui?|Não é isso, né?
 NPC_00_0278_0020_79 = A água que escorre, cada gota que respinga...|Pensar que tudo isso é artificial...
 NPC_00_0278_0020_80 = SE.RA.PH, o mundo virtual.|Já tinha ouvido os boatos, mas...|olha só onde vim parar.
-NPC_00_0278_0020_81 = Olha, nem parece, mas eu sou uma hacker com a cabeça a prêmio|em dezenas de países e regiões, sabe?
-NPC_00_0278_0020_82 = Bom, aqui todo mundo é hacker, sabe?|Então nem é tão raro assim.|Tem muito hacker que é procurado pela polícia, sabe?
+NPC_00_0278_0020_81 = Olha, nem parece, mas eu sou uma hacker com a cabeça a prêmio em dezenas de países e regiões, sabe?
+NPC_00_0278_0020_82 = Bom, aqui todo mundo é hacker, não é?|Então nem é tão raro assim. Tem muito hacker que é procurado pela polícia, sabe?
 NPC_00_0278_0020_83 = Hum, esta é uma bela peça.|Um documento que parece ter grande valor histórico.
 NPC_00_0278_0020_84 = Só não faço a menor ideia do que é isso nem do que está fazendo em exposição aqui!
 NPC_00_0278_0020_85 = Quem diria que a vida na Academia Tsukumihara|era a etapa preliminar da Guerra do Santo Graal?
