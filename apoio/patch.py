@@ -1,9 +1,10 @@
 """Monta um patch de texto da demo a partir do pacote público do Fate Café."""
 from collections import Counter
+from contextlib import contextmanager
 from hashlib import sha256
 from pathlib import Path
 from urllib.request import Request, urlopen
-import io, json, os, re, struct, subprocess, tempfile, threading, zipfile, zlib
+import io, json, os, re, struct, subprocess, tempfile, threading, zipfile
 from originais import Locres, MAGIC
 from revisao import ler, referencias
 
@@ -11,7 +12,7 @@ NOME='Record-WindowsNoEditor_PTBR_P.pak'
 ASSET='Record/Content/Localization/Game/en/Game.locres'
 PAKS=Path('Record/Content/Paks')
 PUBLICO='0c0b95b459cd0c848af4f0bc3252eed91c5e6298e1240c1a8e4a7896885ae2a5'
-INSTALADOR='98053159b853c6c7be7838140985a01086a29cd565bd81bb7a7eb81f02239d32'
+ZIP_BASE='987c13fa39710eca4b98b2c19c5c53a4c7346a72507303b05794db57ed92996d'
 TEXTO_BASE='cce592f138171caf9d9ce72a35195a92f0ec25f073df3dbbd6c957fff9b9fb98'
 INTERFACE_RUBIS={
     "Record/Content/Record/UI/UMG/CutScene/WBP_HXCutScene_MessageWindow.uasset": "5eee9bd4bed59be5abebffce18a7e27d63f52d1bbd2679809eedd6d9097b21bd",
@@ -34,7 +35,7 @@ ANTIGOS={'bb8f6bcbad9d30a812d2ce489580f5d3177e82bfa069f7ea44795461cc27012e',
          'a3b4e3b83c66b98213dad2708812ce8576fe576ca5811a068fd2eb16833ff6ae',
          'd174b58d87a5652325d3e38204bd9591bd644440b2ac7b71e311bfb36ee89555',
          'a3af9f379d7f7175bcf909ff2dc09cb1f5bbf7f834fb4796e8107bd8d0480f05'}
-URL_BASE=f'https://assets.fatecafe.com/downloads/fate-extra-record/FateCafe_Record_Demo_{PUBLICO[:8]}.exe'
+URL_BASE=f'https://assets.fatecafe.com/downloads/fate-extra-record/FateCafe_Record_Demo_{PUBLICO[:8]}_manual.zip'
 URL_REPAK='https://github.com/trumank/repak/releases/download/v0.2.3/repak_cli-x86_64-pc-windows-msvc.zip'
 FERRAMENTA='fcd538e5994b9bb833622d425ae346f4e0692f02d4b0025114a559f9b6286022'
 ARTE='2efe178b30c2d9686527e02620a424a6578ebc866b2b9c161d3ab6faf41091b2'
@@ -55,16 +56,22 @@ def hash_arquivo(p):
     return sha(p.read_bytes())
 
 
-def salvar(p,b):
+def salvar(p,b,*,esperado=...):
     p.parent.mkdir(parents=True,exist_ok=True)
-    with tempfile.NamedTemporaryFile(dir=p.parent,delete=False) as f:
-        tmp=Path(f.name)
-        f.write(b)
-        f.flush()
-        os.fsync(f.fileno())
+    f=tempfile.NamedTemporaryFile(dir=p.parent,delete=False)
+    tmp=Path(f.name)
     try:
+        with f:
+            f.write(b)
+            f.flush()
+            os.fsync(f.fileno())
         exigir(hash_arquivo(tmp)==sha(b),'Falha ao verificar a gravação.')
-        tmp.replace(p)
+        if esperado is not ...:
+            exigir(hash_arquivo(p)==esperado,'O patch mudou durante a gravação. Confira a pasta do jogo.')
+        if esperado is None and os.name=='nt':
+            tmp.rename(p)  # No Windows, recusa um destino criado por outro programa.
+        else:
+            tmp.replace(p)
     finally:tmp.unlink(missing_ok=True)
 
 
@@ -81,22 +88,27 @@ def ferramentas(destino):
     repak=CACHE/'repak.exe'
     if hash_arquivo(repak)!=FERRAMENTA:
         payload=baixar(URL_REPAK,10_000_000,'6720d602144d75df477a99d5bedb6ea780997546afc335901d4937cafeaa73fa')
-        with zipfile.ZipFile(io.BytesIO(payload)) as z:
-            for nome in ('LICENSE-MIT','LICENSE-APACHE','repak.exe'):
-                salvar(CACHE/nome,z.read(nome))
+        try:
+            with zipfile.ZipFile(io.BytesIO(payload)) as z:
+                for nome in ('LICENSE-MIT','LICENSE-APACHE','repak.exe'):
+                    salvar(CACHE/nome,z.read(nome))
+        except (KeyError,zipfile.BadZipFile) as exc:
+            raise ValueError('O pacote do repak está incompleto. Tente novamente.') from exc
     exigir(hash_arquivo(repak)==FERRAMENTA,'Ferramenta inválida.')
     base=CACHE/f'base-{PUBLICO[:8]}.pak'
     if hash_arquivo(base)!=PUBLICO:
         if hash_arquivo(destino)==PUBLICO:
             buf=destino.read_bytes()
         else:
-            exe=baixar(URL_BASE,26_000_000,INSTALADOR)
-            # O recurso demo.gz tem tamanho prefixado pelo .NET. Não executar o instalador.
-            inicio=exe.find(b'\x1f\x8b\x08\x00\x00\x00\x00\x00')
-            exigir(inicio>=4,'Recurso demo.gz ausente no instalador.')
-            tamanho=struct.unpack_from('<I',exe,inicio-4)[0]
-            exigir(0<tamanho<=len(exe)-inicio,'Tamanho de demo.gz inválido.')
-            buf=zlib.decompress(exe[inicio:inicio+tamanho],31)
+            # O ZIP manual contém o PAK oficial e o guia. Só leia o PAK.
+            payload=baixar(URL_BASE,32_000_000,ZIP_BASE)
+            try:
+                with zipfile.ZipFile(io.BytesIO(payload)) as z:
+                    exigir(z.namelist().count(NOME)==1 and 0<z.getinfo(NOME).file_size<120_000_000,
+                           'O ZIP da demo não contém o patch esperado.')
+                    buf=z.read(NOME)
+            except zipfile.BadZipFile as exc:
+                raise ValueError('O ZIP da demo está danificado. Tente novamente.') from exc
         exigir(sha(buf)==PUBLICO,'A base da demo não confere.')
         salvar(base,buf)
     return repak,base
@@ -236,6 +248,24 @@ class TextosInstalados(dict):
     rubis=False
 
 
+def ler_registro(registro):
+    if not registro.exists():return {}
+    try:
+        estado=json.loads(registro.read_bytes())
+        if not isinstance(estado,dict):raise ValueError
+        for campo in ('atual','anterior','textos','base'):
+            if campo not in estado or (campo=='anterior' and estado[campo] is None):continue
+            if not isinstance(estado[campo],str) or not re.fullmatch('[a-f0-9]{64}',estado[campo]):
+                raise ValueError
+        for campo in ('gerados','com_rubis'):
+            itens=estado.get(campo,[])
+            if not isinstance(itens,list) or any(not isinstance(v,str) or not re.fullmatch('[a-f0-9]{64}',v) for v in itens):
+                raise ValueError
+        return estado
+    except ValueError as exc:
+        raise ValueError('Histórico do patch inválido. Preserve o arquivo '+str(registro)+' e peça ajuda à equipe.') from exc
+
+
 def textos_instalados(pasta=''):
     # Os builds do painel e do site usam V11 sem compressão. Nunca ler o PAK da Steam.
     pasta=pasta.strip().strip('"') or detectar()
@@ -243,7 +273,7 @@ def textos_instalados(pasta=''):
     try:
         arquivo=validar(Path(pasta))
         registro=historico(arquivo)
-        estado=json.loads(registro.read_bytes()) if registro.exists() else {}
+        estado=ler_registro(registro)
         digest=hash_arquivo(arquivo)
         if digest not in {PUBLICO,*ANTIGOS,*estado.get('gerados',[])}:return {}
         pak=arquivo.read_bytes()
@@ -253,7 +283,7 @@ def textos_instalados(pasta=''):
         loc=Locres(pak[inicio:inicio+tamanho])
         if len(loc.values)!=45812:return {}
         textos=TextosInstalados((k[1],t) for k,t in loc.values.items())
-        textos.rubis=digest==PUBLICO or (digest==estado.get('atual') and estado.get('base')==PUBLICO)
+        textos.rubis=digest==PUBLICO or digest in estado.get('com_rubis',[]) or (digest==estado.get('atual') and estado.get('base')==PUBLICO)
         return textos
     except (OSError,ValueError,struct.error):return {}
 
@@ -268,35 +298,86 @@ def trocar(destino,antes,conteudo):
     if conteudo is None:
         destino.unlink()
         return
-    try:
-        salvar(destino,conteudo)
-        exigir(hash_arquivo(destino)==sha(conteudo),'Falha ao conferir a instalação.')
-    except Exception:
-        if antes and hash_arquivo(destino)==sha(conteudo):salvar(destino,buf)
-        raise
+    salvar(destino,conteudo,esperado=antes)
+    exigir(hash_arquivo(destino)==sha(conteudo),'Falha ao conferir a instalação.')
+
+
+def trocar_e_registrar(destino,antes,conteudo,registro,estado):
+    # Guarde a volta no mesmo volume antes da troca. Se o disco encher,
+    # reverter não pode depender de conseguir escrever mais um PAK.
+    with tempfile.TemporaryDirectory(dir=destino.parent) as tmp:
+        copia=Path(tmp)/'anterior.tmp'
+        if antes:
+            salvar(copia,destino.read_bytes())
+            exigir(hash_arquivo(copia)==antes,'O patch mudou durante a operação.')
+        trocar(destino,antes,conteudo)
+        try:
+            salvar(registro,json.dumps(estado).encode())
+        except (OSError,ValueError):
+            exigir(hash_arquivo(destino)==(sha(conteudo) if conteudo is not None else None),
+                   'O pacote mudou em outro programa. Confira o backup antes de continuar.')
+            if antes:copia.replace(destino)
+            else:destino.unlink()
+            raise
+
+
+def lock_de_instalacao():
+    return bloquear(CACHE/'instalacao.lock','Outro painel está instalando ou restaurando o patch. Aguarde a conclusão.')
+
+
+@contextmanager
+def bloquear(arquivo,mensagem):
+    arquivo.parent.mkdir(parents=True,exist_ok=True)
+    with arquivo.open('a+b') as f:
+        if os.name!='nt':
+            import fcntl
+            try:fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            except BlockingIOError as exc:raise ValueError(mensagem) from exc
+            yield
+            return
+        import msvcrt
+        f.seek(0)
+        try:msvcrt.locking(f.fileno(),msvcrt.LK_NBLCK,1)
+        except OSError as exc:
+            raise ValueError(mensagem) from exc
+        try:yield
+        finally:
+            f.seek(0)
+            msvcrt.locking(f.fileno(),msvcrt.LK_UNLCK,1)
 
 
 def aplicar(acao,pasta,snapshot):
-    exigir(acao in ('instalar','restaurar'),'Ação desconhecida.')
     exigir(os.name=='nt','O instalador exige Windows.')
+    with lock_de_instalacao():
+        return aplicar_com_lock(acao,pasta,snapshot)
+
+
+def aplicar_com_lock(acao,pasta,snapshot):
+    exigir(acao in ('instalar','restaurar'),'Ação desconhecida.')
     raiz=Path(pasta.strip().strip('"') or detectar())
     exigir(raiz.is_absolute() and not raiz.drive.startswith('\\\\'),'Informe a pasta local do jogo.')
     destino=validar(raiz)
     jogo_fechado()
     registro=historico(destino)
-    estado=json.loads(registro.read_bytes()) if registro.exists() else {}
+    estado=ler_registro(registro)
     antes=hash_arquivo(destino)
     gerados=estado.get('gerados',[])
+    rubis=set(estado.get('com_rubis',[]))
+    if estado.get('base')==PUBLICO and antes and estado.get('atual')==antes:
+        rubis.add(antes)
     exigir(not antes or antes in {PUBLICO,*ANTIGOS,*gerados},'Patch desconhecido. O arquivo foi preservado.')
     if acao=='restaurar':
         exigir(antes and estado.get('atual')==antes and 'anterior' in estado,'Sem instalação deste painel para desfazer.')
         anterior=estado['anterior']
-        exigir(not anterior or re.fullmatch('[a-f0-9]{64}',anterior),'Histórico inválido.')
-        buf=(CACHE/'backups'/(anterior+'.bak')).read_bytes() if anterior else None
-        exigir(not anterior or sha(buf)==anterior,'Backup inválido.')
+        exigir(anterior is None or anterior in {PUBLICO,*ANTIGOS,*gerados},'Histórico inválido. Confira a versão anterior.')
+        if anterior:
+            backup=CACHE/'backups'/(anterior+'.bak')
+            exigir(hash_arquivo(backup)==anterior,'Backup ausente ou alterado. O patch atual foi preservado.')
+            buf=backup.read_bytes()
+            exigir(sha(buf)==anterior,'O backup mudou durante a leitura.')
+        else:buf=None
         jogo_fechado()
-        trocar(destino,antes,buf)
-        salvar(registro,json.dumps(dict(gerados=gerados)).encode())
+        trocar_e_registrar(destino,antes,buf,registro,dict(gerados=gerados,com_rubis=sorted(rubis)))
         return 'Versão anterior restaurada.' if anterior else 'Patch de teste removido. Inglês original restaurado.'
     pontos=ler()
     exigir(pontos==snapshot,'Há alterações externas. Reinicie o painel para compilar.')
@@ -305,14 +386,11 @@ def aplicar(acao,pasta,snapshot):
         return 'Esta revisão já está instalada · '+antes[:8]
     buf=compilar(destino,pontos)
     novo=sha(buf)
+    exigir(ler()==pontos,'Houve edições durante a compilação. Reabra o painel e confira as mudanças.')
+    exigir(hash_arquivo(destino)==antes,'O patch mudou enquanto você compilava. Confira a pasta do jogo.')
     if antes==novo:return 'Esta revisão já está instalada · '+novo[:8]
-    exigir(ler()==pontos,'Houve edições durante a compilação. Tente novamente.')
     validar(raiz)
     jogo_fechado()
-    trocar(destino,antes,buf)
-    try:
-        salvar(registro,json.dumps(dict(atual=novo,anterior=antes,base=PUBLICO,textos=assinatura,gerados=sorted(set(gerados+[novo])))).encode())
-    except (OSError,ValueError):
-        trocar(destino,novo,(CACHE/'backups'/(antes+'.bak')).read_bytes() if antes else None)
-        raise
+    trocar_e_registrar(destino,antes,buf,registro,dict(atual=novo,anterior=antes,base=PUBLICO,
+        textos=assinatura,gerados=sorted(set(gerados+[novo])),com_rubis=sorted(rubis|{novo})))
     return 'Instalado e verificado · '+novo[:8]+'. Abra a demo em inglês.'

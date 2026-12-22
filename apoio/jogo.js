@@ -215,7 +215,12 @@ $('pauseRead').onclick=()=>{
  ocrMessage(paused?'Leitura pausada':'Procurando fala…')
 }
 window.addEventListener('pagehide',()=>stopReading())
+function ocuparPainel(ocupado){
+ installing=ocupado
+ $('workspace').inert=ocupado
+}
 $('package').onclick=async()=>{
+ if(installing)return
  $('sendBox').hidden=true
  $('readerConfig').hidden=true;$('patchBox').hidden=!$('patchBox').hidden
  if(!$('gameFolder').value&&!$('patchBox').hidden){
@@ -235,7 +240,7 @@ async function runPatch(action){
  if(!folder){status.textContent='Indique a pasta que contém Record.exe.';return}
  if(!view.defaultView.confirm((action==='instalar'?'Recompilar e instalar para teste':'Desfazer a última instalação do painel')+' em '+folder+'?'))return
  if(capture)stopReading()
- installing=true
+ ocuparPainel(true)
  $('install').disabled=$('undoInstall').disabled=$('gameFolder').disabled=true
  status.textContent='Aguarde a verificação do pacote…'
  try{
@@ -251,7 +256,7 @@ async function runPatch(action){
    lexicon=null;if(cur)$('toggle').disabled=cur[6]===null;list();update()
   }
  }catch{status.textContent='Sem resposta. Confira o terminal e o arquivo antes de repetir.'}
- finally{installing=false;$('install').disabled=$('undoInstall').disabled=$('gameFolder').disabled=false}
+ finally{ocuparPainel(false);$('install').disabled=$('undoInstall').disabled=$('gameFolder').disabled=false}
 }
 $('install').onclick=()=>runPatch('instalar')
 $('undoInstall').onclick=()=>runPatch('restaurar')
@@ -266,8 +271,7 @@ $('updateMain').onclick=async()=>{
  preview=null
  if(dirty()||pending){state.textContent='Salve a fala antes de atualizar.';return}
  if(!view.defaultView.confirm('Trazer a main para a branch atual? Nenhuma revisão será publicada. Se houver novidades, o painel vai reiniciar.')){$('sendBox').hidden=true;return}
- installing=true
- $('workspace').inert=true
+ ocuparPainel(true)
  $('closeSend').disabled=true
  state.textContent='Consultando a main no GitHub…'
  let mudou=false
@@ -285,7 +289,7 @@ $('updateMain').onclick=async()=>{
   state.textContent=result.branch+' atualizada com a main ('+result.commit+'). '+message
  }catch{state.textContent='Sem resposta. Reinicie o painel e confira a branch no VS Code.'}
  finally{
-  if(!mudou){installing=false;$('workspace').inert=false;$('closeSend').disabled=false}
+  if(!mudou){ocuparPainel(false);$('closeSend').disabled=false}
  }
 }
 async function gitStep(send){
@@ -296,7 +300,7 @@ async function gitStep(send){
  $('sendBox').hidden=false
  if(dirty()||pending){state.textContent='Salve sua edição e clique em Enviar novamente.';$('sendDetails').hidden=true;return}
  if(send&&(!preview||!view.defaultView.confirm('Publicar a revisão em '+branch.value+' no GitHub?')))return
- installing=true
+ ocuparPainel(true)
  $('sendDetails').hidden=true
  state.textContent=send?'Publicando a revisão…':'Conferindo os arquivos…'
  try{
@@ -314,19 +318,21 @@ async function gitStep(send){
   }else{
    preview=result
    state.textContent=result.branch==='main'?'Troque “minha-revisao” pelo seu apelido e trecho. O painel cria a branch para você.':'O painel vai usar a sua branch atual.'
-   if(result.preparados?.length){
-    state.textContent='Inclui os arquivos preparados no VS Code e os commits da sua branch.'
+   if(result.reenvio){
+    state.textContent='Retomando o envio do commit salvo. Suas outras edições ficam no computador.'
+   }else if(result.preparados?.length){
+    state.textContent+=' Inclui os arquivos preparados no VS Code e os commits pendentes.'
     if(result.restantes.length)state.textContent+=' Ficam no computador as edições ainda não preparadas em '+result.restantes.join(', ')+'.'
    }
    branch.value=result.sugestao;branch.disabled=result.branch!=='main'
    $('gitFiles').replaceChildren(...result.arquivos.map(path=>{
     const li=view.createElement('li')
-    li.textContent=path+(result.preparados?.includes(path)?' · preparado':result.restantes?.includes(path)?' · só o commit anterior':'');return li
+    li.textContent=path+(result.preparados?.includes(path)?' · preparado':result.restantes?.includes(path)?' · só o commit anterior':result.novos.includes(path)?' · edição local':' · commit pendente');return li
    }))
    $('sendDetails').hidden=false
   }
  }catch{state.textContent='Sem resposta. Verifique a branch no VS Code antes de repetir.'}
- finally{installing=false}
+ finally{ocuparPainel(false)}
 }
 $('sendReview').onclick=()=>gitStep(false)
 $('publish').onclick=()=>gitStep(true)

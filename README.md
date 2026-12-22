@@ -64,7 +64,9 @@ Use **Ctrl+Shift+F** com um trecho curto. Cada linha contém uma chave, um espa�
 
 ## Revisão em equipe
 
-**Enviar revisão** funciona direto com os arquivos salvos. Se você já usou o botão **+** no VS Code, o painel inclui os arquivos preparados por inteiro e os commits da branch. As demais edições locais ficam para o próximo envio. Confira a lista antes de confirmar.
+**Enviar revisão** funciona direto com os arquivos salvos. Se você já usou o botão **+** no VS Code, o painel inclui os arquivos preparados por inteiro e os commits da branch. As demais edições locais ficam para o próximo envio. Confira a lista antes de confirmar. A prévia identifica os commits pendentes e as edições locais que vão entrar no próximo commit.
+
+Se a conexão cair durante o envio, continue na mesma branch. Abra **Enviar revisão** novamente e confira a lista. Se o painel já criou o commit com os arquivos preparados, ele tenta reenviar esse commit e mantém os outros rascunhos no computador. Caso outra pessoa tenha enviado mudanças para a mesma branch, salve seu trabalho e use **Git: Pull** no VS Code. Depois reabra o painel.
 
 - **Duas versões do mesmo arquivo** significa que você editou o arquivo depois de prepará-lo. Confira as diferenças no VS Code com **Ctrl+Shift+G**. Clique em **+** na versão em **Alterações** para incluir o arquivo inteiro ou use o VS Code para enviar apenas os trechos escolhidos.
 - **Mesclagem em andamento** significa que o Git ainda está juntando duas versões. Conclua a operação pelo VS Code e reabra o painel. É normal que o GitHub exiba arquivos vindos da main ao comparar um commit de mesclagem com a versão anterior da sua branch. Confira a aba **Files changed** do PR para ver o que a revisão acrescenta à main.

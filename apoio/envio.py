@@ -12,11 +12,18 @@ def git(*args):
     exe=shutil.which('git')
     if not exe:
         raise ValueError('Instale o Git e abra o clone da equipe.')
-    r=subprocess.run([exe,*args],cwd=ROOT,stdin=subprocess.DEVNULL,capture_output=True,
-        creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0),
-        env={**os.environ,'GIT_TERMINAL_PROMPT':'0','GCM_INTERACTIVE':'never'},
-        timeout=90)
+    try:
+        r=subprocess.run([exe,*args],cwd=ROOT,stdin=subprocess.DEVNULL,capture_output=True,
+            creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0),
+            env={**os.environ,'GIT_TERMINAL_PROMPT':'0','GCM_INTERACTIVE':'never'},
+            timeout=90)
+    except subprocess.TimeoutExpired as exc:
+        raise ValueError('O Git demorou para responder. Confira a conexão e o estado da branch no VS Code antes de repetir.') from exc
     if r.returncode:
+        if args[0]=='commit' and b'identity' in r.stderr.lower():
+            raise ValueError('Configure o nome e o e-mail do Git no VS Code antes de enviar. As edições continuam salvas.')
+        if args[0] in ('fetch','ls-remote'):
+            raise ValueError('Não consegui consultar o GitHub. Confira a internet e o acesso ao repositório no VS Code. Suas edições foram preservadas.')
         raise ValueError('O Git não conseguiu executar '+args[0]+'. Confira o clone, a conta e as permissões pelo VS Code.')
     return r.stdout.decode('utf8','replace').rstrip('\r\n')
 
@@ -79,11 +86,13 @@ def atualizar(snapshot):
     alvo=git('rev-parse','origin/main')
     base=git('merge-base',head,alvo)
     conferir()
-    if base==alvo:
-        return dict(branch=branch,mudou=False,commit=head[:8])
     permitidos={p for p,_,_ in snapshot.values()}
     if branch=='main' and head!=base:
         raise ValueError('A main tem commits locais. Confira o histórico pelo VS Code.')
+    if base==alvo:
+        if ler()!=snapshot:
+            raise ValueError('Os arquivos mudaram fora do painel. Reabra o painel antes de continuar.')
+        return dict(branch=branch,mudou=False,commit=head[:8])
     if head!=base:
         historico_seguro(base,head,permitidos)
         try:git('merge-tree','--write-tree',head,alvo)
@@ -95,6 +104,8 @@ def atualizar(snapshot):
     if locais & diff('--no-renames',base,alvo):
         raise ValueError('A main também mudou um arquivo que você editou. Salve sua revisão em um commit pelo VS Code e tente de novo.')
     conferir()
+    if diff('HEAD')!=locais or ler()!=snapshot:
+        raise ValueError('A revisão mudou durante a atualização. Reabra o painel para conferir as edições.')
     try:
         git('merge','--no-autostash','--no-edit','--ff-only' if head==base else '--no-ff',alvo)
     except ValueError as e:
@@ -102,10 +113,33 @@ def atualizar(snapshot):
     return dict(branch=branch,mudou=True,commit=git('rev-parse','--short','HEAD'))
 
 
+def remoto(branch):
+    ref='refs/heads/'+branch
+    linhas=git('ls-remote','--heads','origin',ref).splitlines()
+    return next((linha.split('\t')[0] for linha in linhas if linha.endswith('\t'+ref)),'')
+
+
+def pendentes(branch,head,base,publicado):
+    if not publicado:
+        return diff(base,head)
+    if publicado==head:
+        return set()
+    try:
+        ancestral=git('merge-base',publicado,head)
+    except ValueError:
+        ancestral=None
+    if ancestral!=publicado:
+        raise ValueError('Há commits de '+branch+' no GitHub que faltam nesta cópia. Salve suas edições, faça Pull dessa branch no VS Code e reabra o painel. Nada foi enviado.')
+    # Desconsidere o que chegou da main. Inclua também a reversão de uma
+    # alteração que já estava na branch remota, mas ainda não entrou na main.
+    comum=git('merge-base',publicado,'origin/main')
+    return diff(publicado,head) & (diff(base,head) | diff(comum,publicado))
+
+
 def verificar(snapshot):
     if not (ROOT/'.git').exists():
         raise ValueError('Abra o projeto clonado pelo Git. O ZIP permite revisar e instalar localmente.')
-    if git('remote','get-url','--push','--all','origin') not in ORIGENS:
+    if git('remote','get-url','--push','--all','origin') not in ORIGENS or git('remote','get-url','--all','origin') not in ORIGENS:
         raise ValueError('Envio pelo painel disponível apenas no clone oficial. Para forks use o VS Code.')
     branch=git('branch','--show-current')
     if branch!='main' and not branch.startswith('revisao/'):
@@ -132,19 +166,26 @@ def verificar(snapshot):
     # Verificar também commits intermediários, mesmo se algum arquivo tiver sido revertido.
     if head!=base:
         historico_seguro(base,head,permitidos)
-    anteriores=diff(base,'HEAD')
+    publicado=remoto(branch) if branch!='main' else ''
+    anteriores=pendentes(branch,head,base,publicado)
+    if anteriores-permitidos:
+        raise ValueError('O envio inclui arquivos fora da revisão. Confira o histórico no VS Code.')
     # Respeite a seleção já feita no VS Code. Os demais rascunhos ficam no disco.
-    novos=indice or locais
+    # Depois de um commit parcial, o Git limpa o índice. Se o push falhar,
+    # a próxima tentativa deve continuar deixando os rascunhos de fora.
+    reenvio=bool(anteriores and not indice and (ROOT/'.local'/'reenvio'/head).is_file())
+    novos=set() if reenvio else (indice or locais)
     restantes=locais-novos
     arquivos=sorted(anteriores|novos)
     if not arquivos:raise ValueError('Não há alterações de texto ou imagem para enviar.')
-    assinatura=sha256((head+branch+base).encode())
+    assinatura=sha256((head+branch+base+publicado).encode())
+    assinatura.update(b'reenvio' if reenvio else b'normal')
     assinatura.update(git('diff','--cached','--raw','--no-abbrev','--no-renames','-z').encode())
     for path in sorted(set(arquivos)|restantes):
         assinatura.update(path.encode())
         assinatura.update((ROOT/path).read_bytes())
     return dict(branch=branch,head=head,arquivos=arquivos,novos=sorted(novos),assinatura=assinatura.hexdigest(),
-                preparados=sorted(indice),restantes=sorted(restantes),
+                preparados=sorted(indice),restantes=sorted(restantes),reenvio=reenvio,
                 sugestao='revisao/minha-revisao-'+time.strftime('%m%d-%H%M%S') if branch=='main' else branch)
 
 
@@ -157,7 +198,7 @@ def enviar(snapshot,pedido):
         raise ValueError('Use um nome como revisao/ph-prologo-01.')
     git('check-ref-format','--branch',nome)
     if estado['branch']=='main':
-        if git('ls-remote','--heads','origin','refs/heads/'+nome):
+        if remoto(nome):
             raise ValueError('Essa branch já existe no GitHub. Escolha outro nome.')
         git('switch','-c',nome)
     elif nome!=estado['branch']:
@@ -168,6 +209,8 @@ def enviar(snapshot,pedido):
     indice=preparados()
     if indice!=set(estado['preparados']) or (indice & diff()):
         raise ValueError('A seleção do VS Code mudou. Confira a lista novamente.')
+    if ler()!=snapshot:
+        raise ValueError('A revisão mudou desde a prévia. Reabra o painel antes de enviar.')
     if estado['novos']:
         git('commit','--only','-m','Revisa textos de Fate/EXTRA Record · '+nome.split('/',1)[1],
             '--',*estado['novos'])
@@ -182,8 +225,21 @@ def enviar(snapshot,pedido):
             raise ValueError('O commit divergiu da prévia. Confira as alterações pelo VS Code.')
     elif commit!=estado['head']:
         raise ValueError('O commit mudou. Confira a revisão no VS Code.')
+    if git('rev-parse','refs/heads/'+nome)!=commit:
+        raise ValueError('A branch mudou. Confira a prévia antes de enviar.')
+    marcador=ROOT/'.local'/'reenvio'/commit
+    if estado['restantes']:
+        marcador.parent.mkdir(parents=True,exist_ok=True)
+        marcador.touch()
     try:
         git('push','--set-upstream','--no-follow-tags','origin','refs/heads/'+nome+':refs/heads/'+nome)
     except (ValueError,subprocess.TimeoutExpired) as e:
-        raise ValueError('O commit está salvo em '+nome+'. Confira a conta e o acesso pelo VS Code. Tente publicar a mesma branch sem forçar.') from e
-    return dict(link=REPO+'/tree/'+nome,commit=git('rev-parse','--short','HEAD'),restantes=estado['restantes'])
+        # Uma queda depois do recebimento pelo servidor também devolve erro.
+        try:confirmado=remoto(nome)==commit
+        except ValueError:confirmado=False
+        if not confirmado:
+            raise ValueError('O commit está salvo em '+nome+'. Confira a conexão e tente Enviar revisão novamente na mesma branch. Confira a lista antes de confirmar.') from e
+    if estado['restantes'] or estado['reenvio']:
+        try:marcador.unlink(missing_ok=True)
+        except OSError:pass  # O servidor já recebeu o commit.
+    return dict(link=REPO+'/tree/'+nome,commit=commit[:8],restantes=estado['restantes'])

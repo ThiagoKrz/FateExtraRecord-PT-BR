@@ -51,7 +51,7 @@ __TEMAS__
 <div class="row"><b>Patch de teste · Steam</b><button id="closePatch" class="push">Fechar</button></div>
 <p>Salve e feche a demo. A versão anterior ficará guardada.</p>
 <label>Pasta da demo<input id="gameFolder" placeholder="Pasta que contém Record.exe"></label>
-<details><summary>Downloads e imagens</summary><p>Na primeira vez, o painel baixa o repak do GitHub e, se preciso, a base do Fate Café. Os arquivos são verificados antes do uso. As imagens são as da versão publicada.</p></details>
+<details><summary>Downloads e imagens</summary><p>Na primeira vez, o painel baixa o repak do GitHub e, se preciso, o ZIP manual do Fate Café. Os arquivos são verificados antes do uso. As imagens são as da versão publicada.</p></details>
 <button id="install">Recompilar e instalar</button> <button id="undoInstall">Restaurar anterior</button>
 <p id="installState" role="status"></p></section>
 
@@ -239,7 +239,7 @@ function update(){
  }
 }
 async function save(){
- if(!cur||!dirty()||pending)return
+ if(!cur||!dirty()||pending||installing)return
  pending=true;$('pt').readOnly=true;update()
  try{
   let res=await fetch('/salvar',{method:'POST',headers:{...H,'Content-Type':'application/json'},body:JSON.stringify({id:cur[0],antes:cur[5],texto:$('pt').value})})
@@ -275,7 +275,9 @@ $('pattern').onclick=()=>{if(!dirty()||confirm('Substituir sua digitação pela 
 $('copy').onclick=async()=>{await view.defaultView.navigator.clipboard.writeText(cur[0]);msg('ID copiado.')}
 $('save').onclick=save
 window.onbeforeunload=e=>{if(dirty()||installing){e.preventDefault();e.returnValue=''}}
-function keys(e){if(e.key==='Escape'){dismiss();return}if(e.altKey&&['PageUp','PageDown'].includes(e.key)){e.preventDefault();moveLine(e.key==='PageDown'?1:-1);return}if(e.ctrlKey&&e.key.toLowerCase()==='s'){e.preventDefault();save()}if(e.altKey&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(e.key==='ArrowDown'?1:-1)}}
+function keys(e){
+ if(installing){if(e.ctrlKey&&e.key.toLowerCase()==='s')e.preventDefault();return}
+ if(e.key==='Escape'){dismiss();return}if(e.altKey&&['PageUp','PageDown'].includes(e.key)){e.preventDefault();moveLine(e.key==='PageDown'?1:-1);return}if(e.ctrlKey&&e.key.toLowerCase()==='s'){e.preventDefault();save()}if(e.altKey&&['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();step(e.key==='ArrowDown'?1:-1)}}
 document.addEventListener('keydown',keys)
 Promise.all(['/dados','/divisao'].map(path=>fetch(path,{headers:H}).then(x=>x.json()))).then(([rows,division])=>{
  board=division.arquivos;sheetUrl=division.url

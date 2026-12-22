@@ -1,4 +1,5 @@
 """Revisão local, restrita ao computador do revisor. Leitor, teste de patch e entrega de textos."""
+from contextlib import contextmanager
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import envio, planilha, patch, ocr, subprocess
@@ -14,6 +15,23 @@ TOKEN=secrets.token_hex(24)
 LOCK=threading.Lock()
 HASH={'ja':'0cd13fdf28bd88a9fbeaff6e9f77b9a76360f3f48db6e16d974b629c7e171064',
       'en':'ca0e90459c1509c375a943310c31019937687e63a57cda766e397e1492da60ac'}
+def versao():
+    arquivos=('painel.py','envio.py','revisao.py','patch.py','painel.html','jogo.js','simular.js','partida.js')
+    return tuple(hashlib.sha256((A/nome).read_bytes()).digest() for nome in arquivos)
+
+
+VERSAO=versao()
+
+
+@contextmanager
+def operacao():
+    # A trava da pasta também protege duas instâncias abertas pelo .cmd.
+    with LOCK, patch.bloquear(LOCAL/'painel.lock','Outra janela está trabalhando nesta pasta. Aguarde e tente novamente.'):
+        if versao()!=VERSAO:
+            raise ValueError('O painel foi atualizado em outra janela. Copie o texto pendente e reabra Abrir painel.cmd antes de continuar.')
+        yield
+
+
 def ler_json(p):
     return json.loads(p.read_bytes()) if p.exists() else {}
 def original(path):
@@ -195,7 +213,7 @@ class Handler(BaseHTTPRequestHandler):
             if not 0<size<150000:raise ValueError('Tamanho inválido.')
             obj=json.loads(self.rfile.read(size))
             if self.path=='/atualizar':
-                with LOCK:
+                with operacao():
                     resposta=envio.atualizar(pontos)
                     if resposta['mudou']:
                         self.server.reiniciar='--reiniciar' in sys.argv
@@ -205,13 +223,13 @@ class Handler(BaseHTTPRequestHandler):
                         return
                 return self.responder(json.dumps(resposta).encode())
             if self.path in ('/conferir','/publicar'):
-                with LOCK:
+                with operacao():
                     resposta=envio.verificar(pontos) if self.path=='/conferir' else envio.enviar(pontos,obj)
                 return self.responder(json.dumps(resposta).encode())
             if self.path in ('/instalar','/restaurar'):
                 if not patch.LOCK.acquire(blocking=False):raise ValueError('Outra instalação está em andamento.')
                 try:
-                    with LOCK:
+                    with operacao():
                         texto=patch.aplicar(self.path[1:],obj['pasta'],pontos)
                         atual=patch.textos_instalados(obj['pasta'])
                         for row in dados:
@@ -222,10 +240,15 @@ class Handler(BaseHTTPRequestHandler):
                         refs={r[0]:r[6] for r in dados if r[6] and r[1].startswith('Textos/')}
                     return self.responder(json.dumps({'texto':texto,'refs':refs,'interfaceRubis':getattr(atual,'rubis',False)}).encode(),z=True)
                 finally:patch.LOCK.release()
-            with LOCK:t=salvar(obj['id'],obj['antes'],obj['texto'])
+            with operacao():t=salvar(obj['id'],obj['antes'],obj['texto'])
             self.responder(json.dumps({'texto':t}).encode())
         except (OSError,ValueError,TypeError,KeyError,subprocess.SubprocessError,AttributeError) as exc:
-            self.responder(json.dumps({'erro':str(exc)}).encode(),status=409)
+            mensagem=str(exc)
+            if isinstance(exc,PermissionError):
+                mensagem='Acesso negado. Confira a permissão da pasta e se outro programa está usando o arquivo.'
+            elif isinstance(exc,OSError) and exc.errno==28:
+                mensagem='Faltou espaço em disco. Libere espaço antes de tentar novamente.'
+            self.responder(json.dumps({'erro':mensagem}).encode(),status=409)
 
 if __name__=='__main__':
     pontos,meta,dados,imagens=estado()

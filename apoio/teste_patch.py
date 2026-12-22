@@ -1,7 +1,7 @@
 """Testes isolados. Não acessam a Steam, a rede nem a conta do GitHub."""
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import gzip, shutil, unittest
+import io, shutil, unittest, zipfile
 from unittest.mock import patch as substituir
 import envio, ocr, patch
 
@@ -16,6 +16,14 @@ class TesteLocal(unittest.TestCase):
         mock=substituir.multiple(mod,**campos)
         mock.start()
         self.addCleanup(mock.stop)
+
+    def test_painel_em_duas_janelas(self):
+        import painel
+        self.trocar(painel,LOCAL=self.root)
+        with patch.bloquear(self.root/'painel.lock','ocupado'):
+            with self.assertRaisesRegex(ValueError,'Outra janela'),painel.operacao():pass
+        with painel.operacao():pass
+        with substituir.object(painel,'VERSAO',()), self.assertRaisesRegex(ValueError,'atualizado'), painel.operacao():pass
 
     def test_salvar_seletores_editados(self):
         import painel
@@ -54,8 +62,11 @@ class TesteLocal(unittest.TestCase):
         anterior=cache/f'base-{patch.sha(antiga)[:8]}.pak'
         anterior.write_bytes(antiga)
         self.trocar(patch,CACHE=cache,PUBLICO=patch.sha(nova),FERRAMENTA=patch.hash_arquivo(repak))
-        gz=gzip.compress(nova,mtime=0)
-        recurso=b'instalador'+patch.inteiro(len(gz))+gz+b'outros recursos'
+        pacote=io.BytesIO()
+        with zipfile.ZipFile(pacote,'w') as z:
+            z.writestr(patch.NOME,nova)
+            z.writestr('LEIA-ME.txt','instruções')
+        recurso=pacote.getvalue()
         with substituir.object(patch,'baixar',return_value=recurso) as baixar:
             _,base=patch.ferramentas(destino)
             self.assertEqual(base.read_bytes(),nova)
@@ -65,11 +76,11 @@ class TesteLocal(unittest.TestCase):
             base.unlink()
             destino.write_bytes(nova)
             patch.ferramentas(destino)
-            baixar.assert_called_once_with(patch.URL_BASE,26_000_000,patch.INSTALADOR)
+            baixar.assert_called_once_with(patch.URL_BASE,32_000_000,patch.ZIP_BASE)
             self.assertEqual(base.read_bytes(),nova)
             base.unlink()
             destino.unlink()
-            baixar.return_value=b'instalador sem pacote'
+            baixar.return_value=b'ZIP danificado'
             with self.assertRaises(ValueError):patch.ferramentas(destino)
             self.assertFalse(base.exists())
 
@@ -110,6 +121,79 @@ class TesteLocal(unittest.TestCase):
         rodar('restaurar')
         self.assertFalse(destino.exists())
 
+    def preparar_demo(self):
+        destino=self.root/patch.NOME
+        destino.write_bytes(b'base')
+        self.trocar(patch,CACHE=self.root/'cache',PUBLICO=patch.sha(b'base'),
+                    validar=lambda _:destino,jogo_fechado=lambda:None,
+                    ler=lambda:{},compilar=lambda *_:b'teste')
+        return destino,lambda acao='instalar':patch.aplicar(acao,str(self.root),{})
+
+    @unittest.skipUnless(patch.os.name=='nt','Instalação Windows')
+    def test_bloqueio_outro_painel(self):
+        destino,rodar=self.preparar_demo()
+        with patch.lock_de_instalacao(), self.assertRaisesRegex(ValueError,'Outro painel'):
+            rodar()
+        self.assertEqual(destino.read_bytes(),b'base')
+        rodar()
+        self.assertEqual(destino.read_bytes(),b'teste')
+
+    @unittest.skipUnless(patch.os.name=='nt','Instalação Windows')
+    def test_falha_do_historico(self):
+        destino,rodar=self.preparar_demo()
+        registro=patch.historico(destino)
+        original=patch.salvar
+        def falha(path,data,**kw):
+            if path==registro:raise OSError('sem espaço')
+            original(path,data,**kw)
+        with substituir.object(patch,'salvar',falha), self.assertRaises(OSError):
+            rodar()
+        self.assertEqual(destino.read_bytes(),b'base')
+        self.assertFalse(registro.exists())
+        rodar()
+        with substituir.object(patch,'salvar',falha), self.assertRaises(OSError):
+            rodar('restaurar')
+        self.assertEqual(destino.read_bytes(),b'teste')
+        self.assertEqual(patch.ler_registro(registro)['atual'],patch.hash_arquivo(destino))
+        rodar('restaurar')
+        self.assertEqual(destino.read_bytes(),b'base')
+        destino.unlink()
+        rodar()
+        with substituir.object(patch,'salvar',falha), self.assertRaises(OSError):
+            rodar('restaurar')
+        self.assertEqual(destino.read_bytes(),b'teste')
+        rodar('restaurar')
+        self.assertFalse(destino.exists())
+
+    @unittest.skipUnless(patch.os.name=='nt','Instalação Windows')
+    def test_patch_durante_compilacao(self):
+        destino,rodar=self.preparar_demo()
+        with substituir.object(patch,'jogo_fechado',side_effect=[None,ValueError('Feche a demo')]), self.assertRaisesRegex(ValueError,'Feche a demo'):
+            rodar()
+        with substituir.object(patch,'ler',side_effect=[{},dict(novo=1)]), self.assertRaisesRegex(ValueError,'edições'):
+            rodar()
+        self.assertEqual(destino.read_bytes(),b'base')
+        def externa(*args):
+            destino.write_bytes(b'externo')
+            return b'base'
+        with substituir.object(patch,'compilar',externa), self.assertRaisesRegex(ValueError,'patch mudou'):
+            rodar()
+        self.assertEqual(destino.read_bytes(),b'externo')
+
+    @unittest.skipUnless(patch.os.name=='nt','Instalação Windows')
+    def test_registro_e_backup_invalidos(self):
+        destino,rodar=self.preparar_demo()
+        rodar()
+        registro=patch.historico(destino)
+        arquivo=patch.CACHE/'backups'/(patch.PUBLICO+'.bak')
+        arquivo.write_bytes(b'corrompido')
+        with self.assertRaisesRegex(ValueError,'Backup'):rodar('restaurar')
+        for invalido in ('[','[]','{"gerados": null}','{"anterior": false}','{"base": []}'):
+            registro.write_text(invalido,'utf8')
+            with self.assertRaisesRegex(ValueError,'Histórico'):rodar()
+            self.assertEqual(patch.textos_instalados(str(self.root)),{})
+        self.assertEqual(destino.read_bytes(),b'teste')
+
     def repositorio_ph(self):
         repo=self.root/'equipe'
         repo.mkdir()
@@ -133,6 +217,79 @@ class TesteLocal(unittest.TestCase):
         git('push','-u','origin','main')
         git('switch','-c','revisao/PH')
         return repo,git,pontos,*caminhos
+
+    @unittest.skipUnless(shutil.which('git'),'Git indisponível')
+    def test_preview_pendentes_e_reversao(self):
+        repo,git,pontos,fala,faixa=self.repositorio_ph()
+        (repo/fala).write_text('primeira',encoding='utf8')
+        git('commit','-am','publicado')
+        git('push','-u','origin','revisao/PH')
+        with self.assertRaisesRegex(ValueError,'Não há alterações'):
+            envio.verificar(pontos())
+        (repo/faixa).write_text('segunda',encoding='utf8')
+        self.assertEqual(envio.verificar(pontos())['arquivos'],[faixa])
+        (repo/fala).write_text('base',encoding='utf8')
+        git('commit','-m','reverte','--',fala)
+        self.assertEqual(envio.verificar(pontos())['arquivos'],sorted([fala,faixa]))
+
+    @unittest.skipUnless(shutil.which('git'),'Git indisponível')
+    def test_remota_avancou_durante_previa(self):
+        repo,git,pontos,fala,faixa=self.repositorio_ph()
+        git('push','-u','origin','revisao/PH')
+        (repo/fala).write_text('rascunho',encoding='utf8')
+        git('add',fala)
+        pedido=envio.verificar(pontos())
+        outro=git('commit-tree','HEAD^{tree}','-p','HEAD','-m','outro computador')
+        git('push','origin',outro+':refs/heads/revisao/PH')
+        with self.assertRaisesRegex(ValueError,'Pull'):
+            envio.enviar(pontos(),pedido)
+        self.assertEqual(git('rev-parse','HEAD'),pedido['head'])
+        self.assertEqual(envio.preparados(),{fala})
+        self.assertEqual((repo/fala).read_text('utf8'),'rascunho')
+
+    @unittest.skipUnless(shutil.which('git'),'Git indisponível')
+    def test_envio_interrompido(self):
+        repo,git,pontos,fala,faixa=self.repositorio_ph()
+        (repo/fala).write_text('rascunho',encoding='utf8')
+        git('add',fala)
+        (repo/faixa).write_text('não enviar',encoding='utf8')
+        pedido=envio.verificar(pontos())
+        def falhar(*args):
+            if args[0]=='push':raise ValueError('sem rede')
+            return git(*args)
+        with substituir.object(envio,'git',falhar), self.assertRaisesRegex(ValueError,'commit está salvo'):
+            envio.enviar(pontos(),pedido)
+        commit=git('rev-parse','HEAD')
+        self.assertEqual(git('show','HEAD:'+fala),'rascunho')
+        def desconectar(*args):
+            valor=git(*args)
+            if args[0]=='push':raise ValueError('conexão caiu após o envio')
+            return valor
+        reenvio=envio.verificar(pontos())
+        self.assertTrue(reenvio['reenvio'])
+        self.assertEqual(reenvio['arquivos'],[fala])
+        self.assertEqual(reenvio['restantes'],[faixa])
+        with substituir.object(envio,'git',desconectar):
+            envio.enviar(pontos(),reenvio)
+        self.assertEqual(git('show','origin/revisao/PH:'+faixa),'base')
+        self.assertEqual((repo/faixa).read_text('utf8'),'não enviar')
+        self.assertEqual(envio.verificar(pontos())['novos'],[faixa])
+        self.assertEqual(git('rev-parse','HEAD'),commit)
+        self.assertEqual(envio.remoto('revisao/PH'),commit)
+
+    @unittest.skipUnless(shutil.which('git'),'Git indisponível')
+    def test_atualizacao_com_painel_desatualizado(self):
+        repo,git,pontos,fala,faixa=self.repositorio_ph()
+        antigo=pontos()
+        (repo/fala).write_text('editado no VS Code',encoding='utf8')
+        with self.assertRaisesRegex(ValueError,'fora do painel'):
+            envio.atualizar(antigo)
+        self.assertFalse(envio.atualizar(pontos())['mudou'])
+        self.assertEqual((repo/fala).read_text('utf8'),'editado no VS Code')
+        git('switch','main')
+        git('commit','-am','local na main')
+        with self.assertRaisesRegex(ValueError,'commits locais'):
+            envio.atualizar(pontos())
 
     @unittest.skipUnless(shutil.which('git'),'Git indisponível')
     def test_envio_selecao_vscode(self):
