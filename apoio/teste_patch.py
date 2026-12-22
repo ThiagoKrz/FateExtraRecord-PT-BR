@@ -110,6 +110,77 @@ class TesteLocal(unittest.TestCase):
         rodar('restaurar')
         self.assertFalse(destino.exists())
 
+    def repositorio_ph(self):
+        repo=self.root/'equipe'
+        repo.mkdir()
+        remoto=(self.root/'remoto.git').as_posix()
+        caminhos=['Textos/Prólogo.txt','Imagens/Faixa.txt']
+        def pontos():
+            return {path:(path,1,(repo/path).read_text('utf8')) for path in caminhos}
+        self.trocar(envio,ROOT=repo,ler=pontos,referencias=lambda _:None,ORIGENS={remoto})
+        git=envio.git
+        git('init','-b','main')
+        git('init','--bare','-b','main',remoto)
+        git('config','user.name','Teste local')
+        git('config','user.email','teste@example.invalid')
+        git('config','commit.gpgsign','false')
+        git('remote','add','origin',remoto)
+        for path in caminhos+['painel.py']:
+            (repo/path).parent.mkdir(exist_ok=True)
+            (repo/path).write_text('base',encoding='utf8')
+        git('add','.')
+        git('commit','-m','base')
+        git('push','-u','origin','main')
+        git('switch','-c','revisao/PH')
+        return repo,git,pontos,*caminhos
+
+    @unittest.skipUnless(shutil.which('git'),'Git indisponível')
+    def test_envio_selecao_vscode(self):
+        repo,git,pontos,fala,faixa=self.repositorio_ph()
+        (repo/fala).write_text('revisão',encoding='utf8')
+        (repo/faixa).write_text('rascunho',encoding='utf8')
+        git('add',fala)
+        (repo/fala).write_text('mais uma mudança',encoding='utf8')
+        with self.assertRaisesRegex(ValueError,'duas versões'):
+            envio.verificar(pontos())
+        self.assertEqual(git('show',':'+fala),'revisão')
+        git('add',fala)
+        (repo/'painel.py').write_text('fora',encoding='utf8')
+        git('add','painel.py')
+        with self.assertRaisesRegex(ValueError,'painel.py'):
+            envio.verificar(pontos())
+        git('restore','--staged','--worktree','painel.py')
+        estado=envio.verificar(pontos())
+        self.assertEqual(estado['arquivos'],[fala])
+        self.assertEqual(estado['restantes'],[faixa])
+        envio.enviar(pontos(),estado)
+        self.assertEqual(git('show','origin/revisao/PH:'+fala),'mais uma mudança')
+        self.assertEqual(git('show','origin/revisao/PH:'+faixa),'base')
+        self.assertEqual((repo/faixa).read_text('utf8'),'rascunho')
+        self.assertEqual(envio.diff(),{faixa})
+
+    @unittest.skipUnless(shutil.which('git'),'Git indisponível')
+    def test_envio_merge_ph(self):
+        repo,git,pontos,fala,faixa=self.repositorio_ph()
+        (repo/fala).write_text('revisão',encoding='utf8')
+        git('commit','-am','fala')
+        git('switch','main')
+        (repo/'painel.py').write_text('atualização',encoding='utf8')
+        git('commit','-am','painel')
+        git('push','origin','main')
+        git('switch','revisao/PH')
+        git('merge','--no-commit','origin/main')
+        with self.assertRaisesRegex(ValueError,'mesclagem em andamento'):
+            envio.verificar(pontos())
+        self.assertEqual(envio.preparados(),{'painel.py'})
+        (repo/faixa).write_text('nova revisão',encoding='utf8')
+        git('commit','-am','atualiza com a main e revisa')
+        self.assertEqual(envio.verificar(pontos())['arquivos'],sorted([fala,faixa]))
+        (repo/'painel.py').write_text('fora do escopo',encoding='utf8')
+        git('commit','-a','--amend','--no-edit')
+        with self.assertRaisesRegex(ValueError,'fora da revisão'):
+            envio.verificar(pontos())
+
     @unittest.skipUnless(shutil.which('git'),'Git indisponível')
     def test_atualizar_main(self):
         repo=self.root/'equipe'
@@ -200,8 +271,12 @@ class TesteLocal(unittest.TestCase):
         for frase in ('primeira','segunda'):
             p.write_text(frase,encoding='utf8')
             git('add',path)
-            with self.assertRaises(ValueError):envio.verificar(pontos())
-            git('restore','--staged',path)
+            pronto=envio.verificar(pontos())
+            self.assertEqual(pronto['preparados'],[path])
+            if frase=='primeira':
+                git('restore','--staged',path)
+                with self.assertRaisesRegex(ValueError,'lista novamente'):
+                    envio.enviar(pontos(),dict(branch='revisao/trecho',assinatura=pronto['assinatura']))
             estado=envio.verificar(pontos())
             self.assertEqual(estado['arquivos'],[path])
             pedido=dict(branch='revisao/trecho',assinatura='antiga')

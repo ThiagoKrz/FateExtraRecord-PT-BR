@@ -1,5 +1,6 @@
 """Entrega assistida de alterações de tradução no clone da equipe."""
 from hashlib import sha256
+from pathlib import Path
 import os, re, shutil, subprocess, time
 from revisao import ROOT, ler, referencias
 
@@ -21,18 +22,38 @@ def git(*args):
 
 
 def diff(*args):
-    return set(git('diff','--no-ext-diff','--name-only','-z',*args).split('\0'))-{''}
+    return set(git('diff','--no-ext-diff','--no-renames','--name-only','-z',*args).split('\0'))-{''}
+
+
+def conferir_operacao():
+    # Em um worktree, .git é um arquivo e os marcadores ficam no gitdir real.
+    pasta=Path(git('rev-parse','--absolute-git-dir'))
+    if git('ls-files','-u'):
+        raise ValueError('Há conflitos. No VS Code, abra Controle do Código-Fonte (Ctrl+Shift+G) e resolva os arquivos em conflito antes de continuar.')
+    if (pasta/'MERGE_HEAD').exists():
+        raise ValueError('Há uma mesclagem em andamento. No VS Code, abra Ctrl+Shift+G, confira as mudanças e conclua a mesclagem. Depois reabra o painel. Arquivos vindos da main também podem aparecer nessa lista.')
+    if any((pasta/flag).exists() for flag in ('CHERRY_PICK_HEAD','rebase-merge','rebase-apply','REVERT_HEAD','sequencer')):
+        raise ValueError('Há uma operação do Git em andamento. Conclua a operação no VS Code e reabra o painel.')
+
+
+def preparados():
+    return diff('--cached')
 
 
 def historico_seguro(base,head,permitidos):
-    # Uma sincronização limpa pode trazer código da main. Só aceitamos merges
-    # cujo segundo pai veio da main e cuja árvore é a integração sem edições.
+    # Compare o resultado com a integração calculada pelo Git. O VS Code pode
+    # incluir textos do revisor no commit que traz o painel da main.
     intervalo=base+'..'+head
     for commit in git('rev-list','--merges',intervalo).splitlines():
         pais=git('show','-s','--format=%P',commit).split()
-        if (len(pais)!=2 or git('merge-base',pais[1],'origin/main')!=pais[1]
-                or git('merge-tree','--write-tree',*pais)!=git('log','-1','--format=%T',commit)):
-            raise ValueError('Há uma mesclagem manual. Confira o histórico pelo VS Code.')
+        if len(pais)!=2 or git('merge-base',pais[1],'origin/main')!=pais[1]:
+            raise ValueError('Há uma mesclagem de outra branch. Confira o histórico pelo VS Code.')
+        try:
+            esperado=git('merge-tree','--write-tree',*pais)
+        except ValueError as err:
+            raise ValueError('A mesclagem exigiu resolver conflitos. Confira a revisão pelo VS Code.') from err
+        if diff(esperado,commit)-permitidos:
+            raise ValueError('A mesclagem contém mudanças fora da revisão. Confira o histórico pelo VS Code.')
     historico=set(git('log','--no-merges','--no-renames','-z','--format=','--name-only',intervalo).split('\0'))-{''}
     if historico-permitidos:
         raise ValueError('A branch contém outros tipos de alteração. Confira pelo VS Code.')
@@ -50,11 +71,9 @@ def atualizar(snapshot):
     def conferir():
         if git('branch','--show-current')!=branch or git('rev-parse','HEAD')!=head:
             raise ValueError('A branch mudou. Reinicie o painel antes de atualizar.')
-        if git('ls-files','-u') or any((ROOT/'.git'/flag).exists() for flag in
-                ('MERGE_HEAD','CHERRY_PICK_HEAD','rebase-merge','rebase-apply','REVERT_HEAD','sequencer')):
-            raise ValueError('Há uma operação do Git em andamento. Confira o VS Code.')
-        if diff('--cached'):
-            raise ValueError('Há arquivos preparados para commit. Finalize o commit no VS Code e tente de novo.')
+        conferir_operacao()
+        if preparados():
+            raise ValueError('Há arquivos preparados. Envie sua revisão primeiro ou use o botão − em Alterações Preparadas no VS Code para manter as edições fora do commit.')
     conferir()
     git('fetch','--no-tags','origin','refs/heads/main:refs/remotes/origin/main')
     alvo=git('rev-parse','origin/main')
@@ -91,11 +110,15 @@ def verificar(snapshot):
     branch=git('branch','--show-current')
     if branch!='main' and not branch.startswith('revisao/'):
         raise ValueError('Abra a main ou sua branch revisao/ no VS Code.')
-    if diff('--cached'):
-        raise ValueError('Há arquivos preparados no Git. Finalize essa alteração no VS Code primeiro.')
-    if git('ls-files','-u') or any((ROOT/'.git'/flag).exists() for flag in
-            ('MERGE_HEAD','CHERRY_PICK_HEAD','rebase-merge','rebase-apply','REVERT_HEAD')):
-        raise ValueError('Resolva os conflitos pelo VS Code.')
+    conferir_operacao()
+    indice=preparados()
+    permitidos={p for p,_,_ in snapshot.values()}
+    fora=indice-permitidos
+    if fora:
+        raise ValueError('Arquivo preparado fora da revisão: '+min(fora)+'. No VS Code (Ctrl+Shift+G), confira o arquivo e faça um commit separado. Nada foi enviado.')
+    parciais=indice & diff()
+    if parciais:
+        raise ValueError('Há duas versões de '+min(parciais)+'. No VS Code (Ctrl+Shift+G), confira as diferenças. Para enviar o arquivo inteiro, clique em + na versão em Alterações e tente de novo. Para enviar só uma parte, use o VS Code.')
     pontos=ler()
     referencias(pontos)
     if pontos!=snapshot:raise ValueError('Os textos mudaram fora do painel. Reinicie e confira a revisão.')
@@ -103,21 +126,25 @@ def verificar(snapshot):
     head=git('rev-parse','HEAD')
     if branch=='main' and head!=base:
         raise ValueError('Há commits locais na main. Separe as alterações pelo VS Code.')
-    permitidos={p for p,_,_ in pontos.values()}
-    novos=diff('HEAD')
-    if novos-permitidos:
+    locais=diff('HEAD')
+    if locais-permitidos or indice-locais:
         raise ValueError('Há arquivos alterados fora da tradução. Confira e separe as mudanças pelo VS Code.')
     # Verificar também commits intermediários, mesmo se algum arquivo tiver sido revertido.
     if head!=base:
         historico_seguro(base,head,permitidos)
     anteriores=diff(base,'HEAD')
+    # Respeite a seleção já feita no VS Code. Os demais rascunhos ficam no disco.
+    novos=indice or locais
+    restantes=locais-novos
     arquivos=sorted(anteriores|novos)
     if not arquivos:raise ValueError('Não há alterações de texto ou imagem para enviar.')
     assinatura=sha256((head+branch+base).encode())
-    for path in arquivos:
+    assinatura.update(git('diff','--cached','--raw','--no-abbrev','--no-renames','-z').encode())
+    for path in sorted(set(arquivos)|restantes):
         assinatura.update(path.encode())
         assinatura.update((ROOT/path).read_bytes())
     return dict(branch=branch,head=head,arquivos=arquivos,novos=sorted(novos),assinatura=assinatura.hexdigest(),
+                preparados=sorted(indice),restantes=sorted(restantes),
                 sugestao='revisao/minha-revisao-'+time.strftime('%m%d-%H%M%S') if branch=='main' else branch)
 
 
@@ -137,10 +164,14 @@ def enviar(snapshot,pedido):
         raise ValueError('Confirme a branch atual no VS Code.')
     if git('rev-parse','HEAD')!=estado['head'] or git('branch','--show-current')!=nome:
         raise ValueError('A branch mudou durante a preparação. Confira o Git.')
+    conferir_operacao()
+    indice=preparados()
+    if indice!=set(estado['preparados']) or (indice & diff()):
+        raise ValueError('A seleção do VS Code mudou. Confira a lista novamente.')
     if estado['novos']:
         git('commit','--only','-m','Revisa textos de Fate/EXTRA Record · '+nome.split('/',1)[1],
             '--',*estado['novos'])
-    if git('branch','--show-current')!=nome or diff('HEAD'):
+    if git('branch','--show-current')!=nome or diff('HEAD')!=set(estado['restantes']) or preparados():
         raise ValueError('A cópia mudou. Confira antes de enviar.')
     commit=git('rev-parse','HEAD')
     if git('remote','get-url','--push','--all','origin') not in ORIGENS or ler()!=snapshot:
@@ -155,4 +186,4 @@ def enviar(snapshot,pedido):
         git('push','--set-upstream','--no-follow-tags','origin','refs/heads/'+nome+':refs/heads/'+nome)
     except (ValueError,subprocess.TimeoutExpired) as e:
         raise ValueError('O commit está salvo em '+nome+'. Confira a conta e o acesso pelo VS Code. Tente publicar a mesma branch sem forçar.') from e
-    return dict(link=REPO+'/tree/'+nome,commit=git('rev-parse','--short','HEAD'))
+    return dict(link=REPO+'/tree/'+nome,commit=git('rev-parse','--short','HEAD'),restantes=estado['restantes'])

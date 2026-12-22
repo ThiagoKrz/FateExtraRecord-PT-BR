@@ -64,7 +64,12 @@ Use **Ctrl+Shift+F** com um trecho curto. Cada linha contém uma chave, um espa�
 
 ## Revisão em equipe
 
-O painel envia alterações de textos e rótulos no clone oficial. Confira o que alterou em **Controle do Código-Fonte** no VS Code. Para começar uma nova frente depois da integração, volte à main atualizada com a pasta limpa e reinicie o painel.
+**Enviar revisão** funciona direto com os arquivos salvos. Se você já usou o botão **+** no VS Code, o painel inclui os arquivos preparados por inteiro e os commits da branch. As demais edições locais ficam para o próximo envio. Confira a lista antes de confirmar.
+
+- **Duas versões do mesmo arquivo** significa que você editou o arquivo depois de prepará-lo. Confira as diferenças no VS Code com **Ctrl+Shift+G**. Clique em **+** na versão em **Alterações** para incluir o arquivo inteiro ou use o VS Code para enviar apenas os trechos escolhidos.
+- **Mesclagem em andamento** significa que o Git ainda está juntando duas versões. Conclua a operação pelo VS Code e reabra o painel. É normal que o GitHub exiba arquivos vindos da main ao comparar um commit de mesclagem com a versão anterior da sua branch. Confira a aba **Files changed** do PR para ver o que a revisão acrescenta à main.
+
+O painel envia alterações de textos e rótulos no clone oficial. Confira o que alterou em **Controle do Código-Fonte** no VS Code. Depois que seu PR for integrado, você pode ficar na mesma branch e usar **⋯ → Atualizar com a main**. Continue a revisão na nova aba e só use **Enviar revisão** quando tiver mudanças novas.
 
 ### Alternativa manual pelo Git
 

@@ -309,14 +309,19 @@ async function gitStep(send){
    a.href=result.link;a.textContent=result.link;a.target='_blank';a.rel='noopener noreferrer'
    state.textContent='Publicado · '+result.commit+'. Mande este link ao Thiago. '
    state.append(a)
+   if(result.restantes?.length)state.append(' Ainda há edições locais. Confira e envie quando terminar.')
    preview=null
   }else{
    preview=result
    state.textContent=result.branch==='main'?'Troque “minha-revisao” pelo seu apelido e trecho. O painel cria a branch para você.':'O painel vai usar a sua branch atual.'
+   if(result.preparados?.length){
+    state.textContent='Inclui os arquivos preparados no VS Code e os commits da sua branch.'
+    if(result.restantes.length)state.textContent+=' Ficam no computador as edições ainda não preparadas em '+result.restantes.join(', ')+'.'
+   }
    branch.value=result.sugestao;branch.disabled=result.branch!=='main'
    $('gitFiles').replaceChildren(...result.arquivos.map(path=>{
     const li=view.createElement('li')
-    li.textContent=path;return li
+    li.textContent=path+(result.preparados?.includes(path)?' · preparado':result.restantes?.includes(path)?' · só o commit anterior':'');return li
    }))
    $('sendDetails').hidden=false
   }
