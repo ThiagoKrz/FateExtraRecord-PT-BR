@@ -159,7 +159,7 @@ EVENT_01_03_25_0090 = Salvo raras exceções, a porta da capela permanece fechad
 EVENT_01_03_25_0100 = Ao fundo da capela há um elevador|que leva ao Coliseu, palco da Batalha Decisiva...
 EVENT_01_03_25_0110 = Na manhã do sétimo dia, os dois adversários|e seus respectivos Servos se reúnem aqui|e seguem para o local da batalha.
 EVENT_01_03_25_0110_00 = A propósito, não há imagens de culto na capela.|A rigor, isto aqui nem sequer é uma igreja.|É um espaço que acolhe todas as religiões.
-EVENT_01_03_25_0120 = ... De minha parte, é tudo. Aproveite bem seu tempo aqui na base|e prepare-se para a Batalha Decisiva que se aproxima.
+EVENT_01_03_25_0120 = ... De minha parte, é tudo.|Aproveite bem seu tempo aqui na base e prepare-se para a Batalha Decisiva que se aproxima.
 EVENT_01_03_26_0010 = O que houve?|Precisa que eu lhe explique as instalações outra vez?
 EVENT_01_03_26_0020 = Por favor.<Voice=SC_PLYR_EVENT_01_03_26_0020_A>|Já entendi.<Voice=SC_PLYR_EVENT_01_03_26_0020_B>
 EVENT_01_03_27_0010 = Entendo. Se precisar de uma explicação,|fale comigo de novo.
@@ -175,11 +175,11 @@ EVENT_01_03_28_0090 = Salvo raras exceções, a porta da capela permanece fechad
 EVENT_01_03_28_0100 = Ao fundo da capela há um elevador|que leva ao Coliseu, palco da Batalha Decisiva...
 EVENT_01_03_28_0110 = Na manhã do sétimo dia, os dois adversários|e seus respectivos Servos se reúnem aqui|e seguem para o local da batalha.
 EVENT_01_03_28_0110_00 = A propósito, não há imagens de culto na capela.|A rigor, isto aqui nem sequer é uma igreja.|É um espaço que acolhe todas as religiões.
-EVENT_01_03_28_0120 = ... De minha parte, é tudo. Aproveite bem seu tempo aqui na base|e prepare-se para a Batalha Decisiva que se aproxima.
+EVENT_01_03_28_0120 = ... De minha parte, é tudo.|Aproveite bem seu tempo aqui na base e prepare-se para a Batalha Decisiva que se aproxima.
 EVENT_01_03_30_0010 = Já temos em mãos a primeira chave necessária|para participar da Batalha Decisiva.
 EVENT_01_03_30_0011 = Já conseguimos a primeira chave de que precisamos|pra disputar a Batalha Decisiva.
 EVENT_01_03_30_0012 = Já conseguimos a primeira chave!
-EVENT_01_03_30_0020 = Hoje, exploremos a Arena|sem maiores preocupações.
+EVENT_01_03_30_0020 = Hoje, exploremos a Arena sem maiores preocupações.
 EVENT_01_03_30_0021 = Hoje vamos aproveitar a Arena só pra treinar.
 EVENT_01_03_30_0022 = Hoje vamos passear pela Arena|na maior tranquilidade, como se fosse uma excursão!
 EVENT_01_03_31_0010 = Ainda não obtivemos a primeira chave necessária|para participar da Batalha Decisiva...
@@ -256,7 +256,7 @@ EVENT_01_03_43_0031 = Na minha opinião, combate exige calma e humildade.|Nisso,
 EVENT_01_03_43_0032 = Ele precisa viver se gabando de que é forte.|Se não se põe acima dos outros, perde a confiança.|No fundo, ainda é uma criança.
 EVENT_01_03_43_0040 = Façamos o rapaz provar uma derrota esmagadora. Uma boa lição só lhe fará bem.
 EVENT_01_03_43_0041 = Você e <color=BLUE>Matou Shinji</color> são mesmo opostos.|Vamos mostrar a ele quem merece vencer como Mestre.
-EVENT_01_03_43_0042 = Se é campeão de videogame|ou sopa de milho, não sei.|Mas é bem desse jeitinho que se abre uma brecha.
+EVENT_01_03_43_0042 = Se é campeão de videogame ou sopa de milho, não sei.|Mas é bem desse jeitinho que se abre uma brecha.
 EVENT_01_03_43_0050 = É verdade. O <color=BLUE>Shinji</color> me subestima tanto|que nem se dá ao trabalho de manter a guarda.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
 EVENT_01_03_43_0052 = Brecha...<keywait>||O <color=BLUE>Shinji</color> me subestima tanto|que nem se dá ao trabalho de manter a guarda.<keywait>||Talvez a minha única chance de vencer|seja aproveitar esse descuido.
 EVENT_01_03_43_0060 = Umu. Sua derrota seria a minha.|Cumpra seu dever como <honorific m=Mestre f=Mestra> e não manche|meu glorioso histórico de batalhas.

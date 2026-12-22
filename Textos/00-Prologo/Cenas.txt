@@ -144,7 +144,7 @@ SCENE_00_0200_0060 = Toc. Sinto um empurrão no peito, sem aviso.<keywait>||Foi 
 SCENE_00_0200_0100 = <color=BLUE>Touma</color> pisa nos meus dedos sem piedade.<keywait>||Sinto a dor atravessá-los.<page>Uma dor que queima.<keywait>||Ele pisa de propósito. A dor é maior do que eu poderia imaginar.|Mas pouco a pouco, até essa sensação desaparece.
 SCENE_00_0200_0130 = O céu se afasta.|Meu corpo cai sem parar.<keywait>||Por mais que eu estendesse a mão, já não havia...|nada a que me agarrar.
 SCENE_00_0260_0010 = <Voice=SC_SCENE_00_0260_0010><center>... O que foi isso? Acho que tive um sonho|<center>em que faltava alguma coisa.
-SCENE_00_0260_0020 = Acordei. Aqui é... a enfermaria da escola?<keywait>||O que estou fazendo aqui? Ainda com a cabeça|meio confusa, tento pôr as lembranças em ordem.<page>De repente, uma cena após a outra me vem à cabeça.<page>A escola desmoronando, os bonecos que me atacaram|e a figura misteriosa que veio me salvar...<page>Claro que foi um sonho. É o que faz sentido.|Mas...<keywait>||Essas imagens são reais demais|para terem sido só um sonho...
+SCENE_00_0260_0020 = Acordei. Aqui é... a enfermaria da escola?<keywait>||O que estou fazendo aqui? Ainda com a cabeça|meio confusa, tento pôr as lembranças em ordem.<page>De repente, uma cena após a outra me vem à cabeça.<page>A escola desmoronando, os bonecos que me atacaram|e a figura misteriosa que veio me salvar...<page>Claro que foi um sonho. É o que faz sentido.|Mas...<keywait>||Essas imagens são reais demais para terem sido só um sonho...
 SCENE_00_0260_0030 = Enfim despertou.
 SCENE_00_0260_0031 = Ora, ora. Até que enfim acordou.
 SCENE_00_0260_0032 = Bom dia, meu amo!

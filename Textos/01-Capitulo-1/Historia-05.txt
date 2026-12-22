@@ -302,7 +302,7 @@ EVENT_01_05_47_0031 = É ousado o bastante pra andar com o Servo à vista de tod
 EVENT_01_05_47_0032 = Anda com o Servo à vista de todo mundo|e ainda tem a ousadia de revelar o nome dele.|Isso é que é ter porte de rei...
 EVENT_01_05_47_0040 = Naturalmente, não se compara|à majestade que me é própria.
 EVENT_01_05_47_0041 = Talvez um dia a gente tenha que encará-lo...|Se der pra evitar, melhor.
-EVENT_01_05_47_0042 = Pode soar exagerado,|mas peço que leve isso a sério.|Tenho um faro especial pra quem manda em cada época.
+EVENT_01_05_47_0042 = Pode soar exagerado, mas peço que leve isso a sério.|Tenho um faro especial pra quem manda em cada época.
 EVENT_01_05_47_0050 = A <color=BLUE><SERVANT_rank></color> ergue o queixo, toda cheia de si.<keywait>||Não entendo por que quis competir justo nisso,|mas a <color=BLUE><SERVANT_rank></color> tem ideias bem firmes sobre o que é ser rei.<keywait>||Talvez isso tenha a ver|com o passado dela como Espírito Heroico.
 EVENT_01_05_47_0051 = Faço que sim com a cabeça ao ouvir o <color=BLUE><servant_rank></color>.<keywait>||Desde que o conheci naquela escola,|<color=BLUE>Leo</color> já tinha uma presença quase estranha.<keywait>||Pelo visto, todo Mestre na Guerra do Santo Graal é inimigo.|Mas agora não consigo me ver enfrentando <color=BLUE>Leo</color>|e saindo com a vitória.
 EVENT_01_05_47_0052 = Um faro especial pra quem manda em cada época, é?<keywait>||A <color=BLUE><servant_rank></color> até parece se orgulhar disso,|mas de que tipo de faro ela está falando?<keywait>||Talvez o que a <color=BLUE><servant_rank></color> disse tenha a ver|com o passado dela como Espírito Heroico.

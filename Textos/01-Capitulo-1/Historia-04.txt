@@ -326,7 +326,7 @@ EVENT_01_04_90_0020 = A <color=BLUE><servant_rank></color> abre um sorriso ao ve
 EVENT_01_04_90_0021 = O <color=BLUE><servant_rank></color> olha pra cama com um sorriso satisfeito.<keywait>||Dormiu na cadeira sem reclamar até agora. Será que também estava querendo uma cama?
 EVENT_01_04_90_0022 = A <color=BLUE><servant_rank></color> faz bico ao dizer isso.<keywait>||Com duas camas, ela finalmente vai poder parar de dormir em pé.|Era pra estar feliz, não era?<keywait>||Além disso...|mesmo que ainda houvesse uma cama só, eu não ia dividir a cama com ela.
 EVENT_01_04_90_0031 = No campo de batalha, descansar também é uma missão.|Que guerreiro não fica contente|de poder recuperar as forças?
-EVENT_01_04_90_0031_00 = Aos poucos, transforme este My Room|numa oficina de mago|à altura do campo de batalha.
+EVENT_01_04_90_0031_00 = Aos poucos, transforme este My Room|numa oficina de mago à altura do campo de batalha.
 EVENT_01_04_90_0031_01 = Apesar do sorriso, <color=BLUE><servant_rank></color> fala num tom de absoluta seriedade.<keywait>||Como guerreiro, ele parece ter uma opinião muito clara sobre como o My Room deve ser.<keywait>||E o que eu digo a ele é...
 EVENT_01_04_90_0032 = Ah, que frieza!|Eu adoro gente tsundere,|mas bem que podia caprichar um pouco mais no dere.
 EVENT_01_04_90_0032_00 = Com uma cama só, vai que a gente acabava|dormindo junto sem querer, né?|Com duas, as chances despencam...
@@ -345,7 +345,7 @@ EVENT_01_04_91_0031 = O <color=BLUE><servant_rank></color> diz isso e dá de omb
 EVENT_01_04_91_0031_00 = Um quarto estiloso, é?|Se servir pra guerra, tudo bem.|Mas não soa meio pose?
 EVENT_01_04_91_0031_01 = Bom, o quarto é seu.|Pode deixar com um ar sombrio ou bem pop,|como preferir.
 EVENT_01_04_91_0031_02 = O <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||Como Servo, ele sempre faz questão de me dar a palavra final por eu ser <honorific m=Mestre f=Mestra>.<keywait>||Mas o quarto é tão dele quanto meu.|Já que moramos juntos, será que não tem nada que ele queira?
-EVENT_01_04_92_0010 = Hum? Já está falando dormindo,|e nem se deitou?
+EVENT_01_04_92_0010 = Hum? Já está falando dormindo, e nem se deitou?
 EVENT_01_04_92_0011 = Hum. Agradeço, mas...|Não está dizendo isso só por minha causa, está?
 EVENT_01_04_92_0012 = Ah! Q-quase sentei sem pensar.|Mas eu não sou cachorro, viu?
 EVENT_01_04_92_0020 = Temos duas camas.|Não há por que dividir uma só.|Deixe para falar disparates quando dormir.

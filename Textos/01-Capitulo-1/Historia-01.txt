@@ -4,8 +4,8 @@ EVENT_01_01_01_0030 = Gira a roda do destino.
 EVENT_01_01_01_0040 = Tu, <honorific m=o mais fraco f=a mais fraca> de todos, forja tua espada.
 EVENT_01_01_01_0050 = Para mostrar o teu valor, cultivado ao longo dessa vida.
 EVENT_01_01_01_0060 = Sento na cama e ergo a cabeça.<keywait>||Diante de mim, o mesmo quarto sem graça|que vi antes de dormir.
-EVENT_01_01_01_0070 = Pelo visto, nada do que aconteceu até ontem foi sonho.<keywait>||Então, aquela garota de vermelho|que conheci ontem...|A <color=BLUE><servant_rank></color> também...
-EVENT_01_01_01_0071 = Pelo visto, nada do que aconteceu até ontem foi sonho.<keywait>||Então, aquele rapaz de vermelho|que conheci ontem...|O <color=BLUE><servant_rank></color> também...
+EVENT_01_01_01_0070 = Pelo visto, nada do que aconteceu até ontem foi sonho.<keywait>||Então, aquela garota de vermelho que conheci ontem...|A <color=BLUE><servant_rank></color> também...
+EVENT_01_01_01_0071 = Pelo visto, nada do que aconteceu até ontem foi sonho.<keywait>||Então, aquele rapaz de vermelho que conheci ontem...|O <color=BLUE><servant_rank></color> também...
 EVENT_01_01_01_0072 = Pelo visto, nada do que aconteceu até ontem foi sonho.<keywait>||Então, aquela mulher com orelhas de bicho|que conheci ontem...|A <color=BLUE><servant_rank></color> também...
 EVENT_01_01_02_0010 = Despertou, <honorific m=Mestre f=Mestra>?|Vejo que conseguiu dormir um pouco.
 EVENT_01_01_02_0011 = Acordou, <honorific m=Mestre f=Mestra>?|Pelo visto, conseguiu dormir um pouco.
@@ -231,7 +231,7 @@ EVENT_01_01_41_0010 = Umu. Então, dancemos <honorific m=juntos f=juntas>!
 EVENT_01_01_41_0011 = Muito bem. Mostre mais uma vez|do que é capaz como <honorific m=Mestre f=Mestra>.
 EVENT_01_01_41_0012 = Entendido!|Então vou mostrar meu poder mais uma vez!
 EVENT_01_01_42_0010 = Antes de apresentar minha dança,|explicarei mais uma vez como funciona o combate.
-EVENT_01_01_42_0011 = Antes da luta, vou explicar como o combate funciona.|Imagino que dispense a ajuda,|mas é melhor prevenir.
+EVENT_01_01_42_0011 = Antes da luta, vou explicar como o combate funciona.|Imagino que dispense a ajuda, mas é melhor prevenir.
 EVENT_01_01_42_0012 = Antes da batalha, que tal um tutorial rapidinho|sobre como enfrentar o inimigo?
 EVENT_01_01_42_0020 = Na Guerra do Santo Graal, os Servos lutam|sob as <color=RED>ordens</color> <color=RED>de seus Mestres</color>.|E, como <honorific m=Mestre f=Mestra>, é você quem rege a batalha.
 EVENT_01_01_42_0021 = Na Guerra do Santo Graal, os Servos lutam seguindo <color=RED>as ordens</color> <color=RED>de seus Mestres</color>.|Como <honorific m=Mestre f=Mestra>, é você quem comanda.
@@ -339,7 +339,7 @@ EVENT_01_01_55_0022_03 = Já tô perdendo a concentração. E, se a gente contin
 EVENT_01_01_55_0030 = Já que viemos até aqui, por que não derrotamos mais alguns inimigos para subir de nível?
 EVENT_01_01_55_0031 = Só vamos voltar à igreja depois que você chegar ao nível 3.|Entendido?
 EVENT_01_01_55_0031_00 = Hum? Já vai voltar à igreja?
-EVENT_01_01_55_0031_01 = Acabamos de chegar à Arena.|Que tal avançar mais um pouco|antes de voltar à igreja?
+EVENT_01_01_55_0031_01 = Acabamos de chegar à Arena.|Que tal avançar mais um pouco antes de voltar à igreja?
 EVENT_01_01_55_0031_02 = <honorific m=Mestre f=Mestra>, vai seguir em frente assim mesmo?
 EVENT_01_01_55_0031_03 = Que tal voltar à igreja por hoje e descansar um pouco? Podemos explorar o resto do caminho amanhã.
 EVENT_01_01_55_0040 = Hum? Não me diga que já pretende voltar à base!
@@ -480,7 +480,7 @@ EVENT_01_01_76_0020 = Umu! Decidi que vou chamar você de <color=RED>Maestro</co
 EVENT_01_01_76_0022 = Isso mesmo! Pra conhecer melhor a sua parceira,|vamos abrir a nossa sessão de perguntas e respostas!
 EVENT_01_01_76_0030 = Significa que é você quem extrai música de mim,|de mim, que desperto a inveja até das Musas.|E então? Não tem uma bela sonoridade?
 EVENT_01_01_76_0032 = Do meu anime favorito aos meus segredos de beleza,|vou responder a tudinho!|Nenhuma pergunta é proibida!
-EVENT_01_01_76_0050 = A <color=BLUE>Saber</color> abre um sorriso radiante.<keywait>||Ela costuma ter um ar meio distante,|mas também sabe sorrir assim...<keywait>||Talvez ela tenha um lado que ainda não me mostrou.|Afinal, faz tão pouco tempo|que a gente se conhece.
+EVENT_01_01_76_0050 = A <color=BLUE>Saber</color> abre um sorriso radiante.<keywait>||Ela costuma ter um ar meio distante,|mas também sabe sorrir assim...<keywait>||Talvez ela tenha um lado que ainda não me mostrou.|Afinal, faz tão pouco tempo que a gente se conhece.
 EVENT_01_01_76_0050_00 = Pensando bem, só me preocupei comigo até agora e mal parei pra pensar nela.<keywait>||Se ela é um Espírito Heroico, uma heroína do passado|que gravou seu nome na história da humanidade,|em que época viveu? Que tipo de pessoa era?
 EVENT_01_01_76_0051 = O <color=BLUE><servant_rank></color> me olha com ternura.<keywait>||Pensando bem, só me preocupei comigo até agora|e mal parei pra pensar nele.<keywait>||Se ele é um Espírito Heroico, um herói do passado,|em que época viveu? Que tipo de pessoa era?
 EVENT_01_01_76_0052 = Os olhos da <color=BLUE><servant_rank></color> brilham.<keywait>||Ela fala de tudo com a maior naturalidade...<keywait>||Mas, se posso perguntar qualquer coisa,|tem algo que quero saber mais do que o anime favorito dela|ou seus segredos de beleza.

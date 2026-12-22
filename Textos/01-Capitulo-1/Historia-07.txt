@@ -24,7 +24,7 @@ EVENT_01_07_05_0030_03 = Diga, <ruby=Mestre>Maestro</ruby>:|já se preparou para
 EVENT_01_07_05_0030_04 = Já está tudo pronto.<Voice=SC_PLYR_EVENT_01_07_05_0030_04_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_01_07_05_0030_04_B>
 EVENT_01_07_05_0030_05 = Umu. Aguardemos a convocação da organização.
 EVENT_01_07_05_0030_05_00 = Triiiim!|O telefone antigo no quarto começa a tocar do nada.<keywait>||Será que é agora...?
-EVENT_01_07_05_0030_06 = Entendo. Então me avise|quando estiver tudo pronto.
+EVENT_01_07_05_0030_06 = Entendo. Então me avise quando estiver tudo pronto.
 EVENT_01_07_05_0031_00 = Hum. Parece que ainda dá tempo|de nos preparar para a Batalha Decisiva.
 EVENT_01_07_05_0031_01 = <color=RED>Rever o equipamento</color>, <color=RED>repor as provisões</color>, <color=RED>Reflexo da Alma</color>... Ainda temos o que fazer antes da batalha.
 EVENT_01_07_05_0031_02 = Quando terminar os últimos preparativos, é só me chamar.
@@ -53,7 +53,7 @@ EVENT_01_07_08_0021 = <honorific m=Mestre f=Mestra>. Já terminou os preparativo
 EVENT_01_07_08_0022 = Hm? Nunca viu um telefone de disco? Tire o fone do gancho e diga “alô”. Pode ir. Não morde, não.
 EVENT_01_07_11_0010 = Que bom que veio, jovem combatente.|Ansiava por esta hora?
 EVENT_01_07_11_0020 = Uma só porta. Uma só dupla voltará a esta igreja.|Se já firmou sua decisão, abrirei a porta do Coliseu.
-EVENT_01_07_11_0030 = Pois bem. Está tudo a postos|para a Batalha Decisiva?
+EVENT_01_07_11_0030 = Pois bem. Está tudo a postos para a Batalha Decisiva?
 EVENT_01_07_11_0040 = Ir para o Coliseu.<Voice=SC_PLYR_EVENT_01_07_11_0040_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_01_07_11_0040_B>
 EVENT_01_07_12_0010 = Hum... Que assim seja. Esperarei aqui.|Volte quando tiver terminado os preparativos.
 EVENT_01_07_13_0010 = Sim. Está com as duas chaves do campo de batalha.|Tem, portanto, o direito de disputar a Batalha Decisiva.
@@ -115,7 +115,7 @@ EVENT_01_07_25_0070 = Mas essa aí você procurou.|Provocar é pra botar medo no
 EVENT_01_07_25_0080 = Que papo é esse?! Você tá do lado de quem?!
 EVENT_01_07_25_0090 = Do seu, é claro. Sou sua imediata, não sou? Quero é ver você sair daqui com a vitória.
 EVENT_01_07_25_0100 = Justamente por isso: nada de luta arranjada.|E nada de pegar leve nem economizar força.|Não sou de guardar bala pro dia seguinte.
-EVENT_01_07_25_0110 = E que mal tem? Com comida, homem, mulher ou briga de vida ou morte,|o bom é ir de frente, com tudo!
+EVENT_01_07_25_0110 = E que mal tem? Com comida, homem, mulher ou briga de vida ou morte, o bom é ir de frente, com tudo!
 EVENT_01_07_25_0120 = Nós dois somos bandidos, não somos?|A graça de ser bandido é se fartar e deixar a bagunça pros outros.
 EVENT_01_07_25_0130 = Fogos que não estouram não animam ninguém.|Se é bandido como eu, trate de fazer barulho!
 EVENT_01_07_25_0140 = Quem é bandido aqui?!|N-não me põe no mesmo saco que você, sua cabeça de músculo!
@@ -172,7 +172,7 @@ EVENT_01_07_40_0012 = ... Grrr. Assim a gente não sai dessa enrascada.
 EVENT_01_07_40_0020 = Em cima de um navio, <color=BLUE>Rider</color> reina absoluta.|É seu terreno de caça.|Se isso não mudar, de nada adiantará.
 EVENT_01_07_40_0021 = É no convés que <color=BLUE>Rider</color> luta melhor.|Aqui, estamos em franca desvantagem.
 EVENT_01_07_40_0022 = Um Servo da classe <color=BLUE>Rider</color> só luta com tudo quando está numa montaria ou a bordo de um veículo.
-EVENT_01_07_40_0030 = Temos que dar um jeito|de arrancá-la daquele navio...
+EVENT_01_07_40_0030 = Temos que dar um jeito de arrancá-la daquele navio...
 EVENT_01_07_40_0031 = Se tirarmos aquela mulher do navio,|abre-se uma chance de vencer...
 EVENT_01_07_40_0032 = Se a gente arrancar aquela mulher do navio,|acho que dá pra virar o jogo...
 EVENT_01_07_40_0040 = Maestro, tem algum plano?
@@ -421,7 +421,7 @@ EVENT_01_07_70_0180 = Por menor que seja seu desejo,|mesmo que ainda nem o veja,
 EVENT_01_07_70_0190 = <honorific m=Mestre f=Mestra> de bom coração,|por ora, só precisa continuar vencendo.|A resposta virá por si só.
 EVENT_01_07_70_0200 = ... Será que sou uma pessoa gentil? Foi por bondade que chorei?<keywait>||Não sei, mas ouvir a <color=BLUE><servant_rank></color> me acalmou.
 EVENT_01_07_70_0202 = A <color=BLUE><servant_rank></color> deu um jeito de fugir do assunto|quando perguntei do passado...<keywait>||A <color=BLUE><servant_rank></color> vive me dizendo que gosta de mim.<keywait>||Mas de onde vem tanto carinho?|Dessa pergunta ela também se esquiva até hoje.
-EVENT_01_07_70_0210 = Mesmo sem se lembrar de nada, você entrou nesta guerra.|Se não matar o adversário,|quem morre é você.
+EVENT_01_07_70_0210 = Mesmo sem se lembrar de nada, você entrou nesta guerra.|Se não matar o adversário, quem morre é você.
 EVENT_01_07_70_0212 = Hm, deixa eu ver. Se eu enrolar mais, você é capaz de pegar birra de mim.|Então vou abrir o jogo.
 EVENT_01_07_70_0212_00 = Por que eu me apaixonei por você, meu amo? Bem...
 EVENT_01_07_70_0220 = Por mais que doa, esse é o nosso destino.|E não pretendo deixar você morrer.

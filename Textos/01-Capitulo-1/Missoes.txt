@@ -83,7 +83,7 @@ SQ01_0034_0021 = Talvez seja o que anda na moda entre os inimigos.|Isso se eles 
 SQ01_0034_0022 = ... Mas pegar no pé do gosto dos outros, digo,|dos inimigos, não é muito elegante, né?|Ainda assim, brega é brega.
 SQ01_0035_0010 = Seja como for, já temos o que ela pediu.|Quando houver ocasião,|levaremos à moça de cabelos prateados.
 SQ01_0035_0011 = Enfim, já temos as conchas.|Entregamos pra garota quando der.
-SQ01_0035_0012 = Bom, as conchas a gente já tem.|Quando der, vamos levar|pra garota de cabelo prateado.
+SQ01_0035_0012 = Bom, as conchas a gente já tem.|Quando der, vamos levar pra garota de cabelo prateado.
 SQ01_0037_0010 = Uau! Você trouxe mesmo as Conchas de Script?
 SQ01_0037_0020 = Uma, duas... Cinco certinhas!|Valeu mesmo por juntar todas.|Agora passa pra cá, vaaai!
 SQ01_0038_0010 = Entregar<Voice=SC_PLYR_SQ01_0038_0010_A>|Não entregar<Voice=SC_PLYR_SQ01_0038_0010_B>
@@ -305,7 +305,7 @@ SQ01_0084_0020 = Mas... se existe um caso em que os meios|acabaram virando o fim
 SQ01_0084_0021 = A Guerra do Santo Graal atrai todo tipo de gente.|E cada um vem atrás de uma coisa.
 SQ01_0084_0022 = Bom, se me permite a opinião,|tanto a armadilha quanto o plano foram bem fraquinhos.
 SQ01_0085_0010 = Ué, não achou o estandarte?|Eu sabia que você era <honorific m=fracote f=fracota>, mas não a esse ponto...!
-SQ01_0085_0020 = Aliás, chegou mesmo a procurar?|Se tivesse ido buscar de verdade,|nem teria voltado...
+SQ01_0085_0020 = Aliás, chegou mesmo a procurar?|Se tivesse ido buscar de verdade, nem teria voltado...
 SQ01_0085_0030 = Ah, tanto faz. Gente forte que nem você não passa no teste da Aliança dos Fracos. Vai, sai daqui.
 SQ01_0086_0010 = Ah, aí está você! Oiê!
 SQ01_0086_0020 = Quem estava na sala dos portões|era ninguém menos que a <color=BLUE>Tigresa</color>, também conhecida como Fujimura-sensei.<keywait>||... Não, pera. É o contrário.|A Fujimura-sensei, também conhecida como Tigresa.<keywait>||Até onde sei, só os dois adversários e seus Servos podem entrar na Arena.|O que a Fujimura-sensei tá fazendo aqui...?

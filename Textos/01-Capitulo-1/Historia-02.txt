@@ -165,7 +165,7 @@ EVENT_01_02_36_0010_00 = Até que você se saiu bem.|Parece que tá começando a
 EVENT_01_02_36_0020 = Assim que derrotamos o inimigo, o <color=BLUE>Shinji</color> vem lá do fundo da Arena.<keywait>||Ele me encara com aquela cara de quem tem tudo|sob controle, como sempre.<keywait>||Mas o que será que ele está fazendo aqui?
 EVENT_01_02_36_0030 = Já peguei a primeira chave e agora ia sair à caça de tesouros.|É que o meu Servo não cala a boca.|É tesouro pra cá, tesouro pra lá...
 EVENT_01_02_36_0040 = Meu Servo fica mais forte a cada tesouro que recebe.|Ou seja, eu, que já sou o mais forte de todos,|vou ficar invencível.
-EVENT_01_02_36_0050_00 = Mas e você, hein? Acabou não desistindo, né?|Não vai me dizer que tomou coragem|pra lutar comigo?
+EVENT_01_02_36_0050_00 = Mas e você, hein? Acabou não desistindo, né?|Não vai me dizer que tomou coragem pra lutar comigo?
 EVENT_01_02_36_0060 = Isso mesmo.<Voice=SC_PLYR_EVENT_01_02_36_0060_A>|Vou dar tudo de mim!<Voice=SC_PLYR_EVENT_01_02_36_0060_B>|... Ei, você aí! Vou te derrotar!<Voice=SC_PLYR_EVENT_01_02_36_0060_C>
 EVENT_01_02_37_0010 = Ah, é? Acho que você fez a escolha|mais errada possível, mas se é o que você quer,|eu brinco um pouquinho com você.
 EVENT_01_02_38_0010 = Quê?! “Você aí”?!|Quem você pensa que é pra me chamar de “você aí”?!|Logo você, hein! Que abuso!
@@ -229,7 +229,7 @@ EVENT_01_02_43_0180 = Aquele ataque do inimigo...|Uma acrobacia que não se pode
 EVENT_01_02_43_0181 = Confesso que levei um susto,|mas você aguentou bem, <honorific m=Mestre f=Mestra>.
 EVENT_01_02_43_0182 = Isso é que é não saber perder.|O Servo inimigo pegou pesado naquele ataque.|Você aguentou firme, hein, <ruby=Mestre>meu amo</ruby>?
 EVENT_01_02_43_0190 = Mas exibir seu poder por mera diversão...|Que imprudência a daquele Mestre!
-EVENT_01_02_43_0191 = Mas mostrar seu poder sem pensar nas consequências...|Pra mim, ele já passou da confiança|pra presunção.
+EVENT_01_02_43_0191 = Mas mostrar seu poder sem pensar nas consequências...|Pra mim, ele já passou da confiança pra presunção.
 EVENT_01_02_43_0192 = E tem mais, tem mais! Graças ao seu empenho na luta,|<ruby=Mestre>meu amo</ruby>, eu vi uma coisa muuuito boa!
 EVENT_01_02_43_0200 = Maestro, eis uma pergunta à queima-roupa!|O que lhe parece mais importante|numa guerra?
 EVENT_01_02_43_0201 = <honorific m=Mestre f=Mestra>, mudando um pouco de assunto...|Na sua opinião, o que é mais importante numa guerra?
@@ -240,7 +240,7 @@ EVENT_01_02_43_0212 = Poder de fogo.<Voice=SC_PLYR_EVENT_01_02_43_0212_A>|Inform
 EVENT_01_02_44_0010 = Umu. O poder de fogo é importante, sem dúvida.|Quanto maior, mais fácil sobrepujar o inimigo.
 EVENT_01_02_44_0011 = Entendo. De fato, o poder de fogo é importante.|Há até quem o considere a própria medida|da força de um exército.
 EVENT_01_02_44_0012 = Sim, o poder de fogo é importante mesmo.|Mas, veja bem, tem inimigo que a gente|não consegue vencer só com força bruta.
-EVENT_01_02_44_0020 = No entanto, numa batalha, o mais importante é a <color=RED>informação</color>.|Pode haver quem discorde,|mas é nisso que acredito.
+EVENT_01_02_44_0020 = No entanto, numa batalha, o mais importante é a <color=RED>informação</color>.|Pode haver quem discorde, mas é nisso que acredito.
 EVENT_01_02_44_0021 = Mas, numa batalha, o que mais importa|é a <color=RED>informação</color>.|Pelo menos é o que penso.
 EVENT_01_02_44_0022 = Num duelo em que as duas partes|concordaram em lutar, eu diria que o mais importante|é a <color=RED>informação</color>.
 EVENT_01_02_44_0030 = Estude as guerras do passado.|A própria história atesta a importância da informação.|Quem domina a informação domina a guerra.
@@ -255,7 +255,7 @@ EVENT_01_02_45_0022 = Afinal, em todas as guerras e disputas políticas,|em qual
 EVENT_01_02_46_0010 = Hum. Que vocabulário sofisticado!|É claro que a logística também é importante.|Sem suprimentos não se pode sustentar uma batalha.
 EVENT_01_02_46_0011 = Entendo. Claro, a logística também é importante. É impossível continuar lutando se os suprimentos não chegarem até o último soldado.
 EVENT_01_02_46_0012 = Tinha que ser você, <ruby=Mestre>meu amo</ruby>!|Uma resposta digna de um velho burocrata|que conhece todas as manhas.
-EVENT_01_02_46_0020 = No entanto, numa batalha, o mais importante é a <color=RED>informação</color>.|Pode haver quem discorde,|mas é nisso que acredito.
+EVENT_01_02_46_0020 = No entanto, numa batalha, o mais importante é a <color=RED>informação</color>.|Pode haver quem discorde, mas é nisso que acredito.
 EVENT_01_02_46_0021 = Mas, numa batalha, o que mais importa|é a <color=RED>informação</color>.|Pelo menos é o que penso.
 EVENT_01_02_46_0022 = Claro que essa resposta também está certa,|mas, pra mim, o mais importante|na condução de uma guerra é a <color=RED>informação</color>.
 EVENT_01_02_46_0030 = Estude as guerras do passado.|A própria história atesta a importância da informação.|Quem domina a informação domina a guerra.
@@ -568,7 +568,7 @@ EVENT_01_02_94_0012 = O meu amo, no chão?! Como Servo e como boa esposa,|não p
 EVENT_01_02_94_0022 = Se você não dormir bem pra recuperar as forças,|até eu vou sair perdendo. Então, por enquanto...|vou desistir de dormir com você.
 EVENT_01_02_95_0010 = Hunf. Eu sabia que diria isso.|Até você deve se abster de tais gracejos. É uma falta de respeito.
 EVENT_01_02_95_0011 = Ha. Chega de piadas sem graça.|Pode ficar com a cama só pra você.
-EVENT_01_02_95_0012 = ... Diante de tanta insistência, tomo uma decisão.<keywait>||Depois de ouvir tudo isso, não tem jeito.|Só me resta chegar mais pra lá e deixar a <color=BLUE><servant_rank></color> dormir ao meu lado.<keywait>||M-mas... só de pensar em dividir a cama com alguém que acabei de conhecer,|meu corpo todo trava.
+EVENT_01_02_95_0012 = ... Diante de tanta insistência, tomo uma decisão.<keywait>||Depois de ouvir tudo isso, não tem jeito.|Só me resta chegar mais pra lá e deixar a <color=BLUE><servant_rank></color> dormir ao meu lado.<keywait>||M-mas... só de pensar em dividir a cama com alguém que acabei de conhecer, meu corpo todo trava.
 EVENT_01_02_95_0022 = Nossa, você travou de vez!|Acho que forcei um pouco a intimidade logo de cara, né?|... Esqueça o que eu disse, por favor.
 EVENT_01_02_96_0020 = Ainda faltam mil anos para você merecer dividir o leito comigo. Esta noite, ceda-me a cama de bom grado.
 EVENT_01_02_96_0021 = <honorific m=O Mestre f=A Mestra> aqui é você.|Em vez de se preocupar comigo,|pense em como descansar bem.

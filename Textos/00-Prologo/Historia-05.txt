@@ -48,7 +48,7 @@ EVENT_00_05_03_0062 = A mulher diz isso e sorri para mim.<keywait>||Mas... não 
 EVENT_00_05_03_0070 = Hum. Vejo que tamanha honraria lhe tirou o chão.|Essa inocência até que tem seu encanto.
 EVENT_00_05_03_0071 = Mas parece que você realmente não entendeu nada.|Como vou contar com você assim? Já estou até vendo o que me espera.
 EVENT_00_05_03_0072 = Isso mesmo! E dizer que sou sua companheira é pouco.|Já dá até pra dizer que temos um só destino!
-EVENT_00_05_03_0080 = Mas seria de péssimo gosto eu mesma explicar quem sou.|Se quer saber de mim, pergunte|à tal <color=RED>administração</color>.
+EVENT_00_05_03_0080 = Mas seria de péssimo gosto eu mesma explicar quem sou.|Se quer saber de mim, pergunte à tal <color=RED>administração</color>.
 EVENT_00_05_03_0081 = Bom, não adianta culpar você.|Que tal pedir à <color=RED>NPC da administração</color> aqui da enfermaria que examine você de novo?
 EVENT_00_05_03_0082 = Pra saber os detalhes certinhos,|por favor, fale com a <color=RED>administração</color> ali adiante.|Por ora, com licença!
 EVENT_00_05_03_0090 = A garota desaparece num clarão.|Pelo menos, é o que parece.<keywait>||Quem será ela?|Disse que era meu "Servo", mas...
@@ -145,13 +145,13 @@ EVENT_00_05_26_0030 = ... Preliminares?<Voice=SC_PLYR_EVENT_00_05_26_0030_A>|Com
 EVENT_00_05_27_0010 = Ah, qual é! Deixa pra falar dormindo quando estiver na cama, senão, quando pegar no sono, não vai ter mais o que dizer!
 EVENT_00_05_27_0020 = Os magos que buscam o Santo Graal perdem a memória|assim que se inscrevem nas preliminares e passam a levar uma vida comum na Academia Tsukumihara...
 EVENT_00_05_27_0030 = Só quem desperta em meio àquela rotina de mentira|e recupera a noção de quem é|se torna Mestre e passa nas preliminares.
-EVENT_00_05_27_0040 = Aí, sim, devolvem as lembranças oficialmente|e a pessoa vem parar aqui,|no local da fase principal.
+EVENT_00_05_27_0040 = Aí, sim, devolvem as lembranças oficialmente|e a pessoa vem parar aqui, no local da fase principal.
 EVENT_00_05_27_0050 = Isso mesmo! Quem diria, hein?|A própria vida na escola já era a prova|pela qual vocês tinham que passar pra chegar aqui!
 EVENT_00_05_27_0060 = Ahaha, olha só a professora aqui, toda orgulhosa de explicar uma coisa que qualquer participante já sabe!
 EVENT_00_05_27_0070 = Parece que você pegou a última vaga, sabia?|Já que conseguiu entrar no último segundo, dê a vida|se for preciso, mas conquiste o Santo Graal, hein!
 EVENT_00_05_28_0010 = Os magos que buscam o Santo Graal perdem a memória|assim que se inscrevem nas preliminares e passam a levar uma vida comum na Academia Tsukumihara...
 EVENT_00_05_28_0020 = Só quem desperta em meio àquela rotina de mentira|e recupera a noção de quem é|se torna Mestre e passa nas preliminares.
-EVENT_00_05_28_0030 = Aí, sim, devolvem as lembranças oficialmente|e a pessoa vem parar aqui,|no local da fase principal.
+EVENT_00_05_28_0030 = Aí, sim, devolvem as lembranças oficialmente|e a pessoa vem parar aqui, no local da fase principal.
 EVENT_00_05_28_0040 = Parece que você pegou a última vaga, sabia?|Já que conseguiu entrar no último segundo, dê a vida|se for preciso, mas conquiste o Santo Graal, hein!
 EVENT_00_05_29_0010 = Dei uma boa olhada em tudo|e, no geral, a estrutura daqui não é tão diferente|da escola das preliminares.
 EVENT_00_05_29_0020 = Uma garota observa o que se passa lá embaixo e fala sozinha.|Conheço essa voz.<keywait>||É a <color=BLUE>Tohsaka Rin</color>,|uma das duas musas da escola.<keywait>||Nunca imaginei que fosse reencontrá-la num lugar desses...
@@ -191,7 +191,7 @@ EVENT_00_05_35_0020 = Uma garota fala em tom monocórdio e me lança um olhar fr
 EVENT_00_05_35_0030 = Vejo que você também passou nas preliminares. Meus parabéns.
 EVENT_00_05_35_0040 = Pelo menos, é o que eu gostaria de dizer...
 EVENT_00_05_35_0050 = Aqui já estamos na fase principal. Seria imprudente felicitar alguém que talvez eu tenha de enfrentar.
-EVENT_00_05_35_0060 = A voz dela, já tão desprovida de emoção, soa ainda mais fria.<keywait>||Agora que penso nisso, quando fui conhecer a garota de quem tanto falavam,|uma das duas musas da escola...
+EVENT_00_05_35_0060 = A voz dela, já tão desprovida de emoção, soa ainda mais fria.<keywait>||Agora que penso nisso, quando fui conhecer a garota de quem tanto falavam, uma das duas musas da escola...
 EVENT_00_05_35_0070 = Foi um papel que a administração nos atribuiu.|Por esse motivo chegamos a conversar,|mas não tenho nenhuma ligação com a <color=BLUE>senhorita Tohsaka</color>.
 EVENT_00_05_35_0080 = Naturalmente, já a conhecia de nome,|dada a fama dela como <color=RED>hacker de Spiritrons</color>.
 EVENT_00_05_35_0090 = Hacker de Spiritrons?<Voice=SC_PLYR_EVENT_00_05_35_0090_A>|C-claro, faz sentido...!<Voice=SC_PLYR_EVENT_00_05_35_0090_B>
@@ -370,7 +370,7 @@ EVENT_00_05_61_0020_00 = Todos são chamados de Servos. Mas, pelas regras da Gue
 EVENT_00_05_61_0021 = Está correto, mas vou acrescentar uma coisa.|Entender os Servos é a chave|para vencer esta Guerra do Santo Graal.
 EVENT_00_05_61_0021_00 = <center>Segundo as regras da Guerra do Santo Graal original,|<center>os Servos se dividem em sete <color=RED>classes</color>.
 EVENT_00_05_61_0022 = Que memória maravilhosa! Só podia ser o <ruby=Mestre>meu amo</ruby>!|... Ainda assim, com todo o respeito,|me permita acrescentar só um detalhe.
-EVENT_00_05_61_0022_00 = A gente chama todos de Servos, mas, pelas regras da Guerra do Santo Graal original,|eles se dividem em sete <color=RED>classes</color>.
+EVENT_00_05_61_0022_00 = A gente chama todos de Servos, mas, pelas regras da Guerra do Santo Graal original, eles se dividem em sete <color=RED>classes</color>.
 EVENT_00_05_61_0040 = <center><color=RED>Saber</color>.
 EVENT_00_05_61_0041 = <center><color=RED>Saber</color>.
 EVENT_00_05_61_0042 = <center><color=RED>Saber</color>.
@@ -395,7 +395,7 @@ EVENT_00_05_61_0130 = Pelo visto, a ideia era usar modelos para ocultar a <ruby=
 EVENT_00_05_61_0131 = Ao que parece, as classes são modelos que ocultam a <ruby=nome>identidade</ruby> dos Espíritos Heroicos|e aliviam o fardo da invocação...
 EVENT_00_05_61_0132 = Essas classes são modelos que servem pra esconder a <ruby=nome>identidade</ruby> dos Espíritos Heroicos|e aliviar o peso da invocação...
 EVENT_00_05_61_0140 = Bem, deixemos isso de lado.
-EVENT_00_05_61_0141 = Não creio que precise conhecer|esses detalhes agora.
+EVENT_00_05_61_0141 = Não creio que precise conhecer esses detalhes agora.
 EVENT_00_05_61_0142 = Bom, não se preocupe com essa parte. Só vai complicar a explicação.
 EVENT_00_05_61_0150 = Parece haver exceções, mas, de modo geral, o próprio nome da classe|já revela as características do adversário.
 EVENT_00_05_61_0151 = Há exceções, mas, em geral, o nome da classe|indica as características do adversário.
@@ -519,9 +519,9 @@ EVENT_00_05_77_0012 = Aaaah! Até com a cama do seu Servo você se preocupa!|Qua
 EVENT_00_05_77_0020 = Como já lhe disse, um Servo está sempre ao lado <honorific m=do seu Mestre f=da sua Mestra>.|Portanto, estes aposentos são seus e meus.
 EVENT_00_05_77_0021 = Um Servo permanece sempre ao lado de seu Mestre para protegê-lo. Creio que já expliquei isso, não?
 EVENT_00_05_77_0022 = Como eu disse, estou sempre ao lado do meu amo.|Ou seja, este também é o meu quarto.
-EVENT_00_05_77_0030 = O que a garota diz me deixa sem fala.<keywait>||Já estou sem saber o que fazer num lugar tão estranho, e agora vou dividir o quarto|com uma garota que nem conheço...
+EVENT_00_05_77_0030 = O que a garota diz me deixa sem fala.<keywait>||Já estou sem saber o que fazer num lugar tão estranho, e agora vou dividir o quarto com uma garota que nem conheço...
 EVENT_00_05_77_0031 = O que <color=BLUE><servant_rank></color> diz me deixa sem fala.<keywait>||Já estou sem saber o que fazer num lugar tão estranho, e agora vou dividir o quarto com um rapaz que nem|conheço...
-EVENT_00_05_77_0032 = Fico sem fala.<keywait>||Já estou sem saber o que fazer num lugar tão estranho, e agora vou dividir o quarto|com uma mulher que nem conheço...
+EVENT_00_05_77_0032 = Fico sem fala.<keywait>||Já estou sem saber o que fazer num lugar tão estranho, e agora vou dividir o quarto com uma mulher que nem conheço...
 EVENT_00_05_77_0040 = Ora, não se exalte tanto. Embora eu compreenda.|Afinal, vai dividir o quarto comigo, delicada como uma flor.
 EVENT_00_05_77_0041 = Imagino que isso incomode, mas preciso ficar aqui para garantir sua segurança.|Lamento. Peço que tenha paciência.
 EVENT_00_05_77_0042 = Ah, acabou de imaginar alguma coisa indecente?|Não se preocupe. Vou me segurar com todas as forças|e só fazer o que a classificação livre permite.

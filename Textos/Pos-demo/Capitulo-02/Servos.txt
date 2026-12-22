@@ -8,7 +8,7 @@ SERVANT_FAV_0005_0061_11 = O que houve, <honorific m=Mestre f=Mestra>?|De novo, 
 SERVANT_FAV_0005_0061_12 = Bom, é uma sorte que não haja inimigos por perto.|Que tal fazermos uma pausa e conversarmos um pouco?
 SERVANT_FAV_0005_0061_13 = Vamos, sim.<Voice=SC_PLYR_SERVANT_FAV_0005_0061_13_A>|Só me perdi. Vou voltar.<Voice=SC_PLYR_SERVANT_FAV_0005_0061_13_B>
 SERVANT_FAV_0005_0061_14 = Opa, ficou de mal comigo? Nesse caso, foi uma piada de mau gosto. Desculpe, <honorific m=Mestre f=Mestra>.
-SERVANT_FAV_0005_0061_15 = Quando o mau humor passar e você quiser jogar conversa fora,|volte aqui.
+SERVANT_FAV_0005_0061_15 = Quando o mau humor passar|e você quiser jogar conversa fora, volte aqui.
 SERVANT_FAV_0005_0061_16 = Entendido. Lutar o tempo todo embota a sensibilidade. Vamos bater um papo.
 SERVANT_FAV_0005_0062_11 = Ué, ué? O que aconteceu pra vir tão longe do caminho? Não me diga que... se perdeu?
 SERVANT_FAV_0005_0062_12 = Ah! Mikon! Já entendi tudo!|Você quer fazer uma pausa por aqui|e aproveitar pra bater um papinho comigo, né, meu amo?

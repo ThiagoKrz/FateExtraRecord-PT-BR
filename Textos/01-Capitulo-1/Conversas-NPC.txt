@@ -3,7 +3,7 @@ NPC_01_0001_0020 = Parece um palhaço de vermelho.|Não vai me dizer que... só 
 NPC_01_0002_0010 = E aí, e aí? O que tinha na casa que o Jack fez?
 NPC_01_0002_0020 = O ratinho come o trigo que tava espalhado pelo chão.|E o gatinho come o ratinho.
 NPC_01_0002_0030 = Já sei!|Aí o cachorrinho da casa vai implicar com o gatinho, né?
-NPC_01_0002_0040 = É. Aí vem uma vaquinha de chifres enormes, uma menina toda esfarrapada,|um tio, um monge...
+NPC_01_0002_0040 = É. Aí vem uma vaquinha de chifres enormes,|uma menina toda esfarrapada, um tio, um monge...
 NPC_01_0002_0050 = E todo mundo vai <color=BLUE>dançar junto</color>, né? Parece tão divertido!|Eu também quero dançar com eles!
 NPC_01_0002_0060 = É. Vai vir um montão de visitas.|A gente ainda pode cantar, dançar e brincar muito, muito mais.
 NPC_01_0002_0070 = Mesmo se a mamãe disser que já chega, mesmo se o papai mandar ir pra cama,|a gente não precisa parar.
@@ -133,7 +133,7 @@ NPC_01_0294_0020 = Uma máquina onipotente que realiza desejos? Ninguém nunca v
 NPC_01_0294_0030 = Ei, alguém! Alguém me escuta! Uáááááááááá!
 NPC_01_0295_0010 = Fui tirar satisfações com o <color=BLUE>Ryuudou Issei</color>, da organização.|Segundo ele, a segurança do My Room é tão rígida que é quase impossível outra pessoa entrar.
 NPC_01_0295_0020 = Já pensou se alguém te ataca enquanto você dorme?|Parece que pelo menos nisso|a organização pensou direitinho.
-NPC_01_0296_0010 = Fiz umas perguntas pra <color=BLUE>Ciel-san</color> e parece que a variedade de itens|na loja vai aumentar a cada rodada.
+NPC_01_0296_0010 = Fiz umas perguntas pra <color=BLUE>Ciel-san</color> e parece que a variedade de itens na loja vai aumentar a cada rodada.
 NPC_01_0296_0020 = Bom, só avançando pra saber que itens vão entrar.|Nem eu consegui arrancar isso dela!
 NPC_01_0297_0010 = Ei, vamos formar uma dupla.|Aí essa Guerra do Santo Graal vai ser moleza.
 NPC_01_0297_0020 = A-aham... É mesmo.
@@ -148,7 +148,7 @@ NPC_01_0301_0020 = Ia ser uma mão na roda se o meu adversário|fosse tão tagar
 NPC_01_0303_0010 = Ei, me conta, onde apareceu o seu Selo de Comando?
 NPC_01_0303_0020 = Que sorte, na mão esquerda.|O meu foi parar bem na barriga.|Pensa numa coisa ridícula...
 NPC_01_0304_0010 = Meu Selo de Comando tá gravado na barriga.|No começo eu morria de vergonha,|mas agora acho bom que tenha sido na barriga.
-NPC_01_0304_0020 = É mais difícil o inimigo descobrir quantos usos ainda me restam,|o que me dá uma vantagem estratégica!
+NPC_01_0304_0020 = É mais difícil o inimigo descobrir quantos usos ainda|me restam, o que me dá uma vantagem estratégica!
 NPC_01_0304_0030 = Brincadeira! Só tô bancando o durão.|Queria mesmo é que tivesse aparecido em outro lugar...
 NPC_01_0305_0010 = Foi difícil pra caramba conseguir entrar,|mas, no fim das contas, a Guerra do Santo Graal também é um jogo online.
 NPC_01_0305_0020 = É Santo Graal pra cá, luta de vida ou morte pra lá... Que exagero.|É um jogo, gente. Relaxa e aproveita.
@@ -209,7 +209,7 @@ NPC_01_0337_0020_00 = Ah! Não sei de quem quero me aproximar primeiro...!
 NPC_01_0339_0010 = O <color=BLUE>Padre Kotomine</color> dá medo, mas tem um charme que é só dele, né?|Quando eu crescer, quero ser um cara distinto que nem ele.
 NPC_01_0339_0020 = Pra isso, primeiro tenho que ganhar a Guerra do Santo Graal e sair daqui com vida.
 NPC_01_0341_0010 = Ah, eu resolvi entrar na Guerra do Santo Graal com o <color=BLUE>meu amor</color>|e nós dois passamos pelas preliminares sem problema.
-NPC_01_0341_0020 = Agora preciso fazer o que puder pelo <color=BLUE>meu amor</color>|e juntar o máximo de informações sobre o adversário dela.
+NPC_01_0341_0020 = Agora preciso fazer o que puder pelo <color=BLUE>meu amor</color> e juntar o máximo de informações sobre o adversário dela.
 NPC_01_0342_0020_00 = Já que estamos aqui, pensei em explorar a Arena de mãos dadas com o <color=BLUE>meu amor</color>, mas...
 NPC_01_0342_0020_01 = Parece que só você e seu adversário podem entrar na mesma Arena.|Será que é o que chamam de instância?
 NPC_01_0342_0020_02 = Francamente, atrapalhar meu encontro com o <color=BLUE>meu amor</color>...|Que falta de tato da SE.RA.PH.
@@ -237,7 +237,7 @@ NPC_01_0355_0050_06 = Espera só. Quem me tratar como um zé-ninguém vai se dar
 NPC_01_0356_0010 = Opa! A gente era da mesma turma nas preliminares.|Lembra de mim?
 NPC_01_0356_0020 = Claro!<Voice=SC_PLYR_NPC_01_0116_0020_A>|Foi mal, não muito...<Voice=SC_PLYR_NPC_01_0116_0020_B>
 NPC_01_0357_0010 = Ah, não precisa forçar.|Todo mundo usa avatares bem parecidos pra entrar aqui.
-NPC_01_0357_0020 = Quem consegue usar um avatar personalizado, como a <color=BLUE>Tohsaka</color> e o Shinji,|deve ter muita habilidade.
+NPC_01_0357_0020 = Quem consegue usar um avatar personalizado,|como a <color=BLUE>Tohsaka</color> e o Shinji, deve ter muita habilidade.
 NPC_01_0358_0010 = Fazer o quê? Todo mundo entra com uns <color=RED>avatares</color> bem parecidos.
 NPC_01_0358_0020 = Ah, eu também queria experimentar um avatar personalizado como os da <color=BLUE>Tohsaka</color> e do <color=BLUE>Shinji</color>.
 NPC_01_0360_0010 = Outro dia encontrei o <color=BLUE>Shinji</color> no corredor|e falei “quanto tempo, hein?”.
@@ -614,7 +614,7 @@ NPC_01_0583_0010 = Já vou avisando. A única maneira de sair|da SE.RA.PH com vi
 NPC_01_0583_0020 = Só uma pessoa, aquela que superar todos os outros participantes, poderá sair daqui.|Essa é a regra da Guerra do Santo Graal.
 NPC_01_0584_0010 = Boa noite. Que bela noite, não?|Uma noite assim dá vontade de admirar a Lua,|mas não há Lua no céu da SE.RA.PH.
 NPC_01_0584_0020 = O motivo dispensa explicações. Caso queira contemplar a Lua,|por favor, aprecie a que existe em seu coração.
-NPC_01_0591_0010 = O início da Guerra do Santo Graal marca o início da nossa própria batalha,|a de organizar tudo.
+NPC_01_0591_0010 = O início da Guerra do Santo Graal marca o início da nossa própria batalha, a de organizar tudo.
 NPC_01_0591_0010_00 = A regra da Guerra do Santo Graal é lutar limpo.|Pode lutar sem receio.|Vou reprimir com rigor qualquer trapaça.
 NPC_01_0592_0010 = Assim como a matéria no mundo real obedece|às leis da física, os Mestres que participam da Guerra do Santo Graal devem obedecer às regras da guerra.
 NPC_01_0592_0020 = É o mínimo, não acha?|Uma guerra sem regras em nada difere de uma briga entre feras.
