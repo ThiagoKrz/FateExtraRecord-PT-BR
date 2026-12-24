@@ -11,9 +11,9 @@ from revisao import ler, referencias
 NOME='Record-WindowsNoEditor_PTBR_P.pak'
 ASSET='Record/Content/Localization/Game/en/Game.locres'
 PAKS=Path('Record/Content/Paks')
-PUBLICO='0c0b95b459cd0c848af4f0bc3252eed91c5e6298e1240c1a8e4a7896885ae2a5'
-ZIP_BASE='987c13fa39710eca4b98b2c19c5c53a4c7346a72507303b05794db57ed92996d'
-TEXTO_BASE='cce592f138171caf9d9ce72a35195a92f0ec25f073df3dbbd6c957fff9b9fb98'
+PUBLICO='7ab15a4db38b83790e420923c9138ff33a1be745772bc3f0aa6e0617190b9611'
+ZIP_BASE='b9e31c78f72d53916b07d19b43c66f662955e81bdf71a9b5d2d842385d55d6e4'
+TEXTO_BASE='c2e70e9d8be92665814b3c6e472e6020262c63a7a9b921816be7a1a3164f34f7'
 INTERFACE_RUBIS={
     "Record/Content/Record/UI/UMG/CutScene/WBP_HXCutScene_MessageWindow.uasset": "5eee9bd4bed59be5abebffce18a7e27d63f52d1bbd2679809eedd6d9097b21bd",
     "Record/Content/Record/UI/UMG/CutScene/WBP_HXCutScene_MessageWindow.uexp": "0bb86f5cd3d5bfcf1198b696e8f4f4f2c904da5ba86998b496c01ea1525c4d7e",
@@ -22,7 +22,8 @@ INTERFACE_RUBIS={
     "Record/Content/Record/UI/UMG/Out/LogWindow/Blueprint/Child/WBP_Log_Entry_Item_ListView.uasset": "ddfc12b3f62821d637365f626bc41438acc11752f00f7789174f16013b121902",
     "Record/Content/Record/UI/UMG/Out/LogWindow/Blueprint/Child/WBP_Log_Entry_Item_ListView.uexp": "fe30b699b68faa3dd17fc9afe145916b23c8d312052eb6f3c4813115b4275b08"
 }
-ANTIGOS={'bb8f6bcbad9d30a812d2ce489580f5d3177e82bfa069f7ea44795461cc27012e',
+ANTIGOS={'0c0b95b459cd0c848af4f0bc3252eed91c5e6298e1240c1a8e4a7896885ae2a5',
+         'bb8f6bcbad9d30a812d2ce489580f5d3177e82bfa069f7ea44795461cc27012e',
          'f21c08d21a57b861c0fbe4254eb1bf60d676528af3b8ca30029f9248354faa34',
          'd809644942c8ee948357ef7ac2f929d659d82aefe515a5895cdd4c0e91eb54f3',
          '3d770b511dfcd856e1309d7d736961860c730641435d8519c119bc2e6d6786c2',
@@ -283,7 +284,7 @@ def textos_instalados(pasta=''):
         loc=Locres(pak[inicio:inicio+tamanho])
         if len(loc.values)!=45812:return {}
         textos=TextosInstalados((k[1],t) for k,t in loc.values.items())
-        textos.rubis=digest==PUBLICO or digest in estado.get('com_rubis',[]) or (digest==estado.get('atual') and estado.get('base')==PUBLICO)
+        textos.rubis=digest in {PUBLICO,'0c0b95b459cd0c848af4f0bc3252eed91c5e6298e1240c1a8e4a7896885ae2a5'} or digest in estado.get('com_rubis',[]) or (digest==estado.get('atual') and estado.get('base')==PUBLICO)
         return textos
     except (OSError,ValueError,struct.error):return {}
 
