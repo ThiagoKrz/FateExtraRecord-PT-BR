@@ -79,9 +79,9 @@ SCENE_00_0160_0072 = Com pedido ou sem pedido, a entrega é expressa!
 SCENE_00_0160_0080 = Sua sorte ainda não se esgotou!
 SCENE_00_0160_0082 = Direto do mausoléu do Imperador Amarelo,|a esposa ideal, versão raposa! Seu delivery acaba de chegar!
 SCENE_00_0160_0090 = Pois seu destino
-SCENE_00_0160_0092 = Ah, será que te assustei um pouquinho?
+SCENE_00_0160_0092 = Oh, será que te assustei um pouquinho?
 SCENE_00_0160_0100 = começa agora!
-SCENE_00_0160_0102 = Eh... então é você o meu amo... A minha pessoa acertou, né?
+SCENE_00_0160_0102 = Eh, então... seria você o meu amo... É isso mesmo, né?
 SCENE_00_0160_0102_01 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0102_01_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
 SCENE_00_0160_0102_02 = Oba, contrato fechado!|Conto com você, <ruby=Mestre>meu amo</ruby>! ♥
@@ -106,7 +106,7 @@ SCENE_00_0160_0121 = Por via das dúvidas, vou confirmar.
 SCENE_00_0160_0122 = sempre sonhou em ser o Servo de alguém como você, <ruby=Mestre>meu amo</ruby>!
 SCENE_00_0160_0130 = Sou a mais sublime das espadas e o mais perfeito dos instrumentos!
 SCENE_00_0160_0131 = Você é <honorific m=meu Mestre f=minha Mestra>?
-SCENE_00_0160_0132 = Ah, é que habilidades são um pouco complicadas de serem usadas,|então talvez eu não agrade muito ao <ruby=Mestre>meu amo</ruby>...
+SCENE_00_0160_0132 = Ah, é que as minhas habilidades são um pouco complicadas de serem usadas,|então talvez eu não agrade muito ao <ruby=Mestre>meu amo</ruby>...
 SCENE_00_0160_0140 = Até as Musas
 SCENE_00_0160_0141 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0141_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
