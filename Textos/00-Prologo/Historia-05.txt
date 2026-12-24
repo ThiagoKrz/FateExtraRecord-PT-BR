@@ -268,7 +268,7 @@ EVENT_00_05_45_0050 = No momento, você é mais importante do que a dança.|As p
 EVENT_00_05_45_0052 = Se é assim! O jeito é mesmo ir lá reclamar pessoalmente.|Avante, com toda a honra, vamos pra cima da administração!
 EVENT_00_05_45_0060 = Nada!<Voice=SC_PLYR_EVENT_00_05_45_0060_A>|Nadinha de nada!<Voice=SC_PLYR_EVENT_00_05_45_0060_B>|... Lembrei de tudo!<Voice=SC_PLYR_EVENT_00_05_45_0060_C>
 EVENT_00_05_45_0061 = Não lembrei de nada<Voice=SC_PLYR_EVENT_00_05_45_0061_A>|Nadinha de nada!<Voice=SC_PLYR_EVENT_00_05_45_0061_B>|... Lembrei!<Voice=SC_PLYR_EVENT_00_05_45_0061_C>
-EVENT_00_05_45_0062 = Armar um barraco?!<Voice=SC_PLYR_EVENT_00_05_45_0062_A>|Calma<Voice=SC_PLYR_EVENT_00_05_45_0062_B>|... Vou acompanhar você!<Voice=SC_PLYR_EVENT_00_05_45_0062_C>
+EVENT_00_05_45_0062 = Pra cima da administração?!<Voice=SC_PLYR_EVENT_00_05_45_0062_A>|Calma<Voice=SC_PLYR_EVENT_00_05_45_0062_B>|... Vou acompanhar você!<Voice=SC_PLYR_EVENT_00_05_45_0062_C>
 EVENT_00_05_46_0010 = ... Hum. Imaginei.|Mas, sendo assim, é natural que isso lhe cause apreensão.
 EVENT_00_05_46_0011 = Entendo. Você parece levar a vida numa boa,|mas até você deve estar com receio de continuar assim.
 EVENT_00_05_46_0012 = Opa, perdão! Quem diria que eu ia me empolgar tanto assim...
@@ -341,7 +341,7 @@ EVENT_00_05_58_0091 = Nostálgico?<Voice=SC_PLYR_EVENT_00_05_58_0091_A>|Você co
 EVENT_00_05_58_0092 = Calma, calma<Voice=SC_PLYR_EVENT_00_05_58_0092_A>|... É o jeito dele<Voice=SC_PLYR_EVENT_00_05_58_0092_B>|Maldição? Pra que ir tão longe?!<Voice=SC_PLYR_EVENT_00_05_58_0092_C>
 EVENT_00_05_59_0010 = Hum... Ainda estou furiosa,|mas, se é o que deseja, por ora deixarei passar.
 EVENT_00_05_59_0011 = Foi só uma impressão.|Uma sensação que tive, nada além disso.
-EVENT_00_05_59_0012 = Ah, pra um sujeito desses, eu recomendo uma mortezinha bem rápida.|Mas, se é o que <ruby=Mestre>meu amo</ruby> quer, paciência.
+EVENT_00_05_59_0012 = Eh... Para minha pessoa, matar matadinho esse tipo de homem de pronto é o melhor, mas, se <ruby=Mestre>meu amo</ruby> assim diz, não me resta senão ceder, né?
 EVENT_00_05_59_0020 = Pois bem, <honorific m=Mestre f=Mestra>, que tal irmos direto|para esse tal de "<color=RED>My Room</color>"?|Mal posso esperar para conhecer meus aposentos.
 EVENT_00_05_59_0021 = Mas, <honorific m=Mestre f=Mestra>, não estávamos a caminho do "<color=RED>My Room</color>"? Vamos aproveitar para conhecer nossos aposentos.
 EVENT_00_05_59_0022 = Então, como vai ser?|Vamos até esse tal de "<color=RED>My Room</color>"?

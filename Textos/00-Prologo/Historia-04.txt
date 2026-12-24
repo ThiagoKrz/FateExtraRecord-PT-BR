@@ -169,7 +169,7 @@ EVENT_00_04_50_0030 = <center>Agora, forme a imagem em sua mente. E chame.
 EVENT_00_04_50_0040 = Faço o que a voz manda. Imagino...<keywait>||O poder de seguir em frente.|Uma arma para abrir caminho.|E alguém para caminhar ao meu lado...
 EVENT_00_04_51_0010 = Esta é nossa primeira batalha. Dou-lhe licença para se deslumbrar comigo à vontade.
 EVENT_00_04_51_0011 = Uma boa oportunidade.|Vejamos do que <honorific m=meu Mestre f=minha Mestra> é capaz.
-EVENT_00_04_51_0012 = É a nossa primeira batalha! Seja num encontro,|numa conversa com um pretendente ou no emprego novo,|o importante é começar bem...
+EVENT_00_04_51_0012 = É a nossa primeira batalha! Seja num encontro,|numa conversa com um pretendente ou no emprego novo,|a primeira impressão é tudo!
 EVENT_00_04_51_0020 = Ora, não se aflija. Deixe a luta comigo e apenas dê as ordens.|Mesmo que não entenda no começo, logo se acostumará.
 EVENT_00_04_51_0020_00 = Basta vencer. Por ora, nada mais lhe peço.
 EVENT_00_04_51_0021 = Ora, não precisa se cobrar tanto.|Com <honorific m=um Mestre f=uma Mestra> inexperiente, nem eu posso dar tudo de mim, mas...
@@ -200,7 +200,7 @@ EVENT_00_04_53_0022_00 = A cada ação, minha energia mágica aumenta. E no fim,
 EVENT_00_04_53_0022_01 = Energia mágica no máximo! Estou com vontade de fazer um estrago e tanto! Pode dar a ordem, sem cerimônia!
 EVENT_00_04_54_0010 = Nada mal. Aliás, muito bem!|Já está pegando o jeito de lutar, não é?
 EVENT_00_04_54_0011 = Ótimo. Você está pegando o jeito. Continue assim.
-EVENT_00_04_54_0012 = E então, e então?|Deu aquela vontade de dizer "Ainda bem que escolhi você!"?
+EVENT_00_04_54_0012 = E então? O que acha?|Deu aquela vontade de dizer "Ainda bem que escolhi você!"?
 EVENT_00_04_54_0020 = Pois bem, <honorific m=Mestre f=Mestra>. De agora em diante, dê as ordens que desejar.|Sob sua regência, dançarei com toda a graça!
 EVENT_00_04_54_0021 = Então, <honorific m=Mestre f=Mestra>, de agora em diante, dê as ordens que quiser. Como seu Servo, vou obedecer.
 EVENT_00_04_54_0022 = Por fim, só mais um detalhe do meu manual de instruções.|Tenho o pavio um pouquinho curto. É bom se lembrar disso.
@@ -216,7 +216,7 @@ EVENT_00_04_55_0030 = ... Pois bem.|Basta mostrar meu verdadeiro valor na fase p
 EVENT_00_04_55_0031 = 0.3
 EVENT_00_04_55_0040 = Vamos, <honorific m=Mestre f=Mestra>. Que tipo de pessoa terá me invocado?|Quando chegarmos ao local da fase principal, quero ouvir tudo a seu respeito.
 EVENT_00_04_55_0041 = Vamos, <honorific m=Mestre f=Mestra>? Quando chegarmos ao local da fase principal, me conte com calma que tipo de <honorific m=jovem você, o meu Mestre, f=senhorita você, a minha Mestra> é.
-EVENT_00_04_55_0042 = Pois então, vamos indo, <ruby=Mestre>meu amo</ruby>.|Eu adoraria saber mais a respeito desse meu amo...|Quando chegarmos lá, quero saber tudinho, sem pressa!
+EVENT_00_04_55_0042 = Pois então, vamos indo, <ruby=Mestre>meu amo</ruby>.|Eu adoraria saber mais a respeito desse meu amo...|Na fase principal, me conte tudinho, com toda calma.
 EVENT_00_04_55_0042_00 = A mulher de orelhas e cauda estranhas que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa... Mas mal consegui assimilar as palavras.
 EVENT_00_04_55_0050 = A garota que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa...|Mas mal consegui ouvir sua voz.
 EVENT_00_04_55_0051 = O rapaz que me ajudou desaparece junto com a luz.<keywait>||Parece que ele disse alguma coisa... Mas mal consegui ouvir sua voz.
