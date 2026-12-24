@@ -1,4 +1,4 @@
-NPC_01_0001_0010 = Sou só eu...|ou tem alguém ali...?
+NPC_01_0001_0010 = Tenho a impressão de estar vendo a figura de alguém...|ou será estou vendo coisas...?
 NPC_01_0001_0020 = Parece um palhaço de vermelho.|Não vai me dizer que... só eu tô vendo aquilo?
 NPC_01_0002_0010 = E aí, e aí? O que tinha na casa que o Jack fez?
 NPC_01_0002_0020 = O ratinho come o trigo que tava espalhado pelo chão.|E o gatinho come o ratinho.
@@ -131,8 +131,8 @@ NPC_01_0293_0030 = Uáááááááááá!
 NPC_01_0294_0010 = Ninguém me disse que eu ia ter que matar alguém pra poder sair daqui!|Eu sabia que tinham enganado a gente!
 NPC_01_0294_0020 = Uma máquina onipotente que realiza desejos? Ninguém nunca voltou com uma coisa dessas!|Não acreditem naquele padre!
 NPC_01_0294_0030 = Ei, alguém! Alguém me escuta! Uáááááááááá!
-NPC_01_0295_0010 = Fui tirar satisfações com o <color=BLUE>Ryuudou Issei</color>, da organização.|Segundo ele, a segurança do My Room é tão rígida que é quase impossível outra pessoa entrar.
-NPC_01_0295_0020 = Já pensou se alguém te ataca enquanto você dorme?|Parece que pelo menos nisso|a organização pensou direitinho.
+NPC_01_0295_0010 = Fui tirar satisfações com o <color=BLUE>Ryuudou Issei</color>, da organização. Segundo ele, a segurança do My Room é tão rígida que é quase impossível outra pessoa entrar.
+NPC_01_0295_0020 = Já pensou se alguém te ataca enquanto você dorme?|Parece que pelo menos nisso a organização pensou direitinho.
 NPC_01_0296_0010 = Fiz umas perguntas pra <color=BLUE>Ciel-san</color> e parece que a variedade de itens na loja vai aumentar a cada rodada.
 NPC_01_0296_0020 = Bom, só avançando pra saber que itens vão entrar.|Nem eu consegui arrancar isso dela!
 NPC_01_0297_0010 = Ei, vamos formar uma dupla.|Aí essa Guerra do Santo Graal vai ser moleza.
@@ -162,7 +162,7 @@ NPC_01_0309_0010 = Francamente, é um bando de gente com cara de quem viveu temp
 NPC_01_0309_0020 = Isso aqui é uma guerra. Um segundo de distração e você morre.|Já que tá participando também, vê se põe isso na cabeça.
 NPC_01_0312_0010 = Os outros participantes estão levando tudo tão a sério, né?|... Bom, nem todos.
 NPC_01_0312_0020 = Não consigo me empolgar com um jogo tão suspeito assim.|Mas, se não quiser morrer, vou ter que ganhar...
-NPC_01_0313_0010 = ... Hum? Que foi? Tá me olhando com uma cara de quem quer perguntar|o que eu tô fazendo aqui tão bem instalado.
+NPC_01_0313_0010 = ... Hum? Que foi? Tá me olhando com uma cara de quem quer perguntar o que eu tô fazendo me acomodando aqui?
 NPC_01_0313_0020 = A Arena acaba com a gente, né?|Mal consigo voltar pro My Room.|Posso me apoiar no seu ombro?
 NPC_01_0316_0010 = ... Hum? Que é? Quer o meu autógrafo? Desculpe, mas aqui eu evito dar autógrafos.
 NPC_01_0316_0020 = Claro que sabe quem sou, né? Sou um hacker de elite especializado em combate digital.|Nesse meio, não tem quem não me conheça.
@@ -208,7 +208,7 @@ NPC_01_0337_0020 = A <color=BLUE>Matou Sakura</color> da enfermaria é um amor,|
 NPC_01_0337_0020_00 = Ah! Não sei com qual deles quero me aproximar primeiro...!
 NPC_01_0339_0010 = O <color=BLUE>Padre Kotomine</color> dá medo, mas tem um charme que é só dele, né?|Quando eu crescer, quero ser um cara distinto que nem ele.
 NPC_01_0339_0020 = Pra isso, primeiro tenho que ganhar a Guerra do Santo Graal e sair daqui com vida.
-NPC_01_0341_0010 = Ah, eu resolvi entrar na Guerra do Santo Graal com o <color=BLUE>meu amor</color>|e nós dois passamos pelas preliminares sem problema.
+NPC_01_0341_0010 = Ah, eu resolvi entrar na Guerra do Santo Graal com o <color=BLUE>meu amor</color> e nós dois passamos pelas preliminares sem problema.
 NPC_01_0341_0020 = Agora preciso fazer o que puder pelo <color=BLUE>meu amor</color> e juntar o máximo de informações sobre o adversário dela.
 NPC_01_0342_0020_00 = Já que estamos aqui, pensei em explorar a Arena de mãos dadas com o <color=BLUE>meu amor</color>, mas...
 NPC_01_0342_0020_01 = Parece que só você e seu adversário podem entrar na mesma Arena.|Será que é o que chamam de instância?
@@ -308,7 +308,7 @@ NPC_01_0400_0010 = Só uma pessoa vence a Guerra do Santo Graal.|Ou seja, mesmo 
 NPC_01_0400_0020 = Por isso não faço dupla com ninguém.|Vou seguir meu próprio caminho e lutar sozinho até o fim.
 NPC_01_0401_0010 = Na Guerra do Santo Graal, é matar ou morrer.|Um Mestre deve seguir seu próprio caminho e lutar sozinho até o fim.
 NPC_01_0401_0020 = Mas o Servo é seu parceiro. Ele é a única exceção.|Trate bem o seu Servo, ouviu?
-NPC_01_0402_0010 = Pegar a <ruby=Trigger Key>Chave Criptográfica</ruby> na Arena... Até o fim do terceiro dia...|Se não pegar, é <ruby=GAME OVER>morte digital</ruby>...
+NPC_01_0402_0010 = Pegar a <ruby=Trigger Key>Chave Criptográfica</ruby> na Arena... Até o fim do terceiro dia... Se não pegar, é <ruby=GAME OVER>morte digital</ruby>...
 NPC_01_0402_0020 = Ai, ai... É tanta regra pra decorar|que a minha cabeça vai explodir!
 NPC_01_0403_0010 = Hummm, hummm... Como será que eu faço pra dar as ordens certas pro meu Servo na hora da luta...?
 NPC_01_0403_0020 = Se demoro demais pra escolher entre atacar e defender, levo bronca do meu Servo.|Acho que o jeito é ir me acostumando aos poucos...
@@ -319,7 +319,7 @@ NPC_01_0405_0020 = Só pode estar faltando informação...|Desse jeito minha cab
 NPC_01_0406_0010 = Ei, eu sei um truque pra garantir a vitória|na Guerra do Santo Graal. Informação raríssima, hein?|Quer comprar? Faço baratinho!
 NPC_01_0406_0020 = ... Quê? Se fosse assim, todo mundo podia ganhar?
 NPC_01_0406_0030 = Tsc, você não deixa passar nada, hein? Se não vai comprar, cai fora.
-NPC_01_0407_0010 = Ei, quer saber um jeito de fazer compras na loja e economizar pelo menos 1.000 PPT por dia?
+NPC_01_0407_0010 = Ei, você. Quer saber um jeito de fazer compras na loja e economizar pelo menos 1.000 PPT por dia?
 NPC_01_0407_0020 = Só hoje, essa informação sai pelo preço especial de 100.000 PPT.|Vai comprar, né?
 NPC_01_0407_0030 = ... Quê? Por esse preço, nunca vai recuperar o investimento?|Tsc, que rapidez pra fazer conta.
 NPC_01_0408_0010 = Ei, quer que eu te diga, na lata,|o Nome Verdadeiro do Servo do <color=BLUE>Shinji</color>?
@@ -330,7 +330,7 @@ NPC_01_0409_0020 = ... Quê? Não tem interesse nenhum?|Tsc... Acho que informa�
 NPC_01_0410_0010 = Se são 128 participantes...|Nesse formato de torneio, a Guerra do Santo Graal vai até a sétima rodada.
 NPC_01_0410_0020 = Cada rodada dura sete dias. Os mares do mundo, as maravilhas, os pecados capitais e os desejos humanos de que fala Buda também são sete.
 NPC_01_0410_0030 = Será que o número sete tem algum significado especial?
-NPC_01_0412_0010 = Dizem que Auguste Rodin, o autor da famosa escultura|de bronze “O Pensador”,|concebia suas obras no banheiro...
+NPC_01_0412_0010 = Dizem que Auguste Rodin, o autor da famosa escultura|de bronze “O Pensador”, concebia suas obras no banheiro...
 NPC_01_0412_0020 = ... Mas ninguém sabe se essa informação é verdadeira.|A Guerra do Santo Graal também é uma guerra de informação. Cuidado com as notícias falsas.
 NPC_01_0413_0010 = É quando a gente tá num lugar apertado,|no banho ou na privada, que as ideias vêm, né?
 NPC_01_0413_0020 = Mesmo assim, ninguém merece ficar esperando. Nada de se trancar no banheiro por muito tempo...
@@ -339,7 +339,7 @@ NPC_01_0414_0010 = Cada um tem uma história de como soube da Guerra do Santo Gr
 NPC_01_0414_0020 = No começo achei que fosse spam, mas aí percebi que uma parte estava em código.|Fui resolvendo os enigmas e vim parar aqui.
 NPC_01_0414_0020_00 = Quando me inscrevi nas preliminares, tinha um aviso que dizia “Morrer aqui equivale a morrer no mundo real”... Era só pra assustar, né?
 NPC_01_0415_0010 = Ah, como é que eu vou lutar daqui pra frente...?
-NPC_01_0415_0020 = Quem diria que a Arena era tão perigosa...|Desse jeito, antes de chegar perto da <ruby=Trigger Key>Chave Criptográfica</ruby>,|vou morrer nas mãos de um inimigo no meio do caminho!
+NPC_01_0415_0020 = Quem diria que a Arena era tão perigosa... Desse jeito, antes de chegar perto da <ruby=Trigger Key>Chave Criptográfica</ruby>, vou morrer nas mãos de um inimigo no meio do caminho!
 NPC_01_0416_0010 = Mesmo com o Servo protegendo a gente,|dá medo de entrar numa luta, né?
 NPC_01_0416_0020 = Mesmo nós, <ruby=Wizards>Magos</ruby>, temos um corpo de carne e osso como qualquer pessoa.|Só de pensar em levar uma bala perdida, me dá um arrepio.
 NPC_01_0417_0010 = Já passamos da metade da primeira rodada.|Daqui a pouco é a Batalha Decisiva, né?|Pra falar a verdade, só consigo sentir medo.
@@ -405,7 +405,7 @@ NPC_01_0445_0010 = Vai, pega, pega, pega, pega!|Com tanta comida gostosa dando s
 NPC_01_0445_0020 = ... Bom, parece que, por mais que a gente coma,|só dá pra receber um tipo de efeito de refeição|uma vez por dia.
 NPC_01_0446_0010 = Dizem que o mais importante na guerra é a informação. Eu discordo.|É claro que o mais importante é a comida!
 NPC_01_0446_0020 = Muito beeem! Vai que eu morro amanhã, né?|Vou comer, comer e comer até não poder mais!
-NPC_01_0447_0010 = Nesta Guerra do Santo Graal dá pra comer como no mundo real.|E as refeições têm <color=RED>efeitos especiais</color>.
+NPC_01_0447_0010 = Nesta Guerra do Santo Graal dá pra comer como no mundo real. E as refeições têm <color=RED>efeitos especiais</color>.
 NPC_01_0447_0020 = Mas só dá pra comer <color=RED>um tipo por dia</color>.|Tem que escolher bem o prato.
 NPC_01_0448_0010 = Comer bem uma vez por dia pra melhorar os atributos.|Isso é o básico pra qualquer Mestre na Guerra do Santo Graal.
 NPC_01_0448_0020 = ... Mas uma refeição por dia? A comida da SE.RA.PH sustenta até demais, hein?
@@ -414,7 +414,7 @@ NPC_01_0449_0020 = Mas passar tempo demais avaliando também é um problema.|Pre
 NPC_01_0450_0010 = Sabe, eu... Quando a Guerra do Santo Graal acabar,|vou me declarar pra pessoa de quem sempre gostei!
 NPC_01_0450_0020 = Q-que olhar é esse?! Isso não é uma daquelas falas de quem vai morrer, não!|É uma declaração de intenções!
 NPC_01_0452_0010 = No mundo real, eu sou uma hacker até que conhecida, sabe? Não dá pra sair por aí mostrando o rosto.
-NPC_01_0452_0020 = Por isso continuo usando o avatar da escola das preliminares.|E ainda economizo <ruby=recurso>energia mágica</ruby>!
+NPC_01_0452_0020 = Por isso continuo usando o avatar da escola das preliminares. E ainda economizo <ruby=recurso>energia mágica</ruby>!
 NPC_01_0453_0010 = De qualquer ângulo que você olhe, eu sou uma mocinha na flor da idade, né?|Até a minha voz é uma gracinha!
 NPC_01_0453_0020 = Mas desculpa, viu? Por trás disso aqui tem uma tia de quase sessenta anos. Hehehe, esses avatares ainda vão partir muito coração!
 NPC_01_0455_0010 = Sou uma super-hacker de altíssimo calibre, já trabalhei no mundo todo, mas... não tô me sentindo muito bem.
@@ -473,7 +473,7 @@ NPC_01_0486_0010 = Dizem que o famoso Franz Kafka falou que “um livro é o mac
 NPC_01_0486_0020 = Mas gente como Rousseau e Mêncio também deixou um alerta sobre a leitura.|“Não acredite demais no que está escrito.”
 NPC_01_0486_0020_00 = Bom, cada um com sua opinião. De um jeito ou de outro, parece que os livros também eram importantes pras grandes figuras da história.
 NPC_01_0488_0010 = Será que o <color=BLUE>Padre Kotomine</color> é uma espécie de chefe dos NPCs do sistema, aquele pessoal de preto?
-NPC_01_0488_0020 = Ele parecia tão pouco humano que me deu um pouco de medo.|Será que eu devia tomar cuidado com ele também?
+NPC_01_0488_0020 = Ele parecia tão pouco humano que me deu um pouco de medo. Será que eu devia tomar cuidado com ele também?
 NPC_01_0491_0010 = Por que será que fizeram os inimigos da Arena com uma aparência que deixa a gente tão em alerta?
 NPC_01_0491_0020 = Se parecessem mais com bichinhos de pelúcia,|até que seria mais fácil entrar na Arena.
 NPC_01_0492_0010 = É fácil se enganar, mas dizem que esta Guerra do Santo Graal já foi realizada várias vezes antes.
@@ -493,10 +493,10 @@ NPC_01_0506_0020 = Se quiser, posso te dar uma boa pancada na cabeça.|Nessas ho
 NPC_01_0507_0010 = Ah, do outro lado tem alguém que usa duas pistolas? De figuras históricas, as primeiras que me vêm à cabeça são...
 NPC_01_0507_0020 = <color=BLUE>Billy the Kid</color>, talvez? <color=BLUE>Calamity Jane</color>... Acho que ela não. Desculpa, não me vêm muitos nomes à cabeça.
 NPC_01_0509_0010 = Hehe, tirei um Servo incrível.|Quer saber que Espírito Heroico é? Quer, né?
-NPC_01_0509_0020 = Me conta.<Voice=SC_PLYR_NPC_01_0176_0020_A>|Nem faço questão.<Voice=SC_PLYR_NPC_01_0176_0020_B>
+NPC_01_0509_0020 = Me conta.<Voice=SC_PLYR_NPC_01_0176_0020_A>|Não faço questão.<Voice=SC_PLYR_NPC_01_0176_0020_B>
 NPC_01_0509_0030 = Hehe, segredo!|Acha mesmo que eu ia contar assim, tão fácil, uma coisa tão importante?
 NPC_01_0509_0040 = Ah, é? Que pena.|Logo agora que eu ia abrir uma exceção só pra você.
-NPC_01_0509_0040_00 = Meu lindo Servo é um gato, sabia?
+NPC_01_0509_0040_00 = Meu lindo Servo é um G-A-T-I-N-H-O, sabia?
 NPC_01_0509_0040_01 = Ah, meu lindo Servo...|Vou dar tudo de mim! Ah, se vou!
 NPC_01_0512_0010 = Escuta só! Outro dia encontrei meu adversário|na Arena e parti pra cima dele na hora...
 NPC_01_0512_0020 = O golpe especial do meu lindo Servo foi tão incrível|que eu fiquei toda arrepiada!
@@ -566,7 +566,7 @@ NPC_01_0547_0010 = Entrei na Guerra do Santo Graal por impulso,|mas não quero n
 NPC_01_0547_0020 = Por isso vou ficar aqui fingindo que tô dormindo|até a guerra acabar!
 NPC_01_0547_0030 = ... Zzz... Zzz... Zzz... Zzz...
 NPC_01_0548_0010 = Um mundo virtual é como um sonho.|Será que o ser humano consegue sonhar dentro de um sonho?
-NPC_01_0548_0020 = Estou fazendo uma experiência comigo mesma pra descobrir... Por pura necessidade, viu?!
+NPC_01_0548_0020 = Estou fazendo uma experiência comigo mesma pra descobrir... Eu não tenho escolhia, tá bom?!
 NPC_01_0548_0030 = ... Zzz... Zzz... Zzz... Zzz...
 NPC_01_0549_0010 = No mundo real, eu sou uma <ruby=Wizard>Maga</ruby> até que conhecida.|Tem mandado de prisão contra mim em vários países.
 NPC_01_0549_0020 = Sou o que o povo chama de “procurada pela polícia”.|E aí, não é incrível?
@@ -586,7 +586,7 @@ NPC_01_0554_0020 = Na verdade, é à noite que a observação começa pra valer.
 NPC_01_0561_0010 = Os “inimigos” que rondam a Arena são os chamados <color=RED>objetos hostis</color>. Com eles você pode treinar em condições reais de combate.
 NPC_01_0561_0020 = Os inimigos da Arena! Objetos que perecem para que os participantes cresçam. Ah... Que existência tão efêmera e tão nobre!
 NPC_01_0562_0010 = Já tentou lutar com os inimigos da Arena?|Por enquanto é moleza, né?
-NPC_01_0562_0020 = Mas não baixe a guarda. Só porque o inimigo é fraquinho,|você se distrai e leva um golpe de onde menos espera.
+NPC_01_0562_0020 = Mas não baixe a guarda. Só porque o inimigo é fraquinho, você se distrai e leva um golpe de onde menos espera.
 NPC_01_0563_0010 = Hihihi. Parece que já começaram a aparecer alguns Mestres derrotados pelos inimigos da Arena.
 NPC_01_0563_0020 = Sabe, eu ajudo a ajustar o nível dos inimigos.|Ouvir essas coisas me dá um ânimo e tanto.
 NPC_01_0563_0030 = Imagine só, um inimigo que eu ajustei derrotando um dos participantes...|Ah! Dá um arrepio tão gostoso!
@@ -617,7 +617,7 @@ NPC_01_0584_0020 = O motivo dispensa explicações. Caso queira contemplar a Lua
 NPC_01_0591_0010 = O início da Guerra do Santo Graal marca o início da nossa própria batalha, a de organizar tudo.
 NPC_01_0591_0010_00 = A regra da Guerra do Santo Graal é lutar limpo.|Pode lutar sem receio.|Vou reprimir com rigor qualquer trapaça.
 NPC_01_0592_0010 = Assim como a matéria no mundo real obedece|às leis da física, os Mestres que participam da Guerra do Santo Graal devem obedecer às regras da guerra.
-NPC_01_0592_0020 = É o mínimo, não acha?|Uma guerra sem regras em nada difere de uma briga entre feras.
+NPC_01_0592_0020 = É o mínimo, não acha?|Uma guerra sem regras em nada difere de uma briga entre animais.
 NPC_01_0593_0010 = A Guerra do Santo Graal tem regras rígidas.|Mas também é dever da organização não restringir demais os participantes.
 NPC_01_0593_0020 = Restrições em excesso tiram a liberdade de lutar.|E essa não é a intenção da Moon Cell.
 NPC_01_0594_0010 = Todos sabem que as trapaças acontecem à noite.|Por isso, passamos as noites em claro vigiando a SE.RA.PH.
@@ -634,7 +634,7 @@ NPC_01_0599_0020 = ... Hã? Já chega de jogo retrô?
 NPC_01_0599_0020_00 = Hum, é mesmo? Achei que fosse uma boa ideia...
 NPC_01_0601_0010 = Chamam este ciberespaço de SE.RA.PH, mas...
 NPC_01_0601_0010_00 = O nome oficial é “SERIAL PHANTASM”.|E aí, eu entendo do assunto, não entendo?
-NPC_01_0602_0010 = Na Guerra do Santo Graal Lunar, o que chamam de "Arena"|é o que a gente costuma chamar de "masmorra".
+NPC_01_0602_0010 = Na Guerra do Santo Graal Lunar, o que chamam de "Arena" é o que a gente costuma chamar de "masmorra".
 NPC_01_0602_0020 = A Arena é inspirada nos mares de verdade. A cada rodada, você avança das profundezas até a superfície.|E aí, eu entendo do assunto, não entendo?
 NPC_01_0603_0010 = O mundo virtual onde você está agora é a SE.RA.PH.|E quem administra esse mundo virtual|é um dispositivo de cálculo chamado Moon Cell.
 NPC_01_0603_0020 = Moon Cell... Na Terra, o nome oficial é “Moon Cell Automaton”. E aí, eu entendo do assunto, não entendo?
