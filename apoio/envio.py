@@ -34,7 +34,8 @@ def diff(*args):
 
 def conferir_operacao():
     # Em um worktree, .git é um arquivo e os marcadores ficam no gitdir real.
-    pasta=Path(git('rev-parse','--absolute-git-dir'))
+    # O Git do MSYS devolve /d/... para caminhos absolutos, inválido no Python do Windows.
+    pasta=ROOT/git('rev-parse','--path-format=relative','--git-dir')
     if git('ls-files','-u'):
         raise ValueError('Há conflitos. No VS Code, abra Controle do Código-Fonte (Ctrl+Shift+G) e resolva os arquivos em conflito antes de continuar.')
     if (pasta/'MERGE_HEAD').exists():

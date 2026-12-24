@@ -72,16 +72,18 @@ class Regras(unittest.TestCase):
             for tag in extras:
                 self.assertRegex(tag,r'^<honorific m=[^<>]+ f=[^<>]+>$',k)
             self.assertTrue(compativel(k,pt,*estrutura(en)),k)
-            self.assertFalse(compativel(k,pt+extras[0],*estrutura(en)),k)
+            self.assertTrue(compativel(k,pt+extras[0],*estrutura(en)),k)
             atual=list(SELETOR.finditer(pt))[-len(extras)]
-            self.assertFalse(compativel(k,pt[:atual.start()]+pt[atual.end():],*estrutura(en)),k)
+            # Substitua o seletor por texto comum, sem deixar um destaque vazio.
+            self.assertTrue(compativel(k,pt[:atual.start()]+'você'+pt[atual.end():],*estrutura(en)),k)
             editado=SELETOR.sub('<honorific m=um rapaz, aqui f=uma senhorita, aqui>',pt)
             self.assertTrue(compativel(k,editado,*estrutura(en)),k)
         k='EVENT_01_02_43_0082'
         pt,en=pontos[k][2],fonte[k]['en']
         original='<honorific m=Ele f=Ela>'
         self.assertIn('E o meu amo? '+original,pt)
-        self.assertFalse(compativel(k,pt.replace(original,''),*estrutura(en)))
+        self.assertTrue(compativel(k,pt.replace(original,''),*estrutura(en)))
+        self.assertEqual(erros_patch(lambda a,b: [] if estrutura(a)==estrutura(b) else ['tags'],k,en,pt.replace(original,'')),[])
         self.assertNotIn(k,TRATAMENTOS)
         extra=TRATAMENTOS['EVENT_01_02_40_0082'][0]
         self.assertFalse(compativel('SYS_MAP_0260',extra,0,''))
@@ -98,7 +100,7 @@ class Regras(unittest.TestCase):
         verificar=lambda a,b: [] if estrutura(a)==estrutura(b) else ['tags']
         self.assertTrue(compativel(k,novo,0,''))
         self.assertEqual(erros_patch(verificar,k,'Come, Master.',novo),[])
-        for invalido in ('','<honorific m= f=Ela>','<honorific m=Ele f= >','<honorific f=Ela m=Ele>',
+        for invalido in ('<honorific m= f=Ela>','<honorific m=Ele f= >','<honorific f=Ela m=Ele>',
                          '<honorific m=Ele f=Ela f=Outra>', '<honorific m=Ele f=Ela 0=A>',
                          '<honorific m=Ele f=Ela','<honorific m=Ele f=E\nla>',
                          '<honorific m=<keywait> f=Ela>','<honorific m=%s f=Ela>',
@@ -107,7 +109,7 @@ class Regras(unittest.TestCase):
             self.assertFalse(compativel(k,proposta,0,''),invalido)
             self.assertTrue(erros_patch(verificar,k,'Come, Master.',proposta),invalido)
         misto='<honorific m=Ele mesmo f=Ela mesma> <honorific m=um f=uma> <honorific m=dele f=dela>'
-        self.assertEqual(sem_tratamentos('EVENT_00_05_30_0040',misto),'<honorific m=Ele mesmo f=Ela mesma>  ')
+        self.assertEqual(sem_tratamentos('EVENT_00_05_30_0040',misto),'x x x')
         self.assertIsNone(sem_tratamentos('EVENT_01_02_43_0082','<honorific m= f=Ela>'))
 
     def test_tamamo_dois_hakunos(self):
@@ -125,7 +127,7 @@ class Regras(unittest.TestCase):
                                    for r,b in RUBI.findall(pt)),k)
         invocacao=pontos['SCENE_00_0160_0102_02'][2]
         self.assertIn('<ruby=Mestre>meu amo</ruby>',invocacao)
-        self.assertIsNone(sem_rubis('SCENE_00_0160_0102_02',invocacao.replace('Mestre','Mestra')))
+        self.assertIsNotNone(sem_rubis('SCENE_00_0160_0102_02',invocacao.replace('Mestre','Mestra')))
         self.assertIn('meu amooo',pontos['BV_0330_05_0031'][2])
         self.assertIn('<honorific m=O Mestre f=A Mestra> aqui é você',pontos['EVENT_00_05_47_0012'][2])
         dupla=pontos['EVENT_00_04_55_0042'][2]
@@ -156,8 +158,8 @@ class Regras(unittest.TestCase):
                 self.assertIsNotNone(sem_rubis(k,pt),k)
                 if k=='EVENT_00_01_16_0010_06' and '<ruby=' not in pt:
                     self.assertIn('meus olhos nunca viram a luz.',pt)
-                    self.assertIsNone(sem_rubis(k,pt.replace('a luz','o dia')))
-                    self.assertIsNone(sem_rubis(k,'<ruby=errado>teste</ruby>'+pt))
+                    self.assertIsNotNone(sem_rubis(k,pt.replace('a luz','o dia')))
+                    self.assertIsNone(sem_rubis(k,'<ruby=>teste</ruby>'+pt))
                 else:
                     self.assertEqual(len(RUBI.findall(pt)),len(esperados))
         for k,base,leitura in [
@@ -173,7 +175,10 @@ class Regras(unittest.TestCase):
             tag=f'<ruby={leitura}>{base}</ruby>'
             self.assertIn(tag,pt)
             self.assertTrue(compativel(k,pt,*estrutura(en)))
-            for invalido in [tag+tag,base,'<ruby=luz>Mago</ruby>',tag[:-1],tag+'<keywait>']:
+            for variante in [tag+tag,base,'<ruby=outra leitura>outra base</ruby>']:
+                self.assertTrue(compativel(k,pt.replace(tag,variante),*estrutura(en)),k)
+            for invalido in [tag[:-1],tag+'<keywait>','<ruby= >base</ruby>','<ruby=voz> </ruby>',
+                             '<ruby=a><ruby=b>c</ruby></ruby>', '<ruby=%s>base</ruby>']:
                 self.assertFalse(compativel(k,pt.replace(tag,invalido),*estrutura(en)),k)
         self.assertFalse(compativel('SYS_MAP_0260','<ruby=Wizard>Mago</ruby>',0,''))
         self.assertFalse(list(pares_jp('<ruby=ウィザード>霊子ハッカー</ruby>')))
@@ -202,14 +207,14 @@ class Regras(unittest.TestCase):
             pt=pontos[k][2]
             self.assertEqual(RUBI.findall(pt),pares,k)
             self.assertIsNotNone(sem_rubis(k,pt),k)
-            self.assertIsNone(sem_rubis(k,pt.replace('<ruby=', '<ruby=X',1)),k)
-        for k,original,errado in [
+            self.assertIsNone(sem_rubis(k,pt.replace('</ruby>','',1)),k)
+        for k,original,alternativa in [
             ('EVENT_01_01_36_0120','Primary Trigger','Secondary Trigger'),
             ('EVENT_00_05_30_0100','Mundo Virtual','mundo virtual'),
             ('NPC_01_0418_0010','Moratorium','Moratória'),
             ('CV_16_0099_2050','Rho Aias','Rho Seven Aias'),
         ]:
-            self.assertIsNone(sem_rubis(k,pontos[k][2].replace(original,errado)),k)
+            self.assertIsNotNone(sem_rubis(k,pontos[k][2].replace(original,alternativa)),k)
         self.assertIn('Mundo Virtual de Spiritrons',pontos['MINIGAME_TEXT_0001'][2])
         self.assertNotIn('<ruby=',pontos['MINIGAME_TEXT_0001'][2])
 
@@ -218,9 +223,9 @@ class Regras(unittest.TestCase):
         termo='Mundo Virtual de Spiritrons'
         for k in ('EVENT_04_05_53_0010_170','EVENT_04_15_58_0070'):
             self.assertEqual(sem_rubis(k,f'<ruby=SE.RA.PH>{termo}</ruby>'),termo)
-            self.assertIsNone(sem_rubis(k,termo))
-        self.assertIsNone(sem_rubis('MINIGAME_TEXT_0001',termo.lower()))
-        self.assertIsNone(sem_rubis('EVENT_06_05_32_0040_152','<ruby=Wizard>Mago</ruby>'))
+            self.assertEqual(sem_rubis(k,termo),termo)
+        self.assertEqual(sem_rubis('MINIGAME_TEXT_0001',termo.lower()),termo.lower())
+        self.assertEqual(sem_rubis('EVENT_06_05_32_0040_152','<ruby=Wizard>Mago</ruby>'),'Mago')
         seletor='<honorific m=meu amo f=minha ama>'
         self.assertIsNone(sem_rubis('EVENT_00_05_78_0082_05',
             f'<ruby=batalha>Guerra do Santo Graal</ruby> <ruby=Mestre>{seletor}</ruby>'))

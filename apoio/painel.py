@@ -5,7 +5,7 @@ from pathlib import Path
 import envio, planilha, patch, ocr, subprocess
 import csv, gzip, hashlib, io, json, re, secrets, sys, tempfile, threading, time, webbrowser
 from originais import Locres
-from revisao import ROOT, ler, codigo, mostrar, ALTERNATIVAS, cenas, compativel, flexivel, sem_tratamentos, sem_rubis
+from revisao import ROOT, ler, codigo, mostrar, ALTERNATIVAS, cenas, erro_edicao, flexivel
 
 A=ROOT/'apoio'
 LOCAL=ROOT/'.local'
@@ -95,8 +95,8 @@ def estado():
         ref=patch.get(k,'' if patch else None)
         if instalado and not t and ref==en:ref=''
         dados.append([k,rel,n,jp,en,t,ref,contexto.get(k,''),meta[k][1],None,medidas.get(k),cenas().get(k),flexivel(k,meta[k][2],meta[k][1]),sum(a.count('\n') for a in ALTERNATIVAS[k]) if k in ALTERNATIVAS else None])
-        if k in rubis and not leitura_em_prosa(k,t):
-            dados[-1].append(dict(pares=[sorted(pares) for pares in rubis[k]],instalado=bool(instalado),interfaceRubis=getattr(instalado,'rubis',False)))
+        if (k in rubis and not leitura_em_prosa(k,t)) or '<ruby=' in t:
+            dados[-1].append(dict(pares=[sorted(pares) for pares in rubis.get(k,())],instalado=bool(instalado),interfaceRubis=getattr(instalado,'rubis',False)))
     return pontos,meta,dados,imagens
 
 def salvar(k,prev,t):
@@ -108,16 +108,8 @@ def salvar(k,prev,t):
     if any(ord(c)<32 and c not in '\n\r' or c in '\u2028\u2029\x85' for c in t) or '\r' in t.replace('\r\n',''):raise ValueError('Controle inválido.')
     if rel.startswith('Imagens/'):
         if '\n' in t:raise ValueError('O rótulo da imagem ocupa uma só linha.')
-    elif sem_rubis(k,t) is None:
-        raise ValueError('Confira a grafia, a leitura e a ordem dos rubis pelo JP. Para 霊子虚構世界, use Mundo Virtual de Spiritrons. Consulte a tabela em REVISAO-EM-JOGO.md. Mantenha as cores por fora e a pontuação depois de </ruby>.')
-    elif sem_tratamentos(k,t) is None:
-        raise ValueError('Edite as duas opções no formato <honorific m=masculino f=feminino>. Mantenha a quantidade de seletores, m= antes de f= e as duas opções preenchidas, sem comandos ou quebras internas.')
-    elif not compativel(k,t,*meta[k][1:]):
-        if flexivel(k,meta[k][2],meta[k][1]):
-            raise ValueError('Use até três linhas sem linhas vazias e sem adicionar comandos.')
-        if k in ALTERNATIVAS:
-            raise ValueError('Preserve os comandos e as pausas. Use as quebras do EN ou a disposição alternativa recebida.')
-        raise ValueError('Mantenha os comandos na mesma ordem e exatamente '+str(meta[k][1])+' quebra(s) de linha.')
+    elif problema:=erro_edicao(k,t,*meta[k][1:]):
+        raise ValueError(problema)
     p=ROOT/rel
     if p.is_symlink() or not p.resolve().is_relative_to(ROOT):raise ValueError('Caminho inválido.')
     original=p.read_bytes()

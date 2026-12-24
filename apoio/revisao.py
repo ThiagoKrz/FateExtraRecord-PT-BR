@@ -20,38 +20,70 @@ def cenas():
     with (ROOT/'apoio/cenas.tsv').open(encoding='utf8',newline='') as f:
         return {k:campos+[""]*(5-len(campos)) for k,*campos in csv.reader(f,delimiter='\t')}
 
+COR=re.compile(r'<color=[A-Z0-9_]+>|</color>')
+INICIO_COR=re.compile(r'<\s*/?\s*color\b',re.I)
+
+def sem_cores(t,permitidas):
+    aberta=None
+    for inicio in INICIO_COR.finditer(t):
+        m=COR.match(t,inicio.start())
+        if not m:return None
+        if m[0]=='</color>':
+            if aberta is None or not t[aberta:m.start()].strip():return None
+            aberta=None
+        elif aberta is not None or m[0] not in permitidas:return None
+        else:aberta=m.end()
+    return COR.sub('',t) if aberta is None else None
+
+@functools.lru_cache(maxsize=1)
+def formatos_dialogo():
+    # Só a apresentação é flexível. Nunca descarte comandos de execução.
+    formatos={}
+    with (ROOT/'apoio/referencias.jsonl').open(encoding='utf-8-sig') as arquivo:
+        for linha in arquivo:
+            if '<' not in linha:continue
+            k,jp,en=json.loads(linha)
+            if k not in cenas() and '<honorific ' not in en:continue
+            cores=set(COR.findall(jp+en))
+            base=sem_cores(en,cores)
+            livre=base is not None and all(not tag.startswith('<') or tag.startswith((
+                    '<honorific ','<heroine ','<servant ','<servant_rank>',
+                    '<fullname>','<givenname>','<familyname>','<SwitchText='))
+                    for tag in TAGS.findall(base))
+            formatos[k]=(estrutura(en)[1],cores,SELETOR.sub('x',en),livre)
+    return formatos
+
 def flexivel(k,tags,quebras):
-    return (not tags and quebras<=2 and k.startswith(('EVENT_','NPC_'))
-            and k in cenas() and cenas()[k][2] in ('MESSAGE','FIELD_TALK','NARRATE'))
+    if quebras>2 or k not in cenas():return False
+    tipo=cenas()[k][2]
+    if not (tipo in ('MESSAGE','FIELD_TALK','NARRATE') or tipo.startswith('MESSAGE_')):return False
+    if not tags:return True
+    formato=formatos_dialogo().get(k)
+    return bool(formato and formato[0]==tags and formato[3])
 
 ALTERNATIVAS=json.loads((ROOT/'apoio/quebras.json').read_bytes())
 
-# O PT-BR pode exigir concordância com Hakuno mesmo quando o JP e o EN não variam.
-# Só os seletores PT-BR catalogados por ID podem ser extras em relação ao EN.
+# Referência de usos anteriores. A quantidade de seletores é decisão de quem revisa.
 TRATAMENTOS=json.loads((ROOT/'apoio/tratamentos.json').read_bytes())
 
-# A redação de cada variante é livre. O catálogo define quantos seletores
-# adicionais podem ser retirados antes de comparar os comandos com o EN.
 SELETOR=re.compile(r'<honorific m=([^<>=\r\n|{}]+?) f=([^<>=\r\n|{}]+)>')
 INICIO_SELETOR=re.compile(r'<\s*/?\s*honorific\b',re.I)
 
+def fala(k):
+    return k in cenas() or k.startswith(('EVENT_','SCENE_','NPC_','AV_','BV_','CV_','SERVANT_'))
+
 def sem_tratamentos(k,t):
-    extras=len(TRATAMENTOS.get(k,()))
-    if not extras and 'honorific' not in t.lower():return t
-    seletores=[]
+    if not INICIO_SELETOR.search(t):return t
+    if not (fala(k) or k in TRATAMENTOS or k in formatos_dialogo()):return None
     for inicio in INICIO_SELETOR.finditer(t):
         m=SELETOR.match(t,inicio.start())
         if not m or any(not v.strip() or TAGS.search(v) for v in m.groups()):
             return None
-        seletores.append(m)
-    if len(seletores)<extras:return None
-    # Na fala mista EVENT_00_05_30_0040 o seletor nativo vem primeiro.
-    # Os nativos continuam na assinatura estrutural, como no original.
-    for m in reversed(seletores[len(seletores)-extras:]):
-        t=t[:m.start()]+t[m.end():]
-    return t
+    # Compare só os controles. Um marcador evita juntar tokens separados pelo seletor.
+    return SELETOR.sub('x',t)
 
-# Pares autorizados para Record. Um Wizard isolado não determina o texto-base.
+# Sugestões editoriais por contexto do JP, sem impor a redação em PT-BR.
+INICIO_RUBI=re.compile(r'<\s*/?\s*ruby\b',re.I)
 RUBI=re.compile(r'<ruby=([^<>\r\n]+)>([^<>\r\n]+)</ruby>')
 PARES={
     ('魔術師','ウィザード'):{('Wizard','Mago'),('Wizard','Maga'),('Wizards','Magos'),('Wizards','Magas')},
@@ -139,43 +171,66 @@ def leitura_em_prosa(k,t):
             and not re.search(r'</?ruby\b',t,re.I))
 
 def sem_rubis(k,t):
-    # Nesses dois textos 霊子虚構世界 vem sem leitura no JP.
-    if k in ('MINIGAME_TEXT_0001','EVENT_06_05_32_0040_152') and t and 'Mundo Virtual de Spiritrons' not in t:
-        return None
-    if leitura_em_prosa(k,t):return t
-    esperados=mapa_rubis().get(k,())
-    if not esperados and '<ruby' not in t and '</ruby' not in t:return t
-    pares=RUBI.findall(t)
-    if len(pares)!=len(esperados) or any(p not in opcoes for p,opcoes in zip(pares,esperados)):
-        return None
+    if not INICIO_RUBI.search(t):return t
+    if not (fala(k) or k in mapa_rubis()):return None
+    for leitura,base in RUBI.findall(t):
+        if not leitura.strip() or not base.strip() or TAGS.search(leitura) or TAGS.search(base):
+            return None
     base=RUBI.sub(r'\2',t)
-    if re.search(r'</?ruby\b',base,re.I):return None
-    return base
+    return None if INICIO_RUBI.search(base) else base
 
-def base_controles(k,t):
-    # Verifique os pares antes de retirar seletores, sem aceitar rubis aninhados.
-    base=sem_rubis(k,t)
-    return None if base is None else sem_tratamentos(k,base)
+def erro_edicao(k,t,quebras,tags):
+    texto=sem_rubis(k,t)
+    if texto is None:
+        return 'Use <ruby=leitura>texto</ruby> em uma fala, sem comandos internos. Deixe a cor por fora.'
+    # Valide ambos no original. Retirar o rubi antes esconderia um rubi dentro de m= ou f=.
+    if sem_tratamentos(k,t) is None:
+        return 'Use <honorific m=masculino f=feminino> com as duas formas preenchidas, sem comandos ou quebras internas.'
+    if re.search(r'<[^<>]*<\s*(?:ruby|honorific|color)\b',t,re.I):
+        return 'Deixe o rubi, o seletor e a cor fora dos parâmetros de outros comandos.'
+    base=SELETOR.sub('x',texto)
+    livre=flexivel(k,tags,quebras)
+    n,assinatura=estrutura(base)
+    if livre or assinatura!=tags:
+        # Compare o EN e o PT sem seletores e, nos diálogos curtos, sem destaques.
+        formato=formatos_dialogo().get(k)
+        if formato and formato[0]==tags:
+            _,cores,original,_=formato
+            tags=estrutura(COR.sub('',original) if livre else original)[1]
+        else:
+            cores=set()
+        if livre:
+            base=sem_cores(base,cores)
+            if base is None:return 'Use as cores do JP ou do EN, com texto entre <color=...> e </color>.'
+            assinatura=estrutura(base)[1]
+    if assinatura!=tags:
+        return 'Preserve os comandos e variáveis da fala na ordem original.'
+    if n==quebras:return None
+    if livre:
+        if n>2 or not all(l.strip() for l in t.split('\n')):
+            return 'Use até três linhas sem linhas vazias.'
+        return None
+    if k in ALTERNATIVAS:
+        if re.findall(r'<keywait>|\n+',t.replace('\r',''))==ALTERNATIVAS[k]:return None
+        return 'Preserve as pausas e as quebras do EN ou da disposição alternativa.'
+    return f'Este formato exige {quebras} quebra(s) de linha.'
 
 def compativel(k,t,quebras,tags):
-    base=base_controles(k,t)
-    if base is None:return False
-    n,assinatura=estrutura(base)
-    if assinatura!=tags:return False
-    if n==quebras:return True
-    if k in ALTERNATIVAS:
-        return re.findall(r'<keywait>|\n+',t.replace('\r',''))==ALTERNATIVAS[k]
-    return flexivel(k,tags,quebras) and n<=2 and all(l.strip() for l in t.split('\n'))
+    return erro_edicao(k,t,quebras,tags) is None
 
 def erros_patch(verificar,k,en,pt):
     # A compilação integral também passa aqui os textos EN sem tradução.
     if en==pt:return verificar(en,pt)
-    base=base_controles(k,pt)
-    if base is None:return ['tratamento ou rubi']
-    problemas=verificar(en,base)
-    if problemas==['quebras'] and compativel(k,pt,*estrutura(en)):
-        return []
-    return problemas
+    quebras,tags=estrutura(en)
+    problema=erro_edicao(k,pt,quebras,tags)
+    if problema:return [problema]
+    # Apenas a comparação usa a forma simplificada. O pacote recebe o PT-BR completo.
+    original=SELETOR.sub('x',en)
+    base=SELETOR.sub('x',RUBI.sub(r'\2',pt))
+    if flexivel(k,tags,quebras):
+        original,base=COR.sub('',original),COR.sub('',base)
+    problemas=verificar(original,base)
+    return [] if problemas==['quebras'] else problemas
 
 def codigo(s):
     return s.replace('\u3000',r'\u3000')
@@ -213,9 +268,12 @@ def ler(root=ROOT):
                 erros.append(f'{onde}: texto do patch apagado')
             if t and (any(x in t for x in ('\x00','\ufffd','\t','\ufeff')) or '\\' in t):
                 erros.append(f'{onde}: caractere ou escape inválido')
-            if t and (rel.startswith('Imagens/') and '\n' in t or
-                      not rel.startswith('Imagens/') and not compativel(k,t,quebras,tags)):
-                erros.append(f'{onde}: revise as tags, variáveis e quebras | ({quebras})')
+            if t:
+                if rel.startswith('Imagens/'):
+                    problema='O rótulo ocupa uma só linha.' if '\n' in t else None
+                else:
+                    problema=erro_edicao(k,t,quebras,tags)
+                if problema:erros.append(f'{onde}: {problema}')
             pontos[k]=(rel,n,t)
     if erros:
         raise ValueError('\n'.join(erros[:15])+f'\nTotal de problemas: {len(erros)}')

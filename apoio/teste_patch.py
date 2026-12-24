@@ -43,6 +43,44 @@ class TesteLocal(unittest.TestCase):
             self.assertEqual(arquivo.read_bytes(),linha(depois))
             self.assertEqual(painel.salvar(k,depois,antes),antes)
 
+    def test_fala_com_cor_rubi_e_genero_livres(self):
+        import painel, revisao
+        k='EVENT_01_01_31_0050'
+        cor='<color=BLUE>Shinji</color>'
+        genero='<honorific m=amigo f=amiga>'
+        rubi='<ruby=sentindo>Shinjindo</ruby>'
+        en='Two lines\r\n'+cor+'!'
+        antes='Duas linhas\r\n'+cor+'!'
+        proposta=f'Como está se {cor}ndo? Diga com {cor}eridade!'
+        rel='fala.txt'
+        arq=self.root/rel
+        def linha(t):
+            return (k+' = '+revisao.mostrar(t)+'\r\n').encode('utf-8-sig')
+        def verificar(a,b):
+            n,t=revisao.estrutura(a)
+            m,u=revisao.estrutura(b)
+            return (['tags'] if t!=u else [])+(['quebras'] if n!=m else [])
+        arq.write_bytes(linha(antes))
+        quebras,tags=revisao.estrutura(en)
+        self.assertTrue(revisao.flexivel(k,tags,quebras))
+        with substituir.multiple(painel,create=True,ROOT=self.root,LOCAL=self.root/'.local',
+                pontos={k:(rel,1,antes)},meta={k:[1,quebras,tags]},indice={k:[None]*6}):
+            for novo in (proposta,f'Oi, {genero}!\r\n<color=BLUE>{rubi}</color>\r\n{genero}!',
+                         'Sem destaque nem gênero.',antes):
+                self.assertEqual(painel.salvar(k,antes,novo),novo)
+                self.assertEqual(arq.read_bytes(),linha(novo))
+                self.assertEqual(revisao.erros_patch(verificar,k,en,novo),[])
+                antes=novo
+            for ruim in ('<color=BLUE>oi','</color>','<color=BLUE></color>',
+                         '<color=FAKE>oi</color>', '<color=BLUE>'+cor+'</color>',
+                         '<keywait>', '{Nome}', '<Voice=X>', '<ruby=oi>oi',
+                         '<ruby=oi>'+genero+'</ruby>', '<honorific m='+rubi+' f=ela>',
+                         '<honorific m=ele>', 'a\nb\nc\nd'):
+                with self.subTest(ruim=ruim):
+                    with self.assertRaises(ValueError):painel.salvar(k,antes,ruim)
+                    self.assertEqual(arq.read_bytes(),linha(antes))
+                    self.assertTrue(revisao.erros_patch(verificar,k,en,ruim))
+
     def test_recorte(self):
         for buf in [b'',b'GIF',b'\x89PNG\r\n\x1a\n'+b'\xff'*16]:
             with self.assertRaises(ValueError):ocr.reconhecer(buf,'pt')
@@ -239,7 +277,8 @@ class TesteLocal(unittest.TestCase):
         (repo/fala).write_text('rascunho',encoding='utf8')
         git('add',fala)
         pedido=envio.verificar(pontos())
-        outro=git('commit-tree','HEAD^{tree}','-p','HEAD','-m','outro computador')
+        arvore=git('show','-s','--format=%T','HEAD')
+        outro=git('commit-tree',arvore,'-p','HEAD','-m','outro computador')
         git('push','origin',outro+':refs/heads/revisao/PH')
         with self.assertRaisesRegex(ValueError,'Pull'):
             envio.enviar(pontos(),pedido)

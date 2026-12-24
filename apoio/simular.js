@@ -44,17 +44,25 @@ function aplicar(){
 function limitado(id){
  let e=$(id);return Math.min(+e.max,Math.max(+e.min,Number(e.value)||+e.min))
 }
-// A lista de pares vem do mesmo catálogo JP usado ao salvar e empacotar.
+// A lista do JP sugere leituras. A prévia mostra o que o revisor escreveu.
 function mostrarRubis(v){
  const box=$('rubyTools'),info=cur[14],editor=$('pt')
- box.hidden=!info
+ box.hidden=!info&&!/<\s*\/?\s*ruby\b/i.test(v)
  box.replaceChildren()
- if(!info)return
+ if(box.hidden)return
  const tags=s=>[...s.matchAll(/<ruby=([^<>\r\n]+)>([^<>\r\n]+)<\/ruby>/g)]
  const matches=tags(v)
- const valido=matches.length===info.pares.length&&info.pares.every((opts,i)=>
-  opts.some(([rt,base])=>rt===matches[i][1]&&base===matches[i][2]))&&
-  !/<\/?ruby\b/i.test(v.replace(/<ruby=[^<>\r\n]+>[^<>\r\n]+<\/ruby>/g,''))
+ const pares=info?.pares||[]
+ const valido=matches.every(m=>m[1].trim()&&m[2].trim())&&
+  !/<\s*\/?\s*ruby\b/i.test(v.replace(/<ruby=[^<>\r\n]+>[^<>\r\n]+<\/ruby>/g,''))
+ if(!valido){
+  const aviso=view.createElement('small')
+  aviso.className='warn'
+  aviso.textContent='Confira o formato <ruby=leitura>texto</ruby>.'
+  box.append(aviso)
+  return
+ }
+ if(!matches.length&&!pares.length){box.hidden=true;return}
  const label=view.createElement('small')
  label.textContent='Rubi'
  box.append(label)
@@ -65,7 +73,7 @@ function mostrarRubis(v){
   if(pagina<$('page').options.length)$('page').selectedIndex=pagina
   simular();revealPreview()
  }
- if(valido){
+ if(matches.length){
   for(const m of matches){
    const b=view.createElement('button')
    japaneseInto(b,m[0])
@@ -74,13 +82,14 @@ function mostrarRubis(v){
    b.onclick=()=>ir(m.index,m.index+m[0].length)
    box.append(b)
   }
+  if(!info)return
   const status=view.createElement('small')
   const igual=info.instalado&&clean(cur[6]||'')===v
   status.className='push '+(igual&&info.interfaceRubis?'status':'')
   status.textContent=!info.instalado?'Patch não detectado':!info.interfaceRubis?'Atualize o patch':igual?'Rubi no patch':'Fala diferente do patch'
   status.title=info.interfaceRubis?'A versão instalada inclui rubis nos diálogos e no histórico. Confira o encaixe no jogo.':'Feche a demo e use Patch de teste → Recompilar e instalar para incluir a interface de rubis.'
   box.append(status)
-  return
+  if(matches.length>=pares.length)return
  }
  const apply=view.createElement('button')
  apply.textContent='Aplicar à seleção'
@@ -89,11 +98,11 @@ function mostrarRubis(v){
  apply.onclick=()=>{
   const a=editor.selectionStart,b=editor.selectionEnd,term=v.slice(a,b)
   const i=matches.filter(m=>m.index<a).length
-  const opts=info.pares[i]||[]
+  const opts=pares[i]||[]
   const pair=opts.find(([rt,base])=>term===base||term===base+' ('+rt+')')
   const prefix=v.slice(0,a)
   if(!pair||prefix.lastIndexOf('<')>prefix.lastIndexOf('>')||prefix.lastIndexOf('<ruby=')>prefix.lastIndexOf('</ruby>')){
-   msg(opts.length?'Selecione o termo fora das tags. Opções para este rubi — '+opts.map(o=>o[1]).join(', ')+'.':'Confira a ordem e remova tags extras.',true)
+   msg('Selecione um termo sugerido fora das tags ou digite <ruby=leitura>texto</ruby>.',true)
    return
   }
   const tag='<ruby='+pair[0]+'>'+pair[1]+'</ruby>'
@@ -103,7 +112,7 @@ function mostrarRubis(v){
  }
  const hint=view.createElement('small')
  hint.className='warn'
- hint.textContent=info.pares.map(opts=>opts.map(([rt,base])=>base+' ('+rt+')').join(' / ')).join(' → ')
+ hint.textContent='Sugestão opcional · '+pares.map(opts=>opts.map(([rt,base])=>base+' ('+rt+')').join(' / ')).join(' → ')
  box.append(apply,hint)
 }
 let escolhaPrevia=0
