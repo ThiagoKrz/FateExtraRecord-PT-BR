@@ -94,7 +94,7 @@ SCENE_00_0160_0111_05 = Tá bom, então, vou nadar contra a maré por você.
 SCENE_00_0160_0111_06 = Vim em resposta à voz que me escolheu.
 SCENE_00_0160_0111_07 = Cadê o imbecil que decidiu|invocar um pé-rapado que nem eu?
 SCENE_00_0160_0111_08 = Hum. Custa admitir, mas a única pessoa aqui é você.
-SCENE_00_0160_0112 = Pois saiba que esta Tig... digo, esta que vos fala
+SCENE_00_0160_0112 = Pois saiba que esta Tigr... digo, esta que vos fala
 SCENE_00_0160_0120 = É você <honorific m=o meu Mestre f=a minha Mestra>?
 SCENE_00_0160_0120_01 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0120_01_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>

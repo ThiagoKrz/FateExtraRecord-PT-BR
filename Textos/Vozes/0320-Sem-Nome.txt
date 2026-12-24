@@ -4,7 +4,7 @@ AV_0320_00_0052 = Agora eu vi...!
 AV_0320_00_0060 = Vou acabar com todos de uma vez!
 AV_0320_00_0061 = Vamos poupar trabalho!
 AV_0320_00_0062 = Vejamos se consegue se esquivar!
-AV_0320_01_0010 = Ao chão!
+AV_0320_01_0010 = Abatido pela lâmina!
 AV_0320_01_0011 = Ainda não acabou!
 AV_0320_01_0012 = Xeque-mate.
 AV_0320_01_0020 = Kanshou e Bakuya!
@@ -65,7 +65,7 @@ BV_0320_00_0060 = Agradeço.
 BV_0320_00_0061 = Veio a calhar, <honorific m=Mestre f=Mestra>.
 BV_0320_00_0062 = Ainda tenho fôlego!
 BV_0320_00_0063 = Desculpe, <honorific m=Mestre f=Mestra>.
-BV_0320_00_0064 = Vamos corresponder às expectativas.
+BV_0320_00_0064 = Vou honrar as suas expectativas.
 BV_0320_00_0070 = Nada mal, hein?
 BV_0320_00_0071 = Está pegando o jeito, <honorific m=Mestre f=Mestra>.
 BV_0320_00_0072 = Boa reação...!
@@ -83,7 +83,7 @@ BV_0320_04_0011 = Continue assim.
 BV_0320_04_0012 = Nós ditamos o ritmo.
 BV_0320_04_0013 = Vamos manter a pressão!
 BV_0320_04_0014 = <honorific m=Mestre f=Mestra>, qual é a próxima ordem?
-BV_0320_04_0015 = Ora, ora, que pontualidade a deles...
+BV_0320_04_0015 = Ora, ora, eles até que são insistentes.
 BV_0320_04_0020 = Ainda falta muita experiência.
 BV_0320_04_0021 = Estão nos pressionando. Cuidado.
 BV_0320_04_0022 = Não há como recuar. Avance, <honorific m=Mestre f=Mestra>!
@@ -95,8 +95,8 @@ BV_0320_05_0011 = Muito bem!
 BV_0320_05_0012 = Vamos tirá-los do caminho!
 BV_0320_05_0020 = Pois bem, vamos começar.
 BV_0320_05_0021 = Suas ordens, <honorific m=Mestre f=Mestra>.
-BV_0320_05_0022 = Vamos corresponder às expectativas.
-BV_0320_05_0023 = Quanta ralé brotando do chão.
+BV_0320_05_0022 = Vou honrar as suas expectativas.
+BV_0320_05_0023 = Essa gentalha não cansa de aparecer.
 BV_0320_05_0024 = Vamos resolver isso depressa.
 BV_0320_05_0030 = Sem problema. Deixe comigo, <honorific m=Mestre f=Mestra>.
 BV_0320_05_0031 = Eu cuido disso. Fique atrás de mim.
@@ -121,7 +121,7 @@ BV_0320_05_0131 = Pra que obedecer a um criador egoísta? Vamos, <honorific m=Me
 BV_0320_06_0010 = Boas ordens, <honorific m=Mestre f=Mestra>.
 BV_0320_06_0011 = Se tudo fosse fácil assim, seria ótimo.
 BV_0320_06_0012 = Serviu de aquecimento...
-BV_0320_06_0013 = Não se feriu, certo, <honorific m=Mestre f=Mestra>?
+BV_0320_06_0013 = Você se feriu, <honorific m=Mestre f=Mestra>?
 BV_0320_06_0020 = Foi só pra testar as águas.
 BV_0320_06_0021 = <honorific m=Mestre f=Mestra>, foi perfeito.
 BV_0320_06_0022 = Ao próximo. Não há tempo pra descansar.

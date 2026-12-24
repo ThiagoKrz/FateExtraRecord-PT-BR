@@ -224,7 +224,7 @@ SERVANT_FAV_0005_0061_08_29 = Claro. Se você está de acordo, <honorific m=Mest
 SERVANT_FAV_0005_0061_08_30 = Só que, se perdermos logo na primeira rodada, não vamos ter outra chance dessas. Então faça o favor de não perder agora.
 SERVANT_FAV_0005_0061_08_31 = Você passou a entender melhor seu Servo!
 SERVANT_FAV_0005_0061_08_32 = Heh, é verdade.|Você tem os pés no chão, <honorific m=Mestre f=Mestra>.|Sabe bem em que situação estamos.
-SERVANT_FAV_0005_0061_08_33 = Mas não me vá perder, hein? Trate de vencer aquele campeão dos games, nem que seja pra gente voltar a conversar em algum canto da Arena na próxima rodada.
+SERVANT_FAV_0005_0061_08_33 = Mas não me vá perder, hein? Trate de vencer aquele campeão dos jogos, nem que seja pra gente voltar a conversar em algum canto da Arena na próxima rodada.
 SERVANT_FAV_0005_0061_08_34 = Você passou a entender melhor seu Servo!
 SERVANT_FAV_0005_0061_08_35 = Calma, não se irrite.|É importante que Mestre e Servo conversem.|Aceite que não levo jeito pra isso.
 SERVANT_FAV_0005_0061_08_36 = Só que, se perdermos logo na primeira rodada, não vamos ter outra chance dessas. Então faça o favor de não perder agora.
@@ -241,7 +241,7 @@ SERVANT_MR_0001_0010 = Que foi? Por que tanta inquietação?|Estes são os nosso
 SERVANT_MR_0001_0011 = Hum. Para uma base, acho que serve.|Ainda deixa a desejar em matéria de conforto,|mas não estamos em posição de exigir luxo.
 SERVANT_MR_0001_0012 = Este quarto é um pouquiiinho sem graça,|mas até que dá uma paz, né?|... Deve ser porque estou aqui com você, <ruby=Mestre>meu amo</ruby>!
 SERVANT_MR_0001_0020 = Bem... Ainda assim, entendo o que sente.|A primeira vez sempre dá um frio na barriga.|Umu. Guarde bem esse seu jeito inocente.
-SERVANT_MR_0001_0021 = ... Pois bem. Seria bom continuar na disputa|pelo menos até a gente se apegar|a este quartinho miserável, não acha, <honorific m=Mestre f=Mestra>?
+SERVANT_MR_0001_0021 = ... Pois bem. Seria bom se continuássemos vencendo|até nos apegarmos a este quarto miserável,|não acha, <honorific m=Mestre f=Mestra>?
 SERVANT_MR_0001_0022 = Mas, mas... vamos ficar aqui até a final,|então bem que a gente podia caprichar|na decoração, né?
 SERVANT_MR_0001_0032 = Afinal, é o “My Room”!|Mostre do que é capaz, meu amo. Capriche na decoração|e faça daqui um ninho de amor de dar inveja!
 SERVANT_MR_0002_0010 = Hm? Algum problema?|Não estou com vontade de conversar agora.|Deixe a conversa para depois e prepare-se para a batalha.
