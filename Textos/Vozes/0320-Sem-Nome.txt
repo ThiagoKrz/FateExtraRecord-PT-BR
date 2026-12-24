@@ -119,7 +119,7 @@ BV_0320_05_0111 = Então, <honorific m=Mestre f=Mestra>, como vamos atacar?
 BV_0320_05_0130 = Primeiro nos faz encontrar um ao outro e, bem no fim, tenta nos separar...
 BV_0320_05_0131 = Pra que obedecer a um criador egoísta? Vamos, <honorific m=Mestre f=Mestra>...!
 BV_0320_06_0010 = Boas ordens, <honorific m=Mestre f=Mestra>.
-BV_0320_06_0011 = Se tudo corresse assim, seria ótimo.
+BV_0320_06_0011 = Se tudo fosse fácil assim, seria ótimo.
 BV_0320_06_0012 = Serviu de aquecimento...
 BV_0320_06_0013 = Não se feriu, certo, <honorific m=Mestre f=Mestra>?
 BV_0320_06_0020 = Foi só pra testar as águas.

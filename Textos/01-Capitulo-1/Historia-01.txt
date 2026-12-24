@@ -32,8 +32,8 @@ EVENT_01_01_05_0011 = Você e eu temos o mesmo objetivo. Vencer juntos e conquis
 EVENT_01_01_05_0012 = Nosso objetivo é o mesmo, <ruby=Mestre>meu amo</ruby>. Viver o nosso grande amor...|Opa, não era isso! Vencer a guerra e conquistar o Santo Graal...
 EVENT_01_01_05_0020 = Para tanto, primeiro terá de aprender o básico|de como agir nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021 = Para isso, primeiro você precisa aprender|a se virar nesta Guerra do Santo Graal.
-EVENT_01_01_05_0021_00 = Não dá pra começar sem saber contra quem vamos lutar.|Vamos ao salão.
-EVENT_01_01_05_0021_01 = Vejamos de que será capaz nosso adversário da primeira rodada...
+EVENT_01_01_05_0021_00 = Não dá pra começar sem saber contra quem vamos lutar. Vamos começar indo até o salão.
+EVENT_01_01_05_0021_01 = Muito bem, vejamos do que será capaz nosso adversário da primeira rodada...
 EVENT_01_01_05_0022 = Pra nossa história não ter um final ruim,|primeiro você precisa aprender o básico|pra se virar na Guerra do Santo Graal...
 EVENT_01_01_05_0030 = <center>Já foram anunciados os <color=RED>adversários</color> da primeira rodada.
 EVENT_01_01_05_0040 = <center>Pedimos aos participantes que consultem o <color=RED>painel</color>|<center>instalado no salão.
@@ -77,7 +77,7 @@ EVENT_01_01_11_0060 = É, até que a regra é boa.|Se a pessoa não dá conta ne
 EVENT_01_01_11_0070 = Uma luta tão desigual nem faz sentido, né?|Até pensaram em fazer uma peneira.|Esse pessoal sabe o que faz.
 EVENT_01_01_11_0080 = Vai, até alguém medíocre como você|pode se debater um pouco, né? Afinal, ainda tem|pelo menos três dias até a desclassificação!
 EVENT_01_01_12_0010 = Aquele bonitão esbanja confiança.|Cada palavra que lhe sai da boca é uma aula|de como menosprezar o adversário.
-EVENT_01_01_12_0011 = Ora, ora. Parece que aquele sujeito não tem|o menor respeito pelo adversário.
+EVENT_01_01_12_0011 = Francamente. Parece que aquele sujeito não tem|o menor respeito pelo adversário.
 EVENT_01_01_12_0012 = Aquele Cabeça de Alga!|Como ousa chamar meu amo de medíocre?!|Medíocre é quem chama os outros de medíocre! Hunf!
 EVENT_01_01_12_0020 = Umu. Que prazer será pôr aquele presunçoso em seu devido lugar!|É um adversário digno de cruzar armas conosco.
 EVENT_01_01_12_0021 = Será que todo mundo com aquela cara acaba ficando desse jeito...?
@@ -94,13 +94,13 @@ EVENT_01_01_12_0060 = Ao menos, é o que eu gostaria de dizer...
 EVENT_01_01_12_0061 = Mas não é só isso que temos a fazer.
 EVENT_01_01_12_0062 = Bem que eu queria dizer isso, mas...
 EVENT_01_01_12_0070 = Depois lhe explicarei melhor, mas esta Guerra do Santo Graal|também é uma <color=RED>guerra de informação</color>.|Quem domina a informação domina a batalha.
-EVENT_01_01_12_0071 = Depois explico em detalhes, mas esta Guerra do Santo Graal|também é uma <color=RED>guerra de informação</color>.|Quem dominar a informação deve dominar também a batalha.
+EVENT_01_01_12_0071 = Depois explico em detalhes, mas esta Guerra|do Santo Graal também é uma <color=RED>guerra de informação</color>.|Quem dominar a informação deve dominar também a batalha.
 EVENT_01_01_12_0072 = Depois eu explico direitinho, mas a Guerra do Santo Graal|também é uma <color=RED>guerra de informação</color>.|Ou seja, é superimportante reunir informações sobre o inimigo!
 EVENT_01_01_12_0080 = Antes de irmos à tal Arena, que tal percorrer estas instalações e reunir <color=RED>todas as informações</color>|<color=RED>que pudermos obter hoje</color>?
-EVENT_01_01_12_0081 = Antes de entrar na Arena, vamos dar uma volta pela igreja|e reunir <color=RED>todas as informações que pudermos obter hoje</color>?
+EVENT_01_01_12_0081 = Antes de entrar na Arena, vamos dar uma volta pela|igreja e reunir <color=RED>todas as informações que pudermos obter hoje</color>?
 EVENT_01_01_12_0082 = Então, que tal a gente dar uma volta pela igreja antes de entrar na Arena e reunir <color=RED>todas as informações</color>|<color=RED>que conseguir hoje</color>?
 EVENT_01_01_13_0010 = Ah, é você...
-EVENT_01_01_13_0020 = Eu vi, hein? Seu <color=RED>adversário</color> na primeira rodada|é o <color=BLUE>Matou-kun</color>?|Você já pegou uma pedreira logo de cara.
+EVENT_01_01_13_0020 = Eu vi, hein? Seu <color=RED>adversário</color> na primeira rodada|é o <color=BLUE>Matou-kun</color>?|Você deu azar logo na primeira rodada.
 EVENT_01_01_13_0030 = Pode não parecer, mas ele é um hacker de primeira,|um dos favoritos ao título.|Vai ter que dar tudo de si pra não ficar pra trás.
 EVENT_01_01_13_0040 = ... E então? Queria alguma coisa comigo?
 EVENT_01_01_13_0050 = Só vim dar um oi.<Voice=SC_PLYR_EVENT_01_01_13_0050_A>|Queria saber se você tá bem.<Voice=SC_PLYR_EVENT_01_01_13_0050_B>|... Não quero nada.<Voice=SC_PLYR_EVENT_01_01_13_0050_C>
@@ -149,13 +149,13 @@ EVENT_01_01_27_0030 = Ainda não.<Voice=SC_PLYR_EVENT_01_01_27_0030_A>|... C-c-c
 EVENT_01_01_28_0010 = Sei... Então a memória ainda não voltou. Só posso dizer que sinto muito, mas...
 EVENT_01_01_29_0010 = Hahaha, mentira!|Acho que nunca vi uma mentira tão na cara assim.|Você é <honorific m=o Sincerinho-kun f=a Sincerinha-chan>, hein?
 EVENT_01_01_29_0020 = Mas entendi, a memória ainda não voltou.|Só posso dizer que sinto muito, mas...
-EVENT_01_01_30_0010 = Ah, o <color=BLUE>Shinji-kun</color> andou espalhando por aí|que tinha alguém bem esquisito na disputa, sabe?|Acho que a maioria dos participantes já tá sabendo.
+EVENT_01_01_30_0010 = Ah, o <color=BLUE>Shinji-kun</color> andou espalhando por aí que tinha|alguém em uma situação bem precária na disputa, sabe?|Acho que a maioria dos participantes já tá sabendo.
 EVENT_01_01_30_0020 = Mas entendi, a memória ainda não voltou.|Só posso dizer que sinto muito, mas...
 EVENT_01_01_31_0010 = Eu até queria perder a memória, sabia?|Parece protagonista de jogo antigo, é tão legal!|Anda de peito estufado e não deixa nada te abalar!
 EVENT_01_01_31_0020 = Mas, poxa, logo o Shinji-kun na primeira rodada?|Pelo jeito, além de não ter memória,|você também não tem sorte, hein?
 EVENT_01_01_31_0030 = Pode não parecer, mas o <color=BLUE>Shinji-kun</color> é um <color=RED>hacker e tanto</color>.|Já ganhou pelo menos dez títulos|em torneios clandestinos de videogame.
 EVENT_01_01_31_0040 = Ele vive jogando no limite do que as regras permitem.|A fama é tanta que já foi barrado em alguns torneios.|Sinceramente, acho que vai ser bem difícil ganhar dele.
-EVENT_01_01_31_0050 = Pra quem perdeu a memória, deve ser difícil acreditar...|Mas eu digo isso com toda a <color=BLUE>Shinji</color>ceridade!
+EVENT_01_01_31_0050 = Bom, você perdeu a memória, então não sei como deve|estar se "Shijindo", mas estou te dizendo com muita "Shinjieridade". Só podia ser coisa do <color=BLUE>Shinji</color>-kun mesmo!
 EVENT_01_01_31_0060 = ............
 EVENT_01_01_31_0070 = ... A-ah, é mesmo! Se você ainda não sabe bem|o que fazer na Guerra do Santo Graal,|que tal pedir uma explicação?
 EVENT_01_01_31_0080 = Aquele padre suspeito tá <color=RED>bem em frente</color>|<color=RED>à porta da capela</color>.|Se tiver um tempinho, vai falar com ele.
@@ -174,8 +174,8 @@ EVENT_01_01_34_0010 = Hum. Quer saber sobre o <color=RED><ruby=Moratorium>perío
 EVENT_01_01_34_0020 = A Guerra do Santo Graal tem <color=RED>sete rodadas</color> ao todo.|Cada uma dura <color=RED>sete dias</color>.
 EVENT_01_01_34_0030 = Do primeiro ao sexto dia, temos o <ruby=Moratorium>período de preparação</ruby> para a Batalha Decisiva do sétimo dia.
 EVENT_01_01_34_0040 = Use o <ruby=Moratorium>período de preparação</ruby> para se fortalecer,|conhecer seu adversário e estreitar os laços|com seu Servo antes da Batalha Decisiva.
-EVENT_01_01_34_0050 = Preste atenção à passagem do tempo.|Depois que entrar na Arena e voltar aqui à igreja,|<color=RED>um dia inteiro terá se passado</color>.
-EVENT_01_01_34_0060 = A rigor, o dia só termina quando você descansa no My Room,|mas só pode entrar na Arena uma vez por dia.
+EVENT_01_01_34_0050 = Preste atenção à passagem do tempo.|Depois que entrar na Arena e voltar aqui na igreja,|<color=RED>um dia inteiro terá se passado</color>.
+EVENT_01_01_34_0060 = A rigor, o dia só termina quando você descansa no My Room, mas só lhe é permitido entrar na Arena uma vez por dia.
 EVENT_01_01_34_0070 = Para aproveitar bem o <ruby=Moratorium>período de preparação</ruby>,|convém permanecer na Arena até concluir|tudo o que tem a fazer lá.
 EVENT_01_01_34_0080 = O <ruby=Moratorium>período de preparação</ruby> é limitado.|Use-o com cuidado e proveito, tendo em vista|a Batalha Decisiva do sétimo dia.
 EVENT_01_01_34_0090 = Isso é tudo sobre o <ruby=Moratorium>período de preparação</ruby>.|Tem mais alguma pergunta?
@@ -224,7 +224,7 @@ EVENT_01_01_40_0020 = Parece que aquilo ali é um dos tais objetos hostis que in
 EVENT_01_01_40_0021 = Esse é um dos inimigos que puseram na Arena pra você treinar.|É o que chamam de objeto hostil.
 EVENT_01_01_40_0022 = Tem uma coisa ali com toda a pinta de inimigo.|Só pode ser um daqueles objetos hostis que infestam a Arena.
 EVENT_01_01_40_0030 = E então?|Que tal uma luta para começar?
-EVENT_01_01_40_0031 = É esse tipo de inimigo que vamos enfrentar na Arena daqui em diante.|E então? Quer tentar agora?
+EVENT_01_01_40_0031 = É esse tipo de inimigo que vamos enfrentar na Arena daqui em diante.|E então? Quer enfrentá-los agora?
 EVENT_01_01_40_0032 = O que me diz?|Vamos partir pra luta?
 EVENT_01_01_40_0040 = Vamos lutar.<Voice=SC_PLYR_EVENT_01_01_40_0040_A>|... Espera um pouco!<Voice=SC_PLYR_EVENT_01_01_40_0040_B>
 EVENT_01_01_41_0010 = Umu. Então, dancemos <honorific m=juntos f=juntas>!
