@@ -18,7 +18,7 @@ EVENT_01_01_02_0031 = Ainda dá um medo...<Voice=SC_PLYR_EVENT_01_01_02_0031_A>|
 EVENT_01_01_02_0032 = Mais ou menos.<Voice=SC_PLYR_EVENT_01_01_02_0032_A>|Tô muito bem!<Voice=SC_PLYR_EVENT_01_01_02_0032_B>|... Quem é você mesmo?!<Voice=SC_PLYR_EVENT_01_01_02_0032_C>
 EVENT_01_01_03_0010 = Hum, ainda bem. Acostume-se aos poucos,|sem pressa, e verá tudo com mais clareza.
 EVENT_01_01_03_0011 = Ora, gostei da resposta.|Espero que continue com esse ânimo todo.
-EVENT_01_01_03_0012 = Então está tudo certinho!|Na primeira batalha todo mundo fica nervoso,|mas vamos com calma.
+EVENT_01_01_03_0012 = Sendo esse o caso, está tudo perfeitamente ok!|Na primeira batalha todo mundo fica nervoso,|mas vamos em seguir em frente sem pressão.
 EVENT_01_01_04_0010 = Hã? Não me diga que ainda está meio dormindo!
 EVENT_01_01_04_0011 = Francamente.|Como é que consegue fazer uma piada dessas logo de manhã?
 EVENT_01_01_04_0012 = Ah, não... Minha personagem tem tão pouca presença que bastou uma noite pra você se esquecer de mim...? Snif, snif...
@@ -29,31 +29,31 @@ EVENT_01_01_04_0021_01 = Também vou fazer o possível para aliviar|sua preocupa
 EVENT_01_01_04_0022 = Sou a parceira que o destino reservou pra você, meu amo...|Ainda ontem a gente jurou e tornou a jurar que ia passar a vida a dois, lembra?... Espiadinha.
 EVENT_01_01_05_0010 = Já que atendi à sua invocação,|quero conquistar o Santo Graal a seu lado.
 EVENT_01_01_05_0011 = Você e eu temos o mesmo objetivo. Vencer juntos e conquistar o Santo Graal.
-EVENT_01_01_05_0012 = Nosso objetivo é o mesmo, <ruby=Mestre>meu amo</ruby>. Viver o nosso grande amor...|Opa, não era isso! Vencer a guerra e conquistar o Santo Graal...
+EVENT_01_01_05_0012 = A minha pessoa e o <ruby=Mestre>meu amo</ruby> têm o mesmo objetivo.|A saber, unir nossos corações— quer dizer,|unir nossas forças, vencer em batalha e conquistar o Santo Graal...
 EVENT_01_01_05_0020 = Para tanto, primeiro terá de aprender o básico|de como agir nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021 = Para isso, primeiro você precisa aprender|a se virar nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021_00 = Não dá pra começar sem saber contra quem vamos lutar. Vamos começar indo até o salão.
 EVENT_01_01_05_0021_01 = Muito bem, vejamos do que será capaz nosso adversário da primeira rodada...
-EVENT_01_01_05_0022 = Pra nossa história não ter um final ruim,|primeiro você precisa aprender o básico|pra se virar na Guerra do Santo Graal...
+EVENT_01_01_05_0022 = E pra nosso conto não ter um final ruim,|a minha pessoa precisa que você domine primeiro|o básico pra se sair bem na Guerra do Santo Graal...
 EVENT_01_01_05_0030 = <center>Já foram anunciados os <color=RED>adversários</color> da primeira rodada.
 EVENT_01_01_05_0040 = <center>Pedimos aos participantes que consultem o <color=RED>painel</color>|<center>instalado no salão.
 EVENT_01_01_05_0040_00 = Pois bem...|Que adversário nos espera na primeira rodada?
 EVENT_01_01_05_0040_00_00 = Anunciaram os adversários? Umu.|Vamos já conferir.
-EVENT_01_01_05_0042 = Primeiro precisamos saber contra quem vamos lutar, né?|Vamos já pro salão!
+EVENT_01_01_05_0042 = Primeiro precisamos saber contra quem vamos lutar, né?|Vamos já dar uma olhadinha no salão!
 EVENT_01_01_05_0042_00 = Quem será que vamos enfrentar logo na primeira rodada?|Meu coração até dispara, <ruby=Mestre>meu amo</ruby>!
 EVENT_01_01_07_0010 = Hum. Parece que há gente reunida ali adiante.
 EVENT_01_01_07_0011 = Ora, parece que tem gente reunida ali adiante.
-EVENT_01_01_07_0012 = Ué? Tem um monte de gente ali, hein?
+EVENT_01_01_07_0012 = Ué? Parece que tem um monte de gente se reunindo ali, né?
 EVENT_01_01_07_0020 = Que tipo de oponente enfrentaremos na estreia?|Não é de dar gosto só de pensar?
 EVENT_01_01_07_0021 = E você, <honorific m=Mestre f=Mestra>?|Também quer saber que tipo de adversário vamos enfrentar?
 EVENT_01_01_07_0022 = Quero saber contra quem vamos lutar. Vamos logo!
 EVENT_01_01_09_0010 = Atravesso o corredor e chego ao salão.<keywait>||Uma esfera enorme e translúcida flutua no ar. Em volta dela, um grupo de pessoas que parecem ser participantes.<keywait>||É isso que chamam de painel?|Olho para cima, mas não vejo ali nada que indique quem é meu <color=RED>adversário</color>.
 EVENT_01_01_09_0020 = Hum. Talvez tenham lançado algum feitiço para que nem todos saibam quem enfrentará quem.
 EVENT_01_01_09_0021 = Entendo. Pelo visto, as informações sobre os adversários não estão disponíveis pra todo mundo.
-EVENT_01_01_09_0022 = Ah, entendi.|Parece que as informações sobre os adversários não ficam à vista de todo mundo, não.
+EVENT_01_01_09_0022 = Ah, então é isso.|Parece que as informações sobre os adversários não ficam à vista de todo mundo, né?
 EVENT_01_01_09_0030 = <honorific m=Mestre f=Mestra>, você também participa oficialmente da disputa.|Não há nada que possa fazer?
 EVENT_01_01_09_0031 = Mas...|Sem saber quem vamos enfrentar, não dá nem pra começar.|Tem algum jeito de exibir essas informações?
-EVENT_01_01_09_0032 = Mas, meu amo, você também participa|da Guerra do Santo Graal. Não tem um jeito|de acessar o painel?
+EVENT_01_01_09_0032 = Meu amo, já que você também participa|da Guerra do Santo Graal, será que não consegue|dar um jeitinho de acessar essas informações?
 EVENT_01_01_09_0040 = Se eu ao menos soubesse como...<keywait>||Sem poder fazer nada, fico olhando distraidamente para a tela suspensa no ar.<keywait>||De repente, um leve brilho passa diante dos meus olhos...
 EVENT_01_01_10_0010 = Quando me viro, vejo o <color=BLUE>Shinji</color> atrás de mim.<keywait>||Meu adversário na primeira rodada...<keywait>||Sim. O nome no painel era o de ninguém menos que <color=BLUE>Matou Shinji</color>.
 EVENT_01_01_10_0020 = Hahahaha! Até que os organizadores|levam jeito pra coisa!|Já botaram fogo no jogo logo na primeira rodada.

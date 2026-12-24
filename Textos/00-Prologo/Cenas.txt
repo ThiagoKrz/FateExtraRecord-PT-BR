@@ -67,13 +67,13 @@ SCENE_00_0160_0012 = Ô alminha aí! Pooooode ir parando! |Um momento! Um moment
 SCENE_00_0160_0020 = e, mesmo assim, engole o medo e luta!
 SCENE_00_0160_0022 = Quem você é, de onde veio... não sei e não importa.|Mas esse grito de dor, essa determinação...
 SCENE_00_0160_0030 = Esplêndido! Belas palavras,
-SCENE_00_0160_0032 = Os outros deuses podem até não ter dado ouvidos. |Mas minhas orelhas fizeram: "Pliiim!" E eu apareci!
+SCENE_00_0160_0032 = Os outros deuses podem até não ter dado ouvidos. |Mas orelhas da minha pessoa fizeram: "Pliiim!" E eu apareci!"
 SCENE_00_0160_0040 = ó desconhecido à beira do caminho!
 SCENE_00_0160_0042 = Que Uka no Mitama no Kami seja testemunha!|Ainda é cedo demais pra mandar essa pessoa pro mundo dos mortos!
 SCENE_00_0160_0050 = Ainda que o mundo faça ouvidos moucos a esse desejo,
 SCENE_00_0160_0052 = Com uma alma tão linda assim, só pode ser uma pessoa maravilhosa!
 SCENE_00_0160_0060 = a mim ele tocou profundamente!
-SCENE_00_0160_0062 = Então, dá essa alminha aqui pra mim, vai? ♪
+SCENE_00_0160_0062 = Então, dá essa alminha aqui pra minha pessoa, vai?  ♪
 SCENE_00_0160_0070 = Cerre os punhos! Erga o rosto!
 SCENE_00_0160_0072 = Com pedido ou sem pedido, a entrega é expressa!
 SCENE_00_0160_0080 = Sua sorte ainda não se esgotou!
@@ -81,7 +81,7 @@ SCENE_00_0160_0082 = Direto do mausoléu do Imperador Amarelo,|a esposa ideal, v
 SCENE_00_0160_0090 = Pois seu destino
 SCENE_00_0160_0092 = Ah, será que te assustei um pouquinho?
 SCENE_00_0160_0100 = começa agora!
-SCENE_00_0160_0102 = Bom... Então é você o meu amo, né?\s
+SCENE_00_0160_0102 = Eh... então é você o meu amo... A minha pessoa acertou, né?
 SCENE_00_0160_0102_01 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0102_01_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
 SCENE_00_0160_0102_02 = Oba, contrato fechado!|Conto com você, <ruby=Mestre>meu amo</ruby>! ♥
@@ -106,7 +106,7 @@ SCENE_00_0160_0121 = Por via das dúvidas, vou confirmar.
 SCENE_00_0160_0122 = sempre sonhou em ser o Servo de alguém como você, <ruby=Mestre>meu amo</ruby>!
 SCENE_00_0160_0130 = Sou a mais sublime das espadas e o mais perfeito dos instrumentos!
 SCENE_00_0160_0131 = Você é <honorific m=meu Mestre f=minha Mestra>?
-SCENE_00_0160_0132 = Bem, sou um pouquinho difícil de manejar,|então talvez eu não agrade muito ao <ruby=Mestre>meu amo</ruby>...
+SCENE_00_0160_0132 = Ah, é que habilidades são um pouco complicadas de serem usadas,|então talvez eu não agrade muito ao <ruby=Mestre>meu amo</ruby>...
 SCENE_00_0160_0140 = Até as Musas
 SCENE_00_0160_0141 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0141_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>

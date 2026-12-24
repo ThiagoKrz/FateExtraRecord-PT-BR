@@ -32,7 +32,7 @@ EVENT_00_05_02_0021 = Quem é você?<Voice=SC_PLYR_EVENT_00_05_02_0021_A>|Descul
 EVENT_00_05_02_0022 = Quem é você?<Voice=SC_PLYR_EVENT_00_05_02_0022_A>|Com quem tenho o prazer de falar?<Voice=SC_PLYR_EVENT_00_05_02_0022_B>|<honorific m=Diga seu nome...! f=Posso perguntar seu nome...?><Voice=SC_PLYR_EVENT_00_05_02_0022_C>
 EVENT_00_05_03_0010 = Ora, que falta de modos, <color=RED><honorific m=Mestre f=Mestra></color>! Vejo que se perturbou diante de um <color=RED>Servo</color> de tamanha grandeza.
 EVENT_00_05_03_0011 = Ora, ora. Pelo visto, a confusão ainda não passou.|Com <honorific m=um f=uma> <color=RED><honorific m=Mestre f=Mestra></color> assim, começo a temer pelo futuro.
-EVENT_00_05_03_0012 = Ah, não...|Já se esqueceu de um <color=RED>Servo</color> tão adorável assim?
+EVENT_00_05_03_0012 = Essa não...|Um <color=RED>Servo</color> tão adorável assim e você foi se esquecer logo de mim?
 EVENT_00_05_03_0020 = Bem, eu compreendo.|Afinal, sou o gênio supremo, uma artista sem igual,|a melhor e mais poderosa entre todos os Servos.
 EVENT_00_05_03_0021 = Sou seu <color=RED>Servo</color>. Ou seja, você é <honorific m=meu Mestre f=minha Mestra> e eu sou seu parceiro na <color=RED>Guerra do Santo Graal</color>.
 EVENT_00_05_03_0022 = E pensar que, nas preliminares, de mãos dadas|e corações unidos, superamos tantas dificuldades...|Fiquei um pouquinho triste.
@@ -226,7 +226,7 @@ EVENT_00_05_42_0032 = Parece que conseguiu falar com seus conhecidos.|Bom, mais 
 EVENT_00_05_42_0040 = Pois agora é minha vez de perguntar.|Quem é você, de onde vem e por que entrou nesta batalha?
 EVENT_00_05_42_0041 = E então? Já está na hora de me falar um pouco de você.|Quem é você e por que entrou nesta luta?
 EVENT_00_05_42_0041_00 = É que...<Voice=SC_PLYR_EVENT_00_05_42_0041_00_A>|... Bom...<Voice=SC_PLYR_EVENT_00_05_42_0041_00_B>
-EVENT_00_05_42_0042 = E então? Recuperou a memória?|Nossa parceria vai durar muito tempo, sabe?|Já está na hora de me contar tudinho!
+EVENT_00_05_42_0042 = E então? Já se lembrou de alguma coisa?|Já que vamos passar tanto tempo juntos,|a minha pessoa bem que queria saber o que aconteceu com você...\s
 EVENT_00_05_42_0050 = É que...<Voice=SC_PLYR_EVENT_00_05_42_0050_A>|... Bom...<Voice=SC_PLYR_EVENT_00_05_42_0050_B>
 EVENT_00_05_42_0052 = Eu...<Voice=SC_PLYR_EVENT_00_05_42_0052_A>|... Bom...<Voice=SC_PLYR_EVENT_00_05_42_0052_B>
 EVENT_00_05_43_0010 = Pensando bem... quem sou eu?<keywait>||Afinal, por que entrei nessa tal Guerra do Santo Graal?|Tenho a impressão de que sumiram todas as lembranças do que vivi antes de chegar aqui.<keywait>||Se bem me lembro, a <color=BLUE>Fujimura-sensei</color> falou alguma coisa sobre devolver as lembranças...
@@ -255,7 +255,7 @@ EVENT_00_05_44_0051 = Pelo visto, a cerimônia de abertura vai começar.|Embora 
 EVENT_00_05_44_0052 = Parece que a cerimônia de abertura já vai começar.|Quanto à sua memória, vamos invadir a festa|e ter uma palavrinha com a administração!
 EVENT_00_05_44_0060 = Também quero ver os espetáculos que prepararam para a cerimônia.|Já que estamos aqui, por que não vamos?
 EVENT_00_05_44_0061 = Quanto à sua memória,|talvez o discurso de abertura nos dê alguma pista.|Se isso preocupa você, quer ir até lá?
-EVENT_00_05_44_0062 = De monstros eu também entendo, viu?|Sou ótima em ajudar e melhor ainda em reclamar!|Pode contar comigo,  <ruby=Mestre>meu amo</ruby>!\s
+EVENT_00_05_44_0062 = De monstros eu também entendo, viu?|Sou ótima em ajudar e melhor ainda em reclamar!|Pode contar comigo, <ruby=Mestre>meu amo</ruby>!\s
 EVENT_00_05_45_0010 = Assim se encerra a cerimônia de abertura. A primeira rodada começa <color=RED>amanhã</color>.
 EVENT_00_05_45_0020 = Matem-se à vontade. O Trono Seráfico acolherá apenas o mais forte dos desejos.
 EVENT_00_05_45_0030 = Ora, a tal cerimônia de abertura já acabou?|Sem canto nem dança?|Até o tédio tem limites!
