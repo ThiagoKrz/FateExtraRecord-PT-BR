@@ -150,8 +150,8 @@ NPC_00_0195_0020 = Tá bom, vai.|Vamos chamar meu irmão também e fazer um torn
 NPC_00_0195_0040 = Ih, o <color=BLUE>Matou</color>! Você não foi convidado, viu?
 NPC_00_0196_0010 = Antes ou depois de comer? Antes ou depois de ir ao banheiro? Quando lavar as mãos, eis a questão.
 NPC_00_0196_0020 = Antes de comer e depois de ir ao banheiro. Óbvio, né...
-NPC_00_0197_0010 = E você, hein? Prefere a revista semanal Sandy ou a Magadin?
-NPC_00_0197_0020 = Hum... Pensando na Sandy, prefiro a Sandy.|Mas, pensando na Magadin, acho que prefiro a Magadin.
+NPC_00_0197_0010 = E você, hein? Prefere a Shounen Sunday ou a Shounen Magazine?
+NPC_00_0197_0020 = Hum... Quando penso na Shounen Sunday, acho que é a melhor. Mas quando penso na Shounen Magazine, talvez ela seja a melhor.
 NPC_00_0197_0040 = Como você é indeciso. Eu prefiro a Champon Semanal.|Se é pra ler uma revista semanal de mangá, tem que ser a Champon.
 NPC_00_0198_0010 = Aaaah... Ontem vi os animes da madrugada e depois virei a noite jogando de novo. Tô morrendo de sono.
 NPC_00_0198_0020 = Droga! Por que o dia só tem 24 horas?|Bem que podia ter umas 128!

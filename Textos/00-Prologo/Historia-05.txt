@@ -532,7 +532,7 @@ EVENT_00_05_77_0060 = Então? Acha que terá condições de lutar daqui em diant
 EVENT_00_05_77_0061 = E então? Acha que vai conseguir lutar sem problemas daqui para a frente?
 EVENT_00_05_77_0062 = Imagino como deve ser angustiante...|E então, acha que vai conseguir lutar direitinho daqui pra frente?
 EVENT_00_05_77_0070 = Estou com um pouco de medo<Voice=SC_PLYR_EVENT_00_05_77_0070_A>|... Não sei se consigo<Voice=SC_PLYR_EVENT_00_05_77_0070_B>|Não sei<Voice=SC_PLYR_EVENT_00_05_77_0070_C>
-EVENT_00_05_77_0071 = Problemas eu tenho<Voice=SC_PLYR_EVENT_00_05_77_0071_A>|... Não sei se consigo<Voice=SC_PLYR_EVENT_00_05_77_0071_B>|Não sei<Voice=SC_PLYR_EVENT_00_05_77_0071_C>
+EVENT_00_05_77_0071 = Vou ter problemas<Voice=SC_PLYR_EVENT_00_05_77_0071_A>|... Não sei se consigo<Voice=SC_PLYR_EVENT_00_05_77_0071_B>|Não sei<Voice=SC_PLYR_EVENT_00_05_77_0071_C>
 EVENT_00_05_77_0072 = Estou com um pouco de medo<Voice=SC_PLYR_EVENT_00_05_77_0072_A>|... Não sei se consigo<Voice=SC_PLYR_EVENT_00_05_77_0072_B>|Não sei<Voice=SC_PLYR_EVENT_00_05_77_0072_C>
 EVENT_00_05_78_0010 = Sem querer, dou uma resposta desanimada à pergunta da garota.<keywait>||Na Guerra do Santo Graal, não há ninguém com quem contar.|Cada participante é obrigado a lutar sozinho. Foi o que o <color=BLUE>Shinji</color> disse.
 EVENT_00_05_78_0011 = Sem querer, dou uma resposta desanimada|à pergunta de <color=BLUE><servant_rank></color>.<keywait>||Na Guerra do Santo Graal, não há ninguém com quem contar. Cada participante é obrigado a lutar sozinho.|Foi o que o <color=BLUE>Shinji</color> disse.
