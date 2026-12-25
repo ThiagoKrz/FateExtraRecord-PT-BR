@@ -360,7 +360,7 @@ EVENT_00_05_60_0042 = Mas a batalha vai começar, seja qual for a nossa situaç�
 EVENT_00_05_60_0050 = Então? Depois de conversar com seus conhecidos,|conseguiu entender o que é um Servo?
 EVENT_00_05_60_0051 = Então, vou perguntar de novo.|Você entende mesmo o que é um Servo?
 EVENT_00_05_60_0052 = Por isso mesmo, hoje à noite vamos ter uma aulinha|sobre a <color=RED>Guerra do Santo Graal</color>!|Pode até ser uma chatice, mas o começo é o que mais importa!
-EVENT_00_05_60_0052_00 = Primeiro, meu amo, você já entendeu direitinho|o que somos nós, os <color=RED>Servos</color>?
+EVENT_00_05_60_0052_00 = Pra começar, meu amo,|quanto à minha pessoa e aos demais <color=RED>Servos</color>, já entendeu direitinho o que somos?
 EVENT_00_05_60_0060 = Mais ou menos<Voice=SC_PLYR_EVENT_00_05_60_0060_A>|Tenho uma vaga ideia<Voice=SC_PLYR_EVENT_00_05_60_0060_B>|Entendi, sim<Voice=SC_PLYR_EVENT_00_05_60_0060_C>
 EVENT_00_05_60_0061 = Acho que sim<Voice=SC_PLYR_EVENT_00_05_60_0061_A>|Mais ou menos<Voice=SC_PLYR_EVENT_00_05_60_0061_B>|Entendi, sim<Voice=SC_PLYR_EVENT_00_05_60_0061_C>
 EVENT_00_05_60_0062 = Provavelmente<Voice=SC_PLYR_EVENT_00_05_60_0062_A>|Acho que sim<Voice=SC_PLYR_EVENT_00_05_60_0062_B>|Entendi, sim<Voice=SC_PLYR_EVENT_00_05_60_0062_C>
@@ -370,7 +370,7 @@ EVENT_00_05_61_0020_00 = Todos são chamados de Servos. Mas, pelas regras da Gue
 EVENT_00_05_61_0021 = Está correto, mas vou acrescentar uma coisa.|Entender os Servos é a chave|para vencer esta Guerra do Santo Graal.
 EVENT_00_05_61_0021_00 = <center>Segundo as regras da Guerra do Santo Graal original,|<center>os Servos se dividem em sete <color=RED>classes</color>.
 EVENT_00_05_61_0022 = Que memória maravilhosa! Só podia ser o <ruby=Mestre>meu amo</ruby>!|... Ainda assim, com todo o respeito,|me permita acrescentar só um detalhe.
-EVENT_00_05_61_0022_00 = A gente chama todos de Servos, mas, pelas regras da Guerra do Santo Graal original, eles se dividem em sete <color=RED>classes</color>.
+EVENT_00_05_61_0022_00 = Todos nós somos chamados de Servos, mas, pelas regras|da Guerra do Santo Graal que serviu de modelo pra esta, cada um assume uma das sete <color=RED><ruby=classes>funções</ruby></color>.
 EVENT_00_05_61_0040 = <center><color=RED>Saber</color>.
 EVENT_00_05_61_0041 = <center><color=RED>Saber</color>.
 EVENT_00_05_61_0042 = <center><color=RED>Saber</color>.
@@ -406,7 +406,7 @@ EVENT_00_05_61_0162 = <center>Saber usa espada, Lancer usa lança...|<center>Bas
 EVENT_00_05_61_0170 = Aliás, dizem que não há Servo melhor que um Saber.
 EVENT_00_05_62_0010 = Excelente.|Basta que saiba que, entre todos os Servos,|Saber é o melhor.
 EVENT_00_05_62_0011 = Então está tudo bem.|Isso nos poupa tempo.
-EVENT_00_05_62_0012 = Hehe, perdão, <ruby=Mestre>meu amo</ruby>.|Eu subestimei a sua inteligência.
+EVENT_00_05_62_0012 = Hihi, que indelicadeza a minha!|Subestimei a capacidade de compreensão do <ruby=Mestre>meu amo</ruby>.
 EVENT_00_05_63_0012 = Por falar nisso, talvez você me ache meio chatinha por perguntar uma coisa dessas, mas...
 EVENT_00_05_63_0020 = Pois bem, uma pergunta sem aviso prévio.|Nem preciso dizer qual é a minha classe, preciso?
 EVENT_00_05_63_0021 = Agora uma pergunta para você. Qual acha que é a minha classe?|Consegue deduzir só de olhar para os meus trajes?
