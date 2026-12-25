@@ -553,7 +553,7 @@ EVENT_00_05_78_0052 = Essa história de joguinhos, de um ficar sondando o outro,
 EVENT_00_05_78_0060 = Pode me chamar de <color=RED>Saber</color>.|Só Saber, sem cerimônia. Você é <honorific m=meu Mestre f=minha Mestra>,|por isso lhe concedo esse privilégio.
 EVENT_00_05_78_0061 = Cada um decide por si em que acreditar.|Por isso, também não pretendo dizer "confie em mim".
 EVENT_00_05_78_0061_00 = Mas, se for possível...
-EVENT_00_05_78_0062_00 = A minha pessoa... gosta de você, <ruby=Mestre>meu amo</ruby>.|E, é claro, no sentido de LOVE.
+EVENT_00_05_78_0062_00 = A minha pessoa... gosta de você, <ruby=Mestre>meu amo</ruby>.|Gostar no sentido de LOVE mesmo!
 EVENT_00_05_78_0070 = Sei que tem seus receios, mas tranquilize-se. Somaremos vitórias lado a lado até conquistarmos o Santo Graal.|Vamos nos divertir a valer!
 EVENT_00_05_78_0071 = Tente ao menos confiar em mim. Como Servo,|protegerei <honorific m=meu Mestre f=minha Mestra> com todas as minhas forças.|E, como companheiro, nunca vou deixar que se sinta só.
 EVENT_00_05_78_0072 = Hein?!<Voice=SC_PLYR_EVENT_00_05_78_0072_A>|<honorific m=O que deu em você de repente? f=O que foi isso de repente?><Voice=SC_PLYR_EVENT_00_05_78_0072_B>|Você me diz isso assim, do nada?!<Voice=SC_PLYR_EVENT_00_05_78_0072_C>
