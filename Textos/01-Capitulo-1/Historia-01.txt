@@ -18,7 +18,7 @@ EVENT_01_01_02_0031 = Ainda dá um medo...<Voice=SC_PLYR_EVENT_01_01_02_0031_A>|
 EVENT_01_01_02_0032 = Mais ou menos.<Voice=SC_PLYR_EVENT_01_01_02_0032_A>|Tô muito bem!<Voice=SC_PLYR_EVENT_01_01_02_0032_B>|... Quem é você mesmo?!<Voice=SC_PLYR_EVENT_01_01_02_0032_C>
 EVENT_01_01_03_0010 = Hum, ainda bem. Acostume-se aos poucos,|sem pressa, e verá tudo com mais clareza.
 EVENT_01_01_03_0011 = Ora, gostei da resposta.|Espero que continue com esse ânimo todo.
-EVENT_01_01_03_0012 = Sendo esse o caso, está tudo perfeitamente ok!|Na primeira batalha todo mundo fica nervoso,|mas vamos em seguir em frente sem pressão.
+EVENT_01_01_03_0012 = Sendo esse o caso, está tudo perfeitamente ok!|Na primeira batalha todo mundo fica nervoso,|mas vamos seguir em frente sem pressão.
 EVENT_01_01_04_0010 = Hã? Não me diga que ainda está meio dormindo!
 EVENT_01_01_04_0011 = Francamente.|Como é que consegue fazer uma piada dessas logo de manhã?
 EVENT_01_01_04_0012 = Ah, não... Minha personagem tem tão pouca presença que bastou uma noite pra você se esquecer de mim...? Snif, snif...
@@ -29,7 +29,7 @@ EVENT_01_01_04_0021_01 = Também vou fazer o possível para aliviar|sua preocupa
 EVENT_01_01_04_0022 = Sou a parceira que o destino reservou pra você, meu amo...|Ainda ontem a gente jurou e tornou a jurar que ia passar a vida a dois, lembra?... Espiadinha.
 EVENT_01_01_05_0010 = Já que atendi à sua invocação,|quero conquistar o Santo Graal a seu lado.
 EVENT_01_01_05_0011 = Você e eu temos o mesmo objetivo. Vencer juntos e conquistar o Santo Graal.
-EVENT_01_01_05_0012 = A minha pessoa e o <ruby=Mestre>meu amo</ruby> têm o mesmo objetivo.|Ou seja, unir nossos corações—quer dizer,|unir nossas forças, vencer em batalha e conquistar o Santo Graal...
+EVENT_01_01_05_0012 = A minha pessoa e o <ruby=Mestre>meu amo</ruby> têm o mesmo objetivo.|Ou seja, unir nossos corações—quer dizer,|unir forças, vencer e conquistar o Santo Graal...
 EVENT_01_01_05_0020 = Para tanto, primeiro terá de aprender o básico|de como agir nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021 = Para isso, primeiro você precisa aprender|a se virar nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021_00 = Não dá pra começar sem saber contra quem vamos lutar. Vamos começar indo até o salão.
@@ -63,7 +63,7 @@ EVENT_01_01_10_0060 = Por falar nisso, soube que você passou raspando nas preli
 EVENT_01_01_10_0070 = Ah, como é bom ser medíocre!|Ganhar tanta vantagem de mão beijada...
 EVENT_01_01_10_0080 = Ora, ora! Hoje ele está tão atrevido quanto ontem.|Até que tem talento para os insultos.
 EVENT_01_01_10_0081 = Francamente.|Que absurdo dizer que deram vantagem a você.
-EVENT_01_01_10_0082 = Mas que modos são esses?! Grosseria ontem, grosseria hoje! |Esse homem já passou de todos os limites!
+EVENT_01_01_10_0082 = Mas que modos são esses?! Grosseria ontem, grosseria hoje!|Esse homem já passou de todos os limites!
 EVENT_01_01_10_0090 = Vamos, <honorific m=Mestre f=Mestra>. A uma provocação se responde com outra.|Retribua com um insulto à altura!
 EVENT_01_01_10_0091 = <honorific m=Mestre f=Mestra>, vai deixar ele falar assim com você?|Por que não responde à altura?
 EVENT_01_01_10_0092 = E o meu amo vai deixar essa passar?!|Tenha a gentileza de retribuir a grosseria!

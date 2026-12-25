@@ -208,7 +208,7 @@ EVENT_00_04_54_0022_00 = Ué, ué? Ficou com um pouquinho de medo? Meu dever é 
 EVENT_00_04_54_0022_01 = Bom, agora vou fechar o bico. Daqui pra frente, <ruby=Mestre>meu amo</ruby>, dê as ordens que quiser, como bem entender!
 EVENT_00_04_55_0010 = Nada mal o seu comando. Para uma primeira batalha, saiu-se muito bem.
 EVENT_00_04_55_0011 = <color=RED><honorific m=Mestre f=Mestra></color>, suas ordens até que foram boas.|Digamos que passou por um triz.
-EVENT_00_04_55_0012 = <ruby=Mestre>Meu amo</ruby>! Que estratégia brilhante!|Graças a você, venci com só uns 5% da minha força.|Nota dez com estrelinha e direito a um beijinho!
+EVENT_00_04_55_0012 = <ruby=Mestre>Meu amo</ruby>! Que estratégia brilhante!|Graças a você, venci com só uns 5% da minha força.|Nota dez com estrelinha e prêmio de primeiro lugar!
 EVENT_00_04_55_0020 = Mas nem para me distrair isso serviu. Que tédio.|Fazia tanto tempo que eu não entrava em cena!|Como espera que eu me dê por satisfeita com tão pouco?
 EVENT_00_04_55_0021 = Algumas coisas ainda me preocupam,|mas vamos ver como se sai daqui em diante.
 EVENT_00_04_55_0022 = Depois dessa, minhas expectativas estão lá em cima.|O <ruby=Mestre>meu amo</ruby> tem um potencial impressionante!
@@ -216,7 +216,7 @@ EVENT_00_04_55_0030 = ... Pois bem.|Basta mostrar meu verdadeiro valor na fase p
 EVENT_00_04_55_0031 = 0.3
 EVENT_00_04_55_0040 = Vamos, <honorific m=Mestre f=Mestra>. Que tipo de pessoa terá me invocado?|Quando chegarmos ao local da fase principal, quero ouvir tudo a seu respeito.
 EVENT_00_04_55_0041 = Vamos, <honorific m=Mestre f=Mestra>? Quando chegarmos ao local da fase principal, me conte com calma que tipo de <honorific m=jovem você, o meu Mestre, f=senhorita você, a minha Mestra> é.
-EVENT_00_04_55_0042 = Pois então, vamos indo, <ruby=Mestre>meu amo</ruby>.|A minha pessoa adoraria saber mais a respeito desse meu amo...|Na fase principal, me conte tudinho, com toda calma.
+EVENT_00_04_55_0042 = Vamos, <ruby=Mestre>meu amo</ruby>.|Quando chegarmos ao local da fase principal,|me conte tudinho sobre esse meu amo, sem pressa!
 EVENT_00_04_55_0042_00 = A mulher de orelhas e cauda estranhas que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa... Mas mal consegui assimilar as palavras.
 EVENT_00_04_55_0050 = A garota que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa...|Mas mal consegui ouvir sua voz.
 EVENT_00_04_55_0051 = O rapaz que me ajudou desaparece junto com a luz.<keywait>||Parece que ele disse alguma coisa... Mas mal consegui ouvir sua voz.
