@@ -94,7 +94,7 @@ SCENE_00_0160_0111_05 = Tá bom, então, vou nadar contra a maré por você.
 SCENE_00_0160_0111_06 = Vim em resposta à voz que me escolheu.
 SCENE_00_0160_0111_07 = Cadê o imbecil que decidiu|invocar um pé-rapado que nem eu?
 SCENE_00_0160_0111_08 = Hum. Custa admitir, mas a única pessoa aqui é você.
-SCENE_00_0160_0112 = Pois saiba que esta Tigr... digo, esta que vos fala
+SCENE_00_0160_0112 = Pois saiba que esta Ta—digo, esta minha pessoa...
 SCENE_00_0160_0120 = É você <honorific m=o meu Mestre f=a minha Mestra>?
 SCENE_00_0160_0120_01 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0120_01_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
@@ -106,11 +106,11 @@ SCENE_00_0160_0121 = Por via das dúvidas, vou confirmar.
 SCENE_00_0160_0122 = sempre sonhou em ser o Servo de alguém como você, <ruby=Mestre>meu amo</ruby>!
 SCENE_00_0160_0130 = Sou a mais sublime das espadas e o mais perfeito dos instrumentos!
 SCENE_00_0160_0131 = Você é <honorific m=meu Mestre f=minha Mestra>?
-SCENE_00_0160_0132 = Ah, é que as minhas habilidades são um pouco complicadas de serem usadas,|então talvez eu não agrade muito ao <ruby=Mestre>meu amo</ruby>...
+SCENE_00_0160_0132 = Apesar que, as minhas habilidades são um pouco complicadas de serem usadas,|então talvez eu não agrade muito ao <ruby=Mestre>meu amo</ruby>...
 SCENE_00_0160_0140 = Até as Musas
 SCENE_00_0160_0141 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0141_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
-SCENE_00_0160_0142 = Mas vou dar tudo de mim! Se não se importar, deixe isso comigo!
+SCENE_00_0160_0142 = Mas a minha pessoa vai dar o melhor de si! Se não for incomodo, deixe essa comigo!
 SCENE_00_0160_0150 = hão de se curvar ao som da minha música.
 SCENE_00_0160_0151 = Entendo. Não que eu pudesse recusar, mas...
 SCENE_00_0160_0160 = Tome as cordas, <honorific m=meu Mestre f=minha Mestra>.
