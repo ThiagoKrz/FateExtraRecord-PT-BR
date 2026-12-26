@@ -227,8 +227,8 @@ NPC_01_0351_0010 = Hehehe, descobri! Descobri!
 NPC_01_0351_0020 = O quê? O Nome Verdadeiro do Servo adversário!|Pronto, terminei os preparativos. A vitória é minha!
 NPC_01_0353_0010 = Entrei só pra testar e acabei passando nas preliminares.|Vai ver eu sou mesmo um hacker genial.
 NPC_01_0353_0020 = Parece que minha adversária é a famosa <color=BLUE>Tohsaka Rin</color>,|mas vou dar um jeito nela com uma mão nas costas!
-NPC_01_0355_0050_00 = Sabe, acho que a <color=BLUE>Tohsaka</color> nem me leva em conta... Pra ela eu nem chego a ser uma pedra no caminho, sabe?
-NPC_01_0355_0050_01 = Pedra no caminho?<Voice=SC_PLYR_NPC_01_0355_0050_01_A>|... O que isso quer dizer?<Voice=SC_PLYR_NPC_01_0355_0050_01_B>
+NPC_01_0355_0050_00 = Sabe, acho que a <color=BLUE>Tohsaka</color> nem me leva em conta... Pra ela eu nem devo dar pro cheiro, sabe?
+NPC_01_0355_0050_01 = Dar pro cheiro?<Voice=SC_PLYR_NPC_01_0355_0050_01_A>|... O que isso quer dizer?<Voice=SC_PLYR_NPC_01_0355_0050_01_B>
 NPC_01_0355_0050_02 = Ué? Por acaso você tem a mesma idade que o seu avatar no mundo real?
 NPC_01_0355_0050_03 = Eu, no mundo real, já tenho uma certa idade.|Acabei deixando escapar uma expressão do meu tempo sem nem perceber.
 NPC_01_0355_0050_04 = Um dia ainda vou fazer a <color=BLUE>Tohsaka</color> olhar pra mim... Vou mostrar a ela o perigo que eu sou!
@@ -395,7 +395,7 @@ NPC_01_0441_0030 = Hehehehehe. É claro que não, né?|... Só tô fazendo pose 
 NPC_01_0442_0010 = Vejamos... Desde a manhã da abertura, tremo de empolgação só de pensar na luta. Será que já consegui me acostumar?
 NPC_01_0442_0020 = ... Não, ainda não. Então ainda não é hora de lutar.|Vou ficar quietinho até essa tremedeira de empolgação passar.
 NPC_01_0442_0030 = Ei... Para de tremer de medo e vai logo buscar|a segunda <ruby=Trigger Key>Chave Criptográfica</ruby>, ou vai ter uma morte digital, viu?
-NPC_01_0442_0030_00 = Vim aqui fazer uma pesquisa e dei de cara com a biblioteca nesse estado. Mas que inconveniência.
+NPC_01_0442_0030_00 = Vim aqui fazer uma pesquisa e dei de cara com a biblioteca nesse estado. Ah, honestamente. Mas que inconveniência.
 NPC_01_0442_0030_01 = Só tem uma pessoa de quem eu suspeito... Bom, só suspeitar não resolve nada, né?
 NPC_01_0443_0010 = Ouvi por aí que escolhem o Servo|pela afinidade que ele tem com o Mestre.
 NPC_01_0443_0020 = Só que não sei como medem a afinidade, nem quem faz a escolha...|Só ouvi por aí, tá?!

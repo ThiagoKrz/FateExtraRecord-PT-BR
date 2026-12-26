@@ -119,17 +119,17 @@ SQ01_0045_0020 = É que o papo depois de cumprir uma missão costuma render.|Às
 SQ01_0045_0030 = Aí, dependendo de quem for, vale puxar papo de novo.|Pode sair outra história.|Quem sabe você não ouve alguma coisa boa?
 SQ01_0045_0040 = Quando acabar outra missão,|tenta falar com a pessoa de novo, igual fez agora!
 SQ01_0050_0010 = ...!! V-você...!!
-SQ01_0050_0020 = Essa cara boba, esse andar bambo, nem sustenta a cabeça!|Já sei! Você é <honorific m=um Mestre fracote f=uma Mestra fracota>|que tá a um passo de perder, né?
-SQ01_0050_0030 = <honorific m=Mestre fracote f=Mestra fracota>?<Voice=SC_PLYR_SQ01_0050_0030_A>|Que falta de educação, hein?<Voice=SC_PLYR_SQ01_0050_0030_B>|... Já sustento a cabeça, sim!<Voice=SC_PLYR_SQ01_0050_0030_C>
+SQ01_0050_0020 = Essa cara boba, esse andar bambo, nem sustenta a cabeça! Já sei! Você é <honorific m=um Mestre fracote f=uma Mestra fracota> que tá a um passo de perder, né?
+SQ01_0050_0030 = <honorific m=Mestre fracote f=Mestra fracota>?<Voice=SC_PLYR_SQ01_0050_0030_A>|Que falta de educação, hein?<Voice=SC_PLYR_SQ01_0050_0030_B>|... Eu sustento a cabeça, sim!<Voice=SC_PLYR_SQ01_0050_0030_C>
 SQ01_0051_0010 = Haha! Calma, não precisa esquentar.|Na verdade, eu sou um Mestre fracote que nem você...|E tenho uma proposta!
 SQ01_0051_0020 = ... E aí?|Que tal nós dois, que somos fracotes, juntarmos forças?
 SQ01_0051_0030 = Dois fracotes que nem nós não têm chance contra hackers famosos como <color=BLUE>Matou Shinji</color>,|<color=BLUE>Tohsaka Rin</color> e <color=BLUE>Rani VIII</color>...
 SQ01_0051_0040 = Então pensei: por que os fracos não fazem uma aliança?|A Aliança dos Fracos, a Falange!|Já tem até gente no grupo!
 SQ01_0051_0050 = Pra entrar tem um <color=RED>teste de admissão</color>,|só pra ver se você tá falando sério...
-SQ01_0051_0060 = É facinho e ainda tem <color=RED>brindes incríveis</color> pra quem entra!|E aí?|Quer fazer o teste da aliança?
-SQ01_0052_0010 = Hihihi! Fechou!|Nesse caso, vamos logo...
+SQ01_0051_0060 = O teste é facinho e ainda tem <color=RED>brindes incríveis</color> pra quem entra! E aí? Quer fazer o teste da aliança?
+SQ01_0052_0010 = Hihihi! Fechou!|Nesse caso, vamos lá...
 SQ01_0052_0020 = Uuufa, pronto! Deixei o <color=RED>estandarte</color> da nossa Aliança dos Fracos na sua Arena.
-SQ01_0052_0030 = O teste é só buscar o estandarte que eu deixei na sua Arena.|Pega ele até hoje à noite e me avisa!
+SQ01_0052_0030 = O teste é só buscar o estandarte que eu deixei na sua Arena. Pega ele até hoje à noite e me avisa!
 SQ01_0053_0010 = Quê?! Vai recusar o meu convite?|Um fracote como você,|que nem sustenta a cabeça?!
 SQ01_0053_0020 = ... Bom, tudo bem. Se quiser entrar só pelos brindes, já vale.|Mudou de ideia? Vem falar comigo!
 SQ01_0054_0010 = Opa! Esse aceno frouxo, essa cabeça bamba...|Se não é <honorific m=o Mestre fracote f=a Mestra fracota>!
@@ -138,7 +138,7 @@ SQ01_0055_0010 = Deixou um estandarte na Arena, então?|E é fácil assim apront
 SQ01_0055_0011 = Ele diz que deixou um estandarte na Arena.|Não acho que seja tão fácil assim...
 SQ01_0055_0012 = Ele deixou um estandarte na Arena?|Será que dá pra fazer isso assim, sem mais nem menos?
 SQ01_0055_0020 = Pois bem. Já que aceitamos o pedido,|tratemos de entregar o estandarte no prazo.
-SQ01_0055_0021 = Bom, vamos precisar de todo tipo de coisa daqui pra frente.|Podemos ao menos garantir os tais brindes.
+SQ01_0055_0021 = Bom, tanto faz, vamos precisar de todo tipo de coisa daqui pra frente.|Podemos ao menos garantir os tais brindes.
 SQ01_0055_0022 = Ah, vamos tirar esse teste de letra|e rapar os tais brindes!
 SQ01_0056_0010 = Ué, tá difícil achar o estandarte?|Mas eu deixei num lugar tão fácil!
 SQ01_0056_0020 = Hihihi... Essa é boa. Você é <honorific m=o maior fracote f=a maior fracota> que já vi! Você é ideal pra Aliança dos Fracos!
@@ -309,11 +309,11 @@ SQ01_0085_0020 = Aliás, chegou mesmo a procurar?|Se tivesse ido buscar de verda
 SQ01_0085_0030 = Ah, tanto faz. Gente forte que nem você não passa no teste da Aliança dos Fracos. Vai, sai daqui.
 SQ01_0086_0010 = Ah, aí está você! Oiê!
 SQ01_0086_0020 = Quem estava na sala dos portões|era ninguém menos que a <color=BLUE>Tigresa</color>, também conhecida como Fujimura-sensei.<keywait>||... Não, pera. É o contrário.|A Fujimura-sensei, também conhecida como Tigresa.<keywait>||Até onde sei, só os dois adversários e seus Servos podem entrar na Arena.|O que a Fujimura-sensei tá fazendo aqui...?
-SQ01_0086_0030 = É que a professora precisava falar com você.|Aí me concentrei beeem forte e... zup! Passei direto!|Será que a minha vontade falou mais alto?
-SQ01_0086_0040 = Não tem como.<Voice=SC_PLYR_SQ01_0086_0040_A>|Conveniente até demais.<Voice=SC_PLYR_SQ01_0086_0040_B>|Lá vem o papo da força de vontade!<Voice=SC_PLYR_SQ01_0086_0040_C>
-SQ01_0087_0010 = Ué, por que não? Você subestima a força de vontade da gente.|Sabia que às vezes ela supera até|a ciência da SE.RA.PH?
+SQ01_0086_0030 = É que a professora precisava falar com você.|Aí me concentrei beeem forte e... zup! Passei direto!|Será que a minha força de vontade falou mais alto?
+SQ01_0086_0040 = Isso não deveria ser possível.<Voice=SC_PLYR_SQ01_0086_0040_A>|Conveniente até demais.<Voice=SC_PLYR_SQ01_0086_0040_B>|Olha aí! Lá vem a tal força de vontade de novo!<Voice=SC_PLYR_SQ01_0086_0040_C>
+SQ01_0087_0010 = Ué, por que não? Você subestima a força de vontade da gente. Sabia que às vezes ela supera até a ciência da SE.RA.PH?
 SQ01_0087_0020 = Hahaha, brincadeira!|Ah, deixa isso pra lá!|Não esquenta com detalhe!
-SQ01_0087_0030 = Ouvi dizer que você é boa gente,|que nunca vira as costas pra quem precisa de ajuda...|Ou pelo menos acho que ouvi.
+SQ01_0087_0030 = Sabe, ouvi dizer que você é boa gente,|que nunca vira as costas pra quem precisa de ajuda...|Ou pelo menos acho que ouvi.
 SQ01_0087_0040 = Foi por isso que vim procurar você.|A professora tem um favorzinho pra pedir!
 SQ01_0087_0050 = Sempre que eu tiver um problema, venho te procurar.|Os pedidos da professora têm prioridade máxima!|E é pra dar tudo de si, ouviu?!
 SQ01_0087_0060 = Sim, senhora!<Voice=SC_PLYR_SQ01_0087_0060_A>|Não, senhora!<Voice=SC_PLYR_SQ01_0087_0060_B>
@@ -328,18 +328,18 @@ SQ01_0089_0012_01 = Opa. Tem alguém quase furando minhas costas com o olhar. Ô
 SQ01_0089_0012_02 = Essa pressão já tá parecendo maldição. Que tal dar um alô pra pessoa ali atrás?
 SQ01_0095_0010_00 = Então! Agora é que vem o assunto de verdade...
 SQ01_0096_0010 = Já pegou o jeito de explorar a Arena, hein?|Muito bem, muito bem!|A professora pode ficar tranquila agora.
-SQ01_0096_0020 = E aí, como tá indo na primeira rodada?|Você e o <color=BLUE>Matou-kun</color> tão se dando bem?
-SQ01_0096_0030 = É, mais ou menos.<Voice=SC_PLYR_SQ01_0096_0030_A>|A gente tá no meio de um quebra-pau.<Voice=SC_PLYR_SQ01_0096_0030_B>|... Se dando bem?<Voice=SC_PLYR_SQ01_0096_0030_C>
+SQ01_0096_0020 = E aí, como tá indo na primeira rodada?|Você e o <color=BLUE>Matou-kun</color> estão se dando bem?
+SQ01_0096_0030 = É, mais ou menos.<Voice=SC_PLYR_SQ01_0096_0030_A>|Estamos no meio de uma batalha.<Voice=SC_PLYR_SQ01_0096_0030_B>|... Se dando bem?<Voice=SC_PLYR_SQ01_0096_0030_C>
 SQ01_0097_0010 = Nossa, quanta hesitação!|Será que o amor do <color=BLUE>Matou-kun</color>...|não é correspondido?
 SQ01_0098_0010 = Sim, a professora sabe disso muito bem.|Mas vocês dois são meus alunos.|Fico triste de ver vocês assim.
 SQ01_0099_0010 = Claro que sim!|Vocês dois são meus alunos.|A professora da turma quer ver os dois se dando bem, ora!
-SQ01_0100_0010 = Ele é do contra, mas parece que gosta de você.|Pelo menos durante o <ruby=Moratorium>período de preparação</ruby>,|vê se vocês dois se dão bem, tá?
+SQ01_0100_0010 = Aquele garoto é do contra, mas parece que gosta de você.|Pelo menos durante o <ruby=Moratorium>período de preparação</ruby>,|vê se vocês dois se dão bem, tá?
 SQ01_0100_0020 = Opa, fugi do assunto! Deixa você e o <color=BLUE>Matou-kun</color> pra depois. A professora tá com um probleminha...
 SQ01_0100_0030 = Minha querida <color=RED>espada de bambu</color> tava no depósito.|Parece que foi teletransportada pra Arena.|E até agora, nem sinal dela.
 SQ01_0100_0040 = Aí pensei: será que você não podia procurar|a minha espada na sua Arena também?
 SQ01_0100_0050 = E aí? Vai aceitar o pedido da professora|e <color=RED>procurar a espada de bambu</color> pra mim?
 SQ01_0101_0010 = Obrigadaaa! Assim você deixa a professora feliz!|Vou te dar uns pontinhos extras na nota de comportamento...|Só não conta pra ninguém!
-SQ01_0101_0020 = A preparação pra primeira rodada vai até o <color=RED>6º dia</color>!|Até lá, acha minha <color=RED>espada de bambu</color> na Arena e traz pra mim, tá?
+SQ01_0101_0020 = Conto com você! A preparação pra primeira rodada vai até o <color=RED>6º dia</color>! Até lá, acha minha <color=RED>espada de bambu</color> na Arena e traz pra mim, tá?
 SQ01_0102_0010 = Aaah, por quê?|Você é do tipo que precisa dizer não pelo menos uma vez, é?
 SQ01_0102_0020 = Aaaai! Será que não tem ninguém|que faça um favorzinho pra professora|até o fim do <ruby=Moratorium>período de preparação</ruby>...?
 SQ01_0103_0010 = Ah! Voltou pra ouvir o que a professora tava pedindo?
@@ -373,9 +373,9 @@ SQ01_0109_0021 = Bem... Na próxima pausa na exploração da Arena, vamos devolv
 SQ01_0109_0022 = Espada de bambu misteriosa na mão!|Quando pintar uma brecha,|vamos levar pra <color=BLUE>Tigresa-sensei</color>!
 SQ01_0110_0010 = Ah, é a minha <color=RED>espada de bambu</color>!|Obrigadaaa! Você achou mesmo!
 SQ01_0110_0020 = Sair dando espadada nos alunos, pá, pá, pá...|Isso é coisa de muitas e muitas gerações atrás, claro.|Mas, sei lá, sem ela na mão eu sinto que perco a pose.
-SQ01_0110_0030 = E então?|Devolve a espada pra sua professora?
+SQ01_0110_0030 = E então?|Pode devolver a espada pra sua professora?
 SQ01_0110_0040 = Claro, aqui está.<Voice=SC_PLYR_SQ01_0110_0040_A>|Isso eu não posso fazer.<Voice=SC_PLYR_SQ01_0110_0040_B>|Espadada! Pá, pá, pá!<Voice=SC_PLYR_SQ01_0110_0040_C>
-SQ01_0111_0010 = Ahhh, por quêêê?|Você é do tipo que tem que dizer não pelo menos uma vez, né?
+SQ01_0111_0010 = Ahhh, por quêêê?|Eu sabia, você é do tipo que tem que dizer não pelo menos uma vez, né?
 SQ01_0111_0020 = Vai, por favorzinho.|Devolve pra professora a espada de bambu que você achou?
 SQ01_0111_0030 = Claro, aqui está.<Voice=SC_PLYR_SQ01_0111_0030_A>|Isso eu não posso fazer.<Voice=SC_PLYR_SQ01_0111_0030_B>|Espadada! Pá, pá, pá!<Voice=SC_PLYR_SQ01_0111_0030_C>
 SQ01_0112_0010 = Ei! Pera aí! Que é isso?! Ficar implicando assim com a professora...|Você é bem mais infantil do que parece, hein!

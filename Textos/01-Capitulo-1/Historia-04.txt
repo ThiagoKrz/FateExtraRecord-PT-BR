@@ -180,16 +180,16 @@ EVENT_01_04_46_0010 = Oh! Uma muralha de moleques!
 EVENT_01_04_46_0011 = Ora. Se amontoaram pra fazer uma parede.
 EVENT_01_04_46_0012 = Isso é... uma pirâmide humana de mini Cabeças de Alga?!
 EVENT_01_04_46_0020 = Maestro, é sua vez!
-EVENT_01_04_46_0021 = <honorific m=Mestre f=Mestra>, agora é com você.
+EVENT_01_04_46_0021 = <honorific m=Mestre, agora é a sua vez f=Mestra, conto com você agora>.
 EVENT_01_04_46_0022 = Assim não dá pra passar.|<ruby=Mestre>Meu amo</ruby>, é a sua vez!
 EVENT_01_04_47_0010 = Keke! Deu breeeecha!!
 EVENT_01_04_48_0010 = Idiota, idiota, idiota! O que é que você tá fazendoooo?!
 EVENT_01_04_48_0020 = Isto é... mera estupidez?
-EVENT_01_04_48_0021 = Mas esses aí... são idiotas?
+EVENT_01_04_48_0021 = Eles... são idiotas, por acaso?
 EVENT_01_04_48_0022 = Não me digam... que são tontos?
 EVENT_01_04_49_0010 = BOMBA, BOMBA, BOOOOMBAAAA!
 EVENT_01_04_49_0020 = Ora, já chega! Que insistência!
-EVENT_01_04_49_0021 = Que bando sem imaginação.
+EVENT_01_04_49_0021 = Francamente, que coisa mais chata.
 EVENT_01_04_49_0022 = Grrr! Que moleque insistente! Nem pra formar pirâmide presta!
 EVENT_01_04_51_0010 = ... Hum. O caminho acaba aqui.
 EVENT_01_04_51_0011 = ... Ora, não tem saída.
@@ -201,7 +201,7 @@ EVENT_01_04_53_0010 = Hahaha! Excelente!|Quem diria, tanta ousadia com essa cari
 EVENT_01_04_53_0011 = Heh. Nada mal.|Derrubar um navio foi uma ideia ousada.
 EVENT_01_04_53_0012 = Que jeito espalhafatoso de abrir caminho...|Mil e duzentos pontos pela ousadia!
 EVENT_01_04_53_0020 = Caminho aberto. Vamos, <ruby=Mestre>Maestro</ruby>!
-EVENT_01_04_53_0021 = Pronto, temos passagem.|Vamos em frente.
+EVENT_01_04_53_0021 = Com isso, podemos atravessar.|Vamos em frente.
 EVENT_01_04_53_0022 = Caminho livre! Vamos, <ruby=Mestre>meu amo</ruby>!
 EVENT_01_04_54_0010 = Iááá! Daqui vocês não passam!
 EVENT_01_04_55_0010 = Que falta de imaginação! Sua vez, <ruby=Mestre>Maestro</ruby>!
@@ -223,7 +223,7 @@ EVENT_01_04_59_0010 = Muito bem. Eu esperava isso de você, <ruby=Mestre>Maestro
 EVENT_01_04_59_0011 = Ótimo. Belo trabalho, <honorific m=Mestre f=Mestra>.
 EVENT_01_04_59_0012 = Deletou com estilo! Muito bem!
 EVENT_01_04_59_0020 = Aquela armadilha é coisa de criança,|mas já começa a ter sua graça.
-EVENT_01_04_59_0021 = Como era de esperar de <honorific m=um mago f=uma maga>. Continue assim.
+EVENT_01_04_59_0021 = Como era de esperar de <honorific m=um mago f=uma maga>. Conto com você para continuar assim.
 EVENT_01_04_59_0022 = Cansei de tanta bomba e pirâmide humana.|Bem que a fase podia acabar logo...
 EVENT_01_04_59_0030 = Hm... Nada mal!
 EVENT_01_04_60_0010 = Hm?!
@@ -264,7 +264,7 @@ EVENT_01_04_64_0011 = Entendi...
 EVENT_01_04_64_0012 = Será que...?
 EVENT_01_04_65_0010 = Ih!|Gyaaaaaaaaaah!!
 EVENT_01_04_66_0010 = Hahahaha! Que coisa mais revigorante!|Estou me divertindo à beça!!
-EVENT_01_04_66_0011 = Foi um tratamento de choque,|mas acho que agora a molecada aprende.
+EVENT_01_04_66_0011 = Foi uma solução um pouco drástica,|mas acho que agora a molecada aprende.
 EVENT_01_04_66_0012 = Uau! Veio tudo abaixo! Que satisfação!
 EVENT_01_04_66_0020 = Agora podemos avançar.|Magnífico, Maestro!
 EVENT_01_04_66_0021 = Boa sacada.|Vamos em frente, <honorific m=Mestre f=Mestra>.

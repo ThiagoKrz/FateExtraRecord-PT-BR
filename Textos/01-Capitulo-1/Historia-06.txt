@@ -25,27 +25,27 @@ EVENT_01_06_06_0022 = ... Ora?
 EVENT_01_06_07_0010 = Já falei que não fui eu! Por acaso você tem prova?
 EVENT_01_06_07_0020 = Viram você entrando e saindo daqui ontem à noite.|Se não foi você, o que veio fazer aqui?
 EVENT_01_06_07_0030 = Eu só vim pesquisar.|Agora é crime vir à biblioteca, por acaso?!
-EVENT_01_06_07_0040 = Entro na biblioteca e vejo o <color=BLUE>Shinji</color> discutindo com um ruivo.<keywait>||Pergunto ao homem de regata ao lado o que houve.
+EVENT_01_06_07_0040 = Entro na biblioteca e vejo o <color=BLUE>Shinji</color> discutindo com um homem ruivo.<keywait>||Pergunto ao homem de regata ao lado o que houve.
 EVENT_01_06_07_0050 = A biblioteca não funciona desde cedo.|Suspeitam que o rapaz tenha sabotado o lugar|e agora estão tirando satisfações.
 EVENT_01_06_07_0060 = Justo na véspera da Batalha Decisiva, veja só! Até eu fico de mãos atadas!|Oh, é o próprio Quo vadis!
-EVENT_01_06_07_0070 = Ué? Veio pesquisar?|Hahaha, que pena! A biblioteca tá fora do ar.
+EVENT_01_06_07_0070 = Ué? Não me diga que veio pesquisar?|Hahaha, que pena! A biblioteca tá fora do ar.
 EVENT_01_06_07_0080 = Aposto que você veio investigar nós dois,|mas agora ficou sem ter o que fazer, né?
-EVENT_01_06_07_0090 = Bom, vou nessa. Tchau, figurantes!
-EVENT_01_06_07_0100 = Que sujeito desprezível!|Não vejo nele nem um pingo de Justiça!
-EVENT_01_06_07_0110 = ... Você aí, com essa cara de quem tá no mundo da lua,|é você que vai lutar com ele?
-EVENT_01_06_07_0120 = É, mais ou menos.<Voice=SC_PLYR_EVENT_01_06_07_0120_A>|Não, não sou eu.<Voice=SC_PLYR_EVENT_01_06_07_0120_B>
+EVENT_01_06_07_0090 = Bom, eu vou indo nessa. Tchau pra vocês, figurantes!
+EVENT_01_06_07_0100 = Francamente! Que sujeito desprezível!|Não vejo nele nem um pingo de Justiça!
+EVENT_01_06_07_0110 = ... Você aí, com essa cara de quem tá no mundo da lua,|será que você é quem vai lutar com ele?
+EVENT_01_06_07_0120 = É, tipo isso.<Voice=SC_PLYR_EVENT_01_06_07_0120_A>|Não, não sou eu.<Voice=SC_PLYR_EVENT_01_06_07_0120_B>
 EVENT_01_06_08_0010 = Ora, tem certeza?|Pelo jeito que ele falou, eu jurava que iam se enfrentar...
 EVENT_01_06_08_0020 = Em nome do seu senso de Justiça, vou perguntar mais uma vez.|É você que vai enfrentar aquele sujeito?
 EVENT_01_06_08_0030 = Na verdade, sou eu.<Voice=SC_PLYR_EVENT_01_06_08_0030_A>|Já disse que não.<Voice=SC_PLYR_EVENT_01_06_08_0030_B>|Justiça!<Voice=SC_PLYR_EVENT_01_06_08_0030_C>
 EVENT_01_06_09_0010 = Ah, bem que eu desconfiei! Esse sujeito só dá trabalho.|Veja só: tentou apagar os dados da biblioteca!
 EVENT_01_06_09_0020 = Pelo visto ele não conseguiu apagar nada,|mas deu um jeito de bloquear o acesso à biblioteca.
-EVENT_01_06_09_0030 = Agora ninguém consegue consultar os dados da biblioteca,|e a administração se recusa a restaurar o acesso!
+EVENT_01_06_09_0030 = Agora ninguém consegue consultar os dados da biblioteca, e a administração se recusa a restaurar o acesso!
 EVENT_01_06_09_0040 = É claro que não aprovamos|que se danifiquem as instalações da SE.RA.PH.
 EVENT_01_06_09_0050 = Mas isso é assunto entre os participantes.|Não cabe à administração intervir.
 EVENT_01_06_09_0060 = Francamente! Que gente mais inflexível!|Típico da administração! Típico de IA!
 EVENT_01_06_09_0070 = Com esse bloqueio todo, pôr a biblioteca de volta no ar vai ser difícil. Nem a minha Justiça pode com isso.
 EVENT_01_06_09_0080 = Hum, aquele bonitão... Prejudicar até quem|não tem nada a ver só pra levar vantagem...
-EVENT_01_06_09_0081 = Que sujeito sem remédio. Não bastou nos atrapalhar na Arena, veio fazer o mesmo na igreja?
+EVENT_01_06_09_0081 = Que sujeito insuportável. Não bastou nos atrapalhar na Arena, veio fazer o mesmo na igreja?
 EVENT_01_06_09_0082 = Aquele Cabeça de Alga...!|Se quiser infernizar a vida dos outros Mestres, fique à vontade.|Mas mexer com o meu amo? Aí não!
 EVENT_01_06_09_0090 = ... Hum?
 EVENT_01_06_09_0091 = ... Hm?
@@ -53,8 +53,8 @@ EVENT_01_06_09_0092 = ... Ora?
 EVENT_01_06_09_0100 = Não é aquele pirralho do Shinji the Mild?|Logo aqui de novo...!
 EVENT_01_06_09_0101 = ... É o Shinji the World?|Agora tomou conta até da igreja...
 EVENT_01_06_09_0102 = É o mini Cabeça de Alga pixelado!|Até na igreja esse troço aparece...!
-EVENT_01_06_10_0010 = Você viu alguma coisa?|Eu não vi nada...
-EVENT_01_06_10_0020 = Você é quem vai enfrentar <color=BLUE>Matou Shinji</color>.|É natural que sinta certas energias mágicas.
+EVENT_01_06_10_0010 = O que foi? Será que você viu alguma coisa?|Eu não vi nada...
+EVENT_01_06_10_0020 = Você é quem vai enfrentar <color=BLUE>Matou Shinji</color>.|É natural que sinta traços da energia mágica dele.
 EVENT_01_06_10_0030 = Talvez tenha coisa que só você consegue ver.|Em nome do seu senso de Justiça,|se puder fazer alguma coisa, por favor, ajude!
 EVENT_01_06_11_0010 = Processo indevido removido!
 EVENT_01_06_11_0020 = Muito bem. Parece que a falha na biblioteca|era mesmo obra do pirralho.
@@ -105,7 +105,7 @@ EVENT_01_06_21_0032 = Atacar.<Voice=SC_PLYR_EVENT_01_06_21_0032_02_A>|... Espera
 EVENT_01_06_21_0032_00 = Aquele grandalhão tem cara de chefe da Arena.|Aposto que só dá pra passar se a gente derrubar ele!
 EVENT_01_06_21_0032_01 = E aí, <ruby=Mestre>meu amo</ruby>? Vamos pra cima dele?
 EVENT_01_06_21_0032_02 = Atacar.<Voice=SC_PLYR_EVENT_01_06_21_0032_A>|... Espera um pouco.<Voice=SC_PLYR_EVENT_01_06_21_0032_B>
-EVENT_01_06_22_0010 = <center>Muito bem, insensato! Que a minha onda de destruição|<center>reduza teu corpo a cinzas!
+EVENT_01_06_22_0010 = <center>Muito bem! Que a minha onda de destruição|<center>reduza teu corpo a cinzas!
 EVENT_01_06_23_0010 = Certo. Voltamos aqui quando tudo estiver pronto.
 EVENT_01_06_23_0011 = Certo. Vamos nos preparar direito e voltar depois.
 EVENT_01_06_23_0012 = Combinado! A gente volta aqui|quando tudo estiver pronto.

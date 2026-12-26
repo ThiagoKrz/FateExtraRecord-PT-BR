@@ -120,7 +120,7 @@ BV_0320_05_0130 = Primeiro nos faz encontrar um ao outro e, bem no fim, tenta no
 BV_0320_05_0131 = Pra que obedecer a um criador egoísta? Vamos, <honorific m=Mestre f=Mestra>...!
 BV_0320_06_0010 = Boas ordens, <honorific m=Mestre f=Mestra>.
 BV_0320_06_0011 = Se tudo fosse fácil assim, seria ótimo.
-BV_0320_06_0012 = Serviu de aquecimento...
+BV_0320_06_0012 = Perfeito para um aquecimento...
 BV_0320_06_0013 = Você se feriu, <honorific m=Mestre f=Mestra>?
 BV_0320_06_0020 = Foi só pra testar as águas.
 BV_0320_06_0021 = <honorific m=Mestre f=Mestra>, foi perfeito.

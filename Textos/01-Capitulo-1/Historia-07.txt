@@ -260,7 +260,7 @@ EVENT_01_07_60_0040 = Entendo. Ela é marinheira.|O leme é onde está a essênc
 EVENT_01_07_60_0041 = Entendi. O leme guardava a essência de <color=BLUE>Rider</color>, que comanda o navio.
 EVENT_01_07_60_0042 = Entendi. O segredo de <color=BLUE>Rider</color> como navegante estava no leme, então.
 EVENT_01_07_60_0050 = E agora?! Desse jeito eu perco!|Faz alguma coisa, <color=BLUE>Rider</color>!
-EVENT_01_07_60_0060 = Não perde a cabeça, virjão! Navegar é domar mar revolto.|Vamos nos divertir até o fim!
+EVENT_01_07_60_0060 = Não perde a cabeça, docinho! Navegar é domar mar revolto.|Vamos nos divertir até o fim!
 EVENT_01_07_60_0070 = Hunf. Agora acabou a folga deles.|Maestro, que se abra a cortina do último ato!
 EVENT_01_07_60_0071 = Ainda não perdeu a vontade de lutar? Já deve ter saído de muita enrascada... ou melhor, limpado muita mesa de jogo.
 EVENT_01_07_60_0072 = Pois bem. Agora a gente devolve tudo o que eles fizeram. Cem vezes pior!

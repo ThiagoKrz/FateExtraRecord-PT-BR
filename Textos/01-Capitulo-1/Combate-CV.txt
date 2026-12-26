@@ -74,7 +74,7 @@ CV_01_1000_0000 = Poxa, e eu que esperava tanto de vocês...
 CV_01_1000_0010 = Foi mal, Shinji...
 CV_01_2002_0010 = A SE.RA.PH tá se metendo na luta...? Que saco.
 CV_01_2002_0020 = Que nada, é só acabar logo com isso.
-CV_01_3000_0010 = Shinji, manda pra cá o <ruby=energia mágica>tesouro</ruby> que juntou! Vão ver só!
+CV_01_3000_0010 = Shinji, manda pra cá o tesouro (energia mágica) que juntou! Farei com que eles andem na prancha!
 CV_01_3000_0020 = Ora, que interessante. O que pretende fazer com esse tesouro?
 CV_01_3000_0021 = Vai mostrar o jogo? Aceito o desafio.
 CV_01_3000_0022 = Vai ter espetáculo? Só aviso que não pago ingresso!
