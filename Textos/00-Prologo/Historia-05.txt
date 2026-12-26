@@ -226,7 +226,7 @@ EVENT_00_05_42_0032 = Pelo visto, conseguiu conversar com seus conhecidos, né?|
 EVENT_00_05_42_0040 = Pois agora é minha vez de perguntar.|Quem é você, de onde vem e por que entrou nesta batalha?
 EVENT_00_05_42_0041 = E então? Já está na hora de me falar um pouco de você.|<honorific m=Que tipo de jovem f=Que tipo de senhorita> é você e por que entrou nesta luta?
 EVENT_00_05_42_0041_00 = É que...<Voice=SC_PLYR_EVENT_00_05_42_0041_00_A>|... Bom...<Voice=SC_PLYR_EVENT_00_05_42_0041_00_B>
-EVENT_00_05_42_0042 = E então, o que me diz? Já se lembrou de alguma coisa?|Já que nossa parceria vai durar bastante,|bem que você podia me contar tudinho, viu?
+EVENT_00_05_42_0042 = E então, o que me diz? Já se lembrou de alguma coisa?|Já que essa nossa relação vai durar bastante, bem que você podia contar tudinho pra minha pessoa, viu?
 EVENT_00_05_42_0050 = É que...<Voice=SC_PLYR_EVENT_00_05_42_0050_A>|... Bom...<Voice=SC_PLYR_EVENT_00_05_42_0050_B>
 EVENT_00_05_42_0052 = Eu...<Voice=SC_PLYR_EVENT_00_05_42_0052_A>|... Bom...<Voice=SC_PLYR_EVENT_00_05_42_0052_B>
 EVENT_00_05_43_0010 = Pensando bem... quem sou eu?<keywait>||Afinal, por que entrei nessa tal Guerra do Santo Graal?|Tenho a impressão de que sumiram todas as lembranças do que vivi antes de chegar aqui.<keywait>||Se bem me lembro, a <color=BLUE>Fujimura-sensei</color> falou alguma coisa sobre devolver as lembranças...

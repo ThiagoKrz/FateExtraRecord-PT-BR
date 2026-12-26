@@ -216,7 +216,7 @@ EVENT_00_04_55_0030 = ... Pois bem.|Basta mostrar meu verdadeiro valor na fase p
 EVENT_00_04_55_0031 = 0.3
 EVENT_00_04_55_0040 = Vamos, <honorific m=Mestre f=Mestra>. Que tipo de pessoa terá me invocado?|Quando chegarmos ao local da fase principal, quero ouvir tudo a seu respeito.
 EVENT_00_04_55_0041 = Vamos, <honorific m=Mestre f=Mestra>? Quando chegarmos ao local da fase principal, me conte com calma que tipo de <honorific m=jovem você, o meu Mestre, f=senhorita você, a minha Mestra> é.
-EVENT_00_04_55_0042 = Vamos, <ruby=Mestre>meu amo</ruby>.|Quando chegarmos ao local da fase principal,|me conte tudinho sobre esse meu amo, sem pressa!
+EVENT_00_04_55_0042 = Pois então, vamos indo, <ruby=Mestre>meu amo</ruby>.|Quando chegarmos ao local da fase principal, me conte tudinho sobre esse meu amo, sem pressa!
 EVENT_00_04_55_0042_00 = A mulher de orelhas e cauda estranhas que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa... Mas mal consegui assimilar as palavras.
 EVENT_00_04_55_0050 = A garota que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa...|Mas mal consegui ouvir sua voz.
 EVENT_00_04_55_0051 = O rapaz que me ajudou desaparece junto com a luz.<keywait>||Parece que ele disse alguma coisa... Mas mal consegui ouvir sua voz.
