@@ -1,16 +1,16 @@
 SQ01_0001_0010 = Opa! Olha <honorific m=o Mestre f=a Mestra> sem memória! Continua com a mesma cara de <honorific m=Mestre f=Mestra> sem memória, hein?
-SQ01_0001_0020 = Pergunta surpresa! O que é mais importante|pra um <ruby=Wizard>Mago</ruby> que vive no mundo virtual?
+SQ01_0001_0020 = É repentino, mas tenho uma perguntinha pra você! O que é, o que é... a coisa mais importante pra um <ruby=Wizard>Mago</ruby> que vive no mundo virtual?
 SQ01_0001_0030 = Energia mágica pra comandar Espíritos Heroicos.<Voice=SC_PLYR_SQ01_0001_0030_A>|Garra pra aguentar qualquer dificuldade.<Voice=SC_PLYR_SQ01_0001_0030_B>|Preparo físico pra sair de qualquer aperto.<Voice=SC_PLYR_SQ01_0001_0030_C>|Apetite pra comer até a última migalha.<Voice=SC_PLYR_SQ01_0001_0030_D>
 SQ01_0005_0010 = Bééé! A resposta certa era “o <color=RED>Artefato Místico</color> que você equipa”! Aaah, não foi dessa vez!
-SQ01_0005_0020 = <color=BLUE>Kiriko</color> diz isso com um sorrisinho de quem aprontou.<keywait>||Um momento. Nenhuma opção dizia "Artefato Místico". Essa modalidade de golpe é nova!<keywait>||Mas, pensando bem... Desde quando um Artefato Místico é o que mais importa pra um Mago?
-SQ01_0005_0030 = Ué, que cara é essa? Não vai me dizer que nunca ouviu falar de Artefato Místico?!
-SQ01_0005_0040 = Não sei.<Voice=SC_PLYR_SQ01_0005_0040_A>|Sei sim, pô!<Voice=SC_PLYR_SQ01_0005_0040_B>|Se liga no som!<Voice=SC_PLYR_SQ01_0005_0040_C>
-SQ01_0006_0010 = Hahaha! Que sinceridade! Artefato Místico é um <color=RED>acessório</color>. Equipou? Pode usar o <color=RED>Code Cast</color> dele!
-SQ01_0007_0010 = Aaah, sabe mesmo? Artefato Místico é um <color=RED>acessório</color>. Equipou? Pode usar o <color=RED>Code Cast</color> dele!
-SQ01_0008_0010 = Que foi? Deu pane? Artefato Místico é um <color=RED>acessório</color>. Equipou? Pode usar o <color=RED>Code Cast</color> dele!
-SQ01_0009_0010 = Ih, veio na hora certa! Tá livre? Peguei um brutamontes que só sabe resolver tudo na força. Quero fazer um Artefato Místico de defesa pra dar conta dele.
+SQ01_0005_0020 = <color=BLUE>Kiriko</color> diz isso com um sorrisinho de quem aprontou.<keywait>||Espera aí! Nenhuma opção dizia "Artefato Místico". Será que... é um novo jeito de dar golpe nas pessoas?!<keywait>||Mas, pensando bem... Desde quando um Artefato Místico é o que mais importa pra um Mago?
+SQ01_0005_0030 = Ué, que cara é essa? Não acho que seja o caso, mas... não vai me dizer que nunca ouviu falar de Artefato Místico?!
+SQ01_0005_0040 = Não sei.<Voice=SC_PLYR_SQ01_0005_0040_A>|Sei sim, poxa!<Voice=SC_PLYR_SQ01_0005_0040_B>|SACA SÓ!<Voice=SC_PLYR_SQ01_0005_0040_C>
+SQ01_0006_0010 = Hahaha! Que sinceridade! Um Artefato Místico é um <color=RED>acessório</color>. Quando você equipa, dá pra usar uma habilidade especial, o <color=RED>Code Cast</color> dele!
+SQ01_0007_0010 = Aaah, sabe mesmo? Um Artefato Místico é um <color=RED>acessório</color>. Quando você equipa, dá pra usar uma habilidade especial, o <color=RED>Code Cast</color> dele!
+SQ01_0008_0010 = Que foi? Deu pane? Um Artefato Místico é um <color=RED>acessório</color>. Quando você equipa, dá pra usar uma habilidade especial, o <color=RED>Code Cast</color> dele!
+SQ01_0009_0010 = Aé, você veio na hora certa! Tá livre? Dei de cara com um brutamontes que só sabe resolver tudo na força. Quero fazer um Artefato Místico de defesa pra dar conta dele.
 SQ01_0009_0020 = Então pensei: será que você podia juntar os materiais pra eu fazer o Artefato Místico? E aí, topa? Topa?
-SQ01_0011_0010 = Sério? Posso contar com você? Aê! Menos trabalho pra mim! E ó, vou caprichar na <color=RED>recompensa</color>!
+SQ01_0011_0010 = Sério? Posso contar com você? Aê! Menos trabalho pra mim! Mas claro, vou caprichar na <color=RED>recompensa</color>!
 SQ01_0011_0030 = Então combinado! Pega <color=RED>5 Conchas de Script</color> na Arena|e me traz até hoje à noite, tá?
 SQ01_0013_0010 = Ué, não? Essa era a sua deixa pra dizer sim! Poxa, entra no clima!
 SQ01_0013_0020 = Aff. Eu até tinha separado uma <color=RED>recompensa</color> legal... Bom, se mudar de ideia, vem falar comigo!
@@ -37,7 +37,7 @@ SQ01_0018_0020_00 = A moça de cabelos prateados|pediu cinco conchas, não foi?
 SQ01_0018_0020_01 = Maestro, não deixemos um só canto por examinar.
 SQ01_0026_0010 = Umu. Já é a quarta concha|que juntamos pro pedido da moça.
 SQ01_0026_0010_00 = Se bem me lembro, ela pediu cinco. Ainda falta uma...
-SQ01_0026_0011 = Certo. Quatro conchas pra garota de cabelo prateado.
+SQ01_0026_0011 = Certo. Com isso, são quatro conchas pra garota de cabelo prateado.
 SQ01_0026_0011_00 = Ela pediu cinco. A última deve estar em algum lugar da Arena, mas...
 SQ01_0026_0012 = Mandou bem! Já são quatro pro pedido da garota de cabelo prateado!
 SQ01_0026_0012_00 = Ela pediu cinco. Ainda falta achar uma pela Arena, mas...
@@ -46,22 +46,22 @@ SQ01_0026_0031 = ... Hm?
 SQ01_0026_0032 = ... Hmm?
 SQ01_0027_0010 = Olhe, <ruby=Mestre>Maestro</ruby>! Aquele ali...
 SQ01_0027_0010_00 = Está com uma concha na cabeça?! E é enorme!
-SQ01_0027_0011 = Mas aquele ali... <honorific m=Mestre f=Mestra>, olhe!
-SQ01_0027_0011_00 = Aquele inimigo tá usando uma concha na cabeça. E das grandes...
+SQ01_0027_0011 = Aquilo é... <honorific m=Mestre f=Mestra>, olhe!
+SQ01_0027_0011_00 = Aquele inimigo está usando uma concha na cabeça. E ainda por cima, é uma das grandes.
 SQ01_0027_0012 = Opa, opa! Olha só, <ruby=Mestre>meu amo</ruby>! Aquele ali...
 SQ01_0027_0012_00 = Tá com uma concha enooorme na cabeça. ... Nada fofo!!
 SQ01_0027_0020 = Temos de conseguir aquela concha, custe o que custar. Vamos, <ruby=Mestre>Maestro</ruby>!
 SQ01_0027_0021 = Temos que pegar aquela concha de um jeito ou de outro. Vamos, <honorific m=Mestre f=Mestra>.
 SQ01_0027_0022 = Tá até parecendo que quer dar a concha pra gente! E, se não quiser, a gente toma!
 SQ01_0031_0010 = Muito bem, a quinta concha! Já temos o que a moça pediu.
-SQ01_0031_0011 = Pronto, a quinta concha. Já dá pra voltar e falar com a garota.
+SQ01_0031_0011 = Pronto, esta foi a quinta concha. Já dá pra voltar e falar com a garota de cabelo prateado.
 SQ01_0031_0012 = Conseguimos! Quinta concha na mão! ♪ É tudo que ela pediu!
 SQ01_0031_0020 = Que inimigo divertido! Por que raios ele andava com uma concha na cabeça?
-SQ01_0031_0021 = Que estranho. Por que será que aquele inimigo levava uma concha na cabeça?
-SQ01_0031_0021_00 = Pra aumentar a defesa?<Voice=SC_PLYR_SQ01_0031_0021_00_A>|Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0021_00_B>|É a última moda?<Voice=SC_PLYR_SQ01_0031_0021_00_C>
+SQ01_0031_0021 = Mas que estranho. Por que será que aquele inimigo levava uma concha na cabeça?
+SQ01_0031_0021_00 = Pra aumentar a defesa?<Voice=SC_PLYR_SQ01_0031_0021_00_A>|Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0021_00_B>|É o novo acessório da moda?<Voice=SC_PLYR_SQ01_0031_0021_00_C>
 SQ01_0031_0022 = Mas que coisa. Por que será que ele tava com uma concha na cabeça?
-SQ01_0031_0022_00 = Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0022_00_A>|Pra coleção dele?<Voice=SC_PLYR_SQ01_0031_0022_00_B>|É a última moda?<Voice=SC_PLYR_SQ01_0031_0022_00_C>
-SQ01_0031_0030 = Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0030_A>|Pra coleção dele?<Voice=SC_PLYR_SQ01_0031_0030_B>|É a última moda?<Voice=SC_PLYR_SQ01_0031_0030_C>
+SQ01_0031_0022_00 = Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0022_00_A>|Pra coleção dele?<Voice=SC_PLYR_SQ01_0031_0022_00_B>|É o novo acessório da moda?<Voice=SC_PLYR_SQ01_0031_0022_00_C>
+SQ01_0031_0030 = Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0030_A>|Pra coleção dele?<Voice=SC_PLYR_SQ01_0031_0030_B>|É o novo acessório da moda?<Voice=SC_PLYR_SQ01_0031_0030_C>
 SQ01_0032_0010 = Ah, era pra comer? Talvez seja uma iguaria.|Vou experimentar um pouquinho...
 SQ01_0032_0011 = Hm, servia de armadura? E então, <honorific m=Mestre f=Mestra>, quer experimentar na cabeça também?
 SQ01_0032_0011_00 = Tô fora.<Voice=SC_PLYR_SQ01_0032_0011_00_A>|Então, com licença...<Voice=SC_PLYR_SQ01_0032_0011_00_B>|Depois de você, Archer.<Voice=SC_PLYR_SQ01_0032_0011_00_C>
@@ -82,34 +82,34 @@ SQ01_0034_0020 = Mas vai ver é o último grito entre eles.|Umu. Se tiver a chan
 SQ01_0034_0021 = Talvez seja o que anda na moda entre os inimigos.|Isso se eles souberem o que é ter estilo,|o que já é outro mistério.
 SQ01_0034_0022 = ... Mas pegar no pé do gosto dos outros, digo,|dos inimigos, não é muito elegante, né?|Ainda assim, brega é brega.
 SQ01_0035_0010 = Seja como for, já temos o que ela pediu.|Quando houver ocasião,|levaremos à moça de cabelos prateados.
-SQ01_0035_0011 = Enfim, já temos as conchas.|Entregamos pra garota quando der.
+SQ01_0035_0011 = Enfim, já temos as conchas.|Entregamos praquela garota quando der.
 SQ01_0035_0012 = Bom, as conchas a gente já tem.|Quando der, vamos levar pra garota de cabelo prateado.
 SQ01_0037_0010 = Uau! Você trouxe mesmo as Conchas de Script?
 SQ01_0037_0020 = Uma, duas... Cinco certinhas!|Valeu mesmo por juntar todas.|Agora passa pra cá, vaaai!
 SQ01_0038_0010 = Entregar<Voice=SC_PLYR_SQ01_0038_0010_A>|Não entregar<Voice=SC_PLYR_SQ01_0038_0010_B>
 SQ01_0039_0010 = Aê! Era isso! Valeu!|Dá pra fazer um Artefato Místico de defesa pra encarar|aquele Mestre que só pensa com os músculos!
-SQ01_0039_0020 = E já fica a dica: mago do mundo virtual que se preze equipa o Artefato Místico certo pra cada luta!
-SQ01_0039_0030 = Equipou um Artefato Místico?|Pronto, já pode usar o <color=RED>Code Cast</color> dele.|Pra <honorific m=mago f=maga> de primeira viagem que nem você, é indispensável!
+SQ01_0039_0020 = E já fica a dica, lembra bem: mago do mundo virtual que se preze equipa o Artefato Místico certo pra cada luta!
+SQ01_0039_0030 = Quando equipar um Artefato Místico, o <color=RED>Code Cast</color> dele já vai estar atrelado. Pra <honorific m=mago f=maga> de primeira viagem que nem você, é indispensável!
 SQ01_0039_0040 = E com isso, missão cumprida!|Fiz um Artefato Místico pra você pelo favor.|<color=RED>Não esquece de equipar</color> antes da luta, hein!
-SQ01_0039_0050 = Mas olha só: a recompensa era pra depois.|Eu bem podia não te dar nada.|E mesmo assim você fez tudo direitinho...
-SQ01_0039_0060 = Não sei se é bondade, inocência ou pura tontice...|Olha, até me comovi!
-SQ01_0039_0070 = Que maldade!<Voice=SC_PLYR_SQ01_0039_0070_A>|Precisa falar assim?!<Voice=SC_PLYR_SQ01_0039_0070_B>|Tonta é você!!<Voice=SC_PLYR_SQ01_0039_0070_C>
+SQ01_0039_0050 = Mas olha só: eu deixei a recompensa pro final.|Tinha a chance de eu não te dar nada.|E mesmo assim você fez tudo direitinho...
+SQ01_0039_0060 = Não sei se é bondade, inocência ou pura tontice...|Seja lá o que for, eu até me comovi!
+SQ01_0039_0070 = Que maldade!<Voice=SC_PLYR_SQ01_0039_0070_A>|Precisa falar assim?!<Voice=SC_PLYR_SQ01_0039_0070_B>|Tontice?!<Voice=SC_PLYR_SQ01_0039_0070_C>
 SQ01_0040_0010 = Hahaha, foi mal, foi mal!|De língua afiada já basta o <color=BLUE>Shinji-kun</color>, né?
-SQ01_0040_0020 = <color=BLUE>Kiriko</color> fala o nome de <color=BLUE>Shinji</color> entre risadas.<keywait>||Agora que lembrei, ela já tinha falado de <color=BLUE>Shinji</color> uns dias atrás...|Será que os dois se conhecem bem?
-SQ01_0040_0030 = Não, não, nada disso.|Vi ele uma vez só, num campeonato de videogame.|Mas a fama dele corre solta.
+SQ01_0040_0020 = <color=BLUE>Kiriko</color> fala o nome de <color=BLUE>Shinji</color> enquanto dava uma risada.<keywait>||Agora que lembrei, ela já tinha falado de <color=BLUE>Shinji</color> uns dias atrás...|Será que os dois se conhecem bem?
+SQ01_0040_0030 = Não, não, não é nada disso.|Vi ele uma vez só, num campeonato de videogame.|Mas a fama dele corre solta.
 SQ01_0042_0020 = O Shinji-kun joga bem, isso é verdade.|Mas dizem que ele xinga tanto quem perde pra ele|quanto quem atrapalha o próprio time.
 SQ01_0042_0030 = Aí foi perdendo espaço e acabou|entrando nuns campeonatos barra-pesada.|No circuito clandestino, ninguém liga pro caráter de ninguém.
-SQ01_0042_0040 = No campeonato em que eu vi o Shinji, ele tava se achando.|Batia no peito e dizia:|“Tirando eu, aqui é tudo incompetente!” Mas...
-SQ01_0042_0050 = Também tinha um ar meio solitário, sabe?|Deu a impressão de que o garoto só queria uns amigos.|Mas sei lá, vai ver é coisa minha.
+SQ01_0042_0040 = No campeonato em que eu vi o Shinji, ele tava se achando. Batia no peito e dizia: “Todos vocês são incompetentes, menos eu!” Mas...
+SQ01_0042_0050 = Também tinha um ar meio solitário, sabe?|Deu a impressão que aquele garoto só queria uns amigos, talvez. Mas sei lá, vai ver é coisa minha.
 SQ01_0042_0060 = Campeonatos barra-pesada, é? A Guerra do Santo Graal|deve ser o mais barra-pesada de todos.<keywait>||E é num jogo desses que estou enfrentando o <color=BLUE>Shinji</color>,|o gênio solitário dos hackers...
 SQ01_0042_0070 = Pronto, essa foi a “recompensa em forma de história”|por completar a missão.|E aí, e aí? Deu até pra se emocionar, né?
-SQ01_0042_0080 = Quando você ajuda alguém, ganha uma <color=RED>recompensa material</color>,|como o Artefato Místico que eu te dei, e uma <color=RED>recompensa</color>|<color=RED>em forma de história</color>, como a que acabou de ouvir.
+SQ01_0042_0080 = Quando você ajuda alguém, ganha uma <color=RED>recompensa material</color>, como o Artefato Místico que eu te dei, e uma <color=RED>recompensa</color> <color=RED>em forma de história</color>, como a que acabou de ouvir.
 SQ01_0042_0090 = Pensando bem, talvez esse seja o papel certo pra <honorific m=um mago f=uma maga> de primeira viagem que nem você.
-SQ01_0042_0100 = Ainda vai ter Mestre e NPC|com serviço pra pedir por aí.|Sobrou um tempinho? Aceita mais uma missão!
+SQ01_0042_0100 = Ainda vai ter Mestre e NPC|com serviço pra pedir por aí.|Se sobrar um tempinho, tente aceitar mais uma missão!
 SQ01_0043_0010 = Quê?! P-peraí, tá de brincadeira?|Pra que você quer essas conchas?!
-SQ01_0043_0020 = Ei, ei, e as Conchas de Script?|Vai me dar as que juntou, vai?
+SQ01_0043_0020 = Ei, ei, você se deu o trabalho de juntar as Conchas de Script, né? Vai me entregá-las, não vai?
 SQ01_0044_0010 = A moça de cabelos prateados tem razão.|Talvez esse tipo de missão lhe caia bem.
-SQ01_0044_0011 = É, a moça até tem razão.|Esse tipo de pedido é a sua cara.
+SQ01_0044_0011 = Aquela garota até que tem razão.|Esse tipo de pedido é a sua cara.
 SQ01_0044_0012 = A garota de cabelo prateado tem razão.|Essas missões são a sua cara, meu amo.
 SQ01_0044_0020 = É mais uma forma de se aperfeiçoar.|Se tiver tempo, aceite outros pedidos.
 SQ01_0044_0021 = Encare como treino.|Se tiver tempo, aceite mais pedidos.
@@ -355,7 +355,7 @@ SQ01_0105_0041 = ... Francamente. Já não bastavam <color=BLUE>Tohsaka Rin</col
 SQ01_0105_0042 = Aqui você vê até uma moça como eu,|com orelhas de bicho e rabo de verdade.|Espada de bambu cravada na pedra? Normalzinho!
 SQ01_0105_0050 = No ombro, pra intimidar.<Voice=SC_PLYR_SQ01_0105_0050_A>|Com a ponta, pra coçar as costas.<Voice=SC_PLYR_SQ01_0105_0050_B>|Grita “Excalibuuuur!”<Voice=SC_PLYR_SQ01_0105_0050_C>
 SQ01_0105_0051 = Que laço é esse?<Voice=SC_PLYR_SQ01_0105_0051_A>|Você conhece a professora?<Voice=SC_PLYR_SQ01_0105_0051_B>|O que vocês são um do outro?<Voice=SC_PLYR_SQ01_0105_0051_C>
-SQ01_0105_0052 = É assim que funciona?<Voice=SC_PLYR_SQ01_0105_0052_A>|Aliás, Caster, você é meio humana, meio fera?<Voice=SC_PLYR_SQ01_0105_0052_B>|Posso puxar seu rabo?<Voice=SC_PLYR_SQ01_0105_0052_C>
+SQ01_0105_0052 = É assim que funciona?<Voice=SC_PLYR_SQ01_0105_0052_A>|Aliás, Caster, você é meio humana, meio animal?<Voice=SC_PLYR_SQ01_0105_0052_B>|Posso puxar seu rabo?<Voice=SC_PLYR_SQ01_0105_0052_C>
 SQ01_0106_0010 = Ora! Em seu país, essa espada de treino|é a arma típica dos professores carrascos e dos delinquentes?|Mas... de onde tiraram essa ideia?
 SQ01_0106_0011 = É difícil explicar, mas é um laço que guardo com carinho. A pessoa que serviu de modelo pra ela era alguém e tanto. Enfim, isso não tem nada a ver com esta Guerra do Santo Graal.
 SQ01_0106_0012 = E como! ... Só que tem um certo público que cai matando quando eu falo essas coisas... Vou pegar leve daqui pra frente, tá? ♡

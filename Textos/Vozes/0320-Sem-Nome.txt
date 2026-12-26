@@ -1,6 +1,6 @@
 AV_0320_00_0050 = Alvo à vista!
 AV_0320_00_0051 = Então é aí que está o ponto fraco...!
-AV_0320_00_0052 = Agora eu vi...!
+AV_0320_00_0052 = Alvo na mira...!
 AV_0320_00_0060 = Vou acabar com todos de uma vez!
 AV_0320_00_0061 = Vamos poupar trabalho!
 AV_0320_00_0062 = Vejamos se consegue se esquivar!

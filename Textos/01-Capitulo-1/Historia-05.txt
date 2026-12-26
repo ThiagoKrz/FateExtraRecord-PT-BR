@@ -1,8 +1,8 @@
 EVENT_01_05_02_0010 = Acordou, Maestro?|E então? Descansou bem na cama?
-EVENT_01_05_02_0011 = Bom dia, <honorific m=Mestre f=Mestra>.|Dormir numa cama é outra coisa.|Fazia tempo que eu não dormia tão bem.
+EVENT_01_05_02_0011 = Bom dia, <honorific m=Mestre f=Mestra>.|Realmente, dormir numa cama é outra coisa.|Fazia tempo que eu não dormia tão bem.
 EVENT_01_05_02_0012 = Já acordou, <ruby=Mestre>meu amo</ruby>?|Dormiu bem?
 EVENT_01_05_02_0020 = Descansei!<Voice=SC_PLYR_EVENT_01_05_02_0020_A>|Mais ou menos.<Voice=SC_PLYR_EVENT_01_05_02_0020_B>|Nem tanto.<Voice=SC_PLYR_EVENT_01_05_02_0020_C>
-EVENT_01_05_02_0021 = Que bom!<Voice=SC_PLYR_EVENT_01_05_02_0021_A>|Sabia que você falou dormindo?<Voice=SC_PLYR_EVENT_01_05_02_0021_B>|Sabia que você babou?<Voice=SC_PLYR_EVENT_01_05_02_0021_C>
+EVENT_01_05_02_0021 = Que bom!<Voice=SC_PLYR_EVENT_01_05_02_0021_A>|Sabia que você falou dormindo?<Voice=SC_PLYR_EVENT_01_05_02_0021_B>|Sabia que você ficou babando?<Voice=SC_PLYR_EVENT_01_05_02_0021_C>
 EVENT_01_05_02_0022 = Dormi!<Voice=SC_PLYR_EVENT_01_05_02_0022_A>|Mais ou menos.<Voice=SC_PLYR_EVENT_01_05_02_0022_B>|E você, Caster?<Voice=SC_PLYR_EVENT_01_05_02_0022_C>
 EVENT_01_05_03_0010 = Ah, excelente!|Enfim está se acostumando à vida aqui.
 EVENT_01_05_03_0011 = Dormiu bem também, hein?|Parece que já se acostumou um pouco à vida aqui.
@@ -10,20 +10,20 @@ EVENT_01_05_03_0012 = Que bom! ☆|Pelo visto, você já está se acostumando a 
 EVENT_01_05_04_0010 = Hum, entendo.|Mas ainda vamos morar aqui por algum tempo.|Trate de se acostumar logo.
 EVENT_01_05_04_0011 = Ha. Hoje levantei antes de você.|Ontem, fiquei acordado até ouvir você pegar no sono.|Se quer me dar o troco, vai ter que caprichar.
 EVENT_01_05_04_0012 = Dormi que foi uma beleza! ☆|Ontem eu achava aquela segunda cama uma maldição.|Mas o conforto é imbatível.
-EVENT_01_05_04_0021 = Bom, fico mais tranquilo.|Se já faz piada com essas coisas,|é porque começa a se sentir em casa.
+EVENT_01_05_04_0021 = Bom, fico mais tranquilo. Se já faz piada com essas coisas, é porque já começou a se sentir em casa.
 EVENT_01_05_04_0022 = Que bom que você descansou o bastante, <ruby=Mestre>meu amo</ruby>.|Já tá se acostumando à vida aqui?
 EVENT_01_05_05_0010 = O que <color=BLUE><servant_rank></color> diz me faz lembrar...|Depois de cinco dias, é fácil esquecer que tudo aqui|é uma ficção criada no espaço digital.<keywait>||A sensação de cair no sono, a dor nas costas de dormir no chão...|Pra um jogo, o realismo é impressionante.<keywait>||Daqui a pouco nem vou distinguir realidade de ficção. É melhor ir me acostumando,|sem esquecer que isto é um jogo.
-EVENT_01_05_05_0011 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a moleza ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção, mas acho que o jeito é ir me acostumando,|sempre lembrando que é um jogo.
+EVENT_01_05_05_0011 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a preguiça ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção, mas acho que o jeito é ir me acostumando,|sempre lembrando que é um jogo.
 EVENT_01_05_05_0012 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a moleza ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção, mas acho que o jeito é ir me acostumando,|sempre lembrando que é um jogo.
 EVENT_01_05_05_0020 = ... Hum. Pense nisso como um jogo, se quiser.|Se ajuda a aliviar a cabeça, que assim seja.
 EVENT_01_05_05_0021 = Ainda vê tudo isso como um jogo? Se ajuda a relaxar,|por ora, tudo bem, mas...
 EVENT_01_05_05_0022 = Pra você, ainda é um jogo, né, meu amo?|Se pensar assim te dá tranquilidade,|não vejo problema, mas...
 EVENT_01_05_05_0030 = Mas isto não é brincadeira.|Tanto você quanto aquele bonitão precisam entender isso...
 EVENT_01_05_05_0030_00 = Mas pode ficar pra depois. Faltam poucos dias pra Batalha Decisiva.|Não temos tempo a perder.
-EVENT_01_05_05_0031 = Se você perder, eu também perco.|Não se esqueça disso.
+EVENT_01_05_05_0031 = Se você perder, eu também perco.|Não se esqueça de um detalhe como esse.
 EVENT_01_05_05_0032 = A Guerra do Santo Graal não é brincadeira. Não esqueça, tá?
 EVENT_01_05_06_0010 = Já é o quinto dia de preparação.|Como o tempo voa!
-EVENT_01_05_06_0011 = Contando hoje, só restam dois dias até a Batalha Decisiva.|Como passa depressa.
+EVENT_01_05_06_0011 = Contando hoje, só restam dois dias até a Batalha Decisiva. O tempo passa muito rápido.
 EVENT_01_05_06_0012 = Contando com hoje, faltam dois dias pra Batalha Decisiva.|Vamos com tudo!
 EVENT_01_05_07_0010 = Hum? Aquele ali é...
 EVENT_01_05_07_0011 = Hm? Aquele é...
@@ -41,13 +41,13 @@ EVENT_01_05_08_0041 = Força esmagadora e a confiança de quem sabe disso.|Com t
 EVENT_01_05_08_0042 = "Guerra de informação? Isso é de comer?"|É bem por aí.|Esses dois nem ligam pra esses detalhes de tática.
 EVENT_01_05_08_0050 = Nada de truques. Pôr todas as cartas na mesa.|Será que é isso que se chama porte de rei?<keywait>||Na postura de <color=BLUE>Leo</color>, sinto a certeza inabalável de que a vitória lhe cabe por direito.<keywait>||Não conheço o <color=BLUE>Leo</color> do mundo real, mas, se pra ele vencer é algo corriqueiro, um destino traçado desde o nascimento...
 EVENT_01_05_08_0060 = O que houve? Fomos colegas de turma, lembra?|Não precisa fazer essa cara.
-EVENT_01_05_08_0070 = Espero que nos vejamos outra vez.|Que você lute sem deixar arrependimentos.
+EVENT_01_05_08_0070 = Se me dá licença, espero que nos vejamos outra vez.|Que você lute sem deixar arrependimentos.
 EVENT_01_05_09_0010 = O garoto e o cavaleiro se curvam em despedida e vão embora.<keywait>||Fico ali, sem reação, vendo os dois se afastarem, quando...
-EVENT_01_05_09_0020 = <color=BLUE>Leo</color>...! Já esperava que os Harwey mandassem alguém,|mas logo um figurão desses...
+EVENT_01_05_09_0020 = <color=BLUE>Leo</color>...! Já esperava que os Harwey mandassem alguém,|mas logo um nome de tanto peso desses...
 EVENT_01_05_09_0030 = Alguém observa o <color=BLUE>Leo</color> de longe. É a <color=BLUE>Tohsaka</color>.<keywait>||A voz é só um murmúrio abafado. Mas a <color=BLUE>Tohsaka</color> olha pro garoto como se quisesse matá-lo.
 EVENT_01_05_09_0040 = O Santo Graal, capaz de realizar qualquer desejo...|Então é verdade que a <color=RED>Plutocracia da Europa Ocidental</color> teme a SE.RA.PH.
 EVENT_01_05_09_0050 = Mas quem diria que ele viria lutar em pessoa?|... Ótimo. Vou acertar aqui no céu|as contas que ficaram lá na Terra.
-EVENT_01_05_09_0060 = Agora ficou interessante.|Como <ruby=Wizard>Maga</ruby>, ainda levo vantagem!
+EVENT_01_05_09_0060 = Agora ficou interessante. Com minhas habilidades de <ruby=Wizard>Maga</ruby>, ainda levo vantagem!
 EVENT_01_05_09_0070 = Será que, na frente do <color=BLUE>Leo</color>, ela nem me enxerga?<keywait>||Sem nem me cumprimentar, <color=BLUE>Tohsaka</color> solta um “vamos lá”|pra si mesma e vai embora.
 EVENT_01_05_09_0080 = <color=BLUE>Leo</color>... Ainda sei tão pouco sobre ele, mas não parece ser só um ex-colega de turma.
 EVENT_01_05_10_0010 = Ouvi sua conversa com <color=BLUE>Leo</color>.|Então vocês eram da mesma turma nas preliminares.

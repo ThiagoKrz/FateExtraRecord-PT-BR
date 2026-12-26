@@ -1,7 +1,7 @@
-SCENE_01_0070_0010 = Prece aos mortos. Eco.
-SCENE_01_0070_0020 = Dá voltas e volta.
-SCENE_01_0070_0030 = O rastro de alguém na tua sombra.
-SCENE_01_0070_0040 = Na noite que devora estrelas, na manhã em que a Lua se desfaz,|envolve-te num abraço apertado, como o de uma irmã.
+SCENE_01_0070_0010 = Prece aos mortos (Eco). Eco.
+SCENE_01_0070_0020 = Girando, voltando.
+SCENE_01_0070_0030 = Os vestígios de alguém... marcados em tua sombra.
+SCENE_01_0070_0040 = A noite que devora estrelas, a manhã em que a Lua se desfaz,|como duas irmãs, se acobertam num abraço apertado.
 SCENE_01_0310_0010 = Ah, é?
 SCENE_01_0310_0020 = Então meu adversário na primeira rodada...
 SCENE_01_0310_0030 = é você?
@@ -33,12 +33,12 @@ SCENE_01_0350_0020 = Ora, é você?
 SCENE_01_0350_0030 = Eu sabia que você também passaria para a fase principal.
 SCENE_01_0350_0040 = Eu não disse?
 SCENE_01_0350_0050 = Que nós nos encontraríamos outra vez.
-SCENE_01_0350_0060 = Quem me diz isso com um sorriso é o <color=BLUE>Leo</color>.|Como eu poderia me esquecer dele?<keywait>||Ainda me lembro nitidamente da chegada dele à escola das preliminares.<page>O garoto de ar inocente já chama a atenção pela aparência, mas o que impressiona mesmo é a força da sua presença.<keywait>||É justamente por me faltar experiência que consigo perceber isso.|Nas preliminares, ele destoava tanto quanto um leão num galinheiro.<page>E não é só o Leo que se destaca.<keywait>||Atrás do <color=BLUE>Leo</color>, como uma sombra, está um rapaz de armadura.|Ele nem tenta ocultar a força sobre-humana que emana dele.<keywait>||Sem dúvida, é um Servo!
+SCENE_01_0350_0060 = Quem me diz isso com um sorriso é o <color=BLUE>Leo</color>.|Como eu poderia me esquecer dele?<keywait>||Ainda me lembro nitidamente da chegada dele à escola das preliminares.<page>O garoto de ar inocente já chama a atenção pela aparência, mas o que impressiona mesmo é a força da sua presença.<keywait>||É justamente por me faltar experiência que consigo perceber isso.|Nas preliminares, ele destoava tanto quanto um leão num galinheiro.<page>E não é só o Leo que se destaca.<keywait>||Atrás do <color=BLUE>Leo</color>, como uma sombra, está um rapaz de armadura.|Ele nem tenta ocultar a força sobre-humana que está emanando.<keywait>||Sem dúvida, é um Servo!
 SCENE_01_0350_0070 = ... O Gawain?
 SCENE_01_0350_0080 = Ah, onde eu estava com a cabeça? Me esqueci.
 SCENE_01_0350_0090 = Gawain, apresente-se.
 SCENE_01_0350_0100 = Sou Gawain, a serviço de meu senhor.
-SCENE_01_0350_0110 = Muito prazer.
+SCENE_01_0350_0110 = Daqui em diante, peço que lembre-se de mim.
 SCENE_01_0350_0120 = Espero que esteja à altura de meu senhor como rival.
 SCENE_01_0360_0010 = Então este é o Coliseu?
 SCENE_01_0360_0011 = Já dava pra ver de longe, mas...

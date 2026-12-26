@@ -175,7 +175,7 @@ CHARA_MATRIX_WORD_1582 = Fantasma Nobre — <ruby=Golden Wild Hunt>A Corça Dour
 CHARA_MATRIX_WORD_1583 = Tradição — O Rei Sem Rosto
 CHARA_MATRIX_WORD_1584 = Local — Floresta de Sherwood
 CHARA_MATRIX_WORD_1585 = Fantasma Nobre — <ruby=Yew Bow>Arco da Oração</ruby>
-CHARA_MATRIX_WORD_1586 = Fera Fantasmal — Jabberwock
+CHARA_MATRIX_WORD_1586 = Besta Mítica — Jabberwock
 CHARA_MATRIX_WORD_1587 = Projeção de Realidade — Floresta Sem Nome
 CHARA_MATRIX_WORD_1588 = Fantasma Nobre — <ruby=Queen’s Glass Game>Moto-Perpétuo — Império das Meninas</ruby>
 CHARA_MATRIX_WORD_1589 = Fantasma Nobre — <ruby=Kazikli Bey>Fortaleza das Estacas</ruby>
