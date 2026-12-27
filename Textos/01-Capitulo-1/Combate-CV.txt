@@ -62,7 +62,7 @@ CV_01_0022_0010 = O bonitão até que é bom...|Faz jus ao golpe que leva seu no
 CV_01_0022_0011 = Matou Shinji é bom mesmo. Faz jus ao título de campeão dos jogos.
 CV_01_0022_0012 = Grrr, Cabeça de Alga...|Ainda é o melhor mago da Ásia!
 CV_01_0022_0020 = Só agora perceberam que eu tô em outro nível?!
-CV_01_0022_0110 = Heh, e aí? Não foi por sorte que afundei a Armada Invencível.
+CV_01_0022_0110 = Heh, e aí? Não foi por sorte que afundei a Invencível Armada.
 CV_01_0022_0120 = Se não querem que a viagem acabe aqui, lutem com todas as forças!
 CV_01_0022_0210 = No meu tempo não havia tiros de canhão. Que método bárbaro!
 CV_01_0022_0211 = Tudo bem, <honorific m=Mestre f=Mestra>? Duas pistolas e canhões de bordo... Isso é sério.

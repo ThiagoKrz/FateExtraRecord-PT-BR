@@ -8,24 +8,24 @@ NPC_01_0002_0050 = E todo mundo vai <color=BLUE>dançar junto</color>, né? Pare
 NPC_01_0002_0060 = É. Vai vir um montão de visitas.|A gente ainda pode cantar, dançar e brincar muito, muito mais.
 NPC_01_0002_0070 = Mesmo se a mamãe disser que já chega, mesmo se o papai mandar ir pra cama,|a gente não precisa parar.
 NPC_01_0002_0080 = Porque a diversão vai durar pra sempre, pra sempre.
-NPC_01_0003_0010 = Meu rei, o que está observando?|Os participantes ainda lhe despertam o interesse?
+NPC_01_0003_0010 = Meu rei, o que está observando?|Talvez os participantes ainda lhe despertam o interesse?
 NPC_01_0003_0020 = Não. Vim para a Guerra do Santo Graal ansioso por ver que tipo de pessoas encontraria aqui...
 NPC_01_0003_0030 = Mas parece que são todos <ruby=Wizards>Magos</ruby> típicos,|exatamente como li nos relatórios.
-NPC_01_0003_0030_00 = Esperava que alguém escolhido como Mestre me mostrasse possibilidades que eu jamais havia imaginado.|Os desejos nem sempre se realizam, não é?
+NPC_01_0003_0030_00 = Esperava que alguém escolhido como Mestre me mostrasse possibilidades que eu jamais havia imaginado. Os desejos nem sempre se realizam, não é?
 NPC_01_0005_0010 = Mas não havia motivo para tanto pessimismo.|Aquela massa de trigo que vi na loja,|recheada de macarrão oriental frito...
 NPC_01_0005_0010_00 = Aquilo é... perigosíssimo.
 NPC_01_0005_0020 = ... O pão de yakisoba?
 NPC_01_0005_0030 = Sim. No mundo real, eu era proibido de consumir|carboidratos em excesso. Para mim, aquele pão|é nada menos que o fogo de Prometeu...
-NPC_01_0005_0040 = Mas aqui não há quem me repreenda.|Posso dizer que é a primeira vez na vida que gozo de tamanha liberdade.
-NPC_01_0005_0040_00 = Vamos comprar um mais tarde. Sem falta.|O cartão Gold dos Harwey vai cantar.|Prove um também, <color=BLUE>Gawain</color>.
+NPC_01_0005_0040 = Mas aqui não há quem me repreenda.|Posso dizer que é a primeira vez na vida que possuo tamanha liberdade.
+NPC_01_0005_0040_00 = Vamos comprar um mais tarde. Sem falta.|O cartão Gold dos Harwey vai estourar.|Prove um também, <color=BLUE>Gawain</color>.
 NPC_01_0005_0040_01 = Cartão Gold?!|Ah, não. Não foi nada.|É claro que o acompanharei, meu senhor.
 NPC_01_0006_0010_01 = A Guerra do Santo Graal... Vim ansioso por conhecer os outros participantes,|mas estou achando tudo um pouco monótono.
-NPC_01_0006_0010_02 = São todos <ruby=Wizards>Magos</ruby> típicos, exatamente como li nos relatórios.|Achei que um campo de batalha reunisse|gente mais interessante...
+NPC_01_0006_0010_02 = São todos <ruby=Wizards>Magos</ruby> típicos, exatamente como li nos relatórios. Achei que um campo de batalha reunisse|gente mais interessante...
 NPC_01_0008_0010 = Quem diria que eu ia encontrar o <color=BLUE>Leo</color> em pessoa num lugar desses...|Acho que vou pedir um autógrafo!
-NPC_01_0008_0020 = É melhor não. Aquele Servo de armadura até parece calmo,|mas dá pra sentir daqui a sede de sangue dele.
+NPC_01_0008_0020 = É melhor não. Aquele Servo de armadura até parece calmo, mas dá pra sentir daqui a sede de sangue dele.
 NPC_01_0008_0020_00 = Grrr... Então pelo menos um aperto de mão...!
 NPC_01_0009_0010 = <color=BLUE>Leonardo Bistario Harwey</color> é o herdeiro|daquela família Harwey, não é...?|O que alguém como ele tá fazendo na SE.RA.PH?
-NPC_01_0009_0020 = ... Seja como for, duvido que esteja agindo por conta própria.|Talvez a Plutocracia da Europa Ocidental|tenha vindo mesmo buscar o Santo Graal.
+NPC_01_0009_0020 = ... Seja como for, duvido que esteja agindo por conta própria. Talvez a Plutocracia da Europa Ocidental tenha vindo mesmo buscar o Santo Graal.
 NPC_01_0009_0030 = Andar por aí com o Servo à vista de todo mundo...|Só o <color=BLUE>Leo-sama</color> mesmo...
 NPC_01_0009_0030_00 = Que gente vulgar...|Em circunstâncias normais, ninguém poderia se aproximar assim de Sua Senhoria.
 NPC_01_0009_0030_00_00 = Mas isto é um torneio. Cedo ou tarde vou ter|que enfrentá-lo... Talvez eu já possa dar adeus|às minhas chances de vencer.
@@ -107,7 +107,7 @@ NPC_01_0033_0010_02 = Refeitório, hein? Já que vim parar num mundo digital,|at
 NPC_01_0039_0030_00 = Quando o sistema da biblioteca caiu, achei que era o fim do mundo. Que alívio ver que já consertaram tudo.
 NPC_01_0039_0030_01 = Um Mestre todo musculoso me disse que foi graças a um apóstolo da Justiça... De quem será que ele tava falando?
 NPC_01_0039_0030_02 = Você apagou aquele tal de Shinji the World e a biblioteca voltou a funcionar direitinho.
-NPC_01_0039_0030_03 = Assim eu posso passar mais um dia lendo um monte de mangá. Valeu mesmo!
+NPC_01_0039_0030_03 = Assim eu posso passar mais um dia lendo um monte de mangá. Obrigado, de verdade!
 NPC_01_0039_0030_04 = Se a biblioteca continuasse fora do ar, as consequências para o restante da Guerra do Santo Graal seriam gravíssimas.
 NPC_01_0039_0030_05 = Graças a você, posso pesquisar o Nome Verdadeiro do meu adversário. Muito obrigada.
 NPC_01_0039_0030_06 = Ajudou a pôr a biblioteca de volta no ar? Você tem um coração mole, hein...

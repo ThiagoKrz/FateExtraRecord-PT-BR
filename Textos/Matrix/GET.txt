@@ -1,6 +1,6 @@
 CHARA_MATRIX_GET_0010 = Você obteve <color=YELLOW>“Classes de Servos — Rider”</color>.
 CHARA_MATRIX_GET_0020 = Você obteve <color=YELLOW>“Colubrina”</color>.
-CHARA_MATRIX_GET_0030 = Você obteve <color=YELLOW>“Golden Hind”</color>.
+CHARA_MATRIX_GET_0030 = Você obteve <color=YELLOW>“O Corça Dourada”</color>.
 CHARA_MATRIX_GET_0040 = Você obteve <color=YELLOW>“História das armas — Veneno”</color>.
 CHARA_MATRIX_GET_0050 = Você obteve <color=YELLOW>“Floresta de Sherwood”</color>.
 CHARA_MATRIX_GET_0060 = Você obteve <color=YELLOW>“Bandidos justiceiros na história da humanidade”</color>.

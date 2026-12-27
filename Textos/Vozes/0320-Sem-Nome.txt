@@ -1,4 +1,4 @@
-AV_0320_00_0050 = Alvo à vista!
+AV_0320_00_0050 = Alvo na mira!
 AV_0320_00_0051 = Então é aí que está o ponto fraco...!
 AV_0320_00_0052 = Alvo na mira...!
 AV_0320_00_0060 = Vou acabar com todos de uma vez!
@@ -105,7 +105,7 @@ BV_0320_05_0040 = Parece que vai dar um belo trabalho.
 BV_0320_05_0041 = Não baixe a guarda, <honorific m=Mestre f=Mestra>.
 BV_0320_05_0042 = Enfim, um adversário à altura.
 BV_0320_05_0050 = Não se preocupe, estou com você. Não vou deixar que seja o seu fim.
-BV_0320_05_0051 = Hora de recapitular. Lembre-se das batalhas na Arena.
+BV_0320_05_0051 = Hora de recapitular o que aprendeu! Lembre-se das batalhas na Arena.
 BV_0320_05_0060 = Estamos cercados de tentáculos por todos os lados.
 BV_0320_05_0061 = Reduzimos o número deles primeiro. À ceifa, <honorific m=Mestre f=Mestra>!
 BV_0320_05_0070 = Pelo que diz, é um peixe que dispara raios.

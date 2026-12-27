@@ -138,7 +138,7 @@ EVENT_01_05_29_0030 = Não tô poupando nada, não.|Só que, desse jeito, meu po
 EVENT_01_05_29_0040 = Você gastou o <color=RED><ruby=energia mágica>tesouro</ruby></color> naquela invenção, o Shinji the World. Aí só sobrou uma ninharia pra mim.
 EVENT_01_05_29_0050 = V-você tá dizendo que esse fiasco é culpa minha?!
 EVENT_01_05_29_0060 = Eu não disse naaada disso.|Mas, se foi o que você entendeu, é porque a carapuça serviu, né?
-EVENT_01_05_29_0070 = Eu é que tô passando vontade aqui.|Mas não esquenta, docinho.
+EVENT_01_05_29_0070 = Eu é que tô passando vontade aqui.|Mas não esquenta, cherry boy.
 EVENT_01_05_29_0080 = C-calada. Ponha-se no seu lugar, sua pavio curto!|É tudo culpa sua, que faz as coisas de qualquer jeito!
 EVENT_01_05_29_0080_00 = Hum. O bonitão não gostou nada...
 EVENT_01_05_29_0090 = O ataque foi mais forte desta vez. Então foi pra aumentar o poder de fogo do Servo que ele juntou tesouros.

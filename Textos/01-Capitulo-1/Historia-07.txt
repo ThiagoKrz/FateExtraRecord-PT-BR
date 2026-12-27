@@ -3,16 +3,16 @@ EVENT_01_07_02_0010 = Enfim chegou o dia.|Como se sente, Maestro?
 EVENT_01_07_02_0011 = Chegou a hora, <honorific m=Mestre f=Mestra>. Como anda o ânimo pra luta?
 EVENT_01_07_02_0012 = <ruby=Mestre>Meu amo</ruby>, chegou o grande dia.|Como está o ânimo pra Batalha Decisiva?
 EVENT_01_07_02_0020 = Tô com tudo!<Voice=SC_PLYR_EVENT_01_07_02_0020_A>|Pensando bem, não tô no clima...<Voice=SC_PLYR_EVENT_01_07_02_0020_B>
-EVENT_01_07_03_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Ainda mais contra o <color=BLUE>Shinji</color>.<keywait>||Em vez de perder e aturar aquela cara de convencido,|quero dar um banho nele e ver se perde a pose.
+EVENT_01_07_03_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Ainda mais contra o <color=BLUE>Shinji</color>.<keywait>||Em vez de perder e aturar aquela cara de convencido,|quero acabar com ele e fazê-lo provar do próprio veneno.
 EVENT_01_07_03_0020 = Umu, umu. Esse é o espírito!|Vejo que não lhe falta disposição.
-EVENT_01_07_03_0021 = Heh, gostei de ver.|Com essa garra, já temos o bastante.
+EVENT_01_07_03_0021 = Heh, essa não foi uma resposta ruim.|Com essa garra toda, já temos o bastante.
 EVENT_01_07_03_0022 = Assim é que se fala! Um banho só? Cem, mil!|Quero ver esse sujeito coberto de bolhas!
-EVENT_01_07_04_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Só que é contra o <color=BLUE>Shinji</color>.<keywait>||Já decidi lutar, mas daí a dizer|que estou morrendo de vontade...
+EVENT_01_07_04_0010 = Pode ser só um jogo, mas, se vou lutar, quero vencer.|Só que é contra o <color=BLUE>Shinji</color>.<keywait>||Já decidi lutar, mas não dá pra dizer|que estou morrendo de vontade...
 EVENT_01_07_04_0020 = Hum, é mesmo? Pois eu já mal posso esperar|para lutar naquele grande palco.
 EVENT_01_07_04_0021 = Entendo... É a sua primeira Batalha Decisiva.|Normal ficar em dúvida, mas...
 EVENT_01_07_04_0022 = É, empolgação demais às vezes atrapalha.|A gente gasta energia à toa e nada sai direito.|Vai ver é até melhor ir mais de boa.
 EVENT_01_07_05_0010 = Se perdermos, acaba tudo aqui.|Vamos vencer e passar para a próxima rodada!
-EVENT_01_07_05_0011 = Não chegamos até aqui à toa.|Vamos dar tudo o que temos|e fazer nosso velho amigo engolir a pose.
+EVENT_01_07_05_0011 = Não chegamos até aqui à toa.|Vamos dar tudo o que temos|e fazer nosso velho amigo engolir a pose dele.
 EVENT_01_07_05_0012 = De um jeito ou de outro, humilhação se paga em dobro.|Hoje é dia de cozinhar, assar e picar|aquela alga insuportável.
 EVENT_01_07_05_0012_00 = Ah, mas aí vira sopa de missô.|Uma sopa bem ruim...
 EVENT_01_07_05_0020 = <center>Chegou o <color=RED>dia da Batalha Decisiva</color>|<center>da primeira rodada da Guerra do Santo Graal.
@@ -260,7 +260,7 @@ EVENT_01_07_60_0040 = Entendo. Ela é marinheira.|O leme é onde está a essênc
 EVENT_01_07_60_0041 = Entendi. O leme guardava a essência de <color=BLUE>Rider</color>, que comanda o navio.
 EVENT_01_07_60_0042 = Entendi. O segredo de <color=BLUE>Rider</color> como navegante estava no leme, então.
 EVENT_01_07_60_0050 = E agora?! Desse jeito eu perco!|Faz alguma coisa, <color=BLUE>Rider</color>!
-EVENT_01_07_60_0060 = Não perde a cabeça, docinho! Navegar é domar mar revolto.|Vamos nos divertir até o fim!
+EVENT_01_07_60_0060 = Não perde a cabeça, cherry boy! Navegar é domar mar revolto.|Vamos nos divertir até o fim!
 EVENT_01_07_60_0070 = Hunf. Agora acabou a folga deles.|Maestro, que se abra a cortina do último ato!
 EVENT_01_07_60_0071 = Ainda não perdeu a vontade de lutar? Já deve ter saído de muita enrascada... ou melhor, limpado muita mesa de jogo.
 EVENT_01_07_60_0072 = Pois bem. Agora a gente devolve tudo o que eles fizeram. Cem vezes pior!
