@@ -113,7 +113,7 @@ BV_0320_05_0071 = Se ele se cobrir de eletricidade, vai dar trabalho. Vamos acab
 BV_0320_05_0090 = Isso é... o rancor dos inimigos concentrado numa coisa só?
 BV_0320_05_0091 = <honorific m=Mestre f=Mestra>, hora do exorcismo. Vamos dar um fim a essa assombração.
 BV_0320_05_0100 = Análise estrutural... Hmm. Nem a espada nem a armadura parecem esconder truques.
-BV_0320_05_0101 = Vamos, <honorific m=Mestre f=Mestra>. Que vença o mais forte, de frente e sem rodeios.
+BV_0320_05_0101 = Vamos, <honorific m=Mestre f=Mestra>. Que vença o mais forte em um confronto direto!
 BV_0320_05_0110 = “Bebezinho”, é? Será do tipo que cria lacaios?
 BV_0320_05_0111 = Então, <honorific m=Mestre f=Mestra>, como vamos atacar?
 BV_0320_05_0130 = Primeiro nos faz encontrar um ao outro e, bem no fim, tenta nos separar...

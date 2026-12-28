@@ -129,7 +129,7 @@ BATTLE_COMMAND_TEXT_0206 = Receba <color=YELLOW>Barreira</color> +{Num0}. {Passi
 BATTLE_COMMAND_TEXT_0207 = Para cada inimigo com {Passive0}, multiplique o valor desse efeito por {Num0}.
 BATTLE_COMMAND_TEXT_0208 = {Num0} de dano a um inimigo.|Aplique {Passive1} +{Num1}.|Receba {Passive2} +{Num2}.
 BATTLE_COMMAND_TEXT_0209 = Capture o programa do inimigo.
-BATTLE_COMMAND_TEXT_0210 = Destrua o <color=YELLOW>porão</color> do navio.
+BATTLE_COMMAND_TEXT_0210 = Destrua o <color=YELLOW>compartimento de carga</color> do navio.
 BATTLE_COMMAND_TEXT_0211 = Ataque o <color=YELLOW>Mestre</color> a bordo.
 BATTLE_COMMAND_TEXT_0212 = Destrua o <color=YELLOW>canhão</color>.
 BATTLE_COMMAND_TEXT_0213 = Salte para o <color=YELLOW>convés</color>.

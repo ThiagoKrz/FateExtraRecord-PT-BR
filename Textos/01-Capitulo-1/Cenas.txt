@@ -64,7 +64,7 @@ SCENE_01_0380_0030 = vê se fica mais forte do que eu até lá, viu?
 SCENE_01_0380_0040 = É que eu sou pirata. Minha especialidade é atacar navios de guerra.
 SCENE_01_0380_0050 = Lutar com alguém mais fraco do que eu...
 SCENE_01_0380_0060 = ...sempre me deixa meio sem jeito.
-SCENE_01_0380_0070 = A pirata me lança um último sorriso sem graça e desaparece.<keywait>||A primeira pessoa a completar uma volta ao mundo com vida.|A grande navegadora que mudou a história do mundo sorriu com alegria até o fim.<keywait>||E aquele fim tão breve deixou bem claro o que aguardava o <color=BLUE>Shinji</color>.|Um destino do qual não havia como escapar.
+SCENE_01_0380_0070 = A pirata me lança um último sorriso amargo e desaparece.<keywait>||A primeira pessoa a completar uma volta ao mundo com vida.|A grande navegadora que mudou a história do mundo sorriu com alegria até o fim.<keywait>||E aquele fim tão breve deixou bem claro o que aguardava o <color=BLUE>Shinji</color>.|Um destino do qual não havia como escapar.
 SCENE_01_0380_0080 = E-ei! Como assim, vai sumir sem mais nem menos?!
 SCENE_01_0380_0090 = Me ajuda! Não pode me deixar assim!
 SCENE_01_0380_0100 = Ah... Ah, aah...
@@ -88,7 +88,7 @@ SCENE_01_8010_0010 = Está tudo bem?
 SCENE_01_8010_0020 = Não se machucou, certo?
 SCENE_01_8010_0030 = Você não se machucou, né?!
 SCENE_01_9010_0010 = Até que você veio mesmo, em vez de fugir.
-SCENE_01_9010_0020 = Ah, é?
+SCENE_01_9010_0020 = Quem diria...
 SCENE_01_9020_0010 = Hã? Como assim, lutar a sério?
 SCENE_01_9030_0010 = ... Lá vão os dois se cutucar de novo.<keywait>||Dizem que Mestre e Servo são escolhidos pela afinidade entre os dois.<keywait>||Então, para o <color=BLUE>Shinji</color>, a pessoa ideal para lutar a seu lado|deve ser essa mulher cheia de energia.
 SCENE_01_9030_0030 = Ei, para com isso!
@@ -101,7 +101,7 @@ SCENE_01_9040_0032 = Uah!
 SCENE_01_9040_0040 = Ah!
 SCENE_01_9040_0041 = Ah!
 SCENE_01_9040_0042 = Ah!
-SCENE_01_9040_0050 = Vamos zarpar!
+SCENE_01_9040_0050 = Certo, vamos zarpar!
 SCENE_01_9040_0060 = Ah, tá bom!
 SCENE_01_9040_0070 = ... Peraí!
 SCENE_01_9040_0080 = Uaaaaah...!
@@ -109,7 +109,7 @@ SCENE_01_9060_0010 = Hã!
 SCENE_01_9060_0011 = Hã!
 SCENE_01_9060_0012 = Hum!
 SCENE_01_9060_0020 = Ali... Tome isso!
-SCENE_01_9060_0021 = Ali... Hã!
+SCENE_01_9060_0021 = Ali... Hah!
 SCENE_01_9060_0022 = Ali está! Iááá!
 SCENE_01_9070_0010 = Iááá!
 SCENE_01_9070_0011 = Haaa!

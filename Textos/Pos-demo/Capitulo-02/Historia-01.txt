@@ -8,8 +8,8 @@ EVENT_02_01_01_0070 = aprender o curso das estrelas
 EVENT_02_01_01_0080 = e rumar para uma terra cujo nome nem sequer conhece,|talvez...
 EVENT_02_01_01_0090 = No início, ninguém passa de um navegante inexperiente.
 EVENT_02_01_01_0100 = Um ideal sem alicerces jamais alcançará o Santo Graal.
-EVENT_02_01_01_0110 = Acordo.<keywait>||Estou naquele outro mundo que já me é tão familiar. Meu quarto.
-EVENT_02_01_01_0120 = De repente, os acontecimentos de ontem me vêm à mente.<keywait>||O <color=BLUE>Shinji</color> morrendo.|O Shinji implorando pra que eu o salvasse.<keywait>||Sinto na pele.|Eu matei o Shinji.<keywait>||Mesmo depois de uma noite inteira, a sensação continua tão viva quanto antes.
+EVENT_02_01_01_0110 = Eu acordo.<keywait>||Estou naquele outro mundo que já me é tão familiar. No My Room.
+EVENT_02_01_01_0120 = De repente, os acontecimentos de ontem me vêm à mente.<keywait>||O <color=BLUE>Shinji</color> morrendo.|Implorando pra que eu o salvasse.<keywait>||Sinto na pele.|Eu matei ele.<keywait>||Mesmo depois de uma noite inteira, a sensação continua tão viva quanto antes.
 EVENT_02_01_01_0130 = Sinto o corpo pesado.|Mas um novo dia chegou, implacável.<keywait>||Não dá pra passar o resto da vida aqui, olhando pro nada...
 EVENT_02_01_02_0010 = Despertou, Maestro?|Enfim se abrem as cortinas para a segunda rodada.
 EVENT_02_01_02_0011 = Acordou?|Hoje começa a segunda rodada, enfim.
@@ -24,10 +24,10 @@ EVENT_02_01_03_0010 = Entendo. Mas foi você quem venceu a primeira rodada, diss
 EVENT_02_01_03_0011 = Entendo. Mas a realidade é cruel.|Ainda teremos que repetir o mesmo feito mais seis vezes.
 EVENT_02_01_03_0012 = Entendo o que você sente, mas aquele foi o resultado|de uma disputa legítima pela sobrevivência.|Não pode se atormentar com isso pra sempre.
 EVENT_02_01_04_0010 = Entendo. Nesse caso,|erga a cabeça, nem que seja um pouco.|Foi você quem venceu a primeira rodada, não há dúvida disso!
-EVENT_02_01_04_0011 = Entendo. Espero que não esteja|só tentando parecer forte.
+EVENT_02_01_04_0011 = Entendo. Espero que não esteja só tentando parecer forte.
 EVENT_02_01_04_0012 = Hummm... É o que você sente mesmo?|Parece que tá se forçando um pouquinho...
 EVENT_02_01_05_0010 = Hum... Entendo que ainda não tenha posto os sentimentos em ordem,|mas foi você quem venceu a primeira rodada, sem sombra de dúvida.|Erga um pouco mais a cabeça.
-EVENT_02_01_05_0011 = Francamente. Se nem os próprios sentimentos entende,|o caso é grave.|Você tem todo o direito de se orgulhar de ter vencido a primeira rodada, sabia?
+EVENT_02_01_05_0011 = Francamente. Se nem os próprios sentimentos entende,|o caso é grave. Você tem todo o direito de se orgulhar de ter vencido a primeira rodada, sabia?
 EVENT_02_01_05_0012 = Não é fácil aceitar o que aconteceu.|Mas, por favor, só não se arrependa a ponto|de querer voltar atrás.
 EVENT_02_01_06_0010 = É bom chorar pelos mortos. Mas não se pode parar.|Para sobreviver,|a única saída é seguir em frente.
 EVENT_02_01_06_0011 = É bom chorar pelos mortos.|Mas imagino que não pretenda se juntar a eles.

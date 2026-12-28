@@ -64,7 +64,7 @@ EVENT_01_03_12_0030 = É como uma recriação mitológica do Mar da|Tranquilidad
 EVENT_01_03_12_0040 = Até que tiveram estilo. O mar é mesmo um ótimo tema.|Capricharam nesse jogo, hein?
 EVENT_01_03_12_0050 = Você anda todo contente de uns dias pra cá.|Pelo jeito, tirou a sorte grande na hora de invocar seu Servo.
 EVENT_01_03_12_0060 = Aham. No começo, pensei que uma <color=RED>Rider</color> fosse de segunda categoria, mas até que é um Servo e tanto.
-EVENT_01_03_12_0070 = Você já me deu um banho de água fria em outras ocasiões, mas desta vez sou eu que vou ganhar, viu?
+EVENT_01_03_12_0070 = Você já me passou a perna em outras ocasiões, mas desta vez sou eu que vou ganhar, viu?
 EVENT_01_03_12_0080 = Eu e ela somos simplesmente invencíveis.|Nem que você plante bananeira vai conseguir chegar aos nossos pés.
 EVENT_01_03_12_0090 = Ah, é? Então o seu Servo é Rider?
 EVENT_01_03_12_0100 = Passando informações sobre o seu Servo pro inimigo...|Você tá bem confiante, hein, <color=BLUE>Matou-kun</color>?

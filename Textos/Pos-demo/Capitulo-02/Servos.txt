@@ -269,7 +269,7 @@ SERVANT_FAV_0010_0192_02_64 =
 SERVANT_FAV_0010_0192_02_65 =
 SERVANT_FAV_0010_0192_02_66 =
 SERVANT_MR_0003_0010 = Também sou adulta, ora.|Não pretendo fazer tanto drama.
-SERVANT_MR_0003_0011 = Parece que já se acostumou um pouco a lutar.|Mas, deixando de lado a qualidade dos seus Circuitos Mágicos,|em quantidade você está em absoluta desvantagem.
+SERVANT_MR_0003_0011 = Parece que já se acostumou um pouco a lutar. Mas, deixando de lado a qualidade dos seus Circuitos Mágicos, em quantidade <honorific m=alguém como você estará f=a senhorita está> em absoluta desvantagem.
 SERVANT_MR_0003_0012 = Opa! Logo eu,|esqueci de dar os parabéns numa hora dessas.
 SERVANT_MR_0003_0020 = Mas pense bem. Não estou pedindo um luxo extravagante,|mas não há como dar um jeito nessa falta de graça do quarto?
 SERVANT_MR_0003_0021 = Quando enfrentar outros Mestres,|se a disputa se resumir à força bruta, vão levar a melhor.

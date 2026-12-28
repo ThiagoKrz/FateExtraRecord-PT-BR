@@ -130,7 +130,7 @@ EVENT_01_05_28_0111_00 = Hum. Pelo visto, <color=BLUE>Matou Shinji</color> não 
 EVENT_01_05_28_0112 = Isso é o que eu devia dizer!|Se quer brigar, vou picar você bem fininho|e fazer salada de algas!
 EVENT_01_05_28_0112_00 = Hummm. Pelo visto, o papai daqueles Cabeças de Alga em miniatura que não param de se multiplicar não gostou nada...
 EVENT_01_05_28_0120 = Ei, <color=BLUE>Rider</color>, vê se não pega leve dessa vez, hein?|Acaba com isso aqui e agora!
-EVENT_01_05_28_0130 = Mantenha a proa firme!|Navegaremos junto à maré, não é, <color=BLUE>Shinji</color>!
+EVENT_01_05_28_0130 = A toda velocidade!|Navegaremos junto à maré, não é, <color=BLUE>Shinji</color>!
 EVENT_01_05_28_0140 = Beleza. Vou fazer valer o que você me paga.|Só não me venha com pouca munição, hein?!
 EVENT_01_05_29_0010 = <color=BLUE>Rider</color>, que ataque foi esse?|Não me diz que tá pegando leve!
 EVENT_01_05_29_0020 = Eu não falei que era pra acabar com isso aqui?|Nada de se poupar, hein?
