@@ -1,10 +1,10 @@
 EVENT_02_01_01_0010 = Uma viagem sem destino.
-EVENT_02_01_01_0020 = Uma travessia sem carta náutica.
+EVENT_02_01_01_0020 = Uma navegação sem carta náutica.
 EVENT_02_01_01_0030 = Ao fim de tanto vagar à deriva,
-EVENT_02_01_01_0040 = você se perderá e terá uma morte miserável, à míngua de comida.
+EVENT_02_01_01_0040 = você se perderá e terá uma morte miserável, à escassez de comida.
 EVENT_02_01_01_0050 = ...Mas...
 EVENT_02_01_01_0060 = Se você se agarrar à vida, comer dos peixes,
-EVENT_02_01_01_0070 = aprender o curso das estrelas
+EVENT_02_01_01_0070 = memorizar o curso das estrelas
 EVENT_02_01_01_0080 = e rumar para uma terra cujo nome nem sequer conhece,|talvez...
 EVENT_02_01_01_0090 = No início, ninguém passa de um navegante inexperiente.
 EVENT_02_01_01_0100 = Um ideal sem alicerces jamais alcançará o Santo Graal.
