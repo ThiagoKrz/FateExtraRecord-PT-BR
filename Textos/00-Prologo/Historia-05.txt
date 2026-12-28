@@ -277,7 +277,7 @@ EVENT_00_05_47_0011 = Ora, ora. Você não sabe mentir.|Com os inimigos, faça c
 EVENT_00_05_47_0012 = Não, não. Quem vai junto é a minha pessoa.|Afinal, o Mestre aqui é o <ruby=você>meu amo</ruby>.|Eu vou porque o meu papel é de prestar suporte.
 EVENT_00_05_48_0010 = Aquele tal de <color=BLUE>Kotomine</color> há de ser o chefe da administração. Por que não perguntar a ele sobre a sua memória?
 EVENT_00_05_48_0011 = Aquele padre, <color=BLUE>Kotomine</color>, disse que é o supervisor da|Guerra do Santo Graal. Quer ir cobrar dele uma explicação sobre a sua memória?
-EVENT_00_05_48_0012 = Sendo assim, vamos até aquele padre de todo complicado e,|com toda a calma e serenidade, fazer uma reclamação.
+EVENT_00_05_48_0012 = Sendo assim, vamos até aquele padre todo complicado e,|com toda a calma e serenidade, fazer uma reclamação.
 EVENT_00_05_49_0010 = Ora, é você.|Em que posso ajudar?
 EVENT_00_05_49_0020 = Não recuperei minhas lembranças<Voice=SC_PLYR_EVENT_00_05_49_0020_A>|Onde estou?<Voice=SC_PLYR_EVENT_00_05_49_0020_B>|Quem sou eu?<Voice=SC_PLYR_EVENT_00_05_49_0020_C>
 EVENT_00_05_50_0010 = ... Hum. Então houve uma falha na devolução|das suas lembranças?
