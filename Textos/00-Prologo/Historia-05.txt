@@ -99,9 +99,9 @@ EVENT_00_05_13_0080 = Organização?<Voice=SC_PLYR_EVENT_00_05_13_0080_A>|Por co
 EVENT_00_05_14_0010 = Ah! Então é esse o famoso truque oriental? Mas ao invés de cortar a barriga, está cortando o assunto! A luta já começou e você não vai soltar nem uma informação, certo?
 EVENT_00_05_14_0020 = Pra falar a verdade, faço parte de certa organização|de um certo país. Mas parece que todos os meus colegas que entraram comigo foram eliminados...
 EVENT_00_05_14_0030 = Paciência! Para que minha gloriosa pátria restaure a Justiça, eu mesmo conquistarei o Santo Graal, sozinho!
-EVENT_00_05_14_0040 = Convém que você também saiba. Quem usa um <color=RED>traje preto</color> como o meu é um <color=RED>NPC da administração</color> desta Guerra do Santo Graal.
+EVENT_00_05_14_0040 = Convém que você também saiba. Quem usa um <color=RED>hábito preto</color> como o meu é um <color=RED>NPC da administração</color> desta Guerra do Santo Graal.
 EVENT_00_05_14_0050 = Se falar com eles, vão explicar|como funciona o sistema e quais são as regras.|Procure um deles se tiver algum problema.
-EVENT_00_05_15_0010 = Convém que você também saiba. Quem usa um <color=RED>traje preto</color> como o meu é um <color=RED>NPC da administração</color> desta Guerra do Santo Graal.
+EVENT_00_05_15_0010 = Convém que você também saiba. Quem usa um <color=RED>hábito preto</color> como o meu é um <color=RED>NPC da administração</color> desta Guerra do Santo Graal.
 EVENT_00_05_15_0020 = Se falar com eles, vão explicar|como funciona o sistema e quais são as regras.|Procure um deles se tiver algum problema.
 EVENT_00_05_16_0010 = Ué? Eu conheço você das preliminares, né?|Olha só, conseguiu mesmo chegar à fase principal!
 EVENT_00_05_16_0020 = Naquela hora você tava tão em pânico|que eu jurava que não ia passar das preliminares.
