@@ -176,26 +176,26 @@ EVENT_00_04_51_0021 = Ora, não precisa se cobrar tanto.|Com <honorific m=um Mes
 EVENT_00_04_51_0022 = Ah, mas não precisa ficar com os nervos à flor da pele!|<honorific m=Mestre f=Mestra>, por favor, relaxe e me diga como devo lutar.
 EVENT_00_04_51_0030 = Vamos à luta, <color=RED><honorific m=Mestre f=Mestra></color>!
 EVENT_00_04_51_0031 = Já estou acostumado a ficar com a pior parte.|Por ora, use esse poder como bem entender.
-EVENT_00_04_51_0032 = Aquele boneco esquisito?|Vou varrê-lo da face da Terra sem deixar nem um grão de poeira!
+EVENT_00_04_51_0032 = Aqueles bonecos esquisitos,|a minha pessoa vai varrer da face da Terra|sem deixar nem um grãozinho de poeira!
 EVENT_00_04_52_0010 = Umu! Tem talento.|E como é agradável a sua energia mágica!
 EVENT_00_04_52_0011 = Hum, até que não é ruim.|Parece que a sua energia mágica combina bem comigo.
-EVENT_00_04_52_0012 = Aaaah! Que maravilha!|A sua energia mágica combina direitinho com a minha pessoa!
+EVENT_00_04_52_0012 = Kyaaaa! Ai, que maravilha!|E a sua energia mágica ainda combina direitinho com a minha pessoa!
 EVENT_00_04_52_0020 = Mas que boneco insolente! Ousar me ferir!
 EVENT_00_04_52_0021 = Bem... Já está ficando feio pra mim|continuar levando golpes de um boneco daqueles.
-EVENT_00_04_52_0022 = Mas veja bem.|Ficar apanhando de um boneco tão feio é que é feio de verdade, sabe?
+EVENT_00_04_52_0022 = Mesmo assim...|Deixar esses bonecos feios baterem na gente o quanto quiserem não é bem o que eu chamaria de fazer bonito.
 EVENT_00_04_52_0030 = E então? Que tal nos defendermos do próximo ataque deles?
 EVENT_00_04_52_0031 = O que acha de tentarmos nos defender do próximo ataque deles?
-EVENT_00_04_52_0032 = O que me diz?|Vamos tentar nos defender do próximo ataque do inimigo?
+EVENT_00_04_52_0032 = Você não concorda comigo?|No próximo ataque dos nossos inimigos, que tal a gente|se defender?
 EVENT_00_04_53_0010 = Heh. Quando me dedico à defesa, um ataque desses é como uma brisa a me acariciar o rosto.
 EVENT_00_04_53_0011 = Boa decisão. Nem sempre adianta só atacar.|Às vezes é preciso se defender.|Dê as ordens conforme o rumo da luta.
-EVENT_00_04_53_0012 = Mandou bem!|Quando eu apanho, também dói, viu?|Lembre a minha pessoa de se defender também, tá?
+EVENT_00_04_53_0012 = Nota dez, meu amo!|Quando a minha pessoa leva uma dessas, também dói,|então não esqueça da defesa na hora de dar as ordens, tá?
 EVENT_00_04_53_0020 = Hehe, muito bem. Estou de excelente humor.|Já que me animei, vou lhe mostrar minha dança das rosas!
 EVENT_00_04_53_0020_00 = Amo tudo o que é belo. As rosas, em especial, me arrebatam e me dão força. Concedo-lhe uma Rosa. Experimente usá-la.
 EVENT_00_04_53_0021 = Muito bem. Agora vamos ver se você entende um pouco melhor como tirar proveito de um Servo como eu.
 EVENT_00_04_53_0021_00 = À medida que a batalha avança, posso criar armas poderosas. Escolha outras ações até o momento chegar.
 EVENT_00_04_53_0021_01 = Trace, on. Pronto. Com a energia mágica que preparei, consegui criar uma arma.
 EVENT_00_04_53_0021_02 = A arma que surge varia a cada vez. Pode dar um pouco de trabalho, mas procure usar a arma certa para cada situação.
-EVENT_00_04_53_0022 = Pois bem! Se eu continuar tão sem graça,|daqui a pouco você volta pra tela de seleção de Servo.|Está na hora de mostrar do que sou capaz!
+EVENT_00_04_53_0022 = Muito que bem! Se eu continuar tão sem graça,|daqui a pouco você volta pra tela de seleção de Servo.|Está na hora de mostrar do que sou capaz!
 EVENT_00_04_53_0022_00 = A minha pessoa acumula energia mágica a cada ação. E no fim, bum! Posso usar meu golpe especial! Experimente me dar uma ordem agora mesmo!
 EVENT_00_04_53_0022_01 = Energia mágica no máximo! Estou com vontade de fazer um estrago e tanto! Pode dar a ordem, sem cerimônia!
 EVENT_00_04_54_0010 = Nada mal. Aliás, muito bem!|Já está pegando o jeito de lutar, não é?
@@ -203,9 +203,9 @@ EVENT_00_04_54_0011 = Ótimo. Você está pegando o jeito. Continue assim.
 EVENT_00_04_54_0012 = E então? O que acha?|"Ainda bem que escolhi você!"? A minha pessoa te fez pensar assim?
 EVENT_00_04_54_0020 = Pois bem, <honorific m=Mestre f=Mestra>. De agora em diante, dê as ordens que desejar.|Sob sua regência, dançarei com toda a graça!
 EVENT_00_04_54_0021 = Então, <honorific m=Mestre f=Mestra>, de agora em diante, dê as ordens que quiser. Como seu Servo, vou obedecer.
-EVENT_00_04_54_0022 = Por fim, só mais um detalhe do meu manual de instruções.|É que a minha pessoa tem o pavio um tantinho curto.|Se puder se lembrar disso também...
-EVENT_00_04_54_0022_00 = Ué, ué? Ficou com um pouquinho de medo?|Cabe à minha pessoa proteger o meu amo com a própria vida.|Toda essa raiva é pro inimigo, viu? Pode ficar em paz!
-EVENT_00_04_54_0022_01 = Pois bem, a minha pessoa já vai fechar o biquinho.|Daqui pra frente, <ruby=Mestre>meu amo</ruby>, dê as ordens que quiser, como bem entender!
+EVENT_00_04_54_0022 = Pra terminar, só mais um detalhe do meu manual de instruções.|É que a minha pessoa tem o paviozinho um pouco curto.|Se puder se lembrar disso também...
+EVENT_00_04_54_0022_00 = Ora, ora? Ficou com um pouquinho de medo, é?|Cabe à minha pessoa proteger o meu amo com a própria vida.|Toda essa raiva é pro inimigo, viu? Não se preocupe!
+EVENT_00_04_54_0022_01 = Pois bem, a minha pessoa já vai fechar o biquinho.|Daqui pra frente, <ruby=Mestre>meu amo</ruby>, dê as ordens que quiser, do jeito que quiser!
 EVENT_00_04_55_0010 = Nada mal o seu comando. Para uma primeira batalha, saiu-se muito bem.
 EVENT_00_04_55_0011 = <color=RED><honorific m=Mestre f=Mestra></color>, suas ordens até que foram boas.|Digamos que passou por um triz.
 EVENT_00_04_55_0012 = <ruby=Mestre>Meu amo</ruby>! Que estratégia brilhante!|Graças a você, venci com só uns 5% da minha força.|Nota dez com estrelinha e direito a um beijinho!
@@ -216,7 +216,7 @@ EVENT_00_04_55_0030 = ... Pois bem.|Basta mostrar meu verdadeiro valor na fase p
 EVENT_00_04_55_0031 = 0.3
 EVENT_00_04_55_0040 = Vamos, <honorific m=Mestre f=Mestra>. Que tipo de pessoa terá me invocado?|Quando chegarmos ao local da fase principal, quero ouvir tudo a seu respeito.
 EVENT_00_04_55_0041 = Vamos, <honorific m=Mestre f=Mestra>? Quando chegarmos ao local da fase principal, me conte com calma que tipo de <honorific m=jovem você, o meu Mestre, f=senhorita você, a minha Mestra> é.
-EVENT_00_04_55_0042 = Pois então, vamos indo, <ruby=Mestre>meu amo</ruby>.|A minha pessoa adoraria saber mais a respeito desse meu amo...|Na fase principal, me conte tudinho, com toda calma.
+EVENT_00_04_55_0042 = Pois então, vamos indo, <ruby=Mestre>meu amo</ruby>.|A minha pessoa adoraria saber mais a respeito desse meu amo.|Na fase principal, me conte tudinho, com toda calma.
 EVENT_00_04_55_0042_00 = A mulher de orelhas e cauda estranhas que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa... Mas mal consegui assimilar as palavras.
 EVENT_00_04_55_0050 = A garota que me ajudou desaparece junto com a luz.<keywait>||Parece que ela disse alguma coisa...|Mas mal consegui ouvir sua voz.
 EVENT_00_04_55_0051 = O rapaz que me ajudou desaparece junto com a luz.<keywait>||Parece que ele disse alguma coisa... Mas mal consegui ouvir sua voz.
