@@ -1,22 +1,22 @@
 AV_0330_01_0010 = Lá vou eu!
 AV_0330_01_0011 = Achou que tinha acabado, foi?
-AV_0330_01_0012 = Agora eu embalei!
-AV_0330_01_0020 = Pra fechar!|Chute dos Cem Golpes!
+AV_0330_01_0012 = Agora eu me animei!
+AV_0330_01_0020 = Pra fechar!|Rajada de Cem Chutes!
 AV_0330_01_0021 = Uááá!|Atatatatatá!
 AV_0330_01_0022 = Antes de soltar a mão,|eu solto o pé!
-AV_0330_01_0030 = Lá vai! Chute da rapooosa!|Castigo dado! ♡
-AV_0330_01_0031 = Vou mostrar o meu amor!|Viu direitinho?
+AV_0330_01_0030 = Lá vai! Chute da Rapooosa!|Justiça feita ♡
+AV_0330_01_0031 = O amor da minha pessoa! Veja só!|Viu direitinho?
 AV_0330_01_0032 = On! Abiraunken! Sowaka!
 AV_0330_02_0010 = Toma!
 AV_0330_02_0011 = Vou caprichar na maldição! ♡
 AV_0330_02_0012 = Aqui, pode pegar! ♡
-AV_0330_02_0020 = Passagem pro inferno garantida! ♡
+AV_0330_02_0020 = Passagem pro inferno garantida ♡
 AV_0330_02_0021 = ...Isso vai doer, viu?
 AV_0330_02_0022 = On kakaka sanmaei sowaka!
 AV_0330_02_0030 = Nada de fazer arte!
-AV_0330_02_0031 = Com licença! ♡
+AV_0330_02_0031 = Com a sua licença ♡
 AV_0330_02_0032 = Derreta-se por mim.
-AV_0330_02_0040 = Será que não gosta de frio?
+AV_0330_02_0040 = Não gosta de um friozinho?
 AV_0330_02_0041 = Congele pra mim, tá? ♡
 AV_0330_02_0042 = Vamos, <ruby=Mestre>meu amo</ruby>, pra um lugar quentinho...!
 AV_0330_02_0050 = Mas como queima bem, hein? ♪
@@ -26,7 +26,7 @@ AV_0330_02_0060 = Cuidado com as rajadas de veeento! ♪
 AV_0330_02_0061 = Olha só, olha só!
 AV_0330_02_0062 = Ar comprimido, torne-se lâmina!
 AV_0330_02_0070 = Lá vou eu...|Prontinho, uma estátua! ♪
-AV_0330_02_0071 = Tudo o que há entre o céu e a terra...|Congele!
+AV_0330_02_0071 = Que tudo entre o céu e a terra...|Congele!
 AV_0330_02_0072 = Com licença...|Céu de Gelo, despedace-se!
 AV_0330_02_0080 = Toma essa!|Vai pegaaar fogo!
 AV_0330_02_0081 = Cuidado, hein!|Opa, agora já foi. ♪
@@ -42,10 +42,10 @@ AV_0330_03_0022 = Pronto, agora não dói mais! ♪
 AV_0330_03_0030 = Espíritos impetuosos, reúnam-se aqui!
 AV_0330_03_0031 = Tudo nos conformes... ♡
 AV_0330_03_0032 = Agora dá pra fazer isso, aquilo e muito mais! ♪
-AV_0330_03_0040 = Vou mostrar do que sou capaz!
+AV_0330_03_0040 = Agora a minha pessoa vai mostrar do que é capaz!
 AV_0330_03_0041 = Trate de se arrepender, viu?
 AV_0330_03_0042 = Uma voltinha e lá pra cima!
-AV_0330_04_0010 = Aaaai, que medo, que medo!
+AV_0330_04_0010 = Ui, que medo, que medo.
 AV_0330_04_0011 = Mas é claro!
 AV_0330_04_0012 = Que a força da proteção circule!
 AV_0330_05_0010 = Por trás da grande rocha,|há uma gruta que a luz esqueceu.
@@ -55,7 +55,7 @@ AV_0330_05_0021 = On basara Dakini un hatta...|Floresça, Higanbana Sesshōseki!
 AV_0330_05_0030 = Vento dos céus, ruja, enfureça-se!
 AV_0330_05_0031 = Tempestade que dissipa a impureza... Rasgue o céu e a terra!
 AV_0330_05_0040 = Se a impureza se acumula, com a chama hei de aplacá-la.
-AV_0330_05_0041 = Que ecoe o rugido dos oito trovões e se ergam pilares de fogo.
+AV_0330_05_0041 = Rujam os Oito Trovões, erga-se um pilar de fogo.
 AV_0330_05_0050 = Agora, espírito, sossegue e sele-se no silêncio do gelo.
 AV_0330_05_0051 = Frio implacável dos céus, torne-se uma presa branca!
 AV_0330_10_0000 = Do fundo da Gruta Celeste, um presságio ofuscante.|O que o espelho reflete não tem escapatória!!|...E por aqui me despeço. ♡
@@ -85,15 +85,15 @@ BV_0330_00_0062 = Obrigadinha! ♪
 BV_0330_00_0063 = Vou me esforçar mais e mais!
 BV_0330_00_0064 = Seu carinho me toca o coração, <ruby=Mestre>meu amo</ruby>...!
 BV_0330_00_0070 = Ora!|Que pose imponente...!
-BV_0330_00_0071 = Espera aí...|Foi por mim?!
+BV_0330_00_0071 = Não me diga...|Foi pela minha pessoa?!
 BV_0330_00_0072 = Esse é o <ruby=Mestre>meu amo</ruby>! Que maravilha!
 BV_0330_01_0000 = Chegamos ao fim.|Vamos, <ruby=Mestre>meu amo</ruby>, dê a ordem.
 BV_0330_02_0000 = <ruby=Mestre>Meu amo</ruby>, é hora da arma secreta.
 BV_0330_03_0010 = Próximo da fila! ♪
 BV_0330_03_0011 = Castigo divino, na hora!
-BV_0330_03_0012 = Estou brilhando?
+BV_0330_03_0012 = A minha pessoa tá brilhando?
 BV_0330_03_0013 = Que perda de tempo.
-BV_0330_03_0020 = O que foi?|Ficou me admirando... Aaaai! ♪
+BV_0330_03_0020 = O que houve?|Se distraiu admirando a minha pessoa... Nyaaa ♪
 BV_0330_03_0021 = Até em dúvida você é um encanto!
 BV_0330_03_0022 = Eu espero. Quanto tempo for! Onde for!
 BV_0330_04_0010 = A vida dos humanos é mesmo passageira, né?
@@ -149,18 +149,18 @@ BV_0330_06_0031 = Foi por pouco! Baixar a guarda é um perigo.
 BV_0330_06_0032 = E-essa foi difícil, hein...?
 BV_0330_06_0033 = Eca... Sujei minha cauda...
 BV_0330_06_0040 = Belas ordens! Foi a vitória do nosso amor, <ruby=Mestre>meu amo</ruby>!
-BV_0330_06_0050 = Hehehe, agora entendeu?|Eu até que me saio bem contra uma multidão. ♡
+BV_0330_06_0050 = Hehehe, agora entendeu?|A minha pessoa dá conta até de uma multidão ♡
 BV_0330_06_0060 = Que medo daqueles raios, hein? Sapecaram um pouquinho o meu pelo fofinho, meu orgulho e alegria.
 BV_0330_06_0070 = Nem Susanoo faria melhor! Derrubamos um monstro e ainda resgatamos a princesa com estilo!
 BV_0330_06_0080 = Foi pro além pelas próprias garras! Belo exorcismo, <ruby=Mestre>meu amo</ruby>! ♪
 BV_0330_06_0090 = Quem mandou apelar pra truquezinhos? A esperteza foi tanta que virou contra você!
 BV_0330_06_0100 = Entregar assim o ponto fraco de quem pôs vocês no mundo... Estão na fase da rebeldia, hein?
-BV_0330_06_0110 = E aí, gostou da nossa sintonia? Nada de ciúmes, viu?
+BV_0330_06_0110 = Viu só a sintonia entre a minha pessoa e o meu amo? Nada de ciúme, tá?
 BV_0330_06_0120 = Uma gentileza merece outra. Mas dispenso gente suspeita de óculos escuros.
-BV_0330_06_0130 = Passamos em tudo! Sempre confiei em você, meu amo!
-BV_0330_06_0140 = Obrigada, <ruby=Mestre>meu amo</ruby>. A Tamamo... é mesmo uma felizarda.
+BV_0330_06_0130 = Vencemos todas as provações! A minha pessoa acreditou no meu amo!
+BV_0330_06_0140 = Obrigada, <ruby=Mestre>meu amo</ruby>. A Tamamo... é uma mulher de sorte.
 BV_0330_07_0010 = Vamos testar na próxima vítima! ♡
-BV_0330_07_0011 = Isso... pra mim?|Q-que emoção!
+BV_0330_07_0011 = Isso é pra minha pessoa...?|Q-que emoção!
 BV_0330_07_0012 = Deve ser coisa boa.|Foi o <ruby=Mestre>meu amo</ruby> que escolheu.
 BV_0330_07_0020 = Até me arrepio de ver você crescer assim!
 BV_0330_07_0021 = Ahhh, é de se apaixonar.
