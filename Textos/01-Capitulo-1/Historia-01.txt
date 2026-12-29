@@ -524,8 +524,8 @@ EVENT_01_01_80_0040 = Você é <honorific m=um mago f=uma maga>, eu sou o mais p
 EVENT_01_01_80_0041 = Não tenho dúvida de que vale a pena|lutar pelo Santo Graal que buscamos.|Por ora, basta se lembrar disso.
 EVENT_01_01_80_0050 = <honorific m=Mestre f=Mestra>... não, Maestro.|Jamais permitirei que se arrependa de ter firmado um contrato comigo.
 EVENT_01_01_80_0051 = <honorific m=Mestre f=Mestra>, deve ser difícil lutar sem memória.|Imagino que também tenha receio|do que vem pela frente, mas...
-EVENT_01_01_80_0052 = <ruby=Mestre>Meu amo</ruby>, quando falei aquilo, talvez eu tenha dado a entender|que queria manter certa distância de você, mas...
+EVENT_01_01_80_0052 = <ruby=Mestre>Meu amo</ruby>, quando falei aquilo, talvez tenha dado a entender|que queria manter certa distância de você, mas...
 EVENT_01_01_80_0060 = Vençamos <honorific m=juntos f=juntas> esta Guerra do Santo Graal e tomemos o Santo Graal com as próprias mãos!
 EVENT_01_01_80_0061 = Se não tem lembranças, podemos criar algumas juntos.|Estarei ao seu lado até o último instante.
-EVENT_01_01_80_0062 = Quando eu disse ontem que gosto de você, eu não estava mentindo.
+EVENT_01_01_80_0062 = Quando disse ontem que gosto de você, não estava mentindo.
 EVENT_01_01_80_0072 = Com o poder do meu amor, a minha pessoa promete|guiar o meu amo até o Santo Graal.|Então me deixa ficar do seu ladinho até o fim, tá?
