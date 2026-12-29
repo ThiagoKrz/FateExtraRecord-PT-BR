@@ -29,7 +29,7 @@ EVENT_01_01_04_0021_01 = Também vou fazer o possível para aliviar|sua preocupa
 EVENT_01_01_04_0022 = Sou a parceira que o destino reservou pra você, meu amo...|Ainda ontem a gente jurou e tornou a jurar que ia passar a vida a dois, lembra?... Espiadinha.
 EVENT_01_01_05_0010 = Já que atendi à sua invocação,|quero conquistar o Santo Graal a seu lado.
 EVENT_01_01_05_0011 = Você e eu temos o mesmo objetivo. Vencer juntos e conquistar o Santo Graal.
-EVENT_01_01_05_0012 = A minha pessoa e o <ruby=Mestre>meu amo</ruby> têm o mesmo objetivo.|Ou seja, unir nossos corações—quer dizer,|unir nossas forças, vencer em batalha e conquistar o Santo Graal...
+EVENT_01_01_05_0012 = A minha pessoa e o <ruby=Mestre>meu amo</ruby> têm o mesmo objetivo.|Ou seja, unir nossos corações, quer dizer,|unir nossas forças, vencer em batalha e conquistar o Santo Graal...
 EVENT_01_01_05_0020 = Para tanto, primeiro terá de aprender o básico|de como agir nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021 = Para isso, primeiro você precisa aprender|a se virar nesta Guerra do Santo Graal.
 EVENT_01_01_05_0021_00 = Não dá pra começar sem saber contra quem vamos lutar. Vamos começar indo até o salão.
@@ -98,7 +98,7 @@ EVENT_01_01_12_0071 = Depois explico em detalhes, mas esta Guerra|do Santo Graal
 EVENT_01_01_12_0072 = Depois eu explico direitinho, mas a Guerra do Santo Graal|também é uma <color=RED>guerra de informação</color>.|Ou seja, é superimportante reunir informações sobre o inimigo!
 EVENT_01_01_12_0080 = Antes de irmos à tal Arena, que tal percorrer estas instalações e reunir <color=RED>todas as informações</color>|<color=RED>que pudermos obter hoje</color>?
 EVENT_01_01_12_0081 = Antes de entrar na Arena, vamos dar uma volta pela|igreja e reunir <color=RED>todas as informações que pudermos obter hoje</color>?
-EVENT_01_01_12_0082 = Então, que tal a gente dar uma volta pela igreja antes de entrar na Arena e reunir <color=RED>todas as informações</color>|<color=RED>que conseguir hoje</color>?
+EVENT_01_01_12_0082 = E então, o que me diz?|Antes de entrar na Arena, que tal dar uma volta pela igreja|e reunir <color=RED>as informações que a gente conseguir hoje</color>?
 EVENT_01_01_13_0010 = Ah, é você...
 EVENT_01_01_13_0020 = Eu vi, hein? Seu <color=RED>adversário</color> na primeira rodada|é o <color=BLUE>Matou-kun</color>?|Você deu azar logo na primeira rodada.
 EVENT_01_01_13_0030 = Pode não parecer, mas ele é um hacker de primeira,|um dos favoritos ao título.|Vai ter que dar tudo de si pra não ficar pra trás.
@@ -160,11 +160,11 @@ EVENT_01_01_31_0060 = ............
 EVENT_01_01_31_0070 = ... A-ah, é mesmo! Se você ainda não sabe bem|o que fazer na Guerra do Santo Graal,|que tal pedir uma explicação?
 EVENT_01_01_31_0080 = Aquele padre suspeito tá <color=RED>bem em frente</color>|<color=RED>à porta da capela</color>.|Se tiver um tempinho, vai falar com ele.
 EVENT_01_01_32_0010 = Pode não parecer, mas o <color=BLUE>Matou Shinji</color> é um <color=RED>hacker e tanto</color>.|Até que ele é bem conhecido no meio.
-EVENT_01_01_32_0012 = Como hoje é só o primeiro dia,|acho que já reunimos informações suficientes.
+EVENT_01_01_32_0012 = Como hoje é só o primeiro dia,|acho que já reunimos informações suficientes, né?
 EVENT_01_01_32_0020 = Imagino que você tenha um monte de preocupações,|mas, se não ganhar, só vai morrer, ué.|Bom, se não quiser morrer, dá o seu melhor!
 EVENT_01_01_32_0020_00 = Umu. Creio que já reunimos|informações suficientes.
 EVENT_01_01_32_0020_01 = Pois bem.|A entrada da Arena há de estar por aqui...
-EVENT_01_01_32_0022 = Bom, a entrada da Arena deve ficar por aqui...
+EVENT_01_01_32_0022 = Vejamos. Em algum lugar por aqui|deve ter uma entrada pra Arena...
 EVENT_01_01_33_0010 = No anúncio de há pouco, expliquei o andamento|e as regras da Guerra do Santo Graal,|mas aquilo foi apenas um resumo.
 EVENT_01_01_33_0020 = Se quiser conhecer os detalhes,|posso lhe dar uma explicação mais completa.
 EVENT_01_01_33_0030 = Bem, é apenas uma “explicação” longa e enfadonha.|Se perder o interesse no meio do caminho,|não precisa continuar prestando atenção.
