@@ -347,19 +347,19 @@ EVENT_00_05_59_0021 = Mas, <honorific m=Mestre f=Mestra>, não estávamos a cami
 EVENT_00_05_59_0022 = Então, como vai ser?|Vamos até esse tal de "<color=RED>My Room</color>"?
 EVENT_00_05_60_0010 = Hum. E eu que vim com o coração aos saltos...|Que aposentos sem graça!
 EVENT_00_05_60_0011 = Que quarto desolador. Talvez faça falta uma coisa ou outra, mas ainda não estamos em posição de exigir luxo.
-EVENT_00_05_60_0012 = Então este é o tal do My Room...|Esse quarto é a própria definição de sem graça, hein?|Seria uma solitária ou algo assim?
+EVENT_00_05_60_0012 = Então este é o tal do My Room...|Credo, sem graça, pelo menos é a impressão que passa, né?|Seria uma solitária ou algo assim?
 EVENT_00_05_60_0020 = Bem, há certo encanto nisso.|Quanto mais sóbrio o quarto, maior o prazer de decorá-lo.|Hei de tingir estes aposentos com as minhas cores!
 EVENT_00_05_60_0021 = Seria bom se continuássemos vencendo|até nos apegarmos a este quarto miserável,|não acha, <honorific m=Mestre f=Mestra>?
-EVENT_00_05_60_0022 = É aqui que a minha pessoa vai cultivar o nosso amor!|Agora, vá decorando esse quarto tão, mas tão sem graça do jeitinho que o <ruby=Mestre>meu amo</ruby> gosta!
+EVENT_00_05_60_0022 = Aqui é o cantinho especial onde a minha pessoa e você|vão cultivar o nosso amor! Agora, vá decorando esse quarto|tão, mas tão sem graça do jeitinho que o <ruby=Mestre>meu amo</ruby> gosta!
 EVENT_00_05_60_0030 = Sabe o que percebi no nosso passeio pela igreja?|Como você sabe pouco!
 EVENT_00_05_60_0031 = Observei você na igreja. Pelo visto,|falta até o mais básico. A situação é séria.|Você ainda nem subiu no ringue.
-EVENT_00_05_60_0032 = Pois é... Fomos reclamar com aquele padre dissimulado,|mas a sua memória continua na mesma, não é?
+EVENT_00_05_60_0032 = Pois é... Fomos reclamar com aquele padre traiçoeiro,|mas a sua memória continua na mesma, não é?
 EVENT_00_05_60_0040 = Não gosto de preâmbulos.|Mas, para desfrutar plenamente de um espetáculo,|convém saber de antemão do que se trata.
 EVENT_00_05_60_0041 = Mas não se preocupe.|Sempre faz bem recomeçar pelo básico.|Até eu aproveito para rever a matéria.
-EVENT_00_05_60_0042 = Mas a batalha vai começar, seja qual for a nossa situação.|Imagino que isso preocupe meu amo.
+EVENT_00_05_60_0042 = Só que, a batalha não vai esperar a gente resolver isso.|Imagino que o meu amo não se sinta muito seguro|pra lutar nessas condições.
 EVENT_00_05_60_0050 = Então? Depois de conversar com seus conhecidos,|conseguiu entender o que é um Servo?
 EVENT_00_05_60_0051 = Então, vou perguntar de novo.|Você entende mesmo o que é um Servo?
-EVENT_00_05_60_0052 = Por isso mesmo, hoje à noite vamos ter uma aulinha|sobre a <color=RED>Guerra do Santo Graal</color>!|Pode até ser uma chatice, mas o começo é o que mais importa!
+EVENT_00_05_60_0052 = Por isso mesmo! Ainda esta noite,|vamos ter uma aulinha sobre a <color=RED>Guerra do Santo Graal</color>!|Pode até ser meio chato, mas o importante é começar bem!
 EVENT_00_05_60_0052_00 = Pra começar, meu amo,|quanto à minha pessoa e aos demais <color=RED>Servos</color>, já entendeu direitinho o que somos?
 EVENT_00_05_60_0060 = Mais ou menos<Voice=SC_PLYR_EVENT_00_05_60_0060_A>|Tenho uma vaga ideia<Voice=SC_PLYR_EVENT_00_05_60_0060_B>|Entendi, sim<Voice=SC_PLYR_EVENT_00_05_60_0060_C>
 EVENT_00_05_60_0061 = Acho que sim<Voice=SC_PLYR_EVENT_00_05_60_0061_A>|Mais ou menos<Voice=SC_PLYR_EVENT_00_05_60_0061_B>|Entendi, sim<Voice=SC_PLYR_EVENT_00_05_60_0061_C>
@@ -369,8 +369,8 @@ EVENT_00_05_61_0020 = Umu! Em linhas gerais, está certo. Mas acrescentarei algo
 EVENT_00_05_61_0020_00 = Todos são chamados de Servos. Mas, pelas regras da Guerra do Santo Graal original,|dividem-se em sete "<color=RED>classes</color>".
 EVENT_00_05_61_0021 = Está correto, mas vou acrescentar uma coisa.|Entender os Servos é a chave|para vencer esta Guerra do Santo Graal.
 EVENT_00_05_61_0021_00 = <center>Segundo as regras da Guerra do Santo Graal original,|<center>os Servos se dividem em sete <color=RED>classes</color>.
-EVENT_00_05_61_0022 = Que memória maravilhosa! Só podia ser o <ruby=Mestre>meu amo</ruby>!|... Ainda assim, com todo o respeito,|me permita acrescentar só um detalhe.
-EVENT_00_05_61_0022_00 = Todos nós somos chamados de Servos, mas, pelas regras|da Guerra do Santo Graal que serviu de modelo pra esta, cada um assume uma das sete <color=RED><ruby=classes>funções</ruby></color>.
+EVENT_00_05_61_0022 = Que memória maravilhosa! Só podia ser o <ruby=Mestre>meu amo</ruby>!|...Mas, se me permite,|eu queria acrescentar só uma coisinha.
+EVENT_00_05_61_0022_00 = Todos nós somos chamados de Servos, mas, pelas regras|da Guerra do Santo Graal que serviu de base pra esta, cada um assume uma das sete <color=RED><ruby=classes>funções</ruby></color>.
 EVENT_00_05_61_0040 = <center><color=RED>Saber</color>.
 EVENT_00_05_61_0041 = <center><color=RED>Saber</color>.
 EVENT_00_05_61_0042 = <center><color=RED>Saber</color>.
@@ -393,13 +393,13 @@ EVENT_00_05_61_0110 = Quais eram mesmo as outras?|Bem, devem ser classes sem imp
 EVENT_00_05_61_0120 = Só Saber importa.|Grave bem isso.
 EVENT_00_05_61_0130 = Pelo visto, a ideia era usar modelos para ocultar a <ruby=nome>identidade</ruby> dos Espíritos Heroicos e aliviar o fardo da invocação...
 EVENT_00_05_61_0131 = Ao que parece, as classes são modelos que ocultam a <ruby=nome>identidade</ruby> dos Espíritos Heroicos|e aliviam o fardo da invocação...
-EVENT_00_05_61_0132 = Essas classes são modelos que servem pra esconder a <ruby=nome>identidade</ruby> dos Espíritos Heroicos|e reduzem o esforço necessário pra invocá-los, mas—
+EVENT_00_05_61_0132 = Essa divisão em classes permite esconder|<ruby=o nome>a identidade</ruby> dos Espíritos Heroicos e diminuir o esforço necessário pra invocá-los, mas—
 EVENT_00_05_61_0140 = Bem, deixemos isso de lado.
 EVENT_00_05_61_0141 = Não creio que precise conhecer esses detalhes agora.
 EVENT_00_05_61_0142 = Ah, não se preocupe com essa parte. É que isso só vai complicar a explicação.
 EVENT_00_05_61_0150 = Parece haver exceções, mas, de modo geral, o próprio nome da classe|já revela as características do adversário.
 EVENT_00_05_61_0151 = Há exceções, mas, em geral, o nome da classe|indica as características do adversário.
-EVENT_00_05_61_0152 = Claro que há exceções, mas, em geral, é só pensar que o nome da classe indica a especialidade daquele Espírito Heroico e pronto!
+EVENT_00_05_61_0152 = Claro que tem exceções, mas o nome da classe costuma|indicar qual é a especialidade daquele Espírito Heroico. É só lembrar disso e pronto!
 EVENT_00_05_61_0160 = Saber luta com a espada, Lancer com a lança, e assim por diante.
 EVENT_00_05_61_0161 = Saber brande uma espada, Lancer dá estocadas com a lança, por exemplo.
 EVENT_00_05_61_0162 = <center>Saber usa espada, Lancer usa lança...|<center>Basta ter uma ideia geral assim.
@@ -407,7 +407,7 @@ EVENT_00_05_61_0170 = Aliás, dizem que não há Servo melhor que um Saber.
 EVENT_00_05_62_0010 = Excelente.|Basta que saiba que, entre todos os Servos,|Saber é o melhor.
 EVENT_00_05_62_0011 = Então está tudo bem.|Isso nos poupa tempo.
 EVENT_00_05_62_0012 = Hihi, que indelicadeza a minha!|Subestimei a capacidade de compreensão do <ruby=Mestre>meu amo</ruby>.
-EVENT_00_05_63_0012 = Por falar nisso, tem mais uma coisinha que eu queria saber.|Espero que não me ache uma chata por perguntar, mas—
+EVENT_00_05_63_0012 = Por falar nisso, tem mais uma coisinha que eu queria saber.|Espero que não me ache do tipo que complica tudo, mas—
 EVENT_00_05_63_0020 = Pois bem, uma pergunta sem aviso prévio.|Nem preciso dizer qual é a minha classe, preciso?
 EVENT_00_05_63_0021 = Agora uma pergunta para você. Qual acha que é a minha classe?|Consegue deduzir só de olhar para os meus trajes?
 EVENT_00_05_63_0022 = A idade da minha pessoa... Não era isso.|A que classe você diria que a minha pessoa pertence?
@@ -423,17 +423,17 @@ EVENT_00_05_64_0021_00 = Por ora, basta me chamar pelo nome da classe, <color=RE
 EVENT_00_05_64_0022 = A minha pessoa é da classe <color=RED>Caster</color>. Sou um Servo cuja especialidade é lançar feitiços à distância. Minha pessoa iria adorar ser chamada pela classe, por favor!
 EVENT_00_05_65_0010 = Ora, parece que seu raciocínio anda um pouco lento. Acabou de acordar? Que outra coisa eu poderia ser além de Saber?
 EVENT_00_05_65_0011 = Não, infelizmente não sou Lancer.|Se pareço um daqueles homens imponentes|que brandem uma lança, até que me sinto honrado.
-EVENT_00_05_65_0012 = Hein?! Eu tenho cara de quem é só músculo?!|Se é isso que você acha, me entendeu muito mal...!
+EVENT_00_05_65_0012 = Hein?! Eu tenho cara de quem é marombeira?!|Se é assim, você não entendeu nada da personagem...!
 EVENT_00_05_65_0020 = Mas eu, Rider? Orgulho-me de não ficar atrás de ninguém na condução de uma biga, mas detesto aquilo. Dói o traseiro!
-EVENT_00_05_65_0022 = Prefiro lançar maldições a fazer musculação.|Sou uma intelectual de carteirinha, contra o culto aos músculos...
+EVENT_00_05_65_0022 = A minha pessoa é mais de maldição do que de musculação.|Sou uma intelectual de carteirinha|e inimiga declarada da maromba—
 EVENT_00_05_65_0030 = Seja como for, eu, seu Servo, pertenço à classe Saber,|considerada a melhor de todas.
 EVENT_00_05_65_0031 = Minha verdadeira classe é Archer. Estou classificado entre os Espíritos Heroicos que usam o arco.|Lembre-se disso.
 EVENT_00_05_65_0031_00 = Por ora, basta me chamar pelo nome da classe, Archer. É uma espécie de tradição da Guerra do Santo Graal.
 EVENT_00_05_65_0032 = Minha classe é Caster. Sou um Servo especializado em feitiços de longo alcance. E adoraria que me chamasse pela classe, por favor!
 EVENT_00_05_66_0010 = Hum. Aprecio a sinceridade, mas faça um pequeno esforço para pensar. Que outra coisa eu poderia ser além de Saber?
 EVENT_00_05_66_0011 = Hum. Isso não inspira muita confiança.|Mas, para ficar mais forte, é essencial|ter a franqueza de admitir o que não se sabe.
-EVENT_00_05_66_0012 = Ah! Que ideia errada você faz de mim!|Será que eu falei demais|em maldições e espíritos?
-EVENT_00_05_66_0022 = Posso até gostar de uma boa intriga,|mas de sombria eu não tenho nada.|Sou mais do tipo alegre, extrovertida até demais!
+EVENT_00_05_66_0012 = Ah! Já vi que passei a impressão errada!|Será que exagerei nesse papo de maldição pra cá, espírito pra lá?
+EVENT_00_05_66_0022 = Posso até gostar de tramar uma coisinha ou outra,|mas de sombria a minha pessoa não tem nada.|Eu diria que sou mais do tipo que ilumina o ambiente!
 EVENT_00_05_66_0030 = Pois é. Eu, seu Servo, pertenço à classe Saber,|considerada a melhor de todas.
 EVENT_00_05_66_0031 = Então eu mesmo vou revelar. Minha verdadeira classe é Archer. Lembre-se disso.
 EVENT_00_05_66_0031_00 = Por ora, basta me chamar pelo nome da classe, Archer. É uma espécie de tradição da Guerra do Santo Graal.
@@ -448,30 +448,30 @@ EVENT_00_05_68_0010 = Umu. Antes de mais nada, um aviso.|Eu mesma sei pouco sobr
 EVENT_00_05_68_0011 = Muito bem. Eu também não sei tudo|sobre a Guerra do Santo Graal,|mas vou lhe contar o que sei.
 EVENT_00_05_68_0020 = Sabe o que é o <color=RED>Santo Graal</color>, presumo?|Dizem que nele se colheu o sangue de um ser venerável|e que ele realiza todo e qualquer desejo.
 EVENT_00_05_68_0021 = Vejamos. Será melhor começar explicando o que é o <color=RED>Santo Graal</color>?
-EVENT_00_05_68_0022 = <ruby=Mestre>Meu amo</ruby>, já ouviu falar do <color=RED>Santo Graal</color>?|Dizem que esse cálice recolheu o sangue de um ser venerável e realiza qualquer desejo...
+EVENT_00_05_68_0022 = <ruby=Mestre>Meu amo</ruby>, já ouviu falar do <color=RED>Santo Graal</color>?|Dizem que esse cálice recebeu o sangue de uma figura sagrada e tem o poder de realizar qualquer desejo...
 EVENT_00_05_68_0030 = O Santo Graal... Se bem me lembro,|é uma espécie de símbolo que aparece com frequência nas lendas da Europa Ocidental.<keywait>||Uma <color=RED>relíquia sagrada</color> famosa pelas histórias do rei Artur e sua busca.|Um tesouro lendário capaz de realizar qualquer milagre...<keywait>||Acho que era isso.
 EVENT_00_05_68_0040 = Ora, mesmo sem memória, conhece bem as lendas antigas!|Umu!|Isso nos poupa tempo.
 EVENT_00_05_68_0041 = Ora, se já sabe, já me poupa o trabalho.|Se é verdade ou não, reza a lenda que o Santo Graal|é um milagre capaz de realizar desejos.
-EVENT_00_05_68_0042 = Ah, como o meu amo sabe das coisas!|Em resumo, a Guerra do Santo Graal é a disputa dos <ruby=Wizards>Magos</ruby> pela posse desse cálice.
+EVENT_00_05_68_0042 = Kya! Como o meu amo é culto!|Em poucas palavras, a Guerra do Santo Graal|é a disputa entre os <ruby=Wizards>Magos</ruby> pela posse desse cálice.
 EVENT_00_05_68_0050 = A Guerra do Santo Graal, em sua forma original,|era um ritual em que os <ruby=Magi>Magos</ruby> disputavam o Santo Graal,|a máquina onipotente que realiza desejos.
 EVENT_00_05_68_0051 = No passado, os <ruby=Magi>Magos</ruby> instituíram um combate com regras próprias para disputar um desses cálices.
-EVENT_00_05_68_0052 = Ah, claro que, quando falo em Santo Graal,|não estou falando do original.|Como é que o original viria parar neste mundo?
+EVENT_00_05_68_0052 = Ah, a gente chama de Santo Graal, |mas é claro que não é o verdadeiro. |Até porque o verdadeiro não tem como existir neste mundo.
 EVENT_00_05_68_0060 = Ouvi dizer que esta Guerra do Santo Graal tomou por modelo a batalha travada|numa cidade chamada Fuyuki, com diversas alterações.
 EVENT_00_05_68_0061 = A Guerra do Santo Graal deste mundo é uma imitação daquela batalha.|Só que algumas regras mudaram.
-EVENT_00_05_68_0062 = Mas tudo bem! Se tiver o poder de realizar desejos,|mesmo uma imitação merece, sem dúvida,|o nome de Santo Graal.
+EVENT_00_05_68_0062 = Mas não tem problema! Se é capaz de realizar desejos,|mesmo uma imitação continua sendo um Santo Graal!
 EVENT_00_05_68_0070 = Você e os demais participantes são <ruby=Wizards>Magos</ruby> de uma nova geração.|Mesmo nesta era sem magia, ainda fazem jus ao nome.
 EVENT_00_05_68_0071 = Uma das grandes diferenças é que os participantes|não são <ruby=Magi>Magos</ruby>.
-EVENT_00_05_68_0072 = Pode até ter se esquecido, meu amo, mas você também|veio a este mundo em busca do Santo Graal.|Você também está entre os verdadeiros <ruby=Wizards>Magos</ruby>...
+EVENT_00_05_68_0072 = Pode não se lembrar agora, meu amo, mas você também|veio a este mundo em busca do Santo Graal.|E é um <ruby=Wizard>Mago</ruby> de verdade—
 EVENT_00_05_68_0080 = É natural que sejam eles a participar desta nova Guerra do Santo Graal na condição de Mestres,|cada um à frente de seu Servo.
 EVENT_00_05_68_0081 = É inevitável, já que a magia se extinguiu.|Quem disputa a guerra agora domina a <ruby=hacking>magia moderna</ruby>.|São os <ruby=hackers>Magos</ruby> de hoje.
-EVENT_00_05_68_0082 = Hoje em dia, a boa e velha magia já se extinguiu.|No lugar dela, você domina a <ruby=hacking>magia de ponta</ruby>!|É a nova geração de magos!
+EVENT_00_05_68_0082 = A boa e velha magia já não existe.|Hoje, no lugar dela, você domina <ruby=hacking>a magia de ponta</ruby>.|É o que eu chamo de um mago de última geração!
 EVENT_00_05_68_0090 = Se bem me lembro, a <color=BLUE>Rani</color> disse que só hackers de elite|participam da Guerra do Santo Graal.<keywait>||Hoje, tanta coisa é criada e gerida com dados...|E se um hacker desses puder controlar tudo ao redor?<keywait>||Talvez até dê para chamar isso de magia.|Faz sentido chamarem esses hackers de <ruby=Wizards>Magos</ruby>.
 EVENT_00_05_68_0100 = Magia Verdadeira e magia se parecem,|mas são coisas distintas... Bem, deixemos isso de lado.|Em linhas gerais, compreendeu bem.
 EVENT_00_05_68_0101 = Eu também podia te falar sobre a distinção entre "Magia Verdadeira" e "magia", mas vamos deixar isso de lado por enquanto. Você pegou a ideia no geral.
 EVENT_00_05_68_0102 = Magia Verdadeira e magia são coisas diferentes, sabe...|Mas se a gente for se preocupar com cada detalhe, já era!|Do jeito que você entendeu está ótimo!
 EVENT_00_05_68_0110 = Esta Guerra do Santo Graal parece ter suas próprias regras,|mas, em suma, basta continuar vencendo.|É só isso. Simples, não?
 EVENT_00_05_68_0111 = São duelos, um após o outro. Quem ficar de pé|até o fim chega ao Santo Graal. Vitória ou derrota.|Não se pode desistir no meio do caminho.
-EVENT_00_05_68_0112 = Cada <ruby=Wizard>Mago</ruby>, ao lado do Servo que comanda,|enfrenta um adversário num duelo.|Quem perde fica sem os <color=RED>Selos de Comando</color> e sai da disputa...
+EVENT_00_05_68_0112 = Os <ruby=Wizards>Magos</ruby> se enfrentam em duelos, cada um|ao lado do <ruby=Servo>Espírito Heroico</ruby> que comanda.|Quem perde fica sem os <color=RED>Selos de Comando</color> e é eliminado—
 EVENT_00_05_68_0120 = E então? Já compreende o que é a Guerra do Santo Graal?
 EVENT_00_05_68_0121 = Essa é a Guerra do Santo Graal.|Parece mais um duelo do que uma guerra,|mas é tão simples que dá para entender de imediato, não acha?
 EVENT_00_05_68_0122 = Essa é a Guerra do Santo Graal.|E então, deu pra entender?
@@ -489,11 +489,11 @@ EVENT_00_05_71_0011 = Entendo. Nesse caso, tudo bem.|Vá aprendendo os detalhes 
 EVENT_00_05_71_0012 = Nyaaa, assim dá gosto!|Com um amo tão inteligente, eu bem que podia ter pulado a introdução! ☆
 EVENT_00_05_71_0012_00 = A minha pessoa encerra por aqui as explicações.|Tudo certinho, <ruby=Mestre>meu amo</ruby>?|Mais alguma coisa despertou a sua curiosidade?
 EVENT_00_05_71_0012_01 = Essas orelhas são de verdade?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_A>|Essa cauda é de verdade?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_B>|Você é uma raposa?<Voice=SC_PLYR_EVENT_00_05_71_0012_01_C>
-EVENT_00_05_71_0012_02 = Sim! As orelhas e a cauda são partes naturais do meu corpo.|Nada de imitação, nada de cosplay!
-EVENT_00_05_71_0012_03 = Ora, não há nada de estranho em uma raposa ser um Espírito Heroico, não é mesmo?|...Mas, se disser que é estranho, como é que eu fico?
+EVENT_00_05_71_0012_02 = Sim! As orelhas e a cauda não são postiças,|nem fazem parte de um cosplay.|Fazem parte da minha pessoa e são 100% naturais!
+EVENT_00_05_71_0012_03 = Ora, não tem nada de estranho em uma raposa|ser um Espírito Heroico, tem?|...Mas, se disser que é estranho, como é que eu fico?
 EVENT_00_05_72_0010 = Bem, é o bastante por ora.|Cansei de tanto falar. Já me dói a língua.
 EVENT_00_05_72_0011 = Pois bem, acabei me alongando,|mas era isso que eu tinha a explicar.
-EVENT_00_05_72_0012 = Bom, acabei me empolgando e falei pelos cotovelos.|Vamos encerrar a aulinha por aqui.
+EVENT_00_05_72_0012 = ...Pois bem.|Me empolguei e acabei falando pelos cotovelos.|Vamos encerrar a aulinha por aqui.
 EVENT_00_05_72_0020 = Por hoje, vamos descansar.|Quando terminar de se preparar para dormir, fale comigo.
 EVENT_00_05_72_0021 = Até eu cansei de falar tanto. Vamos descansar por hoje.|Quando terminar de se preparar para dormir, me avise.
 EVENT_00_05_72_0022 = Então, <ruby=Mestre>meu amo</ruby>, assim que estiver com tudo pronto pra descansar, venha falar com a minha pessoa de novo, tá?
@@ -506,7 +506,7 @@ EVENT_00_05_74_0011 = Entendido. Então...
 EVENT_00_05_74_0012 = Entendi! Vamos já pra cama...
 EVENT_00_05_75_0010 = Entendo.|Quando quiser descansar, torne a falar comigo.
 EVENT_00_05_75_0011 = Entendo. Quando quiser descansar, me avise.
-EVENT_00_05_75_0012 = Ora... Nada de se esforçar demais logo no primeiro dia, viu?|Quando quiser descansar, é só me chamar de novo.
+EVENT_00_05_75_0012 = Poxa... Não vá se esforçar demais logo no primeiro dia, viu?|Quando quiser descansar,|é só chamar a minha pessoa de novo.
 EVENT_00_05_76_0010 = A um gesto da garota de vermelho, hesito um pouco antes de me sentar na cama.<keywait>||Ela fica ali me olhando, com a maior naturalidade do mundo, mas...
 EVENT_00_05_76_0011 = Com um gesto do <color=BLUE><servant_rank></color>, me sento meio sem jeito na cama do quarto.<keywait>||Ele fica ali me olhando, com a maior naturalidade do mundo, mas...
 EVENT_00_05_76_0011_00 = Onde você vai descansar, Archer?<Voice=SC_PLYR_EVENT_00_05_76_0011_00_A>|E a sua cama, Archer?<Voice=SC_PLYR_EVENT_00_05_76_0011_00_B>
@@ -553,7 +553,7 @@ EVENT_00_05_78_0052 = Essa história de joguinhos, de um ficar sondando o outro,
 EVENT_00_05_78_0060 = Pode me chamar de <color=RED>Saber</color>.|Só Saber, sem cerimônia. Você é <honorific m=meu Mestre f=minha Mestra>,|por isso lhe concedo esse privilégio.
 EVENT_00_05_78_0061 = Cada um decide por si em que acreditar.|Por isso, também não pretendo dizer "confie em mim".
 EVENT_00_05_78_0061_00 = Mas, se for possível...
-EVENT_00_05_78_0062_00 = A minha pessoa... gosta de você, <ruby=Mestre>meu amo</ruby>.|Gostar no sentido de LOVE mesmo!
+EVENT_00_05_78_0062_00 = A minha pessoa... gosta de você, <ruby=Mestre>meu amo</ruby>.|Mas é claro! No sentido de LOVE mesmo!
 EVENT_00_05_78_0070 = Sei que tem seus receios, mas tranquilize-se. Somaremos vitórias lado a lado até conquistarmos o Santo Graal.|Vamos nos divertir a valer!
 EVENT_00_05_78_0071 = Tente ao menos confiar em mim. Como Servo,|protegerei <honorific m=meu Mestre f=minha Mestra> com todas as minhas forças.|E, como companheiro, nunca vou deixar que se sinta só.
 EVENT_00_05_78_0072 = Hein?!<Voice=SC_PLYR_EVENT_00_05_78_0072_A>|<honorific m=O que deu em você de repente? f=O que foi isso de repente?><Voice=SC_PLYR_EVENT_00_05_78_0072_B>|Você me diz isso assim, do nada?!<Voice=SC_PLYR_EVENT_00_05_78_0072_C>
