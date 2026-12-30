@@ -15,13 +15,13 @@ SCENE_01_0320_0070 = Eu gosto é de coisa mais espalhafatosa!
 SCENE_01_0320_0080 = Quem surge dizendo isso é uma mulher.<keywait>||A força que a envolve é bem diferente da minha e da do <color=BLUE>Shinji</color>.<keywait>||Será que... Ela deve ser um Servo, como <color=BLUE><servant_rank></color>!
 SCENE_01_0320_0090 = Basta de insolência.
 SCENE_01_0320_0091 = Que maneira de falar, hein?
-SCENE_01_0320_0092 = Mas que pessoa mal-educada você é, hein?
+SCENE_01_0320_0092 = Você não tem lá muitos modos, hein?
 SCENE_01_0320_0100 = Não sei quem é, mas...
 SCENE_01_0320_0101 = Parece que não conseguiu esconder a sede de sangue...
 SCENE_01_0320_0102 = Pra quem já vem falando assim logo de cara...
 SCENE_01_0320_0110 = ...merece um bom castigo.
 SCENE_01_0320_0111 = Se pretende lutar aqui, não vou pegar leve.
-SCENE_01_0320_0112 = ...que tal uma maldição daquelas?
+SCENE_01_0320_0112 = ...que tal uma maldição beeem caprichada?
 SCENE_01_0320_0120 = Ah, é? Um castigo, hein?
 SCENE_01_0320_0121 = Hahaha!
 SCENE_01_0320_0122 = Ah, é? Uma maldição, hein?

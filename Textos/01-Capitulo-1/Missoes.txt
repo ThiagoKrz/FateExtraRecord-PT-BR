@@ -18,10 +18,10 @@ SQ01_0015_0010 = Oiê! Voltou? Eu sabia que podia contar com você!
 SQ01_0015_0020 = E aí, pensou melhor? Topa juntar os materiais lá na Arena pra eu fazer meu Artefato Místico?
 SQ01_0016_0010 = Catar conchas na Arena?|Que incumbência peculiar.
 SQ01_0016_0011 = Lá vai você aceitar outro pedido esquisito.|Quer virar faz-tudo?
-SQ01_0016_0012 = Uma “missão secundária”?|Agora sim tá começando a parecer um jogo!
+SQ01_0016_0012 = Uma ''missão secundária'', é...?|Isso aqui tá ficando com cara de RPG, né?
 SQ01_0016_0020 = Bem, atender aos pedidos do povo é dever de quem governa.|Cuidaremos disso entre as batalhas.
 SQ01_0016_0021 = Bom, se a garota estiver certa, deve dar pra ganhar um pouco de experiência com o pedido...
-SQ01_0016_0022 = Se fizer a missão, você também ganha XP, <ruby=Mestre>meu amo</ruby>.|Vamos lá, com vontade!
+SQ01_0016_0022 = Se completarmos a missão, o <ruby=Mestre>meu amo</ruby> ainda ganha XP.|Vamos com tudo!
 SQ01_0017_0010 = E aí, e aí? Achou o que eu pedi?
 SQ01_0017_0020 = As <color=RED>Conchas de Script</color> devem estar por aí na Arena. Boa sorte! São <color=RED>5</color>, hein?
 SQ01_0018_0010 = Maestro, creio que as conchas dos inimigos que a moça de cabelos prateados pediu estejam por aqui.
@@ -29,9 +29,9 @@ SQ01_0018_0011 = <honorific m=Mestre f=Mestra>, parece que as conchas que a garo
 SQ01_0018_0011_00 = E então? Vamos procurar?
 SQ01_0018_0011_01 = Ela queria cinco conchas, não era?
 SQ01_0018_0011_02 = Vamos vasculhar cada canto daqui, <honorific m=Mestre f=Mestra>.
-SQ01_0018_0012 = Opa! Será que essas aí espalhadas pelo chão|são as Conchas de Script que a garota de cabelo prateado pediu?
-SQ01_0018_0012_00 = Ela pediu cinco conchas, né?
-SQ01_0018_0012_01 = Vamos lá, <ruby=Mestre>meu amo</ruby>! A gente cata|essas conchas num instante!
+SQ01_0018_0012 = Ora, ora? Será que essas coisinhas espalhadas por aqui|são as Conchas de Script que a garota de cabelos prateados nos pediu?
+SQ01_0018_0012_00 = Foram cinco conchas que a garota|de cabelos prateados nos pediu, né?
+SQ01_0018_0012_01 = Vamos lá, <ruby=Mestre>meu amo</ruby>!|Num vapt vupt a gente cata essas conchas.
 SQ01_0018_0020 = E então? Damos uma olhada por aqui?
 SQ01_0018_0020_00 = A moça de cabelos prateados|pediu cinco conchas, não foi?
 SQ01_0018_0020_01 = Maestro, não deixemos um só canto por examinar.
@@ -39,7 +39,7 @@ SQ01_0026_0010 = Umu. Já é a quarta concha|que juntamos pro pedido da moça.
 SQ01_0026_0010_00 = Se bem me lembro, ela pediu cinco. Ainda falta uma...
 SQ01_0026_0011 = Certo. Quatro conchas pra garota de cabelo prateado.
 SQ01_0026_0011_00 = Ela pediu cinco. A última deve estar em algum lugar da Arena, mas...
-SQ01_0026_0012 = Mandou bem! Já são quatro pro pedido da garota de cabelo prateado!
+SQ01_0026_0012 = Mandou bem! Das conchas que a garota de cabelos prateados|nos pediu, essa já é a quarta, né?
 SQ01_0026_0012_00 = Ela pediu cinco. Ainda falta achar uma pela Arena, mas...
 SQ01_0026_0030 = ... Hã?
 SQ01_0026_0031 = ... Hm?
@@ -48,18 +48,18 @@ SQ01_0027_0010 = Olhe, <ruby=Mestre>Maestro</ruby>! Aquele ali...
 SQ01_0027_0010_00 = Está com uma concha na cabeça?! E é enorme!
 SQ01_0027_0011 = Mas aquele ali... <honorific m=Mestre f=Mestra>, olhe!
 SQ01_0027_0011_00 = Aquele inimigo tá usando uma concha na cabeça. E das grandes...
-SQ01_0027_0012 = Opa, opa! Olha só, <ruby=Mestre>meu amo</ruby>! Aquele ali...
-SQ01_0027_0012_00 = Tá com uma concha enooorme na cabeça. ... Nada fofo!!
+SQ01_0027_0012 = Epa, epa! Olha só, <ruby=Mestre>meu amo</ruby>! Aquele ali...
+SQ01_0027_0012_00 = Tá com uma concha enooorme na cabeça.|...Não tem nadinha de fofo!!
 SQ01_0027_0020 = Temos de conseguir aquela concha, custe o que custar. Vamos, <ruby=Mestre>Maestro</ruby>!
 SQ01_0027_0021 = Temos que pegar aquela concha de um jeito ou de outro. Vamos, <honorific m=Mestre f=Mestra>.
-SQ01_0027_0022 = Tá até parecendo que quer dar a concha pra gente! E, se não quiser, a gente toma!
+SQ01_0027_0022 = Só falta ele dizer que vai dar a concha pra gente.|Aliás, queira ele ou não, vamos tomar essa concha na marra!
 SQ01_0031_0010 = Muito bem, a quinta concha! Já temos o que a moça pediu.
 SQ01_0031_0011 = Pronto, a quinta concha. Já dá pra voltar e falar com a garota.
-SQ01_0031_0012 = Conseguimos! Quinta concha na mão! ♪ É tudo que ela pediu!
+SQ01_0031_0012 = Conseguimos! Quinta concha na mão! ♪|Com essa, juntamos todas as que ela pediu, né?
 SQ01_0031_0020 = Que inimigo divertido! Por que raios ele andava com uma concha na cabeça?
 SQ01_0031_0021 = Que estranho. Por que será que aquele inimigo levava uma concha na cabeça?
 SQ01_0031_0021_00 = Pra aumentar a defesa?<Voice=SC_PLYR_SQ01_0031_0021_00_A>|Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0021_00_B>|É a última moda?<Voice=SC_PLYR_SQ01_0031_0021_00_C>
-SQ01_0031_0022 = Mas que coisa. Por que será que ele tava com uma concha na cabeça?
+SQ01_0031_0022 = Mas que coisa mais curiosa...|Por que será que aquele inimigo estava usando|logo uma concha na cabeça?
 SQ01_0031_0022_00 = Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0022_00_A>|Pra coleção dele?<Voice=SC_PLYR_SQ01_0031_0022_00_B>|É a última moda?<Voice=SC_PLYR_SQ01_0031_0022_00_C>
 SQ01_0031_0030 = Pra comer o que tinha dentro?<Voice=SC_PLYR_SQ01_0031_0030_A>|Pra coleção dele?<Voice=SC_PLYR_SQ01_0031_0030_B>|É a última moda?<Voice=SC_PLYR_SQ01_0031_0030_C>
 SQ01_0032_0010 = Ah, era pra comer? Talvez seja uma iguaria.|Vou experimentar um pouquinho...
@@ -73,7 +73,7 @@ SQ01_0033_0010 = Hm. Dizem que os corvos juntam coisas que brilham.|Talvez os in
 SQ01_0033_0011 = Ah, era pra comer? Pode até ser gostoso. Quer provar, <honorific m=Mestre f=Mestra>?
 SQ01_0033_0011_00 = Tô fora.<Voice=SC_PLYR_SQ01_0033_0011_00_A>|Então, com licença...<Voice=SC_PLYR_SQ01_0033_0011_00_B>|Depois de você, Archer.<Voice=SC_PLYR_SQ01_0033_0011_00_C>
 SQ01_0033_0011_01 = Ei, não era sério. Servir um bicho que eu catei do chão seria o fim da minha reputação. Segure a fome.
-SQ01_0033_0012 = Sei, sei... Um inimigo que faz coleção.|Dizem que cada lontra-marinha tem sua pedra favorita.|Vai ver tem inimigo assim também.
+SQ01_0033_0012 = Hum, hum... Um inimigo com mania de colecionar coisas, é...?|Dizem que as lontras-marinhas tem suas pedras favoritas.|Vai ver tem inimigo assim também, né?
 SQ01_0033_0020 = A propósito, também gosto de coisas belas.|Joias, por exemplo. Se quiser me ofertar uma,|aceito a qualquer hora.
 SQ01_0034_0010 = O quê? Isso é moda?|Usava a concha como chapéu, é isso?|... Não entendo o gosto desses inimigos.
 SQ01_0034_0011 = Acessório de moda? Aquilo?|Nem fazendo força eu chamaria de elegante...
@@ -83,7 +83,7 @@ SQ01_0034_0021 = Talvez seja o que anda na moda entre os inimigos.|Isso se eles 
 SQ01_0034_0022 = ... Mas pegar no pé do gosto dos outros, digo,|dos inimigos, não é muito elegante, né?|Ainda assim, brega é brega.
 SQ01_0035_0010 = Seja como for, já temos o que ela pediu.|Quando houver ocasião,|levaremos à moça de cabelos prateados.
 SQ01_0035_0011 = Enfim, já temos as conchas.|Entregamos pra garota quando der.
-SQ01_0035_0012 = Bom, as conchas a gente já tem.|Quando der, vamos levar pra garota de cabelo prateado.
+SQ01_0035_0012 = Seja como for, já conseguimos as conchas que ela pediu.|Quando der, vamos levar pra garota de cabelo prateado.
 SQ01_0037_0010 = Uau! Você trouxe mesmo as Conchas de Script?
 SQ01_0037_0020 = Uma, duas... Cinco certinhas!|Valeu mesmo por juntar todas.|Agora passa pra cá, vaaai!
 SQ01_0038_0010 = Entregar<Voice=SC_PLYR_SQ01_0038_0010_A>|Não entregar<Voice=SC_PLYR_SQ01_0038_0010_B>
@@ -113,7 +113,7 @@ SQ01_0044_0011 = É, a moça até tem razão.|Esse tipo de pedido é a sua cara.
 SQ01_0044_0012 = A garota de cabelo prateado tem razão.|Essas missões são a sua cara, meu amo.
 SQ01_0044_0020 = É mais uma forma de se aperfeiçoar.|Se tiver tempo, aceite outros pedidos.
 SQ01_0044_0021 = Encare como treino.|Se tiver tempo, aceite mais pedidos.
-SQ01_0044_0022 = Também dá pra aproveitar e treinar, né?|Quando tiver uma folguinha, que tal aceitar outro pedido?
+SQ01_0044_0022 = E ainda podem ajudar a aprimorar suas habilidades.|Quando tiver uma folguinha, que tal aceitar outro pedido?
 SQ01_0045_0010 = Opa! Veio falar comigo de novo?|Aí, mandou bem!
 SQ01_0045_0020 = É que o papo depois de cumprir uma missão costuma render.|Às vezes eu acabo encerrando a conversa|mesmo quando ainda tenho coisa pra contar.
 SQ01_0045_0030 = Aí, dependendo de quem for, vale puxar papo de novo.|Pode sair outra história.|Quem sabe você não ouve alguma coisa boa?

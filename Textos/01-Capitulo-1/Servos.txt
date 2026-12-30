@@ -242,8 +242,8 @@ SERVANT_MR_0001_0011 = Hum. Para uma base, acho que serve.|Ainda deixa a desejar
 SERVANT_MR_0001_0012 = Este quarto é um pouquiiinho sem graça,|mas até que dá uma paz, né?|... Deve ser porque estou aqui com você, <ruby=Mestre>meu amo</ruby>!
 SERVANT_MR_0001_0020 = Bem... Ainda assim, entendo o que sente.|A primeira vez sempre dá um frio na barriga.|Umu. Guarde bem esse seu jeito inocente.
 SERVANT_MR_0001_0021 = ... Pois bem. Seria bom se continuássemos vencendo|até nos apegarmos a este quarto miserável,|não acha, <honorific m=Mestre f=Mestra>?
-SERVANT_MR_0001_0022 = Mas, mas... vamos ficar aqui até a final,|então bem que a gente podia caprichar|na decoração, né?
-SERVANT_MR_0001_0032 = Afinal, é o “My Room”!|Mostre do que é capaz, meu amo. Capriche na decoração|e faça daqui um ninho de amor de dar inveja!
+SERVANT_MR_0001_0022 = Mesmo assim,|já que vamos ficar aqui esse tempo todo até a final,|bem que a gente podia caprichar na decoração também, né?
+SERVANT_MR_0001_0032 = Afinal, o "My Room" é todinho nosso!|Mostre que é um bom partido, meu amo! Capriche na decoração|e faça daqui um ninho de amor de dar inveja a qualquer um
 SERVANT_MR_0002_0010 = Hm? Algum problema?|Não estou com vontade de conversar agora.|Deixe a conversa para depois e prepare-se para a batalha.
 SERVANT_MR_0002_0011 = Hm? Acabou o descanso?|Antes de sairmos, vamos conferir bem|se não estamos esquecendo nada.
 SERVANT_MR_0002_0012 = Ninguém luta com força total logo na estreia.|Pode dar uma mancada atrás da outra,|faz parte do charme!
