@@ -232,7 +232,7 @@ EVENT_01_02_43_0190 = Mas exibir seu poder por mera diversão...|Que imprudênci
 EVENT_01_02_43_0191 = Mas mostrar seu poder sem pensar nas consequências...|Pra mim, ele já passou da confiança pra presunção.
 EVENT_01_02_43_0192 = E tem mais, tem mais! Graças ao seu empenho na luta,|<ruby=Mestre>meu amo</ruby>, eu vi uma coisa muuuito boa!
 EVENT_01_02_43_0200 = Maestro, eis uma pergunta à queima-roupa!|O que lhe parece mais importante|numa guerra?
-EVENT_01_02_43_0201 = <honorific m=Mestre f=Mestra>, mudando um pouco de assunto...|Na sua opinião, o que é mais importante numa guerra?
+EVENT_01_02_43_0201 = <honorific m=Mestre f=Mestra>, mudando um pouco de assunto...|<honorific m=Mesmo ainda sendo jovem, na sua opinião, f=Gostaria de ouvir a opinião da senhorita:> o que é mais importante numa guerra?
 EVENT_01_02_43_0202 = Muito bem! Hora de um quiz surpresa!|O que você acha que é mais importante numa guerra?
 EVENT_01_02_43_0210 = Poder de fogo.<Voice=SC_PLYR_EVENT_01_02_43_0210_A>|Informação.<Voice=SC_PLYR_EVENT_01_02_43_0210_B>|Logística.<Voice=SC_PLYR_EVENT_01_02_43_0210_C>|Convicção.<Voice=SC_PLYR_EVENT_01_02_43_0210_D>
 EVENT_01_02_43_0211 = Poder de fogo.<Voice=SC_PLYR_EVENT_01_02_43_0211_A>|Informação.<Voice=SC_PLYR_EVENT_01_02_43_0211_B>|Logística.<Voice=SC_PLYR_EVENT_01_02_43_0211_C>|Justiça.<Voice=SC_PLYR_EVENT_01_02_43_0211_D>
@@ -342,7 +342,7 @@ EVENT_01_02_53_0020 = Eis o fruto da minha brilhante atuação!|Pois bem, pode m
 EVENT_01_02_53_0021 = <honorific m=Mestre f=Mestra>, parabéns por chegar até aqui.|Pra quem não tem memória, até que você se saiu bem.|Confesso que me impressionou.
 EVENT_01_02_53_0022 = E tudo graças às suas ordens inteligentes e à paixão com que me forneceu energia mágica, meu amo!
 EVENT_01_02_53_0030 = ... C-cobrir de elogios?<keywait>||Com todo esse ar de superioridade, até que o pedido dela é bem infantil.<keywait>||Mas é verdade que, sem a ajuda da <color=BLUE><servant_rank></color>,|eu não teria conseguido chegar até aqui.<keywait>||Então...
-EVENT_01_02_53_0031 = Ao dizer isso, o <color=BLUE><servant_rank></color> solta o ar pelo nariz, como de costume.<keywait>||Até que é bom receber um elogio|de alguém tão sarcástico quanto ele.<keywait>||Mas, já que é pra me elogiar,|bem que ele podia...
+EVENT_01_02_53_0031 = Ao dizer isso, o <color=BLUE><servant_rank></color> dá uma risada, como de costume.<keywait>||Até que é bom receber um elogio|de alguém tão sarcástico quanto ele.<keywait>||Mas, já que é pra me elogiar,|bem que ele podia...
 EVENT_01_02_53_0032 = A <color=BLUE><servant_rank></color> estreita os olhos num sorriso e me elogia.<keywait>||Desde que nos conhecemos, ela sempre dá um jeito|de me encher a bola.<keywait>||Fico feliz com a consideração, mas tanto elogio me deixa sem graça.<keywait>||Nesse caso...
 EVENT_01_02_53_0040 = Muito bem, Saber!<Voice=SC_PLYR_EVENT_01_02_53_0040_A>|Você é incrível, Saber!<Voice=SC_PLYR_EVENT_01_02_53_0040_B>|Se esforce mais, Saber!<Voice=SC_PLYR_EVENT_01_02_53_0040_C>|Que decepção, Saber!<Voice=SC_PLYR_EVENT_01_02_53_0040_D>
 EVENT_01_02_53_0041 = Me elogia com um sorriso!<Voice=SC_PLYR_EVENT_01_02_53_0041_A>|Faz carinho na minha cabeça!<Voice=SC_PLYR_EVENT_01_02_53_0041_B>|... Prefiro que me dê uma bronca!<Voice=SC_PLYR_EVENT_01_02_53_0041_C>
@@ -389,7 +389,7 @@ EVENT_01_02_57_0020 = Pelo visto, com isso atingimos nosso objetivo.
 EVENT_01_02_57_0021 = Pelo visto, deu tudo certo.
 EVENT_01_02_57_0022 = Ou seja, uma dor de cabeça a menos!|Conseguimos, <ruby=Mestre>meu amo</ruby>!
 EVENT_01_02_59_0010 = Umu. Já começo a sentir falta de um bom banho.|Por hoje, é o bastante.
-EVENT_01_02_59_0011 = Entendido. Vamos ficar por aqui hoje.
+EVENT_01_02_59_0011 = Entendido. Então, vamos encerrar por hoje.
 EVENT_01_02_59_0012 = Então tá! Por hoje, é só.
 EVENT_01_02_60_0010 = Chegamos em segurança.
 EVENT_01_02_60_0011 = Voltamos à igreja sãos e salvos.
@@ -416,12 +416,12 @@ EVENT_01_02_62_0020 = Não ia seguir a jovem cuja silhueta você diz enxergar?|O
 EVENT_01_02_62_0021 = Não ia seguir aquela garota que você mal consegue ver?|Vamos deixar o descanso pra depois.
 EVENT_01_02_62_0022 = Também estou curiosa pra saber aonde ela vai.|Vamos seguir a mulher-sombra antes de voltar pro My Room.
 EVENT_01_02_63_0010 = Uau! Que aroma picante, que perfume irresistível!|Você trouxe os Programas de especiarias|de que eu precisava pra fazer o curry!
-EVENT_01_02_63_0020 = Então, mãos à obra! Vamos fazer pão de curry!|Vamos, vamos, passe esses ingredientes pra cá!
+EVENT_01_02_63_0020 = Então, mãos à obra! Vamos fazer pão de curry!|Vamos, vamos, passe esses programas pra cá!
 EVENT_01_02_63_0030 = Aqui estão.<Voice=SC_PLYR_EVENT_01_02_63_0030_A>|... Eu me recuso!<Voice=SC_PLYR_EVENT_01_02_63_0030_B>
 EVENT_01_02_64_0010 = Muito obrigada! Vocês, Mestres, exigem tanto do corpo que precisam de um prato que dê um choque direto no cérebro!
 EVENT_01_02_64_0020 = Vou começar a fazer o pão agora mesmo. Protocolo Curry, abrir!
-EVENT_01_02_64_0030 = Obrigada pela espera! Eis a minha criação exclusiva da Guerra do Santo Graal!|<color=RED>Da Igreja do Limiar</color>, o <color=RED>pão de curry que faz confessar</color>!
-EVENT_01_02_64_0040 = <color=BLUE>Ciel</color>-san me dirige um sorriso de pura satisfação.<keywait>||Já é um mistério aquela barulheira toda na hora de cozinhar,|e agora vem mais um trocadilho forçado no nome do pão.<keywait>||“Igreja do Limiar”, vá lá.|Mas de onde ela tirou esse “que faz confessar”...?
+EVENT_01_02_64_0030 = Obrigada pela espera! Eis a minha criação exclusiva da Guerra do Santo Graal!|<color=RED>O pão de curry limitado, no forno abençoado, que te deixa apaixonado</color>, a minha mais nova obra de arte!
+EVENT_01_02_64_0040 = <color=BLUE>Ciel</color>-san me mostra um sorriso de pura satisfação.<keywait>||Já é um mistério aquela barulheira toda na hora de cozinhar,|e agora vem mais um trocadilho forçado no nome do pão.<keywait>||Deixando de lado a parte do "limitado" e "abençoado"...|De onde ela tirou essa de "apaixonado"...?
 EVENT_01_02_64_0050 = Pra agradecer pela ajuda, o primeiro pão é de graça.|Pode pegar na lista de produtos enquanto está quentinho!
 EVENT_01_02_64_0060 = Pão de curry disponível na loja!
 EVENT_01_02_65_0010 = O quê?! Então você só veio esfregar isso na minha cara?|... Que crueldade.
@@ -429,20 +429,20 @@ EVENT_01_02_65_0020 = Bom, se mudar de ideia, é só falar comigo de novo.|Com a
 EVENT_01_02_66_0010 = Vamos logo fazer esse pão de curry!|Vamos, vamos, me dê essas especiarias!
 EVENT_01_02_66_0020 = Aqui estão.<Voice=SC_PLYR_EVENT_01_02_66_0020_A>|... Eu me recuso!<Voice=SC_PLYR_EVENT_01_02_66_0020_B>
 EVENT_01_02_67_0010 = ... Já sinto. Já consigo sentir.
-EVENT_01_02_67_0020 = Esse aroma tão profundo quanto um poço sem fundo...|Você conseguiu o pão de curry pra mim, não foi?|Obrigada. Já não via a hora.
+EVENT_01_02_67_0020 = Esse aroma tão profundo quanto um poço sem fundo...|Você conseguiu o pão de curry para mim, não foi?|Obrigada. Já não via a hora.
 EVENT_01_02_67_0030 = Parabéns por cumprir o pedido.|Então, poderia me dar o pão de curry?
 EVENT_01_02_67_0040 = Aqui está.<Voice=SC_PLYR_EVENT_01_02_67_0040_A>|Quer saber? Não vou dar!<Voice=SC_PLYR_EVENT_01_02_67_0040_B>|... Meio a meio, tá?<Voice=SC_PLYR_EVENT_01_02_67_0040_C>
 EVENT_01_02_68_0010 = ... Como você é do contra. Mas a essa altura não dá mais pra voltar atrás. Não convém contrariar o destino.
 EVENT_01_02_68_0020 = Que tal se conformar e me dar esse pão de curry?
-EVENT_01_02_68_0020_00 = ... Quanta gula. Mas, a essa altura, é perigoso. Pode acabar com dor de barriga.
-EVENT_01_02_68_0020_01 = Eu? Ah, pra mim não tem problema.|Então, poderia me dar esse pão de curry inteirinho?
+EVENT_01_02_68_0020_00 = ... Quanta gula a sua. Mas, a essa altura, é perigoso. Pode acabar com dor de barriga.
+EVENT_01_02_68_0020_01 = Eu? Ah, eu não teria problemas.|Então, poderia me dar esse pão de curry inteirinho?
 EVENT_01_02_68_0020_02 = Aqui está.<Voice=SC_PLYR_EVENT_01_02_68_0020_02_A>|Nem pensar!<Voice=SC_PLYR_EVENT_01_02_68_0020_02_B>|... Meio a meio, tá?<Voice=SC_PLYR_EVENT_01_02_68_0020_02_C>
-EVENT_01_02_68_0020_03 = Aqui está.<Voice=SC_PLYR_EVENT_01_02_68_0020_03_A>|... Então só um quarto pra mim, tá?<Voice=SC_PLYR_EVENT_01_02_68_0020_03_B>
-EVENT_01_02_69_0010 = Obrigada. Então, sem mais demora...
+EVENT_01_02_68_0020_03 = Certo, aqui está.<Voice=SC_PLYR_EVENT_01_02_68_0020_03_A>|... Então só um quarto pra mim, tá?<Voice=SC_PLYR_EVENT_01_02_68_0020_03_B>
+EVENT_01_02_69_0010 = Obrigada. Então, sem mais delongas...
 EVENT_01_02_69_0020 = Nham, nham, nham.|No silêncio da noite, só o som de alguém mastigando o pão de curry ecoa pelo salão.<keywait>||É surreal ver aquele pão de curry flutuando no ar,|diminuindo aos pouquinhos.
 EVENT_01_02_69_0030 = Apesar da ardência que instiga o paladar, o aroma que sobe ao nariz é puramente frutado.|Um sabor impetuoso e, ao mesmo tempo, delicado...
-EVENT_01_02_69_0040 = Macio na língua, firme na mordida... E esse sabor|tão rico que dá vontade de abrir o coração...|É como dizem. Uma tentação diabólica.
-EVENT_01_02_69_0050 = Ela tem razão. O pão de curry da <color=BLUE>Ciel-san</color> é tão gostoso que chega a ser uma tentação diabólica.<keywait>||Mas... onde será que andam dizendo isso?|Aliás, pra começo de conversa, quem é essa garota...?
+EVENT_01_02_69_0040 = Macio na língua, firme na mordida... E esse sabor|tão rico que dá vontade de abrir o coração...|É como dizem os rumores. Uma tentação diabólica.
+EVENT_01_02_69_0050 = Ela tem razão. O pão de curry da <color=BLUE>Ciel-san</color> é tão gostoso que chega a ser uma tentação diabólica.<keywait>||Mas... quem foi que espalhou esses rumores?|Aliás, pra começo de conversa, quem é essa garota...?
 EVENT_01_02_69_0060 = Aconteceu alguma coisa? Parece que quer me dizer algo...
 EVENT_01_02_69_0070 = Quem é você?<Voice=SC_PLYR_EVENT_01_02_69_0070_A>|Me dá metade do pão de curry.<Voice=SC_PLYR_EVENT_01_02_69_0070_B>|Tem uma migalha no canto da sua boca!<Voice=SC_PLYR_EVENT_01_02_69_0070_C>
 EVENT_01_02_70_0010 = Chegou uns três segundos tarde demais. Já está tudo no meu estômago.|Perdoe o meu apetite voraz.
@@ -456,12 +456,12 @@ EVENT_01_02_72_0020 = Se consegue perceber minha presença, é porque estamos em
 EVENT_01_02_72_0030 = Vamos deixar os detalhes pra depois. Vou lhe dar o “pagamento” pelo pão de curry. Venha comigo.
 EVENT_01_02_73_0010 = Quem diria que alguém conseguiria me ver.|Fiquei um pouco surpresa, mas é uma descoberta interessante.
 EVENT_01_02_73_0020 = Você... tem algum poder especial?
-EVENT_01_02_73_0020_00 = Bom, tanto faz...
+EVENT_01_02_73_0020_00 = Bom, isso não importa...
 EVENT_01_02_74_0010 = O pão de curry que você me deu estava realmente delicioso.
-EVENT_01_02_74_0020 = No mundo digital, nada mexia tanto comigo desde que vi|um vídeo de uma conhecida minha pondo tudo abaixo.
-EVENT_01_02_75_0010 = Hihihi. Me seguir assim, sem desconfiar de nada... Você é mesmo uma figura.
+EVENT_01_02_74_0020 = No mundo digital, nada mexia tanto comigo desde que vi|um vídeo de uma conhecida minha sendo destruída.
+EVENT_01_02_75_0010 = Hihihi. Me seguir assim, sem desconfiar de nada... Você é mesmo uma pessoa peculiar, não é?
 EVENT_01_02_76_0010 = Só você consegue ver esta porta. É a entrada de um quarto secreto.
-EVENT_01_02_76_0020 = ... Vamos entrar.
+EVENT_01_02_76_0020 = ... Então, vamos entrar.
 EVENT_01_02_77_0010 = Abrir a porta.<Voice=SC_PLYR_EVENT_01_02_77_0010_A>|Deixar pra lá.<Voice=SC_PLYR_EVENT_01_02_77_0010_B>
 EVENT_01_02_80_0010 = Boas-vindas ao meu quarto secreto.|É aqui que eu moro. Também é o meu laboratório.
 EVENT_01_02_80_0020 = A garota de cabelos pretos fecha o livro que folheava.<keywait>||Por um instante, fico sem entender. Aí me dou conta.|É a garota que veio até aqui comigo.<keywait>||Antes, só ouvia alguém mastigando o pão de curry.|Nham, nham... Quem diria que o pedido veio dela...
@@ -479,23 +479,23 @@ EVENT_01_02_80_0090 = Em troca do pão de curry, vou realizar o <color=RED>Refle
 EVENT_01_02_80_0100 = É mais fácil mostrar do que explicar.|Vamos experimentar.
 EVENT_01_02_82_0010 = Você realizou o Reflexo da Alma!
 EVENT_01_02_82_0020 = Oh, excelente!|Sinto que o laço que me une ao Maestro ficou mais forte.|Minha espada há de brilhar ainda mais!
-EVENT_01_02_82_0021 = Oh. Sinto que meu vínculo com o Mestre se fortaleceu,|ainda que um pouco. É uma sensação agradável.
+EVENT_01_02_82_0021 = Oh. Foi só um pouco, mas sinto que meu vínculo com o Mestre se fortaleceu. É uma sensação agradável.
 EVENT_01_02_82_0022 = Uuuh... Faz um pouco de cócegas, mas,|por algum motivo, estou transbordando de força!
 EVENT_01_02_82_0030 = Você disse que se chama <color=BLUE>Lewis</color>, não foi? Fez um encantamento curioso. Em que consiste o Reflexo da Alma?
-EVENT_01_02_82_0031 = Nunca vi um ritual assim.|O que exatamente é o Reflexo da Alma?
+EVENT_01_02_82_0031 = Porém, nunca vi um ritual assim.|O que exatamente é o Reflexo da Alma?
 EVENT_01_02_82_0032 = Até que eu entendo de rituais,|mas é a primeira vez que vejo um desses.|O que é esse tal de Reflexo da Alma?
 EVENT_01_02_82_0040 = Vejamos. Em poucas palavras, é corrigir as distorções no vínculo entre Mestre e Servo.
 EVENT_01_02_82_0050 = Ou seja, a energia mágica que o Mestre fornece passa a fluir melhor e o Servo fica mais forte.
 EVENT_01_02_82_0060 = Vi que você tinha potencial pra crescer e resolvi tentar. Será que me intrometi demais?
-EVENT_01_02_82_0070 = De jeito nenhum!<Voice=SC_PLYR_EVENT_01_02_82_0070_A>|Que é isso!<Voice=SC_PLYR_EVENT_01_02_82_0070_B>|Valeu!<Voice=SC_PLYR_EVENT_01_02_82_0070_C>
-EVENT_01_02_83_0010 = Ah, que bom. Fico aliviada que tenha dado certo.
+EVENT_01_02_82_0070 = Não não!<Voice=SC_PLYR_EVENT_01_02_82_0070_A>|De forma alguma!<Voice=SC_PLYR_EVENT_01_02_82_0070_B>|Eu agradeço!<Voice=SC_PLYR_EVENT_01_02_82_0070_C>
+EVENT_01_02_83_0010 = É mesmo? Então fico aliviada. Fico satisfeita que deu certo.
 EVENT_01_02_83_0020 = Parece que alguns fazem isso por conta própria,|mas é raro alguém conseguir. A maioria dos magos|daqui já chegou ao auge.
 EVENT_01_02_83_0030 = Pelo que vejo, ainda lhe falta experiência no comando de um Servo. Pense em quanto você ainda pode crescer.
 EVENT_01_02_83_0040 = Então é justamente por me faltar experiência que ainda posso crescer.<keywait>||Por minha causa, <color=BLUE><servant_rank></color> também não consegue lutar com toda a força.|Ainda bem que a Lewis resolveu me ajudar.<keywait>||Mas...
 EVENT_01_02_83_0050 = Ainda acho que é um pagamento generoso demais por um pão de curry.<keywait>||E como ela consegue fazer uma coisa dessas?|Afinal, quem é ela...?
-EVENT_01_02_83_0060 = Deixo pra falar de mim outra hora. Quanto ao pagamento, é justo. Afinal, eu preciso de você.
-EVENT_01_02_83_0070 = Minha existência neste espaço é instável. Pra continuar existindo, preciso de alguém capaz de perceber minha presença... ou seja, você.
-EVENT_01_02_83_0080 = Você quer se fortalecer como <honorific m=Mestre f=Mestra>. Pra isso, precisa de alguém capaz de fortalecer seu Servo... ou seja, eu.
+EVENT_01_02_83_0060 = Deixo pra falar de mim outra hora. Quanto ao pagamento, é justo. Sendo bem sincera, precisarei de sua ajuda.
+EVENT_01_02_83_0070 = Minha existência neste espaço é instável. Pra continuar existindo, preciso de alguém capaz de perceber minha presença... ou seja, eu preciso de você.
+EVENT_01_02_83_0080 = Você quer se fortalecer como <honorific m=Mestre f=Mestra>. Pra isso, precisa de alguém capaz de fortalecer seu Servo... ou seja, você precisa de mim.
 EVENT_01_02_83_0090 = Uma troca perfeita, não acha?|Gostaria que continuássemos a colaborar daqui pra frente...
 EVENT_01_02_83_0100 = Claro!<Voice=SC_PLYR_EVENT_01_02_83_0100_A>|Com prazer!<Voice=SC_PLYR_EVENT_01_02_83_0100_B>|... Eu me recuso!<Voice=SC_PLYR_EVENT_01_02_83_0100_C>
 EVENT_01_02_84_0010 = Gostei da resposta. Com isso, temos um contrato.
@@ -507,10 +507,10 @@ EVENT_01_02_86_0010 = A porta deste quarto vai ficar sempre aberta. Só você va
 EVENT_01_02_86_0020 = Em troca de PPT, posso realizar o Reflexo da Alma pra você.|Venha me visitar quando quiser.
 EVENT_01_02_86_0030 = A cada Reflexo, vamos nos conhecer|um pouco melhor, imagino.|Estou ansiosa pra ver o que vai render a nossa parceria.
 EVENT_01_02_89_0010 = Reflexo da Alma, era esse o nome? Excelente.|Aquela jovem misteriosa sabe o que faz.
-EVENT_01_02_89_0011 = Reflexo da Alma, era isso? Um ritual bem interessante.|Fizemos bem em dar o pão de curry a ela.
+EVENT_01_02_89_0011 = Reflexo da Alma, era isso? Um ritual bem interessante.|Fizemos bem em dar o pão de curry àquela garota.
 EVENT_01_02_89_0012 = <color=BLUE>Kuonji Lewis-sama</color>...|Mais suspeita, impossível.|Mas não há dúvida de que ela sabe o que faz como maga.
 EVENT_01_02_89_0020 = Nesse ritmo, não tardarei a recuperar minha verdadeira força.|Aproveitemos ao máximo o poder de <color=BLUE>Lewis</color>.
-EVENT_01_02_89_0021 = Nesse ritmo, não deve demorar até eu recuperar minha verdadeira força.|Vamos fazer bom uso do poder dela.
+EVENT_01_02_89_0021 = Nesse ritmo, não deve demorar até eu recuperar minha verdadeira força.|Vamos fazer bom uso do poder daquela garota.
 EVENT_01_02_89_0022 = Se continuarmos com esse tal de Reflexo, acho que vou conseguir recuperar minha verdadeira força. Ainda bem que demos aquele pão de curry pra coitada!
 EVENT_01_02_89_0030 = E então, Maestro? Creio que a esta altura já faz uma ideia|de como agir na Guerra do Santo Graal, não é mesmo?
 EVENT_01_02_89_0031 = A propósito, o que me diz, <honorific m=Mestre f=Mestra>?|Já deve estar começando a entender|como agir na Guerra do Santo Graal, não?

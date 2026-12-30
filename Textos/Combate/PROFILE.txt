@@ -37,7 +37,7 @@ BATTLE_PROFILE_0420 = Gaste MP para usar um <color=YELLOW>Code Cast</color>. Equ
 BATTLE_PROFILE_0430 = Posicione o cursor sobre um elemento para ver os detalhes.
 BATTLE_PROFILE_0440 = Cada Comando usado enche um pouco a barra. Quando ela estiver cheia, você poderá ativar seu <color=YELLOW>Fantasma Nobre</color> uma única vez por dia.
 BATTLE_PROFILE_0460 = O dano causado depende do número de acúmulos no momento do ataque.
-BATTLE_PROFILE_0500 = Multiplica o dano recebido por 1,5.|Cada ataque sofrido consome um acúmulo. Danos de <color=YELLOW>venenos, Queimadura e Sangramento</color> não consomem acúmulos.
+BATTLE_PROFILE_0500 = Multiplica o dano recebido por 1,5.|Cada ataque sofrido consome um acúmulo. Danos de <color=YELLOW>Venenos, Queimadura e Sangramento</color> não consomem acúmulos.
 BATTLE_PROFILE_0550 = A <color=YELLOW>Paralisia</color> impede o uso deste Comando.
 BATTLE_PROFILE_0560 = A <color=YELLOW>Cegueira</color> oculta as informações deste Comando.
 BATTLE_PROFILE_0570 = O <color=YELLOW>Congelamento</color> impede o uso deste Comando.
@@ -57,7 +57,7 @@ BATTLE_PROFILE_0760 = ESPECIAL
 BATTLE_PROFILE_0770 = CODE CAST
 BATTLE_PROFILE_0780 = ITEM
 BATTLE_PROFILE_0790 = {0} a {1}
-BATTLE_PROFILE_0800 = O alvo recebe o dobro de dano.|Danos de <color=YELLOW>venenos, Queimadura e Sangramento</color> não consomem acúmulos.
+BATTLE_PROFILE_0800 = O alvo recebe o dobro de dano.|Danos de <color=YELLOW>Venenos, Queimadura e Sangramento</color> não consomem acúmulos.
 BATTLE_PROFILE_0810 = Uma vez por turno
 BATTLE_PROFILE_0850 = Você pode usar este Code Cast uma vez por turno.
 BATTLE_PROFILE_0870 = Causa dano fixo igual ao número de acúmulos.

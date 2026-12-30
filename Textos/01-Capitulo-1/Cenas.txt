@@ -1,7 +1,7 @@
-SCENE_01_0070_0010 = Prece aos mortos. Eco.
-SCENE_01_0070_0020 = Dá voltas e volta.
-SCENE_01_0070_0030 = O rastro de alguém na tua sombra.
-SCENE_01_0070_0040 = Na noite que devora estrelas, na manhã em que a Lua se desfaz,|envolve-te num abraço apertado, como o de uma irmã.
+SCENE_01_0070_0010 = Prece aos mortos (Eco). Eco.
+SCENE_01_0070_0020 = Girando, voltando.
+SCENE_01_0070_0030 = Os vestígios de alguém... marcados em tua sombra.
+SCENE_01_0070_0040 = A noite que devora estrelas, a manhã em que a Lua se desfaz,|como duas irmãs, se acobertam num abraço apertado.
 SCENE_01_0310_0010 = Ah, é?
 SCENE_01_0310_0020 = Então meu adversário na primeira rodada...
 SCENE_01_0310_0030 = é você?
@@ -33,12 +33,12 @@ SCENE_01_0350_0020 = Ora, é você?
 SCENE_01_0350_0030 = Eu sabia que você também passaria para a fase principal.
 SCENE_01_0350_0040 = Eu não disse?
 SCENE_01_0350_0050 = Que nós nos encontraríamos outra vez.
-SCENE_01_0350_0060 = Quem me diz isso com um sorriso é o <color=BLUE>Leo</color>.|Como eu poderia me esquecer dele?<keywait>||Ainda me lembro nitidamente da chegada dele à escola das preliminares.<page>O garoto de ar inocente já chama a atenção pela aparência, mas o que impressiona mesmo é a força da sua presença.<keywait>||É justamente por me faltar experiência que consigo perceber isso.|Nas preliminares, ele destoava tanto quanto um leão num galinheiro.<page>E não é só o Leo que se destaca.<keywait>||Atrás do <color=BLUE>Leo</color>, como uma sombra, está um rapaz de armadura.|Ele nem tenta ocultar a força sobre-humana que emana dele.<keywait>||Sem dúvida, é um Servo!
+SCENE_01_0350_0060 = Quem me diz isso com um sorriso é o <color=BLUE>Leo</color>.|Como eu poderia me esquecer dele?<keywait>||Ainda me lembro nitidamente da chegada dele à escola das preliminares.<page>O garoto de ar inocente já chama a atenção pela aparência, mas o que impressiona mesmo é a força da sua presença.<keywait>||É justamente por me faltar experiência que consigo perceber isso.|Nas preliminares, ele destoava tanto quanto um leão num galinheiro.<page>E não é só o Leo que se destaca.<keywait>||Atrás do <color=BLUE>Leo</color>, como uma sombra, está um rapaz de armadura.|Ele nem tenta ocultar a força sobre-humana que está emanando.<keywait>||Sem dúvida, é um Servo!
 SCENE_01_0350_0070 = ... O Gawain?
 SCENE_01_0350_0080 = Ah, onde eu estava com a cabeça? Me esqueci.
 SCENE_01_0350_0090 = Gawain, apresente-se.
 SCENE_01_0350_0100 = Sou Gawain, a serviço de meu senhor.
-SCENE_01_0350_0110 = Muito prazer.
+SCENE_01_0350_0110 = Daqui em diante, peço que lembre-se de mim.
 SCENE_01_0350_0120 = Espero que esteja à altura de meu senhor como rival.
 SCENE_01_0360_0010 = Então este é o Coliseu?
 SCENE_01_0360_0011 = Já dava pra ver de longe, mas...
@@ -64,7 +64,7 @@ SCENE_01_0380_0030 = vê se fica mais forte do que eu até lá, viu?
 SCENE_01_0380_0040 = É que eu sou pirata. Minha especialidade é atacar navios de guerra.
 SCENE_01_0380_0050 = Lutar com alguém mais fraco do que eu...
 SCENE_01_0380_0060 = ...sempre me deixa meio sem jeito.
-SCENE_01_0380_0070 = A pirata me lança um último sorriso sem graça e desaparece.<keywait>||A primeira pessoa a completar uma volta ao mundo com vida.|A grande navegadora que mudou a história do mundo sorriu com alegria até o fim.<keywait>||E aquele fim tão breve deixou bem claro o que aguardava o <color=BLUE>Shinji</color>.|Um destino do qual não havia como escapar.
+SCENE_01_0380_0070 = A pirata me lança um último sorriso amargo e desaparece.<keywait>||A primeira pessoa a completar uma volta ao mundo com vida.|A grande navegadora que mudou a história do mundo sorriu com alegria até o fim.<keywait>||E aquele fim tão breve deixou bem claro o que aguardava o <color=BLUE>Shinji</color>.|Um destino do qual não havia como escapar.
 SCENE_01_0380_0080 = E-ei! Como assim, vai sumir sem mais nem menos?!
 SCENE_01_0380_0090 = Me ajuda! Não pode me deixar assim!
 SCENE_01_0380_0100 = Ah... Ah, aah...
@@ -88,7 +88,7 @@ SCENE_01_8010_0010 = Está tudo bem?
 SCENE_01_8010_0020 = Não se machucou, certo?
 SCENE_01_8010_0030 = Você não se machucou, né?!
 SCENE_01_9010_0010 = Até que você veio mesmo, em vez de fugir.
-SCENE_01_9010_0020 = Ah, é?
+SCENE_01_9010_0020 = Quem diria...
 SCENE_01_9020_0010 = Hã? Como assim, lutar a sério?
 SCENE_01_9030_0010 = ... Lá vão os dois se cutucar de novo.<keywait>||Dizem que Mestre e Servo são escolhidos pela afinidade entre os dois.<keywait>||Então, para o <color=BLUE>Shinji</color>, a pessoa ideal para lutar a seu lado|deve ser essa mulher cheia de energia.
 SCENE_01_9030_0030 = Ei, para com isso!
@@ -101,7 +101,7 @@ SCENE_01_9040_0032 = Uah!
 SCENE_01_9040_0040 = Ah!
 SCENE_01_9040_0041 = Ah!
 SCENE_01_9040_0042 = Ah!
-SCENE_01_9040_0050 = Vamos zarpar!
+SCENE_01_9040_0050 = Certo, vamos zarpar!
 SCENE_01_9040_0060 = Ah, tá bom!
 SCENE_01_9040_0070 = ... Peraí!
 SCENE_01_9040_0080 = Uaaaaah...!
@@ -109,7 +109,7 @@ SCENE_01_9060_0010 = Hã!
 SCENE_01_9060_0011 = Hã!
 SCENE_01_9060_0012 = Hum!
 SCENE_01_9060_0020 = Ali... Tome isso!
-SCENE_01_9060_0021 = Ali... Hã!
+SCENE_01_9060_0021 = Ali... Hah!
 SCENE_01_9060_0022 = Ali está! Iááá!
 SCENE_01_9070_0010 = Iááá!
 SCENE_01_9070_0011 = Haaa!

@@ -1,7 +1,7 @@
 SYS_SOUL_VOICE_0010 = Boas-vindas ao teatro do Mar Lunar.
 SYS_SOUL_VOICE_0020 = Olá. Vamos começar logo?
 SYS_SOUL_VOICE_0030 = Então você veio.
-SYS_SOUL_VOICE_0040 = Boa tarde. O que vai ser hoje?
+SYS_SOUL_VOICE_0040 = Seja bem-vindo. O que vai ser hoje?
 SYS_SOUL_VOICE_0050 = Vá direto ao assunto.
 SYS_SOUL_VOICE_0060 = É isso mesmo que você quer?
 SYS_SOUL_VOICE_0070 = Então, podemos começar?
@@ -20,7 +20,7 @@ SYS_SOUL_VOICE_0190 = Ainda dá para voltar atrás.
 SYS_SOUL_VOICE_0200 = Ufa... Agora está bom?
 SYS_SOUL_VOICE_0210 = Bem, até a próxima.
 SYS_SOUL_VOICE_0220 = Tenha um bom dia.
-SYS_SOUL_VOICE_0230 = Ora, já terminou?
+SYS_SOUL_VOICE_0230 = Ara, já terminou?
 SYS_SOUL_VOICE_0240 = Então vamos apagar as luzes.
 SYS_SOUL_VOICE_0250 = Nada de ficar acordado até tarde.
 SYS_SOUL_VOICE_0260 = Sim, ficou ótimo.

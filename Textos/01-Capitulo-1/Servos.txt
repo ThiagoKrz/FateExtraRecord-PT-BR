@@ -180,17 +180,17 @@ SERVANT_FAV_0005_0060_06 = Hehe. Pode até ter sido o bastante para você,|mas e
 SERVANT_FAV_0005_0060_07 = É só um desvio, não vou insistir. Mas na próxima rodada, longe do caminho principal, conversemos de novo. Ficarei à espera!
 SERVANT_FAV_0005_0060_08 = Você passou a entender melhor seu Servo!
 SERVANT_FAV_0005_0061 = Por isso, não espere demais de mim. Eu apenas luto em seu lugar. Não sou eu quem decide a vitória ou a derrota.
-SERVANT_FAV_0005_0061_00 = Esta luta é sua, não minha.|É uma decisão difícil, mas a sorte está lançada.|Não há como desistir.
+SERVANT_FAV_0005_0061_00 = <honorific m=Esta guerra é destinada a você, não a mim. f=Esta guerra é uma provação sua, não minha.>|É uma decisão difícil, mas a sorte está lançada.|Não há como desistir.
 SERVANT_FAV_0005_0061_00_00 = Por que essa risada toda e esse olhar de pena, seu capa-vermelha?!<keywait>||Ei, pessoal da organização! Não dá pra voltar pra tela de escolha do Servo...?!
 SERVANT_FAV_0005_0061_00_00_00 = Hehehehehe, hahahahaha!
-SERVANT_FAV_0005_0061_00_01 = Daqui em diante, você precisa crescer por você e mais ninguém.|Nunca se esqueça disso.
+SERVANT_FAV_0005_0061_00_01 = Daqui em diante, <honorific m=mesmo inexperiente, você precisará crescer por si mesmo f=será necessário que a senhorita cresça por si mesma> e mais ninguém. Nunca se esqueça deste fato.
 SERVANT_FAV_0005_0061_00_02 = Ora, ora. Uma garota linda como Servo, é? Os desejos mais sinceros de um rapaz da sua idade. Ah, eu entendo como se sente.
 SERVANT_FAV_0005_0061_00_03 = Uma pena. Aqui na loja, faz tempo que esgotou o estoque de Servos clássicos e bem-educados.
 SERVANT_FAV_0005_0061_00_04 = Além disso, já não conversamos sobre isso? Sinto muito, mas o prazo de troca já acabou. Azar de nós dois, não é, Mestre?
-SERVANT_FAV_0005_0061_00_05 = “Se ele é fraco, a culpa não é do <color=BLUE>Archer</color>.”<keywait>||As palavras com que tentei defendê-lo voltaram todas pra mim.<keywait>||Fique mais forte. De nada adianta o Servo usar toda a sua força se a Mestra não for forte também.<keywait>||As palavras do <color=BLUE>Archer</color> soam como uma bronca pela minha falta de experiência.
+SERVANT_FAV_0005_0061_00_05 = “Se o <color=BLUE>Archer</color> estiver fraco, não é culpa dele.”<keywait>||Enquanto tento defendê-lo, meus próprios pensamentos se voltam contra mim.<keywait>||Preciso ficar mais forte. De nada adianta o Servo usar toda a sua força se um Mestre não for forte também.<keywait>||As palavras do <color=BLUE>Archer</color> soam como uma bronca pela minha falta de experiência.
 SERVANT_FAV_0005_0061_00_06 = O <color=BLUE>Archer</color> não para de me tratar de cima pra baixo.|Não quero reclamar mais e ter que ouvir outra ironia.<keywait>||Um dia ainda vou dar um jeito nessa arrogância dele. Por ora, melhor deixar passar...
 SERVANT_FAV_0005_0061_00_07 = Pois é isso. Em vez de se preocupar com seu Servo, preocupe-se com seu próprio futuro.
-SERVANT_FAV_0005_0061_00_08 = A luta nem sequer começou.|Por enquanto, só precisa pensar|em vencer esta primeira batalha.
+SERVANT_FAV_0005_0061_00_08 = A luta nem sequer começou.|Por enquanto, <honorific m=alguém na sua situação f=a senhorita>|só precisa pensar em vencer esta primeira batalha.
 SERVANT_FAV_0005_0061_08_00 = Ah, perdão. Era o seu jeito de mostrar consideração por mim, <honorific m=Mestre f=Mestra>? Se fui desagradável, peço desculpas.
 SERVANT_FAV_0005_0061_08_01 = Mas ser rude com toda a cortesia faz parte da minha natureza.|Um Servo é a reprodução de um registro do passado.|Quanto a isso, não há o que fazer.
 SERVANT_FAV_0005_0061_08_02 = Minhas habilidades podem até mudar,|mas a essa altura duvido que meu jeito mude.
