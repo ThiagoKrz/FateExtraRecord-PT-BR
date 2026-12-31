@@ -152,8 +152,8 @@ EVENT_01_04_38_0012 = Pelo visual daquele moleque das bombas,|o Cabeça de Alga 
 EVENT_01_04_38_0020 = Mudei um pouco de opinião a respeito dele.|E você?
 EVENT_01_04_38_0020_00 = O quê? Ele sempre foi assim?
 EVENT_01_04_38_0021 = Bem, é claro que, mesmo entre alunos do ensino médio,|tem gente de todo tipo.
-EVENT_01_04_38_0022 = Se tivéssemos nos conhecido em outro lugar,|talvez até fôssemos bons amigos.
-EVENT_01_04_38_0022_00 = Não... Foi tolice da minha parte imaginar tal coisa.
+EVENT_01_04_38_0022 = Se tivéssemos nos conhecido em outro lugar,|talvez até fôssemos bons amigos...
+EVENT_01_04_38_0022_00 = Não... Foi tolice da minha parte imaginar isso.
 EVENT_01_04_40_0010 = Hã?! Aquele ali é...!
 EVENT_01_04_40_0011 = Hm? Mas aquilo é...!
 EVENT_01_04_40_0012 = Opa! Aquele ali é!
@@ -237,25 +237,25 @@ EVENT_01_04_60_0031 = Ora, a muralha de palhaços... digo, de <color=BLUE>Shinji
 EVENT_01_04_60_0031_00 = Temos que dar um jeito!<Voice=SC_PLYR_EVENT_01_04_60_0031_00_A>|Também quero fazer isso!<Voice=SC_PLYR_EVENT_01_04_60_0031_00_B>|<givenname> the Illusion!<Voice=SC_PLYR_EVENT_01_04_60_0031_00_C>
 EVENT_01_04_60_0031_01 = Ora, <honorific m=Mestre f=Mestra>. Não vá pegar as manias desse sujeito.|É cansativo até pra mim lidar com duas crianças.
 EVENT_01_04_60_0031_02 = Temos que fazer alguma coisa.|Mas não vejo o moleque das bombas por perto.|Não dá pra contar com fogo amigo.
-EVENT_01_04_60_0032 = Hm. É um monte de lixo, pra dizer o mínimo.
-EVENT_01_04_60_0042 = Sem o Cabeça de Alga das bombas, nada de fogo amigo.|E agora, <ruby=Mestre>meu amo</ruby>?
+EVENT_01_04_60_0032 = Hmmm... pra ser bem boazinha, que tal uma montanha de lixo?
+EVENT_01_04_60_0042 = Sem o Alguinha Bombardeiro por perto,|não dá pra contar com fogo amigo, né?|O que fazemos, <ruby=Mestre>meu amo</ruby>?
 EVENT_01_04_60_0052 = Eu dou um jeito.<Voice=SC_PLYR_EVENT_01_04_60_0052_A>|Dá um jeito pra mim, Caster?<Voice=SC_PLYR_EVENT_01_04_60_0052_B>|Vou me juntar a eles.<Voice=SC_PLYR_EVENT_01_04_60_0052_C>
-EVENT_01_04_60_0062 = Mas, maaas... personagens digitais assim|são especialidade de <ruby=hacker>Mago</ruby>, né?|Quero tanto ver <ruby=Mestre>meu amo</ruby> em ação...!
+EVENT_01_04_60_0062 = Mas, maaas, esse tipo de personagem digital|deve ser a especialidade de um <ruby=hacker>Mago</ruby>, néé?|A minha pessoa queria tanto ver <ruby=Mestre>meu amo</ruby> em ação...!
 EVENT_01_04_60_0072 = Se-se juntar a eles? Naquela pirâmide humana?|Mas que ideia mais absurda...|Digo, uma ideia digna de Copérnico...
-EVENT_01_04_60_0082 = Ai! Quanta firmeza!|Adoro quem chega dizendo "vem comigo"!|Não vou tirar os olhos de você, <ruby=Mestre>meu amo</ruby>!
+EVENT_01_04_60_0082 = Kya! Isso é que é atitude!|Adoro quem toma a frente e diz "Vem comigo!"|Vou guardar pra sempre essa imagem do <ruby=Mestre>meu amo</ruby> em ação!
 EVENT_01_04_61_0020 = E então, <ruby=Mestre>Maestro</ruby>? O que faremos?
 EVENT_01_04_61_0021 = Pois bem. O que vai fazer, <honorific m=Mestre f=Mestra>?
 EVENT_01_04_61_0022 = O resto é com você, <ruby=Mestre>meu amo</ruby>!
 EVENT_01_04_62_0010 = Kekeke! Incompetente, incompetente, incompeteeeente!|Isso aí nem coça!
 EVENT_01_04_62_0020 = Hum. Sua força ainda não basta pra derrubar a muralha.|Até que esse Shinji the Shield sabe se defender.
 EVENT_01_04_62_0021 = Complicou. Tinha que ser o Shinji the World.|A sua força ainda não basta, <honorific m=Mestre f=Mestra>.
-EVENT_01_04_62_0022 = Nem você consegue derrubar isso, <ruby=Mestre>meu amo</ruby>?|Lixo é lixo.|Mas esse aí pelo visto é lixo espacial...
+EVENT_01_04_62_0022 = Nem o <ruby=Mestre>meu amo</ruby> conseguiu derrubar isso?!|Então era mesmo uma montanha de lixo,|de lixo espacial, pelo jeito...
 EVENT_01_04_62_0030 = Que faremos?|Não podemos avançar sem derrubar a muralha...
 EVENT_01_04_62_0031 = Nesse caso, só nos resta procurar outro jeito...
-EVENT_01_04_62_0032 = Mas não é hora de ficar admirando.|Precisamos de outro jeito.
+EVENT_01_04_62_0032 = Ops, não é hora de ficar de queixo caído, né?|Temos que pensar em outra saída.
 EVENT_01_04_62_0050 = ... Hum? O que foi, <ruby=Mestre>Maestro</ruby>?
 EVENT_01_04_62_0051 = ... Hm? Que foi, <honorific m=Mestre f=Mestra>?
-EVENT_01_04_62_0052 = Por que está olhando pro navio?|Acendeu uma luzinha aí?
+EVENT_01_04_62_0052 = O que foi? Por que tá olhando pro navio lá em cima?|Deu aquele "pliiim" na sua cabeça, foi?
 EVENT_01_04_63_0010 = Hum...
 EVENT_01_04_63_0011 = Hm...
 EVENT_01_04_63_0012 = Opa?
@@ -265,10 +265,10 @@ EVENT_01_04_64_0012 = Será que...?
 EVENT_01_04_65_0010 = Ih!|Gyaaaaaaaaaah!!
 EVENT_01_04_66_0010 = Hahahaha! Que coisa mais revigorante!|Estou me divertindo à beça!!
 EVENT_01_04_66_0011 = Foi um tratamento de choque,|mas acho que agora a molecada aprende.
-EVENT_01_04_66_0012 = Uau! Veio tudo abaixo! Que satisfação!
+EVENT_01_04_66_0012 = Uau! Isso é que é botar tudo abaixo!|Aaah, dá até gosto de ver, né?!
 EVENT_01_04_66_0020 = Agora podemos avançar.|Magnífico, Maestro!
 EVENT_01_04_66_0021 = Boa sacada.|Vamos em frente, <honorific m=Mestre f=Mestra>.
-EVENT_01_04_66_0022 = Bela sacada, <ruby=Mestre>meu amo</ruby>!|Agora vamos em frente!
+EVENT_01_04_66_0022 = <ruby=Mestre>Meu amo</ruby>, que bela sacada.|Agora vamos em frente!
 EVENT_01_04_67_0010 = Kekeke! Agora é meeeeu!
 EVENT_01_04_67_0020 = O quê?! Aquele moleque pegou o baú!
 EVENT_01_04_67_0020_00 = Não sei o que ele pretende,|mas roubar nosso tesouro é imperdoável!

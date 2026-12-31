@@ -74,12 +74,12 @@ SERVANT_FAV_0002_0042_00_06 = Hihi, finalmente ganhei um sorriso seu.
 SERVANT_FAV_0002_0042_00_07 = Sabe, <ruby=Mestre>meu amo</ruby>, já que estamos aqui, que tal uma nova rodada de apresentações?
 SERVANT_FAV_0002_0042_00_08 = Hora das apresentações?<Voice=SC_PLYR_SERVANT_FAV_0002_0042_00_08_A>|Sim, vamos lá.<Voice=SC_PLYR_SERVANT_FAV_0002_0042_00_08_B>
 SERVANT_FAV_0002_0042_00_09 = Muito bem! A minha pessoa terá a honra de começar.|Por vários motivos, entre eles certas restrições|de classificação Z, não posso revelar meu Nome Verdadeiro, mas...
-SERVANT_FAV_0002_0042_00_10 = Venho de uma linhagem das mais ilustres,faço milagres que até pra mim são um exagero e sou... |Uma ajudante com orelhas de raposa!
-SERVANT_FAV_0002_0042_00_11 = Fique à vontade pra continuar me chamando carinhosamente de <color=BLUE>Caster</color>.
-SERVANT_FAV_0002_0042_00_12 = Ah, maaas... um ''meu-a-mor'', quem sabe?|Ficaria ainda mais feliz se me chamasse assim!|Kya! Olha só o que eu fui dizer!
+SERVANT_FAV_0002_0042_00_10 = De linhagem das mais ilustres, com poderes milagrosos que até pra mim são um exagero, sou... uma ajudante com orelhas de raposa!
+SERVANT_FAV_0002_0042_00_11 = Pode continuar me chamando de <color=BLUE>Caster</color>, sem cerimônia e com todo o carinho!
+SERVANT_FAV_0002_0042_00_12 = Ah, maaas... um ''meu-a-mor'', quem sabe?|Ficaria ainda mais feliz se me chamasse assim!|Kya! Olha só o que eu fui dizer! ☆
 SERVANT_FAV_0002_0042_00_13 = No fim, ela estava claramente se fazendo de meiga.|... E que história é essa de fazer aparecer uma “☆” no meio da conversa?<keywait>||Preciso observar bem a <color=BLUE>Caster</color> daqui em diante.<keywait>||Será que ela é assim por natureza|ou faz de propósito?<keywait>||Bom, deixando isso de lado...
 SERVANT_FAV_0002_0042_00_14 = Que restrições de classificação Z são essas?<Voice=SC_PLYR_SERVANT_FAV_0002_0042_00_14_A>|Pra começar, que restrições?<Voice=SC_PLYR_SERVANT_FAV_0002_0042_00_14_B>
-SERVANT_FAV_0002_0042_00_15 = M-meu amo! Então é esse tipo de coisa|que você não deixa passar, é?!
+SERVANT_FAV_0002_0042_00_15 = M-meu amo! Então você é do tipo|que não deixa passar uma dessas, é?!
 SERVANT_FAV_0002_0042_00_16 = B-bem... essas tais restrições de classificação Z...|A minha pessoa, pelo menos, entende assim...
 SERVANT_FAV_0002_0042_00_17 = ''S-se for só um pouquinho,|tá liberada a sacanagem, pô!''|É isso que quer dizer! Só pode!
 SERVANT_FAV_0002_0042_00_18 = Mas, mas! A minha pessoa sabe ler o clima|e fará o possível pra se conter.|Hoje em dia o povo se excita por tão pouco, né?
