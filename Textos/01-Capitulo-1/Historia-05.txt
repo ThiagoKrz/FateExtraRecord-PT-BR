@@ -1,23 +1,23 @@
 EVENT_01_05_02_0010 = Acordou, Maestro?|E então? Descansou bem na cama?
 EVENT_01_05_02_0011 = Bom dia, <honorific m=Mestre f=Mestra>.|Dormir numa cama é outra coisa.|Fazia tempo que eu não dormia tão bem.
-EVENT_01_05_02_0012 = Já acordou, <ruby=Mestre>meu amo</ruby>?|Dormiu bem?
+EVENT_01_05_02_0012 = Já acordou, <ruby=Mestre>meu amo</ruby>?|Dormiu bem esta noite?
 EVENT_01_05_02_0020 = Descansei!<Voice=SC_PLYR_EVENT_01_05_02_0020_A>|Mais ou menos.<Voice=SC_PLYR_EVENT_01_05_02_0020_B>|Nem tanto.<Voice=SC_PLYR_EVENT_01_05_02_0020_C>
 EVENT_01_05_02_0021 = Que bom!<Voice=SC_PLYR_EVENT_01_05_02_0021_A>|Sabia que você falou dormindo?<Voice=SC_PLYR_EVENT_01_05_02_0021_B>|Sabia que você babou?<Voice=SC_PLYR_EVENT_01_05_02_0021_C>
 EVENT_01_05_02_0022 = Dormi!<Voice=SC_PLYR_EVENT_01_05_02_0022_A>|Mais ou menos.<Voice=SC_PLYR_EVENT_01_05_02_0022_B>|E você, Caster?<Voice=SC_PLYR_EVENT_01_05_02_0022_C>
 EVENT_01_05_03_0010 = Ah, excelente!|Enfim está se acostumando à vida aqui.
 EVENT_01_05_03_0011 = Dormiu bem também, hein?|Parece que já se acostumou um pouco à vida aqui.
-EVENT_01_05_03_0012 = Que bom! ☆|Pelo visto, você já está se acostumando a viver aqui, <ruby=Mestre>meu amo</ruby>.
+EVENT_01_05_03_0012 = Que bom! ☆|Pelo visto, o <ruby=Mestre>meu amo</ruby> também já está|se acostumando com a vida aqui.
 EVENT_01_05_04_0010 = Hum, entendo.|Mas ainda vamos morar aqui por algum tempo.|Trate de se acostumar logo.
 EVENT_01_05_04_0011 = Ha. Hoje levantei antes de você.|Ontem, fiquei acordado até ouvir você pegar no sono.|Se quer me dar o troco, vai ter que caprichar.
-EVENT_01_05_04_0012 = Dormi que foi uma beleza! ☆|Ontem eu achava aquela segunda cama uma maldição.|Mas o conforto é imbatível.
+EVENT_01_05_04_0012 = Dormi que foi uma beleza! ☆|Ontem tratei aquela segunda cama como inimiga,|mas devo admitir que a maldita é superconfortável.
 EVENT_01_05_04_0021 = Bom, fico mais tranquilo.|Se já faz piada com essas coisas,|é porque começa a se sentir em casa.
-EVENT_01_05_04_0022 = Que bom que você descansou o bastante, <ruby=Mestre>meu amo</ruby>.|Já tá se acostumando à vida aqui?
+EVENT_01_05_04_0022 = Que bom que o <ruby=Mestre>meu amo</ruby> também conseguiu descansar bem.|Já está se acostumando com a vida aqui?
 EVENT_01_05_05_0010 = O que <color=BLUE><servant_rank></color> diz me faz lembrar...|Depois de cinco dias, é fácil esquecer que tudo aqui|é uma ficção criada no espaço digital.<keywait>||A sensação de cair no sono, a dor nas costas de dormir no chão...|Pra um jogo, o realismo é impressionante.<keywait>||Daqui a pouco nem vou distinguir realidade de ficção. É melhor ir me acostumando,|sem esquecer que isto é um jogo.
 EVENT_01_05_05_0011 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a moleza ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção, mas acho que o jeito é ir me acostumando,|sempre lembrando que é um jogo.
 EVENT_01_05_05_0012 = As palavras de <color=BLUE><servant_rank></color> me fazem lembrar de uma coisa.|Depois de cinco dias, é fácil esquecer, mas este é um mundo virtual, uma ficção criada no espaço digital.<keywait>||A sensação de dormir, a moleza ao acordar...|Pra um jogo, o grau de realismo é impressionante.<keywait>||Daqui a pouco não vou mais saber distinguir realidade de ficção, mas acho que o jeito é ir me acostumando,|sempre lembrando que é um jogo.
 EVENT_01_05_05_0020 = ... Hum. Pense nisso como um jogo, se quiser.|Se ajuda a aliviar a cabeça, que assim seja.
 EVENT_01_05_05_0021 = Ainda vê tudo isso como um jogo? Se ajuda a relaxar,|por ora, tudo bem, mas...
-EVENT_01_05_05_0022 = Pra você, ainda é um jogo, né, meu amo?|Se pensar assim te dá tranquilidade,|não vejo problema, mas...
+EVENT_01_05_05_0022 = O meu amo ainda encara tudo isso como um jogo, né?|Se pensar assim te traz tranquilidade,|não vejo problema, mas...
 EVENT_01_05_05_0030 = Mas isto não é brincadeira.|Tanto você quanto aquele bonitão precisam entender isso...
 EVENT_01_05_05_0030_00 = Mas pode ficar pra depois. Faltam poucos dias pra Batalha Decisiva.|Não temos tempo a perder.
 EVENT_01_05_05_0031 = Se você perder, eu também perco.|Não se esqueça disso.
@@ -35,10 +35,10 @@ EVENT_01_05_08_0010 = O jovem de armadura diz seu nome e faz uma reverência com
 EVENT_01_05_08_0020 = Esse nome que os dois disseram, <color=RED>Gawain</color>... será que é o Nome Verdadeiro dele?<keywait>||Na Guerra do Santo Graal, uma guerra de informação, o Nome Verdadeiro devia ser mantido em segredo.|E eles dizem assim, com toda a naturalidade...
 EVENT_01_05_08_0030 = É confiança, ao que parece.|Não creio que seja pose.
 EVENT_01_05_08_0031 = Deve ter muita confiança em si.|E não me parece presunção.
-EVENT_01_05_08_0032 = Então não tem problema descobrirem quem ele é?|É tanta confiança que chega a irritar.
+EVENT_01_05_08_0032 = Quer dizer que tanto faz descobrirem quem ele é?|É tanta confiança que chega a irritar, hein?
 EVENT_01_05_08_0040 = Parece que esse rapaz simplesmente|não dá importância às sutilezas da tática.
 EVENT_01_05_08_0041 = Força esmagadora e a confiança de quem sabe disso.|Com tudo isso, é natural que aquele garoto|nem ligue pros detalhes da tática.
-EVENT_01_05_08_0042 = "Guerra de informação? Isso é de comer?"|É bem por aí.|Esses dois nem ligam pra esses detalhes de tática.
+EVENT_01_05_08_0042 = “Guerra de informações? Que é isso? É de comer?”|Só falta dizerem isso!|Esses dois não dão a mínima pra detalhes táticos.
 EVENT_01_05_08_0050 = Nada de truques. Pôr todas as cartas na mesa.|Será que é isso que se chama porte de rei?<keywait>||Na postura de <color=BLUE>Leo</color>, sinto a certeza inabalável de que a vitória lhe cabe por direito.<keywait>||Não conheço o <color=BLUE>Leo</color> do mundo real, mas, se pra ele vencer é algo corriqueiro, um destino traçado desde o nascimento...
 EVENT_01_05_08_0060 = O que houve? Fomos colegas de turma, lembra?|Não precisa fazer essa cara.
 EVENT_01_05_08_0070 = Espero que nos vejamos outra vez.|Que você lute sem deixar arrependimentos.
@@ -92,13 +92,13 @@ EVENT_01_05_21_0020_02_00 = Eu vi daqui também. O <color=BLUE>Leo-san</color> a
 EVENT_01_05_21_0020_02_01 = Será que é isso que chamam de <color=RED>tranquilidade de um rei</color>?|Nunca vi alguém assim.|Deve ser um Mestre e tanto.
 EVENT_01_05_22_0010 = Hum. Cavaleiro da Távola Redonda, que título pomposo.|Mas deve mesmo ser o Espírito Heroico|de um cavaleiro renomado.
 EVENT_01_05_22_0011 = <color=BLUE>Sir Gawain</color>, da Távola Redonda, é?|Um Espírito Heroico de primeira.|Não esperava menos do Servo daquele garoto.
-EVENT_01_05_22_0012 = Então era <color=BLUE>Sir Gawain</color>, da Távola Redonda?|É um nome e tanto.|Assim dá pra entender a pose do garoto.
+EVENT_01_05_22_0012 = Então era <color=BLUE>Sir Gawain</color>, cavaleiro da Távola Redonda?|Até que é um <ruby=big name>nome de peso</ruby>, hein?|Agora dá pra entender o porte de rei daquele garoto.
 EVENT_01_05_22_0020 = <color=BLUE>Gawain</color>, é? Talvez ainda tenhamos de enfrentar|esse Mestre chamado <color=BLUE>Leo</color>.|Convém guardar o que lemos neste livro.
 EVENT_01_05_22_0021 = Talvez ainda tenhamos que lutar|contra aquele garoto.|É melhor guardar o que acabamos de ler.
-EVENT_01_05_22_0022 = Talvez um dia tenhamos que lutar contra os dois.|Vale a pena lembrar do livro,|nem que seja só por alto.
+EVENT_01_05_22_0022 = Talvez um dia tenhamos que lutar contra os dois.|Seria bom lembrar do que lemos no livro,|nem que seja só por alto, né?
 EVENT_01_05_24_0010 = Hum? Aquele ali, se não me engano...
 EVENT_01_05_24_0011 = Ei, ei. Não me diga que é...
-EVENT_01_05_24_0012 = Opa! Será que é...?
+EVENT_01_05_24_0012 = Ora, ora! Será que é...?
 EVENT_01_05_27_0010 = Hmm, <color=BLUE>Shinjiii</color>... Só essa mixaria?|Tá feia a coisa, hein?
 EVENT_01_05_27_0020 = Já não te disse lá no começo|o que é preciso pra me pôr pra trabalhar?
 EVENT_01_05_27_0030 = Quê? Ainda não chega?! Sua gananciosa!

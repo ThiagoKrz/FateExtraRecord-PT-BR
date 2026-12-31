@@ -349,25 +349,25 @@ SQ01_0105_0010 = Num canto da Arena, lá está ela, imponente. Uma <color=RED>es
 SQ01_0105_0020 = Mas espera... Espada de bambu não tem lâmina nem ponta afiada. Como é que essa foi se cravar numa pedra?<keywait>||Pensando bem, até o teletransporte pra Arena é um mistério... Que espada misteriosa. Misteriosa demais...!
 SQ01_0105_0030 = Hm. Faz sentido o que diz, mas não deve haver nada por trás disso. Esqueça.
 SQ01_0105_0031 = Também acho estranho.|Mas foi aquela professora que pediu.|Melhor não pensar muito.
-SQ01_0105_0032 = Hihi, você leva tudo tão a sério, <ruby=Mestre>meu amo</ruby>.|Aqui é um mundo virtual, lembra?|Dá pra dizer que vale quase tudo!
+SQ01_0105_0032 = Hihi, o <ruby=Mestre>meu amo</ruby> leva tudo tão a sério, hein?|Num mundo virtual como este, dá pra dizer|que tudo é possível, sabia?
 SQ01_0105_0040 = Mas que interessante, uma espada de treino do Oriente!|Quanto mais olho, mais estranho acho o formato.|Como é que se usa?
 SQ01_0105_0041 = ... Francamente. Já não bastavam <color=BLUE>Tohsaka Rin</color> e <color=BLUE>Matou Shinji</color>...|Pelo visto, o laço que me prende a ela|também é dos que nunca se desfazem.
-SQ01_0105_0042 = Aqui você vê até uma moça como eu,|com orelhas de bicho e rabo de verdade.|Espada de bambu cravada na pedra? Normalzinho!
+SQ01_0105_0042 = Aqui dá pra ver até a minha pessoa,|com orelhas de bicho e cauda de verdade.|Então dá pra cravar uma espada de bambu na pedra, sim!
 SQ01_0105_0050 = No ombro, pra intimidar.<Voice=SC_PLYR_SQ01_0105_0050_A>|Com a ponta, pra coçar as costas.<Voice=SC_PLYR_SQ01_0105_0050_B>|Grita “Excalibuuuur!”<Voice=SC_PLYR_SQ01_0105_0050_C>
 SQ01_0105_0051 = Que laço é esse?<Voice=SC_PLYR_SQ01_0105_0051_A>|Você conhece a professora?<Voice=SC_PLYR_SQ01_0105_0051_B>|O que vocês são um do outro?<Voice=SC_PLYR_SQ01_0105_0051_C>
 SQ01_0105_0052 = É assim que funciona?<Voice=SC_PLYR_SQ01_0105_0052_A>|Aliás, Caster, você é meio humana, meio fera?<Voice=SC_PLYR_SQ01_0105_0052_B>|Posso puxar seu rabo?<Voice=SC_PLYR_SQ01_0105_0052_C>
 SQ01_0106_0010 = Ora! Em seu país, essa espada de treino|é a arma típica dos professores carrascos e dos delinquentes?|Mas... de onde tiraram essa ideia?
 SQ01_0106_0011 = É difícil explicar, mas é um laço que guardo com carinho. A pessoa que serviu de modelo pra ela era alguém e tanto. Enfim, isso não tem nada a ver com esta Guerra do Santo Graal.
-SQ01_0106_0012 = E como! ... Só que tem um certo público que cai matando quando eu falo essas coisas... Vou pegar leve daqui pra frente, tá? ♡
+SQ01_0106_0012 = Claro que sim! ...Mas tem um certo público que|cai matando quando faço esse tipo de comentário...|Daqui pra frente, vou me policiar, tá? ♡
 SQ01_0107_0010 = ... Hm? Está falando sério?|É grande demais pra coçar as costas.|Está tirando sarro de mim, não está?
 SQ01_0107_0011 = Conheço a pessoa que serviu de modelo pra ela. Isso é tudo. Uma guerra dessas não é lugar pra falar dela.
-SQ01_0107_0012 = Hm, é complicado.|Os detalhes são meio delicados, então, por enquanto... sem comentários!
+SQ01_0107_0012 = Hmmm, essa é complicada, hein?|Como é meio delicado entrar em detalhes,|por enquanto, me permita um ''sem comentários''...!
 SQ01_0108_0010 = Hm? E quando grita, o que acontece?|Se sai um golpe capaz de varrer tudo em volta,|então é um autêntico <color=RED>Fantasma Nobre</color>...
 SQ01_0108_0011 = Não chega a ser uma relação,|mas ainda guardo uma lembrança dela.|Enfim, não tem nada a ver com esta Guerra do Santo Graal.
 SQ01_0108_0012 = Ah! Don't touch my tail, meu amo!|Deixa pra quando a gente estiver mais... você sabe.|E aí, bem de levinho e com carinho, por favor...!
 SQ01_0109_0010 = Seja como for, é fascinante como vivem em outras terras.|Só de ouvir já se aprende algo novo.
 SQ01_0109_0011 = ... Opa.|Deixei no ar mais do que devia.|Desculpe. Esqueça que eu falei disso.
-SQ01_0109_0012 = Enfim, ficar cismando com regra, coerência,|realismo e essas coisas faz mal à saúde.|Espada de bambu fincada na pedra é parte do charme!
+SQ01_0109_0012 = Enfim, ficar cismando com regras, coerência,|realismo e essas coisas faz mal à saúde.|A espada de bambu na pedra? Faz parte do charme!
 SQ01_0109_0020 = É até uma pena largar essa tal espada de bambu, mas vamos devolvê-la àquela professora assim que pudermos.
 SQ01_0109_0021 = Bem... Na próxima pausa na exploração da Arena, vamos devolver a espada a ela.
 SQ01_0109_0022 = Espada de bambu misteriosa na mão!|Quando pintar uma brecha,|vamos levar pra <color=BLUE>Tigresa-sensei</color>!
