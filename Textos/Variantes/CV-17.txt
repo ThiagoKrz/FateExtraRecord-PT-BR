@@ -19,7 +19,7 @@ CV_17_0002_0120 = Cale a boca... Vergonha é uma coisa que eu nunca tive!
 CV_17_0002_0210 = Argh... Ataca sem medir as consequências, sem se importar com o que lhe aconteça...
 CV_17_0002_0211 = Argh, não há limite para os ataques dele. Vai sacrificar até o próprio corpo?
 CV_17_0002_0212 = Mas que ataque mais absurdo... Não tem problema se acabar destruindo o próprio corpo?
-CV_17_0002_0220 = Gente assim é perigosa. Tome cuidado, Maestro!
+CV_17_0002_0220 = Gente assim é perigosa. Toma cuidado, Maestro!
 CV_17_0002_0221 = As artes proibidas são assustadoras. Cuidado, <honorific m=Mestre f=Mestra>!
 CV_17_0002_0222 = É por isso que Berserkers me dão tanto medo. Cuidado, <ruby=Mestre>meu amo</ruby>!
 CV_17_0099_0000 = <growl>12578</growl>
@@ -30,6 +30,6 @@ CV_17_0099_1010_03 = Hnngh!
 CV_17_0099_1010_04 = Haaaah!
 CV_17_0099_1010_05 = <growl>1437</growl>
 CV_17_0099_1010_06 = <growl>15678</growl>
-CV_17_0099_1020 = Perdeu a bela lógica da sua arte? Isso me entristece.
+CV_17_0099_1020 = Perdeste a bela lógica da tua arte? Isso me entristece.
 CV_17_0099_1021 = O poder o enlouqueceu a ponto de abandonar os princípios do punho, Shuwen...?
 CV_17_0099_1022 = Não aguento mais ver isso...

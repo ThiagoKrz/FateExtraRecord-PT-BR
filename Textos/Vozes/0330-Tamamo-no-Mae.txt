@@ -99,7 +99,7 @@ BV_0330_03_0022 = Eu espero. Quanto tempo for! Onde for!
 BV_0330_04_0010 = A vida dos humanos é mesmo passageira, né?
 BV_0330_04_0011 = Hoje eu não perco por nada! ♪
 BV_0330_04_0012 = Vamos lá, quero ouvir uns gritos mais afinados! ♪
-BV_0330_04_0013 = Assim não dá, <ruby=Mestre>meu amo</ruby>.
+BV_0330_04_0013 = Isso aí nem dá pro começo, <ruby=Mestre>meu amo</ruby>.
 BV_0330_04_0014 = Sentiu o poder do amor?!
 BV_0330_04_0015 = Já tá na hora de acabar com isso, né?
 BV_0330_04_0020 = Força, meu amo!
@@ -164,7 +164,7 @@ BV_0330_07_0011 = Isso... pra mim?|Q-que emoção!
 BV_0330_07_0012 = Deve ser coisa boa.|Foi o <ruby=Mestre>meu amo</ruby> que escolheu.
 BV_0330_07_0020 = Até me arrepio de ver você crescer assim!
 BV_0330_07_0021 = Ahhh, é de se apaixonar.
-BV_0330_07_0022 = Aaaah! ☆ Subi de nííível!
+BV_0330_07_0022 = Aaaah! ☆ Você subiu de nííível!
 BV_0330_93_0010 = Vamos com tudo!
 BV_0330_93_0020 = Vamos, <honorific m=Mestre f=Mestra>.
 BV_0330_93_0030 = Hoje também temos um encontro na Arena, né?

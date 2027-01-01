@@ -1,6 +1,6 @@
 AV_0110_02_0000 = ...Peguei.
 AV_0110_02_0001 = Não resista...!
-AV_0110_02_0002 = Afunde.
+AV_0110_02_0002 = Caia.
 AV_0110_02_0010_01 = Acompanhe-me, Assassin.
 AV_0110_52_0000 = Sai da frenteeee!!!
 AV_0110_52_0001 = Sofra!

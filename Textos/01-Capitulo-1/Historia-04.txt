@@ -1,7 +1,7 @@
-EVENT_01_04_02_0010 = Acordou, Maestro? Se bem me lembro,|hoje abrem um novo andar da Arena.
+EVENT_01_04_02_0010 = Acordaste, Maestro? Se bem me lembro,|hoje abrem um novo andar da Arena.
 EVENT_01_04_02_0011 = Bom dia, <honorific m=Mestre f=Mestra>.|Hoje devem liberar um novo andar da Arena.
 EVENT_01_04_02_0012 = Bom dia, <ruby=Mestre>meu amo</ruby>!|Hoje abre um andar novo na Arena, não é?
-EVENT_01_04_02_0020 = O andar anterior já começava a me entediar.|Deixe comigo. Vou inspecionar essas novas terras!
+EVENT_01_04_02_0020 = O andar anterior já começava a me entediar.|Deixa comigo. Vou inspecionar essas novas terras!
 EVENT_01_04_02_0021 = A paisagem pouco importa no treino,|mas não quero que acabe se entediando.|Quem sabe uma mudança de ares lhe faça bem.
 EVENT_01_04_02_0022 = Em jogos assim, quanto mais longe a gente vai,|mais fortes ficam os inimigos.|Mas, comigo ao seu lado, não há com que se preocupar!
 EVENT_01_04_02_0030 = <center>A segunda metade da Arena da primeira rodada,|<center>o <color=RED>2º andar</color>, foi liberada.
@@ -87,7 +87,7 @@ EVENT_01_04_21_0012 = Botar o próprio nome bem na frente... Que mau gosto!|Ou s
 EVENT_01_04_21_0012_00 = Seja como for, confiança de verdade ele tem. Todo cuidado é pouco.
 EVENT_01_04_21_0020 = ... Não, não é hora de falar nisso.
 EVENT_01_04_23_0020 = Kekeke! BOOOOMBAAAA!!
-EVENT_01_04_24_0010 = Desvie, <ruby=Mestre>Maestro</ruby>! É uma bomba!
+EVENT_01_04_24_0010 = Desvia, <ruby=Mestre>Maestro</ruby>! É uma bomba!
 EVENT_01_04_24_0011 = Desvie, <honorific m=Mestre f=Mestra>! Uma bomba!
 EVENT_01_04_24_0012 = Cuidado! É uma bomba!
 EVENT_01_04_25_0010 = BOOOOMBAAAA!!
@@ -113,12 +113,12 @@ EVENT_01_04_32_0022 = <ruby=Mestre>Meu amo</ruby>, à esquerda!
 EVENT_01_04_33_0010 = Hm. Esse tipo de inimigo eu deixo contigo!
 EVENT_01_04_33_0011 = Parece que agora é com você. Cuide disso pra mim.
 EVENT_01_04_33_0012 = Muito bem! Agora é a sua vez, <ruby=Mestre>meu amo</ruby>!
-EVENT_01_04_34_0010 = Muito bem. Você desfez o programa daquele moleque insolente.|Mesmo sem memória,|você ainda tem talento de <ruby=Wizard>Mago</ruby>.
+EVENT_01_04_34_0010 = Muito bem. Desfizeste o programa daquele moleque insolente.|Mesmo sem memória,|ainda tens talento de <ruby=Wizard>Mago</ruby>.
 EVENT_01_04_34_0011 = Acabou com aquele bombardeiro irritante. Nada mal.
 EVENT_01_04_34_0011_00 = ......
 EVENT_01_04_34_0011_01 = Já entendi que não dá.|Também entendi por que você se dá tão bem com aquele sujeito.
 EVENT_01_04_34_0012 = Bravo! Deletou o mini Cabeça de Alga das bombas!|Sabia que ia conseguir, meu amo. Belo hack!
-EVENT_01_04_34_0020 = Então essa era a armadilha do bonitão, o Shinji the Wild...|Como está? Não se feriu?
+EVENT_01_04_34_0020 = Então essa era a armadilha do bonitão, o Shinji the Wild...|Como estás? Não te feriste?
 EVENT_01_04_34_0021 = É isso, <honorific m=Mestre f=Mestra>. Até sem memória, você tem poderes de <ruby=Wizard>Mago</ruby>. Será que não consegue fazer uma armadilha parecida?
 EVENT_01_04_34_0022 = Acho que a gente passou|por aquele inferno de jogo retrô em pixel art.|Não se machucou, <ruby=Mestre>meu amo</ruby>?
 EVENT_01_04_34_0030 = Sim, tô bem.<Voice=SC_PLYR_EVENT_01_04_34_0030_A>|... É Shinji the World!<Voice=SC_PLYR_EVENT_01_04_34_0030_B>|Que perigo esse Shinji the Field!<Voice=SC_PLYR_EVENT_01_04_34_0030_C>
@@ -149,7 +149,7 @@ EVENT_01_04_37_0072 = Vai ver o Cabeça de Alga desperta o instinto materno.|É 
 EVENT_01_04_38_0010 = Mas como foi ficar assim, se tem potencial?|Será que foi mal orientado?
 EVENT_01_04_38_0011 = Se ele tem mesmo a idade que aparenta,|custa a crer que já esteja no ensino médio...
 EVENT_01_04_38_0012 = Pelo visual do garoto das bombas,|o Cabeça de Alga deve gostar mesmo de videogame.
-EVENT_01_04_38_0020 = Mudei um pouco de opinião a respeito dele.|E você?
+EVENT_01_04_38_0020 = Mudei um pouco de opinião a respeito dele.|E tu?
 EVENT_01_04_38_0020_00 = O quê? Ele sempre foi assim?
 EVENT_01_04_38_0021 = Bem, é claro que, mesmo entre alunos do ensino médio,|tem gente de todo tipo.
 EVENT_01_04_38_0022 = Se a gente tivesse se conhecido em outro lugar,|talvez acabássemos virando bons amigos...
@@ -164,7 +164,7 @@ EVENT_01_04_41_0020_00 = Mas que fedelho! Podia ter machucado alguém!
 EVENT_01_04_41_0021 = ... Argh?!
 EVENT_01_04_41_0021_00 = Por ora, basta que você esteja bem.|Ainda assim...
 EVENT_01_04_41_0022 = Aaaah!
-EVENT_01_04_42_0010 = Ainda bem que você está a salvo.|Belo reflexo!
+EVENT_01_04_42_0010 = Ainda bem que estás a salvo.|Belo reflexo!
 EVENT_01_04_42_0011_00 = Tentar nos esmagar com um navio...|Isso já passou dos limites de uma brincadeira.
 EVENT_01_04_42_0011_01 = Shinji the World... Acho que subestimei isso.
 EVENT_01_04_42_0012 = Ufa!|Essa foi por um triz, <ruby=Mestre>meu amo</ruby>!
@@ -179,7 +179,7 @@ EVENT_01_04_45_0010 = Iááá! Daqui vocês não passam!
 EVENT_01_04_46_0010 = Oh! Uma muralha de moleques!
 EVENT_01_04_46_0011 = Ora. Se amontoaram pra fazer uma parede.
 EVENT_01_04_46_0012 = Isso é... uma pirâmide humana de mini Cabeças de Alga?!
-EVENT_01_04_46_0020 = Maestro, é sua vez!
+EVENT_01_04_46_0020 = Maestro, é tua vez!
 EVENT_01_04_46_0021 = <honorific m=Mestre, agora é a sua vez f=Mestra, conto com você agora>.
 EVENT_01_04_46_0022 = Assim não dá pra passar.|<ruby=Mestre>Meu amo</ruby>, é a sua vez!
 EVENT_01_04_47_0010 = Keke! Deu breeeecha!!
@@ -204,7 +204,7 @@ EVENT_01_04_53_0020 = Caminho aberto. Vamos, <ruby=Mestre>Maestro</ruby>!
 EVENT_01_04_53_0021 = Com isso, podemos atravessar.|Vamos em frente.
 EVENT_01_04_53_0022 = Caminho livre! Vamos, <ruby=Mestre>meu amo</ruby>!
 EVENT_01_04_54_0010 = Iááá! Daqui vocês não passam!
-EVENT_01_04_55_0010 = Que falta de imaginação! Sua vez, <ruby=Mestre>Maestro</ruby>!
+EVENT_01_04_55_0010 = Que falta de imaginação! Tua vez, <ruby=Mestre>Maestro</ruby>!
 EVENT_01_04_55_0011 = Outra parede? <honorific m=Mestre f=Mestra>, é sua vez!
 EVENT_01_04_55_0012 = Pirâmide humana de nooovo?|É só pôr essas algas na água que elas se multiplicam...
 EVENT_01_04_55_0022 = É com você, <ruby=Mestre>meu amo</ruby>!
@@ -216,10 +216,10 @@ EVENT_01_04_57_0022 = Ai, ai. Essa gente não aprende, né?
 EVENT_01_04_58_0010 = Achei você, garoto das bombas!
 EVENT_01_04_58_0011 = Ali. É o garoto das bombas.
 EVENT_01_04_58_0012 = Ali! O Cabeça de Alga em miniatura com as bombas!
-EVENT_01_04_58_0020 = Maestro, conto com você.
+EVENT_01_04_58_0020 = Maestro, conto contigo.
 EVENT_01_04_58_0021 = <honorific m=Mestre f=Mestra>, deixo isso com você.
 EVENT_01_04_58_0022 = <ruby=Mestre>Meu amo</ruby>, dê uma lição nele!
-EVENT_01_04_59_0010 = Muito bem. Eu esperava isso de você, <ruby=Mestre>Maestro</ruby>.
+EVENT_01_04_59_0010 = Muito bem. Eu esperava isso de ti, <ruby=Mestre>Maestro</ruby>.
 EVENT_01_04_59_0011 = Ótimo. Belo trabalho, <honorific m=Mestre f=Mestra>.
 EVENT_01_04_59_0012 = Deletou com estilo! Muito bem!
 EVENT_01_04_59_0020 = Aquela armadilha é coisa de criança,|mas já começa a ter sua graça.
@@ -247,7 +247,7 @@ EVENT_01_04_61_0020 = E então, <ruby=Mestre>Maestro</ruby>? O que faremos?
 EVENT_01_04_61_0021 = Pois bem. O que vai fazer, <honorific m=Mestre f=Mestra>?
 EVENT_01_04_61_0022 = O resto é com você, <ruby=Mestre>meu amo</ruby>!
 EVENT_01_04_62_0010 = Kekeke! Incompetente, incompetente, incompeteeeente!|Isso aí nem coça!
-EVENT_01_04_62_0020 = Hum. Sua força ainda não basta pra derrubar a muralha.|Até que esse Shinji the Shield sabe se defender.
+EVENT_01_04_62_0020 = Hum. Tua força ainda não basta pra derrubar a muralha.|Até que esse Shinji the Shield sabe se defender.
 EVENT_01_04_62_0021 = Complicou. Tinha que ser o Shinji the World.|A sua força ainda não basta, <honorific m=Mestre f=Mestra>.
 EVENT_01_04_62_0022 = Nem você consegue derrubar isso, <ruby=Mestre>meu amo</ruby>?|Lixo é lixo.|Mas esse aí pelo visto é lixo espacial...
 EVENT_01_04_62_0030 = Que faremos?|Não podemos avançar sem derrubar a muralha...
@@ -280,18 +280,18 @@ EVENT_01_04_67_0022 = Como assim?! O baú!
 EVENT_01_04_67_0022_00 = Não sei o que ele está tramando,|mas não vou deixar que leve o nosso tesouro!
 EVENT_01_04_67_0022_00_00 = <ruby=Mestre>Meu amo</ruby>, vamos seguir em frente mesmo assim?
 EVENT_01_04_67_0022_00_01 = Já tô perdendo a concentração.|O Cabeça de Alga ainda vai encher nossa paciência.|Que tal parar por hoje e descansar na igreja?
-EVENT_01_04_69_0010_00 = Maestro, ainda pretende seguir em frente?
+EVENT_01_04_69_0010_00 = Maestro, ainda pretendes seguir em frente?
 EVENT_01_04_69_0010_01 = Já perdi a concentração. Chega de aturar as armadilhas daquele bonitão.|Que tal voltar à base e descansar?
 EVENT_01_04_81_0010 = Então, por hoje, chega.|Vamos repousar na base.
 EVENT_01_04_81_0011 = Entendido. Vamos voltar pra igreja e descansar.
 EVENT_01_04_81_0012 = Então por hoje é só, né?|Vamos descansar juntinhos na igreja.
-EVENT_01_04_85_0010 = Oh! Veja, Maestro!
+EVENT_01_04_85_0010 = Oh! Vê, Maestro!
 EVENT_01_04_85_0011 = Ora, mas isso é...
 EVENT_01_04_85_0012 = Putz... Entregaram mesmo!
 EVENT_01_04_85_0020 = A cama que me ofertaram de manhã já chegou!|Essa tal de <color=BLUE>Ciel</color> trabalha depressa.
 EVENT_01_04_85_0021 = Parece que entregaram a cama que ganhamos na loja.|Só não sei se deviam entrar no quarto sem permissão...
 EVENT_01_04_85_0022 = A segunda cama que ganhamos na loja já chegou?!|Aproveitaram que a gente saiu!
-EVENT_01_04_85_0030 = Muito bem! Você não precisa mais dormir no chão.
+EVENT_01_04_85_0030 = Muito bem! Não precisas mais dormir no chão.
 EVENT_01_04_85_0031 = Pelo menos agora posso me despedir da cadeira.|Ainda bem.
 EVENT_01_04_85_0032 = ... <ruby=Mestre>Meu amo</ruby>, essa cama só vai atrapalhar.|Vou lá devolver!
 EVENT_01_04_85_0032_00 = Resolvi não devolver a cama, por enquanto.|Não quero que fique de mal comigo, meu amo.
@@ -301,7 +301,7 @@ EVENT_01_04_86_0011 = Mais um dia em que conseguimos|voltar pro My Room.
 EVENT_01_04_86_0020 = Foi divertido, mas aqueles moleques me cansaram.|Não vejo a hora de me jogar na cama.
 EVENT_01_04_86_0021 = Quem diria que iam nos bombardear na Arena.|Mesmo em miniatura, ele continua tão irritante quanto sempre.
 EVENT_01_04_86_0022 = Aquelas bombas na Arena deram trabalho, hein?|Mas ele já gastou tanta <ruby=recurso>energia mágica</ruby>|logo no começo...
-EVENT_01_04_86_0030 = A partir desta noite, temos duas camas.|Agora você também poderá descansar à vontade.
+EVENT_01_04_86_0030 = A partir desta noite, temos duas camas.|Agora tu também poderás descansar à vontade.
 EVENT_01_04_86_0031 = Por sorte, de hoje em diante temos duas camas.|Assim podemos recuperar as forças depois do cansaço da Arena.
 EVENT_01_04_86_0032 = Se continuar assim vai perder o fôlego logo.|Quanto a nós,|vamos no nosso ritmo.
 EVENT_01_04_86_0040 = Maestro, que tal deixar a conversa pra depois|e nos recolhermos por hoje?
@@ -311,7 +311,7 @@ EVENT_01_04_86_0042 = Sendo assim, meu amo, que tal descansar por hoje|pra recup
 EVENT_01_04_87_0010 = Muito bem. Então vamos logo para a cama!
 EVENT_01_04_87_0011 = Sim. É o mais sensato...
 EVENT_01_04_87_0012 = Sim. Mas, antes de ir pra cama,|vamos fazer uma reunião de família|pra discutir a questão de onde dormir...
-EVENT_01_04_88_0010 = Hum, entendo. Termine o que tem a fazer|e venha falar comigo de novo.
+EVENT_01_04_88_0010 = Hum, entendo. Termina o que tens a fazer|e vem falar comigo de novo.
 EVENT_01_04_88_0011 = Entendo. Então me chame quando for descansar.
 EVENT_01_04_88_0012 = Entendi.|Quando terminar seus afazeres, me chame de novo.
 EVENT_01_04_89_0010 = O que foi, <honorific m=Mestre f=Mestra>?|Vai se recolher por hoje?
@@ -334,10 +334,10 @@ EVENT_01_04_90_0032_01 = Pronto, decidi!|Vou levar a cama pra garota do Reflexo 
 EVENT_01_04_90_0040 = Você é mais infantil do que parece.<Voice=SC_PLYR_EVENT_01_04_90_0040_A>|Você é uma graça, hein?<Voice=SC_PLYR_EVENT_01_04_90_0040_B>|... Que tal a gente dormir junto, afinal?<Voice=SC_PLYR_EVENT_01_04_90_0040_C>
 EVENT_01_04_90_0041 = Vou deixar o quarto fofinho.<Voice=SC_PLYR_EVENT_01_04_90_0041_A>|Vou deixar o quarto estiloso.<Voice=SC_PLYR_EVENT_01_04_90_0041_B>|Vou fazer uma oficina de mago.<Voice=SC_PLYR_EVENT_01_04_90_0041_C>
 EVENT_01_04_90_0042 = Ei, ei!<Voice=SC_PLYR_EVENT_01_04_90_0042_A>|Para com isso.<Voice=SC_PLYR_EVENT_01_04_90_0042_B>|Senta!<Voice=SC_PLYR_EVENT_01_04_90_0042_C>
-EVENT_01_04_91_0010 = Hum? Você anda subestimando|a importância de uma boa noite de sono?
+EVENT_01_04_91_0010 = Hum? Andas subestimando|a importância de uma boa noite de sono?
 EVENT_01_04_91_0011 = Francamente. Não ouviu o que eu disse?|Um quarto fofinho no campo de batalha...
 EVENT_01_04_91_0012 = Buááá! Quanta dureza, meu amo! E o meu pouquinho de dere, nada ainda?
-EVENT_01_04_91_0020 = O sono afeta as forças e o moral.|Durma bem, coma bem e lute bem.|Grave isto: é o básico da guerra.
+EVENT_01_04_91_0020 = O sono afeta as forças e o moral.|Dorme bem, come bem e luta bem.|Grava isto: é o básico da guerra.
 EVENT_01_04_91_0021 = Bom, <honorific m=o jovem dono f=a senhorita dona> deste quarto é você.|Deixe uma gracinha ou uma fofura, faça como preferir.
 EVENT_01_04_91_0022 = É uma pena,|mas, se é ordem sua, <ruby=Mestre>meu amo</ruby>, não tem jeito.|Vou deixar a cama em paz.
 EVENT_01_04_91_0030_00 = Enquanto a <color=BLUE><servant_rank></color> faz esse discurso tão convincente, me sento na cama que acabou de chegar.<keywait>||Parece que ela tem toda a razão, mas...|se não me engano, quem me fez dormir no chão foi ela mesma...<keywait>
@@ -348,12 +348,12 @@ EVENT_01_04_91_0031_02 = O <color=BLUE><servant_rank></color> diz isso e dá de 
 EVENT_01_04_92_0010 = Hum? Já está falando dormindo, e nem se deitou?
 EVENT_01_04_92_0011 = Hum. Agradeço, mas...|Não está dizendo isso só por minha causa, está?
 EVENT_01_04_92_0012 = Ah! Q-quase sentei sem pensar.|Mas eu não sou cachorro, viu?
-EVENT_01_04_92_0020 = Temos duas camas.|Não há por que dividir uma só.|Deixe para falar disparates quando dormir.
+EVENT_01_04_92_0020 = Temos duas camas.|Não há por que dividir uma só.|Deixa para falar disparates quando dormires.
 EVENT_01_04_92_0021 = O quarto é seu, de mais ninguém.|Faça o que quiser sem se preocupar comigo.
 EVENT_01_04_92_0022 = Mas, se é ordem sua, <ruby=Mestre>meu amo</ruby>, não tem jeito, né?|Vou deixar a cama em paz.
 EVENT_01_04_92_0040 = Aguento a resposta cortante que a <color=BLUE><servant_rank></color> me dá com a maior calma|e me sento na cama que acabou de chegar.<keywait>||É quando...
 EVENT_01_04_92_0051 = O <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||Como Servo, ele sempre faz questão de me dar a palavra final por eu ser <honorific m=Mestre f=Mestra>.<keywait>||Mas o quarto é tão dele quanto meu.|Já que moramos juntos, será que não tem nada que ele queira?
-EVENT_01_04_93_0010 = Oh? Não me diga que vai dormir na cama nova?
+EVENT_01_04_93_0010 = Oh? Não me digas que vais dormir na cama nova?
 EVENT_01_04_93_0011 = Não quero nada em especial, mas... pensando bem, tenho um pedido. Pode me ouvir?
 EVENT_01_04_93_0011_00 = Claro.<Voice=SC_PLYR_EVENT_01_04_93_0011_00_A>|O que é?<Voice=SC_PLYR_EVENT_01_04_93_0011_00_B>|Fique à vontade.<Voice=SC_PLYR_EVENT_01_04_93_0011_00_C>
 EVENT_01_04_93_0012 = Só quero deixar uma coisa clara.|Não estou querendo aumentar|a classificação indicativa por qualquer besteira.
@@ -362,7 +362,7 @@ EVENT_01_04_93_0012_01 = Se você não quiser, meu amo, penso em outro jeito.|O 
 EVENT_01_04_93_0020 = Naturalmente, quem vai testar|o conforto da cama nova sou eu.
 EVENT_01_04_93_0021 = Quero ficar com a cama nova pra mim. Por ser novinha em folha, o certo talvez fosse ficar com <honorific m=o Mestre f=a Mestra>, mas...
 EVENT_01_04_93_0022 = Entendi. Quando enfrentamos o primeiro inimigo, a <color=BLUE><servant_rank></color> me disse que os Servos lutam|com a energia mágica do Mestre.<keywait>||Nesse caso, fortalecer nosso vínculo e aumentar a nossa afinidade deve mesmo ser importante.<keywait>||Pelo visto, a <color=BLUE><servant_rank></color> não tinha segundas intenções.
-EVENT_01_04_93_0030 = Quanto a você, fique na cama antiga,|em meio ao perfume que deixei lá,|e sonhe com rosas.
+EVENT_01_04_93_0030 = Quanto a ti, fica na cama antiga,|em meio ao perfume que deixei lá,|e sonha com rosas.
 EVENT_01_04_93_0031 = Se lutarmos até a final, vamos morar aqui por um bom tempo. Já que é assim, queria uma cama só minha.
 EVENT_01_04_93_0032 = Brincadeirinha!|Nada do que eu disse é mentira.|Mas tenho segundas intenções de sobra, meu amo!
 EVENT_01_04_93_0042 = Claro que vou me controlar|e respeitar seu espaço, meu amo, maaas...

@@ -26,7 +26,7 @@ AV_0420_10_0010_06 = <ruby=Excalibur Galatine>Espada Giratória da Vitória</rub
 AV_0420_10_0010_07 = <ruby=Excalibur Galatine>Espada Giratória da Vitória</ruby>!!
 AV_0420_10_0010_08 = Noite, recua diante deste esplendor.
 AV_0420_10_0010_09 = É a proteção imutável que ilumina a terra!
-BV_0420_00_0060 = Por favor, deixe essa brincadeira por minha conta.
+BV_0420_00_0060 = Não brinque assim, meu rei. Por favor, deixe isto comigo.
 BV_0420_00_0061 = Com todo o respeito, esse é o meu dever.
 BV_0420_00_0062 = Meu rei, ao menos fique na retaguarda.
 BV_0420_00_0070 = É mais honra do que mereço!

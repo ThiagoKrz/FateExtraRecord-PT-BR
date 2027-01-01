@@ -13,10 +13,10 @@ CV_00_1002_0010 = Vamos, continue.
 CV_00_1003_0010 = O Graal pergunta. Quem é você? A que veio? O que deseja?
 CV_00_1003_0020 = O Santo Graal observa você, sua força, a essência da sua alma.
 CV_00_1100_0000 = ... Acabou. Sua voz não chegou a ninguém.
-CV_00_2004_0010 = Aqui, <honorific m=o Mestre f=a Mestra> é você.
+CV_00_2004_0010 = Aqui, <honorific m=o Mestre f=a Mestra> és tu.
 CV_00_2004_0011 = <honorific m=O Mestre f=A Mestra> é você.
 CV_00_2004_0012 = Muito bem, <ruby=Mestre>meu amo</ruby>, daqui pra frente...
-CV_00_2004_0020 = No ataque ou na defesa, reja-me como bem entender.
+CV_00_2004_0020 = No ataque ou na defesa, faze-me soar como bem entenderes.
 CV_00_2004_0021 = No ataque ou na defesa, dê as ordens que quiser.
 CV_00_2004_0022 = Pode me mandar atacar ou defender à vontade!
 CV_00_2100_0010 = Que batalha esplêndida!|Pode se encantar comigo, sabia?

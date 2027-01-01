@@ -136,7 +136,7 @@ BV_0320_06_0060 = Não deu pra tirar os filés, mas você soube limpar o peixe, 
 BV_0320_06_0070 = Um belo exemplo de heroísmo. Eu devia aprender com você.
 BV_0320_06_0080 = As garras do inimigo como arma... Bem pensado, <honorific m=Mestre f=Mestra>.
 BV_0320_06_0090 = Quer que eu projete aquela espada enorme? Ora, vou acabar com a coluna só de levantar aquilo.
-BV_0320_06_0100 = A cria deu trabalho, mas quem a pôs no mundo não vale nada. É, já era de esperar.
+BV_0320_06_0100 = A cria deu trabalho, mas quem a pôs no mundo não é de nada. É, já era de esperar.
 BV_0320_06_0110 = <honorific m=Meu Mestre f=Minha Mestra> não disfarça bem. Lutei como sempre. Era isso?
 BV_0320_06_0120 = Que insistência pra atrair freguesia. Se continuar atrás de nós, vou usar toda a força pra tirar você do caminho.
 BV_0320_06_0130 = É graças a você que posso ser quem quero ser... Obrigado, <honorific m=Mestre f=Mestra>.

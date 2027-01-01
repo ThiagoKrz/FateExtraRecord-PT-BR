@@ -103,7 +103,7 @@ NPC_00_0182_0020_08 = Já. Me contaram na sala...|Não acha que tem boato assust
 NPC_00_0182_0020_08_00 = É, tem até um boato de que são 108 boatos assustadores. Só esse boato já dá medo, né?
 NPC_00_0182_0020_09 = Aquele ali é o aluno novo? Que popularidade, hein!
 NPC_00_0182_0020_09_00 = Como é que todo mundo consegue puxar papo assim com quem acabou de chegar? Que facilidade pra fazer amizade!
-NPC_00_0182_0020_10 = Aquela garota de vermelho tem uma presença incrível. Parece que tem um encanto que atrai todo mundo.
+NPC_00_0182_0020_10 = Aquele garoto de vermelho tem uma presença incrível. Parece que tem um encanto que atrai todo mundo.
 NPC_00_0182_0020_10_00 = Será que é isso que chamam de brilho de estrela?
 NPC_00_0182_0020_11 = Você já ouviu a história|do assassino que aparece depois da aula?
 NPC_00_0182_0020_11_00 = Enquanto todo mundo só pensa no almoço e no aluno novo, alguém pode estar de olho na gente. Você também, tome cuidado.
@@ -691,7 +691,7 @@ NPC_00_0285_0010 = Ataques a esmo, sumiços misteriosos,|uma porta pra outro mun
 NPC_00_0285_0020 = Já reparou que todos os boatos desta escola|têm a ver com gente desaparecendo?
 NPC_00_0286_0010 = <color=BLUE>Matou Shinji</color>, é...?
 NPC_00_0286_0020 = Tenho certeza de que já ouvi esse nome. Eu... em algum lugar...
-NPC_00_0287_0010 = Eu também vim até aqui pra pedir uma previsão|sobre o meu futuro com ela, mas...
+NPC_00_0287_0010 = Eu também vim até aqui pra pedir uma previsão|sobre o meu futuro com ele, mas...
 NPC_00_0287_0020 = Entrar na sala de outra turma, ainda mais na dos veteranos...|Tem que ter muita coragem, né?
 NPC_00_0290_0010 = Já pensou que tudo neste mundo|pode ser uma ilusão?
 NPC_00_0290_0020 = ... Acho que você nunca pensou nisso.|Tá com a maior cara de quem não tem uma preocupação na vida.

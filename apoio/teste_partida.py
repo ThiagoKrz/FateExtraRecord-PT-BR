@@ -45,7 +45,7 @@ class Regras(unittest.TestCase):
             ('BV_0040_05_0020','Mestre','Mestra'),
             ('BV_0050_05_0021','Mestre','Mestra'),
             ('EVENT_00_01_34_0020','lavo o rosto','bebo água'),
-            ('EVENT_01_03_03_0030','Logo você','Logo a Saber'),
+            ('EVENT_01_03_03_0030','Logo você','isso, Saber?!'),
             ('NPC_01_0325_0020_00','o Mestre sem memória','a Mestra sem memória'),
             ('SQ01_0050_0020','um Mestre fracote','uma Mestra fracota'),
             ('SERVANT_FAV_0001_0012_01','um pelo outro','uma pela outra'),

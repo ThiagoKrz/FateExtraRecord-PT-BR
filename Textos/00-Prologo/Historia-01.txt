@@ -48,7 +48,7 @@ EVENT_00_01_20_0010_07 = Eu vou realizar meu desejo, custe o que custar.|E, para
 EVENT_00_01_20_0010_08 = <center>Lutou admiravelmente.|<center>Você está entre a elite dos hackers, um <color=RED><ruby=Wizard>Mago</ruby></color>.
 EVENT_00_01_20_0010_09 = <center>Seu destino está logo ali.|<center>Agora, siga em direção à luz no fim do caminho.
 EVENT_00_01_20_0010_10 = !! Isso é...
-EVENT_00_01_20_0010_11 = ... Que jeito de morrer, hein?|Pelo visto, não é tão fácil chegar à fase principal.
+EVENT_00_01_20_0010_11 = ... Morreu gente pra caramba aqui, hein?|Pelo visto, não é tão fácil chegar à fase principal.
 EVENT_00_01_20_0010_12 = <center>Resta um último teste para saber se você está|<center>à altura de participar da Guerra do Santo Graal.
 EVENT_00_01_20_0010_12_00 = <center>O protocolo de invocação foi ativado.
 EVENT_00_01_20_0010_12_01 = <center>Esse boneco é a provação que você precisa superar...

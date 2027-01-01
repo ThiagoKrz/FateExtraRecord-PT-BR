@@ -5,7 +5,7 @@ EVENT_01_06_02_0012 = <ruby=Mestre>Meu amo</ruby>, amanhã a gente acerta as con
 EVENT_01_06_02_0020 = Não quero apressar você,|mas temos que aproveitar bem este último dia.
 EVENT_01_06_02_0021 = Não quero botar medo em você,|mas o que fizermos hoje pode decidir a batalha.
 EVENT_01_06_02_0022 = É como no último dia das férias de verão.|Bora pôr o dever de casa em dia, uma tarefa de cada vez!
-EVENT_01_06_02_0030 = Precisamos de mais pistas sobre o Nome Verdadeiro da inimiga...|Tem algum plano, Maestro?
+EVENT_01_06_02_0030 = Precisamos de mais pistas sobre o Nome Verdadeiro da inimiga...|Tens algum plano, Maestro?
 EVENT_01_06_02_0031 = Pra descobrir o Nome Verdadeiro dela, eu queria investigar mais um pouco...|E então, veio alguma ideia?
 EVENT_01_06_02_0032 = Descobrir o Nome Verdadeiro da inimiga é o dever|de casa mais difícil. Se ao menos houvesse um jeito|de investigar isso direito... Alguma ideia?
 EVENT_01_06_02_0040 = Que tal dar uma olhada na biblioteca?<Voice=SC_PLYR_EVENT_01_06_02_0040_A>|Que tal perguntar por aí na igreja?<Voice=SC_PLYR_EVENT_01_06_02_0040_B>
@@ -15,7 +15,7 @@ EVENT_01_06_03_0012 = Boa! Na dúvida, a biblioteca salva.|Vamos lá!
 EVENT_01_06_04_0010 = Muito bem. Tem coisa que só se descobre perguntando por aí.|Vamos sem demora.
 EVENT_01_06_04_0011 = Boa ideia. Vale a pena conversar com quem possa saber de alguma coisa.|Vamos logo.
 EVENT_01_06_04_0012 = Bela ideia! Nada como bater perna pra conseguir informações.|Vamos nessa!
-EVENT_01_06_05_0010 = Você leva jeito para arrancar informações, hein?|... Não fica nem um pouco sem graça com estranhos?
+EVENT_01_06_05_0010 = Levas jeito para arrancar informações, hein?|... Não ficas nem um pouco sem graça com estranhos?
 EVENT_01_06_05_0011 = Você leva jeito pra juntar pistas.|Admiro a cara de pau de puxar assunto com qualquer um.
 EVENT_01_06_05_0012 = Você pergunta as coisas com tanta naturalidade, <ruby=Mestre>meu amo</ruby>.|Não parece provocação. Nem dá a impressão de que quer briga.
 EVENT_01_06_06_0010 = Oh! Que calamidade!
@@ -50,7 +50,7 @@ EVENT_01_06_09_0082 = Aquele Cabeça de Alga...!|Se quiser infernizar a vida dos
 EVENT_01_06_09_0090 = ... Hum?
 EVENT_01_06_09_0091 = ... Hm?
 EVENT_01_06_09_0092 = ... Ora?
-EVENT_01_06_09_0100 = Não é aquele pirralho do Shinji the Mild?|Logo aqui de novo...!
+EVENT_01_06_09_0100 = Não é aquele pirralho do Shinji the Mild?|Quem diria que o veria logo aqui...!
 EVENT_01_06_09_0101 = ... É o Shinji the World?|Agora tomou conta até da igreja...
 EVENT_01_06_09_0102 = É o mini Cabeça de Alga pixelado!|Até na igreja esse troço aparece...!
 EVENT_01_06_10_0010 = O que foi? Será que você viu alguma coisa?|Eu não vi nada...
@@ -90,7 +90,7 @@ EVENT_01_06_19_0012 = A segunda chave já está no bolso.|Hoje podemos nos conce
 EVENT_01_06_20_0010 = Ainda estamos sem a segunda chave...
 EVENT_01_06_20_0011 = Imagino que já saiba,|mas ainda estamos sem a segunda chave.
 EVENT_01_06_20_0012 = Se não pegarmos a segunda chave,|não entramos na Batalha Decisiva de amanhã.
-EVENT_01_06_20_0020 = Não se esqueça: sem ela, nada de Batalha Decisiva.
+EVENT_01_06_20_0020 = Não te esqueças: sem ela, nada de Batalha Decisiva.
 EVENT_01_06_20_0021 = Se quisermos entrar na Batalha Decisiva,|temos que dar um jeito nisso hoje.
 EVENT_01_06_20_0022 = Vamos pegar essa chave ainda hoje, sem falta!
 EVENT_01_06_21_0021_00 = Vou desafiá-lo!<Voice=SC_PLYR_EVENT_01_06_21_0021_00_A>|... Espera um pouco.<Voice=SC_PLYR_EVENT_01_06_21_0021_00_B>
@@ -115,7 +115,7 @@ EVENT_01_06_25_0012 = Conseguimos! E com que estilo a gente derrubou o chefe!
 EVENT_01_06_25_0020 = A chave que buscamos só pode estar mais adiante.|Vamos em frente!
 EVENT_01_06_25_0021 = A chave deve estar logo ali.|Continue assim e vamos avançar.
 EVENT_01_06_25_0022 = A segunda chave só pode estar mais adiante.|Bora lá!
-EVENT_01_06_26_0010 = Oh, é a segunda chave?|Veja só como brilha!
+EVENT_01_06_26_0010 = Oh, é a segunda chave?|Vê só como brilha!
 EVENT_01_06_26_0011 = Pronto. Segunda chave em mãos.|Não foi fácil, mas nos saímos bem.
 EVENT_01_06_26_0012 = Oba! Segunda chave no bolso!|Agora sim podemos ir pra Batalha Decisiva!
 EVENT_01_06_26_0020 = Estamos <honorific m=prontos f=prontas> para a Batalha Decisiva.|E parece que o 2º andar acaba aqui.
@@ -125,10 +125,10 @@ EVENT_01_06_27_0010 = Excelente. Missão cumprida na Arena.|Agora podemos usar o
 EVENT_01_06_27_0011 = Dá pra continuar explorando enquanto há tempo ou voltar pra igreja e recuperar as forças...
 EVENT_01_06_27_0012 = O que a gente tinha que fazer já foi.|Agora é curtir o tempo livre!
 EVENT_01_06_27_0020 = Para espairecer, podemos declamar|uns versos e dançar um pouco.
-EVENT_01_06_27_0020_00 = Que tal, Maestro? Se quiser, posso até dar nota|para os seus versos e para a sua dança.
+EVENT_01_06_27_0020_00 = Que tal, Maestro? Se quiseres, posso até dar nota|para os teus versos e para a tua dança.
 EVENT_01_06_27_0021 = É você quem decide, <honorific m=Mestre f=Mestra>.|Faça o que for preciso pra vencer o Shinji.
 EVENT_01_06_27_0022 = Pode lutar pra subir de nível|ou me levar pra um encontro no fundo do mar!
-EVENT_01_06_28_0010 = Vai voltar à base já? Ainda falta a segunda chave!
+EVENT_01_06_28_0010 = Vais voltar à base já? Ainda falta a segunda chave!
 EVENT_01_06_28_0011 = Espere, <honorific m=Mestre f=Mestra>. Vai voltar pra igreja sem a segunda chave?
 EVENT_01_06_28_0012 = Espere um pouco. Ainda não pegamos a segunda chave.
 EVENT_01_06_28_0020 = Hoje termina o <ruby=Moratorium>período de preparação</ruby>.|Vamos explorar só mais um pouco|e pegar a segunda chave.
@@ -140,7 +140,7 @@ EVENT_01_06_31_0012 = Bom trabalho no último dia de Arena!|Quando voltarmos pra
 EVENT_01_06_33_0010 = Muito bem. Chegamos a salvo à base.
 EVENT_01_06_33_0011 = Ótimo. Chegamos a salvo à igreja.
 EVENT_01_06_33_0012 = Ufa! Voltamos pra igreja em segurança.
-EVENT_01_06_33_0020 = Esta noite termina o <ruby=Moratorium>período de preparação</ruby> da primeira rodada. A exploração da Arena acaba aqui. Você se empenhou muito nestes seis dias.
+EVENT_01_06_33_0020 = Esta noite termina o <ruby=Moratorium>período de preparação</ruby> da primeira rodada. A exploração da Arena acaba aqui. Tu te empenhaste muito nestes seis dias.
 EVENT_01_06_33_0021 = Hoje acaba o <ruby=Moratorium>período de preparação</ruby> da primeira rodada.|Com isso, nosso tempo na Arena também acabou.
 EVENT_01_06_33_0022 = Hoje acaba o <ruby=Moratorium>período de preparação</ruby> da primeira rodada.|É o fim da exploração da Arena.|Boa, meu amo! Foram seis dias de muito trabalho!
 EVENT_01_06_33_0030 = Muito bem, <ruby=Mestre>Maestro</ruby>.|Para a Batalha Decisiva de amanhã, só falta|juntar as pistas que temos sobre a inimiga.
@@ -181,7 +181,7 @@ EVENT_01_06_40_0080 = Não se faz uma guerra só com Justiça.|Parece que você 
 EVENT_01_06_41_0010 = Seu senso de Justiça salvou todo mundo.|Mais uma vez, permita-me te agradecer!
 EVENT_01_06_41_0020 = Já pode usar a biblioteca.|Vá ver que segredo o <color=BLUE>Sr. Matou</color> tentou apagar!
 EVENT_01_06_42_0010 = Pego um livro pra investigar a inimiga.<keywait>||Pelo visto, a biblioteca voltou ao normal.
-EVENT_01_06_42_0020 = Foi graças a você que todos podem usar a biblioteca de novo.|Pode se orgulhar do que fez.
+EVENT_01_06_42_0020 = Foi graças a ti que todos podem usar a biblioteca de novo.|Podes te orgulhar do que fizeste.
 EVENT_01_06_42_0021 = Pelo visto, os outros participantes ficaram felizes|com a volta da biblioteca.|Você fez bem, <honorific m=Mestre f=Mestra>.
 EVENT_01_06_42_0022 = Todo mundo ficou feliz com a volta da biblioteca, né?|Fazer o bem dá uma sensação gostosa!
 EVENT_01_06_42_0030 = E então? Onde está o que aquele bonitão queria apagar?
@@ -198,7 +198,7 @@ EVENT_01_06_42_0092 = Se ele fez questão de apagar o diário de bordo,|quem esc
 EVENT_01_06_42_0100 = E o navio do relato só pode ser o Fantasma Nobre|que ela nos mostrou na última batalha.|Temos uma pista decisiva para o Nome Verdadeiro.
 EVENT_01_06_42_0101 = O navio era chamado de <ruby=Golden Hind>Corça Dourada</ruby>. Sem dúvida alguma, este é o Fantasma Nobre que aquela mulher usou contra nós. Ótimo. É uma pista valiosa.
 EVENT_01_06_42_0102 = Será que o navio do diário não é justamente o Fantasma Nobre|que ela soltou pra cima da gente outro dia?
-EVENT_01_06_42_0110 = Muito bem. Comece pelos livros|que falam do que acabamos de descobrir.
+EVENT_01_06_42_0110 = Muito bem. Começa pelos livros|que falam do que acabamos de descobrir.
 EVENT_01_06_42_0111 = Certo. Antes de tentar descobrir o Nome Verdadeiro,|vamos ler os livros que têm a ver com a pista.
 EVENT_01_06_42_0112 = Pegamos uma pista importante! Antes de tentar descobrir|o Nome Verdadeiro, vamos ler um livro sobre o navio!
 EVENT_01_06_43_0010 = E então, <ruby=Mestre>Maestro</ruby>? Vamos juntar as pistas e tentar descobrir o Nome Verdadeiro da inimiga?
@@ -208,7 +208,7 @@ EVENT_01_06_43_0020 = Investigar o Nome Verdadeiro.<Voice=SC_PLYR_EVENT_01_06_43
 EVENT_01_06_44_0010 = Hum, está bem.|Voltemos assim que estiver tudo pronto.
 EVENT_01_06_44_0011 = Entendido. Voltamos quando estiver tudo pronto.
 EVENT_01_06_44_0012 = Opa, perdão!|A gente volta assim que estiver tudo pronto.
-EVENT_01_06_46_0010 = Ora, mas pelo visto ainda não leu|os livros que nos ajudariam|a descobrir o Nome Verdadeiro dela, leu?
+EVENT_01_06_46_0010 = Ora, mas pelo visto ainda não leste|os livros que nos ajudariam|a descobrir o Nome Verdadeiro dela, leste?
 EVENT_01_06_46_0011 = Hm? Não ficou nenhum livro|sem ler entre os que foram liberados?
 EVENT_01_06_46_0012 = Meu amo... Parece que ainda falta ler um dos livros pra descobrir o Nome Verdadeiro dela.
 EVENT_01_06_46_0020 = Assim não desvendaremos quem ela é.|Leiamos os livros primeiro.|Depois, juntaremos as pistas.
@@ -217,7 +217,7 @@ EVENT_01_06_46_0022 = Ainda faltam pistas.|Vamos terminar de ler os livros antes
 EVENT_01_06_47_0010 = Umu. Comecemos sem demora.
 EVENT_01_06_47_0011 = Muito bem. Então vamos começar.
 EVENT_01_06_47_0012 = Pode deixar! Vamos começar...
-EVENT_01_06_48_0010 = Nestes seis dias, você lutou muito bem|e investigou a fundo a inimiga.
+EVENT_01_06_48_0010 = Nestes seis dias, lutaste muito bem|e investigaste a fundo a inimiga.
 EVENT_01_06_48_0011 = Vale dizer de novo: mesmo sem memória,|você se saiu bem nas lutas destes seis dias.
 EVENT_01_06_48_0012 = Você trabalhou duro nesses seis dias!|Mesmo sem conhecer o lugar,|descobriu bastante coisa sobre a inimiga.
 EVENT_01_06_48_0020 = Eis o fruto de todo o <ruby=Moratorium>período de preparação</ruby>.|Relembremos o que vimos até aqui|e revelemos o Nome Verdadeiro do Servo inimigo.
@@ -231,16 +231,16 @@ EVENT_01_06_48_0052 = Pois é. Ele é tão descuidado que dá até preocupação
 EVENT_01_06_48_0060 = Aquele tolo não sabe o valor de uma informação|nesta guerra. Logo de cara entregou|a classe de seu Servo.
 EVENT_01_06_48_0061 = Foi ele mesmo quem deixou escapar|a classe do próprio Servo.
 EVENT_01_06_48_0062 = Pois foi com esse jeitinho atrapalhado que ele soltou, sem querer, o nome da classe do próprio Servo.
-EVENT_01_06_48_0070 = Maestro, há de se lembrar, não?|Qual era a classe do Servo inimigo...?
+EVENT_01_06_48_0070 = Maestro, hás de te lembrar, não?|Qual era a classe do Servo inimigo...?
 EVENT_01_06_48_0071 = <honorific m=Mestre f=Mestra>, você se lembra, não é?|Qual era a classe do Servo inimigo...?
 EVENT_01_06_48_0072 = <ruby=Mestre>Meu amo</ruby>, você lembra, né?|Qual foi a classe do Servo inimigo|que aquele Cabeça de Alga entregou...?
 EVENT_01_06_48_0080 = A “classe” indica a categoria de um Servo.<keywait>||Pelo que o <color=BLUE>Shinji</color> deixou escapar,|a classe do Servo inimigo era...
 EVENT_01_06_48_0090 = A classe do Servo inimigo era...
 EVENT_01_06_48_0100 = Caster.<Voice=SC_PLYR_EVENT_01_06_48_0100_A>|Rider.<Voice=SC_PLYR_EVENT_01_06_48_0100_B>|Archer.<Voice=SC_PLYR_EVENT_01_06_48_0100_C>|Saber.<Voice=SC_PLYR_EVENT_01_06_48_0100_D>
-EVENT_01_06_49_0010 = Ora, não me parece. Caster é a classe dos magos.|Aquela mulher lhe pareceu uma maga?
+EVENT_01_06_49_0010 = Ora, não me parece. Caster é a classe dos magos.|Aquela mulher te pareceu uma maga?
 EVENT_01_06_49_0011 = Hm? Acho que não.|Caster é a classe dos magos.|Aquele ataque lhe pareceu magia?
 EVENT_01_06_49_0012 = Hmm, acho que não.|O ataque dela não parecia magia de Caster.
-EVENT_01_06_49_0020 = Tente se lembrar mais uma vez.|A classe do Servo que enfrentaremos é...
+EVENT_01_06_49_0020 = Tenta te lembrar mais uma vez.|A classe do Servo que enfrentaremos é...
 EVENT_01_06_49_0021 = <honorific m=Mestre f=Mestra>, com calma. Tente lembrar.|Qual é a classe do Servo que vamos enfrentar?
 EVENT_01_06_49_0021_00 = Não, creio que não. Pelas armas dela,|também cogitei essa possibilidade,|mas havia uma classe mais adequada.
 EVENT_01_06_49_0021_01 = <honorific m=Mestre f=Mestra>, com calma. Tente lembrar.|Qual é a classe do Servo que vamos enfrentar?
@@ -250,11 +250,11 @@ EVENT_01_06_49_0022 = <ruby=Mestre>Meu amo</ruby>, tente lembrar mais uma vez.|Q
 EVENT_01_06_49_0030 = A classe do Servo inimigo era...
 EVENT_01_06_49_0040 = Caster.<Voice=SC_PLYR_EVENT_01_06_49_0040_A>|Rider.<Voice=SC_PLYR_EVENT_01_06_49_0040_B>|Archer.<Voice=SC_PLYR_EVENT_01_06_49_0040_C>|Saber.<Voice=SC_PLYR_EVENT_01_06_49_0040_D>
 EVENT_01_06_49_0040_00 = Pelas armas dela,|não dá para descartar a possibilidade...|Mas o bonitão falou outra classe, não foi?
-EVENT_01_06_49_0040_01 = Tente se lembrar mais uma vez.|A classe do Servo que enfrentaremos é...
+EVENT_01_06_49_0040_01 = Tenta te lembrar mais uma vez.|A classe do Servo que enfrentaremos é...
 EVENT_01_06_49_0040_02 = A classe do Servo inimigo era...
 EVENT_01_06_49_0040_03 = Caster.<Voice=SC_PLYR_EVENT_01_06_49_0040_03_A>|Rider.<Voice=SC_PLYR_EVENT_01_06_49_0040_03_B>|Archer.<Voice=SC_PLYR_EVENT_01_06_49_0040_03_C>|Saber.<Voice=SC_PLYR_EVENT_01_06_49_0040_03_D>
-EVENT_01_06_49_0040_04 = Hum? Não. Saber é um Espírito Heroico|que luta com espada.|Não terá confundido aquela mulher com seu Servo?
-EVENT_01_06_49_0040_05 = Tente se lembrar mais uma vez.|A classe do Servo que enfrentaremos é...
+EVENT_01_06_49_0040_04 = Hum? Não. Saber é um Espírito Heroico|que luta com espada.|Não terás confundido aquela mulher com teu Servo?
+EVENT_01_06_49_0040_05 = Tenta te lembrar mais uma vez.|A classe do Servo que enfrentaremos é...
 EVENT_01_06_49_0040_06 = A classe do Servo inimigo era...
 EVENT_01_06_49_0040_07 = Caster.<Voice=SC_PLYR_EVENT_01_06_49_0040_07_A>|Rider.<Voice=SC_PLYR_EVENT_01_06_49_0040_07_B>|Archer.<Voice=SC_PLYR_EVENT_01_06_49_0040_07_C>|Saber.<Voice=SC_PLYR_EVENT_01_06_49_0040_07_D>
 EVENT_01_06_49_0042_00 = Hmm. Pelas armas dela, até podia ser,|mas aquele sujeito falou outra classe, lembra?
@@ -288,7 +288,7 @@ EVENT_01_06_54_0030 = Mas falta um pouco de juízo àquele Mestre.|Armou tudo pa
 EVENT_01_06_54_0031 = Não sei se foi pela sintonia dos dois,|mas aquele Fantasma Nobre com certeza era bem forte.
 EVENT_01_06_54_0032 = Não sei se é pela sintonia dos dois, mas, fala sério,|aquele Fantasma Nobre de surpresa foi de arrepiar!
 EVENT_01_06_54_0040 = <color=BLUE>Shinji</color> mandou seu Servo usar o Fantasma Nobre sem ligar pro gasto de energia mágica.<keywait>||Pela forma do Fantasma Nobre e pelos dados que ele quis apagar na biblioteca,|descobri o nome do navio que ela invocou.
-EVENT_01_06_54_0050 = Umu. Acabamos de descobrir.|Há de se lembrar do nome do navio da inimiga, não?
+EVENT_01_06_54_0050 = Umu. Acabamos de descobrir.|Hás de te lembrar do nome do navio da inimiga, não?
 EVENT_01_06_54_0051 = Sim. Descobrimos agora há pouco.|Você se lembra do nome do navio dela, não se lembra?
 EVENT_01_06_54_0052 = Isso, foi agora há pouco.|Lembra o nome do navio que ela comanda?
 EVENT_01_06_54_0060 = Como se chama o navio que a inimiga invocou?
@@ -298,7 +298,7 @@ EVENT_01_06_54_0072 = Méduse<Voice=SC_PLYR_EVENT_01_06_54_0072_A>|Nautilus<Voic
 EVENT_01_06_55_0010 = Hm? Que navio é esse? O nome soa como prenúncio de desgraça...
 EVENT_01_06_55_0011 = Você até que conhece uns navios obscuros.|Se não me engano, a jangada ficou mais famosa que o navio...|De todo modo, não tem nada a ver com ela.
 EVENT_01_06_55_0012 = Onde foi que você aprendeu esse nome?|Só de ouvir dá um mau pressentimento.|Mas acho que não tem nada a ver com ela.
-EVENT_01_06_55_0020 = Pense bem, Maestro.|Como se chamava o navio da inimiga?
+EVENT_01_06_55_0020 = Pensa bem, Maestro.|Como se chamava o navio da inimiga?
 EVENT_01_06_55_0021 = A gente acabou de descobrir, não foi?|Tente se lembrar de novo.|Como se chamava o navio daquele Servo?
 EVENT_01_06_55_0022 = A gente acabou de descobrir isso!|Tente se lembrar direitinho.|Como se chamava o navio dela?
 EVENT_01_06_55_0030 = Como se chama o navio que a inimiga invocou?
@@ -309,7 +309,7 @@ EVENT_01_06_55_0042 = Méduse<Voice=SC_PLYR_EVENT_01_06_55_0042_A>|Nautilus<Voic
 EVENT_01_06_56_0010 = Hm? Que navio é esse?|Tem nome de navio que mergulha...
 EVENT_01_06_56_0011 = Ora, ora. Andou lendo romances de aventura na biblioteca?|Não era esse o nome do navio.
 EVENT_01_06_56_0012 = Não é o nome daquele submarino famoso?|O navio dela estava de velas abertas.|Não me pareceu do tipo que mergulha, viu?
-EVENT_01_06_56_0020 = Pense bem, Maestro.|Como se chamava o navio da inimiga?
+EVENT_01_06_56_0020 = Pensa bem, Maestro.|Como se chamava o navio da inimiga?
 EVENT_01_06_56_0021 = A gente acabou de descobrir, não foi?|Tente se lembrar de novo.|Como se chamava o navio daquele Servo?
 EVENT_01_06_56_0022 = A gente acabou de descobrir isso!|Tente se lembrar direitinho.|Como se chamava o navio dela?
 EVENT_01_06_56_0030 = Como se chama o navio que a inimiga invocou?
@@ -320,7 +320,7 @@ EVENT_01_06_56_0042 = Méduse<Voice=SC_PLYR_EVENT_01_06_56_0042_A>|Nautilus<Voic
 EVENT_01_06_57_0010 = Ora, não pode ser.|O Argo não levaria a bordo alguém tão vulgar.
 EVENT_01_06_57_0011 = O quê? Aquele navio lhe pareceu|o transatlântico de luxo que acabou em tragédia?
 EVENT_01_06_57_0012 = Amano Iwafune...?|Parece nome de navio saído de algum mito, mas esse aí não conheço, não.
-EVENT_01_06_57_0020 = Pense bem, Maestro.|Como se chamava o navio da inimiga?
+EVENT_01_06_57_0020 = Pensa bem, Maestro.|Como se chamava o navio da inimiga?
 EVENT_01_06_57_0021 = A gente acabou de descobrir, não foi?|Tente se lembrar de novo.|Como se chamava o navio daquele Servo?
 EVENT_01_06_57_0022 = A gente acabou de descobrir isso!|Tente se lembrar direitinho.|Como se chamava o navio dela?
 EVENT_01_06_57_0030 = Como se chama o navio que a inimiga invocou?
@@ -353,7 +353,7 @@ EVENT_01_06_62_0020 = <color=RED>Francis Drake</color>. Não tenho dúvida de qu
 EVENT_01_06_62_0030 = Nem sempre a tradição conta a verdade.|A história tem muitas faces, afinal.
 EVENT_01_06_62_0031 = De fato. Mas nem sempre se pode confiar nas lendas.|As pessoas, assim como nossa história, têm muitas faces.
 EVENT_01_06_62_0032 = Ah, isso. Nem sempre o que se conta é verdade.|A história da humanidade é complicaaada.
-EVENT_01_06_62_0040 = Ora, nada de incomum. Ainda verá outros casos assim. Não se preocupe.
+EVENT_01_06_62_0040 = Ora, nada de incomum. Ainda verás outros casos assim. Não te preocupes.
 EVENT_01_06_62_0041 = Não vai ser a última vez que isso acontece.|Não se prenda ao que parece óbvio.|Considere todas as possibilidades.
 EVENT_01_06_62_0042 = Ah, melhor não esquentar a cabeça. Deixa pra lá, vai.|Deve ser daquelas coisas que só os adultos entendem.
 EVENT_01_06_62_0050 = Ah, então é assim...<keywait>||Já ouvi dizer que a história é escrita conforme a conveniência de quem a conta.<keywait>||Vai ver os heróis que conhecemos pelos livros|nem sempre eram como os livros dizem.
@@ -363,7 +363,7 @@ EVENT_01_06_65_0012 = De todo modo, já sabemos|quem é a nossa adversária.|Que
 EVENT_01_06_65_0020 = O Nome Verdadeiro revela como ela luta.|Assim seremos mais eficientes em combate|e teremos <color=RED>mais</color> <color=RED>ações por turno</color>.
 EVENT_01_06_65_0021 = Com o Nome Verdadeiro, sabemos o que ela tem na manga. Se anteciparmos os movimentos dela em combate, teremos <color=RED>mais ações por turno</color>.
 EVENT_01_06_65_0022 = Agora que sabemos o Nome Verdadeiro dela,|dá pra entender como ela luta e agir com mais eficiência.|E a gente ainda ganha <color=RED>mais ações por turno</color>!
-EVENT_01_06_65_0030 = Fez bem em juntar as pistas, <ruby=Mestre>Maestro</ruby>.|Essa tal biblioteca nos foi bem útil. Seria tolice não aproveitar.
+EVENT_01_06_65_0030 = Fizeste bem em juntar as pistas, <ruby=Mestre>Maestro</ruby>.|Essa tal biblioteca nos foi bem útil. Seria tolice não aproveitar.
 EVENT_01_06_65_0031 = Nada mal, <honorific m=Mestre f=Mestra>. Juntou bem as pistas.|Você sabe bastante coisa, pelo visto.|Conto com você nas próximas rodadas também.
 EVENT_01_06_65_0032 = Mas que erudição!|Espero que use esse talento de detetive|nas próximas batalhas também.
 EVENT_01_06_65_0040 = Nas próximas rodadas, voltaremos às pistas na véspera da Batalha Decisiva, <color=RED>na noite do sexto dia</color>.
@@ -372,7 +372,7 @@ EVENT_01_06_65_0042 = A partir de agora, a gente se reúne na biblioteca <color=
 EVENT_01_06_66_0010 = Ah! É você!
 EVENT_01_06_66_0020 = Desço a escada e dou de cara com <color=BLUE>Shinji</color>.<keywait>||De cara amarrada, ele me fuzila com o olhar.
 EVENT_01_06_66_0030 = Pelo visto, você desativou a proteção da biblioteca. Mas vê se não se acha, hein? Eu deixei fácil de propósito.
-EVENT_01_06_66_0040 = Hunf! Até para mentir lhe falta jeito!|Por que não admite logo que lhe passaram a perna?
+EVENT_01_06_66_0040 = Hunf! Até para mentir te falta jeito!|Por que não admites logo que te passaram a perna?
 EVENT_01_06_66_0041 = Bonito jeito de contar a história.|Se for pra inventar desculpa quando perde, você é mesmo um gênio.
 EVENT_01_06_66_0042 = Lá vem o choro de mau perdedor.|Essa foi de manual. Não dá vergonha de falar uma coisa dessas?
 EVENT_01_06_66_0050 = C-cala a boca, seu Servo figurante!|Tá, e daí? Vai me dizer que descobriu|o Nome Verdadeiro do meu Servo?
@@ -393,7 +393,7 @@ EVENT_01_06_67_0072 = Foi graças à sua investigação, <ruby=Mestre>meu amo</r
 EVENT_01_06_68_0010 = Umu, umu. Estou mais que satisfeita.
 EVENT_01_06_68_0011 = Pois bem. Já fizemos tudo o que precisávamos.
 EVENT_01_06_68_0012 = Por falar nisso, <ruby=Mestre>meu amo</ruby>, você tem uma queda por mulheres de presença, daquelas que chegam chegando?
-EVENT_01_06_68_0020 = Agora já posso dormir de consciência tranquila!
+EVENT_01_06_68_0020 = Com isso, esta noite dormiremos em paz!
 EVENT_01_06_68_0021 = Só resta esperar pela Batalha Decisiva de amanhã.
 EVENT_01_06_68_0022 = Porque, se for o caso, eu até mudo o visual|pra ficar mais do seu gosto...
 EVENT_01_06_69_0010 = Amanhã é enfim o dia da Batalha Decisiva.|Vamos acertar as contas com o bonitão.
@@ -408,7 +408,7 @@ EVENT_01_06_69_0022_00 = Vou descansar.<Voice=SC_PLYR_EVENT_01_06_69_0022_00_A>|
 EVENT_01_06_70_0010 = Pois bem.|Vamos nos deitar, então.
 EVENT_01_06_70_0011 = Entendi. Se é o que quer, então vamos...
 EVENT_01_06_70_0012 = Certo! Vamos dormir, então.
-EVENT_01_06_71_0010 = Está bem. Assim que cuidar do que falta,|volte a falar comigo.
+EVENT_01_06_71_0010 = Está bem. Assim que cuidares do que falta,|volta a falar comigo.
 EVENT_01_06_71_0011 = Está bem. Quando quiser descansar,|é só me chamar.
 EVENT_01_06_71_0012 = Entendi. Quando terminar seus afazeres, pode me chamar, tá?
 EVENT_01_06_72_0010 = Amanhã chega o dia da Batalha Decisiva.|Que tal nos recolhermos mais cedo?
@@ -420,34 +420,34 @@ EVENT_01_06_72_0012_00 = Vou descansar.<Voice=SC_PLYR_EVENT_01_06_69_0022_00_A>|
 EVENT_01_06_73_0010 = Já faz seis dias que a Guerra do Santo Graal começou.|Parece que passou tanto tempo e, ao mesmo tempo,|tão pouco... Que sensação estranha.
 EVENT_01_06_73_0011 = Já se foram seis dias da Guerra do Santo Graal.|Estranho, né?|Parece muito tempo e pouco ao mesmo tempo.
 EVENT_01_06_73_0012 = Já se passaram seis dias da Guerra do Santo Graal.|Foi tão bom passar esse tempo com você, meu amo,|que nem vi os dias passarem.
-EVENT_01_06_73_0020 = Faz poucos dias que atendi à sua invocação.|Mas já começo a conhecer você.
+EVENT_01_06_73_0020 = Faz poucos dias que atendi à tua invocação.|Mas já começo a te conhecer.
 EVENT_01_06_73_0021 = Confesso que fiquei meio perdido|quando soube que <honorific m=meu Mestre f=minha Mestra>|não lembrava nem do próprio passado...
 EVENT_01_06_73_0022 = Ainda não faz muito tempo,|mas, de tanto andar ao seu lado, meu amo,|acho que começo a entender quem você é.
-EVENT_01_06_73_0030 = Às vezes vive no mundo da lua, mas tem um coração|bom e sincero. E gosto de ver você sorrir.|Bem, como <honorific m=Mestre f=Mestra>, até que se sai bem.
+EVENT_01_06_73_0030 = Às vezes vives no mundo da lua, mas tens um coração|bom e sincero. E gosto de te ver sorrir.|Bem, como <honorific m=Mestre f=Mestra>, até que te sais bem.
 EVENT_01_06_73_0031 = Veja só como <honorific m=alguém tão jovem f=a senhorita> lutou tão bem até aqui.|Agora posso admitir: não achei que chegaria tão longe.
 EVENT_01_06_73_0032 = Você é uma pessoa sincera, gentil e meio despreocupada...|Pra ser franca, não leva muito jeito pra guerra.|Mas é aí que está o seu encanto, meu amo.
-EVENT_01_06_73_0040 = Acima de tudo, lutou até aqui apesar da angústia|de não ter suas memórias.|Seu empenho e sua coragem merecem louvor.
+EVENT_01_06_73_0040 = Acima de tudo, lutaste até aqui apesar da angústia|de não ter tuas memórias.|Teu empenho e tua coragem merecem louvor.
 EVENT_01_06_73_0042 = E tem mais um ponto a seu favor, meu amo!|Mesmo com medo por não se lembrar de nada,|você não desiste da luta.
 EVENT_01_06_73_0050 = A <color=BLUE><servant_rank></color> diz isso com um olhar afetuoso.<keywait>||Essa história de empenho e coragem me parece exagero,|mas é bom ouvir um elogio da <color=BLUE><servant_rank></color>.
 EVENT_01_06_73_0051 = O <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||A língua continua afiada, mas a expressão é suave e a voz, calma.<keywait>||Até esse sujeito sarcástico, à sua maneira, parece elogiar|o esforço de quem ainda está aprendendo a ser <honorific m=Mestre f=Mestra>.
 EVENT_01_06_73_0052 = A <color=BLUE><servant_rank></color> diz isso com um olhar afetuoso.<keywait>||Essa história de nunca desistir me parece exagero, mas o elogio da <color=BLUE><servant_rank></color> me deixa feliz de verdade... eu acho.
-EVENT_01_06_73_0060 = No começo do <ruby=Moratorium>período de preparação</ruby>,|a aflição parecia tomar conta de você...
+EVENT_01_06_73_0060 = No começo do <ruby=Moratorium>período de preparação</ruby>,|a aflição parecia tomar conta de ti...
 EVENT_01_06_73_0061 = No começo do <ruby=Moratorium>período de preparação</ruby>,|dava pra ver que a ansiedade estava tomando conta...
 EVENT_01_06_73_0062 = No começo do <ruby=Moratorium>período de preparação</ruby>,|era tanta aflição e tanta dúvida|que pensar em lutar parecia impossível...
-EVENT_01_06_73_0070 = Diga-me:|já decidiu se quer lutar?
+EVENT_01_06_73_0070 = Diz-me:|já decidiste se queres lutar?
 EVENT_01_06_73_0071 = E agora?|Já obteve a determinação para lutar?
 EVENT_01_06_73_0072 = E agora?|Já se decidiu a lutar?
 EVENT_01_06_73_0080 = Já me decidi.<Voice=SC_PLYR_EVENT_01_06_73_0080_A>|Ainda tenho dúvidas.<Voice=SC_PLYR_EVENT_01_06_73_0080_B>|Só quero derrotar o Shinji.<Voice=SC_PLYR_EVENT_01_06_73_0080_C>
 EVENT_01_06_74_0010 = Ainda me deixa sem rumo ter que lutar|sem me lembrar de nada.<keywait>||Mas isso é um jogo|que se passa num mundo virtual.<keywait>||Já tenho um plano pra Batalha Decisiva.|Devo ter tudo de que preciso.|Agora é criar coragem e ir.
 EVENT_01_06_75_0010 = Seria mentira dizer que não tenho dúvidas|sobre lutar sem me lembrar de nada.<keywait>||Mas essa luta é parte de um jogo num mundo virtual.<keywait>||Já cheguei até aqui. Só me resta criar coragem e encarar.
 EVENT_01_06_76_0010 = Por que entrei nessa luta? Por que tenho que lutar?|Agora não tenho como saber.<keywait>||Mas ver <color=BLUE>Shinji</color> fazendo o que bem entende|e tirando sarro de mim e de <color=BLUE><servant_rank></color> me dá nos nervos.<keywait>||Se essa luta é mesmo um jogo num mundo virtual,|só me falta fazer o <color=BLUE>Shinji</color> engolir a pose.
-EVENT_01_06_77_0010 = Entendo. Cada um tem suas razões para lutar.|Se quer vencer a batalha que tem pela frente,|por ora, basta.
+EVENT_01_06_77_0010 = Entendo. Cada um tem suas razões para lutar.|Se queres vencer a batalha que tens pela frente,|por ora, basta.
 EVENT_01_06_77_0011 = Entendo. Se tem disposição pra lutar, por ora, isso basta.
 EVENT_01_06_77_0012 = Entendi. Se está com coragem pra encarar a luta,|por enquanto tá ótimo.
 EVENT_01_06_77_0020 = De todo modo, amanhã precisamos vencer. O bonitão vive de guarda baixa e é de uma imprudência sem igual, mas como <ruby=Wizard>Mago</ruby> é dos bons...
 EVENT_01_06_77_0021 = De todo modo, amanhã precisamos vencer.|<color=BLUE>Shinji</color> pode ser leviano,|mas seu talento como <ruby=Wizard>Mago</ruby> é inegável.
 EVENT_01_06_77_0022 = Seja como for, amanhã a gente vence!|O Cabeça de Alga pode até ser um ótimo <ruby=Wizard>Mago</ruby>,|mas com a gente em dupla vai ser moleza, meu amo!
-EVENT_01_06_77_0030 = Amanhã é sua primeira Batalha Decisiva.|Não baixe a guarda.|Conto com você como <honorific m=Mestre f=Mestra>.
+EVENT_01_06_77_0030 = Amanhã é tua primeira Batalha Decisiva.|Não baixes a guarda.|Conto contigo como <honorific m=Mestre f=Mestra>.
 EVENT_01_06_77_0031 = Se não dermos tudo de nós, não vamos vencer.|Amanhã, deixe-me ver tudo que <honorific m=alguém na sua situação f=a senhorita> pôde aprender com todo esse esforço.
 EVENT_01_06_77_0040 = <color=BLUE><servant_rank></color> me olha com toda a seriedade.<keywait>||Tem razão. Se não dermos tudo de nós,|não vamos vencer <color=BLUE>Shinji</color> e seu Servo.<keywait>||Volto a encarar <color=BLUE><servant_rank></color> e faço que sim.
 EVENT_01_06_77_0042 = A <color=BLUE><servant_rank></color> estufa o peito ao dizer isso.|Mas eu vi o Fantasma Nobre da inimiga.|Não dá pra chamar isso de moleza.<keywait>||E, claro, a <color=BLUE><servant_rank></color> também sabe disso.<keywait>||Ela só quis me animar. Em retribuição,|vou dar tudo de mim amanhã|contra <color=BLUE>Shinji</color> e seu Servo.

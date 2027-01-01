@@ -1,42 +1,42 @@
 AV_0310_01_0010 = Minha hora de brilhar!
-AV_0310_01_0011 = Não tire os olhos de mim.
+AV_0310_01_0011 = Não tires os olhos de mim.
 AV_0310_01_0012 = É hora do julgamento!
-AV_0310_01_0020 = Deixe comigo!
+AV_0310_01_0020 = Deixa comigo!
 AV_0310_01_0021 = Já é meu!
-AV_0310_01_0022 = Receba!
+AV_0310_01_0022 = Recebe!
 AV_0310_01_0030 = Não desperdiço uma brecha.|Cai o pano!
-AV_0310_01_0031 = Contemple minha dança!|Nada mais fácil!
-AV_0310_01_0032 = Pois dancemos.|Despetale-se como uma flor!
+AV_0310_01_0031 = Contempla minha dança!|Nada mais fácil!
+AV_0310_01_0032 = Pois dancemos.|Despetala-te como uma flor!
 AV_0310_02_0010 = É a minha deixa!|Rosa Ictus!
-AV_0310_02_0011 = Caia, ó dossel!|Rosa Ictus!
+AV_0310_02_0011 = Cai, ó dossel!|Rosa Ictus!
 AV_0310_02_0012 = Minha espada abre o caminho!
 AV_0310_02_0020 = Dancem, rosas!
-AV_0310_02_0021 = Receba este golpe esplêndido!
-AV_0310_02_0030 = Dance!
-AV_0310_02_0031 = Voe pelos ares!
+AV_0310_02_0021 = Recebe este golpe esplêndido!
+AV_0310_02_0030 = Dança!
+AV_0310_02_0031 = Voa pelos ares!
 AV_0310_02_0032 = Abram caminho!
-AV_0310_02_0040 = Contemple minha dança! Que soem os sinos das núpcias!
-AV_0310_02_0041 = Consegue me acompanhar?|Que trovejem os aplausos em minha honra!
-AV_0310_02_0042 = Vamos, quero ver você dançar!|A você, dedico esta dança de espadas...!
-AV_0310_02_0050 = Ouça bem!|<ruby=Laus Saint Claudius>Império em Flor que a Donzela Canta</ruby>!
-AV_0310_02_0051 = Maestro! A você dedico esta espada!
-AV_0310_03_0010 = Dê-me forças!
+AV_0310_02_0040 = Contempla minha dança! Que soem os sinos das núpcias!
+AV_0310_02_0041 = Consegues me acompanhar?|Que trovejem os aplausos em minha honra!
+AV_0310_02_0042 = Vamos, quero te ver dançar!|A ti, dedico esta dança de espadas...!
+AV_0310_02_0050 = Ouve bem!|<ruby=Laus Saint Claudius>Império em Flor que a Donzela Canta</ruby>!
+AV_0310_02_0051 = Maestro! A ti dedico esta espada!
+AV_0310_03_0010 = Dá-me forças!
 AV_0310_03_0011 = <honorific m=Juntos f=Juntas>, à vitória!
 AV_0310_03_0012 = Bela estratégia, Maestro.
 AV_0310_03_0020 = Interessante. Sigamos o destino!
 AV_0310_03_0021 = Até que me agrada esta diversão!
 AV_0310_03_0030 = Aestus Estus!
-AV_0310_03_0031 = Quem pensa que eu sou...?!
+AV_0310_03_0031 = Quem pensas que eu sou...?!
 AV_0310_03_0032 = Tudo segundo a minha vontade!
 AV_0310_03_0040 = Ó Musas, protegei a arte suprema!
 AV_0310_03_0041 = Ó céus, concedei-me mais uma bênção.
-AV_0310_03_0042 = Prometo a você, jamais tombarei!
+AV_0310_03_0042 = Prometo-te, jamais tombarei!
 AV_0310_03_0050 = Meu corpo... arde!
 AV_0310_03_0051 = Ainda não acabou!
 AV_0310_03_0052 = Minha alma está em chamas!
 AV_0310_03_0060 = Reúnam-se, chamas! Tornem-se uma tempestade abrasadora!
 AV_0310_03_0061 = Aqui e agora, liberto toda a minha paixão!
-AV_0310_03_0062 = Aestus Estus!|Desperte esse ardor!
+AV_0310_03_0062 = Aestus Estus!|Desperta esse ardor!
 AV_0310_03_0070 = Chamas, tornem-se a melodia da ruína!
 AV_0310_03_0071 = Ó fulgor da glória!
 AV_0310_03_0080 = Que as belas rosas me protejam...!
@@ -44,28 +44,28 @@ AV_0310_03_0081 = Reúnam-se, flores do dossel!
 AV_0310_03_0082 = Umu, à minha altura!
 AV_0310_03_0090 = Maestro, que este instante seja eterno!
 AV_0310_03_0091 = Até as Musas suspiram diante de tamanha beleza!
-AV_0310_03_0092 = Trema de temor e receba o meu amor!
+AV_0310_03_0092 = Treme de temor e recebe o meu amor!
 AV_0310_04_0010 = Sou imortal!
-AV_0310_04_0011 = Venha!
+AV_0310_04_0011 = Vem!
 AV_0310_04_0012 = Aceito o desafio.
 AV_0310_05_0010 = Vou varrer tudo!
 AV_0310_05_0011 = Tudo às cinzas!
-AV_0310_05_0012 = Não escapará!
+AV_0310_05_0012 = Não escaparás!
 AV_0310_05_0020 = Eis minha majestade!
-AV_0310_05_0021 = Curve a cabeça!
-AV_0310_05_0022 = Extasie-se!
+AV_0310_05_0021 = Curva a cabeça!
+AV_0310_05_0022 = Extasia-te!
 AV_0310_10_0000 = Agora, com uma esplêndida dança de espadas, fecharei as cortinas deste palco! Adeus!
-AV_0310_11_0000_01 = Contemple meu talento... Ouça o trovão dos aplausos...
-AV_0310_11_0000_02 = E, enfim, louve
+AV_0310_11_0000_01 = Contempla meu talento... Ouve o trovão dos aplausos...
+AV_0310_11_0000_02 = E, enfim, louva
 AV_0310_11_0000_03 = o Teatro Dourado!!
 AV_0310_11_0000_04 = <ruby=Aestus Domus Aurea>Teatro Dourado da Sedução</ruby>!
 AV_0310_11_0001_01 = regnum caelorum et gehenna──
-AV_0310_11_0001_02 = Erga-se, meu céu de magia,
-AV_0310_11_0001_03 = e revele aqui a luz suprema!!
+AV_0310_11_0001_02 = Ergue-te, meu céu de magia,
+AV_0310_11_0001_03 = e revela aqui a luz suprema!!
 AV_0310_11_0001_04 = <ruby=Aestus Domus Aurea>Teatro Dourado da Sedução</ruby>!
 AV_0310_11_0002_01 = Aqui, a glória do imperium!
 AV_0310_11_0002_02 = Como uma flor em todo o seu esplendor...
-AV_0310_11_0002_03 = Abra as portas, ó Teatro Dourado!!
+AV_0310_11_0002_03 = Abre as portas, ó Teatro Dourado!!
 AV_0310_11_0002_04 = <ruby=Aestus Domus Aurea>Teatro Dourado da Sedução</ruby>!
 BV_0310_00_0010 = Que falta de elegância.
 BV_0310_00_0011 = É inútil!
@@ -80,9 +80,9 @@ BV_0310_00_0040 = Grrr!
 BV_0310_00_0041 = Maldição!
 BV_0310_00_0042 = Tudo tem limite!
 BV_0310_00_0050 = Que fiasco o meu...
-BV_0310_00_0051 = Perdão... Viva, <ruby=Mestre>Maestro</ruby>...
+BV_0310_00_0051 = Perdão... Vive, <ruby=Mestre>Maestro</ruby>...
 BV_0310_00_0060 = Que criatura adorável.
-BV_0310_00_0061 = Que gentileza a sua.
+BV_0310_00_0061 = Que gentileza a tua.
 BV_0310_00_0062 = Que alegria a minha!
 BV_0310_00_0063 = Estarei à altura das expectativas.
 BV_0310_00_0064 = Que alegria, Maestro!
@@ -92,23 +92,23 @@ BV_0310_00_0072 = E a minha vez de brilhar...?!
 BV_0310_01_0000 = É chegada a hora do desfecho.
 BV_0310_02_0000 = Olympia Plaudere!|Abram os portões, que se erga a cortina para o meu solo!
 BV_0310_03_0010 = Como me divirto!
-BV_0310_03_0011 = Dissipe-se ao vento.
+BV_0310_03_0011 = Dissipa-te ao vento.
 BV_0310_03_0012 = Magnífico, <ruby=Mestre>Maestro</ruby>.
-BV_0310_03_0013 = Aplausos para você!
+BV_0310_03_0013 = Aplausos para ti!
 BV_0310_03_0020 = Pensando na vida, Maestro?
 BV_0310_03_0021 = Esperarei o tempo que for.
 BV_0310_03_0022 = Hmm... Devo entoar uma canção?
-BV_0310_04_0010 = Não hesite. Confie em si.
+BV_0310_04_0010 = Não hesites. Confia em ti.
 BV_0310_04_0011 = Nada mal. Muito bom, aliás.
 BV_0310_04_0012 = Bela regência, <ruby=Mestre>Maestro</ruby>.
 BV_0310_04_0013 = Minha hora de brilhar!
-BV_0310_04_0014 = Deixe comigo!
+BV_0310_04_0014 = Deixa comigo!
 BV_0310_04_0015 = Umu, vamos varrê-los daqui!
 BV_0310_04_0020 = Estamos perdendo terreno, <ruby=Mestre>Maestro</ruby>.
 BV_0310_04_0021 = Que tédio!
-BV_0310_04_0022 = Recomponha-se!
-BV_0310_04_0023 = Não faça essa cara. Confie em mim.
-BV_0310_04_0024 = Você, pelo menos, protegerei até o fim.
+BV_0310_04_0022 = Recompõe-te!
+BV_0310_04_0023 = Não faças essa cara. Confia em mim.
+BV_0310_04_0024 = A ti, pelo menos, protegerei até o fim.
 BV_0310_04_0025 = Perdão, hoje não estou nos meus melhores dias...
 BV_0310_05_0010 = Vamos!
 BV_0310_05_0011 = Lá vou eu!
@@ -116,30 +116,30 @@ BV_0310_05_0012 = Umu!
 BV_0310_05_0020 = Que semblante sem graça.
 BV_0310_05_0021 = Abrem-se as cortinas! Vamos, <ruby=Mestre>Maestro</ruby>!
 BV_0310_05_0022 = Espero bons resultados.
-BV_0310_05_0023 = <ruby=Mestre>Maestro</ruby>, dê-me suas ordens.
-BV_0310_05_0024 = Hmm, venha sem cerimônia.
+BV_0310_05_0023 = <ruby=Mestre>Maestro</ruby>, dá-me tuas ordens.
+BV_0310_05_0024 = Hmm, vem sem cerimônia.
 BV_0310_05_0030 = Ora... Como puderam tomar a dianteira?!
 BV_0310_05_0031 = Parece que o público não vai gostar muito disto.
-BV_0310_05_0032 = Maestro, sofreu algum ferimento?
+BV_0310_05_0032 = Maestro, sofreste algum ferimento?
 BV_0310_05_0040 = Dancemos à vontade.
 BV_0310_05_0041 = Pois bem, cantemos a batalha.
 BV_0310_05_0042 = Ora, este parece valer o esforço.
 BV_0310_05_0050 = Oh! Temos aqui um adversário e tanto.
-BV_0310_05_0051 = Confie em si, Maestro. Mostre o que aprendeu na Arena!
+BV_0310_05_0051 = Confia em ti, Maestro. Mostra o que aprendeste na Arena!
 BV_0310_05_0060 = Que trajes vistosos! Um tanto extravagantes, mas nada mal.
-BV_0310_05_0061 = Quantas pernas! Faremos a poda. Maestro, dê-me suas ordens.
+BV_0310_05_0061 = Quantas pernas! Faremos a poda. Maestro, dá-me tuas ordens.
 BV_0310_05_0070 = Ora, um peixe que dispara raios?
 BV_0310_05_0071 = Que número interessante. Vejamos do que é capaz!
-BV_0310_05_0090 = Alguma espécie de espírito vingativo? Pretende me atrapalhar com aquelas mãos?
+BV_0310_05_0090 = Alguma espécie de espírito vingativo? Pretendes me atrapalhar com aquelas mãos?
 BV_0310_05_0091 = Não permitiremos. Certo, <ruby=Mestre>Maestro</ruby>?
 BV_0310_05_0100 = Um duelo de espadas enormes? Isto... dará um belo espetáculo!
 BV_0310_05_0101 = Que pena não termos plateia...!
 BV_0310_05_0110 = Hã? Disse “bebezinho”?
-BV_0310_05_0111 = Eu... não levo jeito com crianças. Maestro, a direção é sua!
+BV_0310_05_0111 = Eu... não levo jeito com crianças. Maestro, a direção é tua!
 BV_0310_05_0130 = Vamos, Maestro...
 BV_0310_05_0131 = Que a teimosa da Moon Cell veja a força que forjamos <honorific m=juntos f=juntas>!
 BV_0310_06_0010 = Bom trabalho.
-BV_0310_06_0011 = Lutou bem.
+BV_0310_06_0011 = Lutaste bem.
 BV_0310_06_0012 = A vitória é minha.
 BV_0310_06_0013 = Hmm, dou-me por satisfeita.
 BV_0310_06_0020 = Que regência magnífica.
@@ -147,26 +147,26 @@ BV_0310_06_0021 = Uma vitória esplêndida.
 BV_0310_06_0022 = Bravo! Eis o meu Maestro!
 BV_0310_06_0023 = Não estavam à nossa altura.
 BV_0310_06_0030 = Hmm, ainda falta ritmo à minha espada.
-BV_0310_06_0031 = ...Baixou a guarda, Maestro.
+BV_0310_06_0031 = ...Baixaste a guarda, Maestro.
 BV_0310_06_0032 = Hmm... Conseguimos, afinal.
-BV_0310_06_0033 = Dei um espetáculo lamentável. Perdoe-me.
+BV_0310_06_0033 = Dei um espetáculo lamentável. Perdoa-me.
 BV_0310_06_0040 = Boas ordens, <ruby=Mestre>Maestro</ruby>. Diverti-me muito.
 BV_0310_06_0050 = Ora, cortei todas? ...Acho que me empolguei um pouco.
 BV_0310_06_0060 = Hmm, minha mão ainda formiga. Detesto choques.
-BV_0310_06_0070 = Você é, sem dúvida, o herói. E foi pelas mãos do herói que tombou aqui o Rei Demônio!
+BV_0310_06_0070 = És, sem dúvida, <honorific m=o herói f=a heroína>. E foi pelas mãos <honorific m=do herói f=da heroína> que tombou aqui o Rei Demônio!
 BV_0310_06_0080 = Usar as garras do inimigo contra ele... Genial, <ruby=Mestre>Maestro</ruby>.
 BV_0310_06_0090 = Ouço aplausos como trovões. São vozes que aclamam a <honorific m=nós dois f=nós duas>...!
 BV_0310_06_0100 = Deixar que o próprio bebê lhe dê proteção... E os deveres de pai e mãe, onde ficam?
-BV_0310_06_0110 = Viu bem? Eu e meu Maestro formamos um par perfeito, não acha?
-BV_0310_06_0120 = Uma segunda vez já é demais para mim. Desapareça de uma vez.
-BV_0310_06_0130 = Até aqui, você soube me reger muito bem. Cai o pano sobre as tais sete provações.
-BV_0310_06_0140 = Hahaha! Muito bem! SE.RA.PH, não subestime o laço que nos une!
+BV_0310_06_0110 = Viste bem? Eu e meu Maestro formamos um par perfeito, não achas?
+BV_0310_06_0120 = Uma segunda vez já é demais para mim. Desaparece de uma vez.
+BV_0310_06_0130 = Com que maestria me fizeste soar até aqui! Cai o pano sobre as tais sete provações.
+BV_0310_06_0140 = Hahaha! Muito bem! SE.RA.PH, não subestimes o laço que nos une!
 BV_0310_07_0010 = Oh, agora dançarei com ainda mais graça!
 BV_0310_07_0011 = Ótimo, vamos experimentar de imediato.
 BV_0310_07_0012 = Umu, que olhar perspicaz.
-BV_0310_07_0020 = Ganhou força, <ruby=Mestre>Maestro</ruby>.
+BV_0310_07_0020 = Ganhaste força, <ruby=Mestre>Maestro</ruby>.
 BV_0310_07_0021 = Muito bem! Que belo progresso.
-BV_0310_07_0022 = Subi de nível? Que alegria!
+BV_0310_07_0022 = Subiste de nível? Que alegria!
 BV_0310_93_0010 = Vamos, então.
 BV_0310_93_0020 = Sigamos, Maestro.
 BV_0310_93_0030 = É hora de partir.

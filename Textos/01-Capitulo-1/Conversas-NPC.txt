@@ -141,7 +141,7 @@ NPC_01_0297_0030 = Não faz essa cara de medo. Você é como um irmãozinho pra 
 NPC_01_0298_0010 = Juntou as informações sobre o Servo|que eu vou enfrentar, como eu mandei?
 NPC_01_0298_0020 = S-sim. Só um pouquinho, mas...
 NPC_01_0298_0030 = Pô, você não serve pra nada! Onde já se viu|um caçula melhor que o irmão mais velho?|Faça sua parte, irmãozinho! Trate de me fazer ganhar!
-NPC_01_0300_0010 = Opa! Eu vi você na escola das preliminares!|Você vivia correndo atrás das duas musas da escola,|não era?
+NPC_01_0300_0010 = Opa! Eu vi você na escola das preliminares!|Você corria pra lá e pra cá procurando as duas musas da escola,|não era?
 NPC_01_0300_0020 = O <color=BLUE>Mizomoe Touma</color>, que andava com você,|não passou nas preliminares?|Ele até que tinha certo renome como <ruby=Wizard>Mago</ruby>.
 NPC_01_0301_0010 = Tá indo bem a investigação do seu adversário? Eu também tava procurando nos livros a identidade do meu, mas ainda tem muita coisa que não consegui descobrir.
 NPC_01_0301_0020 = Ia ser uma mão na roda se o meu adversário|fosse tão tagarela quanto o <color=BLUE>Shinji</color>.
@@ -490,7 +490,7 @@ NPC_01_0503_0010 = Por mais que chamem de Guerra do Santo Graal, é só um jogo.
 NPC_01_0503_0020 = É, resolvi levar numa boa.|Mal dá pra me chamar de <ruby=Wizard>Maga</ruby>. Não adianta ficar quebrando a cabeça.
 NPC_01_0506_0010 = É verdade que você perdeu a memória?|Será que as lembranças somem tão fácil assim...?
 NPC_01_0506_0020 = Se quiser, posso te dar uma boa pancada na cabeça.|Nessas horas o melhor é dar um estímulo, né?
-NPC_01_0507_0010 = Ah, do outro lado tem alguém que usa duas pistolas? De figuras históricas, as primeiras que me vêm à cabeça são...
+NPC_01_0507_0010 = Ah, então o seu adversário usa duas pistolas? De figuras históricas, as primeiras que me vêm à cabeça são...
 NPC_01_0507_0020 = <color=BLUE>Billy the Kid</color>, talvez? <color=BLUE>Calamity Jane</color>... Acho que ela não. Desculpa, não me vêm muitos nomes à cabeça.
 NPC_01_0509_0010 = Hehe, tirei um Servo incrível.|Quer saber que Espírito Heroico é? Quer, né?
 NPC_01_0509_0020 = Me conta.<Voice=SC_PLYR_NPC_01_0176_0020_A>|Não faço questão.<Voice=SC_PLYR_NPC_01_0176_0020_B>
@@ -542,7 +542,7 @@ NPC_01_0534_0020 = Duvido que exista outro Mestre além de mim|que não saiba na
 NPC_01_0535_0010 = Puxa, que surpresa!|Meu Servo era famosíssimo.|Que vergonha de não saber.
 NPC_01_0535_0020 = Se bem que eu dormi em todas as aulas de história,|então não tinha muito jeito, né...
 NPC_01_0536_0010 = Parece que um Servo famoso nem sempre é forte, né? A força dele depende do Mestre...
-NPC_01_0536_0020 = Mas dá uma alegria, né?|Saber que o seu Servo é um nome de peso, desses que aparecem nos livros da escola.
+NPC_01_0536_0020 = Mas dá uma alegria, né?|Saber que o nosso próprio Servo é um nome de peso, desses que aparecem nos livros da escola.
 NPC_01_0537_0010 = Você sai puxando conversa com todo participante que encontra na igreja...|Não acha que tá tomando liberdade demais?
 NPC_01_0537_0010_00 = Escuta aqui. Todo mundo aqui é inimigo, todo mundo tá disputando o Santo Graal, sabia?|Pelo menos comigo, nada de intimidade.
 NPC_01_0538_0010 = Não vim aqui pra fazer amizade com ninguém.|Vim observar que tipo de inimigo vou enfrentar.
@@ -576,7 +576,7 @@ NPC_01_0551_0010 = Boas-vindas à SE.RA.PH, <honorific m=Mestre humano f=Mestra 
 NPC_01_0551_0020 = Vou poupar os detalhes,|mas um dos grandes objetivos da Guerra do Santo Graal|é “observar” a luta dos seres humanos pela sobrevivência.
 NPC_01_0551_0020_00 = A SE.RA.PH me criou como NPC da administração.|De agora em diante, também vou observar vocês com toda a atenção.
 NPC_01_0552_0010 = Se os humanos temem a morte, por que tantos|Mestres se reúnem na Guerra do Santo Graal?
-NPC_01_0552_0020 = Mesmo temendo a morte,|vocês procuram algo que transcenda esse medo...
+NPC_01_0552_0020 = Mesmo temendo a morte,|vocês procuram algo que a transcenda...
 NPC_01_0552_0020_00 = Que curioso. O ser humano é mesmo um objeto de observação fascinante como nenhum outro.
 NPC_01_0553_0010 = Assim como eu observo vocês,|parece que vocês também observam uns aos outros.
 NPC_01_0553_0020 = É natural, claro. O caminho mais curto para a vitória é observar bem o inimigo e conhecer suas características.

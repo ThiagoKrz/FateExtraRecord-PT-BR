@@ -44,7 +44,7 @@ CV_16_0012_0221 = Feroz ele é. Pelo visto, é mentira que cão que ladra não m
 CV_16_0012_0222 = Viu no que dá adestrar mal um cachorro? Vou fazer o favor de quebrar essas presas perigosas!
 CV_16_0021_0010 = As ondas bravias de Lochlann, hein?
 CV_16_0021_0020 = Que papo é esse? Nada de desanimar, ainda tem muita luta pela frente!
-CV_16_0021_0110 = Maestro, é a última vez que verá o rosto de sua velha amiga. Grave bem essa dança na memória.
+CV_16_0021_0110 = Maestro, é a última vez que verás o rosto de tua velha amiga. Grava bem essa dança na memória.
 CV_16_0021_0111 = <honorific m=Mestre f=Mestra>, a hora da decisão se aproxima. É a última chance de falar.
 CV_16_0021_0112 = Parece que chegou a hora de decidir a luta. Não quer dizer nada pra se despedir?
 CV_16_0021_0120 = Hã? Já estão cantando vitória? É esse descuido que vai custar a vida de vocês!
@@ -60,7 +60,7 @@ CV_16_0022_0210 = E aí, mocinha? Já resolveu tudo que faltava?
 CV_16_0022_0220 = É claro. Vamos lá, Lancer!
 CV_16_0099_0010 = Bom, então... vamos mandar ver!
 CV_16_0099_0020 = OK, sem dó nem piedade!
-CV_16_0099_1010 = É a despedida de uma amiga. Dance sem deixar espaço para arrependimentos, Maestro...!
+CV_16_0099_1010 = É a despedida de uma amiga. Dança sem deixar espaço para arrependimentos, Maestro...!
 CV_16_0099_1011 = É duro se despedir de alguém tão próximo. Mas, se não tem jeito, dê tudo de si.
 CV_16_0099_1012 = Mesmo quando a pessoa só atrapalha, dá uma tristeza se despedir... Mas temos que fazer isso!
 CV_16_0099_1110 = Tá me subestimando, é...?!
