@@ -422,21 +422,21 @@ EVENT_01_06_73_0011 = Já se foram seis dias da Guerra do Santo Graal.|Estranho,
 EVENT_01_06_73_0012 = Já se passaram seis dias da Guerra do Santo Graal.|Foi tão bom passar esse tempo com você, meu amo,|que nem vi os dias passarem.
 EVENT_01_06_73_0020 = Faz poucos dias que atendi à sua invocação.|Mas já começo a conhecer você.
 EVENT_01_06_73_0021 = Confesso que fiquei meio perdido|quando soube que <honorific m=meu Mestre f=minha Mestra>|não lembrava nem do próprio passado...
-EVENT_01_06_73_0022 = Ainda não faz muito tempo,|mas, de tanto andar ao seu lado, meu amo,|acho que começo a entender quem você é.
+EVENT_01_06_73_0022 = Nesses poucos dias em que tive o prazer|de lhe fazer companhia, acho que já deu|pra conhecer um pouquinho melhor o meu amo.
 EVENT_01_06_73_0030 = Às vezes vive no mundo da lua, mas tem um coração|bom e sincero. E gosto de ver você sorrir.|Bem, como <honorific m=Mestre f=Mestra>, até que se sai bem.
 EVENT_01_06_73_0031 = Veja só como lutou bem até aqui.|Agora posso admitir: não achei que chegaria tão longe.
-EVENT_01_06_73_0032 = Você é uma pessoa sincera, gentil e meio despreocupada...|Pra ser franca, não leva muito jeito pra guerra.|Mas é aí que está o seu encanto, meu amo.
+EVENT_01_06_73_0032 = Esse seu jeito sincero, gentil, meio despreocupado...|Pra falar a verdade, você não nasceu pra guerra.|Mas acho que é justamente isso que me encanta em você, meu amo.
 EVENT_01_06_73_0040 = Acima de tudo, lutou até aqui apesar da angústia|de não ter suas memórias.|Seu empenho e sua coragem merecem louvor.
-EVENT_01_06_73_0042 = E tem mais um ponto a seu favor, meu amo!|Mesmo com medo por não se lembrar de nada,|você não desiste da luta.
+EVENT_01_06_73_0042 = E tem esse seu espírito indomável, meu amo...|Mesmo com a angústia de não se lembrar de nada,|você não desiste de lutar. Adoro isso em você também!
 EVENT_01_06_73_0050 = A <color=BLUE><servant_rank></color> diz isso com um olhar afetuoso.<keywait>||Essa história de empenho e coragem me parece exagero,|mas é bom ouvir um elogio da <color=BLUE><servant_rank></color>.
 EVENT_01_06_73_0051 = O <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||A língua continua afiada, mas a expressão é suave e a voz, calma.<keywait>||Até esse sujeito sarcástico, à sua maneira, parece elogiar|o esforço de quem ainda está aprendendo a ser <honorific m=Mestre f=Mestra>.
-EVENT_01_06_73_0052 = A <color=BLUE><servant_rank></color> diz isso com um olhar afetuoso.<keywait>||Essa história de nunca desistir me parece exagero, mas o elogio da <color=BLUE><servant_rank></color> me deixa feliz de verdade... eu acho.
+EVENT_01_06_73_0052 = A <color=BLUE><servant_rank></color> diz isso com um olhar afetuoso.<keywait>||Chamar isso de ''espírito indomável'' talvez seja exagero, mas ouvir um elogio da <color=BLUE><servant_rank></color> me deixa feliz de verdade... eu acho.
 EVENT_01_06_73_0060 = No começo do <ruby=Moratorium>período de preparação</ruby>,|a aflição parecia tomar conta de você...
 EVENT_01_06_73_0061 = No começo do <ruby=Moratorium>período de preparação</ruby>,|dava pra ver que a ansiedade estava tomando conta...
 EVENT_01_06_73_0062 = No começo do <ruby=Moratorium>período de preparação</ruby>,|era tanta aflição e tanta dúvida|que pensar em lutar parecia impossível...
 EVENT_01_06_73_0070 = Diga-me:|já decidiu se quer lutar?
 EVENT_01_06_73_0071 = E agora?|Já decidiu se vai lutar?
-EVENT_01_06_73_0072 = E agora?|Já se decidiu a lutar?
+EVENT_01_06_73_0072 = Mas e agora?|Já se decidiu a lutar?
 EVENT_01_06_73_0080 = Já me decidi.<Voice=SC_PLYR_EVENT_01_06_73_0080_A>|Ainda tenho dúvidas.<Voice=SC_PLYR_EVENT_01_06_73_0080_B>|Só quero derrotar o Shinji.<Voice=SC_PLYR_EVENT_01_06_73_0080_C>
 EVENT_01_06_74_0010 = Ainda me deixa sem rumo ter que lutar|sem me lembrar de nada.<keywait>||Mas isso é um jogo|que se passa num mundo virtual.<keywait>||Já tenho um plano pra Batalha Decisiva.|Devo ter tudo de que preciso.|Agora é criar coragem e ir.
 EVENT_01_06_75_0010 = Seria mentira dizer que não tenho dúvidas|sobre lutar sem me lembrar de nada.<keywait>||Mas essa luta é parte de um jogo num mundo virtual.<keywait>||Já cheguei até aqui. Só me resta criar coragem e encarar.
@@ -454,6 +454,6 @@ EVENT_01_06_77_0042 = A <color=BLUE><servant_rank></color> estufa o peito ao diz
 EVENT_01_06_77_0050 = Umu. Muito bem, Maestro.|Amanhã também darei o melhor de mim.
 EVENT_01_06_77_0051 = Heh. Olha só como você cresceu em tão poucos dias. Agora sim tem uma chance de vencer.
 EVENT_01_06_77_0051_00 = Nós dois vamos tomar como troféu|a cabeça daquela pirata famosa.
-EVENT_01_06_77_0052 = Hehe, você me lê direitinho, <ruby=Mestre>meu amo</ruby>.|Mas não falei pra animar você, não! Foi de coração.
+EVENT_01_06_77_0052 = Hehe, o <ruby=Mestre>meu amo</ruby> é mesmo perspicaz, hein?|Mas olha! Não falei isso por gentileza, não.|Falei de coração.
 EVENT_01_06_77_0070 = A pirata dança melhor do que eu? Veremos!|Vou gravar a resposta na bandeira dela!
-EVENT_01_06_77_0072 = Amanhã, <ruby=Mestre>meu amo</ruby>, o poder do nosso amor|vai transformar aqueles dois frutos do mar no prato do dia!
+EVENT_01_06_77_0072 = Amanhã, <ruby=Mestre>meu amo</ruby>, com o poder do nosso amor,|vamos transformar aqueles dois frutos do mar|no prato do dia!
