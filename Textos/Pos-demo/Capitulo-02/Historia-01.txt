@@ -14,16 +14,16 @@ EVENT_02_01_01_0130 = Sinto o corpo pesado.|Mas um novo dia chegou, implacável.
 EVENT_02_01_02_0010 = Despertou, Maestro?|Enfim se abrem as cortinas para a segunda rodada.
 EVENT_02_01_02_0011 = Acordou?|Hoje começa a segunda rodada, enfim.
 EVENT_02_01_02_0012 = Bom dia, <ruby=Mestre>meu amo</ruby>.|Hoje é o primeiro dia|da segunda rodada!
-EVENT_02_01_02_0020 = Hm? Mas que semblante tão sombrio. Não me diga que ainda se atormenta por causa do almofadinha?
+EVENT_02_01_02_0020 = Hm? Mas que semblante tão sombrio. Não me digas que ainda te atormentas por causa do almofadinha?
 EVENT_02_01_02_0021 = Mas... que cara mais abatida.|Ainda não conseguiu deixar pra trás o que houve ontem?
 EVENT_02_01_02_0022 = Opa. Parece que tá faltando um pouco de ânimo. Será que ainda se sente mal por ter derrotado o <color=BLUE>Matou Shinji</color>?
 EVENT_02_01_02_0030 = Ainda me atormenta.<Voice=SC_PLYR_EVENT_02_01_02_0030_A>|...Já superei.<Voice=SC_PLYR_EVENT_02_01_02_0030_B>|Não sei.<Voice=SC_PLYR_EVENT_02_01_02_0030_C>
 EVENT_02_01_02_0031 = Ainda não consegui.<Voice=SC_PLYR_EVENT_02_01_02_0031_A>|...Já superei.<Voice=SC_PLYR_EVENT_02_01_02_0031_B>|Não sei.<Voice=SC_PLYR_EVENT_02_01_02_0031_C>
 EVENT_02_01_02_0032 = Ainda me sinto mal.<Voice=SC_PLYR_EVENT_02_01_02_0032_A>|...Já superei.<Voice=SC_PLYR_EVENT_02_01_02_0032_B>|Não sei.<Voice=SC_PLYR_EVENT_02_01_02_0032_C>
-EVENT_02_01_03_0010 = Entendo. Mas foi você quem venceu a primeira rodada, disso não há dúvida.|Erga um pouco mais a cabeça.
+EVENT_02_01_03_0010 = Entendo. Mas foste tu quem venceu a primeira rodada, disso não há dúvida.|Ergue um pouco mais a cabeça.
 EVENT_02_01_03_0011 = Entendo. Mas a realidade é cruel.|Ainda teremos que repetir o mesmo feito mais seis vezes.
 EVENT_02_01_03_0012 = Entendo o que você sente, mas aquele foi o resultado|de uma disputa legítima pela sobrevivência.|Não pode se atormentar com isso pra sempre.
-EVENT_02_01_04_0010 = Entendo. Nesse caso,|erga a cabeça, nem que seja um pouco.|Foi você quem venceu a primeira rodada, não há dúvida disso!
+EVENT_02_01_04_0010 = Entendo. Nesse caso,|ergue a cabeça, nem que seja um pouco.|Foste tu quem venceu a primeira rodada, não há dúvida disso!
 EVENT_02_01_04_0011 = Entendo. Espero que não esteja só tentando parecer forte.
 EVENT_02_01_04_0012 = Hummm... É o que você sente mesmo?|Parece que tá se forçando um pouquinho...
 EVENT_02_01_05_0010 = Hum... Entendo que ainda não tenha posto os sentimentos em ordem,|mas foi você quem venceu a primeira rodada, sem sombra de dúvida.|Erga um pouco mais a cabeça.
@@ -43,304 +43,304 @@ EVENT_02_01_06_0050 = <center>Pedimos aos participantes que consultem a <color=R
 EVENT_02_01_07_0010 = Maestro, é hora de mudar de ânimo.|Não dá vontade de saber quem será nosso próximo adversário?
 EVENT_02_01_07_0011 = Primeiro, vamos conferir nosso adversário.|<honorific m=Mestre f=Mestra>, é hora de virar a página.
 EVENT_02_01_07_0012 = Quem será que a gente vai enfrentar na segunda rodada?|Tomara que seja alguém que dê pra ver o ponto fraco só de olhar.
-EVENT_02_01_08_0010 =
-EVENT_02_01_09_0010 =
-EVENT_02_01_09_0020 =
-EVENT_02_01_09_0030 =
-EVENT_02_01_09_0040 =
-EVENT_02_01_09_0050 =
-EVENT_02_01_09_0060 =
-EVENT_02_01_09_0070 =
-EVENT_02_01_10_0010 =
-EVENT_02_01_10_0011 =
-EVENT_02_01_10_0012 =
-EVENT_02_01_10_0020 =
-EVENT_02_01_10_0021 =
+EVENT_02_01_08_0010 = Assim como na primeira rodada,|fixo os olhos na tela que flutua no alto.<keywait>||Então, na superfície translúcida,|surgem meu nome e o do Mestre que vou enfrentar.
+EVENT_02_01_09_0010 = Hum. Então é você meu próximo adversário.
+EVENT_02_01_09_0020 = Quem murmurou isso, lançando-me um breve olhar, foi um senhor idoso.<keywait>||Os cabelos são de um branco puro.|O rosto e o corpo trazem marcas profundas da velhice.<keywait>||Mesmo assim, por algum motivo,|não sinto nele nenhum sinal de decadência.
+EVENT_02_01_09_0030 = É como uma grande árvore|que acumulou anéis ano após ano.<keywait>||A imponência de quem viveu tanto|e uma firmeza inabalável|afastam dele qualquer traço de fraqueza.
+EVENT_02_01_09_0040 = Você é jovem. E quase não tem experiência em combate real. Essa forma de se intimidar com a aparência do adversário é a maior prova disso.
+EVENT_02_01_09_0050 = E esses olhos...
+EVENT_02_01_09_0060 = ... Há hesitação neles.
+EVENT_02_01_09_0070 = Não serve nem de espantalho.|É uma infelicidade ir ao campo de batalha nesse estado.
+EVENT_02_01_10_0010 = É um soldado veterano.|Aquela calma, aquela energia mágica que não oscila...|Sem dúvida, é um <ruby=Wizard>Mago</ruby> de grande perícia.
+EVENT_02_01_10_0011 = Ele tocou no ponto fraco.|Muita perspicácia e confiança, sustentadas por longos anos de combate...
+EVENT_02_01_10_0012 = <ruby=Mestre>Meu amo</ruby>, não precisa dar ouvidos às implicâncias de um velho ranzinza.
+EVENT_02_01_10_0020 = Umu. Eis uma boa oportunidade de refinar tua habilidade ainda imatura.|Diante de um mestre do combate, hás de crescer, queiras ou não!
+EVENT_02_01_10_0021 = Este adversário é de outro nível, comparado ao da primeira luta.|Determinação à parte, lutar com essa hesitação seria suicídio.
 EVENT_02_01_10_0021_00 =
-EVENT_02_01_10_0022_00 =
-EVENT_02_01_10_0022_01 =
-EVENT_02_01_10_0030 =
-EVENT_02_01_10_0031 =
-EVENT_02_01_10_0032 =
-EVENT_02_01_10_0040 =
-EVENT_02_01_10_0041 =
-EVENT_02_01_10_0050 =
-EVENT_02_01_10_0060 =
-EVENT_02_01_10_0070 =
-EVENT_02_01_10_0071 =
-EVENT_02_01_10_0072 =
-EVENT_02_01_10_0080 =
-EVENT_02_01_10_0081 =
-EVENT_02_01_10_0082 =
-EVENT_02_01_11_0010 =
-EVENT_02_01_11_0020 =
-EVENT_02_01_12_0010 =
-EVENT_02_01_12_0020 =
-EVENT_02_01_13_0010 =
-EVENT_02_01_13_0020 =
-EVENT_02_01_14_0010 =
-EVENT_02_01_14_0020 =
-EVENT_02_01_14_0040 =
-EVENT_02_01_14_0040_00 =
-EVENT_02_01_14_0070 =
-EVENT_02_01_14_0080 =
-EVENT_02_01_14_0090 =
-EVENT_02_01_15_0010 =
-EVENT_02_01_16_0010 =
-EVENT_02_01_17_0010 =
-EVENT_02_01_17_0010_00 =
-EVENT_02_01_17_0040 =
-EVENT_02_01_17_0050 =
-EVENT_02_01_17_0060 =
-EVENT_02_01_18_0010 =
-EVENT_02_01_18_0020 =
-EVENT_02_01_19_0010 =
-EVENT_02_01_19_0020 =
-EVENT_02_01_19_0030 =
-EVENT_02_01_19_0040 =
-EVENT_02_01_20_0010 =
-EVENT_02_01_21_0010 =
-EVENT_02_01_22_0010 =
-EVENT_02_01_23_0010 =
-EVENT_02_01_23_0020 =
-EVENT_02_01_23_0030 =
-EVENT_02_01_23_0040 =
-EVENT_02_01_24_0010 =
-EVENT_02_01_25_0010 =
-EVENT_02_01_25_0020 =
-EVENT_02_01_26_0010 =
-EVENT_02_01_26_0020 =
-EVENT_02_01_27_0010 =
-EVENT_02_01_27_0020 =
-EVENT_02_01_28_0010 =
-EVENT_02_01_28_0020 =
-EVENT_02_01_29_0010 =
-EVENT_02_01_29_0020 =
-EVENT_02_01_29_0030 =
-EVENT_02_01_29_0040 =
-EVENT_02_01_29_0050 =
-EVENT_02_01_29_0060 =
-EVENT_02_01_29_0070 =
-EVENT_02_01_29_0080 =
-EVENT_02_01_29_0090 =
-EVENT_02_01_29_0100 =
-EVENT_02_01_29_0110 =
-EVENT_02_01_29_0120 =
-EVENT_02_01_29_0130 =
-EVENT_02_01_29_0140 =
-EVENT_02_01_29_0150 =
-EVENT_02_01_29_0160 =
-EVENT_02_01_29_0170 =
-EVENT_02_01_29_0180 =
-EVENT_02_01_29_0190 =
-EVENT_02_01_29_0200 =
-EVENT_02_01_29_0210 =
-EVENT_02_01_29_0220 =
-EVENT_02_01_29_0230 =
-EVENT_02_01_29_0240 =
-EVENT_02_01_29_0250 =
-EVENT_02_01_29_0260 =
-EVENT_02_01_29_0270 =
-EVENT_02_01_29_0280 =
-EVENT_02_01_29_0290 =
-EVENT_02_01_29_0300 =
-EVENT_02_01_30_0010 =
-EVENT_02_01_30_0020 =
-EVENT_02_01_30_0030 =
-EVENT_02_01_30_0040 =
-EVENT_02_01_30_0050 =
-EVENT_02_01_30_0060 =
-EVENT_02_01_30_0070 =
-EVENT_02_01_30_0080 =
-EVENT_02_01_30_0090 =
-EVENT_02_01_30_0090_00 =
-EVENT_02_01_30_0090_01 =
-EVENT_02_01_30_0090_02 =
-EVENT_02_01_30_0090_03 =
-EVENT_02_01_30_0090_04 =
-EVENT_02_01_30_0090_05 =
-EVENT_02_01_30_0090_06 =
-EVENT_02_01_30_0090_06_00 =
-EVENT_02_01_30_0090_07 =
-EVENT_02_01_30_0090_08 =
-EVENT_02_01_32_0010 =
-EVENT_02_01_32_0011 =
-EVENT_02_01_32_0012 =
-EVENT_02_01_32_0020 =
-EVENT_02_01_32_0021 =
-EVENT_02_01_32_0022 =
-EVENT_02_01_33_0010 =
-EVENT_02_01_33_0011 =
-EVENT_02_01_33_0012 =
-EVENT_02_01_33_0020 =
-EVENT_02_01_33_0022 =
-EVENT_02_01_33_0030 =
-EVENT_02_01_33_0031 =
-EVENT_02_01_33_0032 =
-EVENT_02_01_33_0040 =
+EVENT_02_01_10_0022_00 = Francamente, será que ele não conhece o ditado?|“Velhos soldados levam um coice de cavalo e simplesmente desaparecem.”
+EVENT_02_01_10_0022_01 = ... Ué?|Será que não era bem assim?
+EVENT_02_01_10_0030 = <color=BLUE><servant_rank></color> percebe a diferença de nível,|mas não diz nada que demonstre preocupação.<keywait>||Ela deve pensar que, com a força que tem,|a vitória é certa.<keywait>||Mas eu não consigo ter tanto otimismo.<keywait>||Além da diferença de nível, ainda resta o problema|que aquele homem, meu próximo adversário, apontou.
+EVENT_02_01_10_0031 = Se não quer morrer, livre-se ao menos da hesitação.|É isso que <color=BLUE><servant_rank></color> está me dizendo.<keywait>||Eu sei.|Não há outra escolha. Só me resta lutar e vencer.<keywait>||Mas isso significa tirar a vida do adversário.|E, agora, não tenho motivo para isso...
+EVENT_02_01_10_0032 = <color=BLUE><servant_rank></color> fala com leveza, mas não consigo deixar de sentir uma enorme pressão ao pensar em enfrentar aquele senhor.<keywait>||A presença de um veterano poderoso. As palavras que acertaram em cheio minha confusão. Será que consigo vencer alguém assim?<keywait>||Mas, se eu perder, desta vez quem morre sou eu...
+EVENT_02_01_10_0040 = Sem memórias e sem objetivo, por que eu luto?<keywait>||A hesitação atrapalha na batalha.<keywait>||Sei que deveria deixá-la de lado.<keywait>||Mas, se fosse tão fácil assim,|eu nem teria hesitado, para começo de conversa.
+EVENT_02_01_10_0041 = Sem memórias e sem objetivo, por que eu luto,|a ponto de matar alguém?<keywait>||Quando percebo, já estou hesitando de novo.|Deveria me livrar logo disso...<keywait>||Mas, se fosse tão fácil assim,|eu nem estaria me atormentando, para começo de conversa.
+EVENT_02_01_10_0050 = <center>A primeira metade da Arena da segunda rodada,|<center>o <color=RED>3º andar</color>, foi liberada.
+EVENT_02_01_10_0060 = <center>Todos os participantes devem chegar ao fim do andar em até três dias|<center>e obter a <color=RED><ruby=Primary Trigger>primeira Chave Criptográfica</ruby></color>.
+EVENT_02_01_10_0070 = É claro que, nesta segunda rodada, a chave da vitória|também será desvendar o Nome Verdadeiro do inimigo.
+EVENT_02_01_10_0071 = Assim como na primeira rodada, o Nome Verdadeiro do inimigo|será a chave para vencer a segunda.
+EVENT_02_01_10_0072 = Meu amo, na segunda rodada também, igualzinho à primeira,|o Nome Verdadeiro do inimigo é a chave da vitória.
+EVENT_02_01_10_0080 = Que tal reunirmos informações antes de irmos à Arena?
+EVENT_02_01_10_0081 = Que tal reunir informações antes de entrar na Arena?
+EVENT_02_01_10_0082 = Antes de entrar na Arena,|vamos juntar umas informaçõezinhas!
+EVENT_02_01_11_0010 = Vi tudo daqui.|Seu adversário na segunda rodada é <color=BLUE>Dan Blackmore</color>, então?
+EVENT_02_01_11_0020 = Parece que sim.<Voice=SC_PLYR_EVENT_02_01_11_0020_A>|... Você o conhece?<Voice=SC_PLYR_EVENT_02_01_11_0020_B>
+EVENT_02_01_12_0010 = Lá vem você com outro adversário complicado. Já saiu da ativa, mas <color=BLUE><ruby=ele>Dan</ruby></color> é um militar de renome.
+EVENT_02_01_12_0020 = É famoso no meio.|Foi atirador de elite de um país que integra a Plutocracia da Europa Ocidental.
+EVENT_02_01_13_0010 = Não é bem isso, mas ele é famoso no meio.
+EVENT_02_01_13_0020 = Foi atirador de elite de um país que integra a Plutocracia da Europa Ocidental. Já saiu da ativa, mas <color=BLUE><ruby=ele>Dan</ruby></color> é um militar de renome.
+EVENT_02_01_14_0010 = Rastejar por mais de um quilômetro para abater um comandante inimigo era rotina para ele. Bom, força mental é que não lhe falta.
+EVENT_02_01_14_0020 = Entendeu? É tudo diferente da primeira rodada.|Como militar, ele vai usar qualquer meio para vencer e sobreviver.
+EVENT_02_01_14_0040 = A obsessão pela vitória nasce de um objetivo, e é dela que vem a concentração.|Se bem que, pelo visto, a você faltam as duas.
+EVENT_02_01_14_0040_00 = Não recuperar a memória ainda vai lhe custar caro, viu?|Só militares conseguem lutar apenas por dever.
+EVENT_02_01_14_0070 = Por mais forte que seja seu <color=RED>Fantasma Nobre</color>, desse jeito <color=BLUE>Sir Dan</color> vai acabar com você num instante.
+EVENT_02_01_14_0080 = E então? Me conta em segredo.|Como é o Fantasma Nobre do seu Servo?
+EVENT_02_01_14_0090 = O que é um Fantasma Nobre mesmo?<Voice=SC_PLYR_EVENT_02_01_14_0090_A>|... Não usamos nenhum.<Voice=SC_PLYR_EVENT_02_01_14_0090_B>
+EVENT_02_01_15_0010 = ... Hein? Não sabe o que é um Fantasma Nobre?|E derrotou <color=BLUE>El Drago</color> nessas condições?
+EVENT_02_01_16_0010 = ... Hein? Não usaram o Fantasma Nobre?|E derrotaram <color=BLUE>El Drago</color> nessas condições?
+EVENT_02_01_17_0010 = Eu tinha certeza de que vocês haviam esmagado os dois com a força de um Fantasma Nobre avassalador.
+EVENT_02_01_17_0010_00 = ... Hum. Subiu um pouquinho no meu conceito, mas continua sem memória e nem consegue usar um Fantasma Nobre... Ai, ai.
+EVENT_02_01_17_0040 = Ou um bug surgiu quando você passou nas preliminares e danificou seus dados pessoais, ou há alguma anormalidade nos seus Circuitos Mágicos.
+EVENT_02_01_17_0050 = Mas, se fortalecer o vínculo com seu Servo, talvez até consiga usar o Fantasma Nobre...
+EVENT_02_01_17_0060 = Trate de treinar bastante na Arena.|Derrotar <color=BLUE>Sir Dan</color> seria uma façanha e tanto.|Dê tudo de si.
+EVENT_02_01_18_0010 = Se fortalecer o vínculo com seu Servo, talvez até consiga usar o <color=RED>Fantasma Nobre</color>.|Trate de treinar bastante.
+EVENT_02_01_18_0020 = Derrotar <color=BLUE>Sir Dan</color> seria uma façanha e tanto.|Dê tudo de si.
+EVENT_02_01_19_0010 = Ora, é você.|Ouvi dizer que é <honorific m=um Mestre f=uma Mestra> sem memória, mas...
+EVENT_02_01_19_0020 = Passou pela primeira rodada com toda a esperteza.|No fundo, é alguém com quem não se pode baixar a guarda.
+EVENT_02_01_19_0030 = E então? Que tal?|Como é matar <color=BLUE>Matou Shinji</color>... como é matar uma pessoa?
+EVENT_02_01_19_0040 = É horrível.<Voice=SC_PLYR_EVENT_02_01_19_0040_A>|Não sei bem.<Voice=SC_PLYR_EVENT_02_01_19_0040_B>|Não dá pra voltar atrás.<Voice=SC_PLYR_EVENT_02_01_19_0040_C>
+EVENT_02_01_20_0010 = Hehehe, pois é. Não é nada agradável ver alguém morrer. Nem no <ruby=Real>mundo real</ruby>, nem no <ruby=Virtual>mundo virtual</ruby>.
+EVENT_02_01_21_0010 = Hihi, entendo como se sente, mas não pode ser tão irresponsável. Seu adversário morreu de verdade.
+EVENT_02_01_22_0010 = Ahaha, tem razão. Se matou alguém para seguir em frente, tem a responsabilidade de fazer essa morte valer.
+EVENT_02_01_23_0010 = Olhando em volta, o número de Mestres aqui caiu bastante...|Também, dos 128, metade morreu.
+EVENT_02_01_23_0020 = A esta altura, no mundo real, as mortes misteriosas em massa de hackers já devem ter virado notícia.
+EVENT_02_01_23_0030 = A propósito, quem você vai enfrentar na segunda rodada?
+EVENT_02_01_23_0040 = Dan Blackmore.<Voice=SC_PLYR_EVENT_02_01_23_0040_A>|Um senhor de barba branca.<Voice=SC_PLYR_EVENT_02_01_23_0040_B>|É segredo...!<Voice=SC_PLYR_EVENT_02_01_23_0040_C>
+EVENT_02_01_24_0010 = Nossa, veja só. Um <color=RED>grande veterano</color> desses como próximo adversário... Meus pêsames. Você não tem como vencê-lo.
+EVENT_02_01_25_0010 = Um senhor de barba branca... Que eu saiba, só há um participante assim. Então você vai lutar com <color=BLUE>Dan Blackmore</color>.
+EVENT_02_01_25_0020 = Um <color=RED>grande veterano</color> desses como próximo adversário...|Meus pêsames. Você não tem como vencê-lo.
+EVENT_02_01_26_0010 = Hihi, desculpe. Perguntei por perguntar.|Eu vi você conversando com seu adversário.
+EVENT_02_01_26_0020 = <color=BLUE>Dan Blackmore</color>... Um <color=RED>grande veterano</color> desses como próximo adversário... Meus pêsames. Você não tem como vencê-lo.
+EVENT_02_01_27_0010 = ... Mas, pessoalmente, eu queria que você vencesse...|porque aquele homem é um belo de um vilão.
+EVENT_02_01_27_0020 = Eu sou <color=BLUE>Nicola Touré</color>.|Pode me chamar de <color=BLUE>Nicola</color>.|Vou torcer por você em segredo.
+EVENT_02_01_28_0010 = <color=BLUE>Dan Blackmore</color>. Um <color=RED>grande veterano</color> desses como próximo adversário. Só me resta lhe dar os pêsames, mas...
+EVENT_02_01_28_0020 = Aquele homem é um belo de um vilão.|Vou torcer por você em segredo.
+EVENT_02_01_29_0010 = Muito prazer, <color=BLUE>Sir Dan Blackmore</color>.|É uma honra conhecer um guerreiro de tantas batalhas.
+EVENT_02_01_29_0020 = A honra é minha. Mas confesso a surpresa. Não esperava encontrar o <color=RED>próximo chefe dos Harwey</color> num lugar como este.
+EVENT_02_01_29_0030 = No fundo do salão, diante do portão|que leva à Arena, está <color=BLUE>Dan Blackmore</color>.<keywait>||Com uma expressão serena, ele conversa com <color=BLUE>Leo</color>.<keywait>||Como sempre, <color=BLUE>Leo</color> está acompanhado|de <color=BLUE>Gawain</color>, o cavaleiro de armadura.
+EVENT_02_01_29_0040 = ...
+EVENT_02_01_29_0050 = Não há motivo para surpresa.|Vim apenas recuperar algo que deve estar em nossas mãos.
+EVENT_02_01_29_0060 = Sou jovem e ainda não conheço o campo de batalha,|mas minha família deliberou e concluiu que eu era a pessoa adequada.
+EVENT_02_01_29_0070 = Embora me envergonhe dizer isso|diante do senhor.
+EVENT_02_01_29_0080 = Algo que deve estar em suas mãos...|Quer dizer que o Santo Graal lhes pertence?
+EVENT_02_01_29_0090 = Sim. Aquilo deve ser administrado por <ruby=Harwey>nós</ruby>,|ainda mais se a posse está vaga. A <ruby=Formalidade>Guerra do Santo Graal</ruby>|é que é um pouco trabalhosa.
+EVENT_02_01_29_0100 = Um milagre grande demais para as mãos humanas não deve ser entregue a elas.|Sua administração cabe às mãos de um rei.
+EVENT_02_01_29_0110 = O rei não é humano, e sim um ser acima dos homens...|Entendo. Se é o senhor quem diz, tem esse direito.
+EVENT_02_01_29_0120 = Os dois conversam usando palavras que nunca ouvi.<keywait>||Não parecem ser conhecidos,|mas, pelo visto, ambos são famosos.
+EVENT_02_01_29_0130 = Com isso, o Santo Graal enfim começa a parecer real.|Para ser franco, eu ainda tinha minhas dúvidas.
+EVENT_02_01_29_0140 = Ora, ora. Apesar da idade, começo a me divertir.|Quem diria que, a esta altura da vida, eu teria a honra de participar da busca pelo Santo Graal.
+EVENT_02_01_29_0150 = É claro. O Santo Graal é real.|A maior prova disso não é sua presença na <ruby=aqui>SE.RA.PH</ruby>?
+EVENT_02_01_29_0160 = Um guerreiro que, mesmo sendo militar, foi condecorado por Sua Majestade, a rainha. Não é alguém que enviariam para uma brincadeira sem garantias.
+EVENT_02_01_29_0170 = O que é isso, <color=RED>jovem rei</color>?|Como vê, sou só um velho soldado.
+EVENT_02_01_29_0180 = Souberam que era uma luta sem garantia de retorno e chamaram a mim, que já não tenho muito tempo de vida. Foi só isso.
+EVENT_02_01_29_0190 = O senhor, o homem de confiança da rainha?|Dizem por aí que Sua Majestade tem ressalvas ao atual sistema de alianças.
+EVENT_02_01_29_0200 = Bem... Não saberia dizer o que a rainha pretende.|Afinal, não passo de um simples militar.
+EVENT_02_01_29_0210 = ... Entendo.|O senhor é mesmo um guerreiro de muitas batalhas.|Também é hábil em ocultar suas intenções.
+EVENT_02_01_29_0220 = E então, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>?|Também quer falar com <color=BLUE>Sir Dan</color>?
+EVENT_02_01_29_0230 = Com as palavras de <color=BLUE>Leo</color>, todos os olhares se voltam para mim.<keywait>||Sem esperar que puxassem conversa comigo,|acabo me encolhendo.
+EVENT_02_01_29_0240 = Somos inimigos que um dia decidirão a vitória no campo de batalha.|Não há necessidade de trocarmos palavras agora.
+EVENT_02_01_29_0250 = Nada de intimidades antes da luta, é isso?|Digno de <color=BLUE>Sir Dan</color>.
+EVENT_02_01_29_0260 = E pensar que seu adversário é <color=BLUE>Sir Dan</color>, um atirador como poucos. Que falta de sorte a sua. Sozinho, ele seria capaz de abalar um país...
+EVENT_02_01_29_0270 = Que nada. Isso é o que diziam num passado distante.|Além disso, minha posição hoje é um pouco diferente.
+EVENT_02_01_29_0280 = Pretendo lutar nesta guerra como um <color=RED>cavaleiro</color>.|Será o último grande palco de um velho no crepúsculo da vida.
+EVENT_02_01_29_0290 = Oh, um cavaleiro...?
+EVENT_02_01_29_0300 = <color=BLUE>Sir Dan</color> assente às palavras de <color=BLUE>Leo</color>,|curva levemente a cabeça e vai embora.<keywait>||Então, como quem recomeça a conversa, <color=BLUE>Leo</color> se volta para mim.
+EVENT_02_01_30_0010 = Há quanto tempo, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.
+EVENT_02_01_30_0020 = Ouvi dizer que você venceu a primeira rodada.|Ainda que com atraso, deixo aqui meus parabéns.
+EVENT_02_01_30_0030 = Gostaria de dizer que também lhe desejo sorte na segunda rodada, mas...
+EVENT_02_01_30_0040 = Para ser franco, será difícil que você, como está agora, vença <color=BLUE>Sir Dan</color>.
+EVENT_02_01_30_0050 = No entanto, talvez...
+EVENT_02_01_30_0060 = A lança do cavaleiro negro está quebrada.|Não... Talvez ele a tenha trocado por uma espada.
+EVENT_02_01_30_0070 = Se a convicção dele não for mais a mesma de antes, talvez até você tenha uma chance de vencer.
+EVENT_02_01_30_0080 = <color=BLUE>Leo</color> diz apenas isso e vai embora.<keywait>||Afinal, do que aqueles dois estavam falando?<keywait>||As palavras que não entendo escorrem por entre meus dedos e somem antes de chegar à minha cabeça.
+EVENT_02_01_30_0090 = Mas uma coisa parece certa... Eles querem mesmo conquistar o Santo Graal.<keywait>||Mesmo me dizendo que ele realiza qualquer desejo, ainda não me parece real... Mas, se aqueles dois o querem, seu valor deve ser verdadeiro.
+EVENT_02_01_30_0090_00 = Aqueles três... São todos discretos, mas guardam uma energia mágica fora do normal.
+EVENT_02_01_30_0090_01 = Pois é. Só de olhar já me dá suor frio.|... Podiam parar de bater papo no meio do corredor.
+EVENT_02_01_30_0090_02 = Aqueles dois são nomes de peso, até entre os participantes da Guerra do Santo Graal. O que estão fazendo ali?!
+EVENT_02_01_30_0090_03 = Será que vão se enfrentar na segunda rodada?|Não acredito... Vão lutar aqui?!
+EVENT_02_01_30_0090_04 = Aquele de armadura também é um Mestre?|Que avatar mais excêntrico...
+EVENT_02_01_30_0090_05 = Não, aquele ali só pode ser um Servo. Andar com ele por aí, sem esconder... O Mestre também não é qualquer um.
+EVENT_02_01_30_0090_06 = Nunca pensei que veria o dia em que aqueles dois conversariam... Chega a ser emocionante.
+EVENT_02_01_30_0090_06_00 = E agora caiu a ficha de que esta Guerra do Santo Graal é uma luta <ruby=de verdade>a sério</ruby>. Eu também preciso ficar esperta.
+EVENT_02_01_30_0090_07 = Que agitação... Aconteceu alguma coisa?
+EVENT_02_01_30_0090_08 = Queria ir espiar, mas minhas pernas travaram, sei lá por quê. Logo eu, que sou um cara de talento...
+EVENT_02_01_32_0010 = Então esta é a Arena da segunda rodada?|O ar é todo diferente do da rodada anterior.
+EVENT_02_01_32_0011 = Então esta é a Arena da segunda rodada?|Parecem ruínas no meio de uma floresta.
+EVENT_02_01_32_0012 = O clima daqui é bem diferente da Arena da primeira rodada.
+EVENT_02_01_32_0020 = Este cheiro intenso de árvores e de terra... É excelente.|Parece que vai curar o cansaço da primeira rodada!
+EVENT_02_01_32_0021 = Ruínas antigas dentro de um mundo eletrônico.|Que ideia mais interessante.
+EVENT_02_01_32_0022 = Um banho de floresta no mundo virtual...|Até que é uma experiência bem charmosa, né? ♡
+EVENT_02_01_33_0010 = ... Hum.
+EVENT_02_01_33_0011 = ... Hum.
+EVENT_02_01_33_0012 = ... Hummm?
+EVENT_02_01_33_0020 = <color=BLUE><servant_rank></color> solta um suspiro e para.<keywait>||O que foi?|Será que algo chamou a atenção dela?
+EVENT_02_01_33_0022 = Plim! <color=BLUE><servant_rank></color> ergue as orelhas e para.<keywait>||O que foi? Será que algo chamou a atenção dela?
+EVENT_02_01_33_0030 = Não é nada. Só achei este lugar estranhamente quieto.
+EVENT_02_01_33_0031 = Não é nada. Só não estou acostumado a uma floresta sem insetos nem cheiros.|Pelo visto, nem a SE.RA.PH é tão onipotente assim.
+EVENT_02_01_33_0032 = Não é nada...|Só achei que tá quieto demais por aqui.
+EVENT_02_01_33_0040 = Porém, sinto algo se mover aqui e ali.|Espero que não seja a calmaria antes da tempestade.
 EVENT_02_01_33_0041 =
-EVENT_02_01_33_0041_00 =
-EVENT_02_01_33_0042 =
-EVENT_02_01_33_0050 =
-EVENT_02_01_33_0052 =
-EVENT_02_01_33_0060 =
-EVENT_02_01_33_0061 =
-EVENT_02_01_33_0062 =
-EVENT_02_01_33_0070 =
-EVENT_02_01_33_0070_00 =
-EVENT_02_01_33_0071 =
-EVENT_02_01_33_0071_00 =
-EVENT_02_01_33_0072 =
-EVENT_02_01_33_0072_00 =
-EVENT_02_01_34_0080 =
-EVENT_02_01_34_0100 =
-EVENT_02_01_34_0101 =
-EVENT_02_01_34_0102 =
-EVENT_02_01_35_0010 =
-EVENT_02_01_35_0011 =
-EVENT_02_01_35_0012 =
-EVENT_02_01_36_0010 =
-EVENT_02_01_36_0011 =
-EVENT_02_01_36_0012 =
-EVENT_02_01_37_0010 =
-EVENT_02_01_37_0011 =
-EVENT_02_01_37_0012 =
-EVENT_02_01_42_0010 =
-EVENT_02_01_42_0010_00 =
-EVENT_02_01_42_0011 =
-EVENT_02_01_42_0011_00 =
-EVENT_02_01_42_0012 =
-EVENT_02_01_42_0012_00 =
-EVENT_02_01_42_0020 =
-EVENT_02_01_42_0021 =
-EVENT_02_01_42_0022 =
-EVENT_02_01_42_0030 =
-EVENT_02_01_43_0010 =
-EVENT_02_01_43_0011 =
-EVENT_02_01_43_0012 =
-EVENT_02_01_43_0020 =
-EVENT_02_01_43_0021 =
-EVENT_02_01_43_0022 =
-EVENT_02_01_44_0010 =
-EVENT_02_01_44_0011 =
-EVENT_02_01_44_0012 =
-EVENT_02_01_44_0020 =
-EVENT_02_01_44_0021 =
-EVENT_02_01_44_0022 =
-EVENT_02_01_45_0010 =
-EVENT_02_01_45_0011 =
-EVENT_02_01_45_0012 =
-EVENT_02_01_46_0010 =
-EVENT_02_01_46_0011 =
-EVENT_02_01_46_0011_00 =
-EVENT_02_01_46_0012 =
-EVENT_02_01_46_0020 =
-EVENT_02_01_46_0030 =
-EVENT_02_01_47_0010 =
-EVENT_02_01_47_0011 =
-EVENT_02_01_47_0012 =
-EVENT_02_01_47_0020 =
-EVENT_02_01_47_0021 =
-EVENT_02_01_47_0021_00 =
-EVENT_02_01_47_0022 =
-EVENT_02_01_47_0030 =
-EVENT_02_01_47_0032 =
-EVENT_02_01_48_0010 =
-EVENT_02_01_48_0011 =
-EVENT_02_01_48_0012 =
-EVENT_02_01_49_0010 =
-EVENT_02_01_49_0011 =
-EVENT_02_01_49_0012 =
-EVENT_02_01_49_0020 =
-EVENT_02_01_49_0021 =
-EVENT_02_01_49_0022 =
-EVENT_02_01_51_0010 =
-EVENT_02_01_51_0011 =
-EVENT_02_01_51_0012 =
-EVENT_02_01_52_0010 =
-EVENT_02_01_52_0011 =
-EVENT_02_01_52_0012 =
-EVENT_02_01_52_0020 =
-EVENT_02_01_52_0020_00 =
+EVENT_02_01_33_0041_00 = Com essas palavras, <color=BLUE><servant_rank></color> fita o céu da Arena.<keywait>||Eu não senti nada, mas talvez,|por ser um Servo, ele perceba alguma presença.<keywait>||Ainda assim, não vejo em lugar nenhum <color=BLUE>Sir Dan</color> nem o Servo que deve acompanhá-lo.
+EVENT_02_01_33_0042 = Mas, mesmo assim, tô sentindo uma baita intenção assassina. É como se tivesse alguém olhando pra gente.
+EVENT_02_01_33_0050 = Com essas palavras, <color=BLUE><servant_rank></color> fita o céu da Arena.<keywait>||Eu não senti nada, mas será que,|por ser um Servo, ela é mais sensível a essas presenças?<keywait>||Ainda assim, não vejo em lugar nenhum <color=BLUE>Sir Dan</color> nem o Servo que deve acompanhá-lo.
+EVENT_02_01_33_0052 = Com essas palavras, <color=BLUE><servant_rank></color> fita o céu da Arena.<keywait>||Eu não senti nada, mas será que,|por ser um Servo, ela é mais sensível a essas presenças?<keywait>||Ainda assim, não vejo em lugar nenhum <color=BLUE>Sir Dan</color> nem o Servo que deve acompanhá-lo.
+EVENT_02_01_33_0060 = O Servo do velho cavaleiro...|Dizem que Mestre e Servo são escolhidos por afinidade e formam um par.
+EVENT_02_01_33_0061 = O Servo de um homem que se diz cavaleiro...|Dizem que Mestre e Servo são escolhidos por afinidade e formam um par.
+EVENT_02_01_33_0062 = Pra ser o parceiro de um vovô tão cheio de cavalheirismo, só pode ser um Espírito Heroico todo certinho.
+EVENT_02_01_33_0070 = A inimiga anterior era uma pirata impetuosa, mas quem serve a um velho cavaleiro há de ser um Espírito Heroico sublime.|Mal posso esperar para vê-lo.
+EVENT_02_01_33_0070_00 = Acabei por te fazer parar.|Vamos, <ruby=Mestre>Maestro</ruby>.
+EVENT_02_01_33_0071 = Se for verdade, deve ser um Espírito Heroico sublime e íntegro. Quero logo ver com quem estamos lidando.
+EVENT_02_01_33_0071_00 = Desculpe por interromper.|Vamos seguir em frente.
+EVENT_02_01_33_0072 = Se aparecer um Espírito Heroico filósofo, acho que eu desisto. Não suporto esses sabichões cheios de teoria!
+EVENT_02_01_33_0072_00 = Desculpa por ter feito você parar. Tem uma presença me incomodando, mas vamos ignorar e seguir em frente!
+EVENT_02_01_34_0080 = Uma árvore gigantesca surge de repente diante dos meus olhos.<keywait>||Ao ver o gás de cor repugnante que se espalha a partir dela,|meu instinto me avisa do perigo.<keywait>||“Não pare.”|“Desse jeito, sua vida corre perigo.”
+EVENT_02_01_34_0100 = Umu. Desse jeito, nem poderemos avançar.|Voltemos por onde viemos... até o portão!
+EVENT_02_01_34_0101 = Certo. Continuar assim é perigoso demais.|Vamos dar meia-volta e retornar ao portão!
+EVENT_02_01_34_0102 = Sim! Avançar na marra é pedir pra morrer.|Vamos dar meia-volta e voltar pro portão!
+EVENT_02_01_35_0010 = Não há tempo para os inimigos.|Apressa-te!
+EVENT_02_01_35_0011 = <honorific m=Mestre f=Mestra>, ignore os inimigos e corra!
+EVENT_02_01_35_0012 = Não dá tempo de ficar brigando com os inimigos.|Ignora todos e passa correndo!
+EVENT_02_01_36_0010 = Hum?! Inimigos?!|Logo numa hora destas...!
+EVENT_02_01_36_0011 = Ngh, cuidado...!
+EVENT_02_01_36_0012 = <ruby=Mestre>Meu amo</ruby>! Cuidado!
+EVENT_02_01_37_0010 = Ngh! Como pensei,|é perigoso lutar nesta névoa...
+EVENT_02_01_37_0011 = Hum... Como pensei, é perigoso parar aqui...
+EVENT_02_01_37_0012 = É perigoso parar aqui.|Vamos correr de volta pro portão!
+EVENT_02_01_42_0010 = Aqui já estamos a salvo.|Saíste-te bem, <ruby=Mestre>Maestro</ruby>.
+EVENT_02_01_42_0010_00 = Aquele gás era... <color=RED>veneno</color>?
+EVENT_02_01_42_0011 = Aqui já deve ser seguro.|Correu bem, <honorific m=Mestre f=Mestra>.
+EVENT_02_01_42_0011_00 = Pelo visto, aquele gás era <color=RED>veneno</color>.
+EVENT_02_01_42_0012 = Aqui a gente já pode ficar tranquilo.|Foi uma bela corrida, <ruby=Mestre>meu amo</ruby>.
+EVENT_02_01_42_0012_00 = Aquela névoa era <color=RED>veneno</color>, sem dúvida.
+EVENT_02_01_42_0020 = Mas cobrir a Arena assim tão depressa...|Não parece ser um veneno comum.|Aquilo provavelmente era...
+EVENT_02_01_42_0021 = Mas um veneno capaz de cobrir a Arena inteira...|Não pode ser um veneno qualquer.|Aquilo provavelmente era...
+EVENT_02_01_42_0022 = E, pela velocidade e pelo alcance, aquilo não era um veneno comum, era...
+EVENT_02_01_42_0030 = Uma armadilha da Arena?<Voice=SC_PLYR_EVENT_02_01_42_0030_A>|Um ataque dos inimigos?<Voice=SC_PLYR_EVENT_02_01_42_0030_B>|O Fantasma Nobre de um Servo?<Voice=SC_PLYR_EVENT_02_01_42_0030_C>
+EVENT_02_01_43_0010 = Não, espalhar tanto veneno exige muita energia mágica.|Sinto nisso a intenção de alguém que nos quer como alvo.
+EVENT_02_01_43_0011 = Não. Antes de o veneno se espalhar, senti a energia mágica de alguém, ainda que de leve.
+EVENT_02_01_43_0012 = Não dá pra descartar essa possibilidade, mas, antes de a névoa se espalhar, senti de leve uma energia mágica bem característica.
+EVENT_02_01_43_0020 = Deve ser o Fantasma Nobre do Servo inimigo.
+EVENT_02_01_43_0021 = Não tenho certeza, mas aquilo deve ser o Fantasma Nobre do Servo inimigo.
+EVENT_02_01_43_0022 = Acho que aquilo era|o Fantasma Nobre do Servo inimigo.
+EVENT_02_01_44_0010 = Não, espalhar tanto veneno exige muita energia mágica.|Não é proeza para um soldado raso qualquer.
+EVENT_02_01_44_0011 = Não. Para um ataque de inimigos comuns, a escala é grande demais.
+EVENT_02_01_44_0012 = Não é impossível, mas acho que foi grandioso demais pra um ataque de inimigos fraquinhos.
+EVENT_02_01_44_0020 = Deve ser o Fantasma Nobre do Servo inimigo.
+EVENT_02_01_44_0021 = Não tenho certeza, mas aquilo deve ser o Fantasma Nobre do Servo inimigo.
+EVENT_02_01_44_0022 = Pela escala do veneno, aquilo deve ser o Fantasma Nobre do Servo inimigo.
+EVENT_02_01_45_0010 = É bem provável.|Ainda que um Fantasma Nobre que expele veneno seja um trunfo cheio de rodeios.
+EVENT_02_01_45_0011 = É. Não tenho certeza, mas é bem provável.|Francamente, um Fantasma Nobre que expele veneno...
+EVENT_02_01_45_0012 = Sim, eu também acho. Já que é um ataque do inimigo, a gente precisa ter ainda mais cuidado.
+EVENT_02_01_46_0010 = Aquele veneno é perigosíssimo... E eu o-dei-o veneno!|Recuso-me a andar no meio daquilo!
+EVENT_02_01_46_0011 = Voltar para o meio do veneno sem um plano seria imprudência.|Acho melhor voltarmos à igreja e pensarmos em como lidar com ele...
+EVENT_02_01_46_0011_00 = É, vamos voltar e bolar um plano.<Voice=SC_PLYR_EVENT_02_01_46_0011_00_A>|Não, vamos em frente.<Voice=SC_PLYR_EVENT_02_01_46_0011_00_B>
+EVENT_02_01_46_0012 = Se a gente avançar no meio do veneno, vai fazer o que o inimigo quer. Dá raiva, mas é melhor voltar pra igreja e pensar num plano.
+EVENT_02_01_46_0020 = O que achas?|Voltamos à base para pensar em como enfrentar o veneno?
+EVENT_02_01_46_0030 = Está bem.<Voice=SC_PLYR_EVENT_02_01_46_0030_A>|Mas...<Voice=SC_PLYR_EVENT_02_01_46_0030_B>
+EVENT_02_01_47_0010 = Entendo tua preocupação. Mal chegamos à Arena.|É natural que queiras avançar um pouco mais.
+EVENT_02_01_47_0011 = Não lhe agrada sair da Arena sem nenhum resultado?
+EVENT_02_01_47_0012 = É, sair da Arena sem conseguir nada deixa a gente meio sem graça mesmo.
+EVENT_02_01_47_0020 = Mas avançar no meio do veneno é perigoso demais.|Creio que devemos voltar à base e pensar em como enfrentá-lo...
+EVENT_02_01_47_0021 = Mas dizem que a pressa é inimiga da perfeição.|Às vezes, recuar também é importante.|Que tal voltarmos à igreja?
+EVENT_02_01_47_0021_00 = Está bem.<Voice=SC_PLYR_EVENT_02_01_47_0021_00_A>|... Não quero voltar.<Voice=SC_PLYR_EVENT_02_01_47_0021_00_B>
+EVENT_02_01_47_0022 = Mas entrar num veneno tão forte sem nenhum plano é o cúmulo da imprudência. Que tal a gente voltar pra igreja?
+EVENT_02_01_47_0030 = Vamos fazer isso.<Voice=SC_PLYR_EVENT_02_01_47_0030_A>|... Não quero voltar.<Voice=SC_PLYR_EVENT_02_01_47_0030_B>
+EVENT_02_01_47_0032 = Está bem.<Voice=SC_PLYR_EVENT_02_01_47_0032_A>|... Não quero voltar.<Voice=SC_PLYR_EVENT_02_01_47_0032_B>
+EVENT_02_01_48_0010 = Umu. Hei de recuperar o atraso de hoje, sem falta.|Podes ficar <honorific m=tranquilo f=tranquila> e confiar em mim!
+EVENT_02_01_48_0011 = Ótimo. Por sorte, hoje é só o primeiro dia da segunda rodada. Ainda dá tempo de recuperar o atraso.|Vamos voltar à igreja sem nos preocupar.
+EVENT_02_01_48_0012 = Que bom que você concorda! ♡|Eu me responsabilizo por recuperar o atraso de hoje.|Pode passar pelo portão sem medo.
+EVENT_02_01_49_0010 = Hmpf. É mesmo?|Se tu, que és <honorific m=meu Mestre f=minha Mestra>, assim dizes, eu obedeço, mas...
+EVENT_02_01_49_0011 = Francamente. De onde vem tanta coragem?|Não, talvez seja só teimosia...
+EVENT_02_01_49_0012 = Ah, não! Guarda essa frase pra quando a gente estiver diante da catraca, na hora do último trem.|Meu amo não tem jeito mesmo, viu?
+EVENT_02_01_49_0020 = Será dificílimo avançar no meio do veneno.|Se sentires que corres perigo, voltemos à base por este portão.
+EVENT_02_01_49_0021 = Se insiste tanto, podemos explorar no meio do veneno.|... Mas, quando aprender a lição, voltamos à igreja, está bem?
+EVENT_02_01_49_0022 = Se você faz questão, eu obedeço, mas, se sentir que corre perigo, dá meia-volta na hora, tá?
+EVENT_02_01_51_0010 = Não me agrada voltar na metade do caminho, mas...|Umu. Isto é uma retirada estratégica.
+EVENT_02_01_51_0011 = Boa decisão.|Por hoje, não há o que fazer além de recuar.
+EVENT_02_01_51_0012 = Devagar se vai ao longe, e a pressa é inimiga da perfeição.|Foi uma boa decisão, meu amo.
+EVENT_02_01_52_0010 = Umu. Voltamos à base sãos e salvos.
+EVENT_02_01_52_0011 = Bom. Conseguimos voltar à igreja.
+EVENT_02_01_52_0012 = Ufa. O ar daqui é uma delícia!
+EVENT_02_01_52_0020 = Foi um veneno incômodo, mas o que importa é que estás bem.
+EVENT_02_01_52_0020_00 = Depois pensamos no que fazer com o veneno.|Por hoje, voltemos ao My Room.
 EVENT_02_01_52_0021 =
-EVENT_02_01_52_0021_00 =
-EVENT_02_01_52_0022 =
-EVENT_02_01_52_0022_00 =
-EVENT_02_01_53_0010 =
-EVENT_02_01_53_0011 =
-EVENT_02_01_53_0012 =
-EVENT_02_01_53_0020 =
-EVENT_02_01_53_0021 =
-EVENT_02_01_53_0022 =
-EVENT_02_01_53_0030 =
-EVENT_02_01_53_0032 =
-EVENT_02_01_53_0040 =
+EVENT_02_01_52_0021_00 = Amanhã pensamos em como lidar com o veneno.|Por hoje, vamos voltar ao My Room.
+EVENT_02_01_52_0022 = Por um momento, fiquei com medo do que ia acontecer, mas o que importa é que você está bem, meu amo.
+EVENT_02_01_52_0022_00 = Amanhã a gente pensa em como lidar com o veneno.|Por hoje, vamos voltar logo pro My Room.
+EVENT_02_01_53_0010 = E era um andar novinho!|Quem diria que teríamos de dar meia-volta num lugar daqueles.
+EVENT_02_01_53_0011 = Fomos cheios de ânimo para o novo andar e acabamos tendo que dar meia-volta num lugar daqueles...
+EVENT_02_01_53_0012 = Logo no primeiro dia da segunda rodada, já levamos um balde de água fria. Só que...!
+EVENT_02_01_53_0020 = Mas tivemos um resultado. Aquela armadilha na Arena há de nos dar informações para chegar ao Nome Verdadeiro do inimigo.
+EVENT_02_01_53_0021 = Mas a viagem não foi em vão. Com aquele veneno, devemos descobrir algo que leve ao Nome Verdadeiro do inimigo.
+EVENT_02_01_53_0022 = Como diz o ditado, um governador, mesmo quando cai, agarra um punhado de terra. Vamos no espírito do “Se eu cair, não levanto de mãos vazias, não!”
+EVENT_02_01_53_0030 = Digo-o quantas vezes for preciso, pois é importante.|A chave da vitória é desvendar o Nome Verdadeiro do inimigo.|Tem isso em mente nesta rodada também.
+EVENT_02_01_53_0032 = Você viu, meu amo?|Logo antes de nascer a árvore que solta veneno, uma flecha passou de raspão.
+EVENT_02_01_53_0040 = E então, tu viste?|No instante em que surgiu a árvore que expele veneno, uma flecha passou de raspão.
 EVENT_02_01_53_0041 =
-EVENT_02_01_53_0042 =
-EVENT_02_01_53_0050 =
-EVENT_02_01_53_0051 =
-EVENT_02_01_53_0060 =
-EVENT_02_01_54_0010 =
-EVENT_02_01_54_0011 =
-EVENT_02_01_54_0012 =
-EVENT_02_01_54_0020 =
-EVENT_02_01_54_0021 =
-EVENT_02_01_54_0022 =
-EVENT_02_01_54_0030 =
-EVENT_02_01_54_0030_00 =
+EVENT_02_01_53_0042 = Quem atirou aquela flecha foi, sem sombra de dúvida, o Servo inimigo.|Ou seja, a Classe dele é...
+EVENT_02_01_53_0050 = Aquilo só pode ter sido obra do Servo inimigo.|Se é um Espírito Heroico que usa flechas, a Classe dele deve ser...
+EVENT_02_01_53_0051 = Quem disparou aquela flecha foi, sem dúvida, o Servo inimigo.|Se é um Espírito Heroico que usa arco e flecha, a Classe dele é...
+EVENT_02_01_53_0060 = Lancer.<Voice=SC_PLYR_EVENT_02_01_53_0060_A>|Archer.<Voice=SC_PLYR_EVENT_02_01_53_0060_B>|Saber.<Voice=SC_PLYR_EVENT_02_01_53_0060_C>
+EVENT_02_01_54_0010 = Hã? Aquilo que veio voando te pareceu uma lança?|Pensa bem mais uma vez.
+EVENT_02_01_54_0011 = O veneno subiu à cabeça?|O que veio voando não era uma lança.
+EVENT_02_01_54_0012 = Ué, ué? O que veio voando não era uma lança, né?|Eu não posso ter visto errado...
+EVENT_02_01_54_0020 = Se é um Espírito Heroico que usa arco e flecha, restam poucas Classes.|A do Servo inimigo deve ser...
+EVENT_02_01_54_0021 = Pense mais uma vez.|Se o inimigo é um Espírito Heroico que usa arco e flecha, a Classe dele é...
+EVENT_02_01_54_0022 = <ruby=Mestre>Meu amo</ruby>, tenta lembrar mais uma vez.|Se o inimigo é um Espírito Heroico que atira com arco e flecha, a Classe dele é...
+EVENT_02_01_54_0030 = Lancer.<Voice=SC_PLYR_EVENT_02_01_54_0030_A>|Archer.<Voice=SC_PLYR_EVENT_02_01_54_0030_B>|Saber.<Voice=SC_PLYR_EVENT_02_01_54_0030_C>
+EVENT_02_01_54_0030_00 = Hum? Não me digas que não entendes as Classes dos Espíritos Heroicos!|Pensa mais uma vez.
 EVENT_02_01_54_0030_01 =
-EVENT_02_01_54_0030_10 =
-EVENT_02_01_54_0030_11 =
-EVENT_02_01_54_0030_20 =
-EVENT_02_01_54_0032_00 =
-EVENT_02_01_54_0032_10 =
-EVENT_02_01_55_0010 =
-EVENT_02_01_55_0011 =
-EVENT_02_01_55_0011_00 =
-EVENT_02_01_55_0012 =
-EVENT_02_01_55_0012_00 =
-EVENT_02_01_55_0020 =
-EVENT_02_01_55_0021 =
-EVENT_02_01_55_0021_00 =
-EVENT_02_01_55_0021_01 =
-EVENT_02_01_55_0022 =
-EVENT_02_01_55_0022_00 =
-EVENT_02_01_55_0030 =
-EVENT_02_01_55_0032 =
-EVENT_02_01_55_0040 =
-EVENT_02_01_55_0041 =
-EVENT_02_01_55_0042 =
-EVENT_02_01_55_0050 =
-EVENT_02_01_55_0051 =
-EVENT_02_01_55_0051_00 =
-EVENT_02_01_55_0052 =
-EVENT_02_01_55_0060 =
-EVENT_02_01_55_0062 =
-EVENT_02_01_55_0070 =
+EVENT_02_01_54_0030_10 = Se é um Espírito Heroico que usa arco e flecha, restam poucas Classes.|A do Servo inimigo deve ser...
+EVENT_02_01_54_0030_11 = Pense mais uma vez.|Se o inimigo é um Espírito Heroico que usa arco e flecha, a Classe dele é...
+EVENT_02_01_54_0030_20 = Lancer.<Voice=SC_PLYR_EVENT_02_01_54_0030_20_A>|Archer.<Voice=SC_PLYR_EVENT_02_01_54_0030_20_B>|Saber.<Voice=SC_PLYR_EVENT_02_01_54_0030_20_C>
+EVENT_02_01_54_0032_00 = N-Não me diga que... você ainda não entendeu direito como se dividem as Classes dos Espíritos Heroicos?
+EVENT_02_01_54_0032_10 = <ruby=Mestre>Meu amo</ruby>, tenta lembrar mais uma vez.|Se o inimigo é um Espírito Heroico que atira com arco e flecha, a Classe dele é...
+EVENT_02_01_55_0010 = Umu. Ainda não posso afirmar, mas é bem provável que seja um arqueiro perito no <color=RED>uso de venenos</color>.|Talvez haja pistas em livros sobre o assunto.
+EVENT_02_01_55_0011 = Certo. O inimigo deve ser um Archer, como eu, e perito no <color=RED>uso de venenos</color>.|Talvez haja alguma pista em livros sobre o assunto.
+EVENT_02_01_55_0011_00 = Sei que sou insistente, mas desvendar o Nome Verdadeiro do inimigo também será a chave da vitória nesta segunda rodada. Tenha isso em mente.
+EVENT_02_01_55_0012 = Isso. Pela situação, o inimigo deve ser um arqueiro perito no <color=RED>uso de venenos</color>.|Amanhã a gente procura livros sobre o assunto.
+EVENT_02_01_55_0012_00 = Esse é o espírito de quem cai e não levanta de mãos vazias.|Foi perigoso, mas chegamos um passo mais perto da identidade do inimigo, né?
+EVENT_02_01_55_0020 = Mas... lançar veneno logo contra mim!|Detesto veneno. É sombrio e traiçoeiro.|Não tem uma gota de elegância.
+EVENT_02_01_55_0021 = Mas... logo veneno?|A Guerra do Santo Graal é uma luta de vida ou morte.|Não me oponho a criar um <ruby=Field>território</ruby> favorável, mas...
+EVENT_02_01_55_0021_00 = Aquilo está mais para contaminação do terreno.|Sujar uma floresta inofensiva mostra bem o nível dele.
+EVENT_02_01_55_0021_01 = O nível dele...<keywait>||Se não me engano, <color=BLUE><servant_rank></color> tinha dito que o Servo de um homem|que se diz cavaleiro devia ser um Espírito Heroico sublime...
+EVENT_02_01_55_0022 = Mas tem uma coisa que não encaixa...|O Servo daquele vovô cheio de cavalheirismo usando veneno...
+EVENT_02_01_55_0022_00 = Será que essa história fofa de que Servo e Mestre são escolhidos por afinidade não passa de lenda urbana?
+EVENT_02_01_55_0030 = Com essas palavras, <color=BLUE><servant_rank></color> faz uma careta.<keywait>||Com a personalidade dela, eu esperaria algo|como “Veneno? Que divertido!”...<keywait>||O que será que a desagrada tanto?
+EVENT_02_01_55_0032 = <color=BLUE><servant_rank></color> inclina a cabeça, pensativa.<keywait>||Veneno também é uma tática, mas realmente não parece um método de quem preza o cavalheirismo.<keywait>||Que tipo de Espírito Heroico será nosso inimigo desta vez...?
+EVENT_02_01_55_0040 = É claro que também não gosto de veneno,|mas quem me desagrada mesmo é o Servo inimigo.
+EVENT_02_01_55_0041 = Infelizmente, parece que errei a previsão.|Se permite que espalhem veneno, o Mestre também deve ter seus problemas.
+EVENT_02_01_55_0042 = Pra começo de conversa, cavalheirismo, bushido...|É tudo filosofia chata pra caramba. Que graça tem ficar se prendendo desse jeito?
+EVENT_02_01_55_0050 = É o servo de um velho soldado que se proclama cavaleiro. Eu esperava um Espírito Heroico dos mais íntegros, e eis que surge um covarde que espalha veneno sem nem se mostrar!
+EVENT_02_01_55_0051 = ... Cavaleiro, hein?|Não sei por que aquele velho se apresenta assim, mas...
+EVENT_02_01_55_0051_00 = Bom, agora é mais urgente resolver o que fazer com o veneno do que discutir o cavalheirismo dele.|Amanhã pensamos em um plano.
+EVENT_02_01_55_0052 = Essas “desculpas” com cara de coisa séria deviam ser jogadas pros cachorros.|... Se bem que nem os cachorros iam querer.
+EVENT_02_01_55_0060 = Ainda há muito <ruby=Moratorium>período de preparação</ruby> pela frente. Hei de desmascarar esse inimigo insolente!
+EVENT_02_01_55_0062 = Bom, agora o problema é o que fazer com aquele veneno, não o cavalheirismo do vovô...|Amanhã a gente pensa num plano.
+EVENT_02_01_55_0070 = Pois bem. A identidade do inimigo, o veneno que cobre a Arena...|Temos uma montanha de coisas em que pensar, mas...
 EVENT_02_01_55_0071 =
-EVENT_02_01_55_0072 =
-EVENT_02_01_55_0080 =
-EVENT_02_01_55_0080_00 =
-EVENT_02_01_55_0081 =
-EVENT_02_01_55_0081_00 =
-EVENT_02_01_55_0082 =
-EVENT_02_01_55_0082_00 =
-EVENT_02_01_56_0010 =
-EVENT_02_01_56_0011 =
-EVENT_02_01_56_0012 =
-EVENT_02_01_56_0020 =
-EVENT_02_01_56_0021 =
-EVENT_02_01_56_0022 =
-EVENT_02_01_57_0010 =
-EVENT_02_01_57_0011 =
-EVENT_02_01_57_0012 =
-EVENT_02_01_58_0010 =
-EVENT_02_01_58_0010_00 =
-EVENT_02_01_58_0010_01 =
-EVENT_02_01_58_0010_02 =
-EVENT_02_01_58_0011 =
-EVENT_02_01_58_0011_01 =
-EVENT_02_01_58_0011_02 =
-EVENT_02_01_58_0012 =
-EVENT_02_01_58_0012_01 =
-EVENT_02_01_58_0012_02 =
+EVENT_02_01_55_0072 = Pois bem. De tanto correr pela Arena hoje, parece que vou ter cãibra nas pernas.
+EVENT_02_01_55_0080 = Meus pés doem de correr no meio do veneno.|Que tal deixarmos a reflexão para amanhã e descansarmos por hoje?
+EVENT_02_01_55_0080_00 = Descansar<Voice=SC_PLYR_EVENT_02_01_55_0080_00_A>|Ainda não<Voice=SC_PLYR_EVENT_02_01_55_0080_00_B>
+EVENT_02_01_55_0081 = Que tal descansar o corpo por esta noite?
+EVENT_02_01_55_0081_00 = Descansar<Voice=SC_PLYR_EVENT_02_01_55_0081_00_A>|Ficar mais um pouco de pé<Voice=SC_PLYR_EVENT_02_01_55_0081_00_B>
+EVENT_02_01_55_0082 = Que tal, <ruby=Mestre>meu amo</ruby>?|Vamos descansar por esta noite?
+EVENT_02_01_55_0082_00 = Descansar<Voice=SC_PLYR_EVENT_02_01_55_0082_00_A>|Ainda não dá<Voice=SC_PLYR_EVENT_02_01_55_0082_00_B>
+EVENT_02_01_56_0010 = Umu. Então, por hoje, encerramos aqui.
+EVENT_02_01_56_0011 = Certo. Então, por hoje, ficamos por aqui.
+EVENT_02_01_56_0012 = Tá bom. Então, por hoje, a gente para por aqui.
+EVENT_02_01_56_0020 = O inimigo há de pagar por ter barrado meu caminho.|Amanhã, sem falta, vamos agarrar pelo rabo esse adversário que ainda não vimos.
+EVENT_02_01_56_0021 = Já que desperdiçamos o primeiro dia,|amanhã teremos trabalho desde cedo.|Descanse bem e prepare-se.
+EVENT_02_01_56_0022 = Amanhã, sem falta, a gente arranca esse arqueiro sombrio|de trás das árvores e põe ele debaixo do sol!
+EVENT_02_01_57_0010 = Está bem. Quando quiseres descansar, fala comigo de novo.
+EVENT_02_01_57_0011 = Está bem. Quando quiser descansar,|é só me chamar.
+EVENT_02_01_57_0012 = Tá bom. Então, quando for descansar, fala comigo de novo.
+EVENT_02_01_58_0010 = O que foi, <ruby=Mestre>Maestro</ruby>?|Vamos descansar por hoje?
+EVENT_02_01_58_0010_00 = Descansar<Voice=SC_PLYR_EVENT_02_01_58_0010_00_A>|Ainda não<Voice=SC_PLYR_EVENT_02_01_58_0010_00_B>
+EVENT_02_01_58_0010_01 = Hum? Não me digas que já pretendes voltar à base!
+EVENT_02_01_58_0010_02 = Avançar ou recuar, a escolha é tua, mas não convém voltar sem ter feito nada.|Que tal avançarmos mais um pouco antes de voltar à base?
+EVENT_02_01_58_0011 = O que foi, <honorific m=Mestre f=Mestra>?|Vai descansar por hoje?
+EVENT_02_01_58_0011_01 = Hum? <honorific m=Mestre f=Mestra>, por acaso pretende voltar à igreja assim mesmo?
+EVENT_02_01_58_0011_02 = Mas acabamos de chegar.|Que tal avançarmos um pouco mais antes de voltar à igreja?
+EVENT_02_01_58_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Vai descansar por hoje?
+EVENT_02_01_58_0012_01 = Ué, ué? Por acaso a gente já vai voltar pra igreja?
+EVENT_02_01_58_0012_02 = Por mim, ainda tá faltando alguma coisa.|Que tal avançar um pouco mais antes de voltar pra igreja?
