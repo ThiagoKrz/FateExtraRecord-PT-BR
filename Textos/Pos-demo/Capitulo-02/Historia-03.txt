@@ -1,178 +1,178 @@
-EVENT_02_03_01_0010 =
-EVENT_02_03_02_0010 =
+EVENT_02_03_01_0010 = Toc, toc. Um som que não costumo ouvir ecoa na escuridão.<keywait>||Isso foi... alguém batendo à porta?<keywait>||Parece ter vindo do outro lado da porta do My Room,|mas...
+EVENT_02_03_02_0010 = Hum. Então tu também ouviste.
 EVENT_02_03_02_0011 =
-EVENT_02_03_02_0012 =
-EVENT_02_03_02_0020 =
-EVENT_02_03_02_0020_00 =
-EVENT_02_03_02_0020_01 =
-EVENT_02_03_02_0020_02 =
-EVENT_02_03_02_0021 =
-EVENT_02_03_02_0021_00 =
+EVENT_02_03_02_0012 = Então você também ouviu esse som, <ruby=Mestre>meu amo</ruby>.
+EVENT_02_03_02_0020 = Mas do outro lado da porta fica o elevador.|O simples fato de alguém bater ali já me parece estranho...
+EVENT_02_03_02_0020_00 = Se vais investigar, toma todo o cuidado.|Só tenho maus pressentimentos.
+EVENT_02_03_02_0020_01 = Hum. Então tu também ouviste.
+EVENT_02_03_02_0020_02 = Mas do outro lado da porta fica o elevador.|O simples fato de alguém bater ali já me parece estranho...
+EVENT_02_03_02_0021 = Do outro lado da porta fica o elevador.|Não deveria dar para ouvir um som desses...
+EVENT_02_03_02_0021_00 = Se for investigar, tome cuidado.|Estou com um mau pressentimento.
 EVENT_02_03_02_0021_01 =
-EVENT_02_03_02_0021_02 =
-EVENT_02_03_02_0022 =
-EVENT_02_03_02_0022_00 =
-EVENT_02_03_02_0022_01 =
-EVENT_02_03_02_0022_02 =
-EVENT_02_03_03_0010 =
-EVENT_02_03_03_0020 =
-EVENT_02_03_04_0010 =
-EVENT_02_03_04_0010_00 =
-EVENT_02_03_06_0020 =
-EVENT_02_03_06_0030 =
-EVENT_02_03_06_0031 =
-EVENT_02_03_06_0032 =
-EVENT_02_03_06_0040 =
-EVENT_02_03_06_0041 =
-EVENT_02_03_06_0042 =
-EVENT_02_03_07_0010 =
-EVENT_02_03_07_0011 =
-EVENT_02_03_07_0012 =
-EVENT_02_03_08_0010 =
-EVENT_02_03_08_0020 =
-EVENT_02_03_08_0021 =
-EVENT_02_03_08_0022 =
-EVENT_02_03_08_0030 =
-EVENT_02_03_08_0031 =
-EVENT_02_03_08_0032 =
-EVENT_02_03_09_0010 =
-EVENT_02_03_09_0020 =
-EVENT_02_03_09_0021 =
-EVENT_02_03_09_0022 =
-EVENT_02_03_09_0030 =
-EVENT_02_03_09_0031 =
-EVENT_02_03_09_0032 =
-EVENT_02_03_09_0040 =
-EVENT_02_03_09_0041 =
-EVENT_02_03_09_0042 =
-EVENT_02_03_09_0050 =
-EVENT_02_03_09_0051 =
-EVENT_02_03_09_0051_00 =
-EVENT_02_03_09_0052 =
-EVENT_02_03_09_0060 =
-EVENT_02_03_09_0060_00 =
-EVENT_02_03_09_0060_05 =
-EVENT_02_03_09_0060_06 =
-EVENT_02_03_09_0062_00 =
-EVENT_02_03_11_0010 =
-EVENT_02_03_11_0010_00_01 =
-EVENT_02_03_11_0010_01_01 =
-EVENT_02_03_11_0010_02_01 =
-EVENT_02_03_11_0010_03_01 =
-EVENT_02_03_11_0010_04_01 =
-EVENT_02_03_11_0011 =
-EVENT_02_03_11_0011_00 =
-EVENT_02_03_11_0012 =
-EVENT_02_03_11_0012_01_01 =
-EVENT_02_03_13_0010 =
-EVENT_02_03_13_0020 =
-EVENT_02_03_13_0021 =
-EVENT_02_03_13_0022 =
-EVENT_02_03_13_0030 =
-EVENT_02_03_13_0031 =
-EVENT_02_03_13_0032 =
-EVENT_02_03_13_0040 =
-EVENT_02_03_13_0050 =
-EVENT_02_03_13_0051 =
-EVENT_02_03_13_0052 =
-EVENT_02_03_13_0060 =
-EVENT_02_03_13_0061 =
-EVENT_02_03_13_0062 =
-EVENT_02_03_19_0010 =
-EVENT_02_03_19_0011 =
-EVENT_02_03_19_0012 =
-EVENT_02_03_19_0020 =
-EVENT_02_03_19_0021 =
-EVENT_02_03_19_0022 =
-EVENT_02_03_20_0010 =
-EVENT_02_03_20_0020 =
-EVENT_02_03_20_0021 =
-EVENT_02_03_20_0021_00 =
-EVENT_02_03_20_0022 =
-EVENT_02_03_20_0030 =
-EVENT_02_03_20_0040 =
-EVENT_02_03_20_0070 =
-EVENT_02_03_20_0072 =
-EVENT_02_03_20_0080 =
-EVENT_02_03_20_0090 =
-EVENT_02_03_20_0100 =
-EVENT_02_03_20_0101 =
-EVENT_02_03_20_0101_00 =
-EVENT_02_03_20_0102 =
-EVENT_02_03_20_0110 =
-EVENT_02_03_20_0112 =
-EVENT_02_03_20_0120 =
-EVENT_02_03_20_0130 =
-EVENT_02_03_20_0131 =
-EVENT_02_03_20_0131_00 =
-EVENT_02_03_20_0132 =
-EVENT_02_03_20_0140 =
-EVENT_02_03_20_0142 =
-EVENT_02_03_20_0150 =
-EVENT_02_03_20_0151 =
-EVENT_02_03_20_0152 =
-EVENT_02_03_20_0160 =
-EVENT_02_03_20_0161 =
-EVENT_02_03_20_0162 =
-EVENT_02_03_21_0010 =
-EVENT_02_03_21_0011 =
-EVENT_02_03_21_0012 =
-EVENT_02_03_21_0020 =
-EVENT_02_03_21_0021 =
-EVENT_02_03_21_0022 =
-EVENT_02_03_22_0010 =
-EVENT_02_03_22_0010_00 =
-EVENT_02_03_22_0011 =
-EVENT_02_03_22_0011_00 =
-EVENT_02_03_22_0012 =
-EVENT_02_03_22_0012_00 =
-EVENT_02_03_24_0010 =
-EVENT_02_03_24_0020 =
-EVENT_02_03_24_0021 =
-EVENT_02_03_24_0022 =
-EVENT_02_03_24_0030 =
-EVENT_02_03_24_0040 =
-EVENT_02_03_24_0041 =
-EVENT_02_03_24_0042 =
-EVENT_02_03_24_0050 =
-EVENT_02_03_24_0051 =
-EVENT_02_03_24_0051_00 =
-EVENT_02_03_24_0051_01 =
-EVENT_02_03_24_0052 =
-EVENT_02_03_24_0060 =
-EVENT_02_03_24_0062 =
-EVENT_02_03_24_0070 =
-EVENT_02_03_24_0072 =
-EVENT_02_03_25_0010 =
-EVENT_02_03_25_0020 =
-EVENT_02_03_26_0010 =
-EVENT_02_03_26_0020 =
-EVENT_02_03_27_0010 =
-EVENT_02_03_27_0020 =
-EVENT_02_03_27_0021 =
-EVENT_02_03_27_0022 =
-EVENT_02_03_28_0010 =
-EVENT_02_03_28_0011 =
-EVENT_02_03_28_0012 =
-EVENT_02_03_28_0020 =
-EVENT_02_03_28_0021 =
-EVENT_02_03_28_0022 =
-EVENT_02_03_29_0020 =
-EVENT_02_03_29_0020_00 =
-EVENT_02_03_29_0020_01 =
-EVENT_02_03_29_0022_00 =
-EVENT_02_03_29_0030 =
-EVENT_02_03_29_0040 =
-EVENT_02_03_29_0050 =
-EVENT_02_03_29_0051 =
-EVENT_02_03_29_0052 =
-EVENT_02_03_29_0060 =
-EVENT_02_03_29_0062 =
-EVENT_02_03_30_0010 =
-EVENT_02_03_30_0011 =
-EVENT_02_03_30_0012 =
-EVENT_02_03_30_0020 =
-EVENT_02_03_30_0021 =
-EVENT_02_03_30_0022 =
-EVENT_02_03_30_0030 =
-EVENT_02_03_30_0032 =
+EVENT_02_03_02_0021_02 = Do outro lado da porta fica o elevador.|Não deveria dar para ouvir um som desses...
+EVENT_02_03_02_0022 = Toc, toc, é?|Será que uma raposa perdida foi parar no elevador?|Nããão, né?
+EVENT_02_03_02_0022_00 = Se for investigar, toma muito cuidado.|Não dá pra saber o que pode acontecer...!
+EVENT_02_03_02_0022_01 = Então você também ouviu esse som, <ruby=Mestre>meu amo</ruby>.
+EVENT_02_03_02_0022_02 = Toc, toc, é?|Será que uma raposa perdida foi parar no elevador?|Nããão, né?
+EVENT_02_03_03_0010 = O som não me sai da cabeça, e levo o dedo ao botão do elevador.<keywait>||Estou com medo, mas também não posso|deixar isso para lá.<keywait>||O melhor é...
+EVENT_02_03_03_0020 = Abrir a porta<Voice=SC_PLYR_EVENT_02_03_03_0020_A>|Melhor não<Voice=SC_PLYR_EVENT_02_03_03_0020_B>
+EVENT_02_03_04_0010 = ... Não. Com este clima tão estranho,|não dá para saber o que pode acontecer.<keywait>||Por enquanto, vou manter a calma e não abrir a porta...
+EVENT_02_03_04_0010_00 = Ah, seja o que for!<keywait>||No impulso, aperto o botão com força.
+EVENT_02_03_06_0020 = A porta se abre com o som de sempre, mas não há ninguém ali.<keywait>||Sinto alívio e, ao mesmo tempo, várias perguntas me vêm à cabeça.|Aquele som só pode ter sido feito por alguém, de propósito.<keywait>||Quem? Para quê? E para onde foi quem bateu...?
+EVENT_02_03_06_0030 = É inquietante, mas ainda nem obtivemos a primeira chave.|Não podemos ficar no My Room deste jeito.
+EVENT_02_03_06_0031 = É bem inquietante, mas ainda não temos a primeira chave.|Não podemos ficar trancados no quarto.
+EVENT_02_03_06_0032 = É suspeito de qualquer ângulo, mas a gente ainda não pegou a primeira chave. Não dá pra não sair do quarto.
+EVENT_02_03_06_0040 = E então... o que fazemos?
+EVENT_02_03_06_0041 = E então... o que fazemos, <honorific m=Mestre f=Mestra>?
+EVENT_02_03_06_0042 = Meu amo... o que a gente faz?
+EVENT_02_03_07_0010 = Hum. Então vamos mesmo sair.|Pelo visto, não há outro jeito...
+EVENT_02_03_07_0011 = É. Há perigo, mas não temos outra saída|senão ir lá para fora.
+EVENT_02_03_07_0012 = É, não tem jeito, a gente precisa sair mesmo.|Vamos com cuidado...!
+EVENT_02_03_08_0010 = Sem alternativa, saio do My Room.<keywait>||Ao descer do elevador, não vejo ninguém no corredor.|A igreja está mergulhada num silêncio sinistro.
+EVENT_02_03_08_0020 = Depois da barbaridade de ontem à noite,|talvez todos estejam em alerta e não queiram sair.
+EVENT_02_03_08_0021 = Deve ser efeito do assassinato de ontem.|Não há ninguém em lugar nenhum.
+EVENT_02_03_08_0022 = Ontem à noite teve aquela confusão toda da emboscada.|Vai ver todo mundo ficou em alerta e se trancou no quarto.
+EVENT_02_03_08_0030 = Tenho um mau pressentimento.|... Toma cuidado.
+EVENT_02_03_08_0031 = Mas que intenção assassina escancarada.|<honorific m=Mestre f=Mestra>, tome cuidado.
+EVENT_02_03_08_0032 = Tô sentindo uma presença nada boa.|Vamos com cuidado...!
+EVENT_02_03_09_0010 = Assim que piso no salão, um calafrio me percorre feito um choque|e meu corpo fica preso ao chão.<keywait>||Mas... não há ninguém à minha frente.
+EVENT_02_03_09_0020 = Não te vires, Maestro!|Se te virares... o inimigo avança.
+EVENT_02_03_09_0021 = Não se mexa, <honorific m=Mestre f=Mestra>.|Se você se virar... morre.
+EVENT_02_03_09_0022 = <ruby=Mestre>Meu amo</ruby>, estão mirando em você.|Se olhar pra trás... você morre!
+EVENT_02_03_09_0030 = Mesmo sem o aviso de <color=BLUE><servant_rank></color>, não há como não perceber.|Sinto que alguém está me observando.<keywait>||Não há dúvida. Um Servo está atrás de mim...!
+EVENT_02_03_09_0031 = Mesmo sem o aviso de <color=BLUE><servant_rank></color>, eu nem teria condições de me virar.|Sinto que alguém está me observando.<keywait>||Não há dúvida. Um Servo está atrás de mim...!
+EVENT_02_03_09_0032 = Mesmo sem o aviso de <color=BLUE><servant_rank></color>, eu nem teria condições de olhar para trás.|Sinto que alguém está me observando.<keywait>||Não há dúvida. Um Servo está atrás de mim...!
+EVENT_02_03_09_0040 = É perigoso ficar sem sair do lugar.|Devemos recuar para algum <color=RED>lugar um pouco mais seguro</color>.
+EVENT_02_03_09_0041 = É. Acho melhor recuarmos para|algum <color=RED>lugar um pouco mais seguro</color>.
+EVENT_02_03_09_0042 = Ficar aqui também parece má ideia.|Acho que a gente devia se refugiar num <color=RED>lugar com boa visibilidade</color>.
+EVENT_02_03_09_0050 = Esta escolha pode custar uma vida.|O melhor é...
+EVENT_02_03_09_0051 = É uma escolha de vida ou morte.|O melhor é...
+EVENT_02_03_09_0051_00 = Certo! Você decide para onde vamos.|Corra, <honorific m=Mestre f=Mestra>!
+EVENT_02_03_09_0052 = Essa decisão é de vida ou morte.|<ruby=Mestre>Meu amo</ruby>, o melhor é...
+EVENT_02_03_09_0060 = Fugir para a Arena<Voice=SC_PLYR_EVENT_02_03_09_0060_A>|Fugir para o hall de entrada<Voice=SC_PLYR_EVENT_02_03_09_0060_B>|Fugir para o jardim botânico<Voice=SC_PLYR_EVENT_02_03_09_0060_C>
+EVENT_02_03_09_0060_00 = Muito bem! O destino fica por tua conta.|Corre, <ruby=Mestre>Maestro</ruby>!
+EVENT_02_03_09_0060_05 = Que clima tenso! Chego a sentir na pele!|Está tudo bem com você, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>?
+EVENT_02_03_09_0060_06 = Mas é justamente numa hora destas que não se pode esquecer dos preparativos!|Então, precisa de alguma coisa?
+EVENT_02_03_09_0062_00 = Pra onde ir, você decide.|É hora de correr, <ruby=Mestre>meu amo</ruby>!
+EVENT_02_03_11_0010 = Não pares!|Corre até lá sem pensar em mais nada!
+EVENT_02_03_11_0010_00_01 = Diante daquela presença anormal, fujo às pressas para um canto da igreja.<keywait>||Deve ser mais seguro me esconder em algum lugar do que correr sem rumo.<keywait>||E então...
+EVENT_02_03_11_0010_01_01 = ...!!
+EVENT_02_03_11_0010_02_01 = Nenhum som. Nenhuma presença.|Nem sei o que aconteceu.<keywait>||Mas um impacto desconhecido atravessa meu corpo inteiro|e o destroça.
+EVENT_02_03_11_0010_03_01 = Algo quente e viscoso|escorre da minha boca.<keywait>||Na mesma medida, o calor vai sumindo do meu corpo.
+EVENT_02_03_11_0010_04_01 = O que será que <color=BLUE><servant_rank></color> gritava com tanto desespero?<keywait>||Nem isso eu sei. Meu corpo deixa de funcionar rápido demais,|e já não há força nos membros despedaçados.
+EVENT_02_03_11_0011 = Não pare!|Continue correndo até lá!
+EVENT_02_03_11_0011_00 = ...!!
+EVENT_02_03_11_0012 = Não olha pra trás!|Corre direto até lá!
+EVENT_02_03_11_0012_01_01 = ...!!
+EVENT_02_03_13_0010 = Com <color=BLUE><servant_rank></color>, consigo fugir para dentro da Arena, por um triz.<keywait>||Pensando bem, é estranho procurar refúgio|justo na Arena, onde há inimigos...
+EVENT_02_03_13_0020 = Não, foi uma boa decisão. Na base há muitos Servos,|mas <ruby=Arena>aqui</ruby> poucos podem entrar.
+EVENT_02_03_13_0021 = Não, nada disso. <ruby=Arena>Aqui</ruby>, só nós e nosso adversário podemos entrar. Como refúgio, não há lugar melhor.
+EVENT_02_03_13_0022 = Não, foi uma decisão maravilhosa! <ruby=Arena>Aqui</ruby> só entram os dois lados da luta. É o melhor lugar pra despistar um inimigo misterioso!
+EVENT_02_03_13_0030 = Prova disso é que a intenção assassina que eu sentia até há pouco desapareceu por completo.
+EVENT_02_03_13_0031 = De fato, a intenção assassina que pairava até há pouco já desapareceu.
+EVENT_02_03_13_0032 = Tanto que a intenção assassina que eu tava sentindo até agora há pouco sumiu por completo!
+EVENT_02_03_13_0040 = De fato, já não sinto aquela terrível|intenção assassina que havia na igreja.<keywait>||Mas uma angústia que não sei explicar continua aqui|e domina meus pensamentos.
+EVENT_02_03_13_0050 = Hum. Ontem à noite viste uma cena daquelas.|É natural que a angústia não passe.
+EVENT_02_03_13_0051 = Entendo a angústia, mas desgastar a mente do alvo|é tática comum dos assassinos. Mantenha a calma.
+EVENT_02_03_13_0052 = Ai, que dó do meu amo...! Depois de ver aquela cena horrível de ontem, qualquer um ficaria paralisado de medo.
+EVENT_02_03_13_0060 = Mas parece que o patife recuou, por enquanto.|Vamos aproveitar e avançar pela Arena.
+EVENT_02_03_13_0061 = Por ora, o perigo passou.|Que tal aproveitarmos para explorar a Arena?
+EVENT_02_03_13_0062 = Mas o perigo já passou.|Vamos mudar o clima e explorar a Arena!
+EVENT_02_03_19_0010 = Umu. Conseguimos obter a primeira chave até o terceiro dia.|Isso já é um alívio.
+EVENT_02_03_19_0011 = Certo. Conseguimos obter a primeira chave até o terceiro dia.|Com isso, cumprimos o objetivo.
+EVENT_02_03_19_0012 = Ufa. Deu pra pegar a primeira chave ainda no terceiro dia.|Mandou bem, <ruby=Mestre>meu amo</ruby>!
+EVENT_02_03_19_0020 = ... O quê?!
+EVENT_02_03_19_0021 = ... Hm?!
+EVENT_02_03_19_0022 = ... Hã?!
+EVENT_02_03_20_0010 = Uma dor surda.<keywait>||Olhando bem, vejo um risco, um corte leve no braço.
+EVENT_02_03_20_0020 = Isto é... Não me digas que foram <color=RED>duas flechas</color>?!
+EVENT_02_03_20_0021 = Isto é... <color=RED>Duas flechas</color>?!
+EVENT_02_03_20_0021_00 = Que vergonha pra nossa classe de arqueiros. Não viu a segunda flecha?|Quem foi que disse que só vem uma de cada vez?
+EVENT_02_03_20_0022 = Ai, ai, ai, mil desculpas, meu amo...!|I-Isso não pode ser... <color=RED>Duas flechas</color>?!
+EVENT_02_03_20_0030 = Acertou em cheio.
+EVENT_02_03_20_0040 = Foi mal.|Dá até pena, mas é aqui que você acaba.
+EVENT_02_03_20_0070 = Não viu a segunda flecha? Baixou a guarda, mocinha.|Nunca pense que só vem uma na sua direção.
+EVENT_02_03_20_0072 = Não viu a segunda flecha? Baixou a guarda, mocinha raposa.|Nunca pense que só vem uma na sua direção.
+EVENT_02_03_20_0080 = Aquela flecha tá com veneno.|É uma mistura especial minha, daquelas que despacham qualquer um com um arranhão.
+EVENT_02_03_20_0090 = O velho cabeça-dura vai ficar furioso de novo.|Mas, bom, quem vence é que tem razão.
+EVENT_02_03_20_0100 = Maldito... Enfim mostras a cara|e continuas vil até o fim!
+EVENT_02_03_20_0101 = Desgraçado...!
+EVENT_02_03_20_0101_00 = Hahaha, eu avisei, não avisei? Você só ia ver a minha cara quando um de vocês dois batesse as botas.
+EVENT_02_03_20_0102 = E quando a gente finalmente vê a sua cara...!|Então você tava pegando leve até agora só pra este momento, né?!
+EVENT_02_03_20_0110 = Ei, ei, sem essa. Isto aqui é guerra, sabia?|Não existe isso de golpe baixo ou jogo sujo.
+EVENT_02_03_20_0112 = Hahaha, eu avisei, não avisei? Você só ia ver a minha cara quando um de vocês dois batesse as botas.
+EVENT_02_03_20_0120 = Então, até nunca, <honorific m=Mestre f=Mestra> sem memória.|Vê se morre em paz.
+EVENT_02_03_20_0130 = Maldito!|Estás bem, Maestro?!
+EVENT_02_03_20_0131 = Tsc...!|Você está bem, <honorific m=Mestre f=Mestra>?!
+EVENT_02_03_20_0131_00 = Bem diferente da calma que mostrou ao atirador,|<color=BLUE><servant_rank></color> se vira com o rosto pálido.<keywait>||Mas, ao contrário do que ele teme, não noto nada de grave no meu corpo por enquanto.<keywait>||Assim, acho que consigo até andar|pela Arena.
+EVENT_02_03_20_0132 = Mal-di-to capa verde...! Não, isso fica pra depois!|Você tá bem, meu amo?!
+EVENT_02_03_20_0140 = <color=BLUE><servant_rank></color> se vira, com o rosto transtornado.<keywait>||Mas, ao contrário do que ela teme, não noto nada de grave no meu corpo por enquanto.<keywait>||Assim, acho que consigo até andar|pela Arena.
+EVENT_02_03_20_0142 = <color=BLUE><servant_rank></color> se vira, toda atrapalhada e em pânico.<keywait>||Mas, ao contrário do que ela teme, não noto nada de grave no meu corpo por enquanto.<keywait>||Assim, acho que consigo até andar|pela Arena.
+EVENT_02_03_20_0150 = Hum? É mesmo?|Será que a resistência a veneno que ganhaste até agora está fazendo efeito?
+EVENT_02_03_20_0151 = ... Hm? Ah, é? Talvez a resistência a veneno que você ganhou até aqui esteja fazendo efeito.
+EVENT_02_03_20_0152 = Ah! Será que é a resistência a veneno que você já tinha que tá funcionando? Não é mérito meu, mas viva!
+EVENT_02_03_20_0160 = ... Mas não baixes a guarda. Já temos a chave que queríamos.|Assim que terminares o que há para fazer, voltemos à base.
+EVENT_02_03_20_0161 = ... Mas todo cuidado é pouco. Assim que terminarmos o que há para fazer, vamos voltar à igreja o quanto antes.
+EVENT_02_03_20_0162 = Ahem. Mesmo assim, nada de exagerar, tá?|Assim que a gente resolver o que falta, vamos direto pra igreja!
+EVENT_02_03_21_0010 = Primeiro o ataque na base, agora isto...|Será que emboscada virou moda?
+EVENT_02_03_21_0011 = Depois do ataque na igreja, mais este...|Pelo visto, assassinatos e emboscadas estão na moda.
+EVENT_02_03_21_0012 = Veneno, tiro de longe, ataque-surpresa...|É um desfile de golpes baixos!
+EVENT_02_03_21_0020 = Eu não suporto métodos traiçoeiros.|Na próxima, aquele homem de verde há de pagar!
+EVENT_02_03_21_0021 = Por ora, parece que está tudo bem. Que alívio...|Só não se esforce demais.
+EVENT_02_03_21_0022 = Grrr... Aquele capa verde,|eu não perdoo de jeito nenhum!
+EVENT_02_03_22_0010 = Tu estás bem mesmo?|Por precaução, vamos descansar cedo esta noite.
+EVENT_02_03_22_0010_00 = O quê?!
+EVENT_02_03_22_0011 = <honorific m=Mestre f=Mestra>, está tudo bem mesmo com o seu corpo?|... Por precaução, vamos descansar logo hoje.
+EVENT_02_03_22_0011_00 = ... Ngh?!
+EVENT_02_03_22_0012 = O corpo é o maior capital de <honorific m=um Mestre f=uma Mestra>.|Chegando no My Room, repouso absoluto, viu?
+EVENT_02_03_22_0012_00 = Hã?!
+EVENT_02_03_24_0010 = Uma pontada.<keywait>||No instante em que atravesso o portão, uma dor violenta me invade a cabeça,|como se cravassem um prego nela.<keywait>||A visão se distorce. O suor brota.|A ânsia de vômito sobe.<keywait>||Meu corpo... está quente.
+EVENT_02_03_24_0020 = M-Maestro! O que houve?|Não me digas que é o veneno daquela flecha...?!
+EVENT_02_03_24_0021 = O que foi, <honorific m=Mestre f=Mestra>?|Era mesmo o veneno da flecha?!
+EVENT_02_03_24_0022 = M-Meu amo?!|Será que o veneno da flecha só fez efeito agora?!
+EVENT_02_03_24_0030 = Minha consciência se turva e, ao meu lado, vejo... a forma de <color=BLUE><servant_rank></color>.<keywait>||Nesta igreja... onde qualquer um pode ver...|será que é... boa ideia... se materializar...?
+EVENT_02_03_24_0040 = Preocupar-te com os outros numa hora destas!|É uma virtude rara, mas agora deixa-a de lado!
+EVENT_02_03_24_0041 = É uma emergência.|Agora isso é o de menos!
+EVENT_02_03_24_0042 = Agora não é hora de se preocupar comigo!
+EVENT_02_03_24_0050 = Mas o veneno já se espalhou tanto assim...|O que... devemos fazer...?
+EVENT_02_03_24_0051 = Ou o veneno era de ação lenta, ou sua resistência a ele está caindo...|Seja como for, a situação é perigosa.
+EVENT_02_03_24_0051_00 = Como <color=BLUE><servant_rank></color> diz,|tenho que... admitir que a situação... é perigosa.<keywait>||E agora... o que eu... devo fazer?
+EVENT_02_03_24_0051_01 = Ir à capela<Voice=SC_PLYR_EVENT_02_03_24_0051_01_A>|Ir à enfermaria<Voice=SC_PLYR_EVENT_02_03_24_0051_01_B>|Ir ao jardim botânico<Voice=SC_PLYR_EVENT_02_03_24_0051_01_C>
+EVENT_02_03_24_0052 = Talismã de desintoxicação, talismã de desintoxicação...|Ah, não dá! Eu não sei do que esse veneno é feito!
+EVENT_02_03_24_0060 = Um jeito... de curar... meu corpo...<keywait>||O que me vem... à cabeça... é...
+EVENT_02_03_24_0062 = Um jeito... de curar... meu corpo...<keywait>||O que me vem... à cabeça... é...
+EVENT_02_03_24_0070 = A capela<Voice=SC_PLYR_EVENT_02_03_24_0070_A>|A enfermaria<Voice=SC_PLYR_EVENT_02_03_24_0070_B>|O jardim botânico<Voice=SC_PLYR_EVENT_02_03_24_0070_C>
+EVENT_02_03_24_0072 = A capela<Voice=SC_PLYR_EVENT_02_03_24_0072_A>|A enfermaria<Voice=SC_PLYR_EVENT_02_03_24_0072_B>|O jardim botânico<Voice=SC_PLYR_EVENT_02_03_24_0072_C>
+EVENT_02_03_25_0010 = N-Não...<keywait>||Isto não é... um jogo antigo...|Rezar... na capela... não vai curar... veneno.<keywait>||O lugar... aonde devo ir... é...
+EVENT_02_03_25_0020 = A capela.<Voice=SC_PLYR_EVENT_02_03_25_0020_A>|A enfermaria.<Voice=SC_PLYR_EVENT_02_03_25_0020_B>|O jardim botânico.<Voice=SC_PLYR_EVENT_02_03_25_0020_C>
+EVENT_02_03_26_0010 = N-Não...<keywait>||O jardim botânico... pode até curar... o coração,|mas não acho... que cure... veneno.<keywait>||O lugar... aonde devo ir... é...
+EVENT_02_03_26_0020 = A capela.<Voice=SC_PLYR_EVENT_02_03_26_0020_A>|A enfermaria.<Voice=SC_PLYR_EVENT_02_03_26_0020_B>|O jardim botânico.<Voice=SC_PLYR_EVENT_02_03_26_0020_C>
+EVENT_02_03_27_0010 = Isso... A <color=RED>enfermaria</color>...<keywait>||A <color=BLUE>Sakura</color>, que fica lá... talvez... dê um jeito...
+EVENT_02_03_27_0020 = Umu! A enfermaria, não é?|Vamos depressa!
+EVENT_02_03_27_0021 = Entendido. Vamos à enfermaria.|Segure-se em mim!
+EVENT_02_03_27_0022 = A-Ah, é! A enfermaria!|Vamos pra lá agora mesmo!
+EVENT_02_03_28_0010 = Não temas, Maestro.|Eu estou contigo...!
+EVENT_02_03_28_0011 = Respire devagar. Está tudo bem. Estou aqui com você.
+EVENT_02_03_28_0012 = <ruby=Mestre>Meu amo</ruby>, vai ficar tudo bem.|Eu tô aqui com você!
+EVENT_02_03_28_0020 = A enfermaria está logo ali.|Aguenta só mais um pouco...!
+EVENT_02_03_28_0021 = A enfermaria é logo ali.|Aguente só mais um pouco!
+EVENT_02_03_28_0022 = A enfermaria é logo ali.|Aguenta só mais um pouquinho!
+EVENT_02_03_29_0020 = ... Não dá. Tento a todo custo dar mais um passo,|mas as pernas não me obedecem.<keywait>||Elas, que com tanto esforço me sustentavam,|cedem de repente e se dobram nos joelhos.<keywait>||Ao mesmo tempo... uma dor me atravessa o corpo todo feito um raio.
+EVENT_02_03_29_0020_00 = M-Maestro!!
+EVENT_02_03_29_0020_01 = Ngh?! Aguente firme, <honorific m=Mestre f=Mestra>!
+EVENT_02_03_29_0022_00 = M-Meu amo, você tá bem?!
+EVENT_02_03_29_0030 = Desabo ali mesmo. Minha visão vai se apagando.<keywait>||Isto é... o chão da igreja? Acho que...|algo tocou meu rosto... mas se é duro,|se é frio... já não sinto... mais nada.
+EVENT_02_03_29_0040 = Não aguento... mais...<keywait>||A escuridão vai cobrindo... a consciência que eu... mal conseguia... manter.
+EVENT_02_03_29_0050 = Ngh, Maestro! Aguenta firme!|Maestro!!
+EVENT_02_03_29_0051 = <honorific m=Mestre f=Mestra>! Você está bem?!|Ei, <honorific m=Mestre f=Mestra>! <honorific m=Mestre f=Mestra>!!
+EVENT_02_03_29_0052 = Uaaaaaah!|Meu amo! Meu amoooooo!!
+EVENT_02_03_29_0060 = Enquanto a consciência... se apaga,|só a voz de <color=BLUE><servant_rank></color>, entre a raiva e o lamento,|ecoa ao longe... nos meus ouvidos...
+EVENT_02_03_29_0062 = Enquanto a consciência... se apaga,|só o choro desesperado de <color=BLUE><servant_rank></color> ecoa ao longe... nos meus ouvidos...
+EVENT_02_03_30_0010 = Hum? Não me digas que pretendes voltar à base.
+EVENT_02_03_30_0011 = Espere.|Já pretende voltar à igreja?
+EVENT_02_03_30_0012 = Ué, <ruby=Mestre>meu amo</ruby>?|Por acaso já vai voltar pra igreja?
+EVENT_02_03_30_0020 = Mas hoje é o terceiro dia do <ruby=Moratorium>período de preparação</ruby>.|Não podemos voltar à base sem a primeira chave.
+EVENT_02_03_30_0021 = Hoje é o terceiro dia do <ruby=Moratorium>período de preparação</ruby>.|Vamos voltar à igreja só depois de obter a primeira chave.
+EVENT_02_03_30_0022 = Hoje é o terceiro dia do <ruby=Moratorium>período de preparação</ruby>.|Se a gente não pegar a primeira chave ainda hoje, não vai poder participar da Batalha Decisiva, viu?
+EVENT_02_03_30_0030 = Voltemos à base só depois de obter a primeira chave.
+EVENT_02_03_30_0032 = Esta é a hora de dar tudo de si!|A gente volta pra igreja depois que pegar a primeira chave, tá?

@@ -1,718 +1,718 @@
-SQ02_0010_0010 =
-SQ02_0010_0020 =
-SQ02_0010_0030 =
-SQ02_0011_0010 =
-SQ02_0011_0020 =
-SQ02_0012_0010 =
-SQ02_0012_0020 =
-SQ02_0013_0010 =
-SQ02_0013_0020 =
-SQ02_0013_0030 =
-SQ02_0014_0010 =
-SQ02_0014_0020 =
-SQ02_0014_0030 =
-SQ02_0015_0010 =
-SQ02_0015_0020 =
-SQ02_0016_0010 =
-SQ02_0016_0020 =
-SQ02_0017_0010 =
-SQ02_0018_0010 =
-SQ02_0018_0020 =
-SQ02_0018_0021 =
-SQ02_0018_0022 =
-SQ02_0018_0030 =
-SQ02_0018_0031 =
-SQ02_0018_0032 =
-SQ02_0018_0040 =
-SQ02_0018_0041 =
-SQ02_0018_0042 =
-SQ02_0019_0010 =
-SQ02_0019_0011 =
-SQ02_0019_0012 =
-SQ02_0019_0020 =
-SQ02_0019_0021 =
-SQ02_0019_0022 =
-SQ02_0019_0030 =
-SQ02_0019_0032 =
-SQ02_0019_0040 =
-SQ02_0019_0050 =
-SQ02_0019_0060 =
-SQ02_0020_0010 =
-SQ02_0020_0011 =
-SQ02_0020_0012 =
-SQ02_0020_0020 =
-SQ02_0020_0022 =
-SQ02_0020_0030 =
-SQ02_0020_0040 =
-SQ02_0021_0010 =
-SQ02_0021_0011 =
-SQ02_0021_0012 =
-SQ02_0021_0012_00 =
-SQ02_0022_0010 =
-SQ02_0022_0020 =
-SQ02_0023_0010 =
-SQ02_0023_0020 =
-SQ02_0024_0010 =
-SQ02_0024_0020 =
-SQ02_0024_0030 =
-SQ02_0024_0030_00 =
-SQ02_0024_0040 =
-SQ02_0025_0010 =
-SQ02_0026_0010 =
-SQ02_0027_0010 =
-SQ02_0027_0020 =
-SQ02_0027_0030 =
-SQ02_0027_0040 =
-SQ02_0027_0050 =
-SQ02_0028_0010 =
-SQ02_0028_0020 =
-SQ02_0028_0030 =
-SQ02_0028_0030_00 =
-SQ02_0028_0030_01 =
-SQ02_0028_0030_02 =
-SQ02_0029_0010 =
-SQ02_0029_0020 =
-SQ02_0029_0030 =
-SQ02_0030_0010 =
-SQ02_0030_0020 =
-SQ02_0030_0030 =
-SQ02_0030_0040 =
-SQ02_0031_0010 =
-SQ02_0031_0020 =
-SQ02_0031_0030 =
-SQ02_0032_0010 =
-SQ02_0032_0020 =
-SQ02_0033_0010 =
-SQ02_0033_0020 =
-SQ02_0034_0010 =
-SQ02_0034_0020 =
-SQ02_0034_0020_00 =
-SQ02_0034_0030 =
-SQ02_0034_0030_00 =
-SQ02_0034_0040 =
-SQ02_0034_0050 =
-SQ02_0035_0010 =
-SQ02_0035_0020 =
-SQ02_0036_0010 =
-SQ02_0036_0020 =
-SQ02_0037_0010 =
-SQ02_0037_0011 =
-SQ02_0037_0012 =
-SQ02_0037_0020 =
-SQ02_0037_0021 =
-SQ02_0037_0022 =
-SQ02_0038_0010 =
-SQ02_0038_0020 =
-SQ02_0038_0030 =
-SQ02_0039_0010 =
-SQ02_0039_0011 =
-SQ02_0039_0012 =
-SQ02_0039_0020 =
-SQ02_0039_0021 =
-SQ02_0039_0022 =
-SQ02_0040_0010 =
-SQ02_0040_0011 =
-SQ02_0040_0012 =
-SQ02_0041_0010 =
-SQ02_0041_0011 =
-SQ02_0041_0011_00 =
-SQ02_0041_0012 =
-SQ02_0042_0010 =
-SQ02_0042_0010_00 =
-SQ02_0042_0020 =
-SQ02_0043_0010 =
-SQ02_0044_0010 =
-SQ02_0044_0020 =
-SQ02_0044_0040 =
-SQ02_0048_0010 =
-SQ02_0048_0010_00 =
-SQ02_0048_0011 =
+SQ02_0010_0010 = Ah! E aí, a segunda rodada tá indo bem?|A professora ficou preocupada quando soube que você passou mal com um veneno, viu?
+SQ02_0010_0020 = Seu adversário é aquele vovô cavaleiro, né? Entendo que dê vontade de se vingar do veneno, mas não pode, hein?|Tem que tratar bem os idosos!
+SQ02_0010_0030 = Pois é, né?<Voice=SC_PLYR_SQ02_0010_0030_A>|Inimigo é inimigo.<Voice=SC_PLYR_SQ02_0010_0030_B>|Se eu perder, acaba tudo...<Voice=SC_PLYR_SQ02_0010_0030_C>
+SQ02_0011_0010 = Isso mesmo, muito bem! A professora acha lindo quando os jovens respeitam os mais velhos.|Se encontrar um idoso no trem, ceda o lugar sem falta, viu?
+SQ02_0011_0020 = ... Mas a Guerra do Santo Graal é outra história.|Se perder, acabou. Então trate o vovô com todo o carinho e derrube ele com toda a força!
+SQ02_0012_0010 = Ora, ora, até que você não é de sentimentalismo, hein?|A professora ficou um pouquinho surpresa.
+SQ02_0012_0020 = No meio da luta, tudo bem ser assim, mas...|no mundo real, se entrar um idoso no trem, ceda o lugar sem falta. Promete pra professora?
+SQ02_0013_0010 = ... Mas deixa isso pra lá! A professora tá procurando uma coisa. Vim pra Arena desse jeito mesmo, só com a roupa do corpo.
+SQ02_0013_0020 = É que alguém perdeu os <color=RED>óculos</color> na igreja.|Achei que pudessem ter sido teletransportados pra cá e vim procurar.
+SQ02_0013_0030 = E aí vem o meu pedido pra você, que é da minha turma!|Será que dá pra procurar esses óculos perdidos aqui na Arena e trazer pra professora?
+SQ02_0014_0010 = Nossa, obrigada!|Eu sabia que você era do tipo que cai em qualquer pedi...|Quer dizer, que era um amor de pessoa!
+SQ02_0014_0020 = Pra quem enxerga mal, perder os óculos pode ser questão de vida ou morte.|Então faça o serviço depressa e direitinho, hein!
+SQ02_0014_0030 = Bom, a professora vai esperar aqui. Ache os <color=RED>óculos</color> na Arena e traga pra mim até o <color=RED>6º dia</color>, quando acaba o período de preparação!
+SQ02_0015_0010 = Aaah... Como você é pão-duro, hein?|Se você não quer procurar, acho que vou pedir pro vovô cavaleiro.
+SQ02_0015_0020 = Mas, no fundo, só dá pra pedir isso pra você.|E tem recompensa, viu? Já deixei separada.|Se mudar de ideia, fala com a professora de novo!
+SQ02_0016_0010 = É que alguém perdeu os <color=RED>óculos</color> na igreja.|A professora tá procurando porque acha que eles podem ter sido teletransportados pra cá.
+SQ02_0016_0020 = Desculpa pedir assim, do nada, mas será que dá pra procurar os óculos aqui na sua Arena e trazer pra professora?
+SQ02_0017_0010 = Conto com você! Ache os <color=RED>óculos</color> na Arena e traga pra mim até o <color=RED>6º dia</color> do período de preparação!
+SQ02_0018_0010 = De repente, noto uma estátua de pedra coberta de musgo usando <color=RED>óculos</color> de armação preta.<keywait>||Devem ser os óculos que a <color=BLUE>Fujimura-sensei</color> estava procurando.<keywait>||Por que há óculos num lugar destes? E, para começo de conversa, o que é esse “teletransporte” de que ela falou?<keywait>||São muitos mistérios, mas talvez seja falta de graça ficar questionando...
+SQ02_0018_0020 = Então são estes os óculos desta época?|Hum. A feitura é bem interessante.
+SQ02_0018_0021 = Como você diz, <honorific m=Mestre f=Mestra>, questionar isso seria falta de graça, sem dúvida. Mas esse tal teletransporte misterioso já é desleixo demais.
+SQ02_0018_0022 = Realmente, uns óculos largados no meio da Arena são uma cena pra lá de surreal, né?
+SQ02_0018_0030 = No meu tempo também havia óculos.|Meu mentor tinha uns óculos de esmeralda|e volta e meia os emprestava a mim.
+SQ02_0018_0031 = Não vejo lógica nenhuma nisso.|Mesmo que ela quisesse a todo custo nos mandar fazer um favor, não havia um motivo mais convincente...?
+SQ02_0018_0032 = Só que eu fiquei interessadíssima nesses óculos...|Será que você não experimenta rapidinho, sem ninguém ver?
+SQ02_0018_0040 = Você teve um mentor?<Voice=SC_PLYR_SQ02_0018_0040_A>|Como era seu mentor?<Voice=SC_PLYR_SQ02_0018_0040_B>|Óculos de esmeralda?!<Voice=SC_PLYR_SQ02_0018_0040_C>
+SQ02_0018_0041 = Tipo matar um dragão?<Voice=SC_PLYR_SQ02_0018_0041_A>|Tipo uma missão de infiltração?<Voice=SC_PLYR_SQ02_0018_0041_B>|Achar óculos também vale!<Voice=SC_PLYR_SQ02_0018_0041_C>
+SQ02_0018_0042 = Interessadíssima?<Voice=SC_PLYR_SQ02_0018_0042_A>|O que têm estes óculos?<Voice=SC_PLYR_SQ02_0018_0042_B>|Pôr os óculos dos outros sem pedir...<Voice=SC_PLYR_SQ02_0018_0042_C>
+SQ02_0019_0010 = Foi um tutor que minha mãe trouxe quando eu era pequena.|... E era, para completar, um filósofo muito ranzinza.
+SQ02_0019_0011 = Hum? É, por aí. Mas isso também daria um trabalho e tanto. Sem uma bela recompensa, eu não aceitaria.
+SQ02_0019_0012 = Óculos são o suprassumo dos acessórios fofos!|Eu queria ver <ruby=Mestre>meu amo</ruby> de óculos...|Tenho certeza de que ia ficar perfeito!
+SQ02_0019_0020 = Era um excêntrico que vivia dizendo coisas perigosas e chegou a ser exilado numa ilha.|No começo eu me rebelei contra ele, mas com o tempo ficamos próximos.
+SQ02_0019_0021 = ... Hum. Pensando assim, talvez procurar óculos esteja de bom tamanho.|No fim das contas, pode até não ser um pedido ruim.
+SQ02_0019_0022 = <color=BLUE><servant_rank></color> se inclina para a frente|e fala, toda animada.|Eu me perguntava o que ela ia dizer, e é isso...?<keywait>||Há algo de impuro nessa motivação. Recuso o pedido e guardo os óculos no bolso.
+SQ02_0019_0030 = Bem, creio que posso até chamá-lo de amigo.|E, como direi... para mim, ele era às vezes como um pai...
+SQ02_0019_0032 = Buááá, <ruby=Mestre>meu amo</ruby>, que maldade!|É só botar na cara um segundinho!
+SQ02_0019_0040 = ... e às vezes como uma mãe.|Afinal, para mim, era como se eu não tivesse nem pai, nem mãe.
+SQ02_0019_0050 = Ao dizer isso, <color=BLUE><servant_rank></color> parece|ficar com o semblante um pouco sombrio.|Ela contou que foi a mãe quem trouxe o tutor. Então por que “como se não tivesse”...?<keywait>||Queria ouvir mais, mas seus olhos, firmemente fechados,|parecem recusar qualquer outra pergunta.
+SQ02_0019_0060 = ... Hum? Que ar pesado é este?|Ora, só viemos procurar uns óculos!
+SQ02_0020_0010 = Umu. Não sei como funcionam, mas olha-se para o outro lado através da esmeralda.|Cheguei a ver lutas de gladiadores com eles!
+SQ02_0020_0011 = Oh. Que generosidade a sua, <honorific m=Mestre f=Mestra>.|Bom, não sou contra procurar óculos.|Só queria uma <ruby=lógica>história</ruby> um pouco melhor por trás disso.
+SQ02_0020_0012 = Aaah!|<ruby=Mestre>Meu amo</ruby>, tudo tem limite, até andar na linha.|Era só um empréstimo rapidinho!
+SQ02_0020_0020 = Meu mentor já gostava de brincar de inventor.|Eu mesma o ajudei algumas vezes a montar protótipos com água e vidro.
+SQ02_0020_0022 = Óculos são o suprassumo dos acessórios fofos.|Ver <ruby=Mestre>meu amo</ruby> de óculos era uma coisa que eu não queria perder de jeito nenhum...
+SQ02_0020_0030 = Pensando bem agora, nem se enxergava grande coisa com eles.|Mas o instante de colocá-los me enchia de alegria.
+SQ02_0020_0040 = Com um ar divertido, <color=BLUE><servant_rank></color> fala|das lembranças que guarda de seu mentor.<keywait>||Se ela o chama assim, será que ele influenciou de alguma forma a maneira como ela viveu...?
+SQ02_0021_0010 = Basta de histórias antigas. Já encontramos o que nos pediram. Vamos entregá-los à professora a quem chamam <color=BLUE>Tigresa</color>.
+SQ02_0021_0011 = Pois bem, <honorific m=Mestre f=Mestra>.|Chega de reclamar dos óculos.|Quando houver ocasião, vamos entregá-los a quem pediu.
+SQ02_0021_0012 = Snif, snif... Mas não posso forçar ninguém.|Vou me dedicar ainda mais, sonhando com o dia em que verei <ruby=Mestre>meu amo</ruby> de óculos!
+SQ02_0021_0012_00 = Bom, com uma pontinha de dor no coração...|quando der, vamos levar esses óculos|pra <color=BLUE>Tigresa-sensei</color>!
+SQ02_0022_0010 = Ah, são esses, são esses!|Eram esses óculos que a professora tava procurando!|Então, já posso pegar?
+SQ02_0022_0020 = Claro, aqui está.<Voice=SC_PLYR_SQ02_0022_0020_A>|Pensando bem, não.<Voice=SC_PLYR_SQ02_0022_0020_B>
+SQ02_0023_0010 = Ai, credo. Fazendo suspense desse jeito...|Quanta maldade, hein?
+SQ02_0023_0020 = Bom, tudo bem. Não vou arrancar de você à força.|Quando der vontade, entregue pra professora, tá?
+SQ02_0024_0010 = Obrigadaaa!|Quem perdeu também vai ficar feliz, com certeza.|Pode deixar que a professora se responsabiliza pela entrega.
+SQ02_0024_0020 = Você entregou à Tigresa o item que ela pediu!
+SQ02_0024_0030 = Mas olha, ajuda demais você procurar as coisas no lugar da professora!
+SQ02_0024_0030_00 = É que, se eu sair daqui da sala dos portões, acho que vou ser deletada.
+SQ02_0024_0040 = Deletada?<Voice=SC_PLYR_SQ02_0024_0040_A>|Por quê?<Voice=SC_PLYR_SQ02_0024_0040_B>|Quer sair pra testar?<Voice=SC_PLYR_SQ02_0024_0040_C>
+SQ02_0025_0010 = Então, deixa eu ver.|Talvez você já tenha ouvido falar por aí, mas...
+SQ02_0026_0010 = Ai, não diga essas coisas horríveis!|Você quer que a sua professora desapareça, é?
+SQ02_0027_0010 = Em princípio, a Arena funciona assim: só entram os Mestres que vão lutar naquela rodada e os Servos deles.
+SQ02_0027_0020 = Um mago de altíssimo nível talvez até consiga passar pela segurança, mas uma pessoa normal não tem a menor chance.
+SQ02_0027_0030 = Por isso, se a professora sair daqui, é deletada na mesma hora. Viu só? Dá medo, né?
+SQ02_0027_0040 = Então é o seguinte: se daqui pra frente você vir a professora debruçada, procurando alguma coisa, nada de empurrar, hein? De jeito nenhum.
+SQ02_0027_0050 = ... Ouviu?|Não é pra empurrar a professora, tá?|De jeito nenhum...!
+SQ02_0028_0010 = Uah! Não me diga que, mesmo depois daquela conversa, você ia empurrar a professora pra fora daqui!
+SQ02_0028_0020 = Poxa, aquilo não era deixa pra você fazer o contrário!|Brincadeira tem limite, tá?
+SQ02_0028_0030 = Na verdade, eu nem devia conseguir entrar <ruby=aqui>na sala dos portões</ruby>, sabia? Mas digamos que é uma zona cinzenta, uma brechinha ou o poder da professora de furar barreiras!
+SQ02_0028_0030_00 = Uma professora cheia de coragem, que procura coisas no limite entre a vida e a morte... Essa sou eu!|Ah, mas não é pra imitar, hein? De jeito nenhum.
+SQ02_0028_0030_01 = 5.738! 5.739!|Hum, será por ser um mundo virtual?|Consigo fazer rosca direta sem parar.
+SQ02_0028_0030_02 = Opa! Esqueci em que número estava.|Vou começar tudo de novo...!
+SQ02_0029_0010 = Oh! <color=BLUE><fullname></color>, <honorific m=o Mestre f=a Mestra> sem memória! Suas façanhas chegaram até o meu glúteo máximo... digo, até os meus ouvidos!
+SQ02_0029_0020 = Derrotar aquele <color=BLUE>Matou Shinji</color> foi esplêndido.|Dá até vontade de recrutar você para o meu Esquadrão da Justiça!
+SQ02_0029_0030 = Esquadrão da Justiça?<Voice=SC_PLYR_SQ02_0029_0030_A>|Recrutar?<Voice=SC_PLYR_SQ02_0029_0030_B>
+SQ02_0030_0010 = Não vou esconder: sou um autêntico militar da <ruby=Cyber Command Special Unit>unidade especial de combate digital</ruby> de certo país. Conquistar o Santo Graal é a minha “missão”!
+SQ02_0030_0020 = Oh! É isso! Você, que salvou a biblioteca das barbaridades de <color=BLUE>Matou Shinji</color>, deve ter um Poder de Justiça considerável...
+SQ02_0030_0030 = Que tal um treino criado por mim para elevar ainda mais o seu Poder de Justiça? O nome é <color=RED><ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby></color>!
+SQ02_0030_0040 = E agora, além da recompensa por concluir o treino, você ganha um brinde só por se inscrever. Que tal? Não quer participar?
+SQ02_0031_0010 = Oh! Eu sabia que você diria isso!|Então, primeiro, aceite isto aqui.
+SQ02_0031_0020 = É o brinde de inscrição, a <color=RED>Proteeeína</color> especial.|Se beber antes de enfrentar o inimigo, sua força muscular vai aumentar de forma extraordinária!
+SQ02_0031_0030 = Proteeeína?<Voice=SC_PLYR_SQ02_0031_0030_A>|É proteína, né?<Voice=SC_PLYR_SQ02_0031_0030_B>
+SQ02_0032_0010 = YES! Nada de “proteína”.|É “<ruby=Proteeeína>PROTEIN</ruby>”!|Repeat after me!
+SQ02_0032_0020 = Proteeeína!<Voice=SC_PLYR_SQ02_0032_0020_A>|Proteína!<Voice=SC_PLYR_SQ02_0032_0020_B>
+SQ02_0033_0010 = NO! Nada de “proteína”.|É “<ruby=Proteeeína>PROTEIN</ruby>”!|Repeat after me!
+SQ02_0033_0020 = Proteeeína!<Voice=SC_PLYR_SQ02_0033_0020_A>|Proteína!<Voice=SC_PLYR_SQ02_0033_0020_B>
+SQ02_0034_0010 = GOOD! A Proteeeína é a base que constrói os músculos, uma espécie de artefato divino. Quem não pronuncia direito sofre castigo dos céus!
+SQ02_0034_0020 = Bem, agora que você se inscreveu, precisamos começar os preparativos já. Com sua licença...
+SQ02_0034_0020_00 = O Programa do Max foi instalado!
+SQ02_0034_0030 = <ruby=Justiça>Tudo certo</ruby>!|Tomei a liberdade de instalar em você o “programa de treinamento”.
+SQ02_0034_0030_00 = Agora, basta ir até o ponto marcado na Arena para o programa ser ativado e começar o treino contra um inimigo de lá.
+SQ02_0034_0040 = Sim! O <ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby> é um treino na prática: você luta contra inimigos, seus parceiros de treino, e desenvolve os músculos!
+SQ02_0034_0050 = Vá ao local marcado e faça o treino até a <color=RED>noite do 3º dia</color> do <ruby=Moratorium>período de preparação</ruby>. E não se esqueça de tomar o <ruby=Proteeeína>suplemento de hipertrofia</ruby> antes!
+SQ02_0035_0010 = Oh! Que pena.|E era uma chance de elevar o seu Poder de Justiça...
+SQ02_0035_0020 = Se mudar de ideia, fale comigo outra vez.|Não se preocupe. Para quem acredita na Justiça, não existe problema!
+SQ02_0036_0010 = Oh?! Por acaso ficou com vontade de participar do <ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby>?
+SQ02_0036_0020 = E agora, além da recompensa por concluir o treino, você ganha um brinde só por se inscrever. Que tal? Não quer participar?
+SQ02_0037_0010 = Proteeeína, então?|Ouvi dizer que é uma poção que serve de matéria-prima para os músculos...
+SQ02_0037_0011 = Proteína, é?|Nunca pensei que fosse arranjar isso num lugar destes.
+SQ02_0037_0012 = Aquele bombado... Será que deu essa proteína pra transformar meu amo num monte de músculos?
+SQ02_0037_0020 = Maestro, queres beber já?
+SQ02_0037_0021 = ... Opa, era Proteeeína, não?|E então, <honorific m=Mestre f=Mestra>? Vai beber agora mesmo?
+SQ02_0037_0022 = Do jeito que você está, já é um encanto, mas... quer experimentar a proteína que ganhou?
+SQ02_0038_0010 = Como vai?|O <ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby> está correndo bem?
+SQ02_0038_0020 = Derrote o parceiro de treino no lugar indicado no mapa e a missão estará completa.
+SQ02_0038_0030 = Vá ao local marcado e faça o treino até a <color=RED>noite do 3º dia</color> do <ruby=Moratorium>período de preparação</ruby>. E não se esqueça de tomar o <ruby=Proteeeína>suplemento de hipertrofia</ruby> antes!
+SQ02_0039_0010 = Este é o tal ponto de treino de que falou o homem dos músculos?|Então aquele inimigo é...
+SQ02_0039_0011 = <honorific m=Mestre f=Mestra>, parece que este é o tal ponto de treino de que o <color=BLUE>Max</color> falou.|Então aquele inimigo é...
+SQ02_0039_0012 = Meu amo, parece que aqui é o tal ponto de treino que o bombado falou.|Então aquele inimigo é...
+SQ02_0039_0020 = O parceiro de treino?<Voice=SC_PLYR_SQ02_0039_0020_A>|A proteína?<Voice=SC_PLYR_SQ02_0039_0020_B>
+SQ02_0039_0021 = O parceiro de treino?<Voice=SC_PLYR_SQ02_0039_0021_A>|Justiça!<Voice=SC_PLYR_SQ02_0039_0021_B>
+SQ02_0039_0022 = O parceiro de treino?<Voice=SC_PLYR_SQ02_0039_0022_A>|A Proteeeína?<Voice=SC_PLYR_SQ02_0039_0022_B>
+SQ02_0040_0010 = Umu. É provável.|Mas aquele inimigo não me parece muito diferente dos outros...
+SQ02_0040_0011 = É, provavelmente.|Mas não vejo diferença entre aquele inimigo e os outros...
+SQ02_0040_0012 = Acho que sim.|Só que aquele inimigo não parece muito diferente dos que tem por aí...
+SQ02_0041_0010 = Maestro, não é proteína, é Proteeeína.|E aquilo, provavelmente, é...
+SQ02_0041_0011 = ... <honorific m=Mestre f=Mestra>, faz tempo que eu queria dizer isto, mas ficar gritando “Justiça” não é lá muito elegante.|Não se deixe influenciar tanto por ele.
+SQ02_0041_0011_00 = Bom, chega de sermão.|Aquele inimigo, claro, não é a Justiça.|É o que o <color=BLUE>Max</color> mencionou...
+SQ02_0041_0012 = Proteeeína ou proteína, pra mim tanto faz, mas aquilo ali provavelmente é...
+SQ02_0042_0010 = <ruby=Treino intensivo do Max>CURSO MILITAR INTENSIVO DE JUSTIÇA</ruby>, PROGRAMA ATIVADO!
+SQ02_0042_0010_00 = E ENTÃO, TUDO OK PARA ENCARAR UM TREINO TÃO DURO, MAS TÃO DURO, QUE CHEGA A SER CRUEL?
+SQ02_0042_0020 = Justiça!<Voice=SC_PLYR_SQ02_0042_0020_A>|Espera aí!<Voice=SC_PLYR_SQ02_0042_0020_B>
+SQ02_0043_0010 = GOOD! ENTÃO, O <ruby=Treino intensivo do Max>CURSO MILITAR INTENSIVO DE JUSTIÇA</ruby> COMEÇA AGORA!
+SQ02_0044_0010 = OK. QUANDO TERMINAR OS PREPARATIVOS, VOLTE AQUI.
+SQ02_0044_0020 = <ruby=Welcome Back>QUE BOM TER VOCÊ DE VOLTA</ruby>! <ruby=Treino intensivo do Max>CURSO MILITAR INTENSIVO DE JUSTIÇA</ruby>, <ruby=Are You Ready>TUDO PRONTO</ruby>?
+SQ02_0044_0040 = Yes!<Voice=SC_PLYR_SQ02_0044_0040_A>|Espera aí!<Voice=SC_PLYR_SQ02_0044_0040_B>
+SQ02_0048_0010 = Umu. Derrotamos o parceiro de treino de que falou o <ruby=Max>homem dos músculos</ruby>.
+SQ02_0048_0010_00 = O programa instalado em ti deve ter sido ativado quando nos aproximamos de um inimigo específico. É uma técnica bem interessante.
+SQ02_0048_0011 = Certo. Derrotamos o tal parceiro de treino de que aquele musculoso falou.
 SQ02_0048_0011_00 =
-SQ02_0048_0012 =
-SQ02_0048_0020 =
-SQ02_0048_0021 =
-SQ02_0048_0022 =
-SQ02_0048_0030 =
-SQ02_0048_0031 =
-SQ02_0048_0032 =
-SQ02_0049_0010 =
-SQ02_0049_0011 =
-SQ02_0049_0012 =
-SQ02_0049_0020 =
-SQ02_0049_0021 =
-SQ02_0049_0022 =
-SQ02_0049_0030 =
-SQ02_0049_0030_00 =
-SQ02_0049_0030_01 =
-SQ02_0049_0031 =
-SQ02_0049_0032 =
-SQ02_0049_0040 =
-SQ02_0049_0041 =
-SQ02_0049_0042 =
-SQ02_0050_0010 =
-SQ02_0050_0011 =
-SQ02_0050_0012 =
-SQ02_0050_0020 =
-SQ02_0050_0021 =
-SQ02_0050_0022 =
-SQ02_0050_0030 =
-SQ02_0050_0030_00 =
-SQ02_0050_0030_01 =
-SQ02_0050_0031 =
-SQ02_0050_0032 =
-SQ02_0050_0040 =
-SQ02_0050_0041 =
-SQ02_0050_0042 =
-SQ02_0051_0010 =
-SQ02_0051_0011 =
-SQ02_0051_0012 =
-SQ02_0051_0020 =
-SQ02_0051_0021 =
-SQ02_0051_0022 =
-SQ02_0051_0030 =
-SQ02_0052_0010 =
-SQ02_0052_0011 =
-SQ02_0052_0012 =
-SQ02_0053_0010 =
-SQ02_0053_0011 =
-SQ02_0053_0012 =
-SQ02_0054_0010 =
-SQ02_0054_0010_00 =
-SQ02_0054_0011 =
-SQ02_0054_0011_00 =
-SQ02_0054_0012 =
-SQ02_0054_0012_00 =
-SQ02_0055_0010 =
-SQ02_0055_0011 =
-SQ02_0055_0012 =
-SQ02_0056_0010 =
-SQ02_0056_0011 =
-SQ02_0056_0012 =
-SQ02_0057_0010 =
-SQ02_0057_0020 =
-SQ02_0057_0030 =
-SQ02_0057_0040 =
-SQ02_0057_0050 =
-SQ02_0057_0060 =
-SQ02_0057_0070 =
-SQ02_0057_0080 =
-SQ02_0057_0090 =
-SQ02_0057_0100 =
-SQ02_0057_0110 =
-SQ02_0057_0120 =
-SQ02_0057_0130 =
-SQ02_0057_0140 =
-SQ02_0057_0150 =
-SQ02_0057_0150_00 =
-SQ02_0057_0160 =
-SQ02_0057_0170 =
-SQ02_0057_0180 =
-SQ02_0057_0190 =
-SQ02_0057_0200 =
-SQ02_0057_0210 =
-SQ02_0057_0220 =
-SQ02_0057_0220_00 =
-SQ02_0057_0220_01 =
-SQ02_0057_0220_02 =
-SQ02_0057_0230 =
-SQ02_0057_0240 =
-SQ02_0058_0010 =
-SQ02_0058_0020 =
-SQ02_0059_0010 =
-SQ02_0060_0010 =
-SQ02_0061_0010 =
-SQ02_0061_0020 =
-SQ02_0061_0030 =
-SQ02_0061_0040 =
-SQ02_0061_0050 =
-SQ02_0061_0060 =
-SQ02_0061_0070 =
-SQ02_0061_0080 =
-SQ02_0061_0090 =
-SQ02_0061_0100 =
-SQ02_0061_0110 =
-SQ02_0061_0120 =
-SQ02_0061_0130 =
-SQ02_0061_0140 =
-SQ02_0061_0150 =
-SQ02_0061_0150_00 =
-SQ02_0061_0160 =
-SQ02_0061_0170 =
-SQ02_0061_0180 =
-SQ02_0061_0190 =
-SQ02_0061_0200 =
-SQ02_0061_0210 =
-SQ02_0061_0220 =
-SQ02_0061_0220_00 =
-SQ02_0061_0220_01 =
-SQ02_0061_0220_02 =
-SQ02_0061_0230 =
-SQ02_0061_0240 =
-SQ02_0062_0010 =
-SQ02_0062_0011 =
-SQ02_0062_0012 =
-SQ02_0062_0020 =
-SQ02_0062_0021 =
-SQ02_0062_0022 =
-SQ02_0063_0010 =
-SQ02_0063_0020 =
-SQ02_0063_0030 =
-SQ02_0063_0040 =
-SQ02_0063_0050 =
-SQ02_0064_0010 =
-SQ02_0064_0020 =
-SQ02_0064_0030 =
-SQ02_0065_0010 =
-SQ02_0065_0020 =
-SQ02_0065_0030 =
-SQ02_0065_0040 =
-SQ02_0066_0010 =
-SQ02_0067_0010 =
-SQ02_0067_0020 =
-SQ02_0068_0010 =
-SQ02_0068_0020 =
-SQ02_0069_0010 =
-SQ02_0070_0010 =
-SQ02_0071_0010 =
-SQ02_0071_0020 =
-SQ02_0071_0030 =
-SQ02_0071_0040 =
-SQ02_0071_0050 =
-SQ02_0071_0060 =
-SQ02_0071_0070 =
-SQ02_0071_0080 =
-SQ02_0071_0090 =
-SQ02_0071_0100 =
-SQ02_0071_0110 =
-SQ02_0071_0120 =
-SQ02_0071_0130 =
-SQ02_0071_0140 =
-SQ02_0072_0010 =
-SQ02_0072_0020 =
-SQ02_0072_0030 =
-SQ02_0072_0040 =
-SQ02_0072_0050 =
-SQ02_0072_0060 =
-SQ02_0072_0070 =
-SQ02_0073_0010 =
-SQ02_0073_0020 =
-SQ02_0074_0010 =
-SQ02_0074_0011 =
-SQ02_0074_0012 =
-SQ02_0074_0020 =
-SQ02_0074_0021 =
-SQ02_0074_0022 =
-SQ02_0075_0010 =
-SQ02_0075_0020 =
-SQ02_0076_0010 =
-SQ02_0076_0020 =
-SQ02_0076_0030 =
-SQ02_0076_0040 =
-SQ02_0076_0050 =
-SQ02_0076_0060 =
-SQ02_0077_0010 =
-SQ02_0077_0011 =
-SQ02_0077_0012 =
-SQ02_0077_0020 =
-SQ02_0078_0010 =
-SQ02_0078_0011 =
-SQ02_0078_0012 =
-SQ02_0079_0010 =
-SQ02_0079_0011 =
-SQ02_0079_0012 =
-SQ02_0080_0010 =
-SQ02_0080_0011 =
-SQ02_0080_0012 =
-SQ02_0080_0020 =
-SQ02_0080_0021 =
-SQ02_0080_0022 =
-SQ02_0080_0030 =
-SQ02_0081_0010 =
-SQ02_0081_0011 =
-SQ02_0081_0012 =
-SQ02_0082_0010 =
-SQ02_0082_0011 =
-SQ02_0082_0012 =
-SQ02_0083_0010 =
-SQ02_0083_0011 =
-SQ02_0083_0012 =
-SQ02_0083_0020 =
-SQ02_0084_0010 =
-SQ02_0084_0011 =
-SQ02_0084_0012 =
-SQ02_0084_0020 =
-SQ02_0085_0010 =
-SQ02_0085_0011 =
-SQ02_0085_0012 =
-SQ02_0085_0020 =
-SQ02_0086_0010 =
-SQ02_0086_0011 =
-SQ02_0086_0012 =
-SQ02_0086_0020 =
-SQ02_0087_0010 =
-SQ02_0087_0011 =
-SQ02_0087_0012 =
-SQ02_0087_0020 =
-SQ02_0088_0010 =
-SQ02_0088_0011 =
-SQ02_0088_0012 =
-SQ02_0088_0020 =
-SQ02_0089_0010 =
-SQ02_0089_0011 =
-SQ02_0089_0012 =
-SQ02_0089_0020 =
-SQ02_0089_0021 =
-SQ02_0089_0022 =
-SQ02_0089_0050 =
-SQ02_0089_0051 =
-SQ02_0089_0052 =
-SQ02_0089_0060 =
-SQ02_0089_0061 =
-SQ02_0089_0062 =
-SQ02_0089_0070 =
-SQ02_0090_0010 =
-SQ02_0090_0011 =
-SQ02_0090_0012 =
-SQ02_0090_0020 =
-SQ02_0090_0021 =
-SQ02_0090_0022 =
-SQ02_0090_0050 =
-SQ02_0090_0051 =
-SQ02_0090_0052 =
-SQ02_0090_0060 =
-SQ02_0090_0061 =
-SQ02_0090_0062 =
-SQ02_0090_0070 =
-SQ02_0091_0010 =
-SQ02_0091_0011 =
-SQ02_0091_0012 =
-SQ02_0091_0020 =
-SQ02_0091_0021 =
-SQ02_0091_0022 =
-SQ02_0091_0022_00 =
-SQ02_0091_0050 =
-SQ02_0091_0051 =
-SQ02_0091_0052 =
-SQ02_0091_0060 =
-SQ02_0091_0061 =
-SQ02_0091_0062 =
-SQ02_0091_0070 =
-SQ02_0092_0010 =
-SQ02_0092_0011 =
-SQ02_0092_0012 =
-SQ02_0092_0020 =
-SQ02_0092_0021 =
-SQ02_0092_0022 =
-SQ02_0092_0050 =
-SQ02_0092_0051 =
-SQ02_0092_0052 =
-SQ02_0092_0060 =
-SQ02_0092_0061 =
-SQ02_0092_0062 =
-SQ02_0092_0070 =
-SQ02_0093_0010 =
-SQ02_0093_0011 =
-SQ02_0093_0012 =
-SQ02_0093_0020 =
-SQ02_0093_0021 =
-SQ02_0093_0022 =
-SQ02_0093_0040 =
-SQ02_0093_0041 =
-SQ02_0093_0042 =
-SQ02_0093_0050 =
-SQ02_0093_0051 =
-SQ02_0093_0052 =
-SQ02_0093_0060 =
-SQ02_0094_0010 =
-SQ02_0094_0011 =
-SQ02_0094_0012 =
-SQ02_0094_0020 =
-SQ02_0094_0021 =
-SQ02_0094_0022 =
-SQ02_0094_0050 =
-SQ02_0094_0060 =
-SQ02_0094_0061 =
-SQ02_0094_0062 =
-SQ02_0094_0070 =
-SQ02_0094_0071 =
-SQ02_0094_0072 =
-SQ02_0094_0080 =
-SQ02_0094_0081 =
-SQ02_0094_0082 =
-SQ02_0094_0090 =
-SQ02_0095_0010 =
-SQ02_0095_0011 =
-SQ02_0095_0012 =
-SQ02_0095_0020 =
-SQ02_0095_0021 =
-SQ02_0095_0022 =
-SQ02_0095_0050 =
-SQ02_0095_0051 =
-SQ02_0095_0052 =
-SQ02_0095_0060 =
-SQ02_0095_0061 =
-SQ02_0095_0062 =
-SQ02_0095_0070 =
-SQ02_0095_0071 =
-SQ02_0095_0072 =
-SQ02_0095_0080 =
-SQ02_0096_0010 =
-SQ02_0096_0011 =
-SQ02_0096_0012 =
-SQ02_0096_0020 =
-SQ02_0096_0021 =
-SQ02_0096_0022 =
-SQ02_0096_0040 =
-SQ02_0096_0041 =
-SQ02_0096_0042 =
-SQ02_0096_0050 =
-SQ02_0097_0010 =
-SQ02_0097_0011 =
-SQ02_0097_0012 =
-SQ02_0097_0020 =
-SQ02_0097_0021 =
-SQ02_0097_0022 =
-SQ02_0097_0050 =
-SQ02_0097_0051 =
-SQ02_0097_0052 =
-SQ02_0097_0060 =
-SQ02_0097_0061 =
-SQ02_0097_0062 =
-SQ02_0097_0070 =
-SQ02_0097_0071 =
-SQ02_0097_0072 =
-SQ02_0097_0080 =
-SQ02_0098_0010 =
-SQ02_0098_0011 =
-SQ02_0098_0012 =
-SQ02_0098_0020 =
-SQ02_0098_0021 =
-SQ02_0098_0021_00 =
-SQ02_0098_0022 =
-SQ02_0098_0022_00 =
-SQ02_0098_0050 =
-SQ02_0098_0051 =
-SQ02_0098_0052 =
-SQ02_0098_0060 =
-SQ02_0098_0061 =
-SQ02_0098_0062 =
-SQ02_0098_0070 =
-SQ02_0099_0010 =
-SQ02_0099_0011 =
-SQ02_0099_0012 =
-SQ02_0099_0020 =
-SQ02_0099_0021 =
-SQ02_0099_0022 =
-SQ02_0099_0022_00 =
-SQ02_0099_0040 =
-SQ02_0099_0041 =
-SQ02_0099_0042 =
-SQ02_0099_0050 =
-SQ02_0099_0051 =
-SQ02_0099_0052 =
-SQ02_0099_0060 =
-SQ02_0100_0010 =
-SQ02_0100_0011 =
-SQ02_0100_0012 =
-SQ02_0100_0020 =
-SQ02_0100_0021 =
-SQ02_0100_0022 =
-SQ02_0100_0040 =
-SQ02_0100_0050 =
-SQ02_0100_0051 =
-SQ02_0100_0052 =
-SQ02_0100_0060 =
+SQ02_0048_0012 = Conseguimos!|Derrotamos o parceiro de treino que o bombado falou!
+SQ02_0048_0020 = E então? Se bem me lembro, aquele homem disse que derrotar inimigos desenvolve os músculos...|Fez algum efeito?
+SQ02_0048_0021 = E então? Aquele homem disse que derrotar inimigos aumenta a força muscular. Sentiu alguma diferença?
+SQ02_0048_0022 = Aquele bombado disse que derrotar inimigos aumenta a força muscular, né...?|E aí? Sentiu alguma diferença?
+SQ02_0048_0030 = Acho que fez.<Voice=SC_PLYR_SQ02_0048_0030_A>|Não fez efeito.<Voice=SC_PLYR_SQ02_0048_0030_B>|Justiça!<Voice=SC_PLYR_SQ02_0048_0030_C>
+SQ02_0048_0031 = Senti, sim.<Voice=SC_PLYR_SQ02_0048_0031_A>|Não.<Voice=SC_PLYR_SQ02_0048_0031_B>
+SQ02_0048_0032 = Senti, sim.<Voice=SC_PLYR_SQ02_0048_0032_A>|Não.<Voice=SC_PLYR_SQ02_0048_0032_B>|Justiça!<Voice=SC_PLYR_SQ02_0048_0032_C>
+SQ02_0049_0010 = Hum? Maestro, não contes vantagem.|Pelo que vejo, não mudaste nada.|De musculatura, não tens nem sinal!
+SQ02_0049_0011 = Oh, fez efeito, é?|Se bem que, de aparência, não vejo diferença nenhuma.
+SQ02_0049_0012 = Nossa, fez efeito!|Olhando assim, não mudou nada, mas vai ver você ganhou uns músculos internos.
+SQ02_0049_0020 = Para começar, aquele inimigo era mole demais para ser chamado de parceiro de treino.|Com um oponente daqueles, músculos são algo que dificilmente...
+SQ02_0049_0021 = Para começar, aquele inimigo não ofereceu resistência suficiente para ser chamado de parceiro de treino. Com um desses, ganhar músculos é algo que dificilmente...
+SQ02_0049_0022 = Pra começar, aquele inimigo foi moleza demais pra ser chamado de parceiro de treino.|Pode derrotar um monte daqueles que hipertrofia não vai...
+SQ02_0049_0030 = ... Hum?
+SQ02_0049_0030_00 = HAHAHA! GUARDA ABERTAAAAAAAA!!
+SQ02_0049_0030_01 = ESSE DESCUIDO É FATAL! ESSA INGENUIDADE ATRAI A MORTE! PREPARE-SE!
+SQ02_0049_0031 = ... Hum?
+SQ02_0049_0032 = ... Hm?
+SQ02_0049_0040 = Mais um? Aí vem ele!!
+SQ02_0049_0041 = Mais um? Aí vem ele!
+SQ02_0049_0042 = <ruby=Mestre>Meu amo</ruby>, lá vem...!
+SQ02_0050_0010 = Hmm, não fez efeito?|Também, pudera. Continuas com esse corpo franzino de sempre. Chamar isso de musculoso seria difícil.
+SQ02_0050_0011 = Ah, não fez efeito?|De fato, de aparência não vejo diferença nenhuma.
+SQ02_0050_0012 = Ué, não fez efeito?|É mesmo, olhando assim, meu amo continua com o corpinho esbelto de sempre, né?
+SQ02_0050_0020 = Para começar, aquele inimigo era mole demais para ser chamado de parceiro de treino.|Com um oponente daqueles, músculos são algo que dificilmente...
+SQ02_0050_0021 = Para começar, aquele inimigo não ofereceu resistência suficiente para ser chamado de parceiro de treino. Com um desses, ganhar músculos é algo que dificilmente...
+SQ02_0050_0022 = Pra começar, aquele inimigo foi moleza demais pra ser chamado de parceiro de treino.|Pode derrotar um monte daqueles que hipertrofia não vai...
+SQ02_0050_0030 = ... Hum?
+SQ02_0050_0030_00 = HAHAHA! GUARDA ABERTAAAAAAAA!!
+SQ02_0050_0030_01 = ESSE DESCUIDO É FATAL! ESSA INGENUIDADE ATRAI A MORTE! PREPARE-SE!
+SQ02_0050_0031 = ... Hum?
+SQ02_0050_0032 = ... Hm?
+SQ02_0050_0040 = Mais um? Aí vem ele!!
+SQ02_0050_0041 = Mais um? Aí vem ele!
+SQ02_0050_0042 = <ruby=Mestre>Meu amo</ruby>, lá vem...!
+SQ02_0051_0010 = Umu. Vencemos, ainda que a custo.|Mas quem diria que sofreríamos um segundo ataque...
+SQ02_0051_0011 = Certo. Demos um jeito nele.|Mas não esperava que viesse um segundo ataque...
+SQ02_0051_0012 = Ufa, derrotamos o inimigo.|Mas vir outro logo em seguida...|Por essa eu não esperava.
+SQ02_0051_0020 = Um inimigo que surgiu|justo quando baixamos a guarda.<keywait>||Tenho a impressão de que era bem mais forte que o primeiro,|e sua hostilidade contra nós também era muito maior.<keywait>||Será que isso foi...
+SQ02_0051_0021 = Uma armadilha do Max?<Voice=SC_PLYR_SQ02_0051_0021_A>|O preço dos músculos?<Voice=SC_PLYR_SQ02_0051_0021_B>|Efeito colateral da Justiça?<Voice=SC_PLYR_SQ02_0051_0021_C>
+SQ02_0051_0022 = Uma armadilha do Max?<Voice=SC_PLYR_SQ02_0051_0022_A>|O preço dos músculos?<Voice=SC_PLYR_SQ02_0051_0022_B>|Efeito colateral da Proteeeína?<Voice=SC_PLYR_SQ02_0051_0022_C>
+SQ02_0051_0030 = Uma armadilha do Max?<Voice=SC_PLYR_SQ02_0051_0030_A>|O preço dos músculos?<Voice=SC_PLYR_SQ02_0051_0030_B>|Efeito colateral da proteína?<Voice=SC_PLYR_SQ02_0051_0030_C>
+SQ02_0052_0010 = Umu. Talvez fosse mesmo uma armadilha para tirar nossas vidas.
+SQ02_0052_0011 = Não dá para descartar que seja uma armadilha.|E digo isto também para mim mesmo: quem vive falando em justiça raramente presta.
+SQ02_0052_0012 = Armadilha? Acho bem possível, viu?|Justiça com músculos é uma mistura suspeita no nível MAX.|... MAX, sacou?
+SQ02_0053_0010 = Hum. Não entendi bem essa história de preço, mas isto talvez fosse uma armadilha para tirar nossas vidas.
+SQ02_0053_0011 = Hum? Não entendi bem essa história de preço, mas talvez isto fosse uma armadilha para nos matar.
+SQ02_0053_0012 = Hein? Não entendi direito essa história de preço, mas vai ver isso era uma armadilha pra matar a gente...!
+SQ02_0054_0010 = Maestro, é Proteeeína. Nada sei sobre efeitos colaterais, mas isto talvez fosse uma armadilha para tirar nossas vidas.
+SQ02_0054_0010_00 = Na Guerra do Santo Graal, todos os participantes são inimigos.|Não seria nada estranho se aquele homem tentasse dar cabo de nós.
+SQ02_0054_0011 = Hum? Não sei o que “Justiça” quer dizer neste caso, mas... talvez isto fosse uma armadilha para nos matar.
+SQ02_0054_0011_00 = Creio que você já entendeu, <honorific m=Mestre f=Mestra>, mas todos os participantes da Guerra do Santo Graal são inimigos. Não é de estranhar que armem para cima de nós.
+SQ02_0054_0012 = Proteeeína...? Ah, proteína!|Não entendo bem de efeitos colaterais, mas vai ver isso era uma armadilha pra matar a gente...!
+SQ02_0054_0012_00 = Acho que você já sabe, mas todos os participantes da Guerra do Santo Graal são rivais.|Por mais que fale em justiça, aquele ali também é inimigo.
+SQ02_0055_0010 = Além disso, aquele homem dos músculos, que só sabe gritar “Justiça”, já era para lá de suspeito.|Afinal, quem é ele...?
+SQ02_0055_0011 = <color=BLUE>Maximillian Butler</color>, não era?|O que será que aquele homem está tramando...?
+SQ02_0055_0012 = Ai, ai... O que será que tava tramando aquele sujeito que tem músculo até no cérebro?
+SQ02_0056_0010 = Seja como for, o treino acabou. Assim que voltarmos à base, vamos ter com o homem dos músculos.
+SQ02_0056_0011 = Enfim, o treino acabou.|Assim que voltarmos à igreja, vamos falar com o Max.
+SQ02_0056_0012 = Por enquanto, parece que o treino acabou.|Assim que a gente voltar pra igreja, vamos cobrar explicações daquele homem!
+SQ02_0057_0010 = Oh! Você concluiu o <ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby>?! Que bom ver você de volta em segurança!
+SQ02_0057_0020 = <color=BLUE>Max</color> diz isso com um sorriso de orelha a orelha.|Mas, na Arena, sofremos um segundo ataque de surpresa e corremos perigo.<keywait>||Será que aquilo não foi uma armadilha do <color=BLUE>Max</color>...?
+SQ02_0057_0030 = Que injustiça! Aquela surpresa e aquela dureza são justamente a verdadeira essência do <ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby>!!
+SQ02_0057_0040 = Só lutar contra o inimigo à sua frente não aumenta a força muscular nem o Poder de Justiça. Quer a prova? Sentiu alguma mudança no corpo?
+SQ02_0057_0050 = Não sei o que é Poder de Justiça. E também não dá para dizer|que minha força muscular tenha aumentado claramente.<keywait>||Mas talvez seja verdade que lutar apenas|contra o inimigo previsto não sirva como treino prático.<keywait>||De fato, valeu como treino de combate,|e acho que ganhei alguma experiência.
+SQ02_0057_0060 = Viu só?! Para começo de conversa, sou um homem que busca a Justiça e a espalha pelo mundo...
+SQ02_0057_0070 = Enganar você? Juro pelas minhas convicções que eu jamais faria uma coisa dessas!
+SQ02_0057_0080 = <color=BLUE>Max</color> abre um sorriso e mostra os dentes brancos.<keywait>||“Convicções”, é...?<keywait> Ele é a imagem perfeita do cara legal, e isso o torna suspeito demais, mas... acho que não está mentindo.
+SQ02_0057_0090 = Ao olhar para você, eu me lembro da <color=BLUE>Srta. Tohsaka</color>. Ela também é uma mulher de fortes convicções.
+SQ02_0057_0100 = Eu a conheço do mundo real. Você sabe da situação crítica que o mundo real enfrenta hoje?
+SQ02_0057_0110 = Mais ou menos.<Voice=SC_PLYR_SQ02_0057_0110_A>|Ouvi falar um pouco.<Voice=SC_PLYR_SQ02_0057_0110_B>|Não sei de nada.<Voice=SC_PLYR_SQ02_0057_0110_C>
+SQ02_0057_0120 = A <color=BLUE>Srta. Tohsaka</color> é uma mulher de grande talento que atua na resistência para derrubar a sociedade controlada pela Plutocracia da Europa Ocidental...
+SQ02_0057_0130 = Pessoas que tinham esquecido como viver por conta própria despertaram com as palavras e as ações dela e ganharam forças para seguir em frente.
+SQ02_0057_0140 = Acredito que o ideal dela seja a reconstrução do mundo pela força do povo.
+SQ02_0057_0150 = Ao que parece, a <color=BLUE>Srta. Tohsaka</color> tem uma forte convicção nisso.|... Embora seja diferente do mundo ideal que eu busco.
+SQ02_0057_0150_00 = O ideal do Max?<Voice=SC_PLYR_SQ02_0057_0150_00_A>|Que mundo é esse?<Voice=SC_PLYR_SQ02_0057_0150_00_B>
+SQ02_0057_0160 = O meu ideal é um mundo em que uma superpotência de poder militar incomparável lidere as outras nações com a sua Justiça!
+SQ02_0057_0170 = Tudo começou a dar errado quando uma organização obscura como a Plutocracia da Europa Ocidental ganhou um poder incompleto...
+SQ02_0057_0180 = Sim, tal como foi a minha pátria um dia.|Chegou a hora de trazer de volta um mundo sustentado pela justiça de uma superpotência!
+SQ02_0057_0190 = <color=BLUE>Max</color> fala ofegante, como se estivesse em êxtase.|Agora que lembro, ele disse que era militar da <ruby=Cyber Command Special Unit>unidade especial de combate digital</ruby> de certo país.<keywait>||Será que ele pretende conquistar o Santo Graal, que dizem realizar qualquer desejo,|e pedir que sua pátria recupere o antigo poder?
+SQ02_0057_0200 = Opa! Falei um pouco demais.|Também preciso me preparar para a minha própria Batalha Decisiva!
+SQ02_0057_0210 = Com isso, você concluiu o curso. Foi um belo <ruby=Justiça>treino</ruby>.|Aqui está a recompensa prometida!
+SQ02_0057_0220 = A propósito... Aquela minha Proteeeína especial que lhe dei no começo, você tomou direitinho?
+SQ02_0057_0220_00 = Tomei!<Voice=SC_PLYR_SQ02_0057_0220_00_A>|Não tomei.<Voice=SC_PLYR_SQ02_0057_0220_00_B>
+SQ02_0057_0220_01 = Oh! Isso é magnífico! Tenho uma ótima notícia para você, que está a caminho de se tornar fiel da Proteeeína!
+SQ02_0057_0220_02 = Oh... É uma pena. Mas não se preocupe!|Tenho uma ótima notícia justamente para você!
+SQ02_0057_0230 = É que, graças às minhas negociações incansáveis, a lendária <color=RED>Proteína MAX</color> já está à venda na loja!!
+SQ02_0057_0240 = Ela também vai ser útil nas suas próximas <ruby=batalhas>sessões de musculação</ruby>. Não deixe de conferir!
+SQ02_0058_0010 = Oh! Ouvi dizer que você foi vítima de veneno na Arena. Seu <ruby=corpo>músculo</ruby> já está bem?
+SQ02_0058_0020 = Graças a você, já está.<Voice=SC_PLYR_SQ02_0058_0020_A>|Ainda não muito...<Voice=SC_PLYR_SQ02_0058_0020_B>
+SQ02_0059_0010 = <ruby=Justiça>Esplêndido</ruby>! Que bom que você não caiu no meio do <ruby=caminho>músculo</ruby>. A luta está só começando!
+SQ02_0060_0010 = Oh, que lástima. Nada de musculação até o corpo se recuperar, então. Nessas horas, não force e deixe as fibras musculares descansarem também.
+SQ02_0061_0010 = Mudando de assunto! Por essa cara de satisfação, você concluiu o <ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby>, não foi?!
+SQ02_0061_0020 = <color=BLUE>Max</color> me diz isso com um sorriso de orelha a orelha. Mas, na Arena, sofremos um segundo ataque de surpresa e corremos perigo.<keywait>||Será que aquilo não foi uma armadilha do <color=BLUE>Max</color>...?
+SQ02_0061_0030 = Hmm! Que injustiça! Aquela surpresa e aquela dureza são justamente o que faz o <ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby>!!
+SQ02_0061_0040 = Só lutar contra o inimigo à sua frente não aumenta a força muscular nem o Poder de Justiça. Quer a prova? Sentiu alguma mudança no corpo?
+SQ02_0061_0050 = Não sei o que é Poder de Justiça. E também não dá para dizer|que minha força muscular tenha aumentado claramente.<keywait>||Mas talvez seja verdade que lutar apenas|contra o inimigo previsto não sirva como treino prático.<keywait>||De fato, valeu como treino de combate,|e acho que ganhei alguma experiência.
+SQ02_0061_0060 = Viu só?! Para começo de conversa, sou um homem que busca a Justiça e a espalha pelo mundo...
+SQ02_0061_0070 = Enganar você? Juro pelas minhas convicções que eu jamais faria uma coisa dessas!
+SQ02_0061_0080 = <color=BLUE>Max</color> abre um sorriso|e mostra os dentes brancos.<keywait>||Ele é a imagem perfeita do cara legal, e isso o torna suspeito demais,|mas... acho que não está mentindo.
+SQ02_0061_0090 = Ao olhar para você, eu me lembro da <color=BLUE>Srta. Tohsaka</color>.|... Eu a conheço do mundo real.
+SQ02_0061_0100 = Você sabe da situação crítica que o mundo real enfrenta hoje?
+SQ02_0061_0110 = Mais ou menos.<Voice=SC_PLYR_SQ02_0061_0110_A>|Ouvi falar um pouco.<Voice=SC_PLYR_SQ02_0061_0110_B>|Não sei de nada.<Voice=SC_PLYR_SQ02_0061_0110_C>
+SQ02_0061_0120 = A <color=BLUE>Srta. Tohsaka</color> é uma mulher de grande talento que atua na resistência para derrubar a sociedade controlada pela Plutocracia da Europa Ocidental...
+SQ02_0061_0130 = Pessoas que tinham esquecido como viver por conta própria despertaram com as palavras e as ações dela e ganharam forças para seguir em frente.
+SQ02_0061_0140 = Acredito que o ideal dela seja a reconstrução do mundo pela força do povo.
+SQ02_0061_0150 = À sua maneira, é uma ideia admirável, baseada em fortes convicções.|... Embora seja diferente do mundo ideal que eu busco.
+SQ02_0061_0150_00 = O ideal do Max?<Voice=SC_PLYR_SQ02_0061_0150_00_A>|Que mundo é esse?<Voice=SC_PLYR_SQ02_0061_0150_00_B>
+SQ02_0061_0160 = O meu ideal é um mundo em que uma superpotência de poder militar incomparável lidere as outras nações com a sua Justiça!
+SQ02_0061_0170 = Tudo começou a dar errado quando uma organização obscura como a Plutocracia da Europa Ocidental ganhou um poder incompleto...
+SQ02_0061_0180 = Sim, tal como foi a minha pátria um dia.|Chegou a hora de trazer de volta um mundo sustentado pela justiça de uma superpotência!
+SQ02_0061_0190 = <color=BLUE>Max</color> fala como se estivesse em êxtase.|Agora que lembro, ele disse que era militar da <ruby=Cyber Command Special Unit>unidade especial de combate digital</ruby> de certo país.<keywait>||Será que ele pretende conquistar o Santo Graal, que dizem realizar qualquer desejo,|e pedir que sua pátria recupere o antigo poder?
+SQ02_0061_0200 = Opa! Falei um pouco demais.|Também preciso me preparar para a minha própria Batalha Decisiva!
+SQ02_0061_0210 = Com isso, você concluiu o curso. Foi um belo <ruby=Justiça>treino</ruby>.|Aqui está a recompensa prometida!
+SQ02_0061_0220 = A propósito... Aquela minha Proteeeína especial que lhe dei no começo, você chegou a tomar?
+SQ02_0061_0220_00 = Tomei!<Voice=SC_PLYR_SQ02_0061_0220_00_A>|Não tomei.<Voice=SC_PLYR_SQ02_0061_0220_00_B>
+SQ02_0061_0220_01 = Oh! Isso é magnífico! Tenho uma ótima notícia para você, que está a caminho de se tornar fiel da Proteeeína!
+SQ02_0061_0220_02 = Oh... É uma pena. Mas não se preocupe!|Tenho uma ótima notícia justamente para você!
+SQ02_0061_0230 = É que, graças às minhas negociações incansáveis, a lendária <color=RED>Proteína MAX</color> já está à venda na loja!!
+SQ02_0061_0240 = Ela também vai ser útil nas suas próximas <ruby=batalhas>sessões de musculação</ruby>. Não deixe de conferir!
+SQ02_0062_0010 = Pelo visto, o pedido desta vez não era uma armadilha.
+SQ02_0062_0011 = Pelo visto, o pedido desta vez não era nenhuma armadilha.
+SQ02_0062_0012 = Ainda acho que ele enrolou a gente, mas tudo bem. Só desta vez, vou acreditar naquele bombado.
+SQ02_0062_0020 = Mas aquele homem não me inspira confiança. Justiça não é algo de que se fala. É algo que se faz.
+SQ02_0062_0021 = Mas conseguir que a loja passasse a vender proteína... A obsessão dele por músculos é das grandes.
+SQ02_0062_0022 = Mas fazer a loja vender proteína... Essa obsessão por músculos dá até medo.
+SQ02_0063_0010 = Antes de a Plutocracia da Europa Ocidental crescer além da conta, a minha pátria era uma nação da Justiça, que protegia a paz mundial.
+SQ02_0063_0020 = A minha pátria mantinha todos sob vigilância com seu poder militar esmagador e trazia paz e estabilidade ao mundo.
+SQ02_0063_0030 = Mas! Em algum momento, o equilíbrio mundial se desfez, e o meu país caiu à condição de nação de segunda categoria. Perdeu a hegemonia sobre o mundo.
+SQ02_0063_0040 = Ah! Que frustração!|Custe o que custar, vou devolver à minha pátria o antigo poder e trazer a Justiça ao mundo!
+SQ02_0063_0050 = Se quiser, conto com a sua colaboração também. Se tudo correr bem, a sua pátria vai poder entrar como um dos estados do meu país!
+SQ02_0064_0010 = Boas-vindas à loja! E então?|Seus músculos andam pedindo um pouco de ação ultimamente?
+SQ02_0064_0020 = É que, outro dia, apareceu um Mestre todo musculoso e me obrigou a encomendar uma bebida esquisita.
+SQ02_0064_0030 = Parecia tão ruim que misturei uma boa dose de garam masala. Se quiser, experimente!
+SQ02_0065_0010 = ...
+SQ02_0065_0020 = ... Ngh?!
+SQ02_0065_0030 = E-e-ei, você!|Não me diga que tá conseguindo me ver?!
+SQ02_0065_0040 = É, mais ou menos.<Voice=SC_PLYR_SQ02_0065_0040_A>|Meio apagado...<Voice=SC_PLYR_SQ02_0065_0040_B>|Não tô vendo, não.<Voice=SC_PLYR_SQ02_0065_0040_C>
+SQ02_0066_0010 = Ohh! Então vou te pagar a surpresa com outra surpresa. Falando assim, do nada, vai ser um choque, mas, na verdade, eu...
+SQ02_0067_0010 = Mentira! Se não tá me vendo, a minha voz é só uma alucinação sua, sabia?|Tudo bem pra você?! Hein?!
+SQ02_0067_0020 = Já que quer fazer de conta que não vê, tenho uma surpresa pra você. Falando assim, do nada, vai ser um choque, mas, na verdade, eu...
+SQ02_0068_0010 = ... sou um fantasma!!
+SQ02_0068_0020 = Imaginei...<Voice=SC_PLYR_SQ02_0068_0020_A>|É, dá pra ver através de você...<Voice=SC_PLYR_SQ02_0068_0020_B>|Aaaah! Um fantasma!!<Voice=SC_PLYR_SQ02_0068_0020_C>
+SQ02_0069_0010 = Você... tem mais calma do que eu pensava.|Já que a ficha demora a cair pra você, vou te contar a história da minha vida!!
+SQ02_0070_0010 = Você... sabe mesmo reagir, hein?|Nunca me senti tão realizado como fantasma.|Em agradecimento, vou te contar a história da minha vida!
+SQ02_0071_0010 = Não vou esconder: perdi todas as memórias de quando era vivo. Não me lembro de absolutamente nada do meu passado...
+SQ02_0071_0020 = Mas, mesmo nessa minha situação pra lá de instável, tem uma única coisa certa.|É isso aí: eu...
+SQ02_0071_0030 = ... fui um dos <ruby=Wizards>Magos</ruby> que participaram de uma Guerra do Santo Graal do passado!
+SQ02_0071_0040 = Acho que já ouvi em algum lugar|que esta Guerra do Santo Graal se repetiu inúmeras vezes.<keywait>||Se ele foi um <ruby=Wizard>Mago</ruby> do passado,|quer dizer que é um <color=RED><ruby=Senpai>veterano</ruby></color> meu.<keywait>||E, como ele também não tem memórias,|não posso negar que sinto uma leve afinidade com ele.
+SQ02_0071_0050 = Eu, que vaguei como fantasma na mais completa solidão, tenho um desejo que preciso realizar de qualquer jeito. É isso aí: eu...
+SQ02_0071_0060 = ... quero partir pro além agora mesmo!!!!
+SQ02_0071_0070 = <honorific m=A-ah, tá... f=A-ah, é mesmo...?><Voice=SC_PLYR_SQ02_0071_0070_A>|Boa sorte!<Voice=SC_PLYR_SQ02_0071_0070_B>|Então, com licença.<Voice=SC_PLYR_SQ02_0071_0070_C>
+SQ02_0071_0080 = Peraí, peraí!! Isso é jeito de reagir a um senpai que virou fantasma e vaga pela SE.RA.PH?! Hein?!
+SQ02_0071_0090 = É que eu tenho uma <color=RED>pendência</color> neste mundo.|Se eu resolver isso, com certeza consigo partir.|É isso aí: minha pendência é...
+SQ02_0071_0100 = ... ler até o fim um livro que deixei pela metade!!!!
+SQ02_0071_0110 = <honorific m=A-ah, tá... f=A-ah, é mesmo...?><Voice=SC_PLYR_SQ02_0071_0110_A>|Boa sorte!<Voice=SC_PLYR_SQ02_0071_0110_B>|Então, com licença.<Voice=SC_PLYR_SQ02_0071_0110_C>
+SQ02_0071_0120 = Peraí, peraí, peraí!! Isso é coisa que se diga pra um senpai que não consegue partir porque quer saber o fim do livro?! Hein?!
+SQ02_0071_0130 = Eu imploro! Fantasma não consegue acessar os terminais da biblioteca.|E pago uma recompensa à altura! Por isso...
+SQ02_0071_0140 = Será que você não procura na <color=RED>biblioteca</color> a minha pendência, o <color=RED>livro</color> que não consegui terminar de ler, e traz pra mim?
+SQ02_0072_0010 = Ohh! É assim que se fala!|Digna atitude de Mago kouhai. Fico te devendo essa!!
+SQ02_0072_0020 = Então vou descrever o livro que não consegui terminar de ler. Guarde bem na memória e traga ele da biblioteca pra mim...
+SQ02_0072_0030 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0072_0040 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0072_0050 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0072_0060 = Certo, a descrição é essa. Entendeu? Procure o livro com base nessas informações.|Se errar, vai ter que começar de novo, então cuidado!
+SQ02_0072_0070 = Então conto com você. Ache na biblioteca o livro que me prende a este mundo e traga aqui pra mim!
+SQ02_0073_0010 = Ei, ei, ei, ei!! Isso é resposta que se dê pra um senpai que não consegue partir e tá quase virando um espírito vingativo?! Hein?!
+SQ02_0073_0020 = Se bem que não posso te obrigar.|Se mudar de ideia, fale comigo de novo.|... Eu acredito em você, kouhai!!
+SQ02_0074_0010 = Não só Espíritos Heroicos, mas até fantasmas? Na SE.RA.PH, não há como sentir tédio.
+SQ02_0074_0011 = Um fantasma no espaço eletrônico...|Não há combinação mais improvável.
+SQ02_0074_0012 = No mundo virtual vale tudo, mas eu não esperava um fantasma metido a senpai.
+SQ02_0074_0020 = Como prêmio por me divertir, vamos dar a esse fantasma o descanso eterno.
+SQ02_0074_0021 = Bom, já aceitamos o pedido. Vamos garantir que o senpai parta em paz.
+SQ02_0074_0022 = Mas você aceitou o pedido como kouhai, né? Vamos ajudar o senpai perdido a partir em paz.
+SQ02_0075_0010 = Opa, opa! Mudou de ideia, né?!|Me ajuda a resolver essa pendência antes que eu vire um espírito vingativo!
+SQ02_0075_0020 = Eu imploro!! Será que você não procura na <color=RED>biblioteca</color> a minha pendência, o <color=RED>livro</color> que não consegui terminar de ler, e traz pra mim?
+SQ02_0076_0010 = Já foi até a biblioteca?|Vou repetir as informações de que você precisa pra achar “<color=RED>O planeta dos tubarões</color>”!
+SQ02_0076_0020 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0076_0030 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0076_0040 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0076_0050 = Certo, a descrição é essa. Entendeu? Procure o livro com base nessas informações.|Se errar, vai ter que começar de novo, então cuidado!
+SQ02_0076_0060 = Então conto com você. Ache na biblioteca o livro que me prende a este mundo e traga aqui pra mim!
+SQ02_0077_0010 = Aquele fantasma metido a veterano te pediu que procurasses um livro, não foi? O que fazemos? Vamos procurá-lo?
+SQ02_0077_0011 = <honorific m=Mestre f=Mestra>, o fantasma do <color=BLUE>Mago Senpai</color> lhe pediu que procurasse um livro, não foi? E então? Vamos procurar?
+SQ02_0077_0012 = <ruby=Mestre>Meu amo</ruby>, o fantasma do <color=BLUE>Mago Senpai</color> pediu pra você procurar um livro, não foi? E aí? Vamos procurar?
+SQ02_0077_0020 = Vamos procurar.<Voice=SC_PLYR_SQ02_0077_0020_A>|Deixa pra depois.<Voice=SC_PLYR_SQ02_0077_0020_B>
+SQ02_0078_0010 = Umu. Vamos procurar com base nas informações que o fantasma nos deu.
+SQ02_0078_0011 = Certo. Vamos achar esse livro com base nas informações que ele nos deu.
+SQ02_0078_0012 = Sim! Vamos achar o livro rapidinho com as informações que o Mago Senpaizão deu!
+SQ02_0079_0010 = Está bem. Então, quando tiveres vontade de procurar o livro do fantasma, voltamos aqui.
+SQ02_0079_0011 = Está bem. Então, quando tiver vontade de procurar o livro, voltamos aqui.
+SQ02_0079_0012 = Tá bom. Então, quando der vontade de procurar o livro, a gente volta aqui.
+SQ02_0080_0010 = Pois bem, Maestro.|Tenta recordar mais uma vez o que o fantasma disse sobre o livro.
+SQ02_0080_0011 = Então, <honorific m=Mestre f=Mestra>, tente se lembrar mais uma vez do que o <color=BLUE>Mago Senpai</color> disse sobre o livro.
+SQ02_0080_0012 = Então vamos lá, meu amo! Vamos relembrar o que o Mago Senpaizão disse sobre o livro.
+SQ02_0080_0020 = Primeiro, a <color=RED>época</color> em que o livro foi escrito.|Quando foi que o fantasma disse que o escreveram?
+SQ02_0080_0021 = Primeiro, a <color=RED>época</color> em que o livro foi escrito.|Quando foi que ele disse que o escreveram?
+SQ02_0080_0022 = Primeiro, a <color=RED>época</color> em que o livro foi escrito.|Quando foi mesmo que o Mago Senpaizão disse que escreveram?
+SQ02_0080_0030 = Antes do século XV.<Voice=SC_PLYR_SQ02_0080_0030_A>|Depois do século XV.<Voice=SC_PLYR_SQ02_0080_0030_B>
+SQ02_0081_0010 = Hum. Então vamos até a estante onde ele está.
+SQ02_0081_0011 = Certo. Então vamos até a estante onde ele está.
+SQ02_0081_0012 = Entendi. Então vamos lá pra estante onde ele tá!
+SQ02_0082_0010 = Hum. Então vamos até a estante onde ele está.
+SQ02_0082_0011 = Certo. Então vamos até a estante onde ele está.
+SQ02_0082_0012 = Entendi. Então vamos lá pra estante onde ele tá!
+SQ02_0083_0010 = Agora, a <color=RED>região</color>.|Onde foi que ele disse que o livro foi publicado?
+SQ02_0083_0011 = Agora, a <color=RED>região</color>.|Onde foi que ele disse que o livro foi publicado?
+SQ02_0083_0012 = Agora, a <color=RED>região</color>, né?|Onde foi mesmo que o livro foi publicado?
+SQ02_0083_0020 = Europa.<Voice=SC_PLYR_SQ02_0083_0020_A>|Ásia.<Voice=SC_PLYR_SQ02_0083_0020_B>
+SQ02_0084_0010 = Muito bem. Agora, a <color=RED>região</color>.|Onde foi que ele disse que o livro foi publicado?
+SQ02_0084_0011 = Certo. Agora, a <color=RED>região</color>.|Onde foi que ele disse que o livro foi publicado?
+SQ02_0084_0012 = Hum, hum. Então, agora, a <color=RED>região</color>, né?|Onde foi mesmo que o livro foi publicado?
+SQ02_0084_0020 = Europa.<Voice=SC_PLYR_SQ02_0084_0020_A>|Ásia.<Voice=SC_PLYR_SQ02_0084_0020_B>
+SQ02_0085_0010 = Umu, umu. Por último, o <color=RED>gênero</color> do livro.|O que foi que o fantasma disse?
+SQ02_0085_0011 = Hum. Por último, o <color=RED>gênero</color> do livro.|O que foi que o <color=BLUE>Mago Senpai</color> disse?
+SQ02_0085_0012 = Oba! Por último, o <color=RED>gênero</color> do livro, né?|O que foi mesmo que o Mago Senpaizão disse?
+SQ02_0085_0020 = Anotações.<Voice=SC_PLYR_SQ02_0085_0020_A>|Narrativa.<Voice=SC_PLYR_SQ02_0085_0020_B>|Livro técnico.<Voice=SC_PLYR_SQ02_0085_0020_C>|Carta.<Voice=SC_PLYR_SQ02_0085_0020_D>
+SQ02_0086_0010 = Umu, umu. Por último, o <color=RED>gênero</color> do livro.|O que foi que o fantasma disse?
+SQ02_0086_0011 = Hum. Por último, o <color=RED>gênero</color> do livro.|O que foi que o <color=BLUE>Mago Senpai</color> disse?
+SQ02_0086_0012 = Oba! Por último, o <color=RED>gênero</color> do livro, né?|O que foi mesmo que o Mago Senpaizão disse?
+SQ02_0086_0020 = Anotações.<Voice=SC_PLYR_SQ02_0086_0020_A>|Narrativa.<Voice=SC_PLYR_SQ02_0086_0020_B>|Livro técnico.<Voice=SC_PLYR_SQ02_0086_0020_C>|Carta.<Voice=SC_PLYR_SQ02_0086_0020_D>
+SQ02_0087_0010 = Umu, umu. Por último, o <color=RED>gênero</color> do livro.|O que foi que o fantasma disse?
+SQ02_0087_0011 = Hum. Por último, o <color=RED>gênero</color> do livro.|O que foi que o <color=BLUE>Mago Senpai</color> disse?
+SQ02_0087_0012 = Oba! Por último, o <color=RED>gênero</color> do livro, né?|O que foi mesmo que o Mago Senpaizão disse?
+SQ02_0087_0020 = Anotações.<Voice=SC_PLYR_SQ02_0087_0020_A>|Narrativa.<Voice=SC_PLYR_SQ02_0087_0020_B>|Livro técnico.<Voice=SC_PLYR_SQ02_0087_0020_C>|Carta.<Voice=SC_PLYR_SQ02_0087_0020_D>
+SQ02_0088_0010 = Umu, umu. Por último, o <color=RED>gênero</color> do livro.|O que foi que o fantasma disse?
+SQ02_0088_0011 = Hum. Por último, o <color=RED>gênero</color> do livro.|O que foi que o <color=BLUE>Mago Senpai</color> disse?
+SQ02_0088_0012 = Oba! Por último, o <color=RED>gênero</color> do livro, né?|O que foi mesmo que o Mago Senpaizão disse?
+SQ02_0088_0020 = Anotações.<Voice=SC_PLYR_SQ02_0088_0020_A>|Narrativa.<Voice=SC_PLYR_SQ02_0088_0020_B>|Livro técnico.<Voice=SC_PLYR_SQ02_0088_0020_C>|Carta.<Voice=SC_PLYR_SQ02_0088_0020_D>
+SQ02_0089_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0089_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0089_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0089_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0089_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0089_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0089_0050 = ... Ora. A história da humanidade teve mesmo imperadores terríveis.|Ainda que, se os cidadãos se alegram, eu não veja mal nenhum...
+SQ02_0089_0051 = São as memórias de um senador da Roma antiga?|Ele foi registrando no papel tudo o que pensava e não podia dizer em voz alta.
+SQ02_0089_0052 = Hmm... Não poder dar a opinião na cara e só conseguir escrever memórias escondendo o nome...|O imperador devia ser de dar medo, né?
+SQ02_0089_0060 = ... Pois bem. Se achas que é este mesmo, vamos levá-lo direto ao fantasma?
+SQ02_0089_0061 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0089_0062 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0089_0070 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0089_0070_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0089_0070_B>
+SQ02_0090_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0090_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0090_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0090_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0090_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0090_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0090_0050 = Hum. Mesmo tanto tempo depois, a política e a religião seguem em perfeita lua de mel?|Esse tal Grande Colapso também me intriga...
+SQ02_0090_0051 = Hum, é um relato interessante, mas, se nos aprofundarmos aqui, podemos perder tempo demais. Por ora... é melhor não ir mais fundo.
+SQ02_0090_0052 = “Grande Colapso” não soa nada tranquilo...|Por enquanto, vamos deixar passar. Sei lá, algo me diz que é melhor.
+SQ02_0090_0060 = Pois bem. Se achas que é este mesmo, vamos levá-lo já ao fantasma?
+SQ02_0090_0061 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0090_0062 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0090_0070 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0090_0070_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0090_0070_B>
+SQ02_0091_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0091_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0091_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0091_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0091_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0091_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0091_0022_00 = Sabia, <ruby=Mestre>meu amo</ruby>? Entre os onmyouji, quanto mais bonito o rosto, pior o caráter.
+SQ02_0091_0050 = Oh. Uma beleza capaz de arrancar gritos?|Devia ter um rosto que ficaria esplêndido numa escultura.
+SQ02_0091_0051 = Chamar os outros homens de bonecos já é demais...|Mas um homem de beleza mais rara que um monstro? Queria ver esse rosto ao menos uma vez.
+SQ02_0091_0052 = Ou seja: esse onmyouji tem um caráter péssimo, sem sombra de dúvida.|Isso eu digo com toda a certeza. Ô se digo.
+SQ02_0091_0060 = ... Pois bem. Se achas que é este mesmo, vamos levá-lo já ao fantasma?
+SQ02_0091_0061 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0091_0062 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0091_0070 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0091_0070_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0091_0070_B>
+SQ02_0092_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0092_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0092_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0092_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0092_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0092_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0092_0050 = ... Oh. Aqui se fala da SE.RA.PH. Será que o autor deste diário foi um Mestre que participou da Guerra do Santo Graal?
+SQ02_0092_0051 = Oh. Aqui se menciona a SE.RA.PH. Não me diga que o autor deste diário foi um Mestre que participou da Guerra do Santo Graal?
+SQ02_0092_0052 = Olha só! Tá escrito SE.RA.PH aqui. Será que quem escreveu este diário também participou da Guerra do Santo Graal?
+SQ02_0092_0060 = Uma coisa ou outra me intriga, mas...|Se achas que é este mesmo, vamos levá-lo já ao fantasma?
+SQ02_0092_0061 = Há uns trechos um tanto estranhos, mas... Se acha que é este mesmo, vamos levá-lo ao <color=BLUE>Mago Senpai</color>?
+SQ02_0092_0062 = Tem umas partes que me deixaram com a pulga atrás da orelha, mas... Se você acha que é esse mesmo, vamos levar pro Mago Senpaizão?
+SQ02_0092_0070 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0092_0070_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0092_0070_B>
+SQ02_0093_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0093_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0093_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0093_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0093_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0093_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0093_0040 = Hum? É um livro para crianças?|Ora, é óbvio que primeiro se joga e depois se acerta!|Não faço ideia do que ele quer dizer.
+SQ02_0093_0041 = Uma lança que inverte causa e efeito, então? Parece uma história que já ouvi em algum lugar...|É uma arma incômoda. Se possível, não quero enfrentá-la.
+SQ02_0093_0042 = Entendi. Inversão de causa e efeito... ou será volta no tempo? A feitiçaria da Era dos Deuses tá mesmo em outro nível, né?
+SQ02_0093_0050 = Bem, não importa. Se achas que é este mesmo, vamos levá-lo já ao fantasma?
+SQ02_0093_0051 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0093_0052 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0093_0060 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0093_0060_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0093_0060_B>
+SQ02_0094_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0094_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0094_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0094_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0094_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0094_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0094_0050 = O quê?! O que acontece com o Star Fighter Man depois disso?! E que antiga civilização é essa, afinal...?
+SQ02_0094_0060 = A Moon Cell deve ter o registro de todos os livros. Então a versão anterior à censura há de estar em algum lugar...
+SQ02_0094_0061 = Hum. Deixando de lado o conteúdo do livro, a censura da Plutocracia da Europa Ocidental me intriga.
+SQ02_0094_0062 = Nossa, cortar conteúdo por censura só deixa tudo mais suspeito! Tanto o que tinha no livro quanto essa tal Plutocracia da Europa Ocidental.
+SQ02_0094_0070 = ... Foi o que pensei, mas não importa. Nem é uma história que me deixe tão curiosa pela continuação. As peças que eu escrevi são muito mais divertidas.
+SQ02_0094_0071 = Se impõem restrições até ao conteúdo de obras de ficção, devem estar com os nervos à flor da pele. O que será que querem tanto esconder?
+SQ02_0094_0072 = Ficar checando e controlando até o conteúdo de cada livro...|Que sociedade vigiada é essa, gente?!
+SQ02_0094_0080 = E então? Se achas que o livro é este mesmo, vamos levá-lo já ao fantasma?
+SQ02_0094_0081 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0094_0082 = ... Enfim, deixando esse assunto de lado: se você acha que é esse mesmo, vamos levar pro Mago Senpaizão?
+SQ02_0094_0090 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0094_0090_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0094_0090_B>
+SQ02_0095_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0095_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0095_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0095_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0095_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0095_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0095_0050 = Ora, ora. É uma história que diz que há na Lua pessoas com poderes misteriosos?
+SQ02_0095_0051 = Oh, um trecho de “O Conto do Cortador de Bambu”?|Pelo que ouvi, essa história escrita no Japão é uma das obras de ficção científica mais antigas do mundo.
+SQ02_0095_0052 = Ah, essa história eu também conheço!|A princesa Kaguya exige uns presentes absurdos dos pretendentes.
+SQ02_0095_0060 = Hmm? Será que essa princesa Kaguya é um Servo?!|Não, mas, porém... Hum...
+SQ02_0095_0061 = Pelo visto, a Lua desperta o interesse dos seres humanos e é vista como algo misterioso desde tempos remotos.
+SQ02_0095_0062 = Não tem como não ter pena dos moços que ouviram essas exigências. Ah, e pode ficar sem medo: eu, recebendo amor, já fico bem satisfeita!
+SQ02_0095_0070 = Bem, agora não importa. Se achas que o livro é este mesmo, vamos levá-lo já ao fantasma?
+SQ02_0095_0071 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0095_0072 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0095_0080 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0095_0080_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0095_0080_B>
+SQ02_0096_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0096_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0096_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0096_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0096_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0096_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0096_0040 = E então, que tal? Se achas que o livro é este mesmo, vamos levá-lo já ao fantasma?
+SQ02_0096_0041 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0096_0042 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0096_0050 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0096_0050_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0096_0050_B>
+SQ02_0097_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0097_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0097_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0097_0020 = Entendo. Então esse é o livro que atende às condições. Por que não verificas logo o conteúdo?
+SQ02_0097_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0097_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0097_0050 = Hum. Será que esse mundo de ilusões não é a SE.RA.PH?
+SQ02_0097_0051 = Oh. Um mundo de ilusões em que se entra convertendo a alma em Spiritrons? Talvez estejam falando da SE.RA.PH.
+SQ02_0097_0052 = Hum, hum. Conversão da alma em Spiritrons, é?|Então esse tal mundo de ilusões só pode ser a SE.RA.PH, né?
+SQ02_0097_0060 = Se for assim, quer dizer que a Moon Cell já atrai Mestres para a <ruby=aqui>SE.RA.PH</ruby> há muito tempo...
+SQ02_0097_0061 = Se for assim, quer dizer que a Moon Cell já realizava a Guerra do Santo Graal há muito tempo...
+SQ02_0097_0062 = Se for isso, então faz um tempão que a existência da SE.RA.PH vem sendo contada como lenda, né?
+SQ02_0097_0070 = Bem, agora não importa. Se achas que o livro é este mesmo, vamos levá-lo já ao fantasma?
+SQ02_0097_0071 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0097_0072 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0097_0080 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0097_0080_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0097_0080_B>
+SQ02_0098_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0098_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0098_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0098_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0098_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0098_0021_00 = É difícil equilibrar liberdade e controle.|Afinal, cada pessoa busca uma coisa diferente.
+SQ02_0098_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0098_0022_00 = Uma sociedade controlada, mas estável, ou uma livre, mas perigosa? Se eu tivesse que escolher uma das duas...|Hmm, que dúvida cruel.
+SQ02_0098_0050 = É o que dizem: não se pode agradar a todos.|Ora... Em qualquer época, “governar” nunca é tarefa simples.
+SQ02_0098_0051 = Quando o equilíbrio se desfaz, as pessoas brigam e tomam umas das outras. A humanidade repete esse jogo de equilíbrio há dezenas de milhares de anos.
+SQ02_0098_0052 = Ah, mas eu, estando com meu amo, topo qualquer tipo de sociedade!
+SQ02_0098_0060 = ... Pois bem. Achas que o livro é este mesmo? Vamos levá-lo já ao fantasma?
+SQ02_0098_0061 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0098_0062 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0098_0070 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0098_0070_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0098_0070_B>
+SQ02_0099_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0099_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0099_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0099_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0099_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0099_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0099_0022_00 = Você gosta desse tipo de arma, meu amo?|Eu luto no mais tradicional estilo de maga, mas...
+SQ02_0099_0040 = Oh. Uma arma do Oriente?|Talvez não seja má ideia bailar, de vez em quando, com algo que não seja uma espada.
+SQ02_0099_0041 = Entendo, um guia ilustrado de armas.|Em qualquer época, as grandes armas parecem ter o poder de fascinar as pessoas.
+SQ02_0099_0042 = ... se você quiser, eu mudo de classe e viro a Raposa Lancer, que gira uma lança gigantesca por aí!|É só pedir, tá?
+SQ02_0099_0050 = ... E então? Achas que o livro é este mesmo? Vamos levá-lo já ao fantasma?
+SQ02_0099_0051 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0099_0052 = ... Bom, brincadeiras à parte: se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0099_0060 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0099_0060_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0099_0060_B>
+SQ02_0100_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0100_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0100_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0100_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0100_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0100_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0100_0040 = Oh. Parece que o auge da beleza que o ser humano busca é mesmo o próprio ser humano.
+SQ02_0100_0050 = E então, Maestro? Qual deles é mais do teu agrado?
+SQ02_0100_0051 = O que foi? Está olhando com tanta atenção...|Tem interesse em corpos nus?
+SQ02_0100_0052 = E-ei, <ruby=Mestre>meu amo</ruby>?! Que coisa é essa que você tá olhando?! E logo com a sua companheira aqui do lado!
+SQ02_0100_0060 = ... Não, nem precisas responder. Com uma <ruby=Vênus>deusa da beleza</ruby> como eu ao teu lado, não deves ter vontade de escolher ninguém de um livro!
 SQ02_0100_0061 =
-SQ02_0100_0062 =
-SQ02_0100_0070 =
-SQ02_0100_0071 =
-SQ02_0100_0072 =
-SQ02_0100_0080 =
-SQ02_0101_0010 =
-SQ02_0101_0011 =
-SQ02_0101_0012 =
-SQ02_0101_0020 =
-SQ02_0101_0021 =
-SQ02_0101_0022 =
-SQ02_0101_0050 =
-SQ02_0101_0051 =
-SQ02_0101_0052 =
-SQ02_0101_0060 =
-SQ02_0101_0061 =
-SQ02_0101_0062 =
-SQ02_0101_0070 =
-SQ02_0101_0071 =
-SQ02_0101_0072 =
-SQ02_0101_0080 =
-SQ02_0102_0010 =
-SQ02_0102_0011 =
-SQ02_0102_0012 =
-SQ02_0102_0020 =
-SQ02_0102_0021 =
-SQ02_0102_0022 =
-SQ02_0102_0060 =
-SQ02_0102_0061 =
-SQ02_0102_0062 =
-SQ02_0102_0070 =
-SQ02_0102_0071 =
-SQ02_0102_0072 =
-SQ02_0102_0080 =
-SQ02_0102_0081 =
-SQ02_0102_0082 =
-SQ02_0102_0090 =
-SQ02_0103_0010 =
-SQ02_0103_0011 =
-SQ02_0103_0012 =
-SQ02_0103_0020 =
-SQ02_0103_0021 =
-SQ02_0103_0022 =
-SQ02_0103_0040 =
-SQ02_0103_0041 =
-SQ02_0103_0042 =
-SQ02_0103_0050 =
-SQ02_0103_0051 =
-SQ02_0103_0052 =
-SQ02_0103_0060 =
-SQ02_0103_0061 =
-SQ02_0103_0062 =
-SQ02_0103_0070 =
-SQ02_0104_0010 =
-SQ02_0104_0011 =
-SQ02_0104_0012 =
-SQ02_0104_0020 =
-SQ02_0104_0021 =
-SQ02_0104_0022 =
-SQ02_0104_0040 =
-SQ02_0104_0041 =
-SQ02_0104_0042 =
-SQ02_0104_0050 =
-SQ02_0104_0051 =
-SQ02_0104_0052 =
-SQ02_0104_0060 =
-SQ02_0105_0010 =
-SQ02_0105_0011 =
-SQ02_0105_0012 =
-SQ02_0107_0010 =
-SQ02_0107_0011 =
-SQ02_0107_0012 =
-SQ02_0108_0010 =
-SQ02_0108_0011 =
-SQ02_0108_0012 =
-SQ02_0109_0010 =
-SQ02_0109_0011 =
-SQ02_0109_0012 =
-SQ02_0110_0010 =
-SQ02_0110_0011 =
-SQ02_0110_0012 =
-SQ02_0110_0020 =
-SQ02_0111_0010 =
-SQ02_0111_0020 =
-SQ02_0111_0030 =
-SQ02_0111_0040 =
-SQ02_0111_0050 =
-SQ02_0111_0060 =
-SQ02_0111_0070 =
-SQ02_0112_0010 =
-SQ02_0112_0020 =
-SQ02_0112_0030 =
-SQ02_0112_0040 =
-SQ02_0112_0050 =
-SQ02_0112_0060 =
-SQ02_0112_0070 =
-SQ02_0113_0010 =
-SQ02_0113_0020 =
-SQ02_0113_0030 =
-SQ02_0113_0040 =
-SQ02_0113_0050 =
-SQ02_0113_0060 =
-SQ02_0113_0070 =
-SQ02_0114_0010 =
-SQ02_0114_0020 =
-SQ02_0114_0030 =
-SQ02_0114_0040 =
-SQ02_0114_0050 =
-SQ02_0114_0060 =
-SQ02_0114_0070 =
-SQ02_0115_0010 =
-SQ02_0115_0020 =
-SQ02_0115_0030 =
-SQ02_0115_0040 =
-SQ02_0115_0050 =
-SQ02_0115_0060 =
-SQ02_0115_0070 =
-SQ02_0116_0010 =
-SQ02_0116_0020 =
-SQ02_0116_0030 =
-SQ02_0116_0040 =
-SQ02_0116_0050 =
-SQ02_0116_0060 =
-SQ02_0116_0070 =
-SQ02_0117_0010 =
-SQ02_0117_0020 =
-SQ02_0117_0030 =
-SQ02_0117_0040 =
-SQ02_0117_0050 =
-SQ02_0117_0060 =
-SQ02_0117_0070 =
-SQ02_0119_0010 =
-SQ02_0119_0020 =
-SQ02_0119_0030 =
-SQ02_0119_0040 =
-SQ02_0119_0050 =
-SQ02_0119_0060 =
-SQ02_0119_0070 =
-SQ02_0119_0080 =
-SQ02_0121_0010 =
-SQ02_0121_0020 =
-SQ02_0121_0030 =
-SQ02_0122_0010 =
-SQ02_0122_0020 =
-SQ02_0122_0030 =
-SQ02_0122_0040 =
-SQ02_0122_0050 =
-SQ02_0122_0060 =
-SQ02_0122_0070 =
-SQ02_0122_0080 =
-SQ02_0122_0090 =
-SQ02_0122_0100 =
-SQ02_0122_0110 =
-SQ02_0122_0120 =
-SQ02_0122_0130 =
-SQ02_0123_0010 =
-SQ02_0123_0020 =
-SQ02_0123_0030 =
-SQ02_0124_0010 =
-SQ02_0124_0020 =
-SQ02_0124_0030 =
-SQ02_0125_0010 =
-SQ02_0125_0020 =
-SQ02_0125_0030 =
-SQ02_0125_0040 =
-SQ02_0125_0050 =
-SQ02_0125_0090 =
-SQ02_0125_0100 =
-SQ02_0125_0110 =
-SQ02_0125_0120 =
-SQ02_0125_0130 =
-SQ02_0125_0140 =
-SQ02_0125_0150 =
-SQ02_0125_0160 =
-SQ02_0125_0170 =
-SQ02_0126_0010 =
-SQ02_0126_0020 =
-SQ02_0126_0030 =
-SQ02_0126_0040 =
-SQ02_0126_0050 =
-SQ02_0126_0060 =
-SQ02_0126_0070 =
-SQ02_0126_0080 =
-SQ02_0127_0010 =
-SQ02_0127_0011 =
-SQ02_0127_0012 =
-SQ02_0127_0020 =
-SQ02_0127_0021 =
-SQ02_0127_0022 =
-SQ02_0128_0010 =
-SQ02_0128_0020 =
-SQ02_0128_0030 =
-SQ02_0128_0040 =
+SQ02_0100_0062 = ... Mas eu também fiquei um pouquinho interessada.|Quando meu amo terminar de apreciar com toda a calma, depois pode passar pra m...
+SQ02_0100_0070 = ... Pois bem. Achas que o livro é este mesmo? Vamos levá-lo já ao fantasma?
+SQ02_0100_0071 = ... É o que eu gostaria de dizer, mas o tempo é limitado. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0100_0072 = ... Brincadeira, claro.|Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0100_0080 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0100_0080_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0100_0080_B>
+SQ02_0101_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0101_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0101_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0101_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0101_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0101_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0101_0050 = Hum. Na condição de Servo, que não possui corpo físico, digo que alma e corpo são coisas claramente distintas.
+SQ02_0101_0051 = Entendo. Uma pesquisa sobre a alma, então?|Quem participa da Guerra do Santo Graal converte a alma em Spiritrons e a separa do corpo para vir até aqui...
+SQ02_0101_0052 = Não sei o que é nem onde fica a “Caverna do Gigante”, mas quem escreveu isto errou de destino.
+SQ02_0101_0060 = Mesmo sem corpo, o que faz com que eu seja eu é esta alma nobre!
+SQ02_0101_0061 = Ou seja, a hipótese do mago que escreveu estas anotações estava certa.
+SQ02_0101_0062 = Se queria separar o corpo da alma, não era pra esse lugar misterioso que tinha que ir, e sim pra SE.RA.PH.
+SQ02_0101_0070 = ... Pois bem. Isso me parece mais um monte de anotações do que um livro... Vamos levá-lo já ao fantasma?
+SQ02_0101_0071 = Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0101_0072 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0101_0080 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0101_0080_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0101_0080_B>
+SQ02_0102_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0102_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0102_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0102_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0102_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0102_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0102_0060 = Hum. Um povo faminto que, encurralado, comete crimes...|O ser humano não muda, seja qual for a época.
+SQ02_0102_0061 = ... As palavras deste pobre garoto estão certas.|Se um herói representasse a “verdadeira justiça”, deveria salvar tanto a vítima quanto o agressor.
+SQ02_0102_0062 = Hmm... Eu tenho pena, mas não dá pra dizer que um assaltante não tem culpa.
+SQ02_0102_0070 = Este também é um crime de quem governa. O imperador dessa época devia fazer uma política mais sincera.
+SQ02_0102_0071 = Quem compara as coisas e descarta uma delas está longe de ser um herói.
+SQ02_0102_0072 = Na hora do aperto, o jeito é apelar pros deuses. Essa é a melhor solução... Até parece, né? Por mais que se reze, a barriga não enche.
+SQ02_0102_0080 = ... Pois bem. Isso me parece mais um monte de anotações do que um livro... Vamos levá-lo já ao fantasma?
+SQ02_0102_0081 = ... Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0102_0082 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0102_0090 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0102_0090_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0102_0090_B>
+SQ02_0103_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0103_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0103_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0103_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0103_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0103_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0103_0040 = Hum... Existem versos que nem mesmo eu, que posso dizer que domino a arte da poesia, sou capaz de compreender.
+SQ02_0103_0041 = Uma carta provavelmente escrita no calor do momento, lida por completos desconhecidos. Que azar o do homem que escreveu isto.
+SQ02_0103_0042 = Hmm... Não sei se é apaixonado, se é original ou se dá medo mesmo...
+SQ02_0103_0050 = Muito bom! Que esplêndida obscuridade!|Isso também há de ser uma forma de arte!
+SQ02_0103_0051 = Todo mundo tem um ou dois episódios do passado que prefere esconder. Vamos fazer o favor de esquecer esta carta.
+SQ02_0103_0052 = Bom, pelo menos dá pra sentir direitinho a vontade enorme de expressar o que sente com as próprias palavras.
+SQ02_0103_0060 = ... Pois bem. Isso me parece mais um monte de anotações do que um livro... Vamos levá-lo já ao fantasma?
+SQ02_0103_0061 = ... Pois bem. Isso parece mais um monte de anotações do que um livro... Vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0103_0062 = Bom, bom! Isso tá mais pra um monte de anotações do que pra livro, mas... vamos levar direto pro Mago Senpaizão?
+SQ02_0103_0070 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0103_0070_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0103_0070_B>
+SQ02_0104_0010 = Muito bem. Com essas informações, vamos procurar o livro que o fantasma deseja.
+SQ02_0104_0011 = Já temos todas as informações. Com base nelas, vamos procurar um livro que se encaixe.
+SQ02_0104_0012 = Já temos todas as informações, né?|Então vamos logo procurar um livro que tenha cara de ser esse!
+SQ02_0104_0020 = Entendo. Então esse é o livro que atende às condições. E o que há nele...?
+SQ02_0104_0021 = Entendo. Então esse é o livro que atende às condições. Que tal verificar o conteúdo?
+SQ02_0104_0022 = Ohh! Então esse é o livro que atende às condições, né? Vamos dar uma olhada no que tem dentro?
+SQ02_0104_0040 = Hum. Não sei por quê, mas este texto me traz uma certa nostalgia.
+SQ02_0104_0041 = Hm... Este estilo e este conteúdo me são familiares. Francamente, que laço estranho eu tenho com aquele homem.
+SQ02_0104_0042 = Hmm... Por que será?|De repente, me deu uma vontade de tomar sopa de missô com alga wakame...
+SQ02_0104_0050 = ... Pois bem. Isso me parece mais um monte de anotações do que um livro... Vamos levá-lo direto ao fantasma?
+SQ02_0104_0051 = ... Pois bem. Se acha que é este mesmo, vamos levá-lo direto ao <color=BLUE>Mago Senpai</color>?
+SQ02_0104_0052 = Bom, bom! Se você acha que é esse mesmo, vamos levar direto pro Mago Senpaizão?
+SQ02_0104_0060 = Sim, vamos entregar.<Voice=SC_PLYR_SQ02_0104_0060_A>|Não, vamos procurar de novo.<Voice=SC_PLYR_SQ02_0104_0060_B>
+SQ02_0105_0010 = Umu. Nesse caso, vamos sem demora...
+SQ02_0105_0011 = Entendido. Nesse caso, vamos logo...
+SQ02_0105_0012 = Tá bom! Então vamos logo...
+SQ02_0107_0010 = Umu. Nesse caso, vamos sem demora...
+SQ02_0107_0011 = Entendido. Nesse caso, vamos logo...
+SQ02_0107_0012 = Tá bom! Então vamos logo...
+SQ02_0108_0010 = Umu. Nesse caso, vamos sem demora...
+SQ02_0108_0011 = Entendido. Nesse caso, vamos logo...
+SQ02_0108_0012 = Tá bom! Então vamos logo...
+SQ02_0109_0010 = Está bem. Então vamos procurar o livro mais uma vez...
+SQ02_0109_0011 = Está bem. Então vamos procurar o livro de novo...
+SQ02_0109_0012 = Opa, é mesmo? Então vamos procurar o livro de novo...
+SQ02_0110_0010 = Primeiro, a <color=RED>época</color> em que o livro foi escrito.|Quando foi que o fantasma disse que o escreveram?
+SQ02_0110_0011 = Primeiro, a <color=RED>época</color> em que o livro foi escrito.|Quando foi que o <color=BLUE>Mago Senpai</color> disse que o escreveram?
+SQ02_0110_0012 = Primeiro, a <color=RED>época</color> em que o livro foi escrito.|Quando foi mesmo que o Mago Senpaizão disse que escreveram?
+SQ02_0110_0020 = Antes do século XV.<Voice=SC_PLYR_SQ02_0110_0020_A>|Depois do século XV.<Voice=SC_PLYR_SQ02_0110_0020_B>
+SQ02_0111_0010 = Ohh! Você trouxe o livro que eu pedi, né?!|Deixa eu ver, deixa eu ver...
+SQ02_0111_0020 = ... Não é esse! Não é o livro que eu queria ler!|Assim não dá, kouhai!!
+SQ02_0111_0030 = Olha só, vou descrever o livro mais uma vez.|Presta atenção!
+SQ02_0111_0040 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0111_0050 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0111_0060 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0111_0070 = Certo, as informações são essas. Procure o livro na biblioteca com base nelas e traga aqui pra mim!
+SQ02_0112_0010 = Uohhh! Agora sim, sem erro, você trouxe o livro que eu pedi, né?!|Deixa eu ver, deixa eu ver...
+SQ02_0112_0020 = ... Não é esse!|Esse também não é “<color=RED>O planeta dos tubarões</color>”!|Ei, ei! Se liga, kouhai!!
+SQ02_0112_0030 = Desta vez, guarde bem na memória as informações do livro. Entendeu? Presta atenção, hein...
+SQ02_0112_0040 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0112_0050 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0112_0060 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0112_0070 = Certo, as informações são essas. Procure o livro na biblioteca com base nelas e, da próxima vez, me traga o certo!
+SQ02_0113_0010 = Uohhh! Agora sim, sem erro, você trouxe o livro que eu pedi, né?!|Deixa eu ver, deixa eu ver...
+SQ02_0113_0020 = ... Não é esse!|Esse também não é “<color=RED>O planeta dos tubarões</color>”!|Ei, ei! Se liga, kouhai!!
+SQ02_0113_0030 = Desta vez, guarde bem na memória as informações do livro. Entendeu? Presta atenção, hein...
+SQ02_0113_0040 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0113_0050 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0113_0060 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0113_0070 = Certo, as informações são essas. Procure o livro na biblioteca com base nelas e, da próxima vez, me traga o certo!
+SQ02_0114_0010 = Uohhh! Agora sim, sem erro, você trouxe o livro que eu pedi, né?!|Deixa eu ver, deixa eu ver...
+SQ02_0114_0020 = ... Não é esse!|Esse também não é o livro que eu não terminei de ler! Ei, ei, kouhai! Se liga!!
+SQ02_0114_0030 = Desta vez, guarde bem na memória as informações do livro. Entendeu? Presta atenção, hein...
+SQ02_0114_0040 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0114_0050 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0114_0060 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0114_0070 = Certo, as informações são essas. Procure o livro na biblioteca com base nelas e, da próxima vez, me traga o certo!
+SQ02_0115_0010 = Uhuuuuul! Desta vez, sem nenhum deslize, você achou “<color=RED>O planeta dos tubarões</color>”, né?|Então mostra logo...
+SQ02_0115_0020 = ... Não é esse!|Esse também não é o livro que eu não terminei de ler! Ei, ei, kouhai! Se liga!!
+SQ02_0115_0030 = Vou dizer mais uma vez as informações do livro, tá? Limpa bem esses ouvidos e escuta com atenção!
+SQ02_0115_0040 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0115_0050 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0115_0060 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0115_0070 = Certo, as informações são essas. Procure o livro na biblioteca com base nelas e, da próxima vez, me traga o certo sem falta!
+SQ02_0116_0010 = Uhuuuuul! Desta vez, sem nenhum deslize, você achou “<color=RED>O planeta dos tubarões</color>”, né?|Então mostra logo...
+SQ02_0116_0020 = ... Não é esse!|Esse também não é o livro que eu não terminei de ler! Conto com você, kouhai! Se liga!!
+SQ02_0116_0030 = Vou dizer mais uma vez as informações do livro, tá? Limpa bem esses ouvidos e escuta com atenção!
+SQ02_0116_0040 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0116_0050 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0116_0060 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0116_0070 = Certo, as informações são essas. Procure o livro na biblioteca com base nelas e, da próxima vez, me traga o certo sem falta!
+SQ02_0117_0010 = Uhuuuuul! Desta vez, sem nenhum deslize, você achou “<color=RED>O planeta dos tubarões</color>”, né?|Então mostra logo...
+SQ02_0117_0020 = ... Nãããããão é esse!|Esse também não é o livro que eu não terminei de ler! Kouhai! Se ligaaaaaa!!
+SQ02_0117_0030 = Vou dizer mais uma vez as informações do livro, tá? Limpa bem esses ouvidos e escuta com atenção!
+SQ02_0117_0040 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0117_0050 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0117_0060 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0117_0070 = Certo, as informações são essas. Procure o livro na biblioteca com base nelas e, da próxima vez, me traga o certo sem falta!
+SQ02_0119_0010 = Nuohhh! Agora sim, sem erro, você trouxe o livro que eu pedi, né?!|Deixa eu ver, deixa eu ver...
+SQ02_0119_0020 = ... Gyaaah?! Não é esse!|Que livro cheio de músculos é este?!|Quer me transformar num fantasma bombado, é?!
+SQ02_0119_0030 = Até que isso me interessa, mas escuta com atenção mais uma vez as informações do livro!
+SQ02_0119_0040 = Pra começar, o título do livro é “<color=RED>O planeta dos tubarões</color>”.|Foi escrito no <color=RED>século XX</color>.
+SQ02_0119_0050 = Foi publicado na <color=RED>Europa</color>...|Quer dizer, não! Foi num país da <color=RED>Ásia</color>.
+SQ02_0119_0060 = O gênero do livro é <color=RED>narrativa</color>... ou então <color=RED>ensaio</color>.|Não é <color=RED>livro técnico</color>, hein? Vê se não confunde!
+SQ02_0119_0070 = Certo, as informações são essas. Procure o livro na biblioteca com base nelas e, da próxima vez, o certo sem falta, por favor.
+SQ02_0119_0080 = ... Já que tá aqui, vou dar só uma olhadinha neste livro de bombados.|Ser um fantasma bombado não deve ser nada mau!
+SQ02_0121_0010 = Guohhh! Até que enfim! Você achou o livro que eu pedi, né?!|Deixa eu ver, deixa eu ver!
+SQ02_0121_0020 = Guohhhh! Acertou!!|É este mesmo, a fonte da pendência que me transformou em fantasma: “<color=RED>O planeta dos tubarões</color>”!!
+SQ02_0121_0030 = Vou ler agora mesmo!|Espera aí umas quatro ou cinco horas!
+SQ02_0122_0010 = ... Ah, entendi! Uma Estátua da Sardinha Seca da Liberdade no fundo do mar! E-e-e-então é isso! Quer dizer que...!!
+SQ02_0122_0020 = Mas que final impactante! O lugar onde eles estavam o tempo todo era justamente a Lua! A SE.RA.PH inteira vai chorar com essa!!
+SQ02_0122_0030 = Certo. Finalmente li o livro que não consegui terminar quando era vivo. Com isso, agora sim, eu...
+SQ02_0122_0040 = Vai pro além?<Voice=SC_PLYR_SQ02_0122_0040_A>|Resolveu a pendência?<Voice=SC_PLYR_SQ02_0122_0040_B>
+SQ02_0122_0050 = É isso aí! Valeu, Mago kouhai!|Agora não resta um único arrependimento na minha vida de fantasma. Aceite este agradecimento por cumprir o meu pedido!
+SQ02_0122_0060 = Vamos, vamos, vamos, vamos!|Enfim chegou a hora.|Então, rumo ao além, let's go!!
+SQ02_0122_0070 = Depois de me entregar a recompensa, o <color=BLUE>Mago Senpai</color> diz isso|e ergue os olhos para o céu.<keywait>||Então uma luz cálida desce do alto,|e anjinhos com trombetas nas mãos erguem seu corpo e o conduzem ao paraíso...<keywait>||... Mas não foi isso que aconteceu.<keywait>||... Hã? Por quê?
+SQ02_0122_0080 = Ei, ei, você tem uma ideia romântica demais da partida pro além.|É claro que não vai ser assim, num instante, que nem filme ou anime, né?!
+SQ02_0122_0090 = Deixa eu ver. Meu corpo tá ficando leve aos poucos.|Neste ritmo, daqui a umas 20 horas, talvez eu já tenha ido pela metade.
+SQ02_0122_0100 = Então, com licença.<Voice=SC_PLYR_SQ02_0122_0100_A>|Boa partida pro além!<Voice=SC_PLYR_SQ02_0122_0100_B>|Adeus, senpai!<Voice=SC_PLYR_SQ02_0122_0100_C>
+SQ02_0122_0110 = Ei, ei, ei, ei, peraí! Até eu partir, vou te contar uma coisa boa. É sobre os <color=RED>mistérios da Guerra do Santo Graal</color>, você não perde nada em ouvir.
+SQ02_0122_0120 = Eu imploro! Partir pro além sem companhia é muito triste!|Em troca da minha historinha, fica comigo até eu ir embora!|Vai, vai, vai?!
+SQ02_0122_0130 = Não tenho interesse.<Voice=SC_PLYR_SQ02_0122_0130_A>|20 horas não dá.<Voice=SC_PLYR_SQ02_0122_0130_B>|... Ah, fazer o quê!<Voice=SC_PLYR_SQ02_0122_0130_C>
+SQ02_0123_0010 = Peraííííí!! E se não ter te contado virar uma nova pendência e eu não conseguir partir?!
+SQ02_0123_0020 = Eu imploro! Em troca dos mistérios da Guerra do Santo Graal, fica comigo até eu partir pro além! Vai, vai, vai?!
+SQ02_0123_0030 = Não tenho interesse mesmo.<Voice=SC_PLYR_SQ02_0123_0030_A>|... Ah, fazer o quê!<Voice=SC_PLYR_SQ02_0123_0030_B>
+SQ02_0124_0010 = Uopa! Essa das 20 horas era mentira!|Acho que consigo ir em umas 3 horas... não, em uns 30 minutos, se eu me esforçar!
+SQ02_0124_0020 = Eu imploro! Em troca dos mistérios da Guerra do Santo Graal, fica comigo até eu partir pro além! Vai, vai, vai?!
+SQ02_0124_0030 = Ainda não tenho interesse.<Voice=SC_PLYR_SQ02_0124_0030_A>|Se der pra ser em 10 minutos...<Voice=SC_PLYR_SQ02_0124_0030_B>
+SQ02_0125_0010 = É assim que se fala! Então, até eu partir pro além, vamos falar dos mistérios da Guerra do Santo Graal...
+SQ02_0125_0020 = Olha só. Como já contei, eu <color=RED>participei de uma Guerra do Santo Graal do passado</color>.
+SQ02_0125_0030 = Por isso eu sei: a Guerra do Santo Graal de quando eu participei e a que tá acontecendo agora são coisas totalmente diferentes.
+SQ02_0125_0040 = Quando eu participei, não existia nada de <ruby=Moratorium>período de preparação</ruby>. Também não tinha base, nem Arena, nem Coliseu.
+SQ02_0125_0050 = Antigamente, no instante em que você chegava a este <ruby=SE.RA.PH>espaço alternativo</ruby>, já mandavam um adversário e a luta começava. Era uma matança simples assim.
+SQ02_0125_0090 = É isso: em algum momento, o formato da luta aqui na SE.RA.PH mudou completamente...
+SQ02_0125_0100 = Não, talvez tenha sido refeito.|... Pela vontade de alguém.
+SQ02_0125_0110 = Refeito? Pela vontade de alguém?<keywait>||Não entendo bem o que ele diz, mas parece que esta Guerra do Santo Graal ainda guarda muitos mistérios...
+SQ02_0125_0120 = ... Bom. Eu tinha falado em 20 horas, mas parece que vou antes do que esperava. Faltam... uns 2 minutos pra eu partir, acho.
+SQ02_0125_0130 = Ufa! Então é adeus, SE.RA.PH.|Era um tédio passar os dias só desperdiçando tempo, mas, pensando que é o fim, dá até saudade.
+SQ02_0125_0140 = Aproveitar que o meu corpo é transparente pra comer escondido a comida do refeitório... Hoje, até isso virou uma boa lembrança.
+SQ02_0125_0150 = No tom de quem conta uma lembrança enternecedora,|o <color=BLUE>Mago Senpai</color> confessa o crime de furto.<keywait>||Pelo visto, este homem, que aproveitou o corpo espectral|para fazer o que bem entendia, está quase partindo para o além.<keywait>||E deixa um mistério intrigante: a possibilidade|de que alguém tenha refeito a Guerra do Santo Graal.
+SQ02_0125_0160 = É, se só faltam 2 minutos, é como se eu já tivesse partido. Você já pode ir.|Valeu por fazer companhia a um fantasma à beira do além.
+SQ02_0125_0170 = Adeus, Mago kouhai!|Se, por uma remotíssima hipótese, eu não conseguir partir, a gente se vê de novo!
+SQ02_0126_0010 = Vamos, vamos, vamos, vamos!|Enfim chegou a hora.|Então, rumo ao além, let's go!!
+SQ02_0126_0020 = Depois de me entregar a recompensa, o <color=BLUE>Mago Senpai</color> diz isso|e ergue os olhos para o céu.<keywait>||Então uma luz cálida desce do alto,|e anjinhos com trombetas nas mãos erguem seu corpo e o conduzem ao paraíso...<keywait>||... Mas não foi isso que aconteceu.<keywait>||... Hã? Por quê?
+SQ02_0126_0030 = Ei, ei, você tem uma ideia romântica demais da partida pro além.|É claro que não vai ser assim, num instante, que nem filme ou anime, né?!
+SQ02_0126_0040 = Deixa eu ver. Meu corpo tá ficando leve aos poucos.|Neste ritmo, daqui a umas 20 horas, talvez eu já tenha ido pela metade.
+SQ02_0126_0050 = Então, com licença.<Voice=SC_PLYR_SQ02_0126_0050_A>|Boa partida pro além!<Voice=SC_PLYR_SQ02_0126_0050_B>|Adeus, senpai!<Voice=SC_PLYR_SQ02_0126_0050_C>
+SQ02_0126_0060 = Ei, ei, ei, ei, peraí! Até eu partir, vou te contar uma coisa boa. É sobre os <color=RED>mistérios da Guerra do Santo Graal</color>, você não perde nada em ouvir.
+SQ02_0126_0070 = Eu imploro! Partir pro além sem companhia é muito triste!|Em troca da minha historinha, fica comigo até eu ir embora!|Vai, vai, vai?!
+SQ02_0126_0080 = Não tenho interesse.<Voice=SC_PLYR_SQ02_0126_0080_A>|20 horas não dá.<Voice=SC_PLYR_SQ02_0126_0080_B>|... Ah, fazer o quê!<Voice=SC_PLYR_SQ02_0126_0080_C>
+SQ02_0127_0010 = Era um homem barulhento em tudo, mas ter um veterano até que não é tão ruim.
+SQ02_0127_0011 = Era um homem meio sem noção, mas um senpai de quem não dá para não gostar.
+SQ02_0127_0012 = Ficar invisível e usar isso só pra beliscar comida escondido... É pensar pequeno demais!
+SQ02_0127_0020 = Mas agora ele há de partir para o além.|Não devemos vê-lo nunca mais.
+SQ02_0127_0021 = Mas roubar comida é um pecado grave. Vamos rezar para que ele consiga partir como se deve.
+SQ02_0127_0022 = Bom, talvez seja melhor do que usar o corpo invisível pra virar assassino profissional ou coisa do tipo.
+SQ02_0128_0010 = Hm? Ainda quer alguma coisa comigo?|Devo partir pro além em poucos minutos.|Não tenho mais nenhum pedido pra fazer, viu?
+SQ02_0128_0020 = Se tem alguma coisa que deixei de fazer, deve ser só não ter conseguido provar escondido todos os pratos do refeitório...
+SQ02_0128_0030 = N-não me olha com essa cara!|É claro que é brincadeira!|É piada de fantasma! Não leva a sério!
+SQ02_0128_0040 = Adeus, Mago kouhai!|Se, por uma remotíssima hipótese, eu não conseguir partir, a gente se vê de novo!

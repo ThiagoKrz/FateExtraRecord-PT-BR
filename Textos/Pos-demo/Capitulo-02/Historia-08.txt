@@ -1,117 +1,117 @@
-EVENT_02_08_01_0010 =
-EVENT_02_08_01_0020 =
-EVENT_02_08_01_0030 =
-EVENT_02_08_01_0040 =
-EVENT_02_08_01_0050 =
-EVENT_02_08_01_0060 =
-EVENT_02_08_01_0070 =
-EVENT_02_08_01_0080 =
-EVENT_02_08_01_0081 =
-EVENT_02_08_01_0081_00 =
-EVENT_02_08_01_0081_01 =
-EVENT_02_08_01_0081_02 =
-EVENT_02_08_01_0082 =
-EVENT_02_08_02_0010 =
-EVENT_02_08_02_0010_00 =
-EVENT_02_08_02_0011 =
-EVENT_02_08_02_0012 =
-EVENT_02_08_02_0012_00 =
-EVENT_02_08_02_0013 =
-EVENT_02_08_03_0010 =
-EVENT_02_08_03_0020 =
-EVENT_02_08_03_0030 =
-EVENT_02_08_04_0010 =
-EVENT_02_08_04_0020 =
-EVENT_02_08_05_0010 =
-EVENT_02_08_05_0020 =
-EVENT_02_08_05_0030 =
-EVENT_02_08_05_0040 =
-EVENT_02_08_05_0050 =
-EVENT_02_08_06_0010 =
-EVENT_02_08_06_0020 =
-EVENT_02_08_07_0010 =
-EVENT_02_08_07_0020 =
-EVENT_02_08_07_0030 =
-EVENT_02_08_08_0010 =
-EVENT_02_08_08_0020 =
-EVENT_02_08_08_0030 =
-EVENT_02_08_08_0040 =
-EVENT_02_08_09_0010 =
-EVENT_02_08_10_0010 =
-EVENT_02_08_11_0010 =
-EVENT_02_08_12_0010 =
-EVENT_02_08_12_0020 =
-EVENT_02_08_12_0030 =
-EVENT_02_08_12_0040 =
-EVENT_02_08_12_0050 =
-EVENT_02_08_12_0060 =
-EVENT_02_08_12_0070 =
-EVENT_02_08_12_0080 =
-EVENT_02_08_12_0090 =
-EVENT_02_08_12_0100 =
-EVENT_02_08_12_0110 =
-EVENT_02_08_12_0111 =
-EVENT_02_08_12_0112 =
-EVENT_02_08_12_0120 =
+EVENT_02_08_01_0010 = Explorar para sobreviver.
+EVENT_02_08_01_0020 = Decidir para prosperar.
+EVENT_02_08_01_0030 = São atos bárbaros, mas...
+EVENT_02_08_01_0040 = também não há como negá-los.
+EVENT_02_08_01_0050 = ... E há coisas que só se ganham à beira da morte.
+EVENT_02_08_01_0060 = Desperto, ainda com a mente enevoada.<keywait>||O My Room está às escuras. Sem perceber, fecho a mão para conferir se ainda a sinto.
+EVENT_02_08_01_0070 = Será que era um sonho? Os rostos de <color=BLUE>Sir Dan</color> e de <color=BLUE>Shinji</color>, contra quem lutei,|surgem na escuridão e somem.<keywait>||Minhas costas estão encharcadas, como se eu tivesse tomado chuva.
+EVENT_02_08_01_0080 = Na cama ao lado, <color=BLUE><servant_rank></color> dorme tranquila, respirando suave.<keywait>||Também queria voltar a dormir, mas perdi o sono|e acho que não vou pegar tão cedo.<keywait>||Então... o que devo fazer?
+EVENT_02_08_01_0081 = Deitado na cama, <color=BLUE><servant_rank></color> dorme numa postura impecável.<keywait>||Também queria voltar a dormir, mas perdi o sono|e acho que não vou pegar tão cedo.<keywait>||Então... o que devo fazer?
+EVENT_02_08_01_0081_00 = ...
+EVENT_02_08_01_0081_01 = <color=BLUE><servant_rank></color> inspira e expira, num sono tranquilo.<keywait>||Se eu o acordar, talvez leve outro sermão.|Parece melhor deixá-lo em paz...
+EVENT_02_08_01_0081_02 = ...
+EVENT_02_08_01_0082 = Na cama ao lado, <color=BLUE><servant_rank></color> dorme tranquila, respirando suave.<keywait>||Também queria voltar a dormir, mas perdi o sono|e acho que não vou pegar tão cedo.<keywait>||Então... o que devo fazer?
+EVENT_02_08_02_0010 = ...
+EVENT_02_08_02_0010_00 = <color=BLUE><servant_rank></color> respira suave, num sono sereno.<keywait>||Deve estar cansada da segunda rodada.|Parece melhor não acordá-la...
+EVENT_02_08_02_0011 = ...
+EVENT_02_08_02_0012 = ...
+EVENT_02_08_02_0012_00 = <color=BLUE><servant_rank></color> balbucia alguma coisa, num sono sereno.<keywait>||Deve estar cansada da segunda rodada.|Parece melhor não acordá-la...
+EVENT_02_08_02_0013 = ...
+EVENT_02_08_03_0010 = Sem mais nada que possa fazer, saio do My Room.<keywait>||Encontro a igreja à noite, num silêncio que chega a ser estranho.
+EVENT_02_08_03_0020 = O silêncio da noite transforma|até a paisagem que conheço bem.<keywait>||É o mesmo lugar de sempre,|mas algo parece diferente.<keywait>||É quase uma aventura na madrugada, e sinto um leve entusiasmo.|E agora nem <ruby=Servo>quem toma conta de mim</ruby> está por perto.
+EVENT_02_08_03_0030 = Já que estou aqui, talvez seja bom esticar as pernas|e dar uma volta por aí.<keywait>||Se eu for a <color=RED>algum lugar onde dê para relaxar</color>, devo me acalmar|e conseguir dormir de novo...
+EVENT_02_08_04_0010 = ...!!<keywait>||Vim ao jardim botânico sem pensar muito.<keywait>||E então noto alguém de costas, que já vi em algum lugar|e que me traz certa saudade,|caminhando para o fundo.
+EVENT_02_08_04_0020 = Não, não pode ser... Mas aquelas costas são de...
+EVENT_02_08_05_0010 = No fundo do jardim botânico, está aquele aluno.<keywait>||O penteado característico, a postura marcante.|Não há dúvida, é mesmo...
+EVENT_02_08_05_0020 = Ué? É você?|Passeando a esta hora da noite, e sem ninguém...|Acordou com um pesadelo, foi?
+EVENT_02_08_05_0030 = Mas quem diria, hein? Logo você derrotar aquele <color=BLUE>Sir Dan</color>.|Que trapaça você usou pra ganhar desta vez?
+EVENT_02_08_05_0040 = ... Hum? Que cara é essa|de pombo que levou rajada de metralhadora?|O que foi?
+EVENT_02_08_05_0050 = Mas você tinha morrido...<Voice=SC_PLYR_EVENT_02_08_05_0050_A>|Você está vivo?<Voice=SC_PLYR_EVENT_02_08_05_0050_B>|... Quem é você mesmo?<Voice=SC_PLYR_EVENT_02_08_05_0050_C>
+EVENT_02_08_06_0010 = Hahaha! Até parece que eu ia morrer.|Você ainda acredita naquela história de que quem perde aqui morre no mundo real?
+EVENT_02_08_06_0020 = Na hora, eu também levei um susto. Mas é que fizeram um logout todo elaborado.|No fim, era mesmo só ameaça da administração.
+EVENT_02_08_07_0010 = Você é péssimo de piada, né?|Não vem me dizer que esqueceu a cara do seu melhor amigo.
+EVENT_02_08_07_0020 = ... Ah, já sei.|Vai ver você achou que eu tinha morrido na primeira rodada, foi?
+EVENT_02_08_07_0030 = Olha, na hora eu também levei um susto. Mas é que fizeram um logout todo elaborado.|No fim, era mesmo só ameaça da administração.
+EVENT_02_08_08_0010 = Você já deve estar enjoando deste jogo, né?|Pensei nisso e vim te buscar.
+EVENT_02_08_08_0020 = E aí? O <color=BLUE>Touma</color> também tá esperando.|Que tal cair fora logo desse jogo?|A gente volta pro mundo real e anda junto de novo, nós três!
+EVENT_02_08_08_0030 = <color=BLUE>Shinji</color> diz isso e sorri para mim.<keywait>||O convite não podia ser mais suspeito, mas ver um amigo|depois de tanto tempo me dá um alívio estranho.<keywait>||Neste caso...
+EVENT_02_08_08_0040 = Está bem, vamos.<Voice=SC_PLYR_EVENT_02_08_08_0040_A>|Não dá mais para sair.<Voice=SC_PLYR_EVENT_02_08_08_0040_B>|Deixa eu pensar um pouco.<Voice=SC_PLYR_EVENT_02_08_08_0040_C>
+EVENT_02_08_09_0010 = É assim que se fala.|Você nasceu mesmo pra viver em paz, sem pensar em nada.|Então...
+EVENT_02_08_10_0010 = É, eu entendo.|Você leva tudo a sério mesmo, né?|Mas...
+EVENT_02_08_11_0010 = Hahaha, que tranquilidade, hein?|Não dá tempo de ficar nessa moleza, não.
+EVENT_02_08_12_0010 = Quando volto a mim,|uma paisagem totalmente diferente da igreja se estende à minha frente.<keywait>||Tudo mudou tão depressa que não consigo acompanhar, mas parece que me teletransportaram à força.|Provavelmente, por meios ilícitos.
+EVENT_02_08_12_0020 = Então sinto uma presença fora do comum,|e minha mente congela.<keywait>||É como se um lobo me encarasse. A tensão me tira o fôlego.
+EVENT_02_08_12_0030 = Hoh? Quem diria que o alvo desta vez|seria <honorific m=um garoto tão novo f=uma garota tão nova>.
+EVENT_02_08_12_0040 = De repente, diante de mim, está um homem corpulento de olhar afiado, envolto em trajes que parecem em chamas.<keywait>||O medo me deixa os dedos dormentes.|Uma intenção assassina pode transbordar assim, tão clara e tão densa?
+EVENT_02_08_12_0050 = Aquele homem, que parece ser um Servo, é a própria <color=RED>morte</color>.<keywait>||Uma palavra que eu só conhecia de ouvir falar... O nome da Classe <ruby=Assassin>Assassino</ruby> me cruza a mente.<keywait>||Se eu tirar os olhos dele por um só instante, perco a vida...!
+EVENT_02_08_12_0060 = Até para a fragilidade há limite.|Mesmo para quem usa magia, uma força tão ínfima|vale menos que um boneco de madeira.
+EVENT_02_08_12_0070 = Já me cansei de torcer pescoço de corvo-marinho.|Queria um pouco mais de resistência...
+EVENT_02_08_12_0080 = E você, <honorific m=garoto f=garota>, o que me diz?
+EVENT_02_08_12_0090 = Um olhar afiado, que me avalia.|Concentro todos os nervos e encaro o homem.<keywait>||Se eu não fizer nada, só me resta morrer. Preciso dar um jeito de sobreviver a isto...!
+EVENT_02_08_12_0100 = Hahaha! Gostei da disposição.|Mas...
+EVENT_02_08_12_0110 = Insolente!|Ainda que custe a pegar no sono, meu Maestro é bem-comportado!|O que pensas que fazes?!
+EVENT_02_08_12_0111 = Nada disso.|<honorific m=Ele é meu Mestre f=Ela é minha Mestra>, sabe? Não vou lhe entregar essa vida.
+EVENT_02_08_12_0112 = Aí não, viu?|A única que pode tocar no <ruby=Mestre>meu amo</ruby> sem permissão sou eu...!
+EVENT_02_08_12_0120 = <color=BLUE><servant_rank></color> está entre mim e o homem, me protegendo.<keywait>||Mas <servant 0=ela 1=ele 2=ela> devia estar dormindo no My Room! Como foi que <servant 0=ela 1=ele 2=ela> veio parar aqui?!
 EVENT_02_08_12_0121 =
-EVENT_02_08_12_0130 =
-EVENT_02_08_12_0131 =
-EVENT_02_08_12_0132 =
-EVENT_02_08_12_0140 =
-EVENT_02_08_12_0141 =
-EVENT_02_08_12_0142 =
-EVENT_02_08_12_0150 =
+EVENT_02_08_12_0130 = Umu, é o que chamam de pressentimento!|Agradece à minha sorte transbordante.|... Mas isso não importa agora!
+EVENT_02_08_12_0131 = Achei que às vezes é preciso um tempo a sós e não me intrometi.|Mas não esperava que acabasse assim...
+EVENT_02_08_12_0132 = Poxa! Achou que eu não tinha percebido?|Na hora em que o meu amo saiu da cama,|minha cauda fez “mikon” e captou tudo.
+EVENT_02_08_12_0140 = Não perdoo a infidelidade,|mas deter o inimigo à nossa frente vem primeiro...
+EVENT_02_08_12_0141 = Bem, a reflexão fica para depois.|Agora precisamos repelir o inimigo à nossa frente.
+EVENT_02_08_12_0142 = Achei que às vezes é bom ter um tempo a sós|e não fui atrás...|Foi só tirar os olhos e já aparece um inseto ruim desses.
+EVENT_02_08_12_0150 = Os golpes dele ainda são um tanto pesados para mim.|Acompanha o inimigo e concentra tua energia mágica.
 EVENT_02_08_12_0151 =
-EVENT_02_08_12_0152 =
-EVENT_02_08_12_0152_00 =
-EVENT_02_08_12_0152_01 =
-EVENT_02_08_12_0160 =
-EVENT_02_08_12_0161 =
-EVENT_02_08_12_0170 =
-EVENT_02_08_12_0180 =
-EVENT_02_08_12_0190 =
-EVENT_02_08_13_0010 =
-EVENT_02_08_13_0020 =
-EVENT_02_08_13_0030 =
-EVENT_02_08_13_0040 =
-EVENT_02_08_13_0050 =
-EVENT_02_08_13_0060 =
-EVENT_02_08_13_0070 =
-EVENT_02_08_13_0090 =
-EVENT_02_08_13_0100 =
-EVENT_02_08_13_0110 =
-EVENT_02_08_14_0010 =
-EVENT_02_08_15_0010 =
-EVENT_02_08_15_0020 =
-EVENT_02_08_15_0030 =
-EVENT_02_08_15_0040 =
-EVENT_02_08_15_0050 =
-EVENT_02_08_15_0060 =
-EVENT_02_08_15_0070 =
-EVENT_02_08_15_0080 =
-EVENT_02_08_15_0090 =
-EVENT_02_08_15_0100 =
-EVENT_02_08_15_0110_00 =
-EVENT_02_08_15_0110_01 =
-EVENT_02_08_15_0110_02 =
-EVENT_02_08_15_0110_03 =
-EVENT_02_08_15_0110_04 =
-EVENT_02_08_15_0110_05 =
-EVENT_02_08_15_0110_06 =
-EVENT_02_08_15_0110_07 =
-EVENT_02_08_15_0110_08 =
-EVENT_02_08_15_0110_09 =
-EVENT_02_08_15_0110_10 =
-EVENT_02_08_15_0120 =
-EVENT_02_08_15_0130 =
-EVENT_02_08_15_0140 =
-EVENT_02_08_15_0150 =
-EVENT_02_08_15_0160 =
-EVENT_02_08_15_0170 =
-EVENT_02_08_15_0180 =
-EVENT_02_08_15_0190 =
-EVENT_02_08_15_0200 =
-EVENT_02_08_15_0210 =
-EVENT_02_08_15_0220 =
-EVENT_02_08_15_0230 =
-EVENT_02_08_15_0240 =
+EVENT_02_08_12_0152 = E aquele homem parece ser uma praga bem encrenqueira.|Se a gente baixar a guarda por um instante, morre...!
+EVENT_02_08_12_0152_00 = Vamos dar um jeito de aguentar.|Acompanha o inimigo e concentra a energia mágica comigo, tá?
+EVENT_02_08_12_0152_01 = ... Lá vem ele!
+EVENT_02_08_12_0160 = ... Lá vem ele!
+EVENT_02_08_12_0161 = ... Lá vem ele!
+EVENT_02_08_12_0170 = Ora, tem mais fibra do que eu imaginava.|Resistiu muito bem, <honorific m=garoto f=garota>.
+EVENT_02_08_12_0180 = O tempo acabou. Que falta de graça,|mas, se não consegui matar, paciência.|Nos bastidores, este é o limite.
+EVENT_02_08_12_0190 = Talvez um dia voltemos a nos enfrentar.|Ficarei à espera.
+EVENT_02_08_13_0010 = Quando dou por mim, estou de volta ao jardim botânico.<keywait>||Mas é cedo para me tranquilizar.|A situação anormal ainda não acabou.<keywait>||O jardim botânico é o mesmo, mas esta presença que paira no ar...
+EVENT_02_08_13_0020 = Com essa capacidade, como foi que escapou?
+EVENT_02_08_13_0030 = Sem um som, um homem de preto surge a poucos metros de mim.<keywait>||Não há como esquecer. É o professor que conheci na escola das preliminares, <color=BLUE>Kuzuki Souichirou</color>.<keywait>||Por baixo dos longos cabelos que lhe cobrem o rosto, <color=BLUE>Kuzuki</color> me lança um olhar que parece perfurar.
+EVENT_02_08_13_0040 = ... Por onde quer que se olhe, é <honorific m=um Mestre f=uma Mestra> de terceira.|Tirou a sorte com um Servo de elite?|Ou é alguém hábil que esconde as garras?
+EVENT_02_08_13_0050 = Seja como for, sobreviveu àquele punho demoníaco...
+EVENT_02_08_13_0060 = A presença em torno do homem muda.<keywait>||A violenta intenção assassina que se espalhava ao redor|se afia como uma lâmina gélida e se volta para um único ponto.
+EVENT_02_08_13_0070 = O melhor é acabar com você aqui.
+EVENT_02_08_13_0090 = Ora. Então era você o assassino que anda por aí matando Mestres.|Na escola das preliminares também foi você?
+EVENT_02_08_13_0100 = Atrás de <color=BLUE>Kuzuki</color>, está <color=BLUE>Tohsaka</color>.<keywait>||No meio da noite, não parece coincidência. O que será isto...?
+EVENT_02_08_13_0110 = O que você faz aqui, Tohsaka?<Voice=SC_PLYR_EVENT_02_08_13_0110_A>|O que está fazendo num lugar destes?<Voice=SC_PLYR_EVENT_02_08_13_0110_B>|Ufa, ainda bem que você apareceu...!<Voice=SC_PLYR_EVENT_02_08_13_0110_C>
+EVENT_02_08_14_0010 = No fim das contas, acho que foi isso mesmo.|... Bom, mas foi só coincidência.
+EVENT_02_08_15_0010 = Você também viu, não viu?|O corpo largado no banheiro da igreja.|O que alguém matou na surdina.
+EVENT_02_08_15_0020 = Fiquei curiosa e estava investigando por conta própria...|Só não esperava que até você virasse alvo.
+EVENT_02_08_15_0030 = ... <color=BLUE>Tohsaka Rin</color>?
+EVENT_02_08_15_0040 = Olha só, já ouviu falar de nós.|Bem típico da rede de informações dos <color=RED>Harwey</color>, famosa no mundo inteiro.
+EVENT_02_08_15_0050 = Não é, senhor chefão do combate aos insurgentes,|<color=RED>Julius Belkisk Harwey</color>?
+EVENT_02_08_15_0060 = <color=RED>Julius</color>...|Na escola, ele se apresentava como <color=BLUE>Kuzuki</color>, mas este deve ser seu nome de fato.<keywait>||<color=BLUE>Kuzuki</color>... ou melhor, <color=BLUE>Julius</color>|torce os lábios finos num leve sorriso.
+EVENT_02_08_15_0070 = Ajudando um inimigo...|Você se interessa por gente demais.
+EVENT_02_08_15_0080 = Ou pretende trazer <honorific m=este homem f=esta mulher> para o seu lado?
+EVENT_02_08_15_0090 = Até parece.|<honorific m=Esse aí f=Essa aí> não tem nada a ver com o meu trabalho.|Se quer matar, fique à vontade.
+EVENT_02_08_15_0100 = ... Terrorista.|Só que levar uma facada nas costas enquanto isso|não teria graça nenhuma.
+EVENT_02_08_15_0110_00 = Com um sorriso irônico no canto dos lábios,|o homem chamado <color=BLUE>Julius</color> começa a andar devagar em direção à igreja.<keywait>||E então...<keywait>||Ele para e se volta lentamente para mim.
+EVENT_02_08_15_0110_01 = Entendo.|Esse rosto... Eu também o vi nas preliminares.|Era para eu ter matado você naquela hora...
+EVENT_02_08_15_0110_02 = Alguém medíocre como você escapar,|não uma, mas duas vezes...
+EVENT_02_08_15_0110_03 = Não entendo.|Você... por que ainda vive?
+EVENT_02_08_15_0110_04 = Porque todos me ajudam.<Voice=SC_PLYR_EVENT_02_08_15_0110_04_A>|Porque conheço minha fraqueza.<Voice=SC_PLYR_EVENT_02_08_15_0110_04_B>|Justamente por ser uma pessoa comum.<Voice=SC_PLYR_EVENT_02_08_15_0110_04_C>
+EVENT_02_08_15_0110_05 = Ajuda, é?
+EVENT_02_08_15_0110_06 = Fraqueza, é?
+EVENT_02_08_15_0110_07 = Justamente por ser uma pessoa comum, é?
+EVENT_02_08_15_0110_08 = ...
+EVENT_02_08_15_0110_09 = Não me subestime.|Aqui... não é lugar para lixo como você.
+EVENT_02_08_15_0110_10 = Tum. O olhar do homem de preto faz meu coração dar um pequeno salto.<keywait>||O assassino tinha uma expressão fria como gelo. Mas uma única frase minha, dita sem pensar, bastou para acender seus olhos... como os de uma fera com o território invadido.
+EVENT_02_08_15_0120 = <color=BLUE><fullname></color>.|<honorific m=O Mestre f=A Mestra> sem memórias, mais fraco do que todos...
+EVENT_02_08_15_0130 = Vou me lembrar de você.
+EVENT_02_08_15_0140 = <color=BLUE>Kuzuki</color> deve ser alguém do <ruby=sistema>lado da administração</ruby>.|Ele hackeou o perfil do personagem e fez o que bem quis, é?
+EVENT_02_08_15_0150 = Se ele quebra as regras assim, com a maior calma,|não dá pra baixar a guarda nem dentro da igreja.
+EVENT_02_08_15_0160 = Quando a presença de <color=BLUE>Julius</color> some, <color=BLUE>Tohsaka</color> murmura|como se falasse sozinha.<keywait>||Seu olhar é frio e não parece nada diferente|daquele que ela lançava a <color=BLUE>Julius</color> há pouco.
+EVENT_02_08_15_0170 = ... Que olhar é esse?
+EVENT_02_08_15_0180 = Eu não apareci pra te salvar, viu?|Só queria cumprimentar o <color=RED>assassino dos Harwey</color>.
+EVENT_02_08_15_0190 = Pra mim, você também é só um inimigo.|Pouco me importa onde vai morrer.
+EVENT_02_08_15_0200 = ... Bom, só não esperava que você passasse da segunda rodada.
+EVENT_02_08_15_0210 = É que com você, sabe,|teve aquelas confusões esquisitas, não teve?|Então, tipo...
+EVENT_02_08_15_0220 = ... Peraí, o que é que eu tô dizendo?
+EVENT_02_08_15_0230 = Até mais.|Já que escapou com vida, trate de não perdê-la até a próxima rodada.
+EVENT_02_08_15_0240 = Com um último sorriso discreto, <color=BLUE>Tohsaka</color> se afasta a passos rápidos.<keywait>||Só consigo ficar sem reação, vendo suas costas sumirem...

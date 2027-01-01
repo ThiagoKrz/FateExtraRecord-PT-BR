@@ -1,768 +1,768 @@
-EVENT_02_06_02_0010 =
-EVENT_02_06_02_0011 =
-EVENT_02_06_02_0012 =
-EVENT_02_06_02_0020 =
-EVENT_02_06_02_0021 =
-EVENT_02_06_02_0022 =
-EVENT_02_06_02_0030 =
-EVENT_02_06_02_0031 =
-EVENT_02_06_02_0032 =
-EVENT_02_06_03_0010 =
-EVENT_02_06_03_0011 =
-EVENT_02_06_03_0012 =
-EVENT_02_06_03_0020 =
-EVENT_02_06_03_0021 =
-EVENT_02_06_03_0022 =
-EVENT_02_06_03_0030 =
-EVENT_02_06_03_0031 =
-EVENT_02_06_03_0032 =
-EVENT_02_06_04_0010 =
-EVENT_02_06_04_0011 =
-EVENT_02_06_04_0012 =
-EVENT_02_06_04_0020 =
-EVENT_02_06_04_0021 =
-EVENT_02_06_04_0022 =
-EVENT_02_06_04_0030 =
-EVENT_02_06_04_0031 =
-EVENT_02_06_04_0032 =
-EVENT_02_06_05_0010 =
-EVENT_02_06_05_0011 =
-EVENT_02_06_05_0012 =
-EVENT_02_06_05_0020 =
-EVENT_02_06_06_0010 =
-EVENT_02_06_06_0011 =
-EVENT_02_06_06_0012 =
-EVENT_02_06_07_0010 =
-EVENT_02_06_07_0020 =
-EVENT_02_06_07_0030 =
-EVENT_02_06_07_0040 =
-EVENT_02_06_07_0050 =
-EVENT_02_06_07_0060 =
-EVENT_02_06_07_0070 =
-EVENT_02_06_07_0080 =
-EVENT_02_06_07_0090 =
-EVENT_02_06_07_0100 =
-EVENT_02_06_07_0110 =
-EVENT_02_06_07_0120 =
-EVENT_02_06_07_0130 =
-EVENT_02_06_07_0140 =
-EVENT_02_06_07_0150 =
-EVENT_02_06_08_0010 =
-EVENT_02_06_08_0020 =
-EVENT_02_06_08_0030 =
-EVENT_02_06_08_0040 =
-EVENT_02_06_09_0010 =
-EVENT_02_06_09_0020 =
-EVENT_02_06_09_0030 =
-EVENT_02_06_09_0040 =
-EVENT_02_06_10_0010 =
-EVENT_02_06_10_0020 =
-EVENT_02_06_10_0030 =
-EVENT_02_06_10_0040 =
-EVENT_02_06_10_0050 =
-EVENT_02_06_10_0060 =
-EVENT_02_06_10_0070 =
-EVENT_02_06_10_0080 =
-EVENT_02_06_11_0010 =
-EVENT_02_06_11_0011 =
-EVENT_02_06_11_0012 =
-EVENT_02_06_11_0020 =
+EVENT_02_06_02_0010 = Acordaste, Maestro?|Amanhã é, enfim, o dia da Batalha Decisiva contra o velho cavaleiro.
+EVENT_02_06_02_0011 = Bem. Amanhã é, enfim, o dia da Batalha Decisiva, mas...
+EVENT_02_06_02_0012 = Bom dia, <ruby=Mestre>meu amo</ruby>.|Amanhã é, enfim, o dia da Batalha Decisiva.
+EVENT_02_06_02_0020 = Porém, ainda nos falta uma coisa para a Batalha Decisiva.|... Sabes dizer o que é?
+EVENT_02_06_02_0021 = Ainda não obtivemos|uma informação importante sobre o inimigo.|... Você sabe do que estou falando, não sabe?
+EVENT_02_06_02_0022 = O tempo que resta é pouco, mas ainda falta uma coisa pra Batalha Decisiva.|Faz ideia do que é?
+EVENT_02_06_02_0030 = Motivação.<Voice=SC_PLYR_EVENT_02_06_02_0030_A>|Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_02_0030_B>|Sono.<Voice=SC_PLYR_EVENT_02_06_02_0030_C>
+EVENT_02_06_02_0031 = Uma pista do Nome Verdadeiro.<Voice=SC_PLYR_EVENT_02_06_02_0031_A>|A comida favorita dele.<Voice=SC_PLYR_EVENT_02_06_02_0031_B>|O que ele faz no fim de semana.<Voice=SC_PLYR_EVENT_02_06_02_0031_C>
+EVENT_02_06_02_0032 = Motivação.<Voice=SC_PLYR_EVENT_02_06_02_0032_A>|Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_02_0032_B>|Respeito <honorific m=pelo seu Mestre f=pela sua Mestra>.<Voice=SC_PLYR_EVENT_02_06_02_0032_C>
+EVENT_02_06_03_0010 = Hum? Não me subestimes. Estou sempre transbordando de motivação. Aliás, até me faria bem perder um pouco dela.
+EVENT_02_06_03_0011 = ... Não é qualquer informação sobre o adversário que serve, sabe?|Se bem que, na vida, esse é um assunto importante.
+EVENT_02_06_03_0012 = Ah, que isso! Motivação eu tenho pra dar e vender. Treino mentalmente dia e noite pra encher aquele capa verde de pancada!
+EVENT_02_06_03_0020 = Pergunto mais uma vez. O que ainda nos falta para a Batalha Decisiva... Sabes dizer o que é?
+EVENT_02_06_03_0021 = O papo de comida fica para outra hora. O que precisamos descobrir sobre o inimigo é...
+EVENT_02_06_03_0022 = Vou perguntar de novo. O que ainda falta pra Batalha Decisiva... Faz ideia do que é?
+EVENT_02_06_03_0030 = Motivação.<Voice=SC_PLYR_EVENT_02_06_03_0030_A>|Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_03_0030_B>|Sono.<Voice=SC_PLYR_EVENT_02_06_03_0030_C>
+EVENT_02_06_03_0031 = Uma pista do Nome Verdadeiro.<Voice=SC_PLYR_EVENT_02_06_03_0031_A>|A comida favorita dele.<Voice=SC_PLYR_EVENT_02_06_03_0031_B>|O que ele faz no fim de semana.<Voice=SC_PLYR_EVENT_02_06_03_0031_C>
+EVENT_02_06_03_0032 = Motivação.<Voice=SC_PLYR_EVENT_02_06_03_0032_A>|Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_03_0032_B>|Respeito <honorific m=pelo seu Mestre f=pela sua Mestra>.<Voice=SC_PLYR_EVENT_02_06_03_0032_C>
+EVENT_02_06_04_0010 = Hum? Por acaso estou com olheiras?|Ontem também dormi que foi uma beleza.|Peguei num sono tão profundo que nem sonhei.
+EVENT_02_06_04_0011 = Se ele passasse o tempo cuidando do jardim, seria um alívio para nós. Infelizmente, não parece fazer o tipo.
+EVENT_02_06_04_0012 = Respeito <honorific m=pelo meu Mestre f=pela minha Mestra>?|M-Mil desculpas!|... Ficou com raiva porque ontem eu tratei você feito bebê?
+EVENT_02_06_04_0020 = Pergunto outra vez. O que ainda nos falta para a Batalha Decisiva... Sabes dizer o que é?
+EVENT_02_06_04_0021 = Ele combina mais com trabalhos manuais. Mas o que precisamos descobrir sobre o inimigo é...
+EVENT_02_06_04_0022 = B-Bom, deixando isso de lado, o que ainda falta pra Batalha Decisiva... Faz ideia do que é?
+EVENT_02_06_04_0030 = Motivação.<Voice=SC_PLYR_EVENT_02_06_04_0030_A>|Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_04_0030_B>|Sono.<Voice=SC_PLYR_EVENT_02_06_04_0030_C>
+EVENT_02_06_04_0031 = Uma pista do Nome Verdadeiro.<Voice=SC_PLYR_EVENT_02_06_04_0031_A>|A comida favorita dele.<Voice=SC_PLYR_EVENT_02_06_04_0031_B>|O que ele faz no fim de semana.<Voice=SC_PLYR_EVENT_02_06_04_0031_C>
+EVENT_02_06_04_0032 = Motivação.<Voice=SC_PLYR_EVENT_02_06_04_0032_A>|Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_04_0032_B>|Respeito <honorific m=pelo seu Mestre f=pela sua Mestra>.<Voice=SC_PLYR_EVENT_02_06_04_0032_C>
+EVENT_02_06_05_0010 = Exato. O que nos falta são informações sobre o Servo inimigo. Do jeito que está, jamais descobriremos o Nome Verdadeiro dele.
+EVENT_02_06_05_0011 = Isso mesmo. Faltam informações que levem ao Nome Verdadeiro do inimigo. Do jeito que está, não vamos conseguir desmascará-lo.
+EVENT_02_06_05_0012 = Certa resposta! Só com as informações que a gente tem agora, vai ser bem difícil descobrir o Nome Verdadeiro do inimigo.
+EVENT_02_06_05_0020 = A Classe dele é <ruby=Archer>arqueiro</ruby> e ele é perito no uso de venenos.|Até agora, foi só isso que conseguimos descobrir.<keywait>||Como <color=BLUE><servant_rank></color> receia, só com isso|não dá para chegar ao Nome Verdadeiro do inimigo.<keywait>||Precisamos reunir pistas ainda hoje, antes que termine o <ruby=Moratorium>período de preparação</ruby>...
+EVENT_02_06_06_0010 = Não importa o meio que tenhamos de usar.|Vamos desmascarar o homem de verde, custe o que custar.
+EVENT_02_06_06_0011 = Espero que a gente consiga alguma pista|do Nome Verdadeiro do inimigo, mas...
+EVENT_02_06_06_0012 = A esta altura, não dá pra escolher os meios.|Vamos sair perguntando por aí, sem frescura!
+EVENT_02_06_07_0010 = Você...|<color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>, aconteceu alguma coisa?
+EVENT_02_06_07_0020 = <color=BLUE>Rani</color> está no jardim botânico, como sempre.<keywait>||Vem a calhar, pois eu queria mesmo agradecer a ela.<keywait>||Sem a resistência a veneno que obtive graças a ela, eu poderia ter morrido|na hora com a flecha envenenada do Servo inimigo.<keywait>||Faço uma reverência a Rani e agradeço mais uma vez.
+EVENT_02_06_07_0030 = Que você tenha se salvado é apenas o resultado.|Não creio que haja necessidade de me agradecer por isso...
+EVENT_02_06_07_0040 = Você é uma pessoa muito correta.
+EVENT_02_06_07_0050 = ... Na verdade, ontem à noite, tomei a liberdade de ler as suas estrelas.
+EVENT_02_06_07_0060 = Tentei inúmeras vezes, mas, até o fim, não consegui ler as suas estrelas...
+EVENT_02_06_07_0070 = Por isso, eu queria justamente lhe fazer um pedido.|Você me permitiria ver as suas estrelas diretamente?
+EVENT_02_06_07_0080 = Com o rosto inexpressivo de sempre,|<color=BLUE>Rani</color> me faz um pedido curioso.<keywait>||Para começo de conversa, eu ainda não entendi|o que significa ler ou ver as estrelas de alguém.<keywait>||Qual será o objetivo de Rani?
+EVENT_02_06_07_0090 = Quem me ensinou falou de alguém. Quem será essa pessoa?|Procuro um novo pássaro, prestes a nascer.|É para isso que leio tantas estrelas.
+EVENT_02_06_07_0100 = Ainda não sei se você é esse pássaro...
+EVENT_02_06_07_0110 = As palavras dela são cheias de mistério,|mas ao menos não sinto hostilidade.<keywait>||Ainda assim, será que devo mesmo|fazer o que <color=BLUE>Rani</color> está pedindo...?
+EVENT_02_06_07_0120 = Parece que você não consegue se decidir.
+EVENT_02_06_07_0130 = Então, de minha parte, oferecerei uma compensação à altura.|... Há algo que você deseje?
+EVENT_02_06_07_0140 = Uma compensação...<keywait>||Fico sem jeito de pedir algo em troca|sem nem entender o que ela pretende fazer...<keywait>||Neste caso...
+EVENT_02_06_07_0150 = Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_07_0150_A>|Quero saber mais de você.<Voice=SC_PLYR_EVENT_02_06_07_0150_B>|Minhas memórias de volta.<Voice=SC_PLYR_EVENT_02_06_07_0150_C>
+EVENT_02_06_08_0010 = Saber mais de mim?
+EVENT_02_06_08_0020 = Obter informações sobre mim não lhe traria nenhum benefício.|Além disso, não tenho nenhuma história para contar.
+EVENT_02_06_08_0030 = ... E então?|Há outra coisa que você deseje como compensação por me deixar ver as suas estrelas?
+EVENT_02_06_08_0040 = Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_08_0040_A>|Quero saber mais de você.<Voice=SC_PLYR_EVENT_02_06_08_0040_B>|Minhas memórias de volta.<Voice=SC_PLYR_EVENT_02_06_08_0040_C>
+EVENT_02_06_09_0010 = Você quer recuperar as memórias que perdeu...
+EVENT_02_06_09_0020 = É também para isso que desejo ver as suas estrelas diretamente.|Portanto, não serve como compensação.
+EVENT_02_06_09_0030 = ... E então?|Há outra coisa que você deseje como compensação por me deixar ver as suas estrelas?
+EVENT_02_06_09_0040 = Informações do inimigo.<Voice=SC_PLYR_EVENT_02_06_09_0040_A>|Quero saber mais de você.<Voice=SC_PLYR_EVENT_02_06_09_0040_B>|Minhas memórias de volta.<Voice=SC_PLYR_EVENT_02_06_09_0040_C>
+EVENT_02_06_10_0010 = Quando ela pergunta o que eu quero, o que me vem à cabeça|neste momento são informações sobre o Servo inimigo.<keywait>||Não entendo bem de astrologia, mas será que ler as estrelas|também serve para obter informações sobre o inimigo?
+EVENT_02_06_10_0020 = Obter informações sobre terceiros, ainda mais sobre um Servo, não é simples.|Mas, nas condições certas, deve ser possível.
+EVENT_02_06_10_0030 = Para ler as estrelas com precisão, preciso de um objeto que sirva de elo.|Algo que se possa segurar, como uma <color=RED>relíquia</color> do Servo.
+EVENT_02_06_10_0040 = Uma relíquia...<keywait>||Se eu procurar com atenção na Arena, talvez encontre|ao menos vestígios das lutas dele contra os inimigos de lá.
+EVENT_02_06_10_0050 = Isso será suficiente.|Então, você procurará na Arena relíquias do inimigo e as trará para mim...
+EVENT_02_06_10_0060 = Em troca, lerei as estrelas do inimigo e lhe direi o que descobrir...
+EVENT_02_06_10_0070 = Que lhe parece? Estamos de acordo?
+EVENT_02_06_10_0080 = Está bem.<Voice=SC_PLYR_EVENT_02_06_10_0080_A>|Acho melhor não.<Voice=SC_PLYR_EVENT_02_06_10_0080_B>
+EVENT_02_06_11_0010 = Hum. Não me digas que pretendes recusar a oferta!|Entendo tua insegurança, mas...
+EVENT_02_06_11_0011 = Espere. Não sinto hostilidade nela. Acho que não há por que desconfiar.
+EVENT_02_06_11_0012 = Ué? Vai recusar?|Entendo a insegurança, mas isso não é uma baita oportunidade?
+EVENT_02_06_11_0020 = Podemos obter ao mesmo tempo informações do inimigo e de ti, que não tens memória.|Não perdes nada em tentar, não achas?
 EVENT_02_06_11_0021 =
-EVENT_02_06_11_0022 =
-EVENT_02_06_11_0030 =
-EVENT_02_06_11_0040 =
-EVENT_02_06_12_0010 =
-EVENT_02_06_12_0020 =
-EVENT_02_06_13_0010 =
-EVENT_02_06_13_0011 =
-EVENT_02_06_13_0012 =
-EVENT_02_06_13_0020 =
-EVENT_02_06_13_0021 =
-EVENT_02_06_13_0022 =
-EVENT_02_06_14_0010 =
-EVENT_02_06_14_0020 =
-EVENT_02_06_14_0030 =
-EVENT_02_06_14_0040 =
-EVENT_02_06_14_0050 =
-EVENT_02_06_15_0010 =
-EVENT_02_06_15_0030 =
-EVENT_02_06_16_0010 =
-EVENT_02_06_17_0010 =
-EVENT_02_06_18_0010 =
-EVENT_02_06_18_0010_00 =
-EVENT_02_06_18_0020 =
-EVENT_02_06_18_0030 =
-EVENT_02_06_18_0030_00 =
-EVENT_02_06_18_0030_01 =
-EVENT_02_06_18_0030_02 =
-EVENT_02_06_18_0030_03 =
-EVENT_02_06_18_0030_04 =
-EVENT_02_06_18_0030_05 =
-EVENT_02_06_18_0030_06 =
-EVENT_02_06_18_0030_07 =
-EVENT_02_06_18_0030_08 =
-EVENT_02_06_18_0030_09 =
-EVENT_02_06_18_0030_10 =
-EVENT_02_06_18_0030_11 =
-EVENT_02_06_18_0030_12 =
-EVENT_02_06_18_0030_13 =
-EVENT_02_06_18_0030_14 =
-EVENT_02_06_18_0030_15 =
-EVENT_02_06_18_0030_15_00 =
-EVENT_02_06_18_0030_16 =
-EVENT_02_06_18_0030_17 =
-EVENT_02_06_18_0030_18 =
-EVENT_02_06_18_0030_19 =
-EVENT_02_06_19_0010 =
-EVENT_02_06_19_0020 =
-EVENT_02_06_19_0030 =
-EVENT_02_06_19_0030_00 =
-EVENT_02_06_20_0010 =
-EVENT_02_06_20_0010_00 =
-EVENT_02_06_20_0010_01 =
-EVENT_02_06_20_0020 =
-EVENT_02_06_21_0010 =
-EVENT_02_06_22_0010 =
-EVENT_02_06_23_0010 =
-EVENT_02_06_23_0010_00 =
-EVENT_02_06_24_0020 =
-EVENT_02_06_24_0030 =
-EVENT_02_06_24_0030_00 =
-EVENT_02_06_24_0040 =
-EVENT_02_06_25_0010 =
-EVENT_02_06_25_0020 =
-EVENT_02_06_25_0030 =
-EVENT_02_06_26_0010 =
-EVENT_02_06_26_0011 =
-EVENT_02_06_26_0012 =
-EVENT_02_06_26_0020 =
-EVENT_02_06_26_0021 =
-EVENT_02_06_26_0022 =
-EVENT_02_06_27_0010 =
-EVENT_02_06_28_0010 =
-EVENT_02_06_28_0011 =
-EVENT_02_06_28_0012 =
-EVENT_02_06_28_0020 =
-EVENT_02_06_28_0020_00 =
-EVENT_02_06_28_0020_01 =
-EVENT_02_06_28_0020_02 =
-EVENT_02_06_28_0040_00 =
-EVENT_02_06_28_0041_00 =
-EVENT_02_06_28_0042_00 =
-EVENT_02_06_28_0050 =
-EVENT_02_06_28_0051 =
-EVENT_02_06_28_0052 =
-EVENT_02_06_28_0060 =
-EVENT_02_06_28_0061 =
-EVENT_02_06_28_0062 =
-EVENT_02_06_29_0010 =
-EVENT_02_06_30_0010 =
-EVENT_02_06_30_0011 =
-EVENT_02_06_30_0012 =
-EVENT_02_06_30_0020 =
-EVENT_02_06_30_0020_00 =
-EVENT_02_06_30_0020_01 =
-EVENT_02_06_30_0020_02 =
-EVENT_02_06_30_0040 =
-EVENT_02_06_30_0041 =
-EVENT_02_06_30_0042 =
-EVENT_02_06_30_0050 =
+EVENT_02_06_11_0022 = Talvez dê pra descobrir de uma vez só os segredos do inimigo e as suas memórias perdidas, meu amo.|Quem desperdiça uma chance dessas leva puxão no pé de noite, viu?
+EVENT_02_06_11_0030 = E então, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>? Aceita a minha proposta?
+EVENT_02_06_11_0040 = Está bem.<Voice=SC_PLYR_EVENT_02_06_11_0040_A>|Acho melhor não.<Voice=SC_PLYR_EVENT_02_06_11_0040_B>
+EVENT_02_06_12_0010 = Então, reúna <color=RED>duas relíquias do inimigo</color> na Arena e traga-as para mim <color=RED>ainda hoje</color>.
+EVENT_02_06_12_0020 = Estarei esperando aqui, no jardim botânico.|Que as estrelas guiem o seu caminho.
+EVENT_02_06_13_0010 = Maestro, qual é a diferença entre ler as estrelas e ver as estrelas?
+EVENT_02_06_13_0011 = Ler as estrelas, ver as estrelas...|Astrologia não é minha especialidade, mas...
+EVENT_02_06_13_0012 = Ei, ei, meu amo! Depois de entregar as relíquias, vamos pedir pra ela ver se a gente combina?
+EVENT_02_06_13_0020 = ... Não importa. Vamos reunir as relíquias do homem de verde e entregá-las àquela moça.
+EVENT_02_06_13_0021 = Só nos resta confiar nela.|Vamos reunir as relíquias daquele homem e entregá-las a ela.
+EVENT_02_06_13_0022 = ... Bom, é óbvio que a gente foi feito um pro outro, então nem precisa consultar os astros.
+EVENT_02_06_14_0010 = As expressões são parecidas, mas ler as estrelas e vê-las diretamente são coisas muito diferentes.
+EVENT_02_06_14_0020 = É como a diferença entre observar e dialogar.|Se eu vir as estrelas diretamente, com o consentimento da pessoa, muito mais coisas se esclarecerão.
+EVENT_02_06_14_0030 = ... Com certeza, também a <ruby=passado>história</ruby> que você perdeu.
+EVENT_02_06_14_0040 = Então, até <color=RED>esta noite</color>, reúna <color=RED>duas</color> <color=RED>relíquias do inimigo</color> na Arena e traga-as para mim.
+EVENT_02_06_14_0050 = Estarei esperando aqui, no jardim botânico.|Que as estrelas guiem o seu caminho.
+EVENT_02_06_15_0010 = Você... Isso mesmo! Foi você que botou a biblioteca pra funcionar de novo no fim da primeira rodada, não foi?
+EVENT_02_06_15_0030 = Fui eu.<Voice=SC_PLYR_EVENT_02_06_15_0030_A>|Não fui eu.<Voice=SC_PLYR_EVENT_02_06_15_0030_B>
+EVENT_02_06_16_0010 = Eu sabia! Fazia tempo que eu queria agradecer a você.|Valeu mesmo por aquela vez! Fico devendo uma!
+EVENT_02_06_17_0010 = Ah, lá vem você com brincadeira! Eu sei muito bem que foi você, meu adorado docinho!
+EVENT_02_06_18_0010 = ... E então? Está com algum problema?|É por você que eu torço entre todos os Mestres.|Se quiser perguntar alguma coisa, é só falar, viu?
+EVENT_02_06_18_0010_00 = O Nome Verdadeiro do inimigo.<Voice=SC_PLYR_EVENT_02_06_18_0010_00_A>|Você torce por mim?<Voice=SC_PLYR_EVENT_02_06_18_0010_00_B>|Nada de mais.<Voice=SC_PLYR_EVENT_02_06_18_0010_00_C>
+EVENT_02_06_18_0020 = Isso mesmo! Desde que eu soube do que você fez pela biblioteca, decidi torcer por você!|E a imparcialidade da administração que vá pro espaço!!
+EVENT_02_06_18_0030 = E então? Na verdade, você quer perguntar outra coisa, não quer?|Pode me dizer qualquer coisa, tá?
+EVENT_02_06_18_0030_00 = O Nome Verdadeiro do inimigo.<Voice=SC_PLYR_EVENT_02_06_18_0030_00_A>|Nada de mais.<Voice=SC_PLYR_EVENT_02_06_18_0030_00_B>
+EVENT_02_06_18_0030_01 = Ora, ora! Que humildade! Essa falta de afobação é um charme.|Só podia ser você... Assim dá gosto de torcer!
+EVENT_02_06_18_0030_02 = E então? Na verdade, você quer perguntar outra coisa, não quer?|Pode me dizer qualquer coisa, tá?
+EVENT_02_06_18_0030_03 = O Nome Verdadeiro do inimigo.<Voice=SC_PLYR_EVENT_02_06_18_0030_03_A>|Nada de mais.<Voice=SC_PLYR_EVENT_02_06_18_0030_03_B>
+EVENT_02_06_18_0030_04 = O Nome Verdadeiro do inimigo... Vejamos. Das informações que você reuniu e de tudo por que passou até agora, alguma coisa chamou a sua atenção?
+EVENT_02_06_18_0030_05 = O veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_18_0030_05_A>|A escrita antiga misteriosa.<Voice=SC_PLYR_EVENT_02_06_18_0030_05_B>|A roupa verde do Servo.<Voice=SC_PLYR_EVENT_02_06_18_0030_05_C>
+EVENT_02_06_18_0030_06 = Minha nossa! Uma escrita antiga misteriosa!|Essa é de atiçar a curiosidade!
+EVENT_02_06_18_0030_07 = Só que eu sou um zero à esquerda em línguas.|Nunca tirei mais de 10 em 100 numa prova de inglês.|De escrita antiga... nem me pergunte!
+EVENT_02_06_18_0030_08 = Das informações que você reuniu e de tudo por que passou até agora, mais alguma coisa chamou a sua atenção?
+EVENT_02_06_18_0030_09 = O veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_18_0030_09_A>|A escrita antiga misteriosa.<Voice=SC_PLYR_EVENT_02_06_18_0030_09_B>|A roupa verde do Servo.<Voice=SC_PLYR_EVENT_02_06_18_0030_09_C>
+EVENT_02_06_18_0030_10 = ... A cor da roupa do Servo, é?|A roupa até que diz muita coisa, mas só pela cor não dá pra descobrir nada.
+EVENT_02_06_18_0030_11 = Das informações que você reuniu e de tudo por que passou até agora, mais alguma coisa chamou a sua atenção?
+EVENT_02_06_18_0030_12 = O veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_18_0030_12_A>|A escrita antiga misteriosa.<Voice=SC_PLYR_EVENT_02_06_18_0030_12_B>|A roupa verde do Servo.<Voice=SC_PLYR_EVENT_02_06_18_0030_12_C>
+EVENT_02_06_18_0030_13 = Olha só... Veneno de teixo.|Essa é coisa de quem entende do assunto.
+EVENT_02_06_18_0030_14 = Um veneno natural desses não combina nem um pouco com um Espírito Heroico descolado, criado na cidade grande...
+EVENT_02_06_18_0030_15 = Aposto que esse Servo é um Espírito Heroico com laços fortes com <color=RED>a floresta e a natureza</color>!
+EVENT_02_06_18_0030_15_00 = Entendi...<Voice=SC_PLYR_EVENT_02_06_18_0030_15_00_A>|Eu já tinha percebido.<Voice=SC_PLYR_EVENT_02_06_18_0030_15_00_B>
+EVENT_02_06_18_0030_16 = Claro que depende do Servo, mas muitos Espíritos Heroicos têm raízes em um país ou em uma terra específica.
+EVENT_02_06_18_0030_17 = Pensando bem, é natural, não é?|As <ruby=lendas>epopeias</ruby> que fazem de um herói um Espírito Heroico nascem em cada terra e são contadas por lá.
+EVENT_02_06_18_0030_18 = Quando for investigar a identidade de um Espírito Heroico, olhar por esse ângulo de vez em quando pode render boas surpresas!
+EVENT_02_06_18_0030_19 = Então, até a próxima, <color=BLUE><givenname></color>, meu bem!|Sou o <color=RED>Bibliotecário Lexy</color>, responsável pela biblioteca.|Quando der vontade, venha falar comigo de novo!
+EVENT_02_06_19_0010 = Desde que eu soube do que você fez pela biblioteca, decidi torcer por você.|E a imparcialidade da administração que vá pro espaço.
+EVENT_02_06_19_0020 = A administração é imparcial. Somos proibidos de favorecer um participante específico.|É claro que até eu tenho meus limites, mas...
+EVENT_02_06_19_0030 = Vou ajudar você até o limite de ser apagado do sistema.|Dedicar a vida a quem a gente torce é o mínimo, não acha?
+EVENT_02_06_19_0030_00 = Eu sou o bibliotecário daqui e, em matéria de jogar conversa fora, pode contar comigo!|Quando der vontade, venha falar comigo, tá?
+EVENT_02_06_20_0010 = Fiquei sabendo.|É verdade que aquele <color=BLUE>Dan Blackmore</color> usou um Selo de Comando na enfermaria?
+EVENT_02_06_20_0010_00 = Um Selo de Comando se impõe com força absoluta, desde que esteja ao alcance do Santo Graal.|Em outras palavras, é a exceção que tudo pode...
+EVENT_02_06_20_0010_01 = Sinceramente, é estranho... Não, é incompreensível.|Por que ele usaria um Selo de Comando aqui?
+EVENT_02_06_20_0020 = Porque é um cavaleiro.<Voice=SC_PLYR_EVENT_02_06_20_0020_A>|Por senso de justiça.<Voice=SC_PLYR_EVENT_02_06_20_0020_B>|Por capricho.<Voice=SC_PLYR_EVENT_02_06_20_0020_C>
+EVENT_02_06_21_0010 = ... Cavaleiro, é?|É uma palavra que jamais sairia da boca do velho que eu conheço.
+EVENT_02_06_22_0010 = ... Senso de justiça, é?|Quem diria que aquele velho ardiloso tivesse um espírito tão elevado?
+EVENT_02_06_23_0010 = ... Capricho, é?|Mesmo que seja isso, quem diria que aquele velho ardiloso faria uma coisa dessas?
+EVENT_02_06_23_0010_00 = Eu já tinha avisado, não tinha?|Aquele homem é um belo de um vilão.
+EVENT_02_06_24_0020 = O <color=BLUE>Dan Blackmore</color> que eu conheço é uma <color=RED>fera sedenta de sangue</color>, que usa qualquer meio para vencer e sobreviver.
+EVENT_02_06_24_0030 = Atraía o inimigo usando crianças como isca, atirava na presa pelas costas... Era um atirador desprezível.
+EVENT_02_06_24_0030_00 = Não há como calcular quanto sangue e quantas lágrimas correram por culpa daquele homem, mas...
+EVENT_02_06_24_0040 = Pelo modo como ele trata você, talvez tenha mudado.
+EVENT_02_06_25_0010 = O <color=BLUE>Dan Blackmore</color> que eu conheço é uma <color=RED>fera sedenta de sangue</color>, que usa qualquer meio para vencer e sobreviver.
+EVENT_02_06_25_0020 = Não há como calcular quanto sangue e quantas lágrimas correram por culpa daquele homem, mas...
+EVENT_02_06_25_0030 = Pelo modo como ele trata você, talvez tenha mudado.
+EVENT_02_06_26_0010 = Procurar relíquias para a leitura das estrelas...
+EVENT_02_06_26_0011 = Procurar relíquias para a leitura das estrelas, é?
+EVENT_02_06_26_0012 = Muito bem, <ruby=Mestre>meu amo</ruby>! Vamos atrás das relíquias pra leitura das estrelas!
+EVENT_02_06_26_0020 = Talvez haja vestígios das lutas do homem de verde contra os inimigos.|Comecemos logo a procurar.
+EVENT_02_06_26_0021 = Talvez haja vestígios das lutas daquele homem contra os inimigos.|Vamos começar a procurar?
+EVENT_02_06_26_0022 = Hihi, achar coisa perdida é justamente a minha especialidade.|Não subestime o faro e o rabo de uma raposa!
+EVENT_02_06_27_0010 = Observo o chão com atenção|e vejo alguma coisa com um brilho opaco.<keywait>||Pego com a ponta dos dedos e ergo com cuidado.
+EVENT_02_06_28_0010 = Hum, uma ponta de flecha?|Esta há de ser uma relíquia do homem de verde.
+EVENT_02_06_28_0011 = Uma ponta de flecha, a peça que se encaixa na extremidade da haste.|Só pode ser uma relíquia daquele homem.
+EVENT_02_06_28_0012 = Uma ponta de flecha? É uma relíquia do capa verde, sem dúvida!
+EVENT_02_06_28_0020 = Olhando bem, a ponta de flecha na minha mão|parece bem antiga, de outra época.<keywait>||Deve servir para a leitura das estrelas de <color=BLUE>Rani</color>.<keywait>||Penso nisso enquanto a aperto na mão. É quando...
+EVENT_02_06_28_0020_00 = De repente, uma cena desconhecida se abre dentro da minha cabeça.<keywait>||É como se as memórias de um caçador da floresta, com a flecha já no arco, fluíssem direto para dentro de mim...
+EVENT_02_06_28_0020_01 = <color=DARKGRAY_01>Com esta, são quantas?</color><Voice=SC_EVENT_02_06_28_0020_01>|<color=DARKGRAY_01>Quantas pontas de flecha já afiei aqui?</color><keywait>||<color=DARKGRAY_01>Esses caras têm cabeça de javali, é?</color><Voice=SC_EVENT_02_06_28_0020_01_00>|<color=DARKGRAY_01>Eu mato, mato e eles continuam vindo.</color>|<color=DARKGRAY_01>Será que só sabem ir pra frente?</color>
+EVENT_02_06_28_0020_02 = <color=DARKGRAY_01>Francamente.</color><Voice=SC_EVENT_02_06_28_0020_02>|<color=DARKGRAY_01>Já tava na hora de me darem sossego.</color><keywait>||<color=DARKGRAY_01>... Bom, eu também não faço nada diferente deles.</color><Voice=SC_EVENT_02_06_28_0020_02_00>
+EVENT_02_06_28_0040_00 = ... Hum? As memórias de um caçador da floresta|fluíram para dentro de ti?
+EVENT_02_06_28_0041_00 = ... O quê? As memórias de um caçador da floresta fluíram direto para dentro de você?
+EVENT_02_06_28_0042_00 = ... Hein? As memórias de um caçador da floresta entraram direto na sua cabeça?
+EVENT_02_06_28_0050 = Não sei bem por quê, mas talvez as memórias do homem de verde tenham se projetado nas lacunas das tuas.
+EVENT_02_06_28_0051 = ... Hum. Talvez as memórias dele tenham se projetado nas lacunas das suas, <honorific m=Mestre f=Mestra>.
+EVENT_02_06_28_0052 = Será que as memórias do capa verde se projetaram nas lacunas das suas, meu amo? Algo assim?
+EVENT_02_06_28_0060 = Se aquela moça ler as estrelas, talvez a dúvida também se resolva.
+EVENT_02_06_28_0061 = Se <color=BLUE>Rani</color> ler as estrelas, talvez possamos entender alguma coisa.
+EVENT_02_06_28_0062 = Talvez a moça das estrelas do jardim botânico saiba mais sobre isso.|Quando a gente voltar pra igreja, vamos perguntar!
+EVENT_02_06_29_0010 = Vejo algo caído no chão e o recolho com cuidado.<keywait>||Parece uma pena de pássaro. Isto é...
+EVENT_02_06_30_0010 = Uma pena de voo, daquelas que se prendem à flecha?|Umu. É um trabalho magnífico.
+EVENT_02_06_30_0011 = Isto é uma pena de voo para prender à flecha?|É um belo trabalho.
+EVENT_02_06_30_0012 = É uma pena de voo, das que se prendem à flecha.|Parece de segunda mão, mas tá bem cuidada.
+EVENT_02_06_30_0020 = Se é parte de uma flecha, só pode ter sido deixada aqui|pelo Servo de <color=BLUE>Sir Dan</color>.<keywait>||Deve ser uma relíquia como as que <color=BLUE>Rani</color> procura.<keywait>||E então...
+EVENT_02_06_30_0020_00 = Uma sensação parecida com vertigem toma conta de mim|e uma luz pisca dentro da minha cabeça.<keywait>||O que flui para dentro de mim é a paisagem de uma floresta desconhecida.|Serão... as “memórias” de alguém?
+EVENT_02_06_30_0020_01 = <color=DARKGRAY_01>Penas de voo...</color> <Voice=SC_EVENT_02_06_30_0020_01>|<color=DARKGRAY_01>Com isto, a flecha vai muito mais longe.</color><keywait>||<color=DARKGRAY_01>Até do alto de uma árvore</color>|<color=DARKGRAY_01>dá pra acertar o peito dessa gente.</color><Voice=SC_EVENT_02_06_30_0020_01_00>
+EVENT_02_06_30_0020_02 = <color=DARKGRAY_01>... Opa.</color><Voice=SC_EVENT_02_06_30_0020_02>|<color=DARKGRAY_01>Tá vindo um cheiro de mato pisado.</color><keywait>||<color=DARKGRAY_01>Hora de trabalhar.</color><Voice=SC_EVENT_02_06_30_0020_02_00>|<color=DARKGRAY_01>Vamos resolver isso com eficiência.</color>
+EVENT_02_06_30_0040 = A paisagem de uma floresta?|Talvez tenhas visto algo que o Servo inimigo viveu no passado.
+EVENT_02_06_30_0041 = A paisagem de uma floresta?|Talvez você tenha visto algo que o Servo inimigo viveu no passado.
+EVENT_02_06_30_0042 = A paisagem de uma floresta?|Pode ser alguma coisa que o Servo inimigo viveu no passado.
+EVENT_02_06_30_0050 = És mesmo diferente. Será que tua sensibilidade aos outros...
 EVENT_02_06_30_0051 =
-EVENT_02_06_30_0052 =
-EVENT_02_06_30_0060 =
-EVENT_02_06_30_0061 =
-EVENT_02_06_30_0062 =
-EVENT_02_06_30_0080 =
-EVENT_02_06_30_0090 =
-EVENT_02_06_30_0100 =
-EVENT_02_06_30_0110 =
-EVENT_02_06_30_0111 =
-EVENT_02_06_30_0112 =
-EVENT_02_06_30_0120 =
-EVENT_02_06_30_0121 =
-EVENT_02_06_30_0122 =
-EVENT_02_06_30_0130 =
-EVENT_02_06_30_0131 =
-EVENT_02_06_30_0131_00 =
-EVENT_02_06_30_0132 =
-EVENT_02_06_30_0140 =
-EVENT_02_06_30_0142 =
-EVENT_02_06_31_0010 =
-EVENT_02_06_31_0011 =
-EVENT_02_06_31_0012 =
-EVENT_02_06_32_0010 =
-EVENT_02_06_32_0011 =
-EVENT_02_06_32_0012 =
-EVENT_02_06_33_0010 =
-EVENT_02_06_33_0010_00 =
-EVENT_02_06_33_0011 =
-EVENT_02_06_33_0012 =
-EVENT_02_06_33_0020 =
-EVENT_02_06_33_0021 =
-EVENT_02_06_33_0022 =
-EVENT_02_06_33_0030 =
-EVENT_02_06_33_0031 =
-EVENT_02_06_33_0031_00 =
-EVENT_02_06_33_0031_01 =
-EVENT_02_06_33_0031_02 =
-EVENT_02_06_33_0031_02_00 =
-EVENT_02_06_33_0031_03 =
-EVENT_02_06_33_0032 =
-EVENT_02_06_33_0040 =
-EVENT_02_06_33_0042 =
-EVENT_02_06_33_0050 =
-EVENT_02_06_33_0052 =
-EVENT_02_06_33_0060 =
-EVENT_02_06_33_0062 =
-EVENT_02_06_33_0070 =
-EVENT_02_06_33_0080 =
-EVENT_02_06_33_0082 =
-EVENT_02_06_33_0090 =
-EVENT_02_06_33_0092 =
-EVENT_02_06_33_0100 =
-EVENT_02_06_33_0120 =
-EVENT_02_06_33_0130 =
-EVENT_02_06_33_0140 =
-EVENT_02_06_33_0170 =
-EVENT_02_06_33_0180 =
-EVENT_02_06_33_0190 =
-EVENT_02_06_33_0191 =
-EVENT_02_06_33_0192 =
-EVENT_02_06_33_0200 =
-EVENT_02_06_33_0201_00 =
-EVENT_02_06_33_0202 =
-EVENT_02_06_33_0210 =
-EVENT_02_06_33_0211 =
-EVENT_02_06_33_0212 =
-EVENT_02_06_34_0010 =
-EVENT_02_06_34_0012 =
-EVENT_02_06_34_0020 =
-EVENT_02_06_34_0021 =
-EVENT_02_06_34_0022 =
-EVENT_02_06_34_0030 =
-EVENT_02_06_34_0031 =
-EVENT_02_06_34_0032 =
-EVENT_02_06_34_0040 =
-EVENT_02_06_34_0041 =
-EVENT_02_06_34_0042 =
-EVENT_02_06_34_0050 =
-EVENT_02_06_34_0051 =
-EVENT_02_06_34_0052 =
-EVENT_02_06_34_0052_00 =
-EVENT_02_06_34_0052_01 =
-EVENT_02_06_34_0060 =
-EVENT_02_06_34_0062 =
-EVENT_02_06_34_0070 =
-EVENT_02_06_34_0072 =
-EVENT_02_06_34_0080 =
-EVENT_02_06_34_0081 =
-EVENT_02_06_34_0082 =
-EVENT_02_06_34_0090 =
-EVENT_02_06_34_0090_00 =
-EVENT_02_06_34_0091 =
-EVENT_02_06_34_0091_00 =
-EVENT_02_06_34_0092_00 =
-EVENT_02_06_34_0100 =
-EVENT_02_06_34_0110 =
-EVENT_02_06_34_0120 =
-EVENT_02_06_34_0130 =
-EVENT_02_06_34_0131 =
-EVENT_02_06_34_0132 =
-EVENT_02_06_34_0140 =
-EVENT_02_06_34_0170 =
-EVENT_02_06_34_0180 =
-EVENT_02_06_34_0190 =
-EVENT_02_06_34_0200 =
-EVENT_02_06_34_0210 =
-EVENT_02_06_34_0220 =
-EVENT_02_06_34_0230 =
-EVENT_02_06_35_0010 =
-EVENT_02_06_35_0020 =
-EVENT_02_06_35_0020_00 =
-EVENT_02_06_35_0030 =
-EVENT_02_06_35_0040 =
-EVENT_02_06_35_0050 =
-EVENT_02_06_35_0060 =
-EVENT_02_06_35_0070 =
-EVENT_02_06_35_0080 =
-EVENT_02_06_35_0090 =
-EVENT_02_06_35_0100 =
-EVENT_02_06_35_0110 =
-EVENT_02_06_35_0120 =
-EVENT_02_06_35_0200 =
-EVENT_02_06_35_0201 =
-EVENT_02_06_35_0202 =
-EVENT_02_06_35_0210 =
-EVENT_02_06_35_0220 =
-EVENT_02_06_35_0221 =
-EVENT_02_06_35_0221_00 =
-EVENT_02_06_35_0221_01 =
-EVENT_02_06_35_0222 =
-EVENT_02_06_35_0230 =
-EVENT_02_06_35_0232 =
-EVENT_02_06_35_0232_00 =
-EVENT_02_06_35_0232_01 =
-EVENT_02_06_35_0240 =
-EVENT_02_06_35_0250 =
-EVENT_02_06_35_0251 =
-EVENT_02_06_35_0252 =
-EVENT_02_06_35_0260 =
-EVENT_02_06_35_0280 =
-EVENT_02_06_35_0290 =
-EVENT_02_06_35_0291 =
-EVENT_02_06_35_0292 =
-EVENT_02_06_35_0300 =
-EVENT_02_06_35_0301 =
-EVENT_02_06_35_0310 =
-EVENT_02_06_35_0311 =
-EVENT_02_06_35_0312 =
-EVENT_02_06_35_0320 =
-EVENT_02_06_35_0321 =
-EVENT_02_06_35_0322 =
-EVENT_02_06_36_0010 =
-EVENT_02_06_36_0011 =
-EVENT_02_06_36_0012 =
-EVENT_02_06_36_0020 =
-EVENT_02_06_36_0021 =
-EVENT_02_06_36_0022 =
-EVENT_02_06_36_0030 =
-EVENT_02_06_36_0031 =
-EVENT_02_06_36_0031_00 =
-EVENT_02_06_36_0031_01 =
-EVENT_02_06_36_0031_02 =
-EVENT_02_06_36_0032 =
-EVENT_02_06_37_0010 =
-EVENT_02_06_37_0011 =
-EVENT_02_06_37_0012 =
-EVENT_02_06_37_0020 =
-EVENT_02_06_37_0021 =
-EVENT_02_06_37_0021_00 =
-EVENT_02_06_37_0022 =
-EVENT_02_06_37_0022_00 =
-EVENT_02_06_38_0010 =
-EVENT_02_06_38_0010_00 =
-EVENT_02_06_38_0011 =
-EVENT_02_06_38_0012 =
-EVENT_02_06_40_0010 =
-EVENT_02_06_40_0011 =
-EVENT_02_06_40_0012 =
-EVENT_02_06_41_0010 =
-EVENT_02_06_41_0011 =
-EVENT_02_06_41_0012 =
-EVENT_02_06_41_0020 =
-EVENT_02_06_41_0021 =
-EVENT_02_06_41_0022 =
-EVENT_02_06_41_0030 =
-EVENT_02_06_41_0031 =
-EVENT_02_06_41_0032 =
-EVENT_02_06_41_0040 =
-EVENT_02_06_41_0041 =
-EVENT_02_06_41_0041_00 =
-EVENT_02_06_41_0041_01 =
-EVENT_02_06_41_0041_02 =
-EVENT_02_06_41_0042 =
-EVENT_02_06_42_0010 =
-EVENT_02_06_42_0010_00 =
-EVENT_02_06_42_0010_01 =
-EVENT_02_06_42_0012 =
-EVENT_02_06_42_0012_00 =
-EVENT_02_06_42_0012_01 =
-EVENT_02_06_43_0010 =
-EVENT_02_06_43_0020 =
-EVENT_02_06_43_0030 =
-EVENT_02_06_43_0040 =
-EVENT_02_06_43_0050 =
-EVENT_02_06_44_0010 =
-EVENT_02_06_44_0020 =
-EVENT_02_06_45_0010 =
-EVENT_02_06_45_0011 =
-EVENT_02_06_45_0012 =
-EVENT_02_06_45_0020 =
-EVENT_02_06_45_0021 =
-EVENT_02_06_45_0022 =
-EVENT_02_06_46_0010 =
-EVENT_02_06_46_0020 =
-EVENT_02_06_46_0030 =
-EVENT_02_06_46_0040 =
-EVENT_02_06_46_0050 =
-EVENT_02_06_46_0060 =
-EVENT_02_06_46_0070 =
-EVENT_02_06_46_0080 =
-EVENT_02_06_46_0090 =
-EVENT_02_06_46_0100 =
-EVENT_02_06_46_0101 =
-EVENT_02_06_46_0102 =
-EVENT_02_06_46_0110 =
-EVENT_02_06_46_0111 =
-EVENT_02_06_46_0112 =
-EVENT_02_06_46_0120 =
-EVENT_02_06_46_0130 =
-EVENT_02_06_46_0140 =
-EVENT_02_06_47_0010 =
-EVENT_02_06_47_0020 =
-EVENT_02_06_47_0020_00 =
-EVENT_02_06_47_0020_03 =
-EVENT_02_06_47_0020_05 =
-EVENT_02_06_47_0020_08 =
-EVENT_02_06_47_0020_10 =
-EVENT_02_06_47_0020_13 =
-EVENT_02_06_47_0020_16 =
-EVENT_02_06_47_0020_19 =
-EVENT_02_06_47_0020_21 =
-EVENT_02_06_47_0020_23 =
-EVENT_02_06_47_0020_25 =
-EVENT_02_06_48_0120 =
-EVENT_02_06_48_0130 =
-EVENT_02_06_48_0140 =
-EVENT_02_06_48_0150 =
-EVENT_02_06_49_0010 =
-EVENT_02_06_49_0020 =
-EVENT_02_06_49_0030 =
-EVENT_02_06_49_0031 =
-EVENT_02_06_49_0032 =
-EVENT_02_06_49_0040 =
-EVENT_02_06_49_0041 =
-EVENT_02_06_49_0041_00 =
-EVENT_02_06_49_0042 =
-EVENT_02_06_49_0050 =
-EVENT_02_06_49_0052 =
-EVENT_02_06_49_0052_00 =
-EVENT_02_06_49_0060 =
-EVENT_02_06_49_0061 =
-EVENT_02_06_49_0062 =
-EVENT_02_06_49_0070 =
-EVENT_02_06_49_0071 =
-EVENT_02_06_49_0080 =
-EVENT_02_06_49_0080_00 =
-EVENT_02_06_49_0081 =
-EVENT_02_06_49_0100 =
-EVENT_02_06_49_0110 =
-EVENT_02_06_49_0120 =
-EVENT_02_06_49_0130 =
-EVENT_02_06_49_0140 =
-EVENT_02_06_49_0150 =
-EVENT_02_06_49_0160 =
-EVENT_02_06_49_0170 =
-EVENT_02_06_50_0010 =
-EVENT_02_06_51_0010 =
-EVENT_02_06_51_0020 =
-EVENT_02_06_51_0021 =
-EVENT_02_06_51_0022 =
-EVENT_02_06_51_0030 =
-EVENT_02_06_51_0031 =
-EVENT_02_06_51_0031_00 =
-EVENT_02_06_51_0031_01 =
-EVENT_02_06_51_0032 =
-EVENT_02_06_51_0040 =
-EVENT_02_06_51_0042 =
-EVENT_02_06_52_0010 =
-EVENT_02_06_52_0020 =
-EVENT_02_06_52_0030 =
-EVENT_02_06_52_0040 =
-EVENT_02_06_52_0050 =
-EVENT_02_06_52_0060 =
-EVENT_02_06_52_0070 =
-EVENT_02_06_52_0080 =
-EVENT_02_06_52_0082 =
-EVENT_02_06_53_0010 =
-EVENT_02_06_53_0011 =
-EVENT_02_06_53_0012 =
-EVENT_02_06_54_0010 =
-EVENT_02_06_54_0011 =
-EVENT_02_06_54_0012 =
-EVENT_02_06_55_0010 =
+EVENT_02_06_30_0052 = Você é mesmo um pouquinho diferente, meu amo.|Será que a sua sintonia com as outras pessoas...
+EVENT_02_06_30_0060 = ... Hum?
+EVENT_02_06_30_0061 = ... Hm?
+EVENT_02_06_30_0062 = ... Hum?
+EVENT_02_06_30_0080 = O que vocês tão aprontando, rastejando por aí escondidos?|Ah, catando o lixo da Arena? Pena que não sobrou nada que preste, viu?
+EVENT_02_06_30_0090 = Bom, agora que a gente se esbarrou, não tem mais escapatória.|O que vamos fazer, chefe?
+EVENT_02_06_30_0100 = ... Hum. Aqui serve.|Será um aquecimento antes da Batalha Decisiva.
+EVENT_02_06_30_0110 = Oh! Velho cavaleiro, és mais afeito à luta do que eu pensava.|É tudo o que eu queria.
+EVENT_02_06_30_0111 = Despreza táticas vis, mas não hesita diante da luta em si?|Pois bem, aceitamos o desafio.
+EVENT_02_06_30_0112 = O vovô bonzinho mudou da água pro vinho, é?|... Julgou que era necessário pra guerra de informações. Pois a gente pensa igual.
+EVENT_02_06_30_0120 = ... <ruby=Mestre>Maestro</ruby>, tenho uma ideia para arrancar informações daquele homem de verde.
+EVENT_02_06_30_0121 = <honorific m=Mestre f=Mestra>, é uma boa oportunidade de obter informações sobre o inimigo.|... Tenho uma ideia.
+EVENT_02_06_30_0122 = <ruby=Mestre>Meu amo</ruby>, esta pode ser uma boa chance de arrancar informações do inimigo.
+EVENT_02_06_30_0130 = Que tal? Não queres deixar isto comigo?
+EVENT_02_06_30_0131 = Pode deixar isto comigo?
+EVENT_02_06_30_0131_00 = Quero só ver.<Voice=SC_PLYR_EVENT_02_06_30_0131_00_A>|O que vai fazer?<Voice=SC_PLYR_EVENT_02_06_30_0131_00_B>|... Sei não, hein?<Voice=SC_PLYR_EVENT_02_06_30_0131_00_C>
+EVENT_02_06_30_0132 = Tenho um plano infalível. Você deixa isso comigo?
+EVENT_02_06_30_0140 = Está bem.<Voice=SC_PLYR_EVENT_02_06_30_0140_A>|O que vai fazer?<Voice=SC_PLYR_EVENT_02_06_30_0140_B>|... Sei não, hein?<Voice=SC_PLYR_EVENT_02_06_30_0140_C>
+EVENT_02_06_30_0142 = Pode deixar.<Voice=SC_PLYR_EVENT_02_06_30_0142_A>|O que vai fazer?<Voice=SC_PLYR_EVENT_02_06_30_0142_B>|... Ponha-se no seu lugar.<Voice=SC_PLYR_EVENT_02_06_30_0142_C>
+EVENT_02_06_31_0010 = Hum. Contar o truque de antemão é uma falta de gosto.|Estragaria a graça.
+EVENT_02_06_31_0011 = Isso você vai descobrir na hora. Se eu contar, <honorific m=Mestre f=Mestra>, você, que mente tão mal, vai acabar entregando o plano, não vai?
+EVENT_02_06_31_0012 = Hihihi. Já tá tudo armado, agora é só esperar pra ver o resultado. Se eu contar antes, perde a graça.
+EVENT_02_06_32_0010 = O quê?! Não confias em mim?|Ora, chega de conversa e deixa isto comigo!
+EVENT_02_06_32_0011 = Heh, essa doeu. Mas, mesmo que eu falhe, não corremos perigo. Quanto a isso, pode ficar em paz.
+EVENT_02_06_32_0012 = Não precisa se preocupar. Pode embarcar na minha canoa furada... quer dizer, no meu navio de luxo, e deixar tudo comigo.
+EVENT_02_06_33_0010 = Então, observa por um instante...
+EVENT_02_06_33_0010_00 = O que foi, com essa cara séria?|Tá querendo me dizer alguma coisa?
+EVENT_02_06_33_0011 = Então, só observe por um momento...
+EVENT_02_06_33_0012 = Então, com licencinha...
+EVENT_02_06_33_0020 = Tu aí, Servo de verde. Se queres lutar comigo, ajoelha-te e implora. Diz: “Por favor, conceda-me a honra deste duelo”.
+EVENT_02_06_33_0021 = Tenho, sim, homem de verde. Em cima da árvore você falava bem grosso, mas na frente do seu Mestre fica tão comportado...
+EVENT_02_06_33_0022 = Pois é. É que você vive se escondendo em cima das árvores, e eu achei curioso que, junto do seu <ruby=Mestre>senhor</ruby>, consiga aparecer.
+EVENT_02_06_33_0030 = Fala sério, olha só de que altura você me olha! De onde vem tanta pose, hein?
+EVENT_02_06_33_0031 = E então? Não precisa se esconder desta vez?|Fique à vontade. Pode lutar escondido atrás das árvores.
+EVENT_02_06_33_0031_00 = Mas que sujeitinho desagradável.|Dá pra parar com essa mania de provocar? Me dá nos nervos.
+EVENT_02_06_33_0031_01 = Só estava admirando seu estilo, seu modo de vida. Lutar escondendo tudo. Em vida, agora e daqui para a frente.
+EVENT_02_06_33_0031_02 = E, no entanto, o que houve? Isso não é nada típico de você. Não me diga que as palavras do seu Mestre brilham tanto que você desaprendeu a se esconder.
+EVENT_02_06_33_0031_02_00 = <color=BLUE><servant_rank></color> insulta o Servo inimigo com exagero.<keywait>||Entendi. Então era essa a ideia de que ele falava.<keywait>||É uma provocação escancarada, mas deve ter tocado em algum ponto sensível do Servo inimigo.<keywait>||Nos olhos do homem que sempre fazia pose de indiferença, tenho a impressão de ver se acender uma raiva como fogo.
+EVENT_02_06_33_0031_03 = Chega de conversa fiada. Cai dentro!|Vou tingir de preto esse seu manto com o seu próprio sangue!
+EVENT_02_06_33_0032 = Olha quem fala. Quem é que tava fugindo de um lado pro outro feito um rato, hein?
+EVENT_02_06_33_0040 = Hmpf, nada mais natural. Afinal, eu, bela como uma rosa encantadora, digno-me a enfrentar um bandido como tu.
+EVENT_02_06_33_0042 = Esse seu estilo... Aposto que em vida você se escondia o tempo todo e, até hoje, não consegue lutar direito à luz do dia, né?
+EVENT_02_06_33_0050 = No fim das contas, não passas de um bandido, e a única flor que fazes desabrochar é o ataque pelas costas...
+EVENT_02_06_33_0052 = Logo você, que costuma ser um garotinho tão tímido e medroso. Ficou com inveja do seu Mestre, que não tem medo de se mostrar, e saiu de trás da árvore a contragosto, foi?
+EVENT_02_06_33_0060 = E pensar que o Servo de um velho cavaleiro tão sublime é um mero bandido. Que par mais descabido!|Assim, nem teu Mestre há de encontrar paz.
+EVENT_02_06_33_0062 = Francamente, coitado do velho cavaleiro. Foi obrigado a fazer dupla com um Servo ardiloso e sombrio feito você.
+EVENT_02_06_33_0070 = Ngh...!
+EVENT_02_06_33_0080 = <color=BLUE><servant_rank></color> insulta o Servo inimigo com exagero.<keywait>||Entendi. Então era essa a ideia de que <color=BLUE><servant_rank></color> falava.<keywait>||É uma provocação escancarada,|mas deve ter tocado em algum ponto sensível do Servo inimigo.<keywait>||Nos olhos de <color=BLUE>Archer</color>, que sempre fazia pose de indiferença, tenho a impressão de ver se acender uma raiva como fogo.
+EVENT_02_06_33_0082 = <color=BLUE><servant_rank></color> aproveita a deixa e cobre o Servo inimigo de insultos.<keywait>||Entendi. Então era essa a ideia de que ela falava.<keywait>||É uma provocação escancarada, mas deve ter tocado em algum ponto sensível do Servo inimigo. Aquele rosto indiferente vai ficando vermelho a olhos vistos.
+EVENT_02_06_33_0090 = Ah, é? Isso é bem conversa de uma <ruby=você>nobre</ruby> metida em roupa de luxo.|Olha que eu sou da paz, mas essa me irritou.
+EVENT_02_06_33_0092 = Ha! Uma raposa disfarçada não tem como entender os humanos, né?|Olha que eu sou da paz, mas essa me irritou.
+EVENT_02_06_33_0100 = Vou quebrar esse seu nariz empinado aqui e agora!
+EVENT_02_06_33_0120 = <color=BLUE>Archer</color>, não há necessidade de emboscadas.|Lute de frente.
+EVENT_02_06_33_0130 = Tá, tá, já entendi.|... Mas olha, Sir chefe, esse pedido é meio complicado, viu?
+EVENT_02_06_33_0140 = Proibir emboscada, vá lá. Mas lutar de frente? O senhor sabe com quem tá falando? Andou enchendo a cara, por acaso?
+EVENT_02_06_33_0170 = ... Ai, ai. O chefe é mesmo um cabeça-dura.|Parece a rigidez em pessoa. Viver desse jeito não dá dor nos ombros, não?
+EVENT_02_06_33_0180 = Tá bom, tá bom. É pra lutar? Então eu luto, pronto!
+EVENT_02_06_33_0190 = Por mim, não há problema. Mostra teus modos vulgares de sempre.|Combinam contigo, patife!
+EVENT_02_06_33_0191 = Para quem levou um golpe no ponto fraco, você está bem disposto.|Tem certeza de que quer um duelo frente a frente?
+EVENT_02_06_33_0192 = O que foi? Se ficar aí se lamentando desse jeito vergonhoso, eu aproveito e queimo você, hein?
+EVENT_02_06_33_0200 = ... Hein?!|Primeiro foi bandido e agora é patife, é?!
+EVENT_02_06_33_0201_00 = Você não cala a boca nunca, né? É só que, como Servo, não dá pra ignorar a ordem do Mestre.
+EVENT_02_06_33_0202 = Hã?! Com essa sua magia, não dá nem pra começar um foguinho!
+EVENT_02_06_33_0210 = Se prepara! Vou calar essa sua boca insolente agora mesmo!
+EVENT_02_06_33_0211 = Não faz o meu estilo, mas vou encarar de frente.|Vou quebrar esse nariz empinado, colega!
+EVENT_02_06_33_0212 = Se prepara! Vou calar essa sua boca insolente agora mesmo!
+EVENT_02_06_34_0010 = Lutar de frente, é?|Não é falta de prática, é que eu nunca fiz isso. Bom, vou no instinto!
+EVENT_02_06_34_0012 = Pensando bem, eu levava jeito pra caçar raposa.|Uma espécie rara dessas, melhor abater logo e mandar empalhar.
+EVENT_02_06_34_0020 = Hmpf, falar é fácil. A esta altura, serás capaz de lutar desse modo?
+EVENT_02_06_34_0021 = ... Que surpresa. Eu o tomava por um sujeito leviano, mas é do tipo que morre pelas próprias convicções.
+EVENT_02_06_34_0022 = ... Espécie rara? Empalhar?
+EVENT_02_06_34_0030 = Mesmo que hajas de perder, vais te arrepender se não agires como queres.|Isto é, se tiveres essa franqueza!
+EVENT_02_06_34_0031 = Caçador da floresta. Você não pôde morrer como a pessoa que idealizava. Foi esse pesar que viu refletido no seu nobre Mestre?
+EVENT_02_06_34_0032 = Meu amo, acho que meus ouvidos tão com algum problema. Acabei de ouvir umas palavras inacreditáveis.
+EVENT_02_06_34_0040 = Francamente. Essa sua arrogância é mesmo impressionante.
+EVENT_02_06_34_0041 = ... Sei lá, hein? Parece que nós dois carregamos algum pesar, mas o seu é de outra natureza.
+EVENT_02_06_34_0042 = Hã? É claro que essas suas orelhas têm problema. E são enormes! Nunca tinha visto uma mulher-raposa.
+EVENT_02_06_34_0050 = Ei, <honorific m=Mestre f=Mestra> sem memória aí. Você educou mal essa sua cadelinha, viu?
+EVENT_02_06_34_0051 = Você é um narcisista, e eu, um niilista.|Viu só? Não acha que a gente nasceu pra ser inimigo?
+EVENT_02_06_34_0052 = Ah. Agora caiu a ficha.|Eu e esse verdinho aí não temos mesmo como nos entender.
+EVENT_02_06_34_0052_00 = Que coincidência. Eu também dispenso raposas disfarçadas.|Pensando bem, esquece essa história de empalhar.
+EVENT_02_06_34_0052_01 = Entããão... Esse negócio de empalhar porque eu sou raposa... Você acha que isso é uma piada engraçada?
+EVENT_02_06_34_0060 = E tem mais... De arrependimento, eu já tô servido.|Não preciso ganhar mais nenhum a esta altura.
+EVENT_02_06_34_0062 = É por isso que não dá pra conversar com caipira criado no mato. Já que vai ser irônico, podia pelo menos ter um pouquinho mais de espírito, né?
+EVENT_02_06_34_0070 = Aliás, como é que eu vou me arrepender numa luta ganha, nobre dama? Isso é algum fetiche novo? Você fica excitada?
+EVENT_02_06_34_0072 = ... Raposa maldita. Vai se arrepender de ter me feito lutar a sério.|Nem adianta chorar e pedir desculpa.
+EVENT_02_06_34_0080 = Huhu, isto está cada vez mais divertido. Brandir o chicote contra um sem-vergonha incapaz até de se arrepender é uma de minhas especialidades...
+EVENT_02_06_34_0081 = Hum. Não discordo. Mas, embora eu não seja o mais indicado para dizer isso, no fundo as duas coisas não são a mesma?
+EVENT_02_06_34_0082 = Se fosse piada, eu até pensava em perdoar. Mas, se tiver 1% de verdade nisso, não tem perdão. Trate de morrer de uma vez, e bem morrido!
+EVENT_02_06_34_0090 = Vamos, <ruby=Mestre>Maestro</ruby>, dá-me tuas ordens!
+EVENT_02_06_34_0090_00 = Até que você leva jeito pra girar essa espadona.|Não é Saber à toa. O mínimo do mínimo, mas é.
+EVENT_02_06_34_0091 = Hah! Será?
+EVENT_02_06_34_0091_00 = Pra um Archer, essa sua espada tá bem afiada, hein?|Seu desgraçado, você usa armas escondidas, né?
+EVENT_02_06_34_0092_00 = Que magia mais esquisita. E ainda tem a cara de pau de me chamar de covarde? Enganar os outros é instinto de raposa, é?
+EVENT_02_06_34_0100 = ... Aliás, chefe, posso usar aquele negócio?|Ou aquilo também entra na conta de golpe covarde?
+EVENT_02_06_34_0110 = Faça como achar melhor.|Aquilo é a própria origem do Espírito Heroico que você é.
+EVENT_02_06_34_0120 = É isso mesmo, chefe, falou tudo.|Então, vou com tudo, sem dó...!
+EVENT_02_06_34_0130 = Ngh, a silhueta do homem de verde está se esvaindo...|Assim, minha espada não consegue alcançá-lo!
+EVENT_02_06_34_0131 = Hum... Ele se dissolveu na floresta.|Apaga a própria forma e deixa de ser um alvo? É um truque de fazer qualquer arqueiro chorar.
+EVENT_02_06_34_0132 = O desgraçado do capa verde se escondeu na floresta. Assim vai dar trabalho acertar nele. Bom, é só bater até acertar!
+EVENT_02_06_34_0140 = Haha! É uma das técnicas de matança da <color=RED>floresta de Sherwood</color>.|Que tal? Consegue me pegar?
+EVENT_02_06_34_0170 = ...
+EVENT_02_06_34_0180 = Minha intenção era apenas obter informações... Mas isto também é uma luta.|Vamos seguir em frente, <color=BLUE>Archer</color>.
+EVENT_02_06_34_0190 = Tá, tá. Mas da próxima vez me poupe, chefe. Trocar tiro de frente não compensa pra mim.
+EVENT_02_06_34_0200 = Enquanto ouço as vozes dos dois se afastarem,|sinto minha vista e minha consciência escurecerem.
+EVENT_02_06_34_0210 = Então eu não consigo mesmo alcançar aquele Mestre?<keywait>||O Servo em quem eu confiava também já começa a desaparecer, assim como eu.
+EVENT_02_06_34_0220 = É claro que a causa da derrota|foi a diferença de capacidade.<keywait>||Mas, antes disso, este resultado deve vir da diferença de determinação com que cada um encarou a Guerra do Santo Graal.
+EVENT_02_06_34_0230 = Num canto da consciência que se apaga, penso nessas coisas...<keywait>||E só o que posso fazer é assistir ao desaparecimento do meu próprio corpo.
+EVENT_02_06_35_0010 = Com a intervenção da SE.RA.PH, a luta é encerrada à força.<keywait>||Mesmo impedido de armar emboscadas, seu verdadeiro estilo, o Servo inimigo deu muito trabalho.|Ainda deve ter muitas cartas na manga. É mesmo... um herói de mil batalhas.
+EVENT_02_06_35_0020 = ... Aaah, que canseira. Não é mesmo a minha praia. Esse tipo de coisa não compensa.
+EVENT_02_06_35_0020_00 = Nada de lamúrias. Enquanto for meu Servo, quero que se porte como um cavaleiro.
+EVENT_02_06_35_0030 = Ahaha, isso não faz o menor sentido!|Se tirar a emboscada de mim, o que é que sobra?
+EVENT_02_06_35_0040 = Galã? Só me sobra esta carinha doce de galã!|E isso só funciona com as moças da cidade!
+EVENT_02_06_35_0050 = Não está satisfeito? O poder do caçador de quem falam as lendas dependia apenas de emboscadas?
+EVENT_02_06_35_0060 = Ah... Não, bom, né?|É claro que eu também me esforcei.|E, em matéria de arco, tenho meu orgulho, mas...
+EVENT_02_06_35_0070 = Sim. Eu, que fui atirador, conheço sua perícia melhor do que ninguém.|Tanto que chega a me dar calafrios.
+EVENT_02_06_35_0080 = Nosso modo de encarar a luta é diferente, mas confio na sua perícia, <color=BLUE>Archer</color>.
+EVENT_02_06_35_0090 = ... Ai, ai. Não gosto nem um pouco, mas vou obedecer.|Afinal, o chefe é meu Mestre.
+EVENT_02_06_35_0100 = Francamente, é como lutar sem braços e pernas.|Cada um tem o seu lugar certo no mundo, mas...
+EVENT_02_06_35_0110 = “Sem braços nem pernas, use os dentes.|Arqueiro de primeira atira até com os olhos”, é isso?
+EVENT_02_06_35_0120 = Uau, isso é muito rock'n'roll!|Mas perder uma luta ganha por causa disso seria o fim da picada!
+EVENT_02_06_35_0200 = Perder uma luta ganha?|Para um mero bandido, falas grosso.
+EVENT_02_06_35_0201 = Perder uma luta ganha? De piada, já basta essa sua carinha doce.|Em truques sujos, também somos melhores.
+EVENT_02_06_35_0202 = Perder uma luta ganha? Piada tem hora, e a sua não chega nunca.|Melhor nem tentar. Você não sabe ser engraçado mesmo.
+EVENT_02_06_35_0210 = És um inimigo, mas na Batalha Decisiva eu te concederei misericórdia.|Ao tombares por minha mão, que tua vida indigna ganhe ao menos um pouco de orgulho.
+EVENT_02_06_35_0220 = Haha, isso aí tá mais pra cão feroz do que pra cadelinha.|Essa pose de rei, que dá até gosto, essa extravagância toda, esse egoísmo...
+EVENT_02_06_35_0221 = Hã? Esse cara não perde uma chance de me irritar.|Se quiser, a gente luta mais uma vez!
+EVENT_02_06_35_0221_00 = Acalme-se, <color=BLUE>Archer</color>.|Isso não é do seu feitio.
+EVENT_02_06_35_0221_01 = ... Tsc. E no fim ainda levei bronca do chefe.|Que azar o meu, francamente.
+EVENT_02_06_35_0222 = Hã?! Agora você vai virar peneira, sua desgraçada!|Faz tempo que eu não pego uma presa arisca assim!
+EVENT_02_06_35_0230 = Acho que já entendi qual é a sua.|Você gosta de competição, não gosta?
+EVENT_02_06_35_0232 = Acalme-se, <color=BLUE>Archer</color>.|Isso não é do seu feitio.
+EVENT_02_06_35_0232_00 = Antes da Batalha Decisiva, um duelo particular vai até a terceira troca de golpes. É o limite que a Moon Cell tolera.|Não podemos lutar mais agora.
+EVENT_02_06_35_0232_01 = Chefe, obrigado por me trazer de volta à razão com tanta calma.|... Aaah, que azar o meu, francamente.
+EVENT_02_06_35_0240 = Umu, adoro! Em vida, promovi inúmeras competições.|Cheguei a participar de algumas e até as venci.
+EVENT_02_06_35_0250 = Bem que eu imaginei. Então ironia nunca ia funcionar com você mesmo.
+EVENT_02_06_35_0251 = ... Bom, o acerto de contas fica pra amanhã.|No Coliseu não vai ser assim. Vou acabar com vocês sem dó nem piedade.
+EVENT_02_06_35_0252 = ... Bom, o acerto de contas fica pra amanhã.|No Coliseu não vai ser assim. Vou acabar com vocês sem dó nem piedade.
+EVENT_02_06_35_0260 = Bom, deixa pra lá. Se é nobre, não preciso me segurar.|Da próxima vez, acabo com você sem dó nem piedade.
+EVENT_02_06_35_0280 = <color=BLUE>Sir Dan</color> e o Servo de verde nos dão as costas|e vão embora.<keywait>||<color=BLUE><servant_rank></color> mal olha para os dois e abre um sorriso satisfeito.
+EVENT_02_06_35_0290 = Que tal? Minha provocação foi magnífica, não foi?|Aquele homem de verde até mudou de cor.
+EVENT_02_06_35_0291 = Sofremos com um truque inesperado, mas o plano deu certo.|Que bom que ele mordeu a isca tão fácil.
+EVENT_02_06_35_0292 = O que achou, meu amo? Aquele Archer, que vê o mundo inteiro com desdém, mordeu a isca de um jeito que nem parecia ele, né?
+EVENT_02_06_35_0300 = Com minha provocação, ele perdeu a calma e deixou escapar informações sobre a própria identidade.
+EVENT_02_06_35_0301 = Com a minha provocação, aquele homem perdeu a calma e deixou escapar informações sobre a própria identidade.
+EVENT_02_06_35_0310 = Maestro, lembras-te de alguma expressão pouco familiar que ele disse durante a luta?
+EVENT_02_06_35_0311 = <honorific m=Mestre f=Mestra>, você se lembra de alguma expressão pouco familiar que ele disse durante a luta?
+EVENT_02_06_35_0312 = O capa verde também tem sangue nas veias. Lembra alguma expressão pouco familiar que ele soltou por causa da nossa provocação?
+EVENT_02_06_35_0320 = Galã.<Voice=SC_PLYR_EVENT_02_06_35_0320_A>|Fetiche novo.<Voice=SC_PLYR_EVENT_02_06_35_0320_B>|Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_35_0320_C>
+EVENT_02_06_35_0321 = Narcisista.<Voice=SC_PLYR_EVENT_02_06_35_0321_A>|Niilista.<Voice=SC_PLYR_EVENT_02_06_35_0321_B>|Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_35_0321_C>
+EVENT_02_06_35_0322 = Galã.<Voice=SC_PLYR_EVENT_02_06_35_0322_A>|Virar peneira.<Voice=SC_PLYR_EVENT_02_06_35_0322_B>|Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_35_0322_C>
+EVENT_02_06_36_0010 = Hum? É verdade que ele disse isso, mas essa expressão não tem como levar ao Nome Verdadeiro do inimigo!
+EVENT_02_06_36_0011 = Não estou falando de personalidade. E nada de apontar o dedo para mim ao dizer essa palavra.
+EVENT_02_06_36_0012 = Hummm, é verdade que ele disse isso também, mas não soltou, como quem não quer nada, uma <ruby=palavra>informação</ruby> com mais cara de levar ao Nome Verdadeiro?
+EVENT_02_06_36_0020 = Tenta lembrar mais uma vez. Qual foi a expressão pouco familiar que ele disse durante a luta?
+EVENT_02_06_36_0021 = Tente lembrar mais uma vez. Qual foi a expressão pouco familiar que ele deixou escapar?
+EVENT_02_06_36_0022 = Tenta lembrar mais uma vez. Qual foi a expressão pouco familiar que aquele Archer soltou por causa da nossa provocação?
+EVENT_02_06_36_0030 = Galã.<Voice=SC_PLYR_EVENT_02_06_36_0030_A>|Fetiche novo.<Voice=SC_PLYR_EVENT_02_06_36_0030_B>|Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_36_0030_C>
+EVENT_02_06_36_0031 = Narcisista.<Voice=SC_PLYR_EVENT_02_06_36_0031_A>|Niilista.<Voice=SC_PLYR_EVENT_02_06_36_0031_B>|Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_36_0031_C>
+EVENT_02_06_36_0031_00 = Não estou falando de personalidade. E nada de apontar o dedo para mim ao dizer essa palavra.
+EVENT_02_06_36_0031_01 = Tente lembrar mais uma vez. Qual foi a expressão pouco familiar que ele deixou escapar?
+EVENT_02_06_36_0031_02 = Narcisista.<Voice=SC_PLYR_EVENT_02_06_36_0031_A>|Niilista.<Voice=SC_PLYR_EVENT_02_06_36_0031_B>|Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_36_0031_C>
+EVENT_02_06_36_0032 = Galã.<Voice=SC_PLYR_EVENT_02_06_36_0032_A>|Virar peneira.<Voice=SC_PLYR_EVENT_02_06_36_0032_B>|Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_36_0032_C>
+EVENT_02_06_37_0010 = Umu, tens boa memória. Isso há de ser uma pista para descobrir o Nome Verdadeiro do inimigo.
+EVENT_02_06_37_0011 = Isso. Você prestou atenção. Deve ser uma pista importante para descobrir o Nome Verdadeiro do inimigo.
+EVENT_02_06_37_0012 = É isso! Com certeza um nome próprio desses é uma pista e tanto pra descobrir o Nome Verdadeiro!
+EVENT_02_06_37_0020 = Isso também se deve à minha provocação esplêndida e à minha lábia.|Para mim, arrancar informações é simples. Elogia-me à vontade!
+EVENT_02_06_37_0021 = Não tenho o costume de ser irônico nem de alfinetar os outros.|Que bom que consegui provocá-lo direito.
+EVENT_02_06_37_0021_00 = Ah, claro, né?!<Voice=SC_PLYR_EVENT_02_06_37_0021_00_A>|Vamos logo, Archer.<Voice=SC_PLYR_EVENT_02_06_37_0021_00_B>
+EVENT_02_06_37_0022 = Ufa, pra provocar o adversário, até eu acabei usando um monte de palavra feia. E olha que eu nunca falo esse tipo de coisa! ♡
+EVENT_02_06_37_0022_00 = Pois é, né...<Voice=SC_PLYR_EVENT_02_06_37_0022_00_A>|Vamos logo, Caster.<Voice=SC_PLYR_EVENT_02_06_37_0022_00_B>
+EVENT_02_06_38_0010 = Hum. Com a peça de flecha que acabamos de achar, parece que temos todas as relíquias para <color=BLUE>Rani</color>.|Está tudo pronto para a leitura das estrelas.
+EVENT_02_06_38_0010_00 = As relíquias para Rani foram reunidas!
+EVENT_02_06_38_0011 = Opa. Com a peça de flecha que acabamos de achar, parece que temos todas as relíquias para <color=BLUE>Rani</color>.|Está tudo pronto para a leitura das estrelas.
+EVENT_02_06_38_0012 = Opa! Com a peça de flecha que a gente acabou de achar, parece que já temos todas as relíquias pra <color=BLUE>Rani-san</color>.|Tudo pronto pra leitura das estrelas!
+EVENT_02_06_40_0010 = Encontramos as relíquias sem problemas.|Assim que voltarmos à base, vamos levá-las a Rani.
+EVENT_02_06_40_0011 = Bem ou mal, encontramos as relíquias.|Assim que voltarmos à igreja, vamos levá-las a Rani.
+EVENT_02_06_40_0012 = Conseguimos achar as relíquias do capa verde.|Quando a gente voltar pra igreja, vamos levar pra moça das estrelas!
+EVENT_02_06_41_0010 = Umu. Mais uma vez, voltamos à base em segurança.
+EVENT_02_06_41_0011 = Bom. Voltamos à igreja em segurança.
+EVENT_02_06_41_0012 = Ufa. Deu pra voltar pra igreja numa boa.
+EVENT_02_06_41_0020 = Esta é a última noite do <ruby=Moratorium>período de preparação</ruby> da segunda rodada, e a exploração da Arena também termina aqui.|Lutaste bem nestes seis dias.
+EVENT_02_06_41_0021 = A exploração da Arena da segunda rodada também termina aqui.|Você se saiu bem nestes seis dias.
+EVENT_02_06_41_0022 = Hoje é o último dia do <ruby=Moratorium>período de preparação</ruby> da segunda rodada, e a exploração da Arena também acaba aqui.|Bom trabalho nestes seis dias!
+EVENT_02_06_41_0030 = Em condições normais, eu organizaria as informações sobre o inimigo para a Batalha Decisiva de amanhã, mas...
+EVENT_02_06_41_0031 = Para a Batalha Decisiva de amanhã, eu gostaria de organizar as informações na biblioteca, mas...
+EVENT_02_06_41_0032 = Na verdade, eu queria organizar na biblioteca as informações que a gente juntou, mas, antes disso...
+EVENT_02_06_41_0040 = Desta vez, precisamos levar a <color=BLUE>Rani</color> as relíquias do inimigo que reunimos na Arena.|Ainda é cedo para organizar as informações.
+EVENT_02_06_41_0041 = É melhor entregar primeiro a <color=BLUE>Rani</color> as relíquias que trouxemos.|Depois organizamos as informações.
+EVENT_02_06_41_0041_00 = Rani disse que estaria esperando no jardim botânico.|Vamos até lá?
+EVENT_02_06_41_0041_01 = Espere, <honorific m=Mestre f=Mestra>. Não me diga que vai voltar para o My Room?
+EVENT_02_06_41_0041_02 = Hoje você prometeu conversar com <color=BLUE>Rani</color>.|Vamos passar no jardim botânico antes de voltar para o My Room.
+EVENT_02_06_41_0042 = Vamos entregar as relíquias que a gente juntou na Arena pra <color=BLUE>Rani-san</color>, a moça das estrelas.|Organizar as informações fica pra depois!
+EVENT_02_06_42_0010 = Se bem me lembro, Rani disse que estaria esperando no jardim botânico...
+EVENT_02_06_42_0010_00 = Hum? Não me digas que pretendes voltar para o My Room!
+EVENT_02_06_42_0010_01 = Prometeste conversar com <color=BLUE>Rani</color> esta noite.|Passemos no jardim botânico antes de voltar para o My Room.
+EVENT_02_06_42_0012 = Aquela menina tá esperando no jardim botânico, né?|Vamos invadir o lugar agora mesmo!
+EVENT_02_06_42_0012_00 = Espera aí, <ruby=Mestre>meu amo</ruby>!|Não me diga que vai voltar pro My Room?
+EVENT_02_06_42_0012_01 = Hoje você prometeu conversar com a <color=BLUE>Rani-san</color>.|Antes de voltar pro My Room, vamos passar no jardim botânico.
+EVENT_02_06_43_0010 = Seja bem-<honorific m=vindo f=vinda> de volta, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Vejo que retornou da Arena.
+EVENT_02_06_43_0020 = Vou até o jardim botânico e, como prometido,|encontro <color=BLUE>Rani</color> à minha espera.<keywait>||Com a inexpressividade de sempre, ela me encara fixamente.
+EVENT_02_06_43_0030 = À meia-luz, contemplando as flores, ela parece quase saída de um sonho.<keywait>||Aliás, na escola das preliminares, <color=BLUE>Rani</color> e <color=BLUE>Tohsaka</color> eram chamadas de “as duas musas”. ... Mas parece que era só invenção da administração.
+EVENT_02_06_43_0040 = ... E então?|Se reuniu as relíquias do Servo, poderia entregá-las a mim?
+EVENT_02_06_43_0050 = Entregar as relíquias.<Voice=SC_PLYR_EVENT_02_06_43_0050_A>|Não entregar.<Voice=SC_PLYR_EVENT_02_06_43_0050_B>|... Não quer conversar um pouco antes?<Voice=SC_PLYR_EVENT_02_06_43_0050_C>
+EVENT_02_06_44_0010 = Entendo. Obter informações sobre o inimigo por meio das relíquias era o que você desejava, mas...
+EVENT_02_06_44_0020 = Se mudar de ideia, fale comigo mais uma vez.
+EVENT_02_06_45_0010 = Hum? Que galanteio é esse?|Não íamos entregar a esta moça as relíquias que reunimos?
+EVENT_02_06_45_0011 = Há uma ordem de prioridades. Deixe a conversa fiada para depois.
+EVENT_02_06_45_0012 = Pode parando aí! O que é isso? Uma cantada?|E olha que você já tem a mim!
+EVENT_02_06_45_0020 = Chega de conversas esquisitas e entrega logo as relíquias!
+EVENT_02_06_45_0021 = Vamos. Entregue logo as relíquias a ela.
+EVENT_02_06_45_0022 = Meu amo! Para de falar coisa estranha e entrega rapidinho as relíquias que a gente achou!
+EVENT_02_06_46_0010 = Como me mandaram, entrego a <color=BLUE>Rani</color>|as relíquias que reuni na Arena.<keywait>||Ela recebe as duas e ergue uma delas.
+EVENT_02_06_46_0020 = Sinto fortemente a vontade do Servo.|Esta relíquia deve ser suficiente para ler as estrelas.
+EVENT_02_06_46_0030 = <color=BLUE>Rani</color> disse que queria conhecer as pessoas.<keywait>||Mas será que está certo? Ela está fazendo tudo isso por mim,|alguém que talvez precise enfrentar um dia.<keywait>||Já foi assim com a resistência a veneno.|Não consigo deixar de estranhar as atitudes dela.
+EVENT_02_06_46_0040 = Para mim, as palavras de quem me ensinou são o meu guia.|E foi isto que essas palavras disseram: que eu conhecesse as pessoas.
+EVENT_02_06_46_0050 = Eu quero conhecer você.|Portanto, que você não morra agora já é, para mim, a compensação.
+EVENT_02_06_46_0060 = Agora, vamos começar.
+EVENT_02_06_46_0070 = Com essas palavras, <color=BLUE>Rani</color> põe as duas relíquias|sobre as palmas abertas e fecha os olhos devagar.
+EVENT_02_06_46_0080 = As leis de causa e efeito que as estrelas revelam.|Quem dá ouvidos ao que elas contam pode compreender muitas coisas.
+EVENT_02_06_46_0090 = O Servo de <color=BLUE>Blackmore</color>...|A estrela que regeu a vida dele também brilha em algum ponto dos nove céus.
+EVENT_02_06_46_0100 = Astrologia? Até eu observo um pouco as estrelas, mas disso não gosto. É complicado demais.
+EVENT_02_06_46_0101 = Então é mesmo <ruby=Astrology>astrologia</ruby>.|Não sabia que ainda havia magos que a transmitissem.
+EVENT_02_06_46_0102 = É sukuyoudou, é? Até eu sei fazer um pouquinho dessa astrologia, mas essa Mestra parece ter muita prática.
+EVENT_02_06_46_0110 = Mais do que isso, intrigam-me as palavras de quem a ensinou.|Um dia, talvez tenhamos a chance de saber mais sobre essa moça, mas...
+EVENT_02_06_46_0111 = Mas essas palavras de quem a ensinou me intrigam.|Talvez um dia a gente descubra quem é essa garota, mas...
+EVENT_02_06_46_0112 = Fiquei meio curiosa com essas palavras de quem ensinou ela...|Bom, agora não deve ter nada a ver.
+EVENT_02_06_46_0120 = Como que interrompendo as palavras de <color=BLUE><servant_rank></color>, as duas relíquias emitem um brilho opaco, e as pálpebras fechadas de <color=BLUE>Rani</color> se movem de leve.<keywait>||Será que ela conseguiu ler alguma coisa?
+EVENT_02_06_46_0130 = Isto é... uma floresta? Profunda, escura...
+EVENT_02_06_46_0140 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>. Toque nelas também.
+EVENT_02_06_47_0010 = Esta é a última noite do <ruby=Moratorium>período de preparação</ruby>.|Se reuniu as relíquias do Servo, poderia mostrá-las a mim?
+EVENT_02_06_47_0020 = Entregar as relíquias.<Voice=SC_PLYR_EVENT_02_06_47_0020_A>|Não entregar.<Voice=SC_PLYR_EVENT_02_06_47_0020_B>|Não quer conversar um pouco antes?<Voice=SC_PLYR_EVENT_02_06_47_0020_C>
+EVENT_02_06_47_0020_00 = <color=DARKGRAY_01>Que frio.</color><keywait><Voice=SC_EVENT_02_06_47_0020_00>||<color=DARKGRAY_01>Que escuro.</color><keywait><Voice=SC_EVENT_02_06_47_0020_01>||<color=DARKGRAY_01>Que peso.</color><Voice=SC_EVENT_02_06_47_0020_02>
+EVENT_02_06_47_0020_03 = <color=DARKGRAY_01>Aliás, quando foi a última vez que eu dormi?</color><keywait><Voice=SC_EVENT_02_06_47_0020_03>||<color=DARKGRAY_01>E a última vez que eu comi alguma coisa, quando foi mesmo?</color><Voice=SC_EVENT_02_06_47_0020_04>
+EVENT_02_06_47_0020_05 = <color=DARKGRAY_01>Vivo eu tô.</color><Voice=SC_EVENT_02_06_47_0020_05>|<color=DARKGRAY_01>Mas não me sinto vivo.</color><keywait>||<color=DARKGRAY_01>Vejo tudo cinza e embaçado.</color><Voice=SC_EVENT_02_06_47_0020_06>|<color=DARKGRAY_01>Se é por causa da névoa ou dos meus olhos,|<color=DARKGRAY_01>já nem sei mais.</color><keywait>||<color=DARKGRAY_01>A dor surda grudada na minha cabeça</color><Voice=SC_EVENT_02_06_47_0020_07>|<color=DARKGRAY_01>virou rotina sem eu nem perceber.</color>
+EVENT_02_06_47_0020_08 = <color=DARKGRAY_01>As pernas, pesadas feito chumbo.</color><Voice=SC_EVENT_02_06_47_0020_08>|<color=DARKGRAY_01>Não quero mais levantá-las.</color><keywait>||<color=DARKGRAY_01>As flechas que já disparei milhares de vezes.</color><Voice=SC_EVENT_02_06_47_0020_09>|<color=DARKGRAY_01>Não quero mais pôr nenhuma no arco.</color>
+EVENT_02_06_47_0020_10 = <color=DARKGRAY_01>Mas hoje eles vêm de novo.</color><keywait>||<color=DARKGRAY_01>As risadas nojentas, os olhos de desprezo.|Os saques impiedosos, as exigências cruéis,|as violações atrozes.</color><keywait>||<color=DARKGRAY_01>Eu tenho motivo pra apontar meu arco|contra esses <ruby=desgraçados>opressores</ruby>.</color>
+EVENT_02_06_47_0020_13 = <color=DARKGRAY_01>Bater de frente, com honra, e vencer do jeito certo.<Voice=SC_EVENT_02_06_47_0020_13>|Se desse pra fazer isso, seria ótimo.</color><keywait>||<color=DARKGRAY_01>Mas assim, por mais que a gente se debata,<Voice=SC_EVENT_02_06_47_0020_14>|não tem como agarrar a vitória.</color><keywait>||<color=DARKGRAY_01>No fim das contas, a gente é gente que não tem nada.</color><Voice=SC_EVENT_02_06_47_0020_15>
+EVENT_02_06_47_0020_16 = <color=DARKGRAY_01>Quebrar tratado, emboscar, trair.</color><keywait>||<color=DARKGRAY_01>Veneno, armadilha, golpe baixo.</color><keywait>||<color=DARKGRAY_01>Se for pra vencer, pode vir qualquer coisa.</color>
+EVENT_02_06_47_0020_19 = <color=DARKGRAY_01>Podem me desprezar e me chamar de covarde.</color><Voice=SC_EVENT_02_06_47_0020_19>|<color=DARKGRAY_01>Podem me xingar por ir contra o código de cavalaria.</color><keywait>||<color=DARKGRAY_01>A má fama eu aceito de bom grado.</color><Voice=SC_EVENT_02_06_47_0020_20>|<color=DARKGRAY_01>Elogio da boca pra fora que vá à merda.</color>
+EVENT_02_06_47_0020_21 = <color=DARKGRAY_01>Eu luto por mim mesmo.</color><Voice=SC_EVENT_02_06_47_0020_21>|<color=DARKGRAY_01>Luto pelo que sinto que consigo proteger com estas mãos.</color><keywait>||<color=DARKGRAY_01>Não preciso estar junto deles nesse cantinho de sol.<keywait><Voice=SC_EVENT_02_06_47_0020_22>||<color=DARKGRAY_01>Eu sou torto mesmo.</color><Voice=SC_EVENT_02_06_47_0020_22_00>|<color=DARKGRAY_01>Só não quero ver esse “é assim mesmo” em que o honesto sempre se ferra.</color>
+EVENT_02_06_47_0020_23 = <color=DARKGRAY_01>Pois bem. Hoje eles também deram as caras.</color><Voice=SC_EVENT_02_06_47_0020_23><keywait>||<color=DARKGRAY_01>É só matar o <ruby=cabeça>comandante</ruby><Voice=SC_EVENT_02_06_47_0020_24> que a tropa inteira bate em retirada. É assim que funciona.</color>
+EVENT_02_06_47_0020_25 = <color=DARKGRAY_01>Seguro a flecha com os dedos dormentes de frio.</color><keywait><Voice=SC_EVENT_02_06_47_0020_25>||<color=DARKGRAY_01>Foi mal, matar você antes mesmo da luta.</color><keywait><Voice=SC_EVENT_02_06_47_0020_26>||<color=DARKGRAY_01>Eu, que tanto xingaram de rebelde,<Voice=SC_EVENT_02_06_47_0020_27> vou estourar os miolos do <ruby=cabeça>comandante</ruby>. Lá vai.</color>
+EVENT_02_06_48_0120 = ...
+EVENT_02_06_48_0130 = É uma cor escura... muito escura. Uma vida que, às vezes, carregou a desonra e afundou nas trevas...
+EVENT_02_06_48_0140 = Uma cor em que, à sombra dos louvores, se mistura a amargura do caminho percorrido.
+EVENT_02_06_48_0150 = É a figura de um <color=RED>bandido justiceiro</color> que, vestido de verde, se fundia à floresta e não parava de disparar flechas contra os poderosos...
+EVENT_02_06_49_0010 = Afasto a mão, devagar, das relíquias que <color=BLUE>Rani</color> segura.<keywait>||Talvez por intermédio das mãos dela, eu também vi a cena que ela devia estar vendo.
+EVENT_02_06_49_0020 = Uma vida inteira às escondidas, disparando da escuridão|contra os inimigos, como um atirador covarde.<keywait>||É o oposto da luta de cavaleiro|de que fala <color=BLUE>Sir Dan</color>, o Mestre dele.<keywait>||Quem diria que aquele Servo de fala leve,|que parece tão despreocupado, tivesse um passado desses...
+EVENT_02_06_49_0030 = Hum. Até um bandido tem sua alma, então.|Se é um Espírito Heroico, o homem de verde também há de ter sua <ruby=passado>história</ruby>.
+EVENT_02_06_49_0031 = Uma vida coberta de sujeira? A maioria dos heróis tem algum podre no passado, mas... aquele homem parece ser um caso extremo.
+EVENT_02_06_49_0032 = Hummm. Já eu sou uma personagem rara, que, de certa forma, virou Espírito Heroico só por ser fofa...
+EVENT_02_06_49_0040 = Esqueceste, Maestro? Um Servo é um herói que fez fama em vida e continua a ser venerado pelas gerações futuras.
+EVENT_02_06_49_0041 = Esqueceu, <honorific m=Mestre f=Mestra>? Um Servo é um herói que fez fama em vida e cuja história é contada até as gerações futuras.
+EVENT_02_06_49_0041_00 = Mas os caminhos até lá são variados. Nem todo Espírito Heroico realizou algo de que possa se orgulhar.
+EVENT_02_06_49_0042 = Aquele capa verde até que passou por poucas e boas, né?|Bom, ele tinha mesmo esse ar.
+EVENT_02_06_49_0050 = Há muitos caminhos pelos quais uma pessoa se torna herói.|Alguns trilharam uma jornada gloriosa... Outros, evidentemente, não.
+EVENT_02_06_49_0052 = Existem muitos caminhos até virar herói. Tem gente que sobe na vida com estardalhaço e tem gente que não.
+EVENT_02_06_49_0052_00 = Aquele homem levou uma vida coberta de lama e, por algum acaso, acabou sendo elevado a herói. É só isso.
+EVENT_02_06_49_0060 = <color=BLUE><servant_rank></color> fala como quem lamenta alguma coisa.|Há em sua voz certa ternura e certa fragilidade.<keywait>||E ela, que jornada terá percorrido para se tornar um Espírito Heroico...?
+EVENT_02_06_49_0061 = <color=BLUE><servant_rank></color> fala como quem lamenta alguma coisa.|Sua voz me soa um tanto triste e cansada.<keywait>||E ele, por que terá se tornado o que chamam de Espírito Heroico?
+EVENT_02_06_49_0062 = <color=BLUE><servant_rank></color> fala sem emoção e solta um leve suspiro. Há nela certo desapego, como se contemplasse do alto a própria humanidade.<keywait>||Ela brincou que virou Espírito Heroico só por ser fofa, mas...<keywait>||Ao fim de que caminho <color=BLUE><servant_rank></color> terá se tornado um Espírito Heroico?
+EVENT_02_06_49_0070 = Um homem a quem só restava fazer o papel de bufão...
+EVENT_02_06_49_0071 = Um herói que apontou o arco para os opressores.|Na época dele, alguém que violava a lei. Ou seja, um criminoso.
+EVENT_02_06_49_0080 = Continuo a não gostar daquela leviandade, mas agora compreendo um pouco a índole do homem de verde.
+EVENT_02_06_49_0080_00 = Não sei se ele próprio tem consciência disso, mas este Espírito Heroico parece ter sido reconhecido e lembrado pelas gerações seguintes como um <color=RED>bandido justiceiro</color>.
+EVENT_02_06_49_0081 = Ele tem modos levianos, mas também carrega uma <ruby=passado>história</ruby> à altura de se manifestar como Espírito Heroico.
+EVENT_02_06_49_0100 = Isto não seria uma pista para chegar ao Nome Verdadeiro do inimigo?
+EVENT_02_06_49_0110 = Parece que não há mais nada a ler nestas relíquias.|Encerremos aqui a leitura das estrelas dele.
+EVENT_02_06_49_0120 = Agora é a sua vez de atender ao meu pedido.|Como prometido, você me deixaria ver diretamente as estrelas que estão sobre a sua cabeça?
+EVENT_02_06_49_0130 = ... É verdade.<keywait>||<color=BLUE>Rani</color> leu as estrelas do Servo inimigo|com a condição de que eu a deixasse ver as minhas.
+EVENT_02_06_49_0140 = Mas... eu não tinha pensado muito nisso.|O que significa ver diretamente?<keywait>||Só de ler as estrelas, ela já descobriu tanto do passado do Servo.|Se for ver, até onde <color=BLUE>Rani</color> vai saber sobre mim?
+EVENT_02_06_49_0150 = Não há o que temer.|Além disso, conhecer a sua própria <ruby=passado>história</ruby> também deve ser proveitoso para você...
+EVENT_02_06_49_0160 = Agora, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>, poderia me estender a mão?
+EVENT_02_06_49_0170 = Ah, seja o que Deus quiser!<Voice=SC_PLYR_EVENT_02_06_49_0170_A>|Pensando bem, não quero.<Voice=SC_PLYR_EVENT_02_06_49_0170_B>
+EVENT_02_06_50_0010 = Dá medo pensar que outra pessoa vai descobrir|um passado meu que nem eu conheço.|Mas promessa é promessa.<keywait>||Crio coragem e estendo uma das mãos a <color=BLUE>Rani</color>.
+EVENT_02_06_51_0010 = Apesar das palavras de <color=BLUE>Rani</color>, recolho a mão.<keywait>||É verdade que quero saber quem eu sou.<keywait>||Mas, por algum motivo... tenho a sensação de que dá medo descobrir.
+EVENT_02_06_51_0020 = O que foi, Maestro?|Agora é que te acovardas?
+EVENT_02_06_51_0021 = O que foi, <honorific m=Mestre f=Mestra>?|Chegou até aqui para amarelar?
+EVENT_02_06_51_0022 = O que foi, <ruby=Mestre>meu amo</ruby>?|Não me diga que ficou com medo logo agora?
+EVENT_02_06_51_0030 = Sei que tens receio, mas promessa é promessa. Não gosto de quem falta com a palavra.|Faz como <color=BLUE>Rani</color> diz.
+EVENT_02_06_51_0031 = Mas você recebeu informações do inimigo com a condição de deixar que ela visse suas estrelas, não foi?|Não acho certo quebrar a promessa a esta altura.
+EVENT_02_06_51_0031_00 = <color=BLUE><servant_rank></color> me olha bem nos olhos e diz uma verdade incontestável.<keywait>||Sem ter o que responder, estendo uma das mãos a <color=BLUE>Rani</color>.
+EVENT_02_06_51_0031_01 = Deixar a boca entreaberta.<Voice=SC_PLYR_EVENT_02_06_51_0031_01_A>|Revirar os olhos.<Voice=SC_PLYR_EVENT_02_06_51_0031_01_B>|Fazer o V da vitória com as duas mãos.<Voice=SC_PLYR_EVENT_02_06_51_0031_01_C>
+EVENT_02_06_51_0032 = Mesmo que o seu passado seja uma vergonha atrás da outra, <ruby=Mestre>meu amo</ruby>, eu aceito tudo de corpo e alma.|Então, fica em paz e deixa ela ver as suas estrelas!
+EVENT_02_06_51_0040 = ... Não me agrada, mas, se <color=BLUE><servant_rank></color> insiste tanto, não tem jeito.<keywait>||Com receio, estendo uma das mãos a <color=BLUE>Rani</color>.
+EVENT_02_06_51_0042 = Meu passado não é uma vergonha atrás da outra... É no que quero acreditar, mas não posso garantir.<keywait>||Mesmo assim, ainda que seja um passado de cobrir os olhos, não posso deixar de saber quem eu sou.<keywait>||Com uma ponta de receio, estendo uma das mãos a <color=BLUE>Rani</color>.
+EVENT_02_06_52_0010 = O dedo de <color=BLUE>Rani</color> toca a minha mão. É um dedo fino e surpreendentemente frio.<keywait>||Um frio que lembra algo inanimado,|a ponto de dar a ilusão de que não corre sangue ali.<keywait>||Sentindo esse dedo frio, espero em silêncio as palavras de <color=BLUE>Rani</color>.
+EVENT_02_06_52_0020 = ...
+EVENT_02_06_52_0030 = ...
+EVENT_02_06_52_0040 = ...
+EVENT_02_06_52_0050 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>. Fique à vontade. Relaxe, por favor.|Parece que o seu coração ainda está fechado.
+EVENT_02_06_52_0060 = Meu coração está fechado?<keywait>||Uma conversa espiritual dessas não me diz absolutamente nada.
+EVENT_02_06_52_0070 = Não me diz nada, mas vou fazer o que puder.<keywait>||Neste caso...
+EVENT_02_06_52_0080 = Ficar com o olhar vazio.<Voice=SC_PLYR_EVENT_02_06_52_0080_A>|Deixar a boca entreaberta.<Voice=SC_PLYR_EVENT_02_06_52_0080_B>|Fazer o V da vitória com as duas mãos.<Voice=SC_PLYR_EVENT_02_06_52_0080_C>
+EVENT_02_06_52_0082 = Revirar os olhos.<Voice=SC_PLYR_EVENT_02_06_52_0082_A>|Soltar bem os ombros e pôr a língua para fora.<Voice=SC_PLYR_EVENT_02_06_52_0082_B>|Fazer o V da vitória com as duas mãos.<Voice=SC_PLYR_EVENT_02_06_52_0082_C>
+EVENT_02_06_53_0010 = Isso é a tua ideia de relaxar?|Não fazes mais do que revirar os olhos.|Se vais fazer, faz a sério.
+EVENT_02_06_53_0011 = Cada um tem seu jeito de relaxar, mas... é melhor não mostrar essa cara aos outros. Vão duvidar de alguma coisa na sua condição humana.
+EVENT_02_06_53_0012 = Q-Que jeito original de relaxar, né?|Eu é que não tenho muita vontade de imitar...
+EVENT_02_06_54_0010 = De tensão, realmente, não há nem sombra... Mas, se também não há nem sombra de seriedade, <color=BLUE>Rani</color> há de ter dificuldade...
+EVENT_02_06_54_0011 = Revirar os olhos para relaxar...|Cada um tem seu jeito, mas é melhor não mostrar essa cara aos outros.
+EVENT_02_06_54_0012 = Hã? O que é isso? Imitação de zumbi?|Se for pra fazer, faz direito, por favor.
+EVENT_02_06_55_0010 = Não creio que baste simplesmente esvaziar a cabeça.|Embora seja uma pose que transmite certa felicidade.
 EVENT_02_06_55_0011 =
-EVENT_02_06_55_0012 =
-EVENT_02_06_56_0010 =
-EVENT_02_06_56_0020 =
-EVENT_02_06_56_0030 =
-EVENT_02_06_56_0040 =
-EVENT_02_06_56_0050 =
-EVENT_02_06_56_0060 =
-EVENT_02_06_56_0070 =
-EVENT_02_06_56_0080 =
-EVENT_02_06_56_0090 =
-EVENT_02_06_56_0100 =
-EVENT_02_06_56_0110 =
-EVENT_02_06_56_0120 =
-EVENT_02_06_56_0130 =
-EVENT_02_06_56_0140 =
-EVENT_02_06_56_0150 =
-EVENT_02_06_57_0020 =
-EVENT_02_06_57_0021 =
-EVENT_02_06_57_0022 =
-EVENT_02_06_57_0030 =
-EVENT_02_06_57_0030_00 =
-EVENT_02_06_57_0030_01 =
-EVENT_02_06_57_0031 =
-EVENT_02_06_57_0031_00 =
-EVENT_02_06_57_0031_01 =
-EVENT_02_06_57_0032 =
-EVENT_02_06_57_0032_00 =
-EVENT_02_06_57_0032_01 =
-EVENT_02_06_58_0010 =
-EVENT_02_06_58_0011 =
-EVENT_02_06_58_0012 =
-EVENT_02_06_58_0020 =
-EVENT_02_06_58_0021 =
-EVENT_02_06_58_0022 =
-EVENT_02_06_60_0010 =
-EVENT_02_06_60_0011 =
-EVENT_02_06_60_0012 =
-EVENT_02_06_61_0010 =
+EVENT_02_06_55_0012 = M-Meu amo! Você bateu a cabeça, foi?!|Quer passar na enfermaria de novo?
+EVENT_02_06_56_0010 = ... Isto é estranho.
+EVENT_02_06_56_0020 = Não há nada em você.|Por dentro, você é como um salão vazio...
+EVENT_02_06_56_0030 = Para ser exata, talvez haja algo.|Mas tudo o que vejo é um recipiente vazio.
+EVENT_02_06_56_0040 = Já vi muitas estrelas, mas é a primeira vez que isto acontece.
+EVENT_02_06_56_0050 = O resultado inesperado me deixa sem reação.<keywait>||Estou aqui, agora, pensando e respirando por conta própria.|Mesmo que me digam que não há nada, não consigo entender.
+EVENT_02_06_56_0060 = Já é o bastante.|Mesmo que dedique mais tempo, certamente não verei nada.
+EVENT_02_06_56_0070 = <color=BLUE>Rani</color> continua a falar com indiferença,|sem mudar de expressão.<keywait>||Mas será que, para <color=BLUE>Rani</color>, está bom assim?<keywait>||Ela leu as estrelas do inimigo para mim.|Desse jeito, vou acabar quebrando a promessa.
+EVENT_02_06_56_0080 = ...?|Por que você estaria quebrando a promessa?
+EVENT_02_06_56_0090 = Você me deixou ver as suas estrelas.|Apenas não havia nada ali. A responsabilidade não é sua.
+EVENT_02_06_56_0100 = A resposta de <color=BLUE>Rani</color> soa distante.<keywait>||Mas, mesmo que a responsabilidade não seja minha,|continuo sem jeito por só eu ter recebido informações.<keywait>||E ainda tem a resistência a veneno. Não haverá nada|que eu possa fazer por ela, ao menos em agradecimento?
+EVENT_02_06_56_0110 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>, você é mesmo uma pessoa curiosa.
+EVENT_02_06_56_0120 = ... Algo que você possa fazer por mim.|Vejamos. Nesse caso...
+EVENT_02_06_56_0130 = Se, no futuro, eu me vir em perigo, peço que, nessa hora...
+EVENT_02_06_56_0140 = Se você puder me ajudar, ficarei grata.
+EVENT_02_06_56_0150 = Dito isso, <color=BLUE>Rani</color> vai embora sem esperar a minha resposta.<keywait>||Por que será? Aquelas palavras não pareciam nem um pouco coisa dela.<keywait>||Os olhos de <color=BLUE>Rani</color> estavam tão sem emoção como sempre,|mas tive a impressão de que os lábios dela sorriam de leve.
+EVENT_02_06_57_0020 = Sobre aquela moça, sobre ti... Há coisas que quero conversar, mas...
+EVENT_02_06_57_0021 = Por dentro, <honorific m=meu Mestre f=minha Mestra> é um salão vazio...|Queria saber o que isso significa, mas...
+EVENT_02_06_57_0022 = O <ruby=Mestre>meu amo</ruby> é um salão vazio por dentro...|Coisa boa não deve ser, né? M-a-s...!
+EVENT_02_06_57_0030 = Hoje é a véspera da Batalha Decisiva.|Antes de tudo, vamos organizar as informações sobre o inimigo.
+EVENT_02_06_57_0030_00 = Maestro, amanhã é a Batalha Decisiva.|Ainda hoje, precisamos organizar as informações sobre o inimigo e descobrir o Nome Verdadeiro dele.
+EVENT_02_06_57_0030_01 = Antes de voltar para o My Room, vamos organizar na biblioteca as informações sobre o inimigo.
+EVENT_02_06_57_0031 = Hoje é a véspera da Batalha Decisiva.|Antes de tudo, vamos organizar as informações sobre o inimigo.
+EVENT_02_06_57_0031_00 = <honorific m=Mestre f=Mestra>, amanhã é a Batalha Decisiva.|É melhor descobrirmos ainda esta noite o Nome Verdadeiro do Servo inimigo.
+EVENT_02_06_57_0031_01 = Vamos à biblioteca organizar as informações que reunimos até agora sobre o inimigo.
+EVENT_02_06_57_0032 = Agora o foco é descobrir o Nome Verdadeiro do inimigo.|Partiu biblioteca!
+EVENT_02_06_57_0032_00 = <ruby=Mestre>Meu amo</ruby>, não quero me intrometer, mas não seria melhor descobrir ainda esta noite o Nome Verdadeiro do Servo inimigo?
+EVENT_02_06_57_0032_01 = Deixa pra voltar pro My Room depois. Vamos organizar na biblioteca as informações que a gente juntou até agora sobre o inimigo!
+EVENT_02_06_58_0010 = O que faremos, Maestro?|Organizamos as informações reunidas até agora e vamos atrás do Nome Verdadeiro do inimigo?
+EVENT_02_06_58_0011 = Então, vamos organizar as informações reunidas até hoje e descobrir o Nome Verdadeiro do inimigo.|Tudo pronto, <honorific m=Mestre f=Mestra>?
+EVENT_02_06_58_0012 = E aí, <ruby=Mestre>meu amo</ruby>?|Vamos organizar as informações que a gente juntou e ir atrás do Nome Verdadeiro do inimigo?
+EVENT_02_06_58_0020 = Descobrir o Nome Verdadeiro.<Voice=SC_PLYR_EVENT_02_06_58_0020_A>|... Só um momento.<Voice=SC_PLYR_EVENT_02_06_58_0020_B>
+EVENT_02_06_58_0021 = Descobrir o Nome Verdadeiro.<Voice=SC_PLYR_EVENT_02_06_58_0021_A>|... Só um momento.<Voice=SC_PLYR_EVENT_02_06_58_0021_B>
+EVENT_02_06_58_0022 = Descobrir o Nome Verdadeiro.<Voice=SC_PLYR_EVENT_02_06_58_0022_A>|... Só um momento.<Voice=SC_PLYR_EVENT_02_06_58_0022_B>
+EVENT_02_06_60_0010 = Entendo. Então, quando tudo estiver pronto, voltaremos aqui.
+EVENT_02_06_60_0011 = Certo. Então, quando tudo estiver pronto, voltaremos aqui.
+EVENT_02_06_60_0012 = Tá bom. Então, assim que tudo estiver pronto, a gente volta aqui.
+EVENT_02_06_61_0010 = Hum, mas parece que ainda não leste os livros necessários para chegar ao Nome Verdadeiro dele.
 EVENT_02_06_61_0011 =
-EVENT_02_06_61_0012 =
-EVENT_02_06_61_0020 =
-EVENT_02_06_61_0021 =
-EVENT_02_06_61_0022 =
-EVENT_02_06_62_0010 =
-EVENT_02_06_62_0011 =
-EVENT_02_06_62_0012 =
-EVENT_02_06_63_0010 =
-EVENT_02_06_63_0011 =
-EVENT_02_06_63_0011_00 =
-EVENT_02_06_63_0011_01 =
-EVENT_02_06_63_0011_02 =
-EVENT_02_06_63_0012 =
-EVENT_02_06_63_0020 =
-EVENT_02_06_63_0030 =
-EVENT_02_06_63_0032 =
-EVENT_02_06_63_0040 =
-EVENT_02_06_63_0042 =
-EVENT_02_06_63_0050 =
-EVENT_02_06_63_0060 =
-EVENT_02_06_63_0061 =
-EVENT_02_06_63_0062 =
-EVENT_02_06_64_0010 =
-EVENT_02_06_64_0011 =
-EVENT_02_06_64_0012 =
-EVENT_02_06_64_0020 =
-EVENT_02_06_64_0021 =
-EVENT_02_06_64_0021_00 =
-EVENT_02_06_64_0022 =
-EVENT_02_06_64_0030 =
-EVENT_02_06_64_0040 =
-EVENT_02_06_64_0041 =
-EVENT_02_06_64_0042 =
-EVENT_02_06_64_0050 =
-EVENT_02_06_64_0051 =
-EVENT_02_06_64_0052 =
-EVENT_02_06_64_0060 =
-EVENT_02_06_64_0061 =
-EVENT_02_06_64_0061_00 =
-EVENT_02_06_64_0062 =
-EVENT_02_06_64_0070 =
-EVENT_02_06_64_0072 =
-EVENT_02_06_64_0080 =
-EVENT_02_06_64_0081 =
-EVENT_02_06_64_0082 =
-EVENT_02_06_64_0090 =
+EVENT_02_06_61_0012 = Ué, ué? Assim não pode, viu, meu amo? ♡
+EVENT_02_06_61_0020 = Do jeito que está, não descobriremos a identidade do inimigo.|Só organizaremos as informações depois de ler os livros necessários.
+EVENT_02_06_61_0021 = A preparação também é importante. Vamos começar a organizar as informações só depois de ler os três livros.
+EVENT_02_06_61_0022 = Desse jeito, a gente não chega ao Nome Verdadeiro do inimigo.|Vamos começar a organizar as informações só depois de ler todos os livros sobre o assunto.
+EVENT_02_06_62_0010 = Umu. Comecemos sem demora.
+EVENT_02_06_62_0011 = Certo. Então, vamos começar...
+EVENT_02_06_62_0012 = Sim! Então, vamos começar já!
+EVENT_02_06_63_0010 = Então, recordemos os acontecimentos que parecem importantes e descubramos o Nome Verdadeiro do inimigo.
+EVENT_02_06_63_0011 = É a soma do trabalho de seis dias.|Relembre os acontecimentos que parecem importantes e descubra o Nome Verdadeiro do inimigo.
+EVENT_02_06_63_0011_00 = E há o Servo que acompanha <color=BLUE>Sir Dan</color>.<keywait>||O homem de verde, sempre tão despreocupado, sabe usar venenos|e, assim como o meu Servo de vermelho, é um Espírito Heroico arqueiro,|conhecido como <color=RED>Archer</color>.
+EVENT_02_06_63_0011_01 = O Archer inimigo disparou contra mim duas flechas seguidas.<keywait>||Nas pontas havia um veneno tão forte|que um simples arranhão levaria à morte.<keywait>||O veneno usado pelo Archer inimigo é...
+EVENT_02_06_63_0011_02 = O veneno usado pelo Archer inimigo é...
+EVENT_02_06_63_0012 = É o balanço geral dos seis dias! É só ir lembrando os acontecimentos que parecem importantes que o Nome Verdadeiro do inimigo aparece rapidinho!
+EVENT_02_06_63_0020 = Com as palavras de <color=BLUE><servant_rank></color>,|relembro as lutas que tivemos até agora.<keywait>||O Mestre que vou enfrentar na segunda rodada é <color=BLUE>Dan Blackmore</color>, um militar experiente que entrou na Guerra do Santo Graal como cavaleiro.<keywait>||A diferença de experiência não se compensa em tão pouco tempo.|Como Mestre, tenho de admitir que ainda sou inferior a ele.
+EVENT_02_06_63_0030 = E há o Servo que acompanha <color=BLUE>Sir Dan</color>.<keywait>||O homem de verde, sempre tão despreocupado, sabe usar venenos|e é um Espírito Heroico arqueiro, conhecido como <color=RED>Archer</color>.
+EVENT_02_06_63_0032 = E há o Servo que acompanha <color=BLUE>Sir Dan</color>.<keywait>||O homem de verde, sempre tão despreocupado, sabe usar venenos|e é um Espírito Heroico arqueiro, conhecido como <color=RED>Archer</color>.
+EVENT_02_06_63_0040 = Esse Archer disparou contra mim duas flechas seguidas.<keywait>||Nas pontas havia um veneno tão forte|que um simples arranhão levaria à morte.<keywait>||O veneno usado por Archer é...
+EVENT_02_06_63_0042 = Esse Archer disparou contra mim duas flechas seguidas.<keywait>||Nas pontas havia um veneno tão forte|que um simples arranhão levaria à morte.<keywait>||O veneno usado por Archer é...
+EVENT_02_06_63_0050 = O veneno usado por Archer é...
+EVENT_02_06_63_0060 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_63_0060_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_63_0060_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_63_0060_C>|Veneno do covil da Hidra.<Voice=SC_PLYR_EVENT_02_06_63_0060_D>
+EVENT_02_06_63_0061 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_63_0061_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_63_0061_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_63_0061_C>|Veneno de uma língua venenosa.<Voice=SC_PLYR_EVENT_02_06_63_0061_D>
+EVENT_02_06_63_0062 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_63_0062_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_63_0062_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_63_0062_C>|Veneno da Sesshōseki.<Voice=SC_PLYR_EVENT_02_06_63_0062_D>
+EVENT_02_06_64_0010 = Hum, não é isso. Não ouviste o que disse a moça da enfermaria?
+EVENT_02_06_64_0011 = Hum? Não é isso, é? Já esqueceu o que <color=BLUE>Matou Sakura</color> nos contou na enfermaria?
+EVENT_02_06_64_0012 = Ué? Era isso mesmo? Acho que não era um veneno tão batido, com cara de filme de suspense.
+EVENT_02_06_64_0020 = Pensa mais uma vez. Ele usou um veneno muito peculiar. Veneno de que era aquele?
+EVENT_02_06_64_0021 = <honorific m=Mestre f=Mestra>, tente lembrar mais uma vez.|Que veneno ele usou?
+EVENT_02_06_64_0021_00 = O veneno usado pelo Archer inimigo é...
+EVENT_02_06_64_0022 = Tenta lembrar mais uma vez. O veneno que aquele capa verde usou era de quê?
+EVENT_02_06_64_0030 = O veneno usado por Archer é...
+EVENT_02_06_64_0040 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0040_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0040_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0040_C>|Veneno do covil da Hidra.<Voice=SC_PLYR_EVENT_02_06_64_0040_D>
+EVENT_02_06_64_0041 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0041_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0041_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0041_C>|Veneno de uma língua venenosa.<Voice=SC_PLYR_EVENT_02_06_64_0041_D>
+EVENT_02_06_64_0042 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0042_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0042_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0042_C>|Veneno da Sesshōseki.<Voice=SC_PLYR_EVENT_02_06_64_0042_D>
+EVENT_02_06_64_0050 = Hum? O que é um baiacu? Um peixe com veneno no fígado?|Não parece ter relação com o veneno de agora...
+EVENT_02_06_64_0051 = Isso seria tetrodotoxina, uma neurotoxina que tirou a vida de muitos amantes da boa mesa. Mas não deve ter relação com o veneno desta vez.
+EVENT_02_06_64_0052 = Hummm... Tinha um monte de peixe na Arena, mas acho que não vi nenhum baiacu, viu?
+EVENT_02_06_64_0060 = Pensa mais uma vez. Ele usou um veneno muito peculiar. Veneno de que era aquele?
+EVENT_02_06_64_0061 = <honorific m=Mestre f=Mestra>, tente lembrar mais uma vez.|Que veneno ele usou?
+EVENT_02_06_64_0061_00 = O veneno usado pelo Archer inimigo é...
+EVENT_02_06_64_0062 = Tenta lembrar mais uma vez. O veneno que aquele capa verde usou era de quê?
+EVENT_02_06_64_0070 = O veneno usado por Archer é...
+EVENT_02_06_64_0072 = O veneno usado por Archer é...
+EVENT_02_06_64_0080 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0080_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0080_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0080_C>|Veneno do covil da Hidra.<Voice=SC_PLYR_EVENT_02_06_64_0080_D>
+EVENT_02_06_64_0081 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0081_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0081_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0081_C>|Veneno de uma língua venenosa.<Voice=SC_PLYR_EVENT_02_06_64_0081_D>
+EVENT_02_06_64_0082 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0082_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0082_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0082_C>|Veneno da Sesshōseki.<Voice=SC_PLYR_EVENT_02_06_64_0082_D>
+EVENT_02_06_64_0090 = Oh, conheces até um veneno desses! Mas ele só existe na mitologia. Não há de ter relação com o de agora.
 EVENT_02_06_64_0091 =
-EVENT_02_06_64_0092 =
-EVENT_02_06_64_0100 =
-EVENT_02_06_64_0101 =
-EVENT_02_06_64_0101_00 =
-EVENT_02_06_64_0102 =
-EVENT_02_06_64_0110 =
-EVENT_02_06_64_0120 =
-EVENT_02_06_64_0121 =
-EVENT_02_06_64_0122 =
-EVENT_02_06_65_0010 =
-EVENT_02_06_65_0020 =
-EVENT_02_06_65_0021 =
-EVENT_02_06_65_0022 =
-EVENT_02_06_65_0030 =
-EVENT_02_06_65_0031 =
-EVENT_02_06_65_0032 =
-EVENT_02_06_65_0040 =
-EVENT_02_06_65_0050 =
-EVENT_02_06_65_0051 =
-EVENT_02_06_65_0052 =
-EVENT_02_06_66_0010 =
-EVENT_02_06_66_0011 =
-EVENT_02_06_66_0012 =
-EVENT_02_06_66_0020 =
-EVENT_02_06_66_0021 =
-EVENT_02_06_66_0022 =
-EVENT_02_06_66_0030 =
-EVENT_02_06_66_0040 =
-EVENT_02_06_66_0041 =
-EVENT_02_06_66_0042 =
-EVENT_02_06_66_0050 =
-EVENT_02_06_66_0051 =
-EVENT_02_06_66_0052 =
-EVENT_02_06_66_0060 =
-EVENT_02_06_66_0061 =
-EVENT_02_06_66_0062 =
-EVENT_02_06_66_0070 =
-EVENT_02_06_66_0080 =
-EVENT_02_06_66_0081 =
-EVENT_02_06_66_0082 =
-EVENT_02_06_66_0090 =
-EVENT_02_06_66_0091 =
-EVENT_02_06_66_0092 =
-EVENT_02_06_66_0100 =
-EVENT_02_06_66_0101 =
-EVENT_02_06_66_0102 =
-EVENT_02_06_66_0110 =
-EVENT_02_06_66_0120 =
-EVENT_02_06_66_0121 =
-EVENT_02_06_66_0122 =
-EVENT_02_06_67_0010 =
-EVENT_02_06_67_0020 =
-EVENT_02_06_67_0021 =
-EVENT_02_06_67_0022 =
-EVENT_02_06_67_0030 =
-EVENT_02_06_67_0031 =
-EVENT_02_06_67_0032 =
-EVENT_02_06_67_0040 =
-EVENT_02_06_67_0050 =
-EVENT_02_06_67_0060 =
-EVENT_02_06_68_0010 =
-EVENT_02_06_68_0011 =
-EVENT_02_06_68_0012 =
-EVENT_02_06_68_0020 =
-EVENT_02_06_68_0021 =
-EVENT_02_06_68_0022 =
-EVENT_02_06_68_0030 =
-EVENT_02_06_68_0040 =
-EVENT_02_06_68_0050 =
-EVENT_02_06_68_0051 =
-EVENT_02_06_68_0052 =
-EVENT_02_06_68_0060 =
-EVENT_02_06_68_0061 =
-EVENT_02_06_68_0062 =
-EVENT_02_06_68_0070 =
-EVENT_02_06_68_0080 =
-EVENT_02_06_68_0090 =
-EVENT_02_06_68_0091 =
-EVENT_02_06_68_0092 =
-EVENT_02_06_68_0100 =
-EVENT_02_06_68_0101 =
-EVENT_02_06_68_0101_00 =
-EVENT_02_06_68_0102 =
-EVENT_02_06_68_0110 =
-EVENT_02_06_68_0120 =
-EVENT_02_06_69_0010 =
-EVENT_02_06_69_0010_00 =
-EVENT_02_06_69_0011_00 =
-EVENT_02_06_69_0020 =
-EVENT_02_06_69_0021 =
-EVENT_02_06_69_0022 =
-EVENT_02_06_69_0030 =
-EVENT_02_06_69_0040 =
-EVENT_02_06_69_0050 =
-EVENT_02_06_70_0010 =
-EVENT_02_06_70_0020 =
-EVENT_02_06_70_0030 =
-EVENT_02_06_70_0040 =
-EVENT_02_06_71_0010 =
-EVENT_02_06_71_0020 =
-EVENT_02_06_71_0030 =
-EVENT_02_06_71_0040 =
-EVENT_02_06_71_0040_00 =
-EVENT_02_06_71_0040_01 =
-EVENT_02_06_71_0040_02 =
-EVENT_02_06_71_0040_03 =
-EVENT_02_06_72_0010 =
-EVENT_02_06_72_0020 =
-EVENT_02_06_73_0010 =
-EVENT_02_06_73_0011 =
-EVENT_02_06_73_0012 =
-EVENT_02_06_75_0060 =
-EVENT_02_06_75_0061 =
-EVENT_02_06_75_0062 =
-EVENT_02_06_76_0010 =
-EVENT_02_06_76_0011 =
-EVENT_02_06_76_0012 =
-EVENT_02_06_77_0010 =
-EVENT_02_06_77_0011 =
-EVENT_02_06_77_0012 =
-EVENT_02_06_77_0020 =
-EVENT_02_06_77_0020_00 =
-EVENT_02_06_77_0021 =
-EVENT_02_06_77_0021_00 =
-EVENT_02_06_77_0022 =
-EVENT_02_06_77_0022_00 =
-EVENT_02_06_78_0010 =
-EVENT_02_06_78_0011 =
-EVENT_02_06_78_0012 =
-EVENT_02_06_79_0010 =
-EVENT_02_06_79_0011 =
-EVENT_02_06_79_0012 =
-EVENT_02_06_80_0010 =
-EVENT_02_06_80_0010_00 =
-EVENT_02_06_80_0011 =
-EVENT_02_06_80_0011_00 =
-EVENT_02_06_80_0012 =
-EVENT_02_06_80_0012_00 =
-EVENT_02_06_81_0010 =
-EVENT_02_06_81_0011 =
-EVENT_02_06_81_0012 =
-EVENT_02_06_81_0020 =
-EVENT_02_06_81_0021 =
-EVENT_02_06_81_0022 =
-EVENT_02_06_81_0030 =
-EVENT_02_06_81_0031 =
-EVENT_02_06_81_0032 =
-EVENT_02_06_81_0040 =
+EVENT_02_06_64_0092 = ... Sesshōseki? O que é isso? Nunca ouvi falar.|Pode deixar que eu <ruby=delete>apago</ruby> esse conhecimento inútil da sua cabeça, meu amo.
+EVENT_02_06_64_0100 = Pensa mais uma vez. Ele usou um veneno muito peculiar. Veneno de que era aquele?
+EVENT_02_06_64_0101 = Mas agora não é hora de brincadeira. De que era o veneno que o Archer inimigo usou?
+EVENT_02_06_64_0101_00 = O veneno usado pelo Archer inimigo é...
+EVENT_02_06_64_0102 = Bom, vamos recomeçar. Tenta lembrar direitinho mais uma vez. O veneno que aquele capa verde usou era de quê?
+EVENT_02_06_64_0110 = O veneno usado por Archer é...
+EVENT_02_06_64_0120 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0120_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0120_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0120_C>|Veneno do covil da Hidra.<Voice=SC_PLYR_EVENT_02_06_64_0120_D>
+EVENT_02_06_64_0121 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0121_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0121_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0121_C>|Veneno de uma língua venenosa.<Voice=SC_PLYR_EVENT_02_06_64_0121_D>
+EVENT_02_06_64_0122 = Veneno da raiz de acônito.<Voice=SC_PLYR_EVENT_02_06_64_0122_A>|Veneno do teixo.<Voice=SC_PLYR_EVENT_02_06_64_0122_B>|Veneno do fígado de baiacu.<Voice=SC_PLYR_EVENT_02_06_64_0122_C>|Veneno da Sesshōseki.<Voice=SC_PLYR_EVENT_02_06_64_0122_D>
+EVENT_02_06_65_0010 = Isso mesmo. O que cobria a ponta das flechas do Archer inimigo|era “<color=RED>veneno de teixo</color>”.<keywait>||Segundo <color=BLUE>Sakura</color>, que me examinou, é um veneno raro, que só poderia ter sido criado por alguém que vive na floresta.
+EVENT_02_06_65_0020 = Alguém que vive na floresta...|Quando o provoquei, também surgiu o nome de uma floresta desconhecida.
+EVENT_02_06_65_0021 = Alguém que vive na floresta...|Na luta de hoje na Arena, ele também mencionou uma floresta de nome bem característico.
+EVENT_02_06_65_0022 = Alguém que vive na floresta, é? Com a minha provocação fofa, o capa verde deixou escapar o nome de uma floresta que eu não conhecia, né?
+EVENT_02_06_65_0030 = Maestro, é uma informação importante para chegar ao Nome Verdadeiro do inimigo.|Lembras-te do nome daquela floresta?
+EVENT_02_06_65_0031 = Aquilo deve ser uma pista que leva ao Nome Verdadeiro.|<honorific m=Mestre f=Mestra>, você se lembra do nome da floresta que aquele homem mencionou?
+EVENT_02_06_65_0032 = Com certeza aquilo é uma pista importante.|Lembra qual era o nome da floresta?
+EVENT_02_06_65_0040 = O nome da floresta que Archer mencionou é...
+EVENT_02_06_65_0050 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_65_0050_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_65_0050_B>|Schwarzwald.<Voice=SC_PLYR_EVENT_02_06_65_0050_C>|Floresta de Brocéliande.<Voice=SC_PLYR_EVENT_02_06_65_0050_D>
+EVENT_02_06_65_0051 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_65_0051_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_65_0051_B>|Floresta de Brocéliande.<Voice=SC_PLYR_EVENT_02_06_65_0051_C>|Memento mori.<Voice=SC_PLYR_EVENT_02_06_65_0051_D>
+EVENT_02_06_65_0052 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_65_0052_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_65_0052_B>|Floresta de Tulgey.<Voice=SC_PLYR_EVENT_02_06_65_0052_C>|Mata-fome caprichado.<Voice=SC_PLYR_EVENT_02_06_65_0052_D>
+EVENT_02_06_66_0010 = Não. O nome não era esse.|Não me digas que esqueceste a informação que tive o trabalho de arrancar!
+EVENT_02_06_66_0011 = Não, não era essa floresta. Já esqueceu a informação que tivemos o trabalho de arrancar do inimigo?
+EVENT_02_06_66_0012 = Ué? Era esse o nome? Meu plano de provocação deu tão certo e você já esqueceu...?
+EVENT_02_06_66_0020 = Percorre tuas memórias e tenta lembrar.|O nome da floresta desconhecida que aquele homem mencionou é...
+EVENT_02_06_66_0021 = <honorific m=Mestre f=Mestra>, tente lembrar direito.|O nome da floresta que o Archer inimigo mencionou é...
+EVENT_02_06_66_0022 = <ruby=Mestre>Meu amo</ruby>, tenta puxar pela memória mais uma vez.|O nome da floresta que o capa verde mencionou é...
+EVENT_02_06_66_0030 = O nome da floresta que Archer mencionou é...
+EVENT_02_06_66_0040 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0040_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0040_B>|Schwarzwald.<Voice=SC_PLYR_EVENT_02_06_66_0040_C>|Floresta de Brocéliande.<Voice=SC_PLYR_EVENT_02_06_66_0040_D>
+EVENT_02_06_66_0041 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0041_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0041_B>|Floresta de Brocéliande.<Voice=SC_PLYR_EVENT_02_06_66_0041_C>|Memento mori.<Voice=SC_PLYR_EVENT_02_06_66_0041_D>
+EVENT_02_06_66_0042 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0042_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0042_B>|Floresta de Tulgey.<Voice=SC_PLYR_EVENT_02_06_66_0042_C>|Mata-fome caprichado.<Voice=SC_PLYR_EVENT_02_06_66_0042_D>
+EVENT_02_06_66_0050 = Oh, isso é nome de floresta? Desperta meu interesse, mas não há de ter relação com a floresta de agora.
+EVENT_02_06_66_0051 = Hum? Você não estava prestando atenção? A floresta de que aquele homem falou não tinha esse nome.
+EVENT_02_06_66_0052 = Essa não é a floresta que aparece num conto de fadas famoso? Acho que não era dela que aquele cara tava falando.
+EVENT_02_06_66_0060 = Percorre tuas memórias e tenta lembrar.|O nome da floresta desconhecida que aquele homem mencionou é...
+EVENT_02_06_66_0061 = <honorific m=Mestre f=Mestra>, tente lembrar direito.|O nome da floresta que o Archer inimigo mencionou é...
+EVENT_02_06_66_0062 = <ruby=Mestre>Meu amo</ruby>, tenta puxar pela memória mais uma vez.|O nome da floresta que o capa verde mencionou é...
+EVENT_02_06_66_0070 = O nome da floresta que Archer mencionou é...
+EVENT_02_06_66_0080 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0080_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0080_B>|Schwarzwald.<Voice=SC_PLYR_EVENT_02_06_66_0080_C>|Floresta de Brocéliande.<Voice=SC_PLYR_EVENT_02_06_66_0080_D>
+EVENT_02_06_66_0081 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0081_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0081_B>|Floresta de Brocéliande.<Voice=SC_PLYR_EVENT_02_06_66_0081_C>|Memento mori.<Voice=SC_PLYR_EVENT_02_06_66_0081_D>
+EVENT_02_06_66_0082 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0082_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0082_B>|Floresta de Tulgey.<Voice=SC_PLYR_EVENT_02_06_66_0082_C>|Mata-fome caprichado.<Voice=SC_PLYR_EVENT_02_06_66_0082_D>
+EVENT_02_06_66_0090 = Hum? A floresta não tinha esse nome. Eu me dei ao trabalho de provocar o homem de verde para descobrir, e já esqueceste?
+EVENT_02_06_66_0091 = Isso é latim. Vou fazer questão de não explicar o significado.
+EVENT_02_06_66_0092 = É mesmo, né? Mata-fome bom tem que ser prato cheio! Porção pequena ou normal é coisa de quem foge da raia!
+EVENT_02_06_66_0100 = Percorre tuas memórias e tenta lembrar.|O nome da floresta desconhecida que aquele homem mencionou é...
+EVENT_02_06_66_0101 = Pare de achar que disse algo espirituoso e tente lembrar direito.|Qual era o nome da floresta que o inimigo mencionou?
+EVENT_02_06_66_0102 = ... Dito isso, tenta lembrar mais uma vez, agora a sério.|Qual era o nome da floresta que o capa verde mencionou?
+EVENT_02_06_66_0110 = O nome da floresta que Archer mencionou é...
+EVENT_02_06_66_0120 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0120_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0120_B>|Schwarzwald.<Voice=SC_PLYR_EVENT_02_06_66_0120_C>|Floresta de Brocéliande.<Voice=SC_PLYR_EVENT_02_06_66_0120_D>
+EVENT_02_06_66_0121 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0121_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0121_B>|Floresta de Brocéliande.<Voice=SC_PLYR_EVENT_02_06_66_0121_C>|Memento mori.<Voice=SC_PLYR_EVENT_02_06_66_0121_D>
+EVENT_02_06_66_0122 = Floresta de Sherwood.<Voice=SC_PLYR_EVENT_02_06_66_0122_A>|Floresta da Escuridão.<Voice=SC_PLYR_EVENT_02_06_66_0122_B>|Floresta de Tulgey.<Voice=SC_PLYR_EVENT_02_06_66_0122_C>|Mata-fome caprichado.<Voice=SC_PLYR_EVENT_02_06_66_0122_D>
+EVENT_02_06_67_0010 = Isso mesmo. O que o Servo inimigo mencionou foi a “<color=RED>floresta de Sherwood</color>”.<keywait>||Segundo o texto que li há pouco, essa floresta da Inglaterra|é um lugar sagrado e milagroso, cercado de inúmeras histórias.
+EVENT_02_06_67_0020 = Umu. Um Servo Archer ligado a uma floresta sagrada e milagrosa. Só com isso, já dá para reduzir os candidatos...
+EVENT_02_06_67_0021 = Sim. Um Servo Archer ligado a uma floresta sagrada e milagrosa. Deve ser uma grande pista.
+EVENT_02_06_67_0022 = Um Servo Archer ligado a uma floresta sagrada e milagrosa. Isso é uma baita pista!
+EVENT_02_06_67_0030 = E agora há pouco obtivemos mais informações com a leitura das estrelas de <color=BLUE>Rani</color>.
+EVENT_02_06_67_0031 = E, com a leitura das estrelas de <color=BLUE>Rani</color>, obtivemos mais informações sobre o inimigo.
+EVENT_02_06_67_0032 = E tem mais, e tem mais! Na leitura das estrelas da <color=BLUE>Rani-san</color>, a gente conseguiu informações novinhas.
+EVENT_02_06_67_0040 = Isso mesmo. Quando toquei nas relíquias que entreguei a <color=BLUE>Rani</color>,|vi o Servo de verde, parado numa floresta escura.<keywait>||Pelo que vi ali, o que o caracteriza como herói é...
+EVENT_02_06_67_0050 = O que caracteriza o Servo inimigo como herói|é ter sido...
+EVENT_02_06_67_0060 = Reverenciado como guardião da realeza.<Voice=SC_PLYR_EVENT_02_06_67_0060_A>|Aclamado como bandido justiceiro da floresta.<Voice=SC_PLYR_EVENT_02_06_67_0060_B>|Querido como imperador do povão.<Voice=SC_PLYR_EVENT_02_06_67_0060_C>|Amado como astro do cinema.<Voice=SC_PLYR_EVENT_02_06_67_0060_D>
+EVENT_02_06_68_0010 = Hum? Não é isso. Não era ele justamente o oposto de um guardião da realeza?
+EVENT_02_06_68_0011 = Não, não é isso. Acabamos de ouvir falar disso, não foi?
+EVENT_02_06_68_0012 = Ué? Era isso mesmo? Acho que ele era um Espírito Heroico que é justamente o contrário de um guardião da realeza.
+EVENT_02_06_68_0020 = Tenta lembrar mais uma vez. O que caracteriza como herói o homem de verde que viste na floresta escura é...
+EVENT_02_06_68_0021 = Tente se lembrar mais uma vez. O que caracteriza como herói aquele homem que você viu na floresta escura é...
+EVENT_02_06_68_0022 = Vamos, vamos, pensa mais uma vez. O que caracteriza como herói o capa verde que você viu na floresta escura é...
+EVENT_02_06_68_0030 = O que caracteriza o Servo inimigo como herói|é ter sido...
+EVENT_02_06_68_0040 = Reverenciado como guardião da realeza.<Voice=SC_PLYR_EVENT_02_06_68_0040_A>|Aclamado como bandido justiceiro da floresta.<Voice=SC_PLYR_EVENT_02_06_68_0040_B>|Querido como imperador do povão.<Voice=SC_PLYR_EVENT_02_06_68_0040_C>|Amado como astro do cinema.<Voice=SC_PLYR_EVENT_02_06_68_0040_D>
+EVENT_02_06_68_0050 = Hum. Não é isso. Um bandido daqueles, imperador...?|Ainda não acordaste direito?
+EVENT_02_06_68_0051 = Ora, ora, aquele homem, imperador?|A imagem que ele passa é justamente a oposta.
+EVENT_02_06_68_0052 = Hum, hum? Era isso mesmo? Acho que ele era um Espírito Heroico do tipo que bate de frente com imperadores.
+EVENT_02_06_68_0060 = Tenta lembrar mais uma vez. O que caracteriza como herói o homem de verde que viste na floresta escura é...
+EVENT_02_06_68_0061 = Tente se lembrar mais uma vez. O que caracteriza como herói aquele homem que você viu na floresta escura é...
+EVENT_02_06_68_0062 = Vamos, vamos, pensa mais uma vez. O que caracteriza como herói o capa verde que você viu na floresta escura é...
+EVENT_02_06_68_0070 = O que caracteriza o Servo inimigo como herói|é ter sido...
+EVENT_02_06_68_0080 = Reverenciado como guardião da realeza.<Voice=SC_PLYR_EVENT_02_06_68_0080_A>|Aclamado como bandido justiceiro da floresta.<Voice=SC_PLYR_EVENT_02_06_68_0080_B>|Querido como imperador do povão.<Voice=SC_PLYR_EVENT_02_06_68_0080_C>|Amado como astro do cinema.<Voice=SC_PLYR_EVENT_02_06_68_0080_D>
+EVENT_02_06_68_0090 = Oh, um astro do cinema? Até eu sonho em ser algo assim, mas não há de ter relação com este Espírito Heroico.
+EVENT_02_06_68_0091 = Ai, ai. Um homem que não se mostra, astro do cinema?|Como é que se brilha na tela às escondidas?
+EVENT_02_06_68_0092 = Meu amo, você sempre tem uma resposta maluca dessas na manga, né? É hobby? É <ruby=fetiche>mania</ruby>?
+EVENT_02_06_68_0100 = Tenta lembrar mais uma vez. O que caracteriza como herói o homem de verde que viste na floresta escura é...
+EVENT_02_06_68_0101 = Tente se lembrar mais uma vez. O que caracteriza como herói aquele homem que você viu na floresta escura é...
+EVENT_02_06_68_0101_00 = É. O bem e o mal mudam conforme a posição de quem olha. Ao menos o povo daquela época o respeitava como bandido justiceiro e transmitiu sua existência às gerações seguintes.
+EVENT_02_06_68_0102 = Vamos, vamos, pensa mais uma vez. O que caracteriza como herói o capa verde que você viu na floresta escura é...
+EVENT_02_06_68_0110 = O que caracteriza o Servo inimigo como herói|é ter sido...
+EVENT_02_06_68_0120 = Reverenciado como guardião da realeza.<Voice=SC_PLYR_EVENT_02_06_68_0120_A>|Aclamado como bandido justiceiro da floresta.<Voice=SC_PLYR_EVENT_02_06_68_0120_B>|Querido como imperador do povão.<Voice=SC_PLYR_EVENT_02_06_68_0120_C>|Amado como astro do cinema.<Voice=SC_PLYR_EVENT_02_06_68_0120_D>
+EVENT_02_06_69_0010 = Isso mesmo. A figura dele que vi por intermédio de <color=BLUE>Rani</color> era a própria imagem|do “bandido justiceiro” que aponta o arco para os opressores.<keywait>||Não importa o que ele próprio pense disso. O que o tornou|um Espírito Heroico devem ter sido seus atos em vida.
+EVENT_02_06_69_0010_00 = Um bandido justiceiro que aponta o arco para os opressores...|De certo modo, não me soa como uma história alheia... Mas não importa.
+EVENT_02_06_69_0011_00 = Com certeza ele nem se dá conta, né?|Bom, quem age se achando um bandido justiceiro dificilmente vira Espírito Heroico.
+EVENT_02_06_69_0020 = E então, Maestro? Com tantas informações, não consegues chegar ao Nome Verdadeiro dele?
+EVENT_02_06_69_0021 = Muito bem, <honorific m=Mestre f=Mestra>. Com tantas informações, deve dar para chegar ao Nome Verdadeiro do inimigo.
+EVENT_02_06_69_0022 = E aí, <ruby=Mestre>meu amo</ruby>? Com tantas informações assim, não dá pra chegar ao Nome Verdadeiro do inimigo?
+EVENT_02_06_69_0030 = Um arqueiro que domina venenos, com laços profundos com uma floresta|sagrada e milagrosa. Um bandido justiceiro que luta contra opressores.<keywait>||Como <color=BLUE><servant_rank></color> disse, são pouquíssimos os grandes nomes da história|que cumprem todas essas condições.<keywait>||Pelas informações reunidas até agora, o Nome Verdadeiro do Servo inimigo é...
+EVENT_02_06_69_0040 = O Nome Verdadeiro do Servo inimigo é...
+EVENT_02_06_69_0050 = Fritz Haber.<Voice=SC_PLYR_EVENT_02_06_69_0050_A>|Guilherme, o Conquistador.<Voice=SC_PLYR_EVENT_02_06_69_0050_B>|Ishikawa Goemon.<Voice=SC_PLYR_EVENT_02_06_69_0050_C>|Robin Hood.<Voice=SC_PLYR_EVENT_02_06_69_0050_D>
+EVENT_02_06_70_0010 = Não, não é isso.<keywait>||Se bem me lembro, vi esse nome em um livro sobre venenos.|É o homem que desenvolveu um gás tóxico.<keywait>||Talvez ele também seja um dos nomes que ficaram na história da humanidade,|mas não deve ter relação com este Espírito Heroico.
+EVENT_02_06_70_0020 = Vou pensar mais uma vez.<keywait>||Tem ligação com florestas e venenos, é perito no uso do arco|e é um bandido justiceiro que luta contra opressores.<keywait>||Por essas informações,|o Nome Verdadeiro do Servo inimigo é...
+EVENT_02_06_70_0030 = O Nome Verdadeiro do Servo inimigo é...
+EVENT_02_06_70_0040 = Fritz Haber.<Voice=SC_PLYR_EVENT_02_06_70_0040_A>|Guilherme, o Conquistador.<Voice=SC_PLYR_EVENT_02_06_70_0040_B>|Ishikawa Goemon.<Voice=SC_PLYR_EVENT_02_06_70_0040_C>|Robin Hood.<Voice=SC_PLYR_EVENT_02_06_70_0040_D>
+EVENT_02_06_71_0010 = Não, não é isso.<keywait>||Se bem me lembro, é o nome de um governante|que aparecia em um livro sobre a floresta de Sherwood.<keywait>||Este Espírito Heroico deve ser justamente o oposto de reis e nobres como ele.
+EVENT_02_06_71_0020 = Vou pensar mais uma vez.<keywait>||Tem ligação com florestas e venenos, é perito no uso do arco|e é um bandido justiceiro que luta contra opressores.<keywait>||Por essas informações,|o Nome Verdadeiro do Servo inimigo é...
+EVENT_02_06_71_0030 = O Nome Verdadeiro do Servo inimigo é...
+EVENT_02_06_71_0040 = Fritz Haber.<Voice=SC_PLYR_EVENT_02_06_71_0040_A>|Guilherme, o Conquistador.<Voice=SC_PLYR_EVENT_02_06_71_0040_B>|Ishikawa Goemon.<Voice=SC_PLYR_EVENT_02_06_71_0040_C>|Robin Hood.<Voice=SC_PLYR_EVENT_02_06_71_0040_D>
+EVENT_02_06_71_0040_00 = Não, não é isso.<keywait>||Ishikawa Goemon foi, sem dúvida, um bandido justiceiro, mas não era|um homem da floresta nem tinha relação com arco e flecha.<keywait>||Além disso, se fosse ele o Espírito Heroico,|acho que falaria mais como um típico malandro da velha Edo.
+EVENT_02_06_71_0040_01 = Vou pensar mais uma vez.<keywait>||Tem ligação com florestas e venenos, é perito no uso do arco|e é um bandido justiceiro que luta contra opressores.<keywait>||Por essas informações,|o Nome Verdadeiro do Servo inimigo é...
+EVENT_02_06_71_0040_02 = O Nome Verdadeiro do Servo inimigo é...
+EVENT_02_06_71_0040_03 = Fritz Haber.<Voice=SC_PLYR_EVENT_02_06_71_0040_03_A>|Guilherme, o Conquistador.<Voice=SC_PLYR_EVENT_02_06_71_0040_03_B>|Ishikawa Goemon.<Voice=SC_PLYR_EVENT_02_06_71_0040_03_C>|Robin Hood.<Voice=SC_PLYR_EVENT_02_06_71_0040_03_D>
+EVENT_02_06_72_0010 = <center>Um mestre do arco que se esconde na floresta de Sherwood.|<center>Em sua origem, um bandido justiceiro lendário,|<center>nascido das “orações” do povo inglês oprimido.<keywait>||<center>Homem de justiça, resistiu a João Sem-Terra, o tirano da época.|<center>Oculto na floresta escura, lutou contra os opressores do povo.<keywait>||<center>Sua identidade é desconhecida, mas “alguém” existiu de fato.|<center>Escondido na floresta, armou seu arco|<center>não por si mesmo, mas pelas pessoas.|<center>Ele é o “herói sem rosto”.
+EVENT_02_06_72_0020 = <color=RED>Robin Hood</color>...|Não há dúvida de que esse é o Nome Verdadeiro dele.<keywait>||O Servo do velho soldado que se diz cavaleiro era um bandido justiceiro oculto na floresta, que não escolhia meios para lutar contra os opressores.
+EVENT_02_06_73_0010 = Muito bem. O Nome Verdadeiro revela também as características dele. Assim seremos mais eficientes em combate e teremos <color=RED>mais ações por turno</color>.
+EVENT_02_06_73_0011 = Com o Nome Verdadeiro, podemos prever o que o inimigo tem na manga. Seremos mais eficientes em combate e teremos <color=RED>mais ações por turno</color>.
+EVENT_02_06_73_0012 = Sabendo o Nome Verdadeiro, dá pra entender as características do inimigo e agir com mais eficiência na luta.|E a gente ainda ganha <color=RED>mais ações por turno</color>!
+EVENT_02_06_75_0060 = Umu. Foi um belo resultado. Já organizamos informações o bastante.
+EVENT_02_06_75_0061 = Muito bem, <honorific m=Mestre f=Mestra>. Agora estamos preparados para a Batalha Decisiva.
+EVENT_02_06_75_0062 = Bela organização, <ruby=Mestre>meu amo</ruby>! Agora tá tudo pronto pra Batalha Decisiva!
+EVENT_02_06_76_0010 = Bem, agora só resta voltar ao My Room e recuperar as forças para amanhã.
+EVENT_02_06_76_0011 = Foi uma boa organização das informações.|Agora é recuperar as forças no My Room.
+EVENT_02_06_76_0012 = Conseguimos descobrir o Nome Verdadeiro do inimigo.|Agora é recuperar as forças no My Room!
+EVENT_02_06_77_0010 = Maestro, organizaste muito bem as informações há pouco.|O ambiente da biblioteca também não me desagrada.
+EVENT_02_06_77_0011 = Já na segunda rodada, parece que você pegou o jeito de descobrir o Nome Verdadeiro do inimigo. Espero que continue nesse ritmo.
+EVENT_02_06_77_0012 = Nesta segunda rodada, a sua dedução brilhante também deu um show, meu amo.|Agora fiquei ainda mais ansiosa pra amanhã!
+EVENT_02_06_77_0020 = ... Bem, amanhã é, enfim, a Batalha Decisiva.|Que tal nos recolhermos cedo esta noite?
+EVENT_02_06_77_0020_00 = Vamos dormir.<Voice=SC_PLYR_EVENT_02_06_77_0020_00_A>|... Só um momento.<Voice=SC_PLYR_EVENT_02_06_77_0020_00_B>
+EVENT_02_06_77_0021 = ... Bem, amanhã é, enfim, a Batalha Decisiva.|Que tal irmos dormir mais cedo esta noite?
+EVENT_02_06_77_0021_00 = Vamos dormir.<Voice=SC_PLYR_EVENT_02_06_77_0021_00_A>|... Só um momento.<Voice=SC_PLYR_EVENT_02_06_77_0021_00_B>
+EVENT_02_06_77_0022 = E aí, que tal? Hoje a gente podia ir pra cama mais cedo e se dar ao luxo de uma conversinha de travesseiro!
+EVENT_02_06_77_0022_00 = Vamos nessa.<Voice=SC_PLYR_EVENT_02_06_77_0022_00_A>|... Só um momento.<Voice=SC_PLYR_EVENT_02_06_77_0022_00_B>
+EVENT_02_06_78_0010 = Umu. Então, encerremos por hoje e vamos para a cama.
+EVENT_02_06_78_0011 = Certo. É uma decisão sensata...
+EVENT_02_06_78_0012 = Sim! Então, com licencinha, já vou indo...
+EVENT_02_06_79_0010 = Entendo. Então, quando terminares o que tens a fazer, fala comigo mais uma vez.
+EVENT_02_06_79_0011 = Entendo. Então, quando terminar o que tem a fazer, fale comigo de novo.
+EVENT_02_06_79_0012 = Hum, hum, entendi. Então, quando terminar o que tem pra fazer, fala comigo de novo.
+EVENT_02_06_80_0010 = Amanhã é, enfim, a Batalha Decisiva. Que tal nos recolhermos cedo esta noite?
+EVENT_02_06_80_0010_00 = Vamos dormir.<Voice=SC_PLYR_EVENT_02_06_80_0010_00_A>|... Só um momento.<Voice=SC_PLYR_EVENT_02_06_80_0010_00_B>
+EVENT_02_06_80_0011 = Se já está tudo pronto para amanhã, recomendo descansar cedo. O que me diz?
+EVENT_02_06_80_0011_00 = Vou descansar.<Voice=SC_PLYR_EVENT_02_06_80_0011_00_A>|Ainda não está tudo pronto.<Voice=SC_PLYR_EVENT_02_06_80_0011_00_B>
+EVENT_02_06_80_0012 = Amanhã é a Batalha Decisiva. Que tal ir pra cama mais cedo esta noite e se dar ao luxo de uma conversinha de travesseiro?
+EVENT_02_06_80_0012_00 = Vamos nessa.<Voice=SC_PLYR_EVENT_02_06_80_0012_00_A>|... Só um momento.<Voice=SC_PLYR_EVENT_02_06_80_0012_00_B>
+EVENT_02_06_81_0010 = A astrologia de <color=BLUE>Rani</color> foi bastante interessante.
+EVENT_02_06_81_0011 = Aquela garota misteriosa... <color=BLUE>Rani</color> disse que <honorific m=o meu Mestre f=a minha Mestra>, por dentro, é um salão vazio.
+EVENT_02_06_81_0012 = A esquisitinha do jardim botânico, a <color=BLUE>Rani-san</color>, disse que você é um salão vazio por dentro, meu amo.
+EVENT_02_06_81_0020 = É uma pena não termos descoberto quem tu és, mas...|Umu. Essa história de salão vazio também é interessante.
+EVENT_02_06_81_0021 = Ela não parece do tipo que faz piada de mau gosto.|Não há dúvida de que <honorific m=meu Mestre f=minha Mestra> nasceu sob estrelas bem peculiares.
+EVENT_02_06_81_0022 = O salão vazio, pra resumir, é como fica o salão principal de um templo sem a estátua do Buda. Amplo e sem nada dentro, sabe?
+EVENT_02_06_81_0030 = É claro que não existe pessoa sem passado.|Por isso mesmo, o que significarão as palavras dela...?
+EVENT_02_06_81_0031 = E a própria <color=BLUE>Rani</color>, que leu suas estrelas, tem um ar singular, diferente do de outros Mestres.
+EVENT_02_06_81_0032 = ... Bom, seja como for, o meu amo é mesmo cheio de mistérios, e isso é o máximo!
+EVENT_02_06_81_0040 = Umu! Isso é bom, Maestro! <honorific m=Um Mestre cheio f=Uma Mestra cheia> de mistérios também tem sua graça. Não achas?
 EVENT_02_06_81_0041 =
-EVENT_02_06_81_0042 =
-EVENT_02_06_81_0050 =
-EVENT_02_06_81_0051 =
-EVENT_02_06_81_0052 =
-EVENT_02_06_82_0010 =
-EVENT_02_06_82_0011 =
-EVENT_02_06_82_0012 =
-EVENT_02_06_82_0020 =
+EVENT_02_06_81_0042 = Um ar misterioooso, um certo lado sombrio, sempre uma descoberta nova quando a gente tá junto...|É exatamente o amo dos meus sonhos!
+EVENT_02_06_81_0050 = Olha a “graça” aí de novo!<Voice=SC_PLYR_EVENT_02_06_81_0050_A>|Sempre otimista, hein?<Voice=SC_PLYR_EVENT_02_06_81_0050_B>|... Não acho, não.<Voice=SC_PLYR_EVENT_02_06_81_0050_C>
+EVENT_02_06_81_0051 = Isso foi uma ironia?<Voice=SC_PLYR_EVENT_02_06_81_0051_A>|Que jeito horrível de falar.<Voice=SC_PLYR_EVENT_02_06_81_0051_B>|... Isso não me consola, viu?<Voice=SC_PLYR_EVENT_02_06_81_0051_C>
+EVENT_02_06_81_0052 = Que otimismo.<Voice=SC_PLYR_EVENT_02_06_81_0052_A>|Tenho um ar misterioso?<Voice=SC_PLYR_EVENT_02_06_81_0052_B>|Dos sonhos...?<Voice=SC_PLYR_EVENT_02_06_81_0052_C>
+EVENT_02_06_82_0010 = Umu, umu. Detesto rodeios, mas também é enfadonho enxergar tudo às claras.
+EVENT_02_06_82_0011 = Ah, desculpe. Era para ser um consolo, mas, se incomodou, peço desculpas.
+EVENT_02_06_82_0012 = Sim! Se a gente soubesse de tudo às claras, não teria graça nenhuma.
+EVENT_02_06_82_0020 = É quando há algo que nos escapa que o interesse desperta.|Isso é digno de quem é <honorific m=meu Mestre f=minha Mestra>!
 EVENT_02_06_82_0021 =
-EVENT_02_06_82_0022 =
-EVENT_02_06_83_0010 =
-EVENT_02_06_83_0011 =
-EVENT_02_06_83_0012 =
-EVENT_02_06_83_0020 =
+EVENT_02_06_82_0022 = Este mundo e as pessoas que vivem nele só são interessantes porque têm mistérios. É o que eu acho.|Por isso, o meu amo, cheio de mistérios, é uma preciosidade!
+EVENT_02_06_83_0010 = ... Umu. Para quem a vive, a perda das memórias não é uma situação em que se possa achar graça.
+EVENT_02_06_83_0011 = Hahaha. Eu não disse qual dos dois mistérios é o mais profundo, disse?
+EVENT_02_06_83_0012 = Pois é. Será que é porque você não tem memórias? Quando tá pensando em alguma coisa, seu rosto fica enigmático e supercharmoso.
+EVENT_02_06_83_0020 = Mas é quando há algo que nos escapa que o interesse desperta.|Isso é digno de quem é <honorific m=meu Mestre f=minha Mestra>!
 EVENT_02_06_83_0021 =
-EVENT_02_06_83_0022 =
-EVENT_02_06_84_0010 =
-EVENT_02_06_84_0011 =
-EVENT_02_06_84_0012 =
-EVENT_02_06_84_0020 =
-EVENT_02_06_84_0021 =
-EVENT_02_06_84_0022 =
-EVENT_02_06_84_0030 =
-EVENT_02_06_84_0031 =
-EVENT_02_06_84_0032 =
-EVENT_02_06_84_0040 =
-EVENT_02_06_85_0010 =
-EVENT_02_06_85_0011 =
-EVENT_02_06_85_0012 =
-EVENT_02_06_86_0010 =
-EVENT_02_06_86_0020 =
-EVENT_02_06_86_0021 =
-EVENT_02_06_86_0022 =
-EVENT_02_06_86_0030 =
-EVENT_02_06_86_0031 =
-EVENT_02_06_86_0032 =
-EVENT_02_06_86_0040 =
-EVENT_02_06_86_0041 =
-EVENT_02_06_86_0042 =
-EVENT_02_06_86_0050 =
-EVENT_02_06_86_0051 =
-EVENT_02_06_86_0052 =
-EVENT_02_06_86_0060 =
-EVENT_02_06_86_0061 =
-EVENT_02_06_86_0062 =
-EVENT_02_06_86_0070 =
-EVENT_02_06_86_0072 =
-EVENT_02_06_87_0010 =
-EVENT_02_06_87_0011 =
-EVENT_02_06_87_0012 =
-EVENT_02_06_87_0020 =
-EVENT_02_06_87_0021 =
-EVENT_02_06_87_0022 =
-EVENT_02_06_88_0020 =
-EVENT_02_06_88_0021 =
-EVENT_02_06_88_0022 =
-EVENT_02_06_88_0030 =
-EVENT_02_06_88_0031 =
-EVENT_02_06_88_0032 =
+EVENT_02_06_83_0022 = Mas, olha, a sua cara de quem tá no mundo da lua e você dormindo pesado com o maior bocão aberto também são uma graça! Eu adoro tudo!
+EVENT_02_06_84_0010 = <color=BLUE><servant_rank></color> diz isso e sorri, satisfeita.<keywait>||Deve ser por consideração a mim, que até agora não recuperei as memórias,|que ela se esforça para se mostrar alegre.<keywait>||Já percebo essa gentileza dela.
+EVENT_02_06_84_0011 = <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||Tomada ao pé da letra, essa história de me achar interessante soa um pouco distante,|mas, vinda de <color=BLUE><servant_rank></color>, com certeza é uma forma de atenção.<keywait>||... Provavelmente. Com certeza.|Talvez.
+EVENT_02_06_84_0012 = <color=BLUE><servant_rank></color> diz isso e sorri.<keywait>||Se ela sempre me põe nas alturas desse jeito,|deve ser para elevar a motivação <honorific m=do seu Mestre f=da sua Mestra>,|que até agora não recuperou as memórias.<keywait>||Por trás do tom de brincadeira,|sinto essa atenção tão gentil.
+EVENT_02_06_84_0020 = Hum. Comparado ao primeiro dia da segunda rodada, teu semblante está bem melhor.
+EVENT_02_06_84_0021 = Mas, <honorific m=Mestre f=Mestra>, comparado ao|primeiro dia da segunda rodada,|seu semblante mudou um pouco.
+EVENT_02_06_84_0022 = Nem parece a mesma cara do primeiro dia da segunda rodada, meu amo.
+EVENT_02_06_84_0030 = Não precisas dizer nada, eu já sei. As palavras e os atos daquele velho cavaleiro te tocaram, não foi?
+EVENT_02_06_84_0031 = As palavras e os atos daquele velho cavaleiro mexeram com você?
+EVENT_02_06_84_0032 = As palavras daquele vovô... do <color=BLUE>Sir Dan</color>, tocaram você?
+EVENT_02_06_84_0040 = Tocaram.<Voice=SC_PLYR_EVENT_02_06_84_0040_A>|Nem um pouco.<Voice=SC_PLYR_EVENT_02_06_84_0040_B>|Quero conversar mais com ele.<Voice=SC_PLYR_EVENT_02_06_84_0040_C>
+EVENT_02_06_85_0010 = Hum? É mesmo? Aos meus olhos, em maior ou menor grau, algo ali te havia feito pensar...
+EVENT_02_06_85_0011 = Ora. Aos meus olhos, a influência não parecia pequena.
+EVENT_02_06_85_0012 = Ué, ué? É mesmo? Vendo aqui do lado, parecia que alguma coisa, mais ou menos, tinha mexido com você.
+EVENT_02_06_86_0010 = Na enfermaria e na capela, ainda que por pouco tempo,|vi e ouvi os atos e as palavras de <color=BLUE>Sir Dan</color>.<keywait>||Há algo no modo de ser daquele <ruby=veterano>velho soldado</ruby> que de fato me fez pensar.
+EVENT_02_06_86_0020 = Umu. Um novato perdido que pede lições a um veterano...|É sempre uma bela cena.
+EVENT_02_06_86_0021 = Dizem que o sábio aprende com a história, e o tolo, com a experiência. Um velho soldado carrega a história nas costas. Deve haver muito o que aprender com ele.
+EVENT_02_06_86_0022 = É mesmo, né? As palavras de cavaleiro que ele disse ontem também calaram fundo no meu peito.
+EVENT_02_06_86_0030 = Não é mesmo nada mau ter um velho general como adversário.|O orgulho e a trajetória de batalhas são de outra ordem.
+EVENT_02_06_86_0031 = Não temos como saber que tipo de homem é o <color=BLUE>Dan Blackmore</color> do mundo real nem por quais campos de batalha ele passou, mas...
+EVENT_02_06_86_0032 = E tem mais... Ele foi até a capela às escondidas pra pensar na esposa. Aquele vovô com certeza é uma boa pessoa.
+EVENT_02_06_86_0040 = ... Mas ele não passa de um inimigo com quem decidiremos quem vence.|Que tuas lições com ele terminem aqui.
+EVENT_02_06_86_0041 = Ao menos na <ruby=aqui>SE.RA.PH</ruby>, ele foi um homem digno de ser chamado de nobre cavaleiro. Isso eu reconheço.
+EVENT_02_06_86_0042 = Amanhã vou acabar com a raça dele por você, meu amo, mas até que isso me dá um aperto no peito...
+EVENT_02_06_86_0050 = Esta luta não é como a do bonitão. Desde o início, é uma luta séria, com a morte em jogo.
+EVENT_02_06_86_0051 = Mas... ele é o inimigo que temos de derrotar. E esta luta não é como a de <color=BLUE>Shinji</color>. Desde o início, é uma luta séria, com a vida em jogo.
+EVENT_02_06_86_0052 = Lutar com uma pessoa assim é tão, tão triste que me dá um arrepio irresistível...
+EVENT_02_06_86_0060 = É claro que não pretendo perder, mas esta luta há de decidir nosso rumo.|Maestro, este é o momento crucial.
+EVENT_02_06_86_0061 = É claro que, se perdermos, acabou. Mas esta luta deve ser a nossa <ruby=ponto de virada>encruzilhada</ruby>.|<honorific m=Mestre f=Mestra>, amanhã lute com todas as forças, como se não houvesse volta.
+EVENT_02_06_86_0062 = Amanhã vou mostrar minha verdadeira natureza de raposa... quer dizer, vou lutar a sério e dar um fim neles!|Fica de olho na minha bravura, tá?
+EVENT_02_06_86_0070 = Isso mesmo. Por mais que eu tenha me aprimorado,|eles continuam mais fortes do que eu sou agora.<keywait>||Amanhã, vou usar todas as minhas forças|para enfrentar <color=BLUE>Sir Dan</color> e o Servo dele.<keywait>||Sim. Porque, se eu perder, só me resta morrer ali...
+EVENT_02_06_86_0072 = Apesar da comoção, <color=BLUE><servant_rank></color> não tem a menor intenção de pegar leve.|Esse ímpeto me dá segurança, mas...<keywait>||Não é só ela. Amanhã, eu também preciso usar tudo o que tenho como <honorific m=Mestre f=Mestra>|para enfrentar <color=BLUE>Sir Dan</color> e o Servo dele.<keywait>||Sim. Porque, se eu perder, só me resta morrer ali...
+EVENT_02_06_87_0010 = Hum? Não me digas que pretendes voltar assim para a base!
+EVENT_02_06_87_0011 = Espere. Não me diga que vai voltar para a igreja?
+EVENT_02_06_87_0012 = Espera aí, <ruby=Mestre>meu amo</ruby>. Já vai voltar pra igreja?
+EVENT_02_06_87_0020 = Hoje é o último dia do <ruby=Moratorium>período de preparação</ruby>.|Só voltaremos à base depois de obter a segunda chave.
+EVENT_02_06_87_0021 = Hoje é o último dia do <ruby=Moratorium>período de preparação</ruby>.|Deixe para voltar à igreja depois de obter a segunda chave.
+EVENT_02_06_87_0022 = Hoje é o último dia do <ruby=Moratorium>período de preparação</ruby>.|Vamos voltar pra igreja só depois de pegar a segunda chave!
+EVENT_02_06_88_0020 = Hum? Ainda não terminamos de procurar as relíquias do Servo inimigo. Precisamos achá-las ainda hoje e levá-las a <color=BLUE>Rani</color>.
+EVENT_02_06_88_0021 = Pretende voltar para a igreja? Mas ainda não terminamos de procurar as relíquias do inimigo que prometemos a <color=BLUE>Rani</color>.
+EVENT_02_06_88_0022 = Espera aí, <ruby=Mestre>meu amo</ruby>. Hoje de manhã a <color=BLUE>Rani-san</color> não pediu pra gente juntar as relíquias do capa verde?
+EVENT_02_06_88_0030 = Entendo que sintas falta da cama, mas só voltaremos à base depois de encontrar as relíquias.
+EVENT_02_06_88_0031 = Hoje é o último dia do <ruby=Moratorium>período de preparação</ruby>.|Vamos voltar à igreja só depois de recolher as relíquias.
+EVENT_02_06_88_0032 = Amanhã já é a Batalha Decisiva.|Vamos voltar pra igreja só depois de juntar todas as relíquias!

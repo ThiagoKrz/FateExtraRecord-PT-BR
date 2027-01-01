@@ -1,410 +1,410 @@
-NPC_02_0001_0010 =
-NPC_02_0001_0020 =
-NPC_02_0001_0030 =
-NPC_02_0001_0040 =
-NPC_02_0001_0050 =
-NPC_02_0001_0070 =
-NPC_02_0001_0080 =
-NPC_02_0001_0090 =
-NPC_02_0001_0090_00 =
-NPC_02_0001_0090_00_00 =
-NPC_02_0001_0090_01 =
-NPC_02_0001_0090_01_00 =
-NPC_02_0001_0090_02 =
-NPC_02_0001_0090_03 =
-NPC_02_0001_0090_04 =
-NPC_02_0001_0090_05 =
-NPC_02_0001_0090_06 =
-NPC_02_0002_0010 =
-NPC_02_0002_0020 =
-NPC_02_0002_0030 =
-NPC_02_0003_0010 =
-NPC_02_0003_0020 =
-NPC_02_0003_0030 =
-NPC_02_0003_0030_00 =
-NPC_02_0003_0030_01 =
-NPC_02_0003_0030_02 =
-NPC_02_0003_0030_03 =
-NPC_02_0004_0010 =
-NPC_02_0004_0020 =
-NPC_02_0004_0030 =
-NPC_02_0004_0040 =
-NPC_02_0005_0010 =
-NPC_02_0005_0020 =
-NPC_02_0005_0030 =
-NPC_02_0005_0040 =
-NPC_02_0005_0040_00 =
-NPC_02_0005_0040_01 =
-NPC_02_0005_0040_02 =
-NPC_02_0005_0040_03 =
-NPC_02_0006_0010 =
-NPC_02_0006_0010_00 =
-NPC_02_0006_0010_01 =
-NPC_02_0006_0010_02 =
-NPC_02_0006_0010_03 =
-NPC_02_0006_0010_04 =
-NPC_02_0007_0010 =
-NPC_02_0007_0010_00 =
-NPC_02_0007_0010_01 =
-NPC_02_0007_0010_02 =
-NPC_02_0007_0010_03 =
-NPC_02_0007_0010_04 =
-NPC_02_0008_0010 =
-NPC_02_0008_0010_00 =
-NPC_02_0008_0010_01 =
-NPC_02_0008_0010_02 =
-NPC_02_0008_0010_03 =
-NPC_02_0008_0010_04 =
-NPC_02_0009_0010 =
-NPC_02_0009_0010_00 =
-NPC_02_0009_0010_01 =
-NPC_02_0009_0010_02 =
-NPC_02_0009_0010_03 =
-NPC_02_0009_0010_04 =
-NPC_02_0009_0010_05 =
-NPC_02_0009_0010_06 =
-NPC_02_0009_0010_07 =
-NPC_02_0180_0010 =
-NPC_02_0180_0020 =
-NPC_02_0181_0010 =
-NPC_02_0181_0020 =
-NPC_02_0182_0010 =
-NPC_02_0182_0020 =
-NPC_02_0185_0010 =
-NPC_02_0185_0020 =
-NPC_02_0185_0020_00 =
-NPC_02_0186_0010 =
-NPC_02_0186_0020 =
-NPC_02_0187_0010 =
-NPC_02_0187_0020 =
-NPC_02_0189_0010 =
-NPC_02_0189_0020 =
-NPC_02_0190_0010 =
-NPC_02_0190_0020 =
-NPC_02_0192_0010 =
-NPC_02_0192_0020 =
-NPC_02_0194_0010 =
-NPC_02_0194_0020 =
-NPC_02_0195_0010 =
-NPC_02_0195_0020 =
-NPC_02_0196_0010 =
-NPC_02_0196_0020 =
-NPC_02_0196_0030 =
-NPC_02_0197_0010 =
-NPC_02_0197_0020 =
-NPC_02_0198_0010 =
-NPC_02_0198_0020 =
-NPC_02_0199_0010 =
-NPC_02_0199_0020 =
-NPC_02_0199_0030 =
-NPC_02_0200_0010 =
-NPC_02_0200_0020 =
-NPC_02_0200_0030 =
-NPC_02_0201_0010 =
-NPC_02_0201_0020 =
-NPC_02_0203_0010 =
-NPC_02_0203_0020 =
-NPC_02_0204_0010 =
-NPC_02_0204_0020 =
-NPC_02_0206_0010 =
-NPC_02_0206_0020 =
-NPC_02_0209_0010 =
-NPC_02_0209_0020 =
-NPC_02_0209_0020_00 =
-NPC_02_0210_0010 =
-NPC_02_0210_0020 =
-NPC_02_0210_0020_00 =
-NPC_02_0214_0010 =
-NPC_02_0214_0010_01 =
-NPC_02_0214_0020 =
-NPC_02_0214_0020_00 =
-NPC_02_0214_0020_02 =
-NPC_02_0214_0020_03 =
-NPC_02_0215_0010 =
-NPC_02_0215_0010_01 =
-NPC_02_0215_0020 =
-NPC_02_0215_0020_00 =
-NPC_02_0215_0020_02 =
-NPC_02_0215_0020_03 =
-NPC_02_0215_0020_04 =
-NPC_02_0216_0010 =
-NPC_02_0216_0020 =
-NPC_02_0218_0010 =
-NPC_02_0218_0020 =
-NPC_02_0220_0010 =
-NPC_02_0220_0020 =
-NPC_02_0223_0010 =
-NPC_02_0223_0020 =
-NPC_02_0226_0010 =
-NPC_02_0226_0020 =
-NPC_02_0226_0030 =
-NPC_02_0227_0010 =
-NPC_02_0227_0020 =
-NPC_02_0228_0010 =
-NPC_02_0229_0010 =
-NPC_02_0233_0010 =
-NPC_02_0233_0020 =
-NPC_02_0236_0010 =
-NPC_02_0236_0020 =
-NPC_02_0236_0020_00 =
-NPC_02_0239_0010 =
-NPC_02_0239_0020 =
-NPC_02_0240_0010 =
-NPC_02_0240_0020 =
-NPC_02_0241_0010 =
-NPC_02_0241_0020 =
-NPC_02_0241_0020_00 =
-NPC_02_0243_0010 =
-NPC_02_0243_0020 =
-NPC_02_0246_0010 =
-NPC_02_0246_0020 =
-NPC_02_0248_0010 =
-NPC_02_0248_0020 =
-NPC_02_0248_0020_00 =
-NPC_02_0250_0010 =
-NPC_02_0250_0020 =
-NPC_02_0252_0010 =
-NPC_02_0252_0020 =
-NPC_02_0252_0020_00 =
-NPC_02_0255_0010 =
-NPC_02_0255_0020 =
-NPC_02_0256_0010 =
-NPC_02_0256_0020 =
-NPC_02_0256_0030 =
-NPC_02_0257_0010 =
-NPC_02_0257_0020 =
-NPC_02_0257_0030 =
-NPC_02_0258_0010 =
-NPC_02_0258_0020 =
-NPC_02_0258_0030 =
-NPC_02_0259_0010 =
-NPC_02_0259_0010_00 =
-NPC_02_0260_0010 =
-NPC_02_0260_0010_00 =
-NPC_02_0260_0010_01 =
-NPC_02_0260_0010_02 =
-NPC_02_0261_0010 =
-NPC_02_0261_0020 =
-NPC_02_0262_0010 =
-NPC_02_0262_0010_00 =
-NPC_02_0263_0010 =
-NPC_02_0263_0020 =
-NPC_02_0263_0030 =
-NPC_02_0264_0010 =
-NPC_02_0264_0020 =
-NPC_02_0264_0030 =
-NPC_02_0265_0010 =
-NPC_02_0265_0020 =
-NPC_02_0267_0010 =
-NPC_02_0267_0020 =
-NPC_02_0267_0020_00 =
-NPC_02_0268_0010 =
-NPC_02_0268_0020 =
-NPC_02_0268_0030 =
-NPC_02_0270_0010 =
-NPC_02_0270_0010_00 =
-NPC_02_0271_0010 =
-NPC_02_0271_0020 =
-NPC_02_0271_0030 =
-NPC_02_0273_0010 =
-NPC_02_0273_0020 =
-NPC_02_0274_0010 =
-NPC_02_0274_0020 =
-NPC_02_0275_0010 =
-NPC_02_0275_0020 =
-NPC_02_0275_0030 =
-NPC_02_0276_0010 =
-NPC_02_0276_0020 =
-NPC_02_0276_0030 =
-NPC_02_0278_0010 =
-NPC_02_0278_0010_00 =
-NPC_02_0279_0010 =
-NPC_02_0279_0020 =
-NPC_02_0280_0010 =
-NPC_02_0280_0020 =
-NPC_02_0281_0010 =
-NPC_02_0281_0020 =
-NPC_02_0282_0010 =
-NPC_02_0282_0020 =
-NPC_02_0283_0010 =
-NPC_02_0283_0020 =
-NPC_02_0284_0010 =
-NPC_02_0284_0020 =
-NPC_02_0285_0010 =
-NPC_02_0285_0020 =
-NPC_02_0286_0010 =
-NPC_02_0286_0020 =
-NPC_02_0286_0030 =
-NPC_02_0288_0010 =
-NPC_02_0288_0020 =
-NPC_02_0288_0030 =
-NPC_02_0291_0010 =
-NPC_02_0291_0020 =
-NPC_02_0292_0010 =
-NPC_02_0292_0020 =
-NPC_02_0294_0010 =
-NPC_02_0294_0020 =
-NPC_02_0294_0030 =
-NPC_02_0295_0010 =
-NPC_02_0295_0020 =
-NPC_02_0297_0010 =
-NPC_02_0297_0020 =
-NPC_02_0298_0010 =
-NPC_02_0298_0020 =
-NPC_02_0300_0010 =
-NPC_02_0300_0020 =
-NPC_02_0303_0010 =
-NPC_02_0303_0010_00 =
-NPC_02_0306_0010 =
-NPC_02_0306_0020 =
-NPC_02_0306_0020_00 =
-NPC_02_0309_0010 =
-NPC_02_0309_0010_00 =
-NPC_02_0313_0010 =
-NPC_02_0313_0020 =
-NPC_02_0316_0010 =
-NPC_02_0316_0020 =
-NPC_02_0319_0010 =
-NPC_02_0319_0020 =
-NPC_02_0319_0020_00 =
-NPC_02_0319_0020_01 =
-NPC_02_0320_0010 =
-NPC_02_0320_0020 =
-NPC_02_0320_0020_00 =
-NPC_02_0320_0020_01 =
-NPC_02_0320_0020_02 =
-NPC_02_0323_0010 =
-NPC_02_0323_0020 =
-NPC_02_0323_0020_00 =
-NPC_02_0323_0020_01 =
-NPC_02_0324_0010 =
-NPC_02_0324_0020 =
-NPC_02_0324_0020_00 =
-NPC_02_0324_0020_01 =
-NPC_02_0324_0020_02 =
-NPC_02_0325_0010 =
-NPC_02_0325_0020 =
-NPC_02_0325_0020_00 =
-NPC_02_0327_0010 =
-NPC_02_0327_0020 =
-NPC_02_0327_0020_00 =
-NPC_02_0330_0010 =
-NPC_02_0330_0020 =
-NPC_02_0331_0010 =
-NPC_02_0331_0020 =
-NPC_02_0332_0010 =
-NPC_02_0332_0020 =
-NPC_02_0333_0010 =
-NPC_02_0333_0020 =
-NPC_02_0334_0010 =
-NPC_02_0334_0020 =
-NPC_02_0336_0010 =
-NPC_02_0336_0020 =
-NPC_02_0336_0020_00 =
-NPC_02_0337_0010 =
-NPC_02_0337_0020 =
-NPC_02_0338_0010 =
-NPC_02_0338_0020 =
-NPC_02_0338_0030 =
-NPC_02_0339_0010 =
-NPC_02_0339_0020 =
-NPC_02_0340_0010 =
-NPC_02_0340_0020 =
-NPC_02_0341_0010 =
-NPC_02_0341_0020 =
-NPC_02_0341_0030 =
-NPC_02_0342_0010 =
-NPC_02_0342_0020 =
-NPC_02_0347_0020_01 =
-NPC_02_0347_0020_02 =
-NPC_02_0347_0020_03 =
-NPC_02_0347_0020_04 =
-NPC_02_0347_0020_05 =
-NPC_02_0347_0020_06 =
-NPC_02_0347_0020_07 =
-NPC_02_0347_0020_08 =
-NPC_02_0349_0010 =
-NPC_02_0349_0020 =
-NPC_02_0350_0010 =
-NPC_02_0350_0020 =
-NPC_02_0350_0030 =
-NPC_02_0351_0010 =
-NPC_02_0351_0020 =
-NPC_02_0352_0010 =
-NPC_02_0352_0020 =
-NPC_02_0354_0010 =
-NPC_02_0354_0020 =
-NPC_02_0355_0010 =
-NPC_02_0355_0020 =
-NPC_02_0356_0010 =
-NPC_02_0356_0020 =
-NPC_02_0357_0010 =
-NPC_02_0357_0020 =
-NPC_02_0359_0010 =
-NPC_02_0359_0020 =
-NPC_02_0359_0030 =
-NPC_02_0360_0010 =
-NPC_02_0360_0020 =
-NPC_02_0360_0020_00 =
-NPC_02_0361_0010 =
-NPC_02_0361_0020 =
-NPC_02_0361_0030 =
-NPC_02_0362_0010 =
-NPC_02_0362_0020 =
-NPC_02_0366_0010 =
-NPC_02_0366_0020 =
-NPC_02_0367_0010 =
-NPC_02_0367_0020 =
-NPC_02_0367_0030 =
-NPC_02_0369_0010 =
-NPC_02_0369_0020 =
-NPC_02_0370_0010 =
-NPC_02_0370_0020 =
-NPC_02_0370_0030 =
-NPC_02_0371_0010 =
-NPC_02_0371_0020 =
-NPC_02_0372_0010 =
-NPC_02_0372_0020 =
-NPC_02_0377_0010 =
-NPC_02_0377_0020 =
-NPC_02_0377_0020_00 =
-NPC_02_0377_0020_01 =
-NPC_02_0379_0010 =
-NPC_02_0379_0020 =
-NPC_02_0379_0030 =
-NPC_02_0380_0010 =
-NPC_02_0380_0020 =
-NPC_02_0380_0030 =
-NPC_02_0381_0010 =
-NPC_02_0381_0020 =
-NPC_02_0381_0020_00 =
-NPC_02_0382_0010 =
-NPC_02_0382_0020 =
-NPC_02_0382_0020_00 =
-NPC_02_0384_0010 =
-NPC_02_0384_0020 =
-NPC_02_0385_0010 =
-NPC_02_0385_0020 =
-NPC_02_0385_0020_00 =
-NPC_02_0386_0010 =
-NPC_02_0386_0020 =
-NPC_02_0386_0030 =
-NPC_02_0387_0010 =
-NPC_02_0387_0020 =
-NPC_02_0389_0010 =
-NPC_02_0389_0020 =
-NPC_02_0390_0010 =
-NPC_02_0390_0020 =
-NPC_02_0391_0010 =
-NPC_02_0391_0020 =
-NPC_02_0392_0010 =
-NPC_02_0392_0020 =
-NPC_02_0392_0030 =
-NPC_02_0394_0010 =
-NPC_02_0394_0020 =
-NPC_02_0395_0010 =
-NPC_02_0395_0010_00 =
-NPC_02_0396_0010 =
-NPC_02_0396_0010_00 =
-NPC_02_0397_0010 =
-NPC_02_0397_0010_00 =
+NPC_02_0001_0010 = Ngh?! Então o que vocês pensam da existência de Deus?|É justamente agora que precisamos da salvação do verdadeiro Deus, não acham?
+NPC_02_0001_0020 = Ah, bem... Assim, de repente, eu não sei...
+NPC_02_0001_0030 = Argh?! Não conseguem crer de verdade no Grande Ser?! E olhem que nem são Moisés nas águas de Meribá!|Assim jamais chegarão à Terra Prometida!
+NPC_02_0001_0040 = Foi porque o povo pediu que a água das talhas de pedra virou vinho. O que vocês pensam desse ato tão sagrado?
+NPC_02_0001_0050 = É que... Pra começar, eu nem entendi o que você tá dizendo...
+NPC_02_0001_0070 = O que é isso?! Tanta gente reunida e ninguém se decide! Com tão pouco discernimento, nem saberão buscar a salvação. Salvação universal, então, nem em sonho!
+NPC_02_0001_0080 = Muito bem! Agora eu, em pessoa, vou pregar a vocês por três dias e três noites. Escutem como os devotos do Mahayana reunidos em torno da estupa!
+NPC_02_0001_0090 = Ah! Que Mestre mais sufocante é esse?!|... Ei, você aí, me dá uma ajudinha!
+NPC_02_0001_0090_00 = Esse cara me agarrou pela nuca, do nada, e saiu dizendo “Sou um gudousou, não um kyuudousou!”. Dá pra acreditar?
+NPC_02_0001_0090_00_00 = Não faço a menor ideia do que ele tá falando.|Você... entendeu?
+NPC_02_0001_0090_01 = Eu tava andando pela igreja e ele gritou “Vocês estão com olhar de peixe morto!”. Aí me arrastou pra cá...
+NPC_02_0001_0090_01_00 = Quem é esse homem esquisito?|Não me diga que... vocês são amigos?
+NPC_02_0001_0090_02 = Ainda tenho que procurar informações sobre o Servo inimigo e pegar a <ruby=Trigger Key>Chave Criptográfica</ruby>. Não tenho tempo pra ficar aqui!
+NPC_02_0001_0090_03 = Ah! Meu Deus!|Se o senhor existir mesmo, me livre desse homem maluco!
+NPC_02_0001_0090_04 = Hã? O que foi, <honorific m=rapaz f=moça>?!|Também quer ouvir meu sermão?
+NPC_02_0001_0090_05 = Claro que quer, claro que quer. Esses olhos, esse peito, essas entranhas... Não deve haver nesta terra alma mais perdida e atormentada que a sua!
+NPC_02_0001_0090_06 = Então entre naquela fila, como os mortos que se enfileiram no caminho para o além. Vou lhe ensinar a grandeza do meu Deus até não restar nenhuma dúvida!
+NPC_02_0002_0010 = Derrotou <color=BLUE>Matou Shinji</color>, o renomado campeão asiático. Você não é de se subestimar.
+NPC_02_0002_0020 = Na primeira rodada, todos lutaram às apalpadelas. Da segunda em diante, não será assim. Não é exagero dizer que é agora que a guerra começa de verdade.
+NPC_02_0002_0030 = A partir da segunda rodada, cada participante vai lutar a sério. Dificilmente alguém vencerá por acaso. Convém que você se empenhe ainda mais.
+NPC_02_0003_0010 = Derrotou <color=BLUE>Matou Shinji</color>, o renomado campeão asiático. Você não é de se subestimar.
+NPC_02_0003_0020 = Na primeira rodada, todos lutaram às apalpadelas. Da segunda em diante, não será assim. Não é exagero dizer que é agora que a guerra começa de verdade.
+NPC_02_0003_0030 = A partir da segunda rodada, cada participante vai lutar a sério. Dificilmente alguém vencerá por acaso. Convém que você se empenhe ainda mais.
+NPC_02_0003_0030_00 = Sou a <ruby=cópia>réplica</ruby> de uma pessoa do mundo real. As memórias do <color=BLUE>Ryuudou Issei</color> original são muito vagas, mas parece que ele era filho da família do Templo Ryuudou.
+NPC_02_0003_0030_01 = Vestir o filho de um templo com um hábito destes... A Moon Cell comete cada sacrilégio. Não acha?
+NPC_02_0003_0030_02 = Sou a <ruby=cópia>réplica</ruby> de uma pessoa do mundo real. As memórias do <color=BLUE>Ryuudou Issei</color> original são muito vagas, mas parece que ele era filho da família do Templo Ryuudou.
+NPC_02_0003_0030_03 = Vestir o filho de um templo com um hábito destes... A Moon Cell comete cada sacrilégio. Não acha?
+NPC_02_0004_0010 = Então aquele senhor e o Servo dele plantaram uma árvore venenosa na Arena, é?
+NPC_02_0004_0020 = A SE.RA.PH proíbe o combate direto na Arena, o chamado duelo particular. Mas não há nenhuma restrição específica a armadilhas montadas lá dentro.
+NPC_02_0004_0030 = Em outras palavras, as mortes indiretas são toleradas. Bem, não que eu não tenha minhas ressalvas quanto a isso, mas...
+NPC_02_0004_0040 = O objetivo da Moon Cell é observar a luta dos participantes. Esse tipo de <ruby=dado>imprevisto</ruby> também deve ser objeto de observação.
+NPC_02_0005_0010 = Então aquele senhor e o Servo dele plantaram uma árvore venenosa na Arena, é?
+NPC_02_0005_0020 = A SE.RA.PH proíbe o combate direto na Arena, o chamado duelo particular. Mas não há nenhuma restrição específica a armadilhas montadas lá dentro.
+NPC_02_0005_0030 = Em outras palavras, as mortes indiretas são toleradas. Bem, não que eu não tenha minhas ressalvas quanto a isso, mas...
+NPC_02_0005_0040 = O objetivo da Moon Cell é observar a luta dos participantes. Esse tipo de <ruby=dado>imprevisto</ruby> também deve ser objeto de observação.
+NPC_02_0005_0040_00 = A Guerra do Santo Graal já está na segunda rodada. Talvez você até já tenha feito isso, mas saiba que também é possível entrar na Arena no dia da Batalha Decisiva.
+NPC_02_0005_0040_01 = É, por assim dizer, uma ajuda para quem descuidou dos preparativos durante o <ruby=Moratorium>período de preparação</ruby>. Se precisar, aproveite.
+NPC_02_0005_0040_02 = A Guerra do Santo Graal já está na segunda rodada. Talvez você até já tenha feito isso, mas saiba que também é possível entrar na Arena no dia da Batalha Decisiva.
+NPC_02_0005_0040_03 = É, por assim dizer, uma medida de socorro para quem descuidou dos preparativos durante o <ruby=Moratorium>período de preparação</ruby>. Se precisar, aproveite.
+NPC_02_0006_0010 = Parece que você conquistou uma bela vitória na primeira rodada. Meus parabéns.
+NPC_02_0006_0010_00 = O <color=BLUE>Matou Shinji-san</color> fazia o papel de meu irmão mais velho. Era só um papel, então não há problema nenhum, mas...
+NPC_02_0006_0010_01 = ... confesso que fico com um sentimento um pouquinho confuso. Inventar um papel desses... As pessoas importantes da organização são cruéis.
+NPC_02_0006_0010_02 = Parece que você conquistou uma bela vitória na primeira rodada. Meus parabéns.
+NPC_02_0006_0010_03 = O <color=BLUE>Matou Shinji-san</color> fazia o papel de meu irmão mais velho. Era só um papel, então não há problema nenhum, mas...
+NPC_02_0006_0010_04 = ... confesso que fico com um sentimento um pouquinho confuso. Inventar um papel desses... As pessoas importantes da organização são cruéis.
+NPC_02_0007_0010 = Será por causa do vento? De vez em quando, o cheiro da comida da cozinha e da loja chega até aqui.
+NPC_02_0007_0010_00 = Pelo meu papel, não posso sair para comprar nada. Então passo os dias imaginando o que será que vendem lá.
+NPC_02_0007_0010_01 = ... A loja com certeza vende um curry de verdade, não vende? Um dia eu também queria provar.
+NPC_02_0007_0010_02 = Será por causa do vento? De vez em quando, o cheiro da comida da cozinha e da loja chega até aqui.
+NPC_02_0007_0010_03 = Pelo meu papel, não posso sair para comprar nada. Então passo os dias imaginando o que será que vendem lá.
+NPC_02_0007_0010_04 = ... A loja com certeza vende um curry de verdade, não vende? Um dia eu também queria provar.
+NPC_02_0008_0010 = Para ser sincera, quando vi você sob o efeito do veneno, achei que não tinha mais jeito... Que bom que se recuperou bem.
+NPC_02_0008_0010_00 = Sobreviver a um veneno tão violento... Você tem mesmo um corpo resistente.
+NPC_02_0008_0010_01 = E pensar que, quando trouxeram você para cá no fim das preliminares, eu me preocupei, achando que tinha uma saúde bem frágil.
+NPC_02_0008_0010_02 = Para ser sincera, quando vi você sob o efeito do veneno, achei que não tinha mais jeito... Que bom que se recuperou bem.
+NPC_02_0008_0010_03 = Sobreviver a um veneno tão violento... Você tem mesmo um corpo resistente.
+NPC_02_0008_0010_04 = E pensar que, quando trouxeram você para cá no fim das preliminares, eu me preocupei, achando que tinha uma saúde bem frágil.
+NPC_02_0009_0010 = Nesta Guerra do Santo Graal eu cuido da enfermaria, mas ouvi dizer que quase virei a NPC do refeitório. Ou talvez não.
+NPC_02_0009_0010_00 = Parece que herdei o talento para cozinhar da <color=BLUE>Matou Sakura</color> da Terra, que serviu de modelo para mim. Tenho essa habilidade mesmo aqui, na SE.RA.PH.
+NPC_02_0009_0010_01 = Do jeito que está, é um desperdício. Seria bom se eu pudesse usar essa habilidade...
+NPC_02_0009_0010_02 = Nesta Guerra do Santo Graal eu cuido da enfermaria, mas ouvi dizer que quase virei a NPC do refeitório. Ou talvez não.
+NPC_02_0009_0010_03 = Parece que herdei o talento para cozinhar da <color=BLUE>Matou Sakura</color> da Terra, que serviu de modelo para mim. Tenho essa habilidade mesmo aqui, na SE.RA.PH.
+NPC_02_0009_0010_04 = Do jeito que está, é um desperdício. Seria bom se eu pudesse usar essa habilidade...
+NPC_02_0009_0010_05 = Você é... Já conferiu quem vai enfrentar na segunda rodada? Que tal ir primeiro dar uma olhada na tela?
+NPC_02_0009_0010_06 = Ora, bom dia. Dormiu bem esta noite?
+NPC_02_0009_0010_07 = Já anunciaram os adversários. Que tal ir conferir a tela primeiro?
+NPC_02_0180_0010 = Enfim, o “second round”! Desta vez também vou dar um “innovate” bem “aggressive”, com “battles” cheias de “creativity”.
+NPC_02_0180_0020 = Você também, faça um “try”! Veja se, com o seu próprio “scheme”, consegue uma “solution” para a “issue” da sua “memory”!
+NPC_02_0181_0010 = Sabe aquele Mestre que era como um irmão mais velho pra mim? Caiu na primeira rodada.|Hehehe. Bem feito.
+NPC_02_0181_0020 = Ele se achava e ficava me dando ordens, então passei informação falsa pra ele. Confiar em alguém aqui, na Guerra do Santo Graal? Quanta ingenuidade, né?
+NPC_02_0182_0010 = Ei, ei, você já pensou em lutar ao lado de algum outro Mestre?
+NPC_02_0182_0020 = Pra ser bem franco, não recomendo. Aqui não dá pra confiar nem na própria família. Afinal, é uma luta de vida ou morte pelo Santo Graal.
+NPC_02_0185_0010 = Eu vi, hein? O <color=BLUE>Dan Blackmore</color> disse que você não serve nem de espantalho, né?
+NPC_02_0185_0020 = Bom, não é pra menos. Um homem famoso como veterano de tantas batalhas normalmente nem ia reparar que você existe.
+NPC_02_0185_0020_00 = A culpa não é sua. Pegar logo um veterano desses... Você tem a minha solidariedade.
+NPC_02_0186_0010 = Hoje fiquei de novo na biblioteca, vendo uns livros. Vida de figura histórica não é fácil, viu?
+NPC_02_0186_0020 = Quem realiza um feito digno de entrar pra história fica registrado, queira ou não. E não é só a fama e os elogios. Os podres e os pontos fracos também.
+NPC_02_0187_0010 = Eu... já ganhei um monte de campeonatos de hacking.|Por isso... eu tinha confiança.
+NPC_02_0187_0020 = Mas as lutas daqui são de outro nível...|Da próxima vez... quem vai morrer sou eu!
+NPC_02_0189_0010 = Ah, quase não falta mais nada pra Batalha Decisiva. Este momento, agora, é só um adiamento da minha execução...
+NPC_02_0189_0020 = E eu que bancava o Mestre cheio de confiança... Que piada.|Por favor, eu imploro... me ajuda...!
+NPC_02_0190_0010 = É claro que eu não tava com vontade nenhuma de matar alguém.
+NPC_02_0190_0020 = Mas aqui <ruby=isso>matar</ruby> é a regra pra sobreviver.|Mesmo sem vontade, a gente tem que fazer, né...?
+NPC_02_0192_0010 = Eu não tenho a menor vontade, mas o meu Servo tá todo animado pra lutar. Diz que em vida foi um militar que matou muita gente.
+NPC_02_0192_0020 = Bom, a maioria das grandes figuras matou alguém, umas mais, outras menos. A história da humanidade também é uma história de assassinatos.
+NPC_02_0194_0010 = D-deu um certo trabalho, mas os <ruby=Wizards>Magos</ruby> daqui são todos uns zés-ninguém. Desse jeito, a vitória vai ser deste meu incrível eu... É claro que vai!
+NPC_02_0194_0020 = N-não tô bancando o durão, viu? Sou um hacker famosíssimo, especializado em combate digital. Não tem como eu perder num lugar desses!
+NPC_02_0195_0010 = Meu adversário é um hacker fortíssimo e, ainda por cima, o Servo dele é um absurdo. Usar um Fantasma Nobre daqueles... Isso não vale.
+NPC_02_0195_0020 = Na Terra, este meu incrível eu era o melhor <ruby=Wizard>Mago</ruby> de todos. Não me diga que... vou perder?|N-não! Isso não pode acontecer!
+NPC_02_0196_0010 = Tô me acostumando aos poucos com o combate digital daqui. No começo estranhei, mas parece que tem vários macetes na hora de lutar.
+NPC_02_0196_0020 = Por exemplo, alguns Comandos e Code Casts têm o efeito de “descartar” Comandos. À primeira vista parece uma desvantagem, mas...
+NPC_02_0196_0030 = ... dá pra se livrar dos Comandos negativos e tem até Comando que só faz efeito quando é descartado. Saber aproveitar isso é a chave da vitória.
+NPC_02_0197_0010 = Ouvi dizer que você não tem memória... Quem diria que conseguiria derrotar aquele <color=BLUE>Matou Shinji</color>.
+NPC_02_0197_0020 = Por mais que não parecesse, <color=BLUE>Matou Shinji</color> era um <ruby=Wizard>Mago</ruby> de alto nível, que poderia se tornar uma ameaça. Ainda bem que você o eliminou na primeira rodada.
+NPC_02_0198_0010 = A Mestra chamada <color=BLUE>Rani VIII</color> é mesmo digna de ser considerada uma <ruby=Wizard>Maga</ruby> sublime. Há distinção em cada um de seus gestos.
+NPC_02_0198_0020 = Já os outros <ruby=Wizards>Magos</ruby> daqui falam demais. O campo de batalha, assim como um <ruby=Wizard>Mago</ruby> sublime, deveria ser algo mais solene, mais extraordinário.
+NPC_02_0199_0010 = Quando tem uma bifurcação na Arena, dá uma dúvida danada, né?
+NPC_02_0199_0020 = Ir pelo caminho que parece o certo e poupar tempo ou ir pelo que parece um desvio e pegar mais itens...?
+NPC_02_0199_0030 = Como eu sempre fico na dúvida lá na Arena, agora tô na dúvida até se vou pra Arena.|... E aí, você faria o quê?
+NPC_02_0200_0010 = Eu sou indeciso pra caramba, mas na Batalha Decisiva não hesitei em derrotar meu adversário... Por quê? Porque não deu tempo de hesitar.
+NPC_02_0200_0020 = Mas, com tempo de sobra assim, a gente acaba pensando, né? Sigo em frente, mesmo que tenha de matar alguém de novo, ou paro por aqui...?
+NPC_02_0200_0030 = É por ter <ruby=tempo>período de preparação</ruby> que a gente fica na dúvida!|Ah! O que é que eu faço?!
+NPC_02_0201_0010 = Pensei bastante e resolvi acabar com essa camaradagem.|Não é hora pra isso.
+NPC_02_0201_0020 = Bom, é isso. Não fala mais comigo.
+NPC_02_0203_0010 = ... Tsc, então você sobreviveu. Ouvi dizer que te envenenaram, achei que já tinha batido as botas.
+NPC_02_0203_0020 = O velho <color=BLUE>Blackmore</color> também é bem mole, hein?|Não dar o golpe de misericórdia num inimigo ferido...
+NPC_02_0204_0010 = Parece que alguns Mestres não conseguiram juntar as <ruby=Trigger Keys>Chaves Criptográficas</ruby> e acabaram perdendo por falta.
+NPC_02_0204_0020 = Se fosse pra morrer lutando, ainda vá lá, mas assim... Isso eu dispenso, né?
+NPC_02_0206_0010 = Complicado, viu? Eu me achava até que forte de cabeça, mas pensar que vai chegar outro dia de Batalha Decisiva... pesa, né?
+NPC_02_0206_0020 = Na primeira rodada dei um jeito de derrotar meu adversário... Mas amanhã pode ser a minha vez. Na Guerra do Santo Graal, a vida da gente tá em jogo de verdade.
+NPC_02_0209_0010 = Pode ser de mau gosto, mas fiquei com um pouco de inveja de você, recebendo os cuidados da <color=BLUE>Sakura-san</color> na enfermaria...
+NPC_02_0209_0020 = Eu sei que ela é uma NPC. Mas... aquele jaleco branco é um perigo.|Ela conquistou meu coração.
+NPC_02_0209_0020_00 = Ah! Eu também queria perder a memória e receber cuidados na enfermaria...!
+NPC_02_0210_0010 = Outro dia fui pedir conselho pra <color=BLUE>Curadora Mamechi</color> sobre o inimigo, mas ela me dispensou na maior frieza.
+NPC_02_0210_0020 = Ela disse: “Não podemos favorecer nenhum Mestre em particular”.
+NPC_02_0210_0020_00 = Mas até esse jeitinho arisco dela eu acho uma graça...
+NPC_02_0214_0010 = Quem diria que a Guerra do Santo Graal ia ser uma luta tão dura. Eu me arrependo mesmo de ter entrado sem pensar direito.
+NPC_02_0214_0010_01 = Você conhece a “teoria da ponte suspensa”?
+NPC_02_0214_0020 = Se eu acabar perdendo, pelo menos faz companhia pro <color=BLUE>meu amor</color> e conversa com ela de vez em quando...
+NPC_02_0214_0020_00 = ... Brincadeira! É claro que eu não tenho a menor intenção de perder e deixar o <color=BLUE>meu amor</color> pra trás!
+NPC_02_0214_0020_02 = Dizem que, se você encontra alguém quando seu coração tá disparado, acha que foi por causa da pessoa e acaba se apaixonando.
+NPC_02_0214_0020_03 = Meu coração dispara nas lutas da Arena e não para de disparar com o <color=BLUE>meu amor</color>... E se eu me apaixonar ainda mais por ela?!
+NPC_02_0215_0010 = Passei quase o tempo todo trocando olhares com o <color=BLUE>meu amor</color>, então tô meio por fora... Aconteceu alguma coisa na primeira metade da segunda rodada?
+NPC_02_0215_0010_01 = Pra começo de conversa, eu conheci o <color=BLUE>meu amor</color> num jogo online.
+NPC_02_0215_0020 = ... Hã? Te atacaram na igreja e você levou uma flecha envenenada na Arena?
+NPC_02_0215_0020_00 = Nossa, que perigo. Só espero que não sobre pro <color=BLUE>meu amor</color>.
+NPC_02_0215_0020_02 = O <color=BLUE>meu amor</color> jogava no ataque e enchia os inimigos de pancada. Eu, que era curandeiro, me apaixonei por esse jeito dela.
+NPC_02_0215_0020_03 = ... Hã? Se eu já vi o rosto do <color=BLUE>meu amor</color> na vida real?
+NPC_02_0215_0020_04 = Que pergunta boba. É claro que não.
+NPC_02_0216_0010 = Pode não chegar perto sem motivo? Ainda mais se você é <honorific m=um Mestre f=uma Mestra> que venceu a primeira rodada.
+NPC_02_0216_0020 = Aqui, todos os outros são apenas obstáculos a eliminar. Não pretendo jogar conversa fora com você.
+NPC_02_0218_0010 = Eu vi. Você percebeu o ataque inimigo dentro da igreja e escapou do perigo. Que perspicácia...
+NPC_02_0218_0020 = Você finge fraqueza, mas, se quer me fazer baixar a guarda, não vou cair nessa.
+NPC_02_0220_0010 = Meu adversário da primeira rodada... Não sei se foi nervosismo, mas parece que ele se destruiu sozinho.
+NPC_02_0220_0020 = Caiu a ficha de novo. Nesta guerra não existe “próxima vez”, né?|Que dureza, viu...
+NPC_02_0223_0010 = Desde aquele ataque outro dia, meu adversário também vem partindo pra cima de mim com tudo.
+NPC_02_0223_0020 = Mas uma emboscada no banheiro da igreja...? Não dá mais nem pra fazer as necessidades em paz. Que medo, viu?
+NPC_02_0226_0010 = Você também passou, que bom. Encontrar alguém que era da minha turma me dá um certo alívio.
+NPC_02_0226_0020 = É óbvio, mas, terminada a primeira rodada, as caras conhecidas vão diminuindo... Torneio é um negócio cruel.
+NPC_02_0226_0030 = Será que uma hora eu também vou ter que lutar com você...?
+NPC_02_0227_0010 = Ei, <color=BLUE><givenname></color>. Se a gente tiver que se enfrentar, o que você vai fazer?|Vai me matar sem dó?
+NPC_02_0227_0020 = Sem dó, é claro.<Voice=SC_PLYR_NPC_02_0038_0020_A>|Que papo é esse? Somos melhores amigos!<Voice=SC_PLYR_NPC_02_0038_0020_B>
+NPC_02_0228_0010 = Hahaha, pois é...|Bom, se chegar a hora, conto com você.
+NPC_02_0229_0010 = ...|Por enquanto, acho que vou rezar pra gente não se enfrentar.
+NPC_02_0233_0010 = Um <ruby=Wizard>Mago</ruby> desconhecido como eu chegar até a segunda rodada... Até eu me surpreendi.
+NPC_02_0233_0020 = Talvez eu tenha ganhado justamente por ser um desconhecido, porque ninguém tava de olho em mim.|... Né? Foi assim com você também, não foi?
+NPC_02_0236_0010 = Outro dia cruzei com o <color=BLUE>Sir Dan</color> na biblioteca. Eu tava andando distraído e trombei com ele em cheio.
+NPC_02_0236_0020 = Aí ele me disse “Perdão, você se machucou?”. No fim, foi ele que ficou preocupado comigo.
+NPC_02_0236_0020_00 = Se importar com um <ruby=Wizard>Mago</ruby> desconhecido como eu... Como é que eu vou dizer? É um “cavaleiro” de verdade.
+NPC_02_0239_0010 = Ora, você também passou. Por ora, permita-me lhe dar os parabéns.
+NPC_02_0239_0020 = Mas não se empolgue demais com a vitória. A Guerra do Santo Graal ainda está no começo.
+NPC_02_0240_0010 = Quanto mais forte é alguém, mais orgulho tem da maneira como luta. O <color=BLUE>Sir Dan</color>, pelo visto, faz questão de lutar de forma justa e honrada.
+NPC_02_0240_0020 = Ele é um militar de elite e um <ruby=sniper>atirador de elite</ruby> renomado. Pelo histórico de combate, parece do tipo que nada tem a ver com luta justa e honrada.
+NPC_02_0241_0010 = Ando com enjoo digital desde a primeira rodada. Tinha minhas dúvidas se conseguiria vencer meu adversário...
+NPC_02_0241_0020 = Só que parece que ele não tinha pegado a <ruby=Trigger Key>Chave Criptográfica</ruby>.|Venci a primeira rodada sem precisar lutar.
+NPC_02_0241_0020_00 = Foi sorte, mas fica a dúvida se dá pra continuar ganhando desse jeito, né?
+NPC_02_0243_0010 = Por falar nisso, o que será o Santo Graal? Dizem que realiza qualquer desejo, mas tenho minhas dúvidas sobre como ele faz isso.
+NPC_02_0243_0020 = Não me diga que... é pra juntar sete esferas?|Aliás, também são exatamente sete rodadas. Mas não pode ser... né?
+NPC_02_0246_0010 = Hum, por que será que tem limite pros itens de recuperação que a gente pode levar pra Arena?
+NPC_02_0246_0020 = Será que essa restrição é... um recado da organização?|“Não passem tempo demais enfiados na Arena.”
+NPC_02_0248_0010 = Hum, por que será que só um tipo de comida faz efeito por dia?
+NPC_02_0248_0020 = Será que isso é... um recado?|“Até na hora de comer, não vá pegando o que aparecer. Escolha com cuidado.”
+NPC_02_0248_0020_00 = Bom, se desse pra comer quanto quisesse, a gente ia comer tudo e pronto... Até que faz sentido o sistema ser assim.
+NPC_02_0250_0010 = A gente se mata usando Servos. Acontece num mundo virtual, mas a morte do meu adversário foi real...
+NPC_02_0250_0020 = Quando é você que tá nessa situação, não tem como não pensar. Quem dera isto fosse um mundo de mangá...
+NPC_02_0252_0010 = Num lugar tão fora do comum, dá vontade de lembrar nem que seja um pouquinho de coisa boa... Pra mim, é o mangá, é a Shounen Sunday.
+NPC_02_0252_0020 = É nas horas difíceis que a gente tem que abrir um sorriso. Quem fica de pé até o fim vence. Então não faz essa cara triste.
+NPC_02_0252_0020_00 = ... Hum? Você quer saber se eu estou conferindo a aparência numa hora destas?
+NPC_02_0255_0010 = Faço isto para que tudo corra bem com o meu Servo.|É uma das minhas estratégias.
+NPC_02_0255_0020 = Meu Servo é elegantíssimo. Se eu não for tão elegante quanto ele, vai acabar me detestando.
+NPC_02_0256_0010 = Mesmo no meio de uma guerra, é importante cuidar da aparência.
+NPC_02_0256_0020 = Afinal, a última coisa que meu adversário vai ver é esta minha figura, não é?
+NPC_02_0256_0030 = Se eu não estiver no auge da elegância, será uma falta de respeito com o derrotado.
+NPC_02_0257_0010 = A <color=BLUE>Kiriko</color> é uma Mestra que anda ganhando nome como nova promessa entre os hackers.
+NPC_02_0257_0020 = Uma vez ela derrubou o servidor de uma organização criminosa e foi tratada como heroína. Mas, segundo ela, foi só porque “não tinha nada pra fazer”.
+NPC_02_0257_0030 = É uma garota misteriosa mesmo. Também não entendo por que ela come tanto...
+NPC_02_0258_0010 = Ele diz que é agente de um certo país. Mas, por mais que eu pense, esse Mestre <color=BLUE>Max</color> só pode ser um <ruby=Wizard>Mago</ruby> enviado por “aquele país”.
+NPC_02_0258_0020 = A divisão cibernética de lá é excelente. Dizem que, em nome da justiça, fez um monte de adulterações ilegais por baixo dos panos.
+NPC_02_0258_0030 = Só que... no mundo real, quase todos os países que eram chamados de superpotências já ruíram. O que será que ele quer aqui?
+NPC_02_0259_0010 = Consegui ganhar a primeira rodada, nem sei como... Quando tirei a sorte nas pétalas, deu “vitória”. Acertou em cheio!
+NPC_02_0259_0010_00 = As pétalas não têm nada a ver. Você ganhou porque comeu direitinho e aumentou seus atributos!
+NPC_02_0260_0010 = Olha. Isto aqui se chama “edible flower”. É uma flor que dá pra comer! Tomara que tenha algum efeito especial...
+NPC_02_0260_0010_00 = Nossa, uma flor que dá pra comer! Acho que tô começando a gostar de flores.|Será que eu belisco um pedacinho?
+NPC_02_0260_0010_01 = Esta flor é uma mera imitação, reproduzida pela SE.RA.PH...
+NPC_02_0260_0010_02 = Que sentimento será este, que me faz achá-la bela mesmo sabendo disso?
+NPC_02_0261_0010 = A pessoa que eu enfrentei na primeira rodada fez logout de um jeito que eu nunca tinha visto.|Não vai me dizer que aquilo foi mesmo...
+NPC_02_0261_0020 = N-não pode ser, né? É claro que ninguém morreu de verdade, eu não matei ninguém...!
+NPC_02_0262_0010 = Ahaha, aqui todo mundo só fala mentira. Imagina, morrer na SE.RA.PH e morrer também no mundo real...
+NPC_02_0262_0010_00 = Não tem como ser verdade.|Não tem como... né?|Ahahahahaha!
+NPC_02_0263_0010 = Outro dia, quando eu tava em apuros na Arena, meu Servo me disse...
+NPC_02_0263_0020 = “Não se preocupa comigo e vai na frente!”|“Fica calma, eu alcanço você, sem falta!”
+NPC_02_0263_0030 = ... Q-que olhar é esse?! Isso não é uma daquelas falas de quem vai morrer, não!|É só gentileza dele!
+NPC_02_0264_0010 = Já passamos da metade da segunda rodada. Faz mais de dez dias que a gente vive neste mundo digital...
+NPC_02_0264_0020 = Tô começando a sentir o cansaço. Já é tarde da noite... Me deixa dormir um pouco. Só um pouquinho, só um pouquinho...
+NPC_02_0264_0030 = ... Q-que olhar é esse?! Isso não é uma daquelas falas de quem vai morrer, não!|Só tô com sono mesmo!
+NPC_02_0265_0010 = Ufa, fiz bem em vir logo à enfermaria. Graças à <color=BLUE>Matou Sakura</color>, tô me sentindo muito melhor.
+NPC_02_0265_0020 = Mas eu sou mesmo uma hacker de classe S, né? A prova é que cheguei à segunda rodada sem nem estar em plena forma!
+NPC_02_0267_0010 = Você também não tava se sentindo bem? Já que é um mundo virtual, bem que podiam nos poupar dessas condições anormais, né?
+NPC_02_0267_0020 = Já melhorei bastante, mas os cuidados da <color=BLUE>Matou Sakura</color> são tão dedicados, tão gostosos, que fui ficando por aqui.
+NPC_02_0267_0020_00 = Mas não faz mal. Sou uma hacker milagrosa de classe supermegaton. Nem preciso treinar pra me aperfeiçoar!
+NPC_02_0268_0010 = Ah, então foi você quem sobreviveu!|Ainda tenho muito que aprender sobre avaliar as pessoas.
+NPC_02_0268_0020 = E então? Que truque ardiloso você usou pra dar cabo do <color=BLUE>Matou Shinji</color>?
+NPC_02_0268_0030 = ... Ah, é claro que você não vai me contar. É o tal do segredo profissional, né?
+NPC_02_0270_0010 = Querer derrotar o inimigo na Batalha Decisiva, no último dia, é coisa de Mestre de terceira categoria.
+NPC_02_0270_0010_00 = O melhor mesmo é assassinar. Sumir com o adversário sem ninguém perceber é o jeito perfeito de vencer.
+NPC_02_0271_0010 = Montar truques e armadilhas na Arena e liquidar o adversário antes da Batalha Decisiva... Nesta Guerra do Santo Graal, essa é uma estratégia básica.
+NPC_02_0271_0020 = Dá pra usar o terreno, dá pra usar os inimigos, tem vários jeitos. Que tal ir até a Arena e pensar em algum também?
+NPC_02_0271_0030 = ... Se bem que você tem cara de quem não leva jeito. Acho que não tem capacidade pra fazer essas coisas.
+NPC_02_0273_0010 = Aliás, por que será que a Arena se chama Arena?|Podia muito bem se chamar “masmorra”.
+NPC_02_0273_0020 = A Moon Cell é um olho que observa a humanidade... Talvez, pra ela, aquele lugar seja uma “arena” onde assiste à luta dos participantes.
+NPC_02_0274_0010 = Pra revelar a identidade do inimigo, ou seja, o Nome Verdadeiro dele, é preciso reunir muita informação.
+NPC_02_0274_0020 = Não descobrir o Nome Verdadeiro não é o mesmo que perder.|Mas o ideal é fazer uma preparação perfeita.
+NPC_02_0275_0010 = As informações sobre o Servo inimigo são importantes. Mas esconder as do seu próprio Servo também é.
+NPC_02_0275_0020 = Quando um Mestre é poderoso, não é só o adversário que vai atrás das informações dele.
+NPC_02_0275_0030 = Já no seu caso... parece que não há com o que se preocupar.
+NPC_02_0276_0010 = A gente conseguiu passar da primeira rodada, né? Que bom, mas...
+NPC_02_0276_0020 = Nunca pensei que ia acabar daquele jeito... Pra sair daqui, a gente tem que continuar nessa matança mais seis vezes?
+NPC_02_0276_0030 = Snif, snif... Isto não era um jogo?|A gente matou pessoas de verdade...?
+NPC_02_0278_0010 = Pra esquecer a ansiedade, o jeito é comer. Não tem outro.
+NPC_02_0278_0010_00 = Fazer uma refeição no mundo digital é até ridículo... Mas, de barriga cheia, parte da ansiedade some. Igualzinho ao mundo real.
+NPC_02_0279_0010 = Ouvi dizer que você não tem memória... Então também não se lembra do mundo real?
+NPC_02_0279_0020 = Se for isso, que inveja. Só de lembrar como o mundo real é miserável, já fico pra baixo.
+NPC_02_0280_0010 = Outro dia vi o herdeiro da família Harwey andando por aí.
+NPC_02_0280_0020 = <color=BLUE>Leonardo Bistario Harwey</color>... Quem diria que o futuro rei do mundo real estaria num lugar como este...
+NPC_02_0281_0010 = Tá difícil me decidir de vez, mas... acho que vou tomar coragem e desistir desta guerra.
+NPC_02_0281_0020 = Cada um pensa de um jeito, mas... seja lá o que signifique desistir da Guerra do Santo Graal, deve ser melhor do que matar alguém.
+NPC_02_0282_0010 = Na primeira rodada eu dei um jeito de ganhar, mas a Guerra do Santo Graal faz jus à fama. Nenhum participante tá aqui de enfeite.
+NPC_02_0282_0020 = Quero ver até onde minhas habilidades de hacker chegam e vou até o meu limite.|... Juro em nome da minha avó, que foi hacker!
+NPC_02_0283_0010 = Te envenenaram, não foi? E mesmo assim você se levantou e foi lutar...|... Que determinação admirável.
+NPC_02_0283_0020 = As lutas até aqui me mostraram como sou imatura. Eu me achava grande coisa porque meu mundo era pequeno. Meu limite... com certeza é aqui.
+NPC_02_0284_0010 = Ter matado o adversário na primeira rodada é algo difícil de mastigar, e mais difícil ainda de engolir, não é...?
+NPC_02_0284_0020 = Por isso, pelo menos a comida eu preciso mastigar bem.|... Isto não é gula, de forma alguma.
+NPC_02_0285_0010 = Pelo gosto para comida dá para deduzir de onde a pessoa vem, e daí dá para prever a tendência da magia dela. Reunir informações no refeitório é mesmo útil.
+NPC_02_0285_0020 = Mudando de assunto, esta comida... está deliciosa demais.
+NPC_02_0286_0010 = Pra ser sincera, não esperava que você sobrevivesse. A personalidade do <color=BLUE>Matou-kun</color> era das piores, mas a habilidade dele devia ser muito superior à sua...
+NPC_02_0286_0020 = Achava que você era um daqueles Mestres figurantes, que são eliminados logo de cara... Ah, desculpa. Isso não é coisa que se diga na frente da pessoa.
+NPC_02_0286_0030 = Reconheço a sua capacidade. Afinal, é por ter vencido a primeira rodada que você está aqui.
+NPC_02_0288_0010 = Na primeira rodada, quase todos os Mestres só estavam sondando o terreno, então parece que houve poucos confrontos pra valer...
+NPC_02_0288_0020 = Esta é a Guerra do Santo Graal. Você entende mesmo o que significa ter a palavra “guerra” no nome?
+NPC_02_0288_0030 = Não é uma disputinha morna, em que a gente só ri quando ganha e chora quando perde. É uma matança em que se aposta a própria vida.
+NPC_02_0291_0010 = Sei que não é hora de ficar fazendo isso... Mas mexer o corpo me acalma.
+NPC_02_0291_0020 = Mesmo num mundo digital, é bom andar um pouco sem rumo. Com certeza também ajuda a pôr em ordem o que a gente sente depois de matar alguém.
+NPC_02_0292_0010 = Andando assim por aí, às vezes eu vejo umas coisas estranhas.
+NPC_02_0292_0020 = Ultimamente, tenho a impressão de ter visto no jardim botânico um vulto que parecia um fantasma. Será que foi imaginação minha...?
+NPC_02_0294_0010 = Hehehe, a Guerra do Santo Graal já está na segunda rodada. Tem bem menos gente, ficou tudo tão quietinho.
+NPC_02_0294_0020 = Afinal, esta guerra é um torneio. A cada rodada que passa, os sobreviventes caem pela metade.
+NPC_02_0294_0030 = Agora, você estar nessa metade...|É tanta surpresa que eu até fico sem palavras.
+NPC_02_0295_0010 = É mesmo a segunda rodada. Pra onde quer que eu olhe, só tem <ruby=Wizards>Magos</ruby> fora do comum.
+NPC_02_0295_0020 = Até os Mestres que vivem de palhaçada com certeza têm segundas intenções.|... Se bem que essa falação toda eu dispenso.
+NPC_02_0297_0010 = Ah, você também passou da primeira rodada. Que surpresa ter derrotado aquele <color=BLUE>Matou Shinji</color>... Vai ver foi resultado de tanto frequentar a biblioteca, né?
+NPC_02_0297_0020 = Reunir informações, ler os livros da biblioteca e revelar o Nome Verdadeiro do Servo inimigo... Esse é o segredo pra vencer a Guerra do Santo Graal.
+NPC_02_0298_0010 = O <color=BLUE>Sir Dan</color>, que você vai enfrentar, parece um Mestre de integridade exemplar. Até lembra um personagem de romance de cavalaria.
+NPC_02_0298_0020 = Se não me engano, o Servo do <color=BLUE>Leo</color> é o <color=BLUE>Sir Gawain</color> das lendas arturianas, né? Como eu queria ouvir uma conversa entre os dois cavaleiros.
+NPC_02_0300_0010 = O <color=BLUE>Leo-kun</color> tem mesmo jeito de quem teve berço, né? Dá pra sentir o peso do nome dos Harwey.
+NPC_02_0300_0020 = O <color=BLUE>Matou Shinji</color> também tinha um quê de filhinho de papai rico... Mas o ar dos dois é completamente diferente.
+NPC_02_0303_0010 = Aquele senhor de olhar penetrante é o seu adversário, né?
+NPC_02_0303_0010_00 = Não sei se é porque ele vive em alerta, mas agora há pouco só dei uma olhadinha e ele me encarou feio... Você pegou um homem bem assustador, hein?
+NPC_02_0306_0010 = A Guerra do Santo Graal já está na segunda rodada. Você tem aproveitado bem as refeições? São tantos efeitos que dá até dúvida, né?
+NPC_02_0306_0020 = Aumentar a vida é importante, mas a energia mágica também conta. Com bastante energia mágica, dá pra usar mais Code Casts. Foi graças a isso que eu sobrevivi.
+NPC_02_0306_0020_00 = Ah! Por que será que as refeições só fazem efeito uma vez por dia? Queria poder comer mais!
+NPC_02_0309_0010 = Quem diria que eu ia encontrar aquele <color=BLUE>Steve Ryu</color> num lugar como este. Nem em sonho eu imaginava.
+NPC_02_0309_0010_00 = ... Não, pensando bem, ele é um hacker lendário. Dá até pra dizer que a SE.RA.PH é o palco ideal pra ele.
+NPC_02_0313_0010 = Não pode ser... Quem eu enfrentei morreu de verdade?|Quer dizer que... quem matou fui eu?
+NPC_02_0313_0020 = Não é isso, né?|Ninguém morreu na vida real, né...?
+NPC_02_0316_0010 = Eu ouvi dizer que a vida tava em jogo, mas é verdade que <color=RED>quem perde morre</color>? Isso não tem graça nenhuma...
+NPC_02_0316_0020 = Uma <ruby=Wizard>Maga</ruby> como eu não devia ter entrado nisso assim, sem pensar...
+NPC_02_0319_0010 = Se eu estiver com o meu amado Servo, aguento qualquer coisa, mas...
+NPC_02_0319_0020 = ... o momento em que dei o golpe final na primeira rodada foi estranhamente real. Capaz até de aparecer nos meus sonhos.
+NPC_02_0319_0020_00 = Pensando bem, que bom pra você que não fui eu quem te enfrentou.|Agradeça à sua sorte no sorteio, viu?
+NPC_02_0319_0020_01 = Você, que vive com a cabeça nas nuvens, ia ficar sem ela num piscar de olhos se enfrentasse o meu lindo Servo.
+NPC_02_0320_0010 = Te acertaram com uma flecha envenenada? Você passou por um perigo e tanto, hein? Seu Servo cuidou direitinho de você?
+NPC_02_0320_0020 = Se fosse o meu lindo Servo, com certeza...
+NPC_02_0320_0020_00 = É, ele não ia cuidar de mim, não. É um Espírito Heroico muito seco.|... Bom, eu gosto desse lado dele também!
+NPC_02_0320_0020_01 = Acho que já tá na hora de te dar uma pista sobre quem é o meu lindo Servo.
+NPC_02_0320_0020_02 = Ele me disse que é um “mononofu”.|... Você sabe o que quer dizer essa palavra misteriosa?
+NPC_02_0323_0010 = Ganhei a primeira rodada sem correr nenhum perigo.|Bom, foi moleza, digamos assim.
+NPC_02_0323_0020 = Tudo graças ao <color=BLUE>meu querido</color>, é claro! Foi ele que revelou o Nome Verdadeiro do inimigo. Dá mesmo pra contar com o <color=BLUE>meu querido</color>!
+NPC_02_0323_0020_00 = Meu Servo diz que é melhor eu não ficar mais íntima do <color=BLUE>meu querido</color> do que já sou.
+NPC_02_0323_0020_01 = Será que isso é... ciúme? Até um Espírito Heroico ficou com ciúme dele! O <color=BLUE>meu querido</color> é mesmo maravilhoso demais!
+NPC_02_0324_0010 = Ouvi dizer que teve um ataque na igreja, mas não tô nem um pouco preocupada.
+NPC_02_0324_0020 = O Servo do <color=BLUE>meu querido</color> é fortíssimo, e o <color=BLUE>meu querido</color> também, é claro!
+NPC_02_0324_0020_00 = O <color=BLUE>meu querido</color> me pediu, todo apaixonado, pra gente usar roupa combinando e ter coisas iguais, mas...
+NPC_02_0324_0020_01 = Eu recusei na hora. Falei pra gente não desperdiçar PPT nem recursos.
+NPC_02_0324_0020_02 = ... Ué, te surpreendi?|Pois saiba que eu sou até bem realista.
+NPC_02_0325_0010 = Quando a gente olha as flores por muito tempo, acaba pensando em tanta coisa...
+NPC_02_0325_0020 = O que será que se ganha ao vencer esta Guerra do Santo Graal? Como <ruby=Wizard>Maga</ruby>, como ser humano.
+NPC_02_0325_0020_00 = Depois de tirar no mínimo sete vidas, que tipo de flor será que o vencedor faz desabrochar?
+NPC_02_0327_0010 = Seu adversário, <color=BLUE>Dan Blackmore</color>...|Parece que ele costuma rezar na capela.
+NPC_02_0327_0020 = Ele até pede que abram a capela, que normalmente fica fechada... Pelo que será que reza?
+NPC_02_0327_0020_00 = Será que é por quem ele derrotou?|Ou por quem ainda vai derrotar?|Ou então...
+NPC_02_0330_0010 = No mundo real, contando as preliminares, eu tô dormindo há mais de uma semana. Meu cabelo e meu corpo devem estar imundos, né...?
+NPC_02_0330_0020 = Só de pensar, já me dá coceira! Quando a Guerra do Santo Graal acabar, a primeira coisa que eu vou fazer é tomar banho!
+NPC_02_0331_0010 = Você toma banho todo dia direitinho?|É que... tá com um cheirinho, sabe?
+NPC_02_0331_0020 = Brincadeira! Isto aqui é o ciberespaço, tomar banho não faz diferença. Ninguém fica com cheiro nem sujeira, pode relaxar!
+NPC_02_0332_0010 = Na primeira rodada, o nome que eu achava que era o Nome Verdadeiro do inimigo tava redondamente errado...|Ai, que sufoco!
+NPC_02_0332_0020 = Ganhei na sorte, mas não dá pra correr um risco desses de novo. Desta vez eu tenho que revelar o Nome Verdadeiro do inimigo direitinho!
+NPC_02_0333_0010 = Não tem, não tem, não tem!|A informação que eu quero não tá em lugar nenhum!
+NPC_02_0333_0020 = Deve estar faltando alguma palavra-chave que leve à identidade do inimigo. Ai, o que é que eu faço?! Não dá mais tempo!
+NPC_02_0334_0010 = Já participei de muitos campeonatos de hackers. Achava que tinha uma certa experiência, mas é a primeira vez que vejo uma luta tão pra valer.
+NPC_02_0334_0020 = A “Guerra do Santo Graal” era só um boato da internet. Quem diria que seria uma matança sem saída? Até eu, com a experiência que tenho, me espantei.
+NPC_02_0336_0010 = O mundo virtual SE.RA.PH... Analisei a estrutura dele entre uma luta e outra, mas...
+NPC_02_0336_0020 = Falando com franqueza, é tudo anormal, fora de qualquer padrão. Não é um lugar que a humanidade possa criar. Nem a Plutocracia da Europa Ocidental conseguiria.
+NPC_02_0336_0020_00 = Esta guerra só tem mistério. Quem será o verdadeiro organizador...?
+NPC_02_0337_0010 = Os Mestres que aos seus olhos têm uma aparência única... talvez sejam pessoas que têm alguma ligação com você.
+NPC_02_0337_0020 = Alguém que você vai enfrentar, uma amizade ou uma ligação completamente diferente...|Bom, é tudo palpite meu!
+NPC_02_0338_0010 = Você não anda pensando que “postura” não tem nada a ver com luta, né?
+NPC_02_0338_0020 = Dá só uma olhada no <color=BLUE>Leo</color>, o jovem rei. É esse porte altivo que mostra como ele é forte.
+NPC_02_0338_0030 = Por isso, eu também vou começar ajeitando o penteado assim e... pronto!
+NPC_02_0339_0010 = Terminada a primeira rodada, o ar de vocês todos mudou, não é?
+NPC_02_0339_0020 = Parece que enfim o clima ficou hostil, digno de uma “guerra”. Hehe... Agora vale ainda mais a pena observar.
+NPC_02_0340_0010 = Em apenas uma semana, o número de Mestres caiu pela metade.
+NPC_02_0340_0020 = Na verdade, eu queria ter observado mais as pessoas que desapareceram...
+NPC_02_0341_0010 = O veneno é perigoso mesmo no mundo digital. Como o corpo daqui não tem as defesas imunológicas normais, pode-se dizer que é até mais perigoso do que no mundo real.
+NPC_02_0341_0020 = De agora em diante, tome muito cuidado com venenos.
+NPC_02_0341_0030 = ... É o que eu deveria dizer, mas, se possível, deixe-se envenenar de novo. Quero observar um ser humano sofrendo e se contorcendo.
+NPC_02_0342_0010 = Ora, ora, ainda não foi descansar? Recomendo que não fique até tarde e vá logo dormir no My Room.
+NPC_02_0342_0020 = Não se preocupe. Nem mesmo eu observo o que acontece dentro do My Room.
+NPC_02_0347_0020_01 = Opa, opa, que é que você tá fazendo aqui no meio da madrugada? Não me diga que tá andando enquanto dorme, hein?
+NPC_02_0347_0020_02 = Se quer relaxar, em vez de fazer uma boquinha no refeitório, vai lá no <color=RED>jardim botânico</color> encher o peito de ar fresco.
+NPC_02_0347_0020_03 = Ora, ora, <color=BLUE><givenname>-chan</color>, o que faz andando por aí tão tarde da noite?
+NPC_02_0347_0020_04 = Dizem que Charles Dickens, o romancista inglês, caminhava por Londres à noite para amadurecer as ideias de suas obras, mas...
+NPC_02_0347_0020_05 = Não recomendo andar pela igreja de madrugada. Tome só um pouquinho da brisa da noite e volte pro My Room pra descansar, viu?
+NPC_02_0347_0020_06 = Ora, é raro ver você andando por aí a uma hora destas.|Será que não consegue dormir?
+NPC_02_0347_0020_07 = Dizem que o ser humano passa um terço da vida dormindo. Se viver até os oitenta, são nada menos que vinte e seis anos de sono...
+NPC_02_0347_0020_08 = Mas vamos deixar a curiosidade inútil de lado. Se não consegue dormir, que tal um passeio de vez em quando? Ande um pouco e espere o sono chegar.
+NPC_02_0349_0010 = Não vi com meus próprios olhos, mas os inimigos da Arena são umas gracinhas, né? Os da segunda rodada também devem ser!
+NPC_02_0349_0020 = ... Ei, nem pense nisso, viu? Por mais que sejam uma gracinha, não pode tirar nenhum da Arena.
+NPC_02_0350_0010 = Os adoráveis animais de uma floresta de verde profundo... Parece que é esse o tema dos inimigos da segunda rodada.
+NPC_02_0350_0020 = ... Hã? Pra você, são os mesmos inimigos mecânicos de sempre?
+NPC_02_0350_0030 = Não saber diferenciar os inimigos... Dizem que você não tem memória, mas pelo menos bom gosto deve ter, né?
+NPC_02_0351_0010 = Por acaso foram vocês que espalharam veneno na Arena?
+NPC_02_0351_0020 = E se os inimigos sofrerem por causa disso?|Nunca mais façam uma coisa dessas, por favor...!
+NPC_02_0352_0010 = Parece que seu adversário só entra na Arena o mínimo necessário.
+NPC_02_0352_0020 = Jogar fora a chance de brincar com os inimigos fofinhos da Arena... Será que ele não acha um desperdício?
+NPC_02_0354_0010 = Enfim, a segunda rodada da Guerra do Santo Graal. Os participantes parecem os mesmos da Guerra do Santo Graal Lunar de que me lembro, mas...
+NPC_02_0354_0020 = Na Guerra do Santo Graal de que me lembro, os adversários não eram anunciados numa tela, e sim no quadro de avisos do corredor e...|... Argh, minha cabeça!
+NPC_02_0355_0010 = Não entendo muito de combate, mas vocês todos lutam usando o que chamam de “Comandos”, não é?
+NPC_02_0355_0020 = Só que, na Guerra do Santo Graal Lunar de que me lembro, a luta era mais simples, parecida com pedra, papel e tesoura...|... Ai, minha cabeça!
+NPC_02_0356_0010 = O que será essa estranha lembrança de uma Guerra do Santo Graal que tenho na cabeça? Fui me consultar com o <color=BLUE>Ryuudou Issei</color>, NPC de categoria superior.
+NPC_02_0356_0020 = Ele riu e não me levou a sério: “Você devia estar sonhando”. Mas creio que não se sonha no mundo digital...
+NPC_02_0357_0010 = Por falar nisso, onde é que você vai para se fortalecer?
+NPC_02_0357_0020 = Na Guerra do Santo Graal Lunar de que me lembro, havia uma igreja do lado de fora da base e, nela, duas mulheres misteriosas...|... Uoogh, minha cabeça!
+NPC_02_0359_0010 = Você tem feito direitinho as <color=RED>refeições</color> que aumentam a vida e a energia mágica?
+NPC_02_0359_0020 = Elas só fazem efeito <color=RED>uma vez por dia</color>, mas dá pra comer fora da igreja também, dentro da Arena. É uma boa avaliar a situação antes de comer.
+NPC_02_0359_0030 = Aproveitar bem o efeito das refeições pra vencer a dureza da Arena... Isso é o básico pra qualquer Mestre, não esqueça.
+NPC_02_0360_0010 = Talvez eu quebre a imersão dizendo isso, mas...
+NPC_02_0360_0020 = Em geral, o que as pessoas dizem na igreja <color=RED>muda de manhã e à noite nos dias 1 e 4</color>... é o que parece. Ou seja, acompanha a abertura dos novos andares.
+NPC_02_0360_0020_00 = Se não entendeu do que eu tô falando, pode ignorar... Mas talvez valha a pena lembrar, né?
+NPC_02_0361_0010 = Você tem usado direitinho os <color=RED>Code Casts</color> nas lutas?
+NPC_02_0361_0020 = São só técnicas de apoio do Mestre, mas às vezes a hora de usar um Code Cast decide quem ganha e quem perde.
+NPC_02_0361_0030 = Não adianta deixar MP sobrando. Use os Code Casts à vontade, sem dó! É uma dica útil, não esqueça.
+NPC_02_0362_0010 = Você tem aproveitado bem a <color=RED>sala dos portões</color> da Arena?
+NPC_02_0362_0020 = Ela não serve só pra voltar à igreja, também permite <color=RED>ir de uma sala dos portões a outra</color>. Ajuda muito na exploração da Arena, não esqueça.
+NPC_02_0366_0010 = Opa, tá indo pra Arena? Demorei pra aparecer, mas daqui pra frente vou cozinhar aqui a todo vapor!
+NPC_02_0366_0020 = Bom, antes de ir pra Arena ou depois de voltar de lá, pode falar comigo à vontade!
+NPC_02_0367_0010 = Opa, voltando da Arena? A partir de agora sou o NPC da administração que cuida do refeitório e vou estar aqui à noite também. Conto com você!
+NPC_02_0367_0020 = Era pra eu ter aparecido antes, mas me enrolei no preparo da comida. Acabei chegando só agora.
+NPC_02_0367_0030 = Bom, sou um NPC cozinheiro que só sabe correr atrás do sabor supremo e definitivo, mas vamos nos dar bem, hein?
+NPC_02_0369_0010 = Na primeira rodada, 64 Mestres morreram. Em breve, os corpos dos hackers serão encontrados na Terra e isso deve causar alvoroço.
+NPC_02_0369_0020 = Ao mesmo tempo, devem aumentar os acessos de hackers curiosos à SE.RA.PH... Bem, eu também vou ter muito trabalho.
+NPC_02_0370_0010 = Todos os que chegaram à fase principal da Guerra do Santo Graal são hackers de Spiritrons do mais alto nível.
+NPC_02_0370_0020 = A morte de 64 pessoas assim, de uma só vez, é uma grande perda para a humanidade. Eu também sinto muitíssimo.
+NPC_02_0370_0030 = No entanto, o poder do Santo Graal, que ficará com a última pessoa, vale muito mais que a vida delas... Afinal, é a máquina onipotente que realiza desejos.
+NPC_02_0371_0010 = Mirar em alguém de longe com uma flecha envenenada... Como tenho um jeito rígido de pensar, acho isso um tanto questionável.
+NPC_02_0371_0020 = Mas, desde que não se infrinjam as regras da SE.RA.PH, tudo é permitido... Essa é a regra da SE.RA.PH.
+NPC_02_0372_0010 = A noite, depois de voltar da Arena, é tempo livre. Nada restringe suas ações, mas...
+NPC_02_0372_0020 = Há quem ignore as regras e tente eliminar o adversário na igreja. Não se esqueça de que aqui também é um “campo de batalha”.
+NPC_02_0377_0010 = Ora, acabou de voltar da Arena?|Hihihi, será que hoje também deu tudo de si?
+NPC_02_0377_0020 = Não se esqueceu de mim, né? NPC da administração que cuida da biblioteca, <color=BLUE>Bibliotecário Lexy</color>.
+NPC_02_0377_0020_00 = Na verdade, era pra eu ter aparecido antes, mas carregar o acervo deu trabalho. Afinal, esta biblioteca cobre toda a história da humanidade.
+NPC_02_0377_0020_01 = Daqui em diante, vou ficar aqui de manhã e à noite. Venha falar comigo quando quiser... Não, venha me ver sempre, viu?
+NPC_02_0379_0010 = Na segunda rodada também não deixaremos passar nenhuma trapaça. Vocês, Mestres, podem lutar sem receio.
+NPC_02_0379_0020 = ... Hum? Está dizendo que as trapaças de <color=BLUE>Matou Shinji</color> passaram em branco na primeira rodada?
+NPC_02_0379_0030 = Aquilo não chega a ser trapaça. Além disso, só reprimimos os grandes males. As pequenas desavenças, que os participantes resolvam entre si!
+NPC_02_0380_0010 = A exploração da Arena vai bem? Se presenciar alguma trapaça, avise imediatamente.
+NPC_02_0380_0020 = O quê? Os duelos particulares são proibidos, mas o Servo inimigo atacou você?
+NPC_02_0380_0030 = Um duelo particular é interrompido à força em três turnos. Se não chegar a isso...|Bem, deve ser tolerável.
+NPC_02_0381_0010 = A história do homem é a história da luta contra a desonestidade. As pessoas a combateram de várias maneiras, e foi como resposta a ela que surgiram as leis.
+NPC_02_0381_0020 = A linhagem das leis, que a humanidade lapidou com sua sabedoria, começa no Código de Hamurabi e chega até mim...!
+NPC_02_0381_0020_00 = Isso mesmo! Ou seja, eu sou a vanguarda da sabedoria humana!
+NPC_02_0382_0010 = Neste momento, estou quebrando a cabeça com um tema difícil. Sim, “por que o ser humano se deixa fascinar pela desonestidade?”.
+NPC_02_0382_0020 = Talvez as pessoas não sejam atraídas só pelo lucro da desonestidade, mas pelo próprio ato imoral.
+NPC_02_0382_0020_00 = A desonestidade...|Talvez seja essa a natureza humana.
+NPC_02_0384_0010 = As rodadas avançaram e o número de Mestres caiu, então deixei a temperatura do ar-condicionado um pouco mais alta. Que gentileza a minha, hein?
+NPC_02_0384_0020 = É graças a esses cuidados da organização que vocês podem lutar numa boa. Podiam até me agradecer de vez em quando, viu?
+NPC_02_0385_0010 = Pra todo mundo pegar no sono gostoso, tô pensando em criar um serviço de canções de ninar. Quem vai cantar sou eu, é claro!
+NPC_02_0385_0020 = ... Hã? Não precisa de um serviço desses?|Ei, ei, que frieza é essa?!
+NPC_02_0385_0020_00 = Bom, já entreguei o pedido ao <color=BLUE>Padre Kotomine</color>.|Agora é esperar pra ver o que ele decide...!
+NPC_02_0386_0010 = A Arena da segunda rodada fica numa floresta, né? Preparei um repelente de insetos em spray. Pode usar, se quiser.
+NPC_02_0386_0020 = ... Hã? Os insetos não estão incomodando?
+NPC_02_0386_0030 = Tsc. Então vou falar com a <color=BLUE>Ciel-san</color> pra gente desenvolver um repelente de inimigos!
+NPC_02_0387_0010 = De vez em quando vejo a <color=BLUE>Fujimura-sensei</color> entrando na Arena... Será que ela tá bem?
+NPC_02_0387_0020 = Em geral, só quem participa pode entrar na Arena, o Mestre e o Servo dele. Se ela sair da sala dos portões... acho que morre na hora, hein?
+NPC_02_0389_0010 = A Guerra do Santo Graal já está na segunda rodada. Quer dizer que 64 Mestres morreram na primeira.
+NPC_02_0389_0020 = Esta guerra é um torneio. Só existem dois caminhos, viver ou morrer. Isso dá pra saber mesmo sem entender do assunto, né?
+NPC_02_0390_0010 = Uma Arena contaminada por veneno, hein? Falando em veneno, o mais perigoso do mundo é a “toxina botulínica”.
+NPC_02_0390_0020 = Dizem que um grama basta pra matar 10 milhões de pessoas.|E aí, eu entendo do assunto, não entendo?
+NPC_02_0391_0010 = Na Guerra do Santo Graal Lunar, os Selos de Comando são o direito de dar ordens absolutas ao Servo e, ao mesmo tempo, a credencial pra participar da luta.
+NPC_02_0391_0020 = Por isso, o Mestre que perde os três traços do Selo de Comando é apagado pela Moon Cell.|E aí, eu entendo do assunto, não entendo?
+NPC_02_0392_0010 = Em cada rodada, os seis dias até a luta final são chamados de período de preparação, ou Moratorium. Aqui, isso todo mundo já sabe, né?
+NPC_02_0392_0020 = Moratorium é o período em que a pessoa, mesmo já crescida, fica dispensada de cumprir suas obrigações sociais. E também a vontade de continuar nesse estado.
+NPC_02_0392_0030 = E aí, eu entendo do assunto, não entendo?|... Bom, eu só repeti o que tava escrito num livro da biblioteca.
+NPC_02_0394_0010 = A Guerra do Santo Graal já está na segunda rodada. Mas eu continuo na mesma, apenas fazendo minha ronda pela igreja.
+NPC_02_0394_0020 = Dizem que Inou Tadataka, que fez o mapa do Japão, andou 35.000 quilômetros para medir o país. Já que é para andar, bem que eu queria me igualar a ele...
+NPC_02_0395_0010 = Ora, seu adversário da segunda rodada espalhou veneno na Arena? Para avançar no meio do veneno, a regra de ouro é andar a passos rápidos.
+NPC_02_0395_0010_00 = Que tal? Não quer fazer a ronda da igreja comigo e fortalecer as pernas?
+NPC_02_0396_0010 = Dizem que os NPCs da Guerra do Santo Graal foram criados como cópias de pessoas do mundo real.
+NPC_02_0396_0010_00 = É claro que eu não devo ser exceção, mas... Será que existia na Terra alguém que fizesse rondas sem parar por uma única área?
+NPC_02_0397_0010 = Andando assim, às vezes encontro Servos incomuns que passeiam pela igreja noite após noite.
+NPC_02_0397_0010_00 = Outro dia, vi por aqui a famosa Maria Teresa.|De que maneira será que ela luta?

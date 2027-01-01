@@ -1,482 +1,482 @@
-EVENT_02_04_01_0010 =
-EVENT_02_04_01_0020 =
-EVENT_02_04_01_0030 =
-EVENT_02_04_01_0040 =
-EVENT_02_04_01_0050 =
-EVENT_02_04_01_0051 =
-EVENT_02_04_01_0052 =
-EVENT_02_04_01_0060 =
-EVENT_02_04_01_0061 =
-EVENT_02_04_01_0062 =
-EVENT_02_04_01_0070 =
+EVENT_02_04_01_0010 = <center>A segunda metade da Arena da segunda rodada,|<center>o <color=RED>4º andar</color>, foi liberada.
+EVENT_02_04_01_0020 = <center>Todos os participantes devem chegar ao fim do andar em até três dias|<center>e obter a <color=RED><ruby=Secondary Trigger>segunda Chave Criptográfica</ruby></color>.
+EVENT_02_04_01_0030 = Um anúncio ecoa na escuridão.<keywait>||Abro os olhos, ainda sem foco, e vejo|um teto que já vi em algum lugar.<keywait>||Aqui é...
+EVENT_02_04_01_0040 = A enfermaria, sem nenhum enfeite.<keywait>||No canto da visão distorcida,|vejo <color=BLUE><servant_rank></color> e <color=BLUE>Matou Sakura</color>.<keywait>||Pelo visto... ainda estou com vida.
+EVENT_02_04_01_0050 = Oh! Acordaste, então?|Está tudo bem contigo?!
+EVENT_02_04_01_0051 = ... Acordou, <honorific m=Mestre f=Mestra>?|Está tudo bem com o seu corpo?
+EVENT_02_04_01_0052 = M-Meu amo?! Você tá a salvo? Tá tudo bem?!|Não tá com enjoo? Uaaaaah!
+EVENT_02_04_01_0060 = <color=BLUE><servant_rank></color> se preocupa comigo, com uma aflição que nunca vi em seu rosto.<keywait>||Não sei se estou bem... mas, para não deixar <color=BLUE><servant_rank></color>|mais preocupada, respondo com um aceno de cabeça.
+EVENT_02_04_01_0061 = Com essas palavras, <color=BLUE><servant_rank></color> me olha com ternura.<keywait>||Não sei se estou bem... mas, para não deixar <color=BLUE><servant_rank></color>|ainda mais preocupado, respondo com um aceno de cabeça.
+EVENT_02_04_01_0062 = Com os olhos marejados, <color=BLUE><servant_rank></color> me encara.<keywait>||Não sei se estou bem... mas, para não deixá-la ainda mais preocupada, respondo com um aceno de cabeça.
+EVENT_02_04_01_0070 = Umu. Estás te fazendo de forte, mas é uma boa resposta.|Não precisas forçar a voz. Recupera-te com calma.
 EVENT_02_04_01_0071 =
-EVENT_02_04_01_0072 =
-EVENT_02_04_01_0080 =
-EVENT_02_04_01_0081 =
-EVENT_02_04_01_0081_00 =
-EVENT_02_04_01_0082 =
-EVENT_02_04_01_0090 =
-EVENT_02_04_01_0092 =
-EVENT_02_04_01_0100 =
-EVENT_02_04_01_0110 =
-EVENT_02_04_01_0120 =
-EVENT_02_04_01_0130 =
-EVENT_02_04_02_0010 =
-EVENT_02_04_02_0020 =
-EVENT_02_04_02_0030 =
-EVENT_02_04_02_0040 =
-EVENT_02_04_02_0050 =
-EVENT_02_04_02_0060 =
-EVENT_02_04_02_0070 =
-EVENT_02_04_02_0080 =
-EVENT_02_04_02_0090 =
-EVENT_02_04_02_0100 =
-EVENT_02_04_02_0110 =
-EVENT_02_04_02_0120 =
-EVENT_02_04_02_0130 =
-EVENT_02_04_02_0140 =
-EVENT_02_04_02_0150 =
-EVENT_02_04_02_0160 =
-EVENT_02_04_02_0170 =
-EVENT_02_04_02_0180 =
-EVENT_02_04_02_0200 =
-EVENT_02_04_02_0210 =
-EVENT_02_04_02_0220 =
-EVENT_02_04_02_0230 =
-EVENT_02_04_02_0240 =
-EVENT_02_04_02_0250 =
-EVENT_02_04_02_0260 =
-EVENT_02_04_02_0270 =
-EVENT_02_04_03_0010 =
-EVENT_02_04_04_0010 =
-EVENT_02_04_04_0020 =
-EVENT_02_04_05_0010 =
-EVENT_02_04_05_0011 =
-EVENT_02_04_05_0012 =
-EVENT_02_04_05_0020 =
+EVENT_02_04_01_0072 = Buá... Mil desculpas por ser um Servo tão inútil.|Se eu fosse mais atenta...
+EVENT_02_04_01_0080 = Mas, francamente! Do Servo inimigo nem se fala,|e aquele velho também foi uma decepção!
+EVENT_02_04_01_0081 = Arqueiros são especialistas em tiro.|A tática de mirar o adversário das sombras, em si, eu não condeno...
+EVENT_02_04_01_0081_00 = Mas o servo de um Mestre que se diz cavaleiro atacar à traição com uma flecha envenenada...
+EVENT_02_04_01_0082 = Agora, atirar de longe duas flechas com veneno?!|Aquele capa verde é tão traiçoeiro que só resta acabar com a raça dele!
+EVENT_02_04_01_0090 = Eu o tinha por um cavaleiro altivo, e ele deixa um servo patife à solta. Então também ele foi envenenado pelo Santo Graal.
+EVENT_02_04_01_0092 = Aquele homem cometeu o pior dos crimes: feriu meu amo! Vou amaldiçoar ele, o vovô Mestre dele e todos os descendentes, até a última geração!
+EVENT_02_04_01_0100 = Para ser sincera, é quase um mistério você ter acordado. É um veneno fortíssimo, capaz de matar na hora só de encostar...
+EVENT_02_04_01_0110 = Fiz os primeiros socorros, mas não sei se consigo curar você só com a minha <ruby=capacidade>autorização</ruby>...
+EVENT_02_04_01_0120 = <color=BLUE><servant_rank></color> e <color=BLUE>Sakura</color> me olham com preocupação.<keywait>||Para acalmar essa preocupação, faço força para me levantar.<keywait>||Mas o corpo não me obedece.|É como se não fosse meu.
+EVENT_02_04_01_0130 = ... Meu corpo está... quente. O sangue corre por ele com o calor do magma.<keywait>||As pálpebras pesam ainda mais, e a visão se embaça.<keywait>||É frustrante... mas, no fim... é aqui que... eu...
+EVENT_02_04_02_0010 = Com licença.
+EVENT_02_04_02_0020 = Quem entra é <color=BLUE>Sir Dan</color>.<keywait>||A visita inesperada do Mestre inimigo desperta um pouco|a consciência que quase se perdia.<keywait>||Terá vindo dar o golpe de misericórdia ou confirmar minha morte...?
+EVENT_02_04_02_0030 = Destruí o Fantasma Nobre que deu origem ao veneno.|Com ele extinto, o veneno também deve desaparecer.
+EVENT_02_04_02_0040 = É presunção minha,|mas peço que aceite isso como desculpa.
+EVENT_02_04_02_0050 = ... E você me decepcionou, <color=BLUE>Archer</color>.
+EVENT_02_04_02_0060 = Não bastasse atacar de surpresa sem permissão,|ainda usou uma flecha envenenada.
+EVENT_02_04_02_0070 = ... Opa, chefe.|Lá vem sermão de novo?
+EVENT_02_04_02_0080 = Este campo de batalha tem regras justas.|Quebrá-las é rebaixar o próprio orgulho como ser humano.
+EVENT_02_04_02_0090 = Esta não é uma luta entre países. É uma luta entre pessoas.|Não há mais necessidade de descer ao nível das feras.
+EVENT_02_04_02_0100 = Um monólogo sereno.<keywait>||Mas, nos olhos do velho cavaleiro, sinto algo inabalável, sustentado por uma convicção firme.
+EVENT_02_04_02_0110 = Você não ouviu meu aviso|e mais uma vez faltou com a lealdade.|Não me resta alternativa...
+EVENT_02_04_02_0120 = <color=BLUE>Archer</color>. Eu, <color=BLUE>Dan Blackmore</color>, seu Mestre,|ordeno pelo <color=RED>Selo de Comando</color>.
+EVENT_02_04_02_0130 = Nesta Guerra do Santo Graal, proíbo para sempre|qualquer ataque a um Mestre inimigo sem permissão.
+EVENT_02_04_02_0140 = Quê...?!
+EVENT_02_04_02_0150 = O <color=RED>Selo de Comando</color>. O direito a três ordens absolutas,|concedido a quem participa da fase principal.<keywait>||Por incrível que pareça, o velho cavaleiro à minha frente acaba de usá-lo.<keywait>||Para ordenar ao próprio Servo que “lute limpo e de frente”.
+EVENT_02_04_02_0160 = Hã?! Chefe, o senhor ficou maluco...?!|Não era uma luta que a gente não podia perder?!
+EVENT_02_04_02_0170 = Sem dúvida.|Por mim mesmo, não posso perder e, como é natural, vou vencer.|Essa é a minha determinação.
+EVENT_02_04_02_0180 = Mas, <color=BLUE>Archer</color>, não pretendo impor isso a você.|A minha luta e a sua são coisas diferentes.
+EVENT_02_04_02_0200 = Mesmo assim... é difícil de entender.
+EVENT_02_04_02_0210 = Dizem que, na Guerra do Santo Graal,|o Servo mais adequado a cada um|é escolhido automaticamente...
+EVENT_02_04_02_0220 = Por que um jovem como você se tornou meu Servo...?
+EVENT_02_04_02_0230 = ...
+EVENT_02_04_02_0240 = Achei que ele fosse retrucar, mas o Servo de verde some sem dizer nada.<keywait>||No mesmo instante, o calor que cobria meu corpo se dissipa e a sensação é de leveza.
+EVENT_02_04_02_0250 = Mais uma vez, peço desculpas.|Ainda que eu não soubesse de nada,|meu Servo agiu com desrespeito.
+EVENT_02_04_02_0260 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Pretendo decidir a vitória com você de frente.|Por favor, perdoe o que aconteceu.
+EVENT_02_04_02_0270 = Eu perdoo.<Voice=SC_PLYR_EVENT_02_04_02_0270_A>|... Não consigo perdoar.<Voice=SC_PLYR_EVENT_02_04_02_0270_B>
+EVENT_02_04_03_0010 = Entendo.|Então, com licença.
+EVENT_02_04_04_0010 = ... Entendo. Já não há nada que eu possa fazer agora,|mas peço que descarregue essa raiva no campo de batalha.
+EVENT_02_04_04_0020 = Então, com licença.
+EVENT_02_04_05_0010 = Pedir desculpas pelo ataque-surpresa ao Mestre inimigo|e usar até um Selo de Comando para provar a própria inocência...
+EVENT_02_04_05_0011 = ... Que surpresa. Não só pediu desculpas pelo ataque-surpresa como usou até um Selo de Comando para provar a própria inocência.
+EVENT_02_04_05_0012 = ... Que surpresa, hein? Usar um Selo de Comando|só pra provar a própria inocência...
+EVENT_02_04_05_0020 = Umu. Retiro o que disse há pouco.|Aquele homem é digno de se dizer cavaleiro!
 EVENT_02_04_05_0020_01 =
-EVENT_02_04_05_0021 =
-EVENT_02_04_05_0022 =
-EVENT_02_04_05_0022_00 =
-EVENT_02_04_05_0030 =
-EVENT_02_04_05_0031 =
-EVENT_02_04_05_0032 =
-EVENT_02_04_05_0040 =
-EVENT_02_04_05_0040_00 =
-EVENT_02_04_05_0040_01 =
-EVENT_02_04_05_0041 =
-EVENT_02_04_05_0042 =
-EVENT_02_04_05_0042_00 =
-EVENT_02_04_05_0051 =
-EVENT_02_04_05_0052 =
-EVENT_02_04_05_0062 =
-EVENT_02_04_05_0070 =
-EVENT_02_04_05_0071 =
-EVENT_02_04_05_0072 =
-EVENT_02_04_05_0080 =
-EVENT_02_04_05_0081 =
-EVENT_02_04_05_0082 =
-EVENT_02_04_05_0090 =
-EVENT_02_04_05_0091 =
-EVENT_02_04_05_0092 =
-EVENT_02_04_05_0100 =
-EVENT_02_04_05_0110 =
-EVENT_02_04_05_0120 =
-EVENT_02_04_05_0121 =
-EVENT_02_04_05_0122 =
-EVENT_02_04_05_0130 =
-EVENT_02_04_05_0131 =
-EVENT_02_04_05_0132 =
-EVENT_02_04_05_0140 =
-EVENT_02_04_05_0141 =
-EVENT_02_04_05_0142 =
-EVENT_02_04_05_0150 =
-EVENT_02_04_05_0150_00 =
-EVENT_02_04_05_0150_01 =
-EVENT_02_04_05_0150_02 =
-EVENT_02_04_05_0150_03 =
-EVENT_02_04_05_0150_04 =
-EVENT_02_04_05_0150_05 =
-EVENT_02_04_05_0150_06 =
-EVENT_02_04_05_0150_07 =
-EVENT_02_04_05_0150_08 =
-EVENT_02_04_05_0150_09 =
-EVENT_02_04_05_0150_10 =
-EVENT_02_04_05_0150_11 =
-EVENT_02_04_05_0150_12 =
-EVENT_02_04_05_0150_13 =
-EVENT_02_04_05_0150_14 =
-EVENT_02_04_05_0150_15 =
-EVENT_02_04_05_0150_16 =
-EVENT_02_04_05_0150_17 =
-EVENT_02_04_05_0150_18 =
-EVENT_02_04_05_0150_19 =
-EVENT_02_04_05_0150_20 =
-EVENT_02_04_05_0150_21 =
-EVENT_02_04_05_0150_22 =
-EVENT_02_04_05_0150_23 =
-EVENT_02_04_05_0150_24 =
-EVENT_02_04_05_0150_25 =
-EVENT_02_04_05_0150_26 =
-EVENT_02_04_05_0150_27 =
-EVENT_02_04_05_0150_28 =
-EVENT_02_04_05_0150_29 =
-EVENT_02_04_05_0150_30 =
-EVENT_02_04_05_0150_31 =
-EVENT_02_04_05_0150_32 =
-EVENT_02_04_05_0150_33 =
-EVENT_02_04_05_0150_34 =
-EVENT_02_04_05_0150_35 =
-EVENT_02_04_05_0150_36 =
-EVENT_02_04_05_0150_37 =
-EVENT_02_04_05_0150_38 =
-EVENT_02_04_05_0150_39 =
-EVENT_02_04_05_0150_40 =
-EVENT_02_04_05_0150_41 =
-EVENT_02_04_05_0150_42 =
-EVENT_02_04_05_0150_43 =
-EVENT_02_04_05_0150_44 =
-EVENT_02_04_05_0150_45 =
-EVENT_02_04_05_0150_46 =
-EVENT_02_04_05_0150_47 =
-EVENT_02_04_05_0150_48 =
-EVENT_02_04_05_0150_49 =
-EVENT_02_04_05_0150_50 =
-EVENT_02_04_05_0150_51 =
-EVENT_02_04_05_0150_52 =
-EVENT_02_04_05_0150_53 =
-EVENT_02_04_05_0150_54 =
-EVENT_02_04_05_0150_55 =
+EVENT_02_04_05_0021 = Mesmo assim, ele confia que vai vencer... Não, deve ter determinação para tanto. Pelo visto, não mentia ao querer ser cavaleiro.
+EVENT_02_04_05_0022 = Esse tipo de guerreiro me dá medo, viu? É água mole em pedra dura. Não tem lógica, é tudo no coração, sabe como é?
+EVENT_02_04_05_0022_00 = Ai, ai, que amolação. Só nos resta revidar|com o poder do nosso amor, meu amo!
+EVENT_02_04_05_0030 = Hihi. Que Servo mais valente.|E pensar que, agora há pouco, era só aflição.
+EVENT_02_04_05_0031 = Ué? Que estranho ouvir isso de quem passou a noite inteira cuidando de alguém.
+EVENT_02_04_05_0032 = Hihi. Que Servo mais curioso. Ontem à noite tremia de angústia e agora fala pelos cotovelos, como se nada tivesse acontecido.
+EVENT_02_04_05_0040 = Aflição? <color=BLUE><servant_rank></color>?<keywait>||Deve ter sido porque <color=BLUE>Sir Dan</color>, nosso adversário,|apareceu de repente...
+EVENT_02_04_05_0040_00 = Não. Foi porque você não acordava de jeito nenhum.
+EVENT_02_04_05_0040_01 = Sim. Eu disse que cuidaria de você, mas ele nem me ouviu. Ficou o tempo todo ao lado da cama.
+EVENT_02_04_05_0041 = Ele passou a noite inteira cuidando de mim?<keywait>||<color=BLUE><servant_rank></color> é um guerreiro. Não deveria ter nenhum poder de curar feridas.<keywait>||E, mesmo assim, passou a noite toda comigo...?
+EVENT_02_04_05_0042 = Tremia? <color=BLUE><servant_rank></color>?<keywait>||Nunca pensei que ela mostraria esse lado. Com o jeito alegre de sempre,|é até difícil de imaginar...
+EVENT_02_04_05_0042_00 = Sim, e como! Ficava repetindo “e agora, e agora?”,|com os olhos marejados e a cauda toda em pé...
+EVENT_02_04_05_0051 = Além de não pregar o olho, parecia decidido a não baixar a guarda nem por um instante enquanto zelava por você.
+EVENT_02_04_05_0052 = Ela até me ameaçou, sabia? Disse: “Cure de qualquer jeito. Se não conseguir, eu amaldiçoo você.”
+EVENT_02_04_05_0062 = Humpf. Isso é opinião sua, exagerada e enganosa.|Eu sou sempre uma raposa de santuário calma e humilde.
+EVENT_02_04_05_0070 = ... Hmpf. É natural que um Servo se preocupe com o Mestre.|Não zombes de mim, menina insolente.
+EVENT_02_04_05_0071 = ... Não precisava contar isso. A derrota <honorific m=do meu Mestre f=da minha Mestra> é também a <ruby=do Servo>minha</ruby>. Foi só um último recurso para evitá-la.
+EVENT_02_04_05_0072 = Eu não faço negociação com cara de ameaça, não. Só pedi com um pouquinho, um tiquinho de firmeza, tá?
+EVENT_02_04_05_0080 = <color=BLUE><servant_rank></color> responde com toda a calma|a uma <color=BLUE>Sakura</color> que parece se divertir.<keywait>||Mas eu não imaginava que <color=BLUE><servant_rank></color> se preocupasse tanto assim comigo.<keywait>||Sinto um pouco de culpa, mas não me sinto mal.|Na verdade, até fico feliz...
+EVENT_02_04_05_0081 = Com essas palavras, <color=BLUE><servant_rank></color> baixa os olhos.<keywait>||Quem diria que logo <color=BLUE><servant_rank></color>|se preocupava tanto assim comigo.<keywait>||Sinto um pouco de culpa, mas não me sinto mal.|Na verdade, até fico feliz...
+EVENT_02_04_05_0082 = <color=BLUE><servant_rank></color> fala com cara de quem não gostou, mas, pelo jeito da <color=BLUE>Sakura</color>,|deve ter sido bem mais que um pouquinho de firmeza.<keywait>||<color=BLUE><servant_rank></color> sempre cuida de mim,|mas eu não sabia que ela pensava tanto em mim mesmo longe dos meus olhos...<keywait>||Ameaçar já é outra história,|mas fico feliz, de verdade, com o que ela sente.
+EVENT_02_04_05_0090 = Pois bem, menina insolente.|Que veneno era aquele que corroía meu Maestro?
+EVENT_02_04_05_0091 = ... Mais importante que isso, <color=BLUE>Matou Sakura</color>, tenho uma pergunta para você, que responde pela enfermaria. É sobre o veneno que corroeu <honorific m=meu Mestre f=minha Mestra>.
+EVENT_02_04_05_0092 = ... Mais importante que isso, <color=BLUE>Sakura-san</color>, você que cuida da enfermaria, que veneno foi esse que meu amo pegou?
+EVENT_02_04_05_0100 = Ao que parece, o componente principal é o <color=RED>veneno do teixo</color>, misturado a toxinas de outras plantas da floresta para ficar ainda mais forte...
+EVENT_02_04_05_0110 = Mais do que um veneno preparado cientificamente, eu diria que foi criado no dia a dia por alguém que vivia na floresta.
+EVENT_02_04_05_0120 = Hum. Já sabíamos que era um arqueiro que manipula venenos,|mas não se trata de um envenenador qualquer.
+EVENT_02_04_05_0121 = Entendi.|Então é um veneno antigo e peculiar.|Pelo visto, aquele homem não é um simples envenenador.
+EVENT_02_04_05_0122 = Entendi. Diferente dos envenenadores modernos, ele mexe com venenos ligados ao Mistério. ... Mas covarde é covarde, né?
+EVENT_02_04_05_0130 = Pois bem. Hoje é o quarto dia do <ruby=Moratorium>período de preparação</ruby>.|O novo andar já deve estar aberto.
+EVENT_02_04_05_0131 = Pois bem, <honorific m=Mestre f=Mestra>. Hoje é o quarto dia do <ruby=Moratorium>período de preparação</ruby>. O novo andar já deve estar aberto.
+EVENT_02_04_05_0132 = Bom, então, <ruby=Mestre>meu amo</ruby>, hoje é justamente o dia em que abre o novo andar. Se você já estiver bem, vamos pra Arena?
+EVENT_02_04_05_0140 = Se teu corpo já está bem,|que tal irmos direto à Arena?
+EVENT_02_04_05_0141 = Se já se recuperou o bastante,|que tal irmos direto à Arena?
+EVENT_02_04_05_0142 = ... E os figurantes que vieram ver como você está, meu amo,|pode despachar de qualquer jeito!
+EVENT_02_04_05_0150 = ... E os curiosos que vieram te ver,|despacha-os como bem entenderes!
+EVENT_02_04_05_0150_00 = Fiquei sabendo que o inimigo envenenou você...|E aí? O veneno já saiu todo?
+EVENT_02_04_05_0150_01 = Saiu.<Voice=SC_PLYR_EVENT_02_04_05_0150_01_A>|Acho que ainda não.<Voice=SC_PLYR_EVENT_02_04_05_0150_01_B>|Cof, cof.<Voice=SC_PLYR_EVENT_02_04_05_0150_01_C>
+EVENT_02_04_05_0150_02 = Ah, é? Então que bom. Quando me contaram,|fiquei pensando no que ia dar, mas...
+EVENT_02_04_05_0150_03 = Você até que é <honorific m=duro f=dura> na queda, então nem me preocupei muito. E seus sinais vitais já parecem estáveis.
+EVENT_02_04_05_0150_04 = Pra começo de conversa, a gente tá em lados opostos.|Nem tenho motivo pra me preocupar com você...
+EVENT_02_04_05_0150_05 = Enfim, cair por causa de veneno? Não existe eliminação mais sem graça. Daqui pra frente, toma cuidado com quem vem por trás.
+EVENT_02_04_05_0150_06 = Ué? Contando uma mentira boba dessas...|Tá querendo que eu me preocupe com você, é?
+EVENT_02_04_05_0150_07 = Que foi, hein, tossindo de mentira? Se sobra energia pra esse teatrinho, já deve estar tudo bem.
+EVENT_02_04_05_0150_08 = Você até que é <honorific m=duro f=dura> na queda, então nem me preocupei muito. E seus sinais vitais já parecem estáveis.
+EVENT_02_04_05_0150_09 = Pra começo de conversa, a gente tá em lados opostos.|Nem tenho motivo pra me preocupar com você...
+EVENT_02_04_05_0150_10 = Enfim, cair por causa de veneno? Não existe eliminação mais sem graça. Daqui pra frente, toma cuidado com quem vem por trás.
+EVENT_02_04_05_0150_11 = Você até que é <honorific m=duro f=dura> na queda, então nem me preocupei muito. E seus sinais vitais já parecem estáveis.
+EVENT_02_04_05_0150_12 = Enfim, cair por causa de veneno? Não existe eliminação mais sem graça. Daqui pra frente, toma cuidado com quem vem por trás.
+EVENT_02_04_05_0150_13 = Enfim acordou, hein? Você tá com uma cara melhor que a de ontem.|Que alívio, sério.
+EVENT_02_04_05_0150_14 = Você se preocupou comigo?<Voice=SC_PLYR_EVENT_02_04_05_0150_14_A>|Não me diga que ficou olhando o tempo todo?<Voice=SC_PLYR_EVENT_02_04_05_0150_14_B>|Na verdade, ainda não estou bem...<Voice=SC_PLYR_EVENT_02_04_05_0150_14_C>
+EVENT_02_04_05_0150_15 = Hã? Mas é claro! Estranho seria ver alguém com a cara azul-cobalto daquele jeito e não se preocupar!
+EVENT_02_04_05_0150_16 = E também, se você caísse fora aqui, ia ficar bem sem graça.|Eu ia ficar super pra baixo.
+EVENT_02_04_05_0150_17 = Não, não foi o tempo todo. Ontem, na volta, vi você por acaso, fiquei com isso na cabeça e vim de novo.
+EVENT_02_04_05_0150_18 = ... Aliás, até agora há pouco nem dava pra chegar perto. A aura do seu Servo tava intensa demais.
+EVENT_02_04_05_0150_19 = Mas que bom que você melhorou.|Se caísse fora aqui, ia ficar bem sem graça daqui pra frente.
+EVENT_02_04_05_0150_20 = Hã? Tá falando sério? É por isso que não dá pra confiar na medicina, sério mesmo!!
+EVENT_02_04_05_0150_21 = Ei! IA da enfermaria! <color=BLUE>Matou Sakura</color>!! Parece que <honorific m=este aqui f=esta aqui> ainda não sarou! Vem examinar agora! É urgentíssimo!!
+EVENT_02_04_05_0150_22 = Ah, desculpa!<Voice=SC_PLYR_EVENT_02_04_05_0150_22_A>|Era só brincadeira.<Voice=SC_PLYR_EVENT_02_04_05_0150_22_B>|Na verdade, já sarei!<Voice=SC_PLYR_EVENT_02_04_05_0150_22_C>
+EVENT_02_04_05_0150_23 = Hã? Que história é essa? Que raiva. De piada já bastam sua cara, seu corpo, seus braços e suas pernas, sério.
+EVENT_02_04_05_0150_24 = Bom, se melhorou, tudo bem. É que, se você caísse fora aqui, eu ia ficar super pra baixo.
+EVENT_02_04_05_0150_25 = Ah, na verdade, achei que podia fazer efeito no seu veneno e <ruby=preparei>transmutei</ruby> uma sopa tom yum infernal de ardida, especialmente pra você, mas...
+EVENT_02_04_05_0150_26 = A IA da enfermaria me barrou.|Agora a sopa tá todinha no meu estômago.|Uma pena, sério.
+EVENT_02_04_05_0150_27 = Bom, se der mais pra frente, até posso preparar pra você. Então aguenta firme e não vai cair fora num lugar destes, hein?
+EVENT_02_04_05_0150_28 = É que, olha, perder <honorific m=um Wizard amnésico ultrarraro f=uma Wizard amnésica ultrarrara> seria um prejuízo gigantesco pra mim!
+EVENT_02_04_05_0150_29 = Mas que bom que você melhorou.|Se caísse fora aqui, ia ficar bem sem graça daqui pra frente.
+EVENT_02_04_05_0150_30 = É que perder <honorific m=um Wizard amnésico ultrarraro f=uma Wizard amnésica ultrarrara> seria um prejuízo gigantesco pra mim. Aguenta firme e não vai cair fora num lugar destes!
+EVENT_02_04_05_0150_31 = HEY!|WHAT’S UP?!
+EVENT_02_04_05_0150_32 = Oh, yeah!<Voice=SC_PLYR_EVENT_02_04_05_0150_32_A>|Aim... fáin... sênquiu.<Voice=SC_PLYR_EVENT_02_04_05_0150_32_B>|Na minha língua... plis.<Voice=SC_PLYR_EVENT_02_04_05_0150_32_C>
+EVENT_02_04_05_0150_33 = OH! Que astral bom! Pelo jeito, o veneno já saiu todo.|Ainda bem!
+EVENT_02_04_05_0150_34 = Hm? Mas que answer mais decorada é essa?|Bom, se o veneno já saiu, melhor assim, né?
+EVENT_02_04_05_0150_35 = OH, sorry, sorry.|Então, de novo...
+EVENT_02_04_05_0150_36 = Como você tá, brother? Pelo que vi, um poison violento tomou conta de você, mas já ficou bem?
+EVENT_02_04_05_0150_37 = Até que sim.<Voice=SC_PLYR_EVENT_02_04_05_0150_37_A>|Vou levando.<Voice=SC_PLYR_EVENT_02_04_05_0150_37_B>
+EVENT_02_04_05_0150_38 = Yes, yes, ainda bem. Pelo visto, você escapou de virar um cadáver roxo feito hematoma, né?
+EVENT_02_04_05_0150_39 = É só um dos meus planos pro futuro, mas... se eu perder você, fico com uma <ruby=choice>opção</ruby> a menos. Você tá a salvo e eu tô happy.
+EVENT_02_04_05_0150_40 = ... Bom, vamos deixar esse papo de lado por enquanto...
+EVENT_02_04_05_0150_41 = O que eu senti agora há pouco foi, sem dúvida, uma oscilação de energia mágica de Selo de Comando. Aquele velho cavaleiro é bem ousado, né?
+EVENT_02_04_05_0150_42 = Você já deve ter ouvido isso, mas, na prática, o Selo de Comando só dá pra usar duas vezes. É, digamos, o trunfo de um Mestre.
+EVENT_02_04_05_0150_43 = E gastar isso logo na segunda rodada,|ainda por cima com uma finalidade daquelas...
+EVENT_02_04_05_0150_44 = Yeah. Pra ser sincero, é generosidade demais, né? Eu ainda não conseguiria usar aqui. Guardaria pras lutas futuras.
+EVENT_02_04_05_0150_45 = E aí? Uma proeza daquelas, nem você, né?|Quem consegue fazer uma ousadia dessas é que é <ruby=irregular>anormal</ruby>, YO!
+EVENT_02_04_05_0150_46 = Gastar o Selo de Comando, o trunfo de um Mestre, logo na segunda rodada... Bem coisa de um velho cavaleiro calejado, né?
+EVENT_02_04_05_0150_47 = Claro que, pra você, seria uma proeza impossível, né? Quem consegue fazer uma ousadia dessas é que é <ruby=irregular>anormal</ruby>, YO!
+EVENT_02_04_05_0150_48 = Hihi. Parece que seus amigos perceberam que você acordou|e vieram ver como está.
+EVENT_02_04_05_0150_49 = Ah, é que... eu não sei se posso chamar essas pessoas de amigos, mas...
+EVENT_02_04_05_0150_50 = Enfim, <color=BLUE>você</color> faz sucesso... Ou, pelo menos, deve ser alguém que desperta a curiosidade de todos.
+EVENT_02_04_05_0150_51 = <color=BLUE>Dan Blackmore</color> é um guerreiro que sobreviveu a inúmeros campos de batalha.|Também deve ser um estrategista de primeira...
+EVENT_02_04_05_0150_52 = Um veterano desses já usar um Selo de Comando na segunda rodada...|Será que isso também faz parte de algum plano?
+EVENT_02_04_05_0150_53 = Fiquei com medo de ter acontecido|outro assassinato igual ao de ontem...|Mas parece que, desta vez, foi um tiro de longe na Arena.
+EVENT_02_04_05_0150_54 = Mas usar até um Selo de Comando pra salvar o inimigo? Difícil de acreditar. Ainda mais por <honorific m=um Mestre f=uma Mestra> com aquela cara de incompetente...
+EVENT_02_04_05_0150_55 = ... Peraí! Você já pode andar por aí?|Ohohoho, essa de “cara de incompetente”|não foi sobre você, viu?!
 EVENT_02_04_05_0151 =
-EVENT_02_04_13_0010 =
-EVENT_02_04_13_0011 =
-EVENT_02_04_13_0012 =
-EVENT_02_04_13_0020 =
+EVENT_02_04_13_0010 = Umu. Uma terra nova sempre anima o coração.
+EVENT_02_04_13_0011 = Oh. Então este é o novo andar.|Quero saber como é a estrutura mais adiante, mas...
+EVENT_02_04_13_0012 = Olha só. O novo andar também parece ficar no meio da floresta.
+EVENT_02_04_13_0020 = O veneno já se foi.|Vamos em frente, com todo o ânimo!
 EVENT_02_04_13_0021 =
-EVENT_02_04_13_0022 =
-EVENT_02_04_14_0000 =
-EVENT_02_04_14_0000_00 =
-EVENT_02_04_14_0001 =
-EVENT_02_04_14_0001_00 =
-EVENT_02_04_14_0002 =
-EVENT_02_04_14_0002_00 =
-EVENT_02_04_15_0010 =
-EVENT_02_04_15_0011 =
-EVENT_02_04_15_0012 =
-EVENT_02_04_15_0020 =
-EVENT_02_04_15_0021 =
-EVENT_02_04_15_0021_00 =
-EVENT_02_04_15_0022 =
-EVENT_02_04_15_0030 =
-EVENT_02_04_15_0032 =
-EVENT_02_04_15_0040 =
-EVENT_02_04_15_0050 =
-EVENT_02_04_15_0060 =
-EVENT_02_04_15_0070 =
-EVENT_02_04_15_0080 =
-EVENT_02_04_15_0090 =
-EVENT_02_04_15_0091 =
-EVENT_02_04_15_0091_00 =
-EVENT_02_04_15_0092 =
-EVENT_02_04_15_0100 =
-EVENT_02_04_15_0102 =
-EVENT_02_04_15_0110 =
-EVENT_02_04_15_0120 =
-EVENT_02_04_15_0121 =
-EVENT_02_04_15_0121_00 =
-EVENT_02_04_15_0122 =
-EVENT_02_04_15_0130 =
-EVENT_02_04_15_0140 =
-EVENT_02_04_15_0150 =
-EVENT_02_04_15_0152 =
-EVENT_02_04_15_0160 =
-EVENT_02_04_15_0161 =
-EVENT_02_04_15_0162 =
-EVENT_02_04_15_0170 =
-EVENT_02_04_15_0171 =
-EVENT_02_04_15_0172 =
-EVENT_02_04_16_0010 =
-EVENT_02_04_16_0011 =
-EVENT_02_04_16_0012 =
-EVENT_02_04_16_0020 =
-EVENT_02_04_16_0021 =
-EVENT_02_04_16_0022 =
-EVENT_02_04_16_0031 =
-EVENT_02_04_16_0031_00 =
-EVENT_02_04_16_0031_01 =
-EVENT_02_04_16_0031_02 =
-EVENT_02_04_16_0031_03 =
-EVENT_02_04_16_0032 =
-EVENT_02_04_16_0032_00 =
-EVENT_02_04_16_0032_01 =
-EVENT_02_04_16_0032_02 =
-EVENT_02_04_16_0032_03 =
-EVENT_02_04_17_0010 =
-EVENT_02_04_17_0011 =
-EVENT_02_04_17_0012 =
-EVENT_02_04_17_0020 =
-EVENT_02_04_17_0022 =
-EVENT_02_04_18_0010 =
-EVENT_02_04_18_0011 =
-EVENT_02_04_18_0012 =
-EVENT_02_04_18_0020 =
-EVENT_02_04_18_0021 =
-EVENT_02_04_18_0022 =
-EVENT_02_04_20_0010 =
-EVENT_02_04_20_0011 =
-EVENT_02_04_20_0012 =
-EVENT_02_04_20_0020 =
-EVENT_02_04_20_0021 =
-EVENT_02_04_20_0022 =
-EVENT_02_04_21_0020 =
-EVENT_02_04_21_0021 =
-EVENT_02_04_21_0022 =
-EVENT_02_04_22_0010 =
-EVENT_02_04_22_0011 =
-EVENT_02_04_22_0011_00 =
-EVENT_02_04_22_0011_01 =
-EVENT_02_04_22_0012 =
-EVENT_02_04_22_0020 =
-EVENT_02_04_22_0020_00 =
-EVENT_02_04_22_0020_01 =
-EVENT_02_04_22_0022 =
-EVENT_02_04_22_0022_00 =
-EVENT_02_04_22_0080 =
-EVENT_02_04_22_0081 =
-EVENT_02_04_22_0082 =
-EVENT_02_04_22_0090 =
-EVENT_02_04_22_0090_00 =
-EVENT_02_04_22_0091 =
-EVENT_02_04_22_0092 =
-EVENT_02_04_22_0110 =
-EVENT_02_04_22_0110_00 =
-EVENT_02_04_22_0111 =
-EVENT_02_04_22_0112 =
-EVENT_02_04_25_0010 =
-EVENT_02_04_25_0020 =
-EVENT_02_04_25_0021 =
-EVENT_02_04_25_0022 =
-EVENT_02_04_25_0030 =
-EVENT_02_04_25_0031 =
-EVENT_02_04_25_0032 =
-EVENT_02_04_25_0040 =
+EVENT_02_04_13_0022 = Não deve ter mais árvore venenosa.|Vamos em frente, sem medo!
+EVENT_02_04_14_0000 = ... Hum?
+EVENT_02_04_14_0000_00 = I-Isto é... Não pode ser...!
+EVENT_02_04_14_0001 = O quê...?!
+EVENT_02_04_14_0001_00 = Isto é...
+EVENT_02_04_14_0002 = ... Ué?!
+EVENT_02_04_14_0002_00 = Não me diga que isso é...!
+EVENT_02_04_15_0010 = Quem diria que também haveria uma árvore venenosa neste andar.|Não foi isso o combinado!
+EVENT_02_04_15_0011 = Quem diria que também haveria uma árvore venenosa neste andar. O que foi aquela conversa na enfermaria, então?
+EVENT_02_04_15_0012 = Não foi isso que disseram na enfermaria!|Árvore venenosa neste andar também? É golpe, é golpe!
+EVENT_02_04_15_0020 = E é mais poderosa que a do andar anterior.|A força que emana dela também parece maior.
+EVENT_02_04_15_0021 = E esta árvore é mais poderosa que a do andar anterior.|O que aquele homem pretende, afinal...?
+EVENT_02_04_15_0021_00 = O que eu pretendo? Plantei pra matar os inimigos sem erro. Não é óbvio?
+EVENT_02_04_15_0022 = E essa árvore é ainda mais poderosa que a do andar anterior.|O que aquele capa verde pretende, afinal...?
+EVENT_02_04_15_0030 = Essa árvore é pra matar vocês sem erro.|Que bom que gostaram.
+EVENT_02_04_15_0032 = O que eu pretendo? Plantei pra matar vocês sem erro. Não é óbvio?
+EVENT_02_04_15_0040 = Ao ouvir a voz, olho para o alto das ruínas próximas.<keywait>||Ali está o homem de verde... o Servo de <color=BLUE>Sir Dan</color>.<keywait>||Talvez por já ter mostrado o rosto, ele não se esconde|e nos encara fixamente.
+EVENT_02_04_15_0050 = Droga, que mico. Fiz a maior pose dizendo que só iam ver a minha cara quando um de vocês dois morresse, e olha no que deu.
+EVENT_02_04_15_0060 = Mas, enfim. Aquele veneno era pra despachar com um arranhão.|Como é que você ainda tá aí, respirando?
+EVENT_02_04_15_0070 = Como ainda estou com vida depois de um veneno capaz de matar na hora?|Pensando bem, é mesmo estranho.<keywait>||Só pode ter sido a resistência a veneno|que ganhei dos inimigos da Arena.|Ela deve ter contido o avanço do veneno.<keywait>||Então, talvez eu deva isso à <color=BLUE>Rani</color>.
+EVENT_02_04_15_0080 = Tch! Que sorte dos diabos, hein?|Mas que <honorific m=Mestre complicado f=Mestra complicada>.
+EVENT_02_04_15_0090 = E então, homem de verde, que árvore é esta? Levaste um puxão de orelha do teu Mestre e ainda recorres a ardis vis?
+EVENT_02_04_15_0091 = E então? O que é isto? Esse tipo de tática não seria uma rebelião contra o próprio Mestre?
+EVENT_02_04_15_0091_00 = A deste andar não tem nada a ver com o veneno que eu acertei em vocês. Por que eu teria obrigação de tirar?
+EVENT_02_04_15_0092 = E então? Que árvore é essa? O seu Mestre não tinha deixado bem claro que era pra não usar golpe baixo?
+EVENT_02_04_15_0100 = A deste andar não tem nada a ver com o veneno que eu acertei em vocês. Dá trabalho ir lá tirar, né?
+EVENT_02_04_15_0102 = A deste andar não tem nada a ver com o veneno que eu acertei em vocês. Dá trabalho ir lá tirar, né?
+EVENT_02_04_15_0110 = Pra começo de conversa, o chefe é mole demais. Por que ter pena de gente assim? Essa mania de cavaleiro já deu.
+EVENT_02_04_15_0120 = Oh. Falas com bastante rancor.|Pareces insatisfeito com o modo de ser do teu Mestre.
+EVENT_02_04_15_0121 = Heh. Quanta mágoa nessa voz.|Pelo visto, está insatisfeito com as ideias do seu Mestre.
+EVENT_02_04_15_0121_00 = Eu sou do tipo que ganha do jeito mais fácil, sem correr risco. Vê se engole logo esse veneno e morre.
+EVENT_02_04_15_0122 = Nossa, que língua afiada. Estar insatisfeito com o próprio Mestre? Eu nem consigo imaginar uma coisa dessas.
+EVENT_02_04_15_0130 = Insatisfeito? Mas é claro! Ainda tá na segunda rodada e ele já gastou um Selo de Comando, que vale ouro.
+EVENT_02_04_15_0140 = E por uma lógica que eu nem entendo! Eu sou um Servo que foi invocado pra sobreviver, sabia? Assim não dá.
+EVENT_02_04_15_0150 = Por mim, eu flechava vocês agora mesmo. Tô me segurando aqui.|Vê se engolem logo esse veneno e morrem.
+EVENT_02_04_15_0152 = Por mim, eu flechava vocês agora mesmo. Tô me segurando aqui.|Vê se engolem logo esse veneno e morrem.
+EVENT_02_04_15_0160 = Francamente, veneno outra vez! Que falta de criatividade!|E, acima de tudo, já me cansei.|... Não achas também?
+EVENT_02_04_15_0161 = Ai, ai, que homem complicado. Somos os dois Servos arqueiros e, mesmo assim, de natureza tão diferente.
+EVENT_02_04_15_0162 = Francamente, qual é a desse metido a galã?! A aparência nem é ruim, mas o caráter é o pior possível. Bem diferente do meu amo!
+EVENT_02_04_15_0170 = Calma, calma.<Voice=SC_PLYR_EVENT_02_04_15_0170_A>|Opa, sossega.<Voice=SC_PLYR_EVENT_02_04_15_0170_B>|Pronto, pronto.<Voice=SC_PLYR_EVENT_02_04_15_0170_C>
+EVENT_02_04_15_0171 = Você não gosta dele?<Voice=SC_PLYR_EVENT_02_04_15_0171_A>|E a sua natureza, Archer, como é?<Voice=SC_PLYR_EVENT_02_04_15_0171_B>|Que tipo de arqueiro ele é?<Voice=SC_PLYR_EVENT_02_04_15_0171_C>
+EVENT_02_04_15_0172 = Calma, vai.<Voice=SC_PLYR_EVENT_02_04_15_0172_A>|Diferente como?<Voice=SC_PLYR_EVENT_02_04_15_0172_B>|... Você gosta de galã?<Voice=SC_PLYR_EVENT_02_04_15_0172_C>
+EVENT_02_04_16_0010 = Hum. Mas, afinal, o que pretende aquele homem de verde?
+EVENT_02_04_16_0011 = Não existe gostar ou não de um inimigo. Mas ele atacou <honorific m=meu Mestre f=minha Mestra> à traição. Pretendo fazê-lo pagar por isso.
+EVENT_02_04_16_0012 = Kh... Se é meu amo quem me acalma, só me resta ficar calma.|É assim que age uma mulher de classe.
+EVENT_02_04_16_0020 = Não creio que tenha vindo só zombar de nós.|A verdadeira intenção deve ser outra...
+EVENT_02_04_16_0021 = ... Bem, antes dele, precisamos lidar com o veneno à nossa frente. Vamos procurar primeiro as fontes do poder que protege a árvore.
+EVENT_02_04_16_0022 = Então, ânimo renovado! Vamos acabar com as fontes da energia mágica que protege a árvore!
+EVENT_02_04_16_0031 = Eu? Pelo menos, não ataco meus adversários à traição.|Se bem que também nem penso em ser cavaleiro.
+EVENT_02_04_16_0031_00 = ... Bem, antes disso, precisamos lidar com o veneno à nossa frente. Vamos procurar primeiro as fontes do poder que protege a árvore.
+EVENT_02_04_16_0031_01 = Vejamos. O desenho das flechas dele também tem um ar antiquado. Comparado a mim, deve ser um arqueiro à moda antiga.
+EVENT_02_04_16_0031_02 = Entre os arqueiros, eu devo ser um Espírito Heroico relativamente novo.
+EVENT_02_04_16_0031_03 = ... Bem, antes disso, precisamos lidar com o veneno à nossa frente. Vamos procurar primeiro as fontes do poder que protege a árvore.
+EVENT_02_04_16_0032 = Ora, em tudo! A beleza interior também aparece por fora.|E meu amo é uma perfeição, por dentro e por fora!
+EVENT_02_04_16_0032_00 = Só de olhar pro seu rosto, já me animei. Ânimo renovado, vamos acabar com as fontes da energia mágica que protege a árvore!
+EVENT_02_04_16_0032_01 = Acaba sendo, né? A beleza interior também aparece por fora.|O que me atrai é uma alma bonita.
+EVENT_02_04_16_0032_02 = Isso! Que nem a do meu amo!|Aaai, falei!
+EVENT_02_04_16_0032_03 = Só de olhar pro seu rosto, já me animei. Ânimo renovado, vamos acabar com as fontes da energia mágica que protege a árvore!
+EVENT_02_04_17_0010 = Bem, pensar não leva a nada.|Só nos resta agir.
+EVENT_02_04_17_0011 = Você já pegou a prática, não?|Vamos, <honorific m=Mestre f=Mestra>.
+EVENT_02_04_17_0012 = Puxa vida, uma pedra que solta veneno... quer dizer,|uma árvore que solta veneno é um transtorno, né?
+EVENT_02_04_17_0020 = Primeiro, precisamos encontrar as fontes da energia mágica que protege a árvore...
+EVENT_02_04_17_0022 = Vamos derrubar logo essa árvore inconveniente.
+EVENT_02_04_18_0010 = Umu. Cortamos uma das fontes da energia mágica que protege a árvore.
+EVENT_02_04_18_0011 = Certo. Com isso, eliminamos uma das fontes da energia mágica que protege a árvore.
+EVENT_02_04_18_0012 = Booa! Com isso, acabamos com uma das fontes da energia mágica que protege a árvore.
+EVENT_02_04_18_0020 = Se for como das outras vezes, restam duas.
+EVENT_02_04_18_0021 = Se for como das outras vezes, devem restar duas.|Vamos encontrá-las depressa.
+EVENT_02_04_18_0022 = Se for igual às outras vezes, faltam duas.|Vamos apagar rapidinho.
+EVENT_02_04_20_0010 = Umu. Com isso, a energia mágica que protegia a árvore deve ter desaparecido.
+EVENT_02_04_20_0011 = Muito bem. Com isso, a energia mágica que protegia a árvore deve ter desaparecido.
+EVENT_02_04_20_0012 = Arrasou! Com isso, acabamos com todas as fontes da energia mágica que protegia a árvore!
+EVENT_02_04_20_0020 = Quero respirar fundo de uma vez.|Vamos dar um jeito depressa nessa árvore venenosa.
+EVENT_02_04_20_0021 = No meio de tanto veneno, nem dá vontade de procurar a chave.|Vamos cortar essa árvore incômoda o quanto antes.
+EVENT_02_04_20_0022 = Quero respirar ar puro logo.|Vamos já derrubar essa árvore venenosa!
+EVENT_02_04_21_0020 = Excelente.|Maestro, dá-me tuas instruções!
+EVENT_02_04_21_0021 = Certo.|<honorific m=Mestre f=Mestra>, me dê suas instruções!
+EVENT_02_04_21_0022 = A energia mágica sumiu direitinho.|<ruby=Mestre>Meu amo</ruby>, suas instruções!
+EVENT_02_04_22_0010 = Umu! Derrubamos a árvore venenosa mais uma vez. Agora meu corpo, minha alma e a Arena estão mais leves.
+EVENT_02_04_22_0011 = Certo. Finalmente derrubamos a árvore venenosa.|Agora podemos nos dedicar a sério a explorar a Arena.
+EVENT_02_04_22_0011_00 = ... Hum?
+EVENT_02_04_22_0011_01 = Francamente, ninguém ensinou vocês a respeitar a natureza? Que maldade, viu.
+EVENT_02_04_22_0012 = Sem aquele veneno irritante, tô de alma lavada, renovada!|Ah, que coisa boa!
+EVENT_02_04_22_0020 = ... Hm?
+EVENT_02_04_22_0020_00 = Francamente, ninguém ensinou vocês a respeitar a natureza? Esses nobres cavaleiros fazem cada maldade, viu.
+EVENT_02_04_22_0020_01 = Mas sabia que veneno também vira remédio?|Quem não cuida bem das árvores acaba recebendo castigo, viu?
+EVENT_02_04_22_0022 = ... Hummm?
+EVENT_02_04_22_0022_00 = Francamente, ninguém ensinou vocês a respeitar a natureza? Que maldade, viu.
+EVENT_02_04_22_0080 = Veneno que vira remédio?|Lá vem ele outra vez com coisas que não entendo...
+EVENT_02_04_22_0081 = Veneno vira remédio?|O que ele quis dizer...?
+EVENT_02_04_22_0082 = Veneno vira remédio? Como assim? Será que aquele capa verde tá tramando mais alguma coisa ruim?
+EVENT_02_04_22_0090 = ... Hum?
+EVENT_02_04_22_0090_00 = Aconteceu alguma coisa?<Voice=SC_PLYR_EVENT_02_04_22_0090_00_A>|Algo chamou sua atenção?<Voice=SC_PLYR_EVENT_02_04_22_0090_00_B>
+EVENT_02_04_22_0091 = ... Hm?
+EVENT_02_04_22_0092 = ... Ora?
+EVENT_02_04_22_0110 = Umu. Sinto uma presença estranha.|Que tal irmos investigar?
+EVENT_02_04_22_0110_00 = O destino apareceu no mapa!
+EVENT_02_04_22_0111 = É. Sinto uma presença estranha mais adiante na Arena.|Que tal irmos investigar?
+EVENT_02_04_22_0112 = Sim. Senti uma presença estranha lá no fundo da Arena.|Vamos dar uma investigadinha?
+EVENT_02_04_25_0010 = Avançando pela Arena,|chegamos a uma parede com algo parecido com letras.<keywait>||Deve ser essa, sem dúvida,|a “presença estranha” de que <color=BLUE><servant_rank></color> falava.<keywait>||Tenho a sensação de já ter visto|estes caracteres em algum lugar...
+EVENT_02_04_25_0020 = Hum. Estes também devem ser caracteres antigos, do mesmo tipo dos que serviam de fonte ao poder que protegia a árvore.
+EVENT_02_04_25_0021 = Oh. Os caracteres em si são outros, mas parecem do mesmo tipo de escrita antiga que protegia a árvore.
+EVENT_02_04_25_0022 = Hummm. Parecem caracteres antigos também, iguais aos que protegiam a árvore.
+EVENT_02_04_25_0030 = Pensando bem, aquele homem de verde disse algo sugestivo, que veneno também vira remédio...
+EVENT_02_04_25_0031 = Pensando bem, aquele homem disse algo sugestivo, que veneno também vira remédio...
+EVENT_02_04_25_0032 = O capa verde falou uma coisa cheia de segundas intenções, que veneno também vira remédio...
+EVENT_02_04_25_0040 = Maestro, também és <honorific m=um mago f=uma maga>, ainda que iniciante.|Não consegues fazer algo?
 EVENT_02_04_25_0041 =
-EVENT_02_04_25_0042 =
-EVENT_02_04_26_0010 =
-EVENT_02_04_26_0011 =
-EVENT_02_04_26_0012 =
-EVENT_02_04_26_0020 =
-EVENT_02_04_26_0021 =
-EVENT_02_04_26_0022 =
-EVENT_02_04_27_0010 =
-EVENT_02_04_27_0011 =
-EVENT_02_04_27_0012 =
-EVENT_02_04_29_0010 =
-EVENT_02_04_29_0011 =
-EVENT_02_04_29_0012 =
-EVENT_02_04_30_0010 =
-EVENT_02_04_30_0011 =
-EVENT_02_04_30_0012 =
-EVENT_02_04_30_0020 =
-EVENT_02_04_30_0020_00 =
-EVENT_02_04_30_0021 =
-EVENT_02_04_30_0021_00 =
-EVENT_02_04_30_0022 =
-EVENT_02_04_30_0022_00 =
-EVENT_02_04_31_0010 =
-EVENT_02_04_31_0011 =
-EVENT_02_04_31_0012 =
-EVENT_02_04_32_0010 =
-EVENT_02_04_32_0010_00 =
-EVENT_02_04_32_0010_01 =
-EVENT_02_04_32_0010_10 =
-EVENT_02_04_32_0010_11 =
-EVENT_02_04_32_0010_20 =
-EVENT_02_04_32_0010_20_00 =
-EVENT_02_04_32_0010_21 =
-EVENT_02_04_32_0011 =
-EVENT_02_04_32_0012 =
-EVENT_02_04_32_0012_00 =
-EVENT_02_04_32_0012_10 =
-EVENT_02_04_32_0012_20 =
-EVENT_02_04_32_0012_20_00 =
-EVENT_02_04_33_0010 =
-EVENT_02_04_33_0011 =
-EVENT_02_04_33_0012 =
-EVENT_02_04_33_0020 =
-EVENT_02_04_33_0020_00 =
-EVENT_02_04_33_0021 =
-EVENT_02_04_33_0022 =
-EVENT_02_04_34_0020 =
-EVENT_02_04_34_0021 =
-EVENT_02_04_34_0022 =
-EVENT_02_04_34_0030 =
-EVENT_02_04_34_0031 =
-EVENT_02_04_34_0032 =
-EVENT_02_04_34_0032_00 =
-EVENT_02_04_34_0032_01 =
-EVENT_02_04_34_0040 =
-EVENT_02_04_34_0041 =
-EVENT_02_04_34_0050 =
-EVENT_02_04_34_0060 =
-EVENT_02_04_34_0070 =
-EVENT_02_04_34_0080 =
-EVENT_02_04_34_0090 =
-EVENT_02_04_34_0090_00 =
-EVENT_02_04_34_0090_01 =
-EVENT_02_04_34_0090_02 =
-EVENT_02_04_34_0090_03 =
-EVENT_02_04_34_0091 =
-EVENT_02_04_34_0091_00 =
-EVENT_02_04_34_0091_00_00 =
-EVENT_02_04_34_0092 =
-EVENT_02_04_34_0092_01 =
-EVENT_02_04_34_0140 =
-EVENT_02_04_34_0150 =
-EVENT_02_04_35_0010 =
-EVENT_02_04_35_0020 =
-EVENT_02_04_35_0030 =
-EVENT_02_04_35_0031 =
-EVENT_02_04_35_0032 =
-EVENT_02_04_35_0040 =
-EVENT_02_04_35_0041 =
-EVENT_02_04_35_0042 =
-EVENT_02_04_35_0050 =
-EVENT_02_04_35_0050_00 =
-EVENT_02_04_35_0050_01 =
-EVENT_02_04_35_0052_00 =
-EVENT_02_04_36_0010 =
-EVENT_02_04_36_0011 =
-EVENT_02_04_36_0012 =
-EVENT_02_04_36_0020 =
-EVENT_02_04_36_0021 =
-EVENT_02_04_36_0021_00 =
-EVENT_02_04_36_0022 =
-EVENT_02_04_36_0022_00 =
-EVENT_02_04_36_0022_01 =
-EVENT_02_04_37_0010 =
-EVENT_02_04_37_0011 =
-EVENT_02_04_37_0012 =
-EVENT_02_04_37_0020 =
-EVENT_02_04_37_0021 =
-EVENT_02_04_37_0022 =
-EVENT_02_04_39_0010 =
-EVENT_02_04_39_0011 =
-EVENT_02_04_39_0012 =
-EVENT_02_04_40_0010 =
-EVENT_02_04_40_0011 =
-EVENT_02_04_40_0012 =
-EVENT_02_04_40_0020 =
-EVENT_02_04_40_0021 =
-EVENT_02_04_40_0022 =
-EVENT_02_04_40_0030 =
-EVENT_02_04_40_0040 =
-EVENT_02_04_40_0041 =
-EVENT_02_04_40_0042 =
-EVENT_02_04_40_0050 =
-EVENT_02_04_40_0051 =
-EVENT_02_04_40_0052 =
-EVENT_02_04_40_0060 =
+EVENT_02_04_25_0042 = <ruby=Mestre>Meu amo</ruby>, você faz parte dos <ruby=hackers>Magos</ruby> de primeira linha. Não dá pra fazer um truquezinho aí, rapidinho?
+EVENT_02_04_26_0010 = ... Oh? Ao ativares os caracteres ocultos,|parece que uma nova energia mágica começou a fluir.
+EVENT_02_04_26_0011 = ... Oh? Com os caracteres ocultos ativados,|parece que uma nova energia mágica começou a fluir.
+EVENT_02_04_26_0012 = Uau! Os caracteres foram ativados e uma energia mágica nova começou a fluir! Meu pedido foi tão vago, e você acertou em cheio!
+EVENT_02_04_26_0020 = Maestro, que tal seguirmos o rastro, como das outras vezes?
+EVENT_02_04_26_0021 = Já que chegamos até aqui, que tal seguirmos o rastro para ver aonde essa energia mágica vai dar?
+EVENT_02_04_26_0022 = Mas pra onde será que essa energia mágica tá indo...?
+EVENT_02_04_27_0010 = Hum. Há algo escrito no chão.|O fluxo de energia mágica parece interromper-se naquele ponto...
+EVENT_02_04_27_0011 = Hum. O rastro da energia mágica se interrompe ali.|Parece haver algo escrito no chão...
+EVENT_02_04_27_0012 = A energia mágica para ali.|O que são essas linhas desenhadas no chão?
+EVENT_02_04_29_0010 = Este piso também...
+EVENT_02_04_29_0011 = Este piso também...
+EVENT_02_04_29_0012 = Tem um mecanismo neste piso também...
+EVENT_02_04_30_0010 = Excelente. A energia mágica, que estava interrompida, voltou a passar.
+EVENT_02_04_30_0011 = Oh? Parece que a energia mágica se conectou.
+EVENT_02_04_30_0012 = Ooh! Parece que a energia mágica que tava parada voltou a passar.
+EVENT_02_04_30_0020 = Parece que há algum segredo aqui.
+EVENT_02_04_30_0020_00 = Isso, a energia mágica passou.
+EVENT_02_04_30_0021 = Parece que há algum segredo aqui...
+EVENT_02_04_30_0021_00 = Isso, a energia mágica passou.
+EVENT_02_04_30_0022 = Aqui tem algum segredo, hein...!
+EVENT_02_04_30_0022_00 = Boa!|Aqui também a energia mágica passou certinho!
+EVENT_02_04_31_0010 = Pois bem, o que vai acontecer agora...?
+EVENT_02_04_31_0011 = Sinto uma força positiva nesta energia mágica...
+EVENT_02_04_31_0012 = Dá pra sentir uma força positiva nesta energia mágica...
+EVENT_02_04_32_0010 = Outro mecanismo?
+EVENT_02_04_32_0010_00 = Isto é... um circuito de energia mágica?
+EVENT_02_04_32_0010_01 = Isto é... uma fórmula mágica dele?
+EVENT_02_04_32_0010_10 = Que mecanismo elaborado. É um verdadeiro quebra-cabeça.
+EVENT_02_04_32_0010_11 = Que mecanismo interessante. Parece um quebra-cabeça.
+EVENT_02_04_32_0010_20 = Hum. Parece divertido.
+EVENT_02_04_32_0010_20_00 = Eu também quero experimentar este quebra-cabeça.
+EVENT_02_04_32_0010_21 = Por que há uma coisa dessas no meio da floresta...?
+EVENT_02_04_32_0011 = O mesmo mecanismo de novo?
+EVENT_02_04_32_0012 = Olha ali, o mesmo mecanismo de novo.
+EVENT_02_04_32_0012_00 = Isso parece... um circuito de energia mágica.
+EVENT_02_04_32_0012_10 = Isso parece um quebra-cabeça, né?
+EVENT_02_04_32_0012_20 = Parece mais complicado que os quebra-cabeças de antes.
+EVENT_02_04_32_0012_20_00 = ... Consegue resolver, <ruby=Mestre>meu amo</ruby>?
+EVENT_02_04_33_0010 = Umu. A energia mágica, que estava bloqueada, voltou a passar.
+EVENT_02_04_33_0011 = Conseguimos.|A energia mágica se conectou mais uma vez.
+EVENT_02_04_33_0012 = Aê, <honorific m=rei f=rainha> dos quebra-cabeças!|O rastro da energia mágica se conectou de novo.
+EVENT_02_04_33_0020 = Mas o que é isto, afinal...?
+EVENT_02_04_33_0020_00 = Você recebeu a Bênção da floresta!
+EVENT_02_04_33_0021 = Mas o que é isto, afinal...?
+EVENT_02_04_33_0022 = Mas, falando nisso, o que é isso, afinal...?
+EVENT_02_04_34_0020 = Nasceu uma nova árvore...|Não, foi o atributo dela que mudou?|Isto é...
+EVENT_02_04_34_0021 = Isto é... Nasceu uma nova árvore...|Não, foi o atributo dela que mudou?
+EVENT_02_04_34_0022 = O que é aquilo?! Nasceu uma árvore nova...|Não, foi o atributo dela que mudou.
+EVENT_02_04_34_0030 = Oh. A árvore transborda uma energia mágica saudável.|Basta respirar e a força me toma por inteiro!
+EVENT_02_04_34_0031 = Uma energia mágica agradável transborda daquela árvore.|Pelo visto, é o exato oposto do veneno.
+EVENT_02_04_34_0032 = Inspira... expira...
+EVENT_02_04_34_0032_00 = <ruby=Mestre>Meu amo</ruby>, ótima notícia!|Quando a gente respira esta névoa, vem uma força danada!
+EVENT_02_04_34_0032_01 = Parece uma magia que faz a gente receber os benefícios da árvore. Era isso que o homem de verde quis dizer com veneno virar remédio!
+EVENT_02_04_34_0040 = É uma magia que permite receber os benefícios da árvore, digamos. Pelo visto, era isto que aquele homem de verde quis dizer com veneno virar remédio.
+EVENT_02_04_34_0041 = É uma magia que permite receber os benefícios da árvore, digamos. Pelo visto, era isto que aquele homem quis dizer com veneno virar remédio.
+EVENT_02_04_34_0050 = ... Tsc, vocês não deixam passar nada, hein?
+EVENT_02_04_34_0060 = Não vão usando sem permissão o que os outros preparam. Isso é que é ladrão cara de pau.
+EVENT_02_04_34_0070 = O Servo de verde fala com despeito, olhando-nos de cima.<keywait>||Eu achava que as árvores dele só serviam para nos fazer mal. Por que ele plantaria uma como esta?
+EVENT_02_04_34_0080 = Não é óbvio? É pelo meu excelentíssimo velho cavaleiro. Pra ver se dá uma forcinha praquele corpo idoso.
+EVENT_02_04_34_0090 = Oh. Pensas no teu Mestre bem mais do que eu imaginava.
+EVENT_02_04_34_0090_00 = Escuta aqui. Qualquer um percebe que isso foi sarcasmo, né?|Vê se entende.
+EVENT_02_04_34_0090_01 = Como você também sabe, se o <ruby=Mestre>senhor</ruby> perde, o <ruby=Servo>criado</ruby> perde junto. Não tenho escolha.
+EVENT_02_04_34_0090_02 = O Servo de verde fala com desprezo e vira o rosto.<keywait>||O jeito de falar é ríspido, mas talvez ele também tenha,|à sua maneira, um desejo de vencer.
+EVENT_02_04_34_0090_03 = Pensando bem... Havia uma coisa que eu queria confirmar com ele.<keywait>||O Mestre que encontramos no banheiro da igreja, atacado à traição por alguém.|Teria sido mesmo obra dele?
+EVENT_02_04_34_0091 = Oh. Que louvável, cuidar do próprio senhor.|Você pensa no seu Mestre bem mais do que eu imaginava.
+EVENT_02_04_34_0091_00 = Mas, como você sabe, se o <ruby=Mestre>senhor</ruby> perde, o <ruby=Servo>criado</ruby> perde junto. Não tenho escolha.
+EVENT_02_04_34_0091_00_00 = Hah, não me entenda mal. Não ligo tanto assim praquele velho cabeça-dura.
+EVENT_02_04_34_0092 = Ora. Cuidando do Mestre idoso... Achei que não se davam bem, mas até que é atencioso. Covarde também tem coração, né?
+EVENT_02_04_34_0092_01 = Como você também sabe, se o <ruby=Mestre>senhor</ruby> perde, o <ruby=Servo>criado</ruby> perde junto. Não tenho escolha.
+EVENT_02_04_34_0140 = Ah, aquilo. ... Só por curiosidade, o que você acha?|Acha mesmo que fui eu?
+EVENT_02_04_34_0150 = Acho.<Voice=SC_PLYR_EVENT_02_04_34_0150_A>|Não acho.<Voice=SC_PLYR_EVENT_02_04_34_0150_B>|Não sei.<Voice=SC_PLYR_EVENT_02_04_34_0150_C>
+EVENT_02_04_35_0010 = Ah, é? Motivo pra desconfiarem de mim não falta,|então nem posso reclamar, mas...
+EVENT_02_04_35_0020 = Bom, aqui eu fico no “sem comentários”.|Deixo por conta da sua imaginação.
+EVENT_02_04_35_0030 = Hum. É um bandido, sem dúvida, mas talvez,|contra todas as expectativas, seja um Servo louvável.
+EVENT_02_04_35_0031 = Entendo. Pelo visto, aquele homem não é só um covarde.
+EVENT_02_04_35_0032 = Não obedece ao Mestre, mas se dá ao trabalho de preparar uma árvore dessas... Será que aquele homem é do tipo tsundere?
+EVENT_02_04_35_0040 = Para começar, o culpado pela emboscada na igreja não é ele.
+EVENT_02_04_35_0041 = Para começar, o culpado pelo assassinato na igreja não é ele.
+EVENT_02_04_35_0042 = Ah, é mesmo, meu amo. Acho que o culpado daquela confusão da emboscada na igreja não é ele, não, viu?
+EVENT_02_04_35_0050 = ... Hã?<Voice=SC_PLYR_EVENT_02_04_35_0050_A>|Eu sabia!<Voice=SC_PLYR_EVENT_02_04_35_0050_B>|Por que só me diz isso agora?!<Voice=SC_PLYR_EVENT_02_04_35_0050_C>
+EVENT_02_04_35_0050_00 = Ora, não faças essa cara. Houve também o teu envenenamento, e não tive ocasião de dizer.
+EVENT_02_04_35_0050_01 = Opa, desculpe. Achei que <honorific m=um Mestre tão perspicaz f=uma Mestra tão perspicaz> já tivesse percebido, é claro.
+EVENT_02_04_35_0052_00 = Já que a gente tava no assunto, falei!|Foi no embalo, sabe como é?
+EVENT_02_04_36_0010 = O corpo na igreja não tinha nenhum ferimento externo. Aquilo é obra, sem dúvida, de um <ruby=Assassin>especialista em matar</ruby>.
+EVENT_02_04_36_0011 = O corpo na igreja não tinha ferimentos externos|nem sinais de veneno.
+EVENT_02_04_36_0012 = O corpo na igreja não tinha ferimento de flecha nem sinal de veneno. Não é o estilo de um <ruby=Archer>atirador</ruby>.
+EVENT_02_04_36_0020 = É meu agradecimento pelos benefícios da árvore. Talvez venha tarde, mas, em nome da honra do homem de verde, eu o garanto.
+EVENT_02_04_36_0021 = O método é completamente diferente do daquele homem. Aquilo foi, quase com certeza, crime de um <ruby=Assassin>profissional da morte</ruby>.
+EVENT_02_04_36_0021_00 = É meu agradecimento pelos benefícios da árvore. Talvez venha tarde, mas deixe que eu limpe o nome dele.
+EVENT_02_04_36_0022 = Pelo jeito daquela emboscada, acho que foi trabalho|de um <ruby=Assassin>especialista em matar</ruby>.
+EVENT_02_04_36_0022_00 = Entendi.<Voice=SC_PLYR_EVENT_02_04_36_0022_00_A>|Digno de uma grande detetive!<Voice=SC_PLYR_EVENT_02_04_36_0022_00_B>|... Assassin?!<Voice=SC_PLYR_EVENT_02_04_36_0022_00_C>
+EVENT_02_04_36_0022_01 = De qualquer forma, não vai ser pensando aqui que a gente vai descobrir o verdadeiro culpado. Deixa isso pra lá e vamos em frente!
+EVENT_02_04_37_0010 = Umu, que brisa agradável.|Este vento há de elevar nossa energia mágica!
+EVENT_02_04_37_0011 = A árvore transborda uma força positiva.|Este vento deve elevar nossa energia mágica.
+EVENT_02_04_37_0012 = Ufa, com ar bom, o astral também melhora.|Caminhada na floresta tem que ser assim!
+EVENT_02_04_37_0020 = Agora, resta seguir até o fundo em busca da segunda chave.
+EVENT_02_04_37_0021 = Isto vai ajudar na exploração da Arena.|Vamos seguir direto para o fundo.
+EVENT_02_04_37_0022 = Minha energia mágica também aumentou.|Vamos com tudo!
+EVENT_02_04_39_0010 = Avançamos tanto que já não há com que se preocupar.|Vamos nos retirar por hoje.
+EVENT_02_04_39_0011 = Podemos dizer que hoje o resultado foi excelente.|Você se esforçou bem, <honorific m=Mestre f=Mestra>.
+EVENT_02_04_39_0012 = Bom, bom, por hoje é só.|Vamos voltar rapidinho pro quarto.
+EVENT_02_04_40_0010 = Enfim, de volta ao My Room. Pensando na agitação desta manhã, foi um dia um tanto longo.
+EVENT_02_04_40_0011 = Finalmente, o My Room. O que aconteceu na enfermaria hoje de manhã parece coisa de muito tempo atrás.
+EVENT_02_04_40_0012 = Ufaaa. Parece que finalmente deu pra voltar.|Hoje, desde cedo, foi tanta coisa...
+EVENT_02_04_40_0020 = Na enfermaria, até eu me surpreendi. Quem diria que aquele velho usaria até um Selo de Comando para deter o próprio Servo.
+EVENT_02_04_40_0021 = Na enfermaria, eu também me surpreendi. Aquele velho Mestre usou até um Selo de Comando para disciplinar o próprio Servo.
+EVENT_02_04_40_0022 = Hoje cedo, na enfermaria, o vovô... digo, Sir Dan|me surpreendeu ao usar um Selo de Comando.|Preciso rever minha opinião sobre ele.
+EVENT_02_04_40_0030 = É verdade. Hoje de manhã, na enfermaria,|<color=BLUE>Sir Dan</color> usou um de seus Selos de Comando.<keywait>||Pelo próprio juramento de cavaleiro, gastou uma das ordens absolutas|ao Servo, que são apenas três.<keywait>||O olhar forte e resoluto que ele mostrou naquela hora|ainda está vivo na minha memória.
+EVENT_02_04_40_0040 = Foi a conduta sublime que se espera de quem se reconhece como cavaleiro. É claro que também me impressionou, mas...
+EVENT_02_04_40_0041 = Também me rendi diante daquela postura. A convicção de querer ser cavaleiro deve ser verdadeira. Porém...
+EVENT_02_04_40_0042 = Usar um Selo de Comando pra defender uma convicção...|Não é algo fácil de fazer,|ainda mais pra um soldado calejado. Só que...
+EVENT_02_04_40_0050 = O Selo de Comando é precioso. Já o disse antes, mas,|quando fores usar um, sê um pouco mais prudente.
+EVENT_02_04_40_0051 = Já disse antes, mas o Selo de Comando é um trunfo para a hora certa. Como <honorific m=Mestre f=Mestra>, avalie com cuidado quando usá-lo.
+EVENT_02_04_40_0052 = O Selo de Comando é um trunfo pra usar na hora certa.|Meu amo, toma muito cuidado|e usa só naquele momento decisivo, tá?
+EVENT_02_04_40_0060 = ... Pois bem, Maestro. Ainda mal te recuperaste.|Que tal descansares?
 EVENT_02_04_40_0061 =
-EVENT_02_04_40_0062 =
-EVENT_02_04_40_0070 =
-EVENT_02_04_40_0071 =
-EVENT_02_04_40_0072 =
-EVENT_02_04_41_0010 =
-EVENT_02_04_41_0011 =
-EVENT_02_04_41_0012 =
-EVENT_02_04_42_0010 =
-EVENT_02_04_42_0011 =
-EVENT_02_04_42_0011_00 =
+EVENT_02_04_40_0062 = ... Bom, então. <ruby=Mestre>Meu amo</ruby>, você mal se recuperou.|Que tal descansar por esta noite?
+EVENT_02_04_40_0070 = Descansar<Voice=SC_PLYR_EVENT_02_04_40_0070_A>|Me recuperei do quê mesmo?<Voice=SC_PLYR_EVENT_02_04_40_0070_B>|Ainda não<Voice=SC_PLYR_EVENT_02_04_40_0070_C>
+EVENT_02_04_40_0071 = Descansar<Voice=SC_PLYR_EVENT_02_04_40_0071_A>|Me recuperei do quê mesmo?<Voice=SC_PLYR_EVENT_02_04_40_0071_B>|Ainda não<Voice=SC_PLYR_EVENT_02_04_40_0071_C>
+EVENT_02_04_40_0072 = Descansar<Voice=SC_PLYR_EVENT_02_04_40_0072_A>|Me recuperei do quê mesmo?<Voice=SC_PLYR_EVENT_02_04_40_0072_B>|Ainda não<Voice=SC_PLYR_EVENT_02_04_40_0072_C>
+EVENT_02_04_41_0010 = ... Umu. Então vamos logo para a cama.
+EVENT_02_04_41_0011 = Certo, então...
+EVENT_02_04_41_0012 = Então vamos já|pra cama...
+EVENT_02_04_42_0010 = Ora. Já esqueceste? Ontem, na Arena, levaste uma flecha envenenada do inimigo e só saraste hoje de manhã.
+EVENT_02_04_42_0011 = Ei, ei, já esqueceu? Ontem, na Arena, o inimigo envenenou você. E só sarou hoje de manhã.
+EVENT_02_04_42_0011_00 = Entendi.<Voice=SC_PLYR_EVENT_02_04_42_0011_00_A>|Não estou no clima...<Voice=SC_PLYR_EVENT_02_04_42_0011_00_B>
 EVENT_02_04_42_0011_01 =
-EVENT_02_04_42_0012 =
-EVENT_02_04_42_0020 =
-EVENT_02_04_42_0022 =
-EVENT_02_04_42_0030 =
-EVENT_02_04_42_0032 =
-EVENT_02_04_43_0010 =
-EVENT_02_04_43_0011 =
-EVENT_02_04_43_0012 =
-EVENT_02_04_44_0010 =
-EVENT_02_04_44_0011 =
-EVENT_02_04_44_0012 =
-EVENT_02_04_44_0020 =
-EVENT_02_04_44_0021 =
-EVENT_02_04_44_0022 =
-EVENT_02_04_44_0032_00 =
-EVENT_02_04_45_0010 =
-EVENT_02_04_45_0011 =
-EVENT_02_04_45_0012 =
-EVENT_02_04_45_0020 =
-EVENT_02_04_45_0021 =
-EVENT_02_04_45_0022 =
-EVENT_02_04_45_0030 =
-EVENT_02_04_45_0030_00 =
-EVENT_02_04_45_0030_01 =
-EVENT_02_04_45_0030_10 =
+EVENT_02_04_42_0012 = Hein? Já esqueceu?|Ontem, na Arena, você levou uma flecha envenenada|e só sarou hoje de manhã, não foi?
+EVENT_02_04_42_0020 = Tu mal te recuperaste, disso não há dúvida.|Creio que deves descansar cedo hoje...
+EVENT_02_04_42_0022 = Recaída não deve ter, mas acho que hoje é bom descansar cedo.|Né, <ruby=Mestre>meu amo</ruby>?
+EVENT_02_04_42_0030 = Descansar<Voice=SC_PLYR_EVENT_02_04_42_0030_A>|Ainda não<Voice=SC_PLYR_EVENT_02_04_42_0030_B>
+EVENT_02_04_42_0032 = Entendi.<Voice=SC_PLYR_EVENT_02_04_42_0032_A>|Vou ficar mais um pouco de pé.<Voice=SC_PLYR_EVENT_02_04_42_0032_B>
+EVENT_02_04_43_0010 = Está bem. Quando estiveres <honorific m=pronto f=pronta> para descansar,|fala comigo de novo.
+EVENT_02_04_43_0011 = Está bem. Quando sentir vontade de descansar,|fale comigo de novo.
+EVENT_02_04_43_0012 = Tá bom. Então, quando for descansar,|fala comigo de novo, tá?
+EVENT_02_04_44_0010 = O que foi, <ruby=Mestre>Maestro</ruby>? Vamos descansar por hoje?
+EVENT_02_04_44_0011 = O que foi, <honorific m=Mestre f=Mestra>?|Já está <honorific m=pronto f=pronta> para descansar?
+EVENT_02_04_44_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Vamos descansar por hoje?
+EVENT_02_04_44_0020 = Descansar<Voice=SC_PLYR_EVENT_02_04_44_0020_A>|Ainda não<Voice=SC_PLYR_EVENT_02_04_44_0020_B>
+EVENT_02_04_44_0021 = Estou.<Voice=SC_PLYR_EVENT_02_04_44_0021_A>|Ainda não.<Voice=SC_PLYR_EVENT_02_04_44_0021_B>
+EVENT_02_04_44_0022 = Descansar<Voice=SC_PLYR_EVENT_02_04_44_0022_A>|Ainda não<Voice=SC_PLYR_EVENT_02_04_44_0022_B>
+EVENT_02_04_44_0032_00 = <color=BLUE><servant_rank></color> me pede desculpas com uma voz estranhamente séria.<keywait>||Descuido? ... Do que será que ela está falando?|Houve alguma coisa que merecesse desculpas tão formais...?
+EVENT_02_04_45_0010 = A pedido de <color=BLUE><servant_rank></color>, deito-me na cama.<keywait>||Mal me recuperei, mas o veneno sumiu por completo|e não sinto nenhuma sequela.<keywait>||Ainda assim, hoje foi uma correria|desde a manhã na enfermaria.|As pálpebras se fecham sozinhas, e a consciência vai se entregando ao sono...
+EVENT_02_04_45_0011 = A pedido de <color=BLUE><servant_rank></color>, deito-me na cama.<keywait>||Mal me recuperei, mas o veneno sumiu por completo|e não sinto nenhuma sequela.<keywait>||Ainda assim, hoje foi uma correria|desde a manhã na enfermaria.|As pálpebras se fecham sozinhas, e a consciência vai se entregando ao sono...
+EVENT_02_04_45_0012 = A pedido de <color=BLUE><servant_rank></color>, deito-me na cama.<keywait>||Mal me recuperei, mas o veneno sumiu por completo|e não sinto nenhuma sequela.<keywait>||Ainda assim, hoje foi uma correria|desde a manhã na enfermaria.|As pálpebras se fecham sozinhas, e a consciência vai se entregando ao sono...
+EVENT_02_04_45_0020 = ... Maestro, ainda estás <honorific m=acordado f=acordada>?
+EVENT_02_04_45_0021 = ... <honorific m=Mestre f=Mestra>, ainda está <honorific m=acordado f=acordada>?
+EVENT_02_04_45_0022 = ... Meu amo,|você ainda tá <honorific m=acordado f=acordada>?
+EVENT_02_04_45_0030 = Sim, o que foi?<Voice=SC_PLYR_EVENT_02_04_45_0030_A>|... Já estou dormindo.<Voice=SC_PLYR_EVENT_02_04_45_0030_B>
+EVENT_02_04_45_0030_00 = ...?<keywait>||<color=BLUE><servant_rank></color> me pede desculpas do nada, e eu fico sem reação.<keywait>||Por que será? Houve alguma coisa que merecesse desculpas...?
+EVENT_02_04_45_0030_01 = É que... como dizer...|... Perdoa-me por ontem.
+EVENT_02_04_45_0030_10 = Falo da flecha envenenada|que recebeste ontem.
 EVENT_02_04_45_0030_11 =
-EVENT_02_04_45_0031 =
-EVENT_02_04_45_0031_00 =
-EVENT_02_04_45_0032 =
-EVENT_02_04_45_0032_00_00 =
-EVENT_02_04_45_0032_00_01 =
-EVENT_02_04_45_0032_10 =
-EVENT_02_04_45_0040 =
-EVENT_02_04_45_0041 =
-EVENT_02_04_45_0042 =
-EVENT_02_04_45_0060 =
-EVENT_02_04_45_0061 =
-EVENT_02_04_45_0062 =
-EVENT_02_04_45_0070 =
-EVENT_02_04_46_0010 =
-EVENT_02_04_46_0020 =
+EVENT_02_04_45_0031 = Sim, o que foi?<Voice=SC_PLYR_EVENT_02_04_45_0031_A>|... Já estou dormindo.<Voice=SC_PLYR_EVENT_02_04_45_0031_B>
+EVENT_02_04_45_0031_00 = É que... bem...|... Desculpe por ontem.
+EVENT_02_04_45_0032 = Sim, o que foi?<Voice=SC_PLYR_EVENT_02_04_45_0032_A>|... Já estou dormindo.<Voice=SC_PLYR_EVENT_02_04_45_0032_B>
+EVENT_02_04_45_0032_00_00 = É que eu queria muito dizer isto mais uma vez pra você, meu amo.
+EVENT_02_04_45_0032_00_01 = ... Pelo meu descuido de ontem,|mil desculpas, de verdade.
+EVENT_02_04_45_0032_10 = Claro que é sobre a flecha envenenada de ontem. Fui eu que não percebi as duas flechas do inimigo e coloquei você em perigo, meu amo.
+EVENT_02_04_45_0040 = Cabe a mim proteger <honorific m=meu Mestre f=minha Mestra>,|mas não percebi as duas flechas do inimigo|e ainda deixei que o veneno te atingisse.
+EVENT_02_04_45_0041 = Não impedi as duas flechas do inimigo e pus em risco a vida <honorific m=do meu Mestre f=da minha Mestra>. A causa foi minha incompetência como servo.
+EVENT_02_04_45_0042 = Quando penso que meu amo, com quem jurei ficar até o fim, podia ter morrido... eu, eu...
+EVENT_02_04_45_0060 = A voz de <color=BLUE><servant_rank></color> ecoa baixinho no My Room à meia-luz.<keywait>||E pensar que <color=BLUE><servant_rank></color>, que parece tão orgulhosa,|pediria desculpas com tanta sinceridade...<keywait>||O que eu digo?
+EVENT_02_04_45_0061 = A voz de <color=BLUE><servant_rank></color> ecoa baixinho|no My Room à meia-luz.<keywait>||E pensar que <color=BLUE><servant_rank></color>, sempre frio e sarcástico,|pediria desculpas com tanta sinceridade...<keywait>||O que eu digo?
+EVENT_02_04_45_0062 = A voz frágil de <color=BLUE><servant_rank></color> ecoa baixinho no My Room à meia-luz.<keywait>||Sempre alegre e otimista,|agora ela fala sem forças, com a voz trêmula.<keywait>||As palavras que tenho para ela são...
+EVENT_02_04_45_0070 = A culpa não é sua, <servant_rank>.<Voice=SC_PLYR_EVENT_02_04_45_0070_SAB_A>|Umu, eu perdoo.<Voice=SC_PLYR_EVENT_02_04_45_0070_B>|Capriche um pouco mais.<Voice=SC_PLYR_EVENT_02_04_45_0070_C>
+EVENT_02_04_46_0010 = <color=BLUE><servant_rank></color> diz que a culpa é <servant 0=dela 1=dele 2=dela>, mas é claro que não é.<keywait>||Pelo contrário, foi <color=BLUE><servant_rank></color>, <servant 0=desesperada 1=desesperado 2=desesperada>,|que me deu o ombro e me levou até a enfermaria.<keywait>||Para começar, sem <servant 0=ela 1=ele 2=ela>, eu nem estaria aqui.|Não há nenhum motivo para <servant 0=ela 1=ele 2=ela> se sentir responsável.
+EVENT_02_04_46_0020 = Não. Digas o que disseres, a responsabilidade é minha.|Se não tivesses mais acordado, eu...
 EVENT_02_04_46_0021 =
-EVENT_02_04_46_0022 =
-EVENT_02_04_46_0030 =
-EVENT_02_04_46_0031 =
-EVENT_02_04_46_0032 =
-EVENT_02_04_47_0010 =
-EVENT_02_04_47_0020 =
-EVENT_02_04_47_0020_00 =
+EVENT_02_04_46_0022 = Você é mesmo muito gentil, meu amo. Não tem tanta gente assim que diga isso pra um Servo, viu?
+EVENT_02_04_46_0030 = ...
+EVENT_02_04_46_0031 = O dever de um Servo é proteger <honorific m=o Mestre f=a Mestra>.|E eu não cumpri esse dever.
+EVENT_02_04_46_0032 = ... Mas não posso me aproveitar dessa gentileza agora.
+EVENT_02_04_47_0010 = É claro que perdoo <color=BLUE><servant_rank></color>.<keywait>||Pelo contrário, foi <color=BLUE><servant_rank></color> que, em desespero, me deu o ombro|e me levou até a enfermaria quando caí.<keywait>||Para começo de conversa, não há|nenhuma necessidade de pedir perdão.
+EVENT_02_04_47_0020 = Não. Digas o que disseres, a responsabilidade é minha.|Se não tivesses mais acordado, eu...
+EVENT_02_04_47_0020_00 = ...
 EVENT_02_04_47_0021 =
-EVENT_02_04_47_0021_00 =
-EVENT_02_04_47_0022 =
-EVENT_02_04_47_0022_00 =
-EVENT_02_04_48_0010 =
-EVENT_02_04_48_0020 =
-EVENT_02_04_48_0021 =
-EVENT_02_04_48_0022 =
-EVENT_02_04_49_0010 =
+EVENT_02_04_47_0021_00 = O dever de um Servo é proteger <honorific m=o Mestre f=a Mestra>.|E eu não cumpri esse dever.
+EVENT_02_04_47_0022 = ... Você é muito gentil, meu amo. Não tem tanta gente assim que diga isso pra um Servo, viu?
+EVENT_02_04_47_0022_00 = ... Mas não posso me aproveitar dessa gentileza agora.
+EVENT_02_04_48_0010 = É claro que a culpa não é de <color=BLUE><servant_rank></color>.<keywait>||Mas, se <servant 0=ela 1=ele 2=ela> tivesse dado conta daquela segunda flecha também,|eu não teria ficado entre a vida e a morte.<keywait>||... Brincadeira. Ao ver <color=BLUE><servant_rank></color> falar com tanta seriedade,|dou a <servant 0=ela 1=ele 2=ela> uma resposta um pouco maldosa.
+EVENT_02_04_48_0020 = Umu. Já que sou teu Servo, toda a responsabilidade é minha.|... Que bom que estás bem.
+EVENT_02_04_48_0021 = É. Não tenho nem o que dizer. O dever de um Servo é proteger <honorific m=o Mestre f=a Mestra>. E eu não cumpri esse dever.
+EVENT_02_04_48_0022 = Aaaah! Meu amo tá com raiva?!|Desculpa! Desculpa! Desculpa mesmo, de verdade!
+EVENT_02_04_49_0010 = Maestro... aqui eu juro.|Nunca mais te deixarei passar por algo assim.
 EVENT_02_04_49_0011 =
-EVENT_02_04_49_0012 =
-EVENT_02_04_49_0030 =
-EVENT_02_04_49_0031 =
-EVENT_02_04_49_0031_00 =
-EVENT_02_04_49_0032 =
-EVENT_02_04_49_0040 =
-EVENT_02_04_49_0041 =
-EVENT_02_04_49_0042 =
-EVENT_02_04_49_0042_00 =
-EVENT_02_04_49_0050 =
+EVENT_02_04_49_0012 = <ruby=Mestre>Meu amo</ruby>, eu juro aqui.|Nunca mais vou deixar você passar por uma coisa daquelas.
+EVENT_02_04_49_0030 = <color=BLUE><servant_rank></color> me encara com um olhar sério.<keywait>||Aqueles olhos diretos me passam confiança|e uma forte determinação.<keywait>||Respondo com um aceno e fito bem os olhos dela.
+EVENT_02_04_49_0031 = A voz forte de <color=BLUE><servant_rank></color> ecoa no My Room.<keywait>||É uma voz resoluta, mas o olhar dele está cheio de calor, de quem se preocupa comigo do fundo do coração.<keywait>||Devolvo o olhar e encaro <color=BLUE><servant_rank></color>...
+EVENT_02_04_49_0031_00 = Depois de trocarmos olhares por um tempo, desvio os meus dos de <color=BLUE><servant_rank></color>.<keywait>||Já lutamos lado a lado algumas vezes, arriscando a vida,|mas, com os olhos nos olhos assim...|não sei por quê, fico meio sem jeito...!
+EVENT_02_04_49_0032 = <color=BLUE><servant_rank></color> me encara com um olhar sério.<keywait>||Aqueles olhos diretos me passam confiança|e uma forte determinação.<keywait>||Respondo com um aceno e fito bem os olhos dela.
+EVENT_02_04_49_0040 = Hum... Não me olhes tanto assim.|F-Fico sem jeito, ora!
+EVENT_02_04_49_0041 = Hm? Por que desviou o olhar?|... Francamente, assim nem dá gosto de fazer um juramento.
+EVENT_02_04_49_0042 = M-Meu amo. Com você me olhando assim,|até eu fico com vergonha...
+EVENT_02_04_49_0042_00 = ... Mas, porém! Há males que vêm pra <ruby=chance>bem</ruby>!|Fiz do limão uma <ruby=vantagem>limonada</ruby>! Caiu do céu, e no meu colo!
+EVENT_02_04_49_0050 = P-Para começar! Ainda és inexperiente demais e nem sabes para que lado ir. És como um pintinho, um cachorrinho, um peixinho recém-nascido!
 EVENT_02_04_49_0051 =
-EVENT_02_04_49_0052 =
-EVENT_02_04_49_0060 =
-EVENT_02_04_49_0061 =
-EVENT_02_04_49_0070 =
-EVENT_02_04_49_0071 =
-EVENT_02_04_49_0072 =
-EVENT_02_04_50_0010 =
-EVENT_02_04_50_0011 =
-EVENT_02_04_50_0012 =
-EVENT_02_04_51_0010 =
-EVENT_02_04_51_0011 =
-EVENT_02_04_51_0012 =
-EVENT_02_04_51_0012_00 =
-EVENT_02_04_52_0010 =
+EVENT_02_04_49_0052 = Já que é assim, vamos nos olhar ainda mais, bem apaixonados!|Deixa eu ver direito esses olhos lindos!
+EVENT_02_04_49_0060 = É natural que eu te proteja e te guie.|Basta que aceites minha proteção sem reclamar.|... Entendido?
+EVENT_02_04_49_0061 = Daqui em diante, deixe tudo o que for perigoso comigo, seu Servo.|... Está bem?
+EVENT_02_04_49_0070 = Entendi.<Voice=SC_PLYR_EVENT_02_04_49_0070_A>|Mas...<Voice=SC_PLYR_EVENT_02_04_49_0070_B>|Peixinho?!<Voice=SC_PLYR_EVENT_02_04_49_0070_C>
+EVENT_02_04_49_0071 = Entendi.<Voice=SC_PLYR_EVENT_02_04_49_0071_A>|Mas...<Voice=SC_PLYR_EVENT_02_04_49_0071_B>|Isso eu não quero.<Voice=SC_PLYR_EVENT_02_04_49_0071_C>
+EVENT_02_04_49_0072 = Perto demais!<Voice=SC_PLYR_EVENT_02_04_49_0072_A>|Você se arrependeu mesmo?<Voice=SC_PLYR_EVENT_02_04_49_0072_B>|Não abuse, raposa imprestável!<Voice=SC_PLYR_EVENT_02_04_49_0072_C>
+EVENT_02_04_50_0010 = ... Concordo com o que <color=BLUE><servant_rank></color> disse.<keywait>||“Peixinho” já é demais, mas não tenho memórias e, como <honorific m=mago f=maga>, ainda estou abaixo do básico.|<color=BLUE><servant_rank></color> está com a razão.<keywait>||Ainda assim... bem ou mal, sou <honorific m=o Mestre f=a Mestra> dela. Daqui em diante, na hora decisiva,|preciso ser capaz de decidir e de guiar <color=BLUE><servant_rank></color>...
+EVENT_02_04_50_0011 = ... Concordo com o que <color=BLUE><servant_rank></color> disse.<keywait>||De fato, como <honorific m=mago f=maga>, ainda estou no meio do caminho e nem inspiro confiança como <honorific m=Mestre f=Mestra>.|Ele está com a razão.<keywait>||Ainda assim... bem ou mal, sou <honorific m=o Mestre f=a Mestra> dele. Daqui em diante, na hora decisiva,|preciso ser capaz de decidir e de guiá-lo...
+EVENT_02_04_50_0012 = Com esforço, empurro para trás os ombros de <color=BLUE><servant_rank></color>, que chega cada vez mais perto.<keywait>||No fim, ela voltou ao jeito de sempre, mas o pedido de desculpas e o juramento de me proteger pareciam verdadeiros.<keywait>||As palavras dela me dão confiança. Mas... bem ou mal, sou <honorific m=o Mestre f=a Mestra> dela. Não posso só receber proteção. Preciso me tornar alguém capaz de protegê-la também...
+EVENT_02_04_51_0010 = As palavras de <color=BLUE><servant_rank></color> me incomodam um pouco.<keywait>||De fato, não tenho memórias e, como <honorific m=mago f=maga>, ainda estou abaixo do básico.|Ela está com a razão.<keywait>||Mas pintinho, cachorrinho, peixinho... aí já é demais.|Bem ou mal, sou <honorific m=o Mestre f=a Mestra> dela.
+EVENT_02_04_51_0011 = Arrisco uma pequena objeção às palavras de <color=BLUE><servant_rank></color>.<keywait>||De fato, como <honorific m=mago f=maga>, ainda estou no meio do caminho e nem inspiro confiança como <honorific m=Mestre f=Mestra>.|Talvez ele esteja com a razão.<keywait>||Mas, bem ou mal, sou <honorific m=o Mestre f=a Mestra> dele.|Na hora decisiva, cabe a mim decidir e guiá-lo.
+EVENT_02_04_51_0012 = Buááá! Desculpa, meu amo.|Me empolguei e passei da conta.
+EVENT_02_04_51_0012_00 = <color=BLUE><servant_rank></color> murcha, com as orelhas caídas.<keywait>||No fim, ela voltou ao jeito de sempre, mas o pedido de desculpas e o juramento de me proteger pareciam verdadeiros.<keywait>||As palavras dela me dão confiança. Mas... bem ou mal, sou <honorific m=o Mestre f=a Mestra> dela. Não posso só receber proteção. Preciso me tornar alguém capaz de protegê-la também...
+EVENT_02_04_52_0010 = Ora, ora! Que palavras ousadas as tuas!
 EVENT_02_04_52_0011 =
-EVENT_02_04_52_0012 =
-EVENT_02_04_52_0020 =
-EVENT_02_04_52_0021 =
+EVENT_02_04_52_0012 = Fico feliz com a ideia, mas não precisa. Proteger <honorific m=o Mestre f=a Mestra> é dever do Servo. Meu amo, é só relaxar e confiar em mim.
+EVENT_02_04_52_0020 = É claro que espero muito de ti. A partir de amanhã também, dedica-te ao máximo como meu <ruby=Mestre>Maestro</ruby>!
+EVENT_02_04_52_0021 = Para que isso não vire piada, a partir de amanhã, empenhe-se ainda mais em se aprimorar.
 EVENT_02_04_52_0021_00 =
-EVENT_02_04_52_0022 =
-EVENT_02_04_52_0022_00 =
+EVENT_02_04_52_0022 = E, ainda por cima, meu amo, você mal tem memórias.|É, digamos, que nem um bebê.
+EVENT_02_04_52_0022_00 = Por isso... a partir de amanhã também, como sempre, vou proteger você com todas as minhas forças, meu amo...!

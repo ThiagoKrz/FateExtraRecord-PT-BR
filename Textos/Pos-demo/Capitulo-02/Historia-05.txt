@@ -1,298 +1,298 @@
-EVENT_02_05_01_0010 =
-EVENT_02_05_01_0011 =
-EVENT_02_05_01_0020 =
-EVENT_02_05_01_0021 =
-EVENT_02_05_01_0022 =
-EVENT_02_05_01_0030 =
-EVENT_02_05_01_0031 =
-EVENT_02_05_01_0031_00 =
-EVENT_02_05_01_0032 =
-EVENT_02_05_02_0010 =
+EVENT_02_05_01_0010 = Depois de um dia fora, acordo outra vez no My Room.<keywait>||Pode ser impressão minha,|mas sinto que descansei melhor do que ontem,|quando dormi na cama da enfermaria.
+EVENT_02_05_01_0011 = Opa, já amanheceu?
+EVENT_02_05_01_0020 = Quando olho para o lado, <color=BLUE><servant_rank></color> ainda dorme, respirando fundo.<keywait>||Ela sempre acorda antes de mim. É uma cena meio rara.
+EVENT_02_05_01_0021 = Quando olho para o lado, <color=BLUE><servant_rank></color> acaba de despertar em sua cama.<keywait>||Ele sempre acorda antes de mim. É uma cena meio rara.
+EVENT_02_05_01_0022 = Quando olho para o lado, <color=BLUE><servant_rank></color> ainda dorme, respirando fundo.<keywait>||Ela sempre acorda antes de mim. É uma cena meio rara.
+EVENT_02_05_01_0030 = ... Hum?|Como? Já é manhã...?
+EVENT_02_05_01_0031 = Bom dia, <honorific m=Mestre f=Mestra>.|Acordou cedo hoje.
+EVENT_02_05_01_0031_00 = ... Não.|Fui eu que acordei tarde.
+EVENT_02_05_01_0032 = ... Ah!|Desculpa, já é de manhã, né?!
+EVENT_02_05_02_0010 = Mas que coisa...|O leito estava tão confortável que acabei dormindo demais.
 EVENT_02_05_02_0011 =
-EVENT_02_05_02_0012 =
-EVENT_02_05_02_0020 =
-EVENT_02_05_02_0022 =
-EVENT_02_05_02_0030 =
-EVENT_02_05_02_0031 =
-EVENT_02_05_02_0031_00 =
-EVENT_02_05_02_0032 =
-EVENT_02_05_02_0040 =
-EVENT_02_05_02_0042 =
-EVENT_02_05_02_0050 =
+EVENT_02_05_02_0012 = Logo eu, acordar depois do <ruby=Mestre>meu amo</ruby>...|Que vexame!
+EVENT_02_05_02_0020 = E eu que, tão dedicada, despertava sempre antes de <honorific m=meu Mestre f=minha Mestra>|para dar provas de que sou da mais excelente das Classes...
+EVENT_02_05_02_0022 = Acordar antes do <ruby=Mestre>meu amo</ruby> e ganhar um bom-dia...|Essa é a minha alegria de todo dia!
+EVENT_02_05_02_0030 = <color=BLUE><servant_rank></color> solta uma informação nova com a maior naturalidade.<keywait>||Então é essa a prova de ser da mais excelente Classe de Servo?<keywait>||... Bem, dá para dizer que é a dedicação de um Servo que protege seu Mestre.
+EVENT_02_05_02_0031 = <color=BLUE><servant_rank></color> solta uma informação nova com a maior naturalidade.<keywait>||Ora, então ele costuma acordar antes de mim para limpar o quarto e treinar?<keywait>||À primeira vista é rude, mas, na verdade, é muito sério e atento aos detalhes...<keywait>||Ainda passamos pouco tempo juntos,|mas sinto que começo a entender o jeito dele.
+EVENT_02_05_02_0031_00 = Se <color=BLUE><servant_rank></color> dormiu demais, a culpa deve ser minha.<keywait>||Na noite em que fui vítima do veneno, ele cuidou de mim na enfermaria sem pregar o olho.|É natural que acorde tarde.
+EVENT_02_05_02_0032 = <color=BLUE><servant_rank></color> suspira, de ombros caídos.<keywait>||Ela faz questão de acordar antes de mim só por causa do bom-dia...<keywait>||Como alegria, parece modesta demais...
+EVENT_02_05_02_0040 = Se <color=BLUE><servant_rank></color> dormiu demais, a culpa deve ser minha.<keywait>||Na noite em que fui vítima do veneno,|ela ficou ao meu lado na enfermaria sem pregar o olho.|É natural que acorde tarde.
+EVENT_02_05_02_0042 = Se <color=BLUE><servant_rank></color> dormiu demais, a culpa deve ser minha.<keywait>||Na noite em que fui vítima do veneno,|ela ficou ao meu lado na enfermaria sem pregar o olho.|É natural que acorde tarde.
+EVENT_02_05_02_0050 = Hm? Por que me olhas tanto assim?|Meu rosto recém-desperto não é atração de circo!
 EVENT_02_05_02_0051 =
-EVENT_02_05_02_0052 =
-EVENT_02_05_02_0052_00 =
-EVENT_02_05_02_0060 =
-EVENT_02_05_02_0061 =
-EVENT_02_05_02_0061_00 =
-EVENT_02_05_02_0062 =
-EVENT_02_05_02_0062_00 =
-EVENT_02_05_02_0070 =
-EVENT_02_05_03_0010 =
-EVENT_02_05_03_0011 =
-EVENT_02_05_03_0012 =
-EVENT_02_05_04_0010 =
-EVENT_02_05_04_0011 =
-EVENT_02_05_04_0012 =
-EVENT_02_05_05_0010 =
+EVENT_02_05_02_0052 = Hein? O que foi? Me encarando assim, tão fixo...|É a continuação da nossa troca de olhares de ontem?
+EVENT_02_05_02_0052_00 = Era o que eu queria! Topo o desafio!|... É o que eu gostaria de dizer, mas, de manhã, fico preocupada com o rosto inchado...
+EVENT_02_05_02_0060 = Mais que meu rosto, importa o teu corpo.|Já te livraste do veneno por completo?
+EVENT_02_05_02_0061 = ... Não, agora sua saúde importa mais do que o quarto, <honorific m=Mestre f=Mestra>.|E então? Já se livrou do veneno por completo?
+EVENT_02_05_02_0061_00 = Tudo certo!<Voice=SC_PLYR_EVENT_02_05_02_0061_00_A>|Graças a você, Archer.<Voice=SC_PLYR_EVENT_02_05_02_0061_00_B>|Na verdade, ainda... cof, cof.<Voice=SC_PLYR_EVENT_02_05_02_0061_00_C>
+EVENT_02_05_02_0062 = ... Mas o que importa agora é a saúde do <ruby=Mestre>meu amo</ruby>, não o inchaço do meu rosto.|E aí? O efeito do veneno já passou?
+EVENT_02_05_02_0062_00 = Tudo bem!<Voice=SC_PLYR_EVENT_02_05_02_0062_00_A>|Graças a você, Caster.<Voice=SC_PLYR_EVENT_02_05_02_0062_00_B>|Na verdade, ainda... cof, cof.<Voice=SC_PLYR_EVENT_02_05_02_0062_00_C>
+EVENT_02_05_02_0070 = Tudo certo!<Voice=SC_PLYR_EVENT_02_05_02_0070_A>|Graças a você, Saber.<Voice=SC_PLYR_EVENT_02_05_02_0070_B>|Na verdade, ainda... cof, cof.<Voice=SC_PLYR_EVENT_02_05_02_0070_C>
+EVENT_02_05_03_0010 = Umu. Que bom.|Fico tranquila em ver que voltaste à expressão de sempre.
+EVENT_02_05_03_0011 = Ótimo. Assim fico tranquilo.|Na igreja ainda passa, mas um desmaio na Arena seria um problema sério.
+EVENT_02_05_03_0012 = Que bom!|Não quero virar uma chata de tanto me preocupar,|então paro por aqui com as perguntas sobre saúde, tá?
+EVENT_02_05_04_0010 = E-Eu não fiz nada.|Só segurei tua mão até o amanhecer.|Se queres agradecer, agradece ao velho cavaleiro que usou o Selo de Comando!
+EVENT_02_05_04_0011 = Heh. Elogio não é o seu forte, então pare com isso.|Se quer agradecer, agradeça à garota da enfermaria|e ao velho cavaleiro que usou o Selo de Comando.
+EVENT_02_05_04_0012 = Hehe... Exatamente.|O poder do meu amor agiu assim, de um jeito misterioso,|e salvou o meu amo...
+EVENT_02_05_05_0010 = Hehe.|Não sabes mesmo mentir.|Se já consegues fazer um teatro tão ruim, não há mais com que se preocupar.
 EVENT_02_05_05_0011 =
-EVENT_02_05_05_0012 =
-EVENT_02_05_06_0010 =
-EVENT_02_05_06_0011 =
-EVENT_02_05_06_0012 =
-EVENT_02_05_06_0020 =
-EVENT_02_05_06_0020_00 =
-EVENT_02_05_06_0021_00 =
-EVENT_02_05_06_0022 =
-EVENT_02_05_06_0022_00 =
-EVENT_02_05_06_0030 =
+EVENT_02_05_05_0012 = Hihihi.|Meu amo não leva o menor jeito pra teatro, né?|Mas que alívio ver essa energia toda.
+EVENT_02_05_06_0010 = ... Mas, seja pelo veneno, seja pelo que houve no novo andar,|não vejo mesmo beleza nos métodos daquele homem de verde.
+EVENT_02_05_06_0011 = ... Bom, se o veneno já saiu, trate de fazer uma cara mais firme.|Com esse rosto de sono, nem dá gosto de brandir a espada.
+EVENT_02_05_06_0012 = Já sei! Da próxima vez que a gente encontrar a dupla inimiga,|vamos esfregar na cara deles todo o nosso chamego.
+EVENT_02_05_06_0020 = Certa vez, cruzei com a bela <color=BLUE>Atalante</color>.|Os Espíritos Heroicos da <ruby=Acaia>Grécia</ruby> são ótimos, sobretudo na aparência.|Não há como compará-los àquele homem de verde!
+EVENT_02_05_06_0020_00 = Minha mecha rebelde está reagindo.|Aquele homem traz a traição estampada no rosto.
+EVENT_02_05_06_0021_00 = ... Hum. Ontem à noite ele me pediu desculpas todo humilde|e, hoje de manhã, já me vem com essa.<keywait>||Dá para contar com este Servo,|mas a língua afiada é difícil de aceitar.<keywait>||Não sei como os Mestres e os Servos costumam se tratar,|mas gostaria que ele me respeitasse um pouco.
+EVENT_02_05_06_0022 = Aqueles dois parecem se dar tão mal...|Vai que ficam com vergonha disso e se rendem?
+EVENT_02_05_06_0022_00 = Ah, claro...<Voice=SC_PLYR_EVENT_02_05_06_0022_00_A>|Vamos logo, raposa assanhada.<Voice=SC_PLYR_EVENT_02_05_06_0022_00_B>|Toma um peteleco!<Voice=SC_PLYR_EVENT_02_05_06_0022_00_C>
+EVENT_02_05_06_0030 = Se ele mostra as presas a quem governa,|não pode se entender comigo, que sou soberana...
 EVENT_02_05_06_0031 =
-EVENT_02_05_06_0032 =
-EVENT_02_05_06_0040 =
-EVENT_02_05_06_0041 =
-EVENT_02_05_06_0050 =
-EVENT_02_05_06_0051_01 =
-EVENT_02_05_07_0010 =
-EVENT_02_05_07_0011 =
-EVENT_02_05_07_0012 =
-EVENT_02_05_09_0010 =
-EVENT_02_05_09_0020 =
-EVENT_02_05_09_0030 =
-EVENT_02_05_09_0040 =
-EVENT_02_05_10_0010 =
-EVENT_02_05_11_0010 =
-EVENT_02_05_12_0010 =
-EVENT_02_05_13_0010 =
-EVENT_02_05_13_0020 =
-EVENT_02_05_13_0030 =
-EVENT_02_05_14_0010 =
-EVENT_02_05_14_0020 =
-EVENT_02_05_14_0020_00 =
-EVENT_02_05_14_0020_02 =
-EVENT_02_05_14_0020_03 =
-EVENT_02_05_14_0020_04 =
-EVENT_02_05_14_0020_05 =
-EVENT_02_05_14_0020_06 =
-EVENT_02_05_14_0020_07 =
-EVENT_02_05_14_0020_08 =
-EVENT_02_05_14_0020_09 =
-EVENT_02_05_14_0020_10 =
-EVENT_02_05_14_0020_11 =
-EVENT_02_05_14_0020_12 =
-EVENT_02_05_14_0020_13 =
-EVENT_02_05_14_0020_14 =
-EVENT_02_05_14_0020_15 =
-EVENT_02_05_14_0020_16 =
-EVENT_02_05_14_0020_17 =
-EVENT_02_05_14_0020_18 =
-EVENT_02_05_14_0020_19 =
-EVENT_02_05_14_0020_20 =
-EVENT_02_05_14_0020_21 =
-EVENT_02_05_14_0020_22 =
-EVENT_02_05_14_0020_23 =
-EVENT_02_05_14_0020_24 =
-EVENT_02_05_14_0020_25 =
-EVENT_02_05_14_0020_26 =
-EVENT_02_05_14_0020_27 =
-EVENT_02_05_14_0020_28 =
-EVENT_02_05_14_0020_29 =
-EVENT_02_05_14_0020_30 =
-EVENT_02_05_14_0020_31 =
-EVENT_02_05_14_0020_32 =
-EVENT_02_05_14_0020_33 =
-EVENT_02_05_14_0020_34 =
-EVENT_02_05_14_0020_35 =
-EVENT_02_05_14_0020_36 =
-EVENT_02_05_14_0020_37 =
-EVENT_02_05_14_0020_38 =
-EVENT_02_05_14_0020_39 =
-EVENT_02_05_14_0020_40 =
-EVENT_02_05_14_0020_41 =
-EVENT_02_05_14_0020_42 =
-EVENT_02_05_14_0020_43 =
-EVENT_02_05_14_0020_44 =
-EVENT_02_05_14_0020_45 =
-EVENT_02_05_14_0020_46 =
-EVENT_02_05_14_0020_47 =
-EVENT_02_05_14_0020_48 =
-EVENT_02_05_14_0020_49 =
-EVENT_02_05_14_0020_50 =
-EVENT_02_05_14_0020_51 =
-EVENT_02_05_14_0020_52 =
-EVENT_02_05_14_0020_53 =
-EVENT_02_05_14_0020_54 =
-EVENT_02_05_14_0020_55 =
-EVENT_02_05_14_0020_56 =
-EVENT_02_05_14_0020_57 =
-EVENT_02_05_14_0020_58 =
-EVENT_02_05_14_0020_59 =
-EVENT_02_05_14_0020_60 =
-EVENT_02_05_14_0020_61 =
-EVENT_02_05_14_0020_62 =
-EVENT_02_05_14_0020_62_00 =
-EVENT_02_05_14_0020_62_01 =
-EVENT_02_05_14_0020_62_02 =
-EVENT_02_05_14_0020_62_02_00 =
-EVENT_02_05_14_0020_62_03 =
-EVENT_02_05_14_0020_62_03_00 =
-EVENT_02_05_14_0020_62_04 =
-EVENT_02_05_14_0020_62_05 =
-EVENT_02_05_14_0020_62_06 =
-EVENT_02_05_14_0020_62_06_00 =
-EVENT_02_05_14_0020_62_07 =
-EVENT_02_05_14_0020_62_07_00 =
-EVENT_02_05_14_0020_62_08 =
-EVENT_02_05_14_0020_62_09 =
-EVENT_02_05_14_0020_62_10 =
-EVENT_02_05_14_0020_62_10_00 =
-EVENT_02_05_22_0010 =
-EVENT_02_05_22_0040 =
-EVENT_02_05_23_0010 =
-EVENT_02_05_24_0010 =
-EVENT_02_05_25_0010 =
-EVENT_02_05_26_0010 =
-EVENT_02_05_26_0020 =
-EVENT_02_05_26_0030 =
-EVENT_02_05_27_0010 =
-EVENT_02_05_27_0020 =
-EVENT_02_05_27_0030 =
-EVENT_02_05_28_0010 =
-EVENT_02_05_28_0010_00 =
-EVENT_02_05_28_0010_01 =
-EVENT_02_05_28_0010_02 =
-EVENT_02_05_28_0011 =
-EVENT_02_05_28_0011_00 =
-EVENT_02_05_28_0011_01 =
-EVENT_02_05_28_0012 =
-EVENT_02_05_28_0012_02 =
-EVENT_02_05_28_0030 =
-EVENT_02_05_28_0032 =
-EVENT_02_05_29_0010 =
-EVENT_02_05_30_0010 =
-EVENT_02_05_30_0010_01 =
-EVENT_02_05_30_0010_02 =
-EVENT_02_05_30_0011 =
-EVENT_02_05_30_0011_01 =
-EVENT_02_05_30_0011_02 =
-EVENT_02_05_30_0012 =
-EVENT_02_05_30_0012_01 =
-EVENT_02_05_30_0012_02 =
-EVENT_02_05_31_0010 =
-EVENT_02_05_31_0011 =
-EVENT_02_05_31_0012 =
-EVENT_02_05_31_0020 =
-EVENT_02_05_31_0021 =
-EVENT_02_05_31_0022 =
-EVENT_02_05_32_0010 =
-EVENT_02_05_32_0011 =
-EVENT_02_05_32_0012 =
-EVENT_02_05_32_0020 =
-EVENT_02_05_32_0021 =
-EVENT_02_05_32_0022 =
-EVENT_02_05_34_0010 =
-EVENT_02_05_34_0011 =
-EVENT_02_05_34_0012 =
-EVENT_02_05_36_0010 =
-EVENT_02_05_36_0011 =
-EVENT_02_05_36_0012 =
-EVENT_02_05_36_0020 =
-EVENT_02_05_36_0021 =
-EVENT_02_05_36_0022 =
-EVENT_02_05_37_0010 =
-EVENT_02_05_37_0011 =
-EVENT_02_05_37_0012 =
-EVENT_02_05_37_0020 =
-EVENT_02_05_37_0021 =
-EVENT_02_05_37_0022 =
-EVENT_02_05_38_0010 =
-EVENT_02_05_38_0011 =
-EVENT_02_05_38_0012 =
-EVENT_02_05_39_0010 =
-EVENT_02_05_39_0020 =
-EVENT_02_05_39_0030 =
-EVENT_02_05_40_0010 =
-EVENT_02_05_40_0020 =
-EVENT_02_05_40_0030 =
-EVENT_02_05_41_0010 =
-EVENT_02_05_41_0020 =
-EVENT_02_05_41_0030 =
-EVENT_02_05_41_0040 =
-EVENT_02_05_41_0041 =
-EVENT_02_05_41_0041_00 =
-EVENT_02_05_41_0042 =
-EVENT_02_05_41_0050 =
-EVENT_02_05_41_0052 =
-EVENT_02_05_41_0052_00 =
-EVENT_02_05_41_0060 =
-EVENT_02_05_41_0070 =
-EVENT_02_05_41_0080 =
-EVENT_02_05_41_0090 =
-EVENT_02_05_41_0100 =
-EVENT_02_05_41_0100_00 =
-EVENT_02_05_41_0120 =
-EVENT_02_05_41_0130 =
-EVENT_02_05_41_0140 =
-EVENT_02_05_41_0150 =
+EVENT_02_05_06_0032 = Aaai! Que gelo!|Mas esse jeito distante é um dos charmes do meu amo.|... Bom, vamos indo!
+EVENT_02_05_06_0040 = Guarda bem isto, Maestro.|O que eu detesto é frugalidade, ruína e rebelião!
+EVENT_02_05_06_0041 = Isso depende de quanto você crescer daqui para a frente, <honorific m=Mestre f=Mestra>.|Esforce-se para ser alguém digno de respeito.
+EVENT_02_05_06_0050 = Dito isso, <color=BLUE><servant_rank></color> estufa o peito.<keywait>||Não entendo por que se gabar justo disso, mas,|pelo que disse e fez até agora, <color=BLUE><servant_rank></color> pode ter sido|alguém de alta posição em vida...
+EVENT_02_05_06_0051_01 = ... Bem, chega dessa agradável conversa matinal.|Está na hora de partir.
+EVENT_02_05_07_0010 = Seja como for, fizeste bem em voltar da beira da morte.|Meu Maestro precisa estar sempre com saúde.
+EVENT_02_05_07_0011 = Que bom que voltou ao normal, <honorific m=Mestre f=Mestra>.|Com alguém sem ânimo, nem dá para dar sermão.
+EVENT_02_05_07_0012 = Hoje também a gente vai bem juntinho pro trabalho... quer dizer,|pra batalha, né, <ruby=Mestre>meu amo</ruby>?
+EVENT_02_05_09_0010 = Servos obedientes a seus Mestres.|Mestres que não conseguem controlar seus Servos.|Relações de respeito mútuo, laços de desprezo mútuo.
+EVENT_02_05_09_0020 = A gente diz “Servo e Mestre” como se fosse uma coisa só,|mas há relações de todo tipo.
+EVENT_02_05_09_0030 = E então? Como é a relação entre você e seu Servo?
+EVENT_02_05_09_0040 = De igual para igual.<Voice=SC_PLYR_EVENT_02_05_09_0040_A>|Quem manda sou eu.<Voice=SC_PLYR_EVENT_02_05_09_0040_B>|Quem manda é meu Servo.<Voice=SC_PLYR_EVENT_02_05_09_0040_C>
+EVENT_02_05_10_0010 = Ah, entendo. Em qualquer relação, a igualdade é sempre o melhor.|Quando um tem poder sobre o outro, tudo se complica.
+EVENT_02_05_11_0010 = Ah, isso é bom. Nada melhor do que um Mestre no comando.|Afinal, na relação, quem está acima é o Mestre.
+EVENT_02_05_12_0010 = Entendo. Bom, também não é ruim.|Afinal, o Servo é um Espírito Heroico que deixou seu nome na história.|Não há mal em obedecer... eu acho.
+EVENT_02_05_13_0010 = Ontem de manhã, vi seu adversário discutindo na enfermaria...
+EVENT_02_05_13_0020 = Era um velho teimoso e rígido com um garotão livre e irresponsável.|Bom, do jeito deles, achei que <color=RED>combinam</color>.
+EVENT_02_05_13_0030 = A Guerra do Santo Graal ainda vai longe.|Talvez valha a pena você também pensar, em algum momento, na relação com seu Servo.
+EVENT_02_05_14_0010 = Ontem de manhã, vi seu adversário discutindo na enfermaria...
+EVENT_02_05_14_0020 = Era um velho teimoso e rígido com um garotão livre e irresponsável.|Bom, do jeito deles, achei que <color=RED>combinam</color>.
+EVENT_02_05_14_0020_00 = Oh! O que houve, camarada de Justiça?|Também vai participar do <ruby=Justiça Matinal>treino da manhã</ruby>?
+EVENT_02_05_14_0020_02 = Camarada de Justiça?<Voice=SC_PLYR_EVENT_02_05_14_0020_02_A>|Justiça Matinal?<Voice=SC_PLYR_EVENT_02_05_14_0020_02_B>|Justiça!<Voice=SC_PLYR_EVENT_02_05_14_0020_02_C>
+EVENT_02_05_14_0020_03 = Sim! Você tem senso de Justiça e libertou a biblioteca.|Alguém assim só pode ser camarada de Justiça!
+EVENT_02_05_14_0020_04 = Vamos, vamos, camarada de Justiça!|Que tal participar deste <ruby=Justiça Matinal>treino da manhã</ruby> também?
+EVENT_02_05_14_0020_05 = Vou participar.<Voice=SC_PLYR_EVENT_02_05_14_0020_05_A>|São as sequelas do veneno... cof, cof.<Voice=SC_PLYR_EVENT_02_05_14_0020_05_B>|Justiça!<Voice=SC_PLYR_EVENT_02_05_14_0020_05_C>
+EVENT_02_05_14_0020_06 = Sim! Este mundo é virtual, mas, se o corpo enfraquece,|até a <ruby=musculatura>alma</ruby> aqui dentro enfraquece.|É para isso que serve a <ruby=Justiça>musculação</ruby> matinal!
+EVENT_02_05_14_0020_07 = Que tal, camarada de Justiça?|Não quer participar do <ruby=Justiça Matinal>treino da manhã</ruby> também?
+EVENT_02_05_14_0020_08 = Vou participar.<Voice=SC_PLYR_EVENT_02_05_14_0020_08_A>|São as sequelas do veneno... cof, cof.<Voice=SC_PLYR_EVENT_02_05_14_0020_08_B>|Justiça!<Voice=SC_PLYR_EVENT_02_05_14_0020_08_C>
+EVENT_02_05_14_0020_09 = Minha nossa! Que pena!|Mas a minha <ruby=Justiça>musculação</ruby> também tem efeito desintoxicante!|Venha comigo! Vamos, vamos, vamos!
+EVENT_02_05_14_0020_10 = Tá bom, eu faço!<Voice=SC_PLYR_EVENT_02_05_14_0020_10_A>|... NÃO à Justiça!<Voice=SC_PLYR_EVENT_02_05_14_0020_10_B>|Jus... ti... ça...!<Voice=SC_PLYR_EVENT_02_05_14_0020_10_C>
+EVENT_02_05_14_0020_11 = Uooh! Mas o mal nunca prosperou.|A Justiça sempre se cumpre!|Venha comigo! Vamos, vamos, vamos!
+EVENT_02_05_14_0020_12 = Tá bom, eu faço!<Voice=SC_PLYR_EVENT_02_05_14_0020_12_A>|... NÃO à Justiça!<Voice=SC_PLYR_EVENT_02_05_14_0020_12_B>|Jus... ti... ça...!<Voice=SC_PLYR_EVENT_02_05_14_0020_12_C>
+EVENT_02_05_14_0020_13 = Uooh! Que <ruby=Justiça>resposta</ruby> maravilhosa!|Então venha comigo para o <ruby=Justiça Matinal>treino da manhã</ruby>!
+EVENT_02_05_14_0020_14 = Oh! Era essa a <ruby=Justiça>resposta</ruby> que eu queria ouvir.|Então vamos já ao <ruby=Justiça Matinal>treino da manhã</ruby>!
+EVENT_02_05_14_0020_15 = Nesta Guerra do Santo Graal, cada participante|tem garantida a <ruby=Justiça>liberdade</ruby> de decidir como passa seus dias.
+EVENT_02_05_14_0020_16 = Ou seja! Basta obter as duas chaves de cada rodada|e, durante o <ruby=Moratorium>período de preparação</ruby>,|<color=RED>pode-se fazer o que quiser</color>.
+EVENT_02_05_14_0020_17 = Quem só pensa no inimigo e nas chaves acaba com os <ruby=pensamentos>músculos</ruby> travados.|De vez em quando, uma <ruby=Justiça>pausa</ruby> como esta também é necessária!
+EVENT_02_05_14_0020_18 = Então, pessoal!|Todos juntos...
+EVENT_02_05_14_0020_19 = Isso! Justiça!|Justiça! Justiçaaa!
+EVENT_02_05_14_0020_20 = Ora, ora, já perdeu o fôlego?|Faltou ir até o limite!|É preciso <ruby=matar>destruir</ruby> muito mais <ruby=Justiça>fibras musculares</ruby>!
+EVENT_02_05_14_0020_21 = O dinheiro acaba, os amigos se vão, os sonhos se perdem.|Mas os <ruby=Justiça>músculos</ruby> são eternos!|Eles jamais vão trair você!
+EVENT_02_05_14_0020_22 = Bem, se perdeu o fôlego, paciência.|Fale comigo mais uma vez e lhe ensino meu método de musculação... Faço questão!
+EVENT_02_05_14_0020_23 = Oh! Se veio falar comigo de novo,|é porque quer ouvir sobre o meu estilo de musculação, certo?
+EVENT_02_05_14_0020_24 = A conversa será absurdamente longa e não poderá ser interrompida.|Quer ouvir mesmo assim?
+EVENT_02_05_14_0020_25 = Quero.<Voice=SC_PLYR_EVENT_02_05_14_0020_25_A>|Melhor não.<Voice=SC_PLYR_EVENT_02_05_14_0020_25_B>|Justiça!<Voice=SC_PLYR_EVENT_02_05_14_0020_25_C>
+EVENT_02_05_14_0020_26 = Oh! É uma pena, mas tudo bem.|A <ruby=Justiça>musculação</ruby> não é algo que se imponha!
+EVENT_02_05_14_0020_27 = Se der vontade, fale comigo de novo.|Darei conselhos com toda a calma para que você conquiste <ruby=Justiça>músculos</ruby> admiráveis!
+EVENT_02_05_14_0020_28 = YES! É o que se espera de quem é camarada de Justiça!|Então, sem demora...
+EVENT_02_05_14_0020_29 = Antes de tudo, deixe-me perguntar.|No treino muscular, o que você acha que é mais <ruby=Justiça>importante</ruby>?
+EVENT_02_05_14_0020_30 = A carga adequada.<Voice=SC_PLYR_EVENT_02_05_14_0020_30_A>|Uma nutrição rica.<Voice=SC_PLYR_EVENT_02_05_14_0020_30_B>|Perseverança.<Voice=SC_PLYR_EVENT_02_05_14_0020_30_C>|Justiça.<Voice=SC_PLYR_EVENT_02_05_14_0020_30_D>
+EVENT_02_05_14_0020_31 = Oh! É claro que controlar a carga é importante.|... Mas há algo ainda mais <ruby=Justiça>essencial</ruby>!
+EVENT_02_05_14_0020_32 = Vamos, camarada de Justiça!|No treino muscular, o que você acha que é mais <ruby=Justiça>importante</ruby>?
+EVENT_02_05_14_0020_33 = A carga adequada.<Voice=SC_PLYR_EVENT_02_05_14_0020_33_A>|Uma nutrição rica.<Voice=SC_PLYR_EVENT_02_05_14_0020_33_B>|Perseverança.<Voice=SC_PLYR_EVENT_02_05_14_0020_33_C>|Justiça.<Voice=SC_PLYR_EVENT_02_05_14_0020_33_D>
+EVENT_02_05_14_0020_34 = Oh! É claro que repor os nutrientes na musculação é essencial.|... Mas há outra coisa <ruby=Justiça>importante</ruby>!
+EVENT_02_05_14_0020_35 = Vamos, camarada de Justiça!|No treino muscular, o que você acha que é mais importante?
+EVENT_02_05_14_0020_36 = A carga adequada.<Voice=SC_PLYR_EVENT_02_05_14_0020_36_A>|Uma nutrição rica.<Voice=SC_PLYR_EVENT_02_05_14_0020_36_B>|Perseverança.<Voice=SC_PLYR_EVENT_02_05_14_0020_36_C>|Justiça.<Voice=SC_PLYR_EVENT_02_05_14_0020_36_D>
+EVENT_02_05_14_0020_37 = ... Você está de brincadeira?|Se só sabe responder desse jeito, a conversa acaba aqui, ouviu?!
+EVENT_02_05_14_0020_38 = Vamos, vamos, camarada de Justiça!|No treino muscular, o que você acha que é mais <ruby=Justiça>importante</ruby>?
+EVENT_02_05_14_0020_39 = A carga adequada.<Voice=SC_PLYR_EVENT_02_05_14_0020_39_A>|Uma nutrição rica.<Voice=SC_PLYR_EVENT_02_05_14_0020_39_B>|Perseverança.<Voice=SC_PLYR_EVENT_02_05_14_0020_39_C>|Justiça.<Voice=SC_PLYR_EVENT_02_05_14_0020_39_D>
+EVENT_02_05_14_0020_40 = Oooh! Resposta certa!|Isso! Para mim, o mais importante no <ruby=Justiça>treino</ruby> é a perseverança.
+EVENT_02_05_14_0020_41 = Na musculação, os resultados demoram a aparecer.|Por isso, muita, muita gente desiste no meio do caminho.
+EVENT_02_05_14_0020_42 = Mas os <ruby=Justiça>músculos</ruby> crescem um pouco a cada dia com o treino contínuo...|Isso! Quem persevera se fortalece e avança dia após dia!
+EVENT_02_05_14_0020_43 = Comece com a disposição de treinar uma hora, duas vezes por semana, no mínimo, durante seis meses.|Se não consegue continuar, nem precisa começar!
+EVENT_02_05_14_0020_44 = Agora, o que um iniciante jamais deve fazer|se quiser manter a <ruby=Justiça>musculação</ruby>.|O que você acha que é?
+EVENT_02_05_14_0020_45 = Treinar por tempo demais.<Voice=SC_PLYR_EVENT_02_05_14_0020_45_A>|Ingerir nutrientes demais.<Voice=SC_PLYR_EVENT_02_05_14_0020_45_B>|Preocupar-se demais com a forma.<Voice=SC_PLYR_EVENT_02_05_14_0020_45_C>|Fazer repetições demais.<Voice=SC_PLYR_EVENT_02_05_14_0020_45_D>
+EVENT_02_05_14_0020_46 = Oh, isso também não pode.|Em tudo, o exagero é proibido.|Mas há algo ainda pior...
+EVENT_02_05_14_0020_47 = Direto ao ponto.|É “preocupar-se demais com a forma”.
+EVENT_02_05_14_0020_48 = Oh! Você entende do assunto!|O que um iniciante jamais deve fazer é “preocupar-se demais com a forma”.
+EVENT_02_05_14_0020_49 = Quando um iniciante treina por conta própria,|não sabe se a forma está correta nem se o exercício atinge bem os músculos...
+EVENT_02_05_14_0020_50 = Quem continua nessa dúvida perde a motivação aos poucos|e acaba desistindo.
+EVENT_02_05_14_0020_51 = O segredo é, pelo menos no começo,|“nem ligar para a forma”.
+EVENT_02_05_14_0020_52 = É verdade que, com a forma adequada,|os músculos crescem com mais eficiência e beleza.|Mas...!
+EVENT_02_05_14_0020_53 = Mesmo que a forma não esteja perfeita, só de erguer peso e mover os músculos,|algum deles sempre está sendo treinado!
+EVENT_02_05_14_0020_54 = Isso mesmo! No começo, nem ligue para a forma.|Basta mover os músculos com todas as forças!
+EVENT_02_05_14_0020_55 = Quando os músculos começarem a aparecer|e surgir a motivação para continuar,|a forma correta também deve vir com o tempo...
+EVENT_02_05_14_0020_56 = Largar tudo só porque não sabe a forma correta|é perder de vista o essencial!
+EVENT_02_05_14_0020_57 = Se começou, continue.|No início, não se preocupe com a forma e apenas mova os músculos com todas as forças...
+EVENT_02_05_14_0020_58 = Basta seguir esses dois pontos|e os resultados virão com certeza!
+EVENT_02_05_14_0020_59 = ... É claro que esta é só a minha opinião.|Há várias escolas de musculação.|Não existe uma única <ruby=Justiça>certa</ruby>!
+EVENT_02_05_14_0020_60 = Bem, agora vamos falar sobre qual parte do corpo|é mais adequada para o iniciante treinar primeiro...
+EVENT_02_05_14_0020_61 = Isso fica para outra ocasião, se houver.|Se eu me alongar mais, acho que vão brigar comigo.
+EVENT_02_05_14_0020_62 = Então, camarada de Justiça, torço por uma boa luta na segunda rodada.|Que seus <ruby=Justiça>músculos</ruby> tenham um futuro feliz!
+EVENT_02_05_14_0020_62_00 = Não, foi aquele homem que me arrastou para cá.|Segundo ele, cumprir bem o trabalho da administração também exige músculos.
+EVENT_02_05_14_0020_62_01 = Dito assim, não tenho como recusar.|Mas duvido muito que agachamentos tenham algum efeito neste mundo virtual.
+EVENT_02_05_14_0020_62_02 = Disseram que, se eu batesse a meta, ganharia uma bebida muscular secreta.|Mordi a isca e vim.
+EVENT_02_05_14_0020_62_02_00 = M-Mas eu não esperava que fosse tão puxado.|Aliás, o que é uma bebida muscular...?!
+EVENT_02_05_14_0020_62_03 = Para emagrecer, parece que dá mais resultado treinar|a parte de baixo do corpo, que tem mais músculos que a de cima... É o que dizem.
+EVENT_02_05_14_0020_62_03_00 = Dizem que é porque mais força acelera o metabolismo...|Só que eu nem quero emagrecer, sabe?
+EVENT_02_05_14_0020_62_04 = Entre os <ruby=Wizards>Magos</ruby>, sei que tenho lá minha competência...|Mas, quando se trata de agachamento, a história é outra.
+EVENT_02_05_14_0020_62_05 = O jeito de dobrar os joelhos, de balançar os braços, de baixar o quadril...|Isso parece ter uma profundidade e tanto.
+EVENT_02_05_14_0020_62_06 = Todo Mestre precisa de um “body make” bem “creative”,|então entrei em “action” no modo “aggressive”...
+EVENT_02_05_14_0020_62_06_00 = Mas isto... é “crazy” demais.|Quantos “commits” faltam para ele dar o “agree”...?
+EVENT_02_05_14_0020_62_07 = Disseram que era só chegar sem compromisso. Entrei e vi um inferno daqueles.|... Não, ainda tô no meio do inferno!
+EVENT_02_05_14_0020_62_07_00 = São dez séries de mil repetições, sem descanso no meio...|Será que eu vou morrer aqui?
+EVENT_02_05_14_0020_62_08 = Hi, hi, fuuu!|Hi, hi, fuuuuu!|Isto! É! De matar! Né?!
+EVENT_02_05_14_0020_62_09 = Minha gordura! Tá! Queimando! Sem parar!|Pelo menos! É o que eu! Sinto!|E você! Também! Não quer! Vir?!
+EVENT_02_05_14_0020_62_10 = Agachamentos que movem o corpo num mundo virtual...|Que coisa mais filosófica.
+EVENT_02_05_14_0020_62_10_00 = Este ato tem valor? E, afinal, o que é um ato de valor?|Eis um treino de pensamento filosófico!
+EVENT_02_05_22_0010 = Ei, ei, você aí! Tá andando por aí com uma baita cara de quem quer alguma coisa.|Aconteceu algo?
+EVENT_02_05_22_0040 = Quero informações sobre o inimigo.<Voice=SC_PLYR_EVENT_02_05_22_0040_A>|Estou com fome.<Voice=SC_PLYR_EVENT_02_05_22_0040_B>|Nada em especial.<Voice=SC_PLYR_EVENT_02_05_22_0040_C>
+EVENT_02_05_23_0010 = Uooh! Informação sobre o inimigo em vez de comida, é?|Isso é que é <honorific m=Mestre f=Mestra> de respeito!|Gostei de você!
+EVENT_02_05_24_0010 = Nooossa! Comida em vez de informação?!|Procurar comida num mundo virtual... Você é gourmet, é?|... De todo jeito, gostei de você!
+EVENT_02_05_25_0010 = Hããã? Vem falar comigo e não é nada?!|Você tem uns parafusos a menos, hein?|... Gostei dessa loucura!
+EVENT_02_05_26_0010 = Seu adversário é aquele velhote, né?|Outro dia ele olhava a comida e resmungava que “a culinária do meu país é pobre”...
+EVENT_02_05_26_0020 = Você tem cara de quem é exigente com comida.|Como cozinheiro da SE.RA.PH, mal posso esperar pra mostrar do que sou capaz!
+EVENT_02_05_26_0030 = Sou um dos raros NPCs com nome próprio desta igreja.|Me chamam de <color=RED>Chef Yamahara</color>.|Quando der vontade, fala comigo de novo!
+EVENT_02_05_27_0010 = Sou um dos raros NPCs com nome próprio desta igreja.|Me chamam de <color=RED>Chef Yamahara</color>.
+EVENT_02_05_27_0020 = Enquanto você não perder e sair da disputa,|vou te servir uns pratos do outro mundo,|com o definitivo e o supremo misturados.
+EVENT_02_05_27_0030 = Bom, isso não tem nada, mas nada mesmo,|a ver com o andamento da Guerra do Santo Graal.|Mas, quando der vontade, fala comigo!
+EVENT_02_05_28_0010 = Hum. Então aquele é o guardião deste andar.|Que coisa ondulante mais interessante.
+EVENT_02_05_28_0010_00 = <center>Alma aventureira que desafias os sete mares, que bom que vieste.|<center>Eu sou quem guarda o 2º Mar Lunar...
+EVENT_02_05_28_0010_01 = <center>Se desejas a prova de que aqui chegaste,|<center>mata-me, supera-me e segue adiante.
+EVENT_02_05_28_0010_02 = Hum. Pelo visto, sem derrotá-lo não obteremos a segunda chave.|... E então? Vamos à luta?
+EVENT_02_05_28_0011 = Hoh. Quantos tentáculos se contorcendo.|Parece que aquele é o chefe deste andar.
+EVENT_02_05_28_0011_00 = Sem derrotá-lo, não vamos obter a segunda chave.|E então, <honorific m=Mestre f=Mestra>? Atacamos agora mesmo?
+EVENT_02_05_28_0011_01 = Acaba com ele, Archer!<Voice=SC_PLYR_EVENT_02_05_28_0011_01_A>|... Vou me preparar um pouco mais.<Voice=SC_PLYR_EVENT_02_05_28_0011_01_B>
+EVENT_02_05_28_0012 = Eca! Que coisa mais sinistra, toda se contorcendo...|Será que é o chefe desta Arena?
+EVENT_02_05_28_0012_02 = <ruby=Mestre>Meu amo</ruby>, pelo visto, sem derrotar esse troço a gente não pega a segunda chave.|E aí? Vamos dar uma surra nele agora mesmo?
+EVENT_02_05_28_0030 = Acaba com ele, Saber!<Voice=SC_PLYR_EVENT_02_05_28_0030_A>|... Vou me preparar um pouco mais.<Voice=SC_PLYR_EVENT_02_05_28_0030_B>
+EVENT_02_05_28_0032 = Dá uma surra nele, Caster!<Voice=SC_PLYR_EVENT_02_05_28_0032_A>|... Vou me preparar um pouco mais.<Voice=SC_PLYR_EVENT_02_05_28_0032_B>
+EVENT_02_05_29_0010 = <center>Muito bem. Então, no abraço de minhas mãos e meus pés,|<center>entrega-te a um belo sono!
+EVENT_02_05_30_0010 = Hum, entendo. Então voltemos aqui|quando terminarmos os preparativos para a luta.
+EVENT_02_05_30_0010_01 = Maestro, sem derrotar aquela coisa ondulante, não obteremos a segunda chave.|... E então? Vamos à luta?
+EVENT_02_05_30_0010_02 = Acaba com ele, Saber!<Voice=SC_PLYR_EVENT_02_05_30_0010_0_A>|... Vou me preparar um pouco mais.<Voice=SC_PLYR_EVENT_02_05_30_0010_0_B>
+EVENT_02_05_30_0011 = Entendo.|Então, assim que terminarmos os preparativos, voltamos para cá.
+EVENT_02_05_30_0011_01 = Aquele inimigo cheio de pernas é o chefe do andar. Sem derrotá-lo, não vamos obter a segunda chave.|E então, <honorific m=Mestre f=Mestra>? Atacamos já?
+EVENT_02_05_30_0011_02 = Acaba com ele, Archer!<Voice=SC_PLYR_EVENT_02_05_30_0011_02_A>|... Vou me preparar um pouco mais.<Voice=SC_PLYR_EVENT_02_05_30_0011_02_B>
+EVENT_02_05_30_0012 = Entendi.|Então, quando tudo estiver pronto, a gente volta pra cá!
+EVENT_02_05_30_0012_01 = Parece que, sem derrotar aquela coisa sinistra que fica se contorcendo, a gente não pega a segunda chave.|E aí, meu amo? Vamos dar uma surra nele já?
+EVENT_02_05_30_0012_02 = Dá uma surra nele, Caster!<Voice=SC_PLYR_EVENT_02_05_30_0012_02_A>|... Vou me preparar um pouco mais.<Voice=SC_PLYR_EVENT_02_05_30_0012_02_B>
+EVENT_02_05_31_0010 = Com isto, conquistamos o direito de disputar a Batalha Decisiva.|Muito bem, Maestro.
+EVENT_02_05_31_0011 = Muito bem, <honorific m=Mestre f=Mestra>.|Com isto, conquistamos o direito de disputar a Batalha Decisiva.
+EVENT_02_05_31_0012 = Conseguimos!|Com isso, mais uma vez a gente chega à Batalha Decisiva sem problemas!
+EVENT_02_05_31_0020 = Agora só falta reunir informações|e desvendar o Nome Verdadeiro do homem de verde!
+EVENT_02_05_31_0021 = Agora é só reunir informações e desvendar o Nome Verdadeiro do inimigo|para completar os preparativos da Batalha Decisiva.
+EVENT_02_05_31_0022 = Agora é só juntar informações e descobrir o Nome Verdadeiro do inimigo|pra ficar tudo pronto pra Batalha Decisiva.|Falta pouco, né, meu amo? ♡
+EVENT_02_05_32_0010 = Não há mais veneno com que se preocupar.|Podemos explorar a Arena em paz.
+EVENT_02_05_32_0011 = Já temos a chave,|mas ainda podemos continuar explorando a Arena.
+EVENT_02_05_32_0012 = Não tem mais veneno pra preocupar a gente.|Vamos explorar a Arena à vontade!
+EVENT_02_05_32_0020 = Que tal darmos mais uma volta pelo andar|para ver se não deixamos algum tesouro para trás?
+EVENT_02_05_32_0021 = O veneno pode ter nos distraído e algo talvez tenha passado despercebido.|Explore até se dar por <honorific m=satisfeito f=satisfeita>.
+EVENT_02_05_32_0022 = Subir de nível, caçar tesouros, completar o mapa...|Só não vai deixar nada pra se arrepender depois, tá?
+EVENT_02_05_34_0010 = Umu. Eu também estava querendo tirar a poeira dos meus trajes.
+EVENT_02_05_34_0011 = Certo. Hoje também andamos bastante.|Vamos descansar no My Room.
+EVENT_02_05_34_0012 = Então, por hoje a gente para por aqui.|Vamos voando pro nosso ninho de amor!
+EVENT_02_05_36_0010 = ... Aquele era o velho cavaleiro?
+EVENT_02_05_36_0011 = Aquele... parece ser o velho cavaleiro.
+EVENT_02_05_36_0012 = Aquelas costas...
+EVENT_02_05_36_0020 = Será que ele tem algo a fazer na capela...?
+EVENT_02_05_36_0021 = ... Será que tem algo a fazer na capela?
+EVENT_02_05_36_0022 = Será que o vovô <color=BLUE>Sir Dan</color> tem alguma coisa pra fazer na capela?
+EVENT_02_05_37_0010 = Maestro.|Não me digas que já vais voltar ao My Room?
+EVENT_02_05_37_0011 = Espere, <honorific m=Mestre f=Mestra>.|Por acaso vai voltar ao My Room?
+EVENT_02_05_37_0012 = Meu amo, já vai voltar pro My Room?
+EVENT_02_05_37_0020 = Vi o velho cavaleiro entrar na capela.|Que tal darmos uma espiada lá antes de voltar ao My Room?
+EVENT_02_05_37_0021 = Vi o velho cavaleiro entrar na capela.|Que tal dar uma olhada lá antes de voltar ao My Room?
+EVENT_02_05_37_0022 = Vi o vovô entrar na capela.|Que tal a gente dar uma espiadinha?
+EVENT_02_05_38_0010 = Vi o velho cavaleiro entrar na capela.|Que tal darmos uma espiada lá antes de voltar ao My Room?
+EVENT_02_05_38_0011 = Vi o velho cavaleiro entrar na capela.|Que tal dar uma olhada lá antes de voltar ao My Room?
+EVENT_02_05_38_0012 = Vi o vovô entrar na capela.|Que tal a gente dar uma espiadinha?
+EVENT_02_05_39_0010 = A porta da capela vive fechada, mas hoje está aberta...|Estranho, não acha?
+EVENT_02_05_39_0020 = Era <color=BLUE>Sir Dan</color> o nome, né?|Parece que aquele velhote de barba branca|pediu ao <color=BLUE>Padre Kotomine</color> que abrisse a capela.
+EVENT_02_05_39_0030 = Dizem que ele quer rezar por alguém.|Não sei no que está pensando, mas é um velhote de muita fé, hein?
+EVENT_02_05_40_0010 = A porta da capela vive fechada, mas hoje está aberta...|Estranho, não acha?
+EVENT_02_05_40_0020 = Era <color=BLUE>Sir Dan</color> o nome, né?|Parece que aquele velhote de barba branca|pediu ao <color=BLUE>Padre Kotomine</color> que abrisse a capela.
+EVENT_02_05_40_0030 = Dizem que ele quer rezar por alguém.|Não sei no que está pensando, mas é um velhote de muita fé, hein?
+EVENT_02_05_41_0010 = Sigo aquele vulto até a capela e encontro <color=BLUE>Sir Dan</color> de pé diante do altar.<keywait>||O senhor de cabelos brancos reza em silêncio, com a cabeça baixa.
+EVENT_02_05_41_0020 = ... É você?
+EVENT_02_05_41_0030 = Peço desculpas por ontem.|Em meio ao infortúnio, foi uma sorte que o ferimento não tenha posto sua vida em risco.
+EVENT_02_05_41_0040 = Velho cavaleiro.|Não aprovo teu Servo,|mas o que fizeste ontem tocou meu coração.
+EVENT_02_05_41_0041 = Quanto a isso, tem minha gratidão, Mestre do <color=BLUE>Archer</color>.|Mas permita uma pergunta.|Por que nos ajudou, se somos inimigos?
+EVENT_02_05_41_0041_00 = E ainda por cima usando um Selo de Comando,|sendo que só existem três.
+EVENT_02_05_41_0042 = Ééé... Hã...|É que, assim, eu acho legal ajudar os outros, mas...
+EVENT_02_05_41_0050 = A ponto de usar um Selo de Comando...|Isso eu não consigo compreender bem.
+EVENT_02_05_41_0052 = Usar um Selo de Comando, assim...|É bem impressionante, né...?
+EVENT_02_05_41_0052_00 = <color=BLUE><servant_rank></color> está toda acanhada, sem a língua solta de sempre.<keywait>||Pelo visto, até ela se intimida com certas pessoas. De fato, há algo de majestoso nas costas de <color=BLUE>Sir Dan</color>, que reza diante do altar.
+EVENT_02_05_41_0060 = É verdade. Os Selos de Comando são limitados.|Usar um deles em favor do inimigo é estranho...|É natural pensar assim.
+EVENT_02_05_41_0070 = Entrei nesta luta, em parte, por um pedido expresso de Sua Majestade, a rainha, mas...
+EVENT_02_05_41_0080 = para mim, esta é a primeira luta pessoal em muito tempo.|Não... a primeira de toda a minha vida.
+EVENT_02_05_41_0090 = Se fosse uma missão militar, eu teria aprovado a conduta do <color=BLUE>Archer</color>.|Infelizmente, hoje sou um cavaleiro.
+EVENT_02_05_41_0100 = Ao ver você na enfermaria, a imagem da minha esposa me veio à mente.|Perguntei-me se esta situação a deixaria feliz.
+EVENT_02_05_41_0100_00 = O senhor é casado...?<Voice=SC_PLYR_EVENT_02_05_41_0100_00_A>|O senhor pensou nisso...<Voice=SC_PLYR_EVENT_02_05_41_0100_00_B>
+EVENT_02_05_41_0120 = É só história antiga de um velho.|Hoje já esqueci seu rosto e sua voz.|Nem mesmo seus traços consigo recordar.
+EVENT_02_05_41_0130 = ... Nada mais natural.|Vivi como militar e fui fiel à disciplina.
+EVENT_02_05_41_0140 = Dia após dia, eu pensava em matar pessoas.|Não no porquê, mas em como matar.|Frio e cruel, como cabe a um atirador de elite.
+EVENT_02_05_41_0150 = Não, nem cruel eu era.|Para mim, aquilo era o normal.|Matar <ruby=presas>pessoas</ruby> era o esperado.
 EVENT_02_05_41_0160 = Era como um tigre ou um leão na natureza.|Era como uma fera.
-EVENT_02_05_41_0170 =
-EVENT_02_05_41_0180 =
-EVENT_02_05_41_0190 =
-EVENT_02_05_41_0200 =
-EVENT_02_05_41_0210 =
-EVENT_02_05_41_0220 =
-EVENT_02_05_41_0230 =
-EVENT_02_05_41_0240 =
-EVENT_02_05_41_0250 =
-EVENT_02_05_41_0260 =
-EVENT_02_05_41_0270 =
-EVENT_02_05_41_0280 =
-EVENT_02_05_41_0290 =
-EVENT_02_05_41_0300 =
-EVENT_02_05_41_0310 =
-EVENT_02_05_41_0311 =
-EVENT_02_05_41_0312 =
-EVENT_02_05_41_0320 =
-EVENT_02_05_41_0330 =
-EVENT_02_05_41_0340 =
-EVENT_02_05_42_0010 =
-EVENT_02_05_43_0010 =
-EVENT_02_05_43_0011 =
-EVENT_02_05_43_0012 =
-EVENT_02_05_43_0020 =
-EVENT_02_05_43_0021 =
-EVENT_02_05_43_0022 =
-EVENT_02_05_43_0030 =
-EVENT_02_05_43_0040 =
-EVENT_02_05_43_0050 =
-EVENT_02_05_43_0051 =
-EVENT_02_05_43_0052 =
-EVENT_02_05_43_0060 =
-EVENT_02_05_43_0061 =
-EVENT_02_05_43_0062 =
-EVENT_02_05_43_0070 =
+EVENT_02_05_41_0170 = Ali não havia espaço para minha <ruby=felicidade>vida</ruby> como <ruby=ser humano>indivíduo</ruby>.|Nem para <color=BLUE>Anne</color>... para a minha própria esposa.
+EVENT_02_05_41_0180 = Escuto o monólogo de <color=BLUE>Sir Dan</color>.<keywait>||Daquelas costas largas transparecem o orgulho e o remorso|de um velho cavaleiro que se lançou a inúmeras batalhas.
+EVENT_02_05_41_0190 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Tome cuidado você também.|Todo desfecho não passa de um produto do processo.
+EVENT_02_05_41_0200 = O arrependimento é como uma flor que brota nos sulcos da estrada.|No rastro por onde se andou, dá seus frutos murchos à vista de todos.
+EVENT_02_05_41_0210 = Por isso, só os atos dos quais não nos envergonhamos|são a chave que nos liberta das aflições deixadas para trás.
+EVENT_02_05_41_0220 = De um processo que parece ter sido um erro, nada pode nascer.<keywait>||É adiante de um percurso do qual se tem orgulho|que está o caminho para alcançar o Santo Graal.|... Será isso?
+EVENT_02_05_41_0230 = ... E quanto a mim?<keywait>||Não é que eu ache um erro|ter entrado na Guerra do Santo Graal.|O problema vem antes disso.<keywait>||Para começo de conversa, não tenho motivo nem objetivo para lutar aqui.|O que me faz hesitar é a própria luta.
+EVENT_02_05_41_0240 = Desde o <ruby=momento>instante</ruby> em que nasci, estava decidido que eu seria militar.|Não me foi dado hesitar nem me atormentar.
+EVENT_02_05_41_0250 = Poder decidir o próprio destino é algo precioso.|A angústia e a hesitação não são coisas ruins.
+EVENT_02_05_41_0260 = O motivo e o objetivo um dia aparecem.|Como aconteceu comigo.
+EVENT_02_05_41_0270 = ... Naquela manhã, eu disse que você não servia nem de espantalho.|Peço desculpas.
+EVENT_02_05_41_0280 = Não é bem uma reparação, mas, como cabe a um velho soldado,|deixe-me dar um conselho a quem acaba de se alistar.
+EVENT_02_05_41_0290 = Não há mal em ter dúvidas.|Mas não se pode duvidar no meio da Batalha Decisiva.|Não se pode poupar as próprias forças.
+EVENT_02_05_41_0300 = Lute sempre com tudo o que tem.|Do contrário, o amanhã em que poderia ter dúvidas nunca virá.
+EVENT_02_05_41_0310 = Hoh. Um conselho ao inimigo?|Velho cavaleiro, cedes a vitória a quem é jovem e tem um futuro?
+EVENT_02_05_41_0311 = Heh. As palavras de ouro de um guerreiro de mil batalhas.|Se dá conselhos ao inimigo, é porque também cede a vitória?
+EVENT_02_05_41_0312 = Hã, se desse, em vez de um conselho,|eu queria que o senhor se aposentasse aqui mesmo...|... Não dá?
+EVENT_02_05_41_0320 = Hahaha.|É claro que pretendo vencer vocês.|Mas não quero uma vitória fácil.
+EVENT_02_05_41_0330 = Pode rir e tomar isto por resmungos de um velho.|Eu não via necessidade de trocar palavras com o inimigo.|... Parece que de fato envelheci.
+EVENT_02_05_41_0340 = Que seja uma boa luta, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Para que nada turve seus olhos,|também lutarei de modo a não me envergonhar.
+EVENT_02_05_42_0010 = Que seja uma boa luta, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Para que nada turve seus olhos,|também lutarei de modo a não me envergonhar.
+EVENT_02_05_43_0010 = Histórias antigas de um velho...|Esse tipo de conversa costuma enfastiar, mas eu não desgosto.
+EVENT_02_05_43_0011 = As palavras daquele velho Mestre foram cheias de sabedoria.|O que se apoia na experiência convence de outro jeito.
+EVENT_02_05_43_0012 = Ele respeita o adversário e ainda dá conselhos...|Mesmo sendo inimigo, é admirável.
+EVENT_02_05_43_0020 = É que essas histórias têm uma sabedoria|que só quem já viveu muitos anos sabe transmitir.
+EVENT_02_05_43_0021 = Se achou que podem ajudar, vale guardá-las no coração.
+EVENT_02_05_43_0022 = Gente que já passou do ponto contando as próprias façanhas|costuma ser um porre, só pensa em si.|Mas o vovô disse coisas boas, né?
+EVENT_02_05_43_0030 = <color=BLUE>Sir Dan</color> disse que não há mal em ter dúvidas.<keywait>||Para mim, que duvido até de lutar na Guerra do Santo Graal, são palavras que me amparam.
+EVENT_02_05_43_0040 = E ele disse mais uma coisa.<keywait>||Que não poupasse minhas forças, que lutasse sempre com tudo.<keywait>||Essas palavras me fazem pensar mais uma vez. De que modo devo encarar esta luta?
+EVENT_02_05_43_0050 = Essa cara pensativa não te cai mal, <ruby=Mestre>Maestro</ruby>.|É sempre bom refletir, seja no que for.|Pensa a fundo e tira daí a força para seguir em frente.
+EVENT_02_05_43_0051 = Heh. Será que só aumentei a confusão?|Mas o caminho é algo que cada um encontra por si.|Pense bem antes de chegar à resposta.
+EVENT_02_05_43_0052 = O que foi, <ruby=Mestre>meu amo</ruby>?|Com essa cara tão séria...
+EVENT_02_05_43_0060 = Na verdade, eu também estou pensando.|Que relação deve haver entre um Servo e um Mestre?
+EVENT_02_05_43_0061 = ... E eu também talvez precise|pensar nisso mais uma vez.
+EVENT_02_05_43_0062 = Meu amo já tá se esforçando bastante e crescendo também.|Nisso pode ter confiança, tá?
+EVENT_02_05_43_0070 = O Servo é o forte. Já o Mestre é quem não tem poder.|Como Espírito Heroico, de que modo hei de guiar-te, Maestro...?
 EVENT_02_05_43_0071 =
-EVENT_02_05_43_0071_00 =
-EVENT_02_05_43_0072 =
-EVENT_02_05_43_0080 =
-EVENT_02_05_43_0082 =
-EVENT_02_05_43_0090 =
-EVENT_02_05_43_0091 =
-EVENT_02_05_43_0092 =
-EVENT_02_05_43_0100 =
-EVENT_02_05_43_0101 =
-EVENT_02_05_43_0102 =
-EVENT_02_05_44_0010 =
-EVENT_02_05_44_0011 =
-EVENT_02_05_44_0012 =
-EVENT_02_05_44_0020 =
-EVENT_02_05_44_0021 =
-EVENT_02_05_44_0022 =
-EVENT_02_05_45_0010 =
-EVENT_02_05_45_0011 =
-EVENT_02_05_45_0012 =
-EVENT_02_05_46_0010 =
-EVENT_02_05_46_0011 =
-EVENT_02_05_46_0012 =
-EVENT_02_05_46_0020 =
-EVENT_02_05_46_0021 =
-EVENT_02_05_46_0022 =
+EVENT_02_05_43_0071_00 = A resposta não parece que virá tão cedo,|mas vou procurá-la nas próximas batalhas.
+EVENT_02_05_43_0072 = Já falei ontem à noite, mas o <ruby=Mestre>meu amo</ruby> é tipo um bebê.|Por enquanto, basta me mandar o poder do amor.
+EVENT_02_05_43_0080 = Ainda não tenho a resposta.|Mas algo há de se revelar em meio às batalhas.
+EVENT_02_05_43_0082 = Deixa que eu derrubo os inimigos no caminho.|Meu amo não precisa pensar em mais nada, é só relaxar, tá?
+EVENT_02_05_43_0090 = ... Bem, basta de conversa complicada.|Que tal irmos ao leito por esta noite?
+EVENT_02_05_43_0091 = ... Bom, acho que já chega de reflexão.|Que tal descansar por hoje?
+EVENT_02_05_43_0092 = Bom! Já tá quase na hora da mamad...|quer dizer, na hora de nanar.|Vamos parar por aqui hoje?
+EVENT_02_05_43_0100 = Ir ao leito<Voice=SC_PLYR_EVENT_02_05_43_0100_A>|Ainda não<Voice=SC_PLYR_EVENT_02_05_43_0100_B>
+EVENT_02_05_43_0101 = Descansar<Voice=SC_PLYR_EVENT_02_05_43_0101_A>|Ficar mais um pouco de pé<Voice=SC_PLYR_EVENT_02_05_43_0101_B>
+EVENT_02_05_43_0102 = Parar por aqui<Voice=SC_PLYR_EVENT_02_05_43_0102_A>|Ainda não é hora de nanar<Voice=SC_PLYR_EVENT_02_05_43_0102_B>
+EVENT_02_05_44_0010 = Umu.|Amanhã é o sexto dia do <ruby=Moratorium>período de preparação</ruby>,|o último antes da Batalha Decisiva.
+EVENT_02_05_44_0011 = Certo.|Amanhã é o sexto dia do <ruby=Moratorium>período de preparação</ruby>,|o último antes da Batalha Decisiva.
+EVENT_02_05_44_0012 = Então, por hoje a gente encerra aqui.|Amanhã é o sexto dia do <ruby=Moratorium>período de preparação</ruby>,|o último antes da Batalha Decisiva.
+EVENT_02_05_44_0020 = Por esta noite, descansa o corpo com calma e prepara-te para amanhã.
+EVENT_02_05_44_0021 = Ainda temos coisas a fazer.|Para não desperdiçar o tempo que resta, descanse bem e prepare-se para amanhã.
+EVENT_02_05_44_0022 = Descansa bem o corpo esta noite|e se prepara pra amanhã, tá?
+EVENT_02_05_45_0010 = Está bem.|Então, quando fores ao leito, fala comigo mais uma vez.
+EVENT_02_05_45_0011 = Francamente. Não exagere, está bem?|Quando for descansar, é só falar comigo de novo.
+EVENT_02_05_45_0012 = Hihihi, entendi.|Então, quando for hora de nanar, fala comigo de novo.
+EVENT_02_05_46_0010 = O que foi, <ruby=Mestre>Maestro</ruby>?|Já vais ao leito por esta noite?
+EVENT_02_05_46_0011 = O que foi, <honorific m=Mestre f=Mestra>?|Vai descansar por hoje?
+EVENT_02_05_46_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Já é hora de nanar?|Vamos parar por aqui hoje?
+EVENT_02_05_46_0020 = Ir ao leito<Voice=SC_PLYR_EVENT_02_05_46_0020_A>|Ainda não<Voice=SC_PLYR_EVENT_02_05_46_0020_B>
+EVENT_02_05_46_0021 = Descansar<Voice=SC_PLYR_EVENT_02_05_46_0021_A>|Pensar mais um pouco<Voice=SC_PLYR_EVENT_02_05_46_0021_B>
+EVENT_02_05_46_0022 = Parar por aqui<Voice=SC_PLYR_EVENT_02_05_46_0022_A>|Ainda não é hora de nanar<Voice=SC_PLYR_EVENT_02_05_46_0022_B>

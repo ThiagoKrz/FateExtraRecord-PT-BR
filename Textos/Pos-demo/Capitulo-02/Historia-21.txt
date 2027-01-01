@@ -1,25 +1,25 @@
-EVENT_02_21_01_0010 =
-EVENT_02_21_01_0020 =
-EVENT_02_21_01_0030 =
-EVENT_02_21_01_0040 =
-EVENT_02_21_01_0050 =
-EVENT_02_21_01_0060 =
-EVENT_02_21_01_0070 =
-EVENT_02_21_01_0080 =
-EVENT_02_21_01_0090 =
-EVENT_02_21_01_0100 =
-EVENT_02_21_01_0110 =
-EVENT_02_21_01_0120 =
-EVENT_02_21_01_0130 =
-EVENT_02_21_02_0010 =
-EVENT_02_21_02_0020 =
-EVENT_02_21_02_0030 =
-EVENT_02_21_03_0010 =
-EVENT_02_21_03_0020 =
-EVENT_02_21_03_0030 =
-EVENT_02_21_04_0010 =
-EVENT_02_21_04_0020 =
-EVENT_02_21_04_0030 =
-EVENT_02_21_04_0040 =
-EVENT_02_21_05_0010 =
-EVENT_02_21_05_0020 =
+EVENT_02_21_01_0010 = Boas-vindas.|O ar da SE.RA.PH inteira mudou...|Então a primeira rodada terminou.
+EVENT_02_21_01_0020 = Mesmo daqui, ouço muitas vozes.
+EVENT_02_21_01_0030 = Há quem festeje a vitória. Há quem chore os derrotados.|E também... deixe-me ver. Há quem estranhe os vencedores, talvez.
+EVENT_02_21_01_0040 = É cruel que metade suma a cada duelo,|mas, se o <ruby=regra>ritual</ruby> é esse, não há o que fazer.
+EVENT_02_21_01_0050 = Os Mestres devem ter entrado nisso já sabendo.|Embora não pareça ser o seu caso.
+EVENT_02_21_01_0060 = Seja como for, você sobreviveu porque foi melhor que seu adversário.
+EVENT_02_21_01_0070 = Em condições normais, isso mereceria ao menos uma palavra de elogio.|Mas...
+EVENT_02_21_01_0080 = o clima não é de comemoração.|Se eu disser “parabéns” com você nesse abatimento,|acho que me guardará rancor até a hora da morte.
+EVENT_02_21_01_0090 = Até <color=BLUE>Lewis</color> me disse isso.<keywait>||Minha cara ainda deve estar péssima. No My Room, tudo bem,|mas, fora dele, eu me esforçava para não deixar transparecer...
+EVENT_02_21_01_0100 = Só que eu não imaginava que <color=BLUE>Lewis</color> mudasse|o que diz conforme a cara da pessoa.<keywait>||Ela não deixa transparecer, mas parece se importar|um pouco com meu estado emocional.
+EVENT_02_21_01_0110 = Sim. Você é parte importante da minha clientela.|Enquanto continuar na disputa, tem utilidade.|Vou tratar com cuidado, para não quebrar.
+EVENT_02_21_01_0120 = Pelo visto, foi uma vitória por pouco.|Sem memória e sem formação em magia,|sabe por que sobreviveu?
+EVENT_02_21_01_0130 = Graças ao meu Servo.<Voice=SC_PLYR_EVENT_02_21_01_0130_A>|Graças a mim.<Voice=SC_PLYR_EVENT_02_21_01_0130_B>|Graças a você, Lewis.<Voice=SC_PLYR_EVENT_02_21_01_0130_C>
+EVENT_02_21_02_0010 = É claro que foi graças ao meu Servo.<keywait>||Não entendo nada do ofício de <ruby=Wizard>Mago</ruby>.|Só sobrevivi porque tinha a força de <color=BLUE><servant_rank></color>.
+EVENT_02_21_02_0020 = É verdade. Seu Servo ainda não estava em plena forma.|No fim, isso deve ter ajudado.
+EVENT_02_21_02_0030 = Justo no momento mais fraco, pegou o adversário mais complicado.|Um começo realmente promissor.|O que você tem de forte é essa sorte e o seu jeito de ser.
+EVENT_02_21_03_0010 = Graças a mim... Será que posso dizer isso...?<keywait>||O duelo com <color=BLUE>Shinji</color> foi assustador, mas nunca me concentrei tanto em nada.<keywait>||E o fato é que, enquanto dava instruções a <color=BLUE><servant_rank></color> sem pensar em mais nada, senti que estava funcionando...
+EVENT_02_21_03_0020 = Você se tem em alta conta, hein?|... Não, acho que o certo é dizer que sabe se avaliar.
+EVENT_02_21_03_0030 = Penso o mesmo, mas, no seu caso,|acho que não ter consciência disso é uma vantagem.
+EVENT_02_21_04_0010 = O empenho de <color=BLUE><servant_rank></color>, o descuido de <color=BLUE>Shinji</color>, que me subestimou,|e meu discernimento, que errou o menos possível.<keywait>||Sobrevivi por um acúmulo de coisas,|mas o maior mérito é da ajuda de <color=BLUE>Lewis</color>.|Sem o Reflexo da Alma dela, eu não teria vencido <color=BLUE>Shinji</color>.
+EVENT_02_21_04_0020 = Eu só fiz um pequeno ajuste.|Quem lutou foi você. Passou da primeira rodada porque não fugiu.
+EVENT_02_21_04_0030 = Mesmo sem mim, alguma outra coisa teria ajudado você.|Foi por acaso. Puro acaso.
+EVENT_02_21_04_0040 = Bem, é verdade que, aqui, sou a melhor técnica e a maior aliada.
+EVENT_02_21_05_0010 = Chega de conversa fiada.|Depois do duelo, seus bolsos devem estar cheios, não?
+EVENT_02_21_05_0020 = Aqui, ao menos, permita-se um luxo|e gaste à vontade.
