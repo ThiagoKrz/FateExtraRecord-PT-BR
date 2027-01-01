@@ -62,30 +62,30 @@ SCENE_00_0150_0020 = Assim, assim, assim, aqui a gente faz isso... e pronto!
 SCENE_00_0150_0030 = Então a porta desaparece sem deixar vestígio.|Como num passe de mágica.
 SCENE_00_0150_0040 = Serviço feito!
 SCENE_00_0150_0050 = Pronto, agora não precisa mais se preocupar.
-SCENE_00_0160_0010 = Umu! À beira da morte, conhece o medo
+SCENE_00_0160_0010 = Umu! À beira da morte, acolhes o medo.
 SCENE_00_0160_0012 = Ô alminha aí! Pooooode ir parando!|Um momento! Um momentooo!
-SCENE_00_0160_0020 = e, mesmo assim, engole o medo e luta!
+SCENE_00_0160_0020 = E, ainda assim, o engoles e continuas a lutar!
 SCENE_00_0160_0022 = Quem você é, de onde veio... não faço a menor ideia.|Mas esse grito de dor, essa determinação...
-SCENE_00_0160_0030 = Esplêndido! Belas palavras,
+SCENE_00_0160_0030 = Esplêndido! Muito bem dito...
 SCENE_00_0160_0032 = Os outros deuses podem até não ter ouvido,|mas as orelhas da minha pessoa fizeram: "Pliiim!" E eu apareci!"
-SCENE_00_0160_0040 = ó desconhecido à beira do caminho!
+SCENE_00_0160_0040 = Ó desconhecido à beira do caminho.
 SCENE_00_0160_0042 = Que Uka no Mitama no Kami seja testemunha!|Ainda é cedo demais pra mandar essa pessoa pro mundo dos mortos!
-SCENE_00_0160_0050 = Ainda que o mundo faça ouvidos moucos a esse desejo,
+SCENE_00_0160_0050 = Ainda que o mundo ignore esse teu desejo...
 SCENE_00_0160_0052 = Com uma alma tão linda assim, só pode ser uma pessoa maravilhosa!
-SCENE_00_0160_0060 = a mim ele tocou profundamente!
+SCENE_00_0160_0060 = Esta que vos contempla certamente se comoveu com ele!
 SCENE_00_0160_0062 = Então, dá essa alminha aqui pra minha pessoa, vai? ♪
-SCENE_00_0160_0070 = Cerre os punhos! Erga o rosto!
+SCENE_00_0160_0070 = Cerra os punhos! Erga a cabeça!
 SCENE_00_0160_0072 = Com pedido ou sem pedido, a entrega é expressa!
-SCENE_00_0160_0080 = Sua sorte ainda não se esgotou!
+SCENE_00_0160_0080 = Teu destino ainda não chegou ao fim!
 SCENE_00_0160_0082 = Direto do mausoléu do Imperador Amarelo,|a esposa ideal, versão raposa! Seu delivery acaba de chegar!
-SCENE_00_0160_0090 = Pois seu destino
+SCENE_00_0160_0090 = Pois esse teu destino...
 SCENE_00_0160_0092 = Oh, será que te assustei um pouquinho?
-SCENE_00_0160_0100 = começa agora!
+SCENE_00_0160_0100 = Começa agora!
 SCENE_00_0160_0102 = Eh, então... seria você o meu amo... É isso mesmo, né?
 SCENE_00_0160_0102_01 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0102_01_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
 SCENE_00_0160_0102_02 = Oba, contrato fechado!|Conto com você, <ruby=Mestre>meu amo</ruby>! ♥
-SCENE_00_0160_0110 = Pergunto...
+SCENE_00_0160_0110 = Eu lhe pergunto...
 SCENE_00_0160_0111_01 = ... Que piada de mau gosto.
 SCENE_00_0160_0111_02 = Eu estava torcendo para não ser invocado por acidente,
 SCENE_00_0160_0111_03 = e no fim foi tudo em vão.
@@ -95,27 +95,27 @@ SCENE_00_0160_0111_06 = Vim em resposta à voz que me escolheu.
 SCENE_00_0160_0111_07 = Cadê o imbecil que decidiu|invocar um pé-rapado que nem eu?
 SCENE_00_0160_0111_08 = Hum. Custa admitir, mas a única pessoa aqui é você.
 SCENE_00_0160_0112 = Pois saiba que esta Tigr... digo, esta que vos fala
-SCENE_00_0160_0120 = É você <honorific m=o meu Mestre f=a minha Mestra>?
+SCENE_00_0160_0120 = És tu <honorific m=meu Mestre f=minha Mestra>?
 SCENE_00_0160_0120_01 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0120_01_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
-SCENE_00_0160_0120_02 = Heh. Poucas palavras, mas que bela resposta.
-SCENE_00_0160_0120_03 = Gostei de você. Por ora, relevarei a presunção de me invocar.
-SCENE_00_0160_0120_04 = Muito bem, abrirei uma exceção!
-SCENE_00_0160_0120_05 = Concedo-lhe a honra de ser <honorific m=meu Mestre f=minha Mestra>!
+SCENE_00_0160_0120_02 = Heh, poucas palavras, mas uma belíssima <ruby=voz>resposta</ruby>.
+SCENE_00_0160_0120_03 = Gostei de ti! Por ora, deixarei passar a arrogância de teres me invocado.
+SCENE_00_0160_0120_04 = Muito bem, farei uma exceção!
+SCENE_00_0160_0120_05 = Concedo-te a honra de seres meu <honorific m=meu Mestre f=minha Mestra>!
 SCENE_00_0160_0121 = Por via das dúvidas, vou confirmar.
 SCENE_00_0160_0122 = sempre sonhou em ser o Servo de alguém como você, <ruby=Mestre>meu amo</ruby>!
-SCENE_00_0160_0130 = Sou a mais sublime das espadas e o mais perfeito dos instrumentos!
+SCENE_00_0160_0130 = Esta que vos contempla é a mais sublime das espadas e o mais magnífico dos instrumentos!
 SCENE_00_0160_0131 = Você é <honorific m=meu Mestre f=minha Mestra>?
 SCENE_00_0160_0132 = Ah, é que as minhas habilidades são um pouco complicadas de serem usadas,|então talvez eu não agrade muito ao <ruby=Mestre>meu amo</ruby>...
-SCENE_00_0160_0140 = Até as Musas
+SCENE_00_0160_0140 = Diante da música que produzo...
 SCENE_00_0160_0141 = Sim<Voice=SC_PLYR_SCENE_00_0160_0102_01>
 SCENE_00_0160_0141_00 = ... Acho que sim<Voice=SC_PLYR_SCENE_00_0160_0120_02>
 SCENE_00_0160_0142 = Mas vou dar tudo de mim! Se não se importar, deixe isso comigo!
-SCENE_00_0160_0150 = hão de se curvar ao som da minha música.
+SCENE_00_0160_0150 = Até uma musa há de curvar a cabeça.
 SCENE_00_0160_0151 = Entendo. Não que eu pudesse recusar, mas...
 SCENE_00_0160_0160 = Tome as cordas, <honorific m=meu Mestre f=minha Mestra>.
 SCENE_00_0160_0161 = dei de cara com <honorific m=outro Mestre esquisito f=outra Mestra esquisita>.
-SCENE_00_0160_0170 = Mostre-me seu talento logo nesta primeira batalha!
+SCENE_00_0160_0170 = Mostra-me teu talento já nesta primeira batalha!
 SCENE_00_0160_0171 = Mas um contrato é um contrato. Vou lhe emprestar minha força.
 SCENE_00_0160_0181 = Há pouco, você não parava de gritar "por quê?".
 SCENE_00_0160_0191 = Pouca gente sabe responder à pergunta "quem sou eu?", mas...
