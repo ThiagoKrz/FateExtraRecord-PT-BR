@@ -1,305 +1,305 @@
-EVENT_04_05_02_0010 =
-EVENT_04_05_02_0011 =
-EVENT_04_05_02_0012 =
-EVENT_04_05_02_0020 =
-EVENT_04_05_02_0021 =
-EVENT_04_05_02_0022 =
-EVENT_04_05_03_0010 =
-EVENT_04_05_03_0011 =
-EVENT_04_05_03_0012 =
-EVENT_04_05_04_0010 =
+EVENT_04_05_02_0010 = Acordaste, Maestro?|Ainda estás com os olhos meio fechados...|Dormiste sem problemas esta noite?
+EVENT_04_05_02_0011 = Acordou, <honorific m=Mestre f=Mestra>?|Seus olhos ainda nem abriram direito...|Dormiu bem esta noite?
+EVENT_04_05_02_0012 = Acordou, <ruby=Mestre>meu amo</ruby>!|Mas ainda tá com uma carinha de sono...|Dormiu direitinho esta noite?
+EVENT_04_05_02_0020 = Como uma pedra.<Voice=SC_PLYR_EVENT_04_05_02_0020_A>|Não muito.<Voice=SC_PLYR_EVENT_04_05_02_0020_B>|E você, Saber?<Voice=SC_PLYR_EVENT_04_05_02_0020_C>
+EVENT_04_05_02_0021 = Como uma pedra.<Voice=SC_PLYR_EVENT_04_05_02_0021_A>|Não muito.<Voice=SC_PLYR_EVENT_04_05_02_0021_B>|E você, Archer?<Voice=SC_PLYR_EVENT_04_05_02_0021_C>
+EVENT_04_05_02_0022 = Como uma pedra.<Voice=SC_PLYR_EVENT_04_05_02_0022_A>|Não muito.<Voice=SC_PLYR_EVENT_04_05_02_0022_B>|E você, Caster?<Voice=SC_PLYR_EVENT_04_05_02_0022_C>
+EVENT_04_05_03_0010 = É mesmo? Então está bem.|Se fosses à Arena com a cabeça nos sonhos,|isso atrapalharia a luta.
+EVENT_04_05_03_0011 = É mesmo?|Se não teve nenhum sonho estranho, melhor assim.
+EVENT_04_05_03_0012 = Ah, eu sabia! Você até falou dormindo:|“Eu te amo, <color=BLUE><servant_rank></color>!”|... Mentirinha.
+EVENT_04_05_04_0010 = Hum? Isso é verdade?|Pois dormias com a boca escancarada,|mais aberta impossível...
 EVENT_04_05_04_0011 =
-EVENT_04_05_04_0012 =
-EVENT_04_05_05_0010 =
-EVENT_04_05_05_0010_00 =
-EVENT_04_05_05_0011 =
-EVENT_04_05_05_0012 =
-EVENT_04_05_05_0012_00 =
-EVENT_04_05_06_0010 =
-EVENT_04_05_06_0011 =
-EVENT_04_05_06_0012 =
-EVENT_04_05_08_0010 =
-EVENT_04_05_08_0011 =
-EVENT_04_05_08_0012 =
-EVENT_04_05_09_0010 =
-EVENT_04_05_09_0010_00 =
-EVENT_04_05_09_0010_01 =
-EVENT_04_05_09_0010_02 =
-EVENT_04_05_09_0010_03 =
-EVENT_04_05_09_0010_04 =
-EVENT_04_05_09_0010_05 =
-EVENT_04_05_09_0010_07 =
-EVENT_04_05_09_0010_08 =
-EVENT_04_05_09_0010_09 =
-EVENT_04_05_09_0020 =
-EVENT_04_05_09_0030 =
-EVENT_04_05_09_0040 =
-EVENT_04_05_09_0050 =
-EVENT_04_05_09_0060 =
-EVENT_04_05_09_0070 =
-EVENT_04_05_09_0080 =
-EVENT_04_05_09_0090 =
-EVENT_04_05_09_0100 =
-EVENT_04_05_09_0110 =
-EVENT_04_05_09_0120 =
-EVENT_04_05_09_0130 =
-EVENT_04_05_09_0140 =
-EVENT_04_05_13_0010 =
-EVENT_04_05_13_0011 =
-EVENT_04_05_13_0012 =
-EVENT_04_05_13_0020 =
-EVENT_04_05_13_0020_00 =
-EVENT_04_05_13_0020_01 =
-EVENT_04_05_13_0020_02 =
-EVENT_04_05_13_0020_03 =
-EVENT_04_05_13_0020_04 =
-EVENT_04_05_13_0020_05 =
-EVENT_04_05_13_0021 =
-EVENT_04_05_13_0021_00 =
-EVENT_04_05_13_0021_01 =
-EVENT_04_05_13_0022 =
-EVENT_04_05_13_0022_00 =
-EVENT_04_05_13_0022_01 =
-EVENT_04_05_13_0022_02 =
-EVENT_04_05_13_0022_03 =
-EVENT_04_05_13_0022_04 =
-EVENT_04_05_15_0010 =
-EVENT_04_05_15_0020 =
-EVENT_04_05_15_0030 =
-EVENT_04_05_15_0030_00 =
-EVENT_04_05_15_0030_01 =
-EVENT_04_05_16_0010 =
-EVENT_04_05_16_0020 =
-EVENT_04_05_16_0030 =
-EVENT_04_05_16_0040 =
-EVENT_04_05_16_0050 =
-EVENT_04_05_16_0060 =
-EVENT_04_05_16_0070 =
-EVENT_04_05_17_0010 =
-EVENT_04_05_17_0020 =
-EVENT_04_05_17_0020_01 =
-EVENT_04_05_18_0010 =
-EVENT_04_05_18_0030 =
-EVENT_04_05_18_0030_00 =
-EVENT_04_05_18_0070 =
-EVENT_04_05_18_0070_00 =
-EVENT_04_05_18_0090 =
-EVENT_04_05_18_0100 =
-EVENT_04_05_18_0110 =
-EVENT_04_05_18_0110_00 =
-EVENT_04_05_18_0160 =
-EVENT_04_05_18_0190 =
-EVENT_04_05_18_0191 =
-EVENT_04_05_18_0192 =
-EVENT_04_05_18_0200 =
-EVENT_04_05_18_0210 =
-EVENT_04_05_18_0211 =
-EVENT_04_05_18_0212 =
-EVENT_04_05_18_0220 =
-EVENT_04_05_18_0221 =
-EVENT_04_05_18_0222 =
-EVENT_04_05_37_0010 =
-EVENT_04_05_38_0010 =
-EVENT_04_05_38_0011 =
-EVENT_04_05_38_0012 =
-EVENT_04_05_40_0010 =
-EVENT_04_05_40_0010_00 =
-EVENT_04_05_40_0011 =
+EVENT_04_05_04_0012 = Ué, ué? Eu tava até agora há pouco admirando você dormir, beeem de pertinho, e parecia um sono bem profundo, viu?
+EVENT_04_05_05_0010 = Hum? Eu?|Dormi... digamos que razoavelmente.|Estive pensando em algumas coisas.
+EVENT_04_05_05_0010_00 = Hum... Eu temia que tivesses tido outro sonho estranho, mas, se nada aconteceu, fico tranquila.
+EVENT_04_05_05_0011 = Eu? Digamos que razoavelmente.|Fiquei com receio de que você acordasse com um sonho estranho e saísse vagando de novo pela igreja, à noite.
+EVENT_04_05_05_0012 = Eu dormi superbem, é claro! Pra mim, <ruby=Mestre>meu amo</ruby>, ouvir você <honorific m=falando sem parar enquanto dorme f=rangendo os dentes enquanto dorme> é a melhor canção de ninar.
+EVENT_04_05_05_0012_00 = Perguntei porque fiquei com medo de você ter tido outro sonho estranho...|Se não aconteceu nada, que bom!
+EVENT_04_05_06_0010 = ... Pois bem, dediquemo-nos hoje também a reunir informações, para revelar o Nome Verdadeiro do inimigo.
+EVENT_04_05_06_0011 = ... Bem, <honorific m=Mestre f=Mestra>.|Hoje também, enquanto exploramos a Arena,|vamos reunir mais informações sobre o inimigo.
+EVENT_04_05_06_0012 = Então, <ruby=Mestre>meu amo</ruby>!|Hoje a gente também vai explorar a Arena rapidinho e juntar mais informações sobre o inimigo!
+EVENT_04_05_08_0010 = É esse teu rosto tranquilo que te cai bem.|... Se bem que o rosto sério também não é nada mau.
+EVENT_04_05_08_0011 = Ultimamente, até os NPCs da administração andam com um ar mais humano. Talvez a IA deles também esteja aprendendo.
+EVENT_04_05_08_0012 = Você acorda com disposição?|Eu encaro até um bife logo que levanto!
+EVENT_04_05_09_0010 = Ah, bom dia.|E aí? Os preparativos pra Batalha Decisiva|estão indo bem?
+EVENT_04_05_09_0010_00 = Hum. Você nem chamava a atenção na escola das preliminares, mas parece que vem vencendo de algum jeito.
+EVENT_04_05_09_0010_01 = Você deve ser o que chamam de zebra.|Já os outros participantes, os apontados como favoritos, avançaram até aqui como se esperava.
+EVENT_04_05_09_0010_02 = E, entre eles, <color=BLUE>Leo</color> é mesmo impressionante.|Vem acumulando vitórias incontestáveis.|Digno do próximo rei, pode-se dizer.
+EVENT_04_05_09_0010_03 = Você sabe bastante, hein?<Voice=SC_PLYR_EVENT_04_05_09_0010_03_A>|Vitórias incontestáveis?<Voice=SC_PLYR_EVENT_04_05_09_0010_03_B>
+EVENT_04_05_09_0010_04 = Ora, sou um NPC da administração.|Informações assim chegam até mim. Inclusive, é claro, sobre como você luta com unhas e dentes.
+EVENT_04_05_09_0010_05 = Sim. Dizem que, em todas as Batalhas Decisivas até agora, ele não sofreu um ferimento sequer.|Qual é o truque, eu não sei.
+EVENT_04_05_09_0010_07 = Você e <color=BLUE>Leo</color> costumam conversar, não é? Afinal, os dois lutam pelo mesmo Santo Graal.|Se tiver chance, converse com ele também.
+EVENT_04_05_09_0010_08 = Pelo visto, você conhece <color=BLUE>Leo</color>|menos do que eu imaginava.
+EVENT_04_05_09_0010_09 = Você e <color=BLUE>Leo</color> costumam conversar, não é? Afinal, os dois lutam pelo mesmo Santo Graal.|Se tiver chance, converse com ele também.
+EVENT_04_05_09_0020 = Estão, mais ou menos.<Voice=SC_PLYR_EVENT_04_05_09_0020_A>|Nem um pouco!<Voice=SC_PLYR_EVENT_04_05_09_0020_B>|E você, Tohsaka, como vai?<Voice=SC_PLYR_EVENT_04_05_09_0020_C>
+EVENT_04_05_09_0030 = Se é assim, tudo bem.|Mas não baixe a guarda de jeito nenhum.
+EVENT_04_05_09_0040 = Quem você vai enfrentar parece ser um caso especialmente misterioso, não é?|E o Servo também tem cara de ser complicado.
+EVENT_04_05_09_0050 = Mais do que nunca, a chave vai ser reunir informações.|Prepare-se direito antes de encarar essa luta.
+EVENT_04_05_09_0060 = Como é que você diz isso com tanta tranquilidade?|Francamente, você me deixa de cabelo em pé.
+EVENT_04_05_09_0070 = Quem você vai enfrentar parece ser um caso especialmente misterioso, não é?|E o Servo também tem cara de ser complicado.
+EVENT_04_05_09_0080 = Mais do que nunca, a chave vai ser reunir informações.|Prepare-se direito antes de encarar essa luta.
+EVENT_04_05_09_0090 = Eu?|Ah, eu... vou indo.
+EVENT_04_05_09_0100 = Consegui arranjar um espaço só meu,|então tô fuçando com calma|as informações da SE.RA.PH...
+EVENT_04_05_09_0110 = Só podia ser a SE.RA.PH. A segurança é fechadíssima.|Isto aqui não é um sistema qualquer, não.
+EVENT_04_05_09_0120 = Não dá pra acreditar que foi gente|quem construiu isto do zero.|Essa tal de SE.RA.PH é mesmo um mistério só.
+EVENT_04_05_09_0130 = Quem você vai enfrentar parece ser um caso especialmente misterioso, não é?|E o Servo também tem cara de ser complicado.
+EVENT_04_05_09_0140 = Mais do que nunca, a chave vai ser reunir informações.|Prepare-se direito antes de encarar essa luta.
+EVENT_04_05_13_0010 = A fé é uma coisa complicada.|Às vezes se torna luz, mas também pode se tornar trevas.
+EVENT_04_05_13_0011 = Aquela Mestra vestida de palhaço|parecia estar de ótimo humor.
+EVENT_04_05_13_0012 = Deus é assim mesmo:|a gente reza, mas ele não ajuda.
+EVENT_04_05_13_0020 = Qual das duas ela é para aquele homem,|isso eu não sei...
+EVENT_04_05_13_0020_00 = <center>Hihihi... Boas-vindas, alminha curiosa que desafia os sete mares.|<center>Eu sou a dona deste mar...
+EVENT_04_05_13_0020_01 = <center>Você também quer a prova de que chegou até aqui, né?|<center>Então vai ter que me mostrar a sua selvageria.
+EVENT_04_05_13_0020_02 = Parece que a segunda chave, que buscamos, está logo adiante.|Que dizes, <ruby=Mestre>Maestro</ruby>? Já abrimos caminho à força?
+EVENT_04_05_13_0020_03 = Abrir caminho à força.<Voice=SC_PLYR_EVENT_04_05_13_0020_03_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_04_05_13_0020_03_B>
+EVENT_04_05_13_0020_04 = Maestro, a segunda chave, que buscamos, deve estar depois desta criatura.|Que dizes? Já a desafiamos?
+EVENT_04_05_13_0020_05 = Desafiar.<Voice=SC_PLYR_EVENT_04_05_13_0020_05_A>|... Espera mais um pouco!<Voice=SC_PLYR_EVENT_04_05_13_0020_05_B>
+EVENT_04_05_13_0021 = Se bem que, como sempre, da boca dela|só saíam palavras inquietantes...
+EVENT_04_05_13_0021_00 = Parece que a segunda chave está logo adiante.|E então, <honorific m=Mestre f=Mestra>? Já abrimos caminho à força?
+EVENT_04_05_13_0021_01 = <honorific m=Mestre f=Mestra>, a segunda chave, que buscamos, deve estar lá no fundo.|E então? Vamos desafiar aquele inimigo?
+EVENT_04_05_13_0022 = Deus é muito, mas muito ruim de ouvido, sabe?
+EVENT_04_05_13_0022_00 = Bom, por mais alto que a gente reze,|não chega na-di-nha lá!
+EVENT_04_05_13_0022_01 = A segunda chave, que a gente busca, parece estar depois dessa coisa rosa-choque.|E aí? Já acabamos com ela?
+EVENT_04_05_13_0022_02 = Acabar com ela.<Voice=SC_PLYR_EVENT_04_05_13_0022_02_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_04_05_13_0022_02_B>
+EVENT_04_05_13_0022_03 = A segunda chave parece estar depois dessa coisa rosa-choque.|E aí? Vamos acabar com ela agora mesmo?
+EVENT_04_05_13_0022_04 = Acabar com ela.<Voice=SC_PLYR_EVENT_04_05_13_0022_04_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_04_05_13_0022_04_B>
+EVENT_04_05_15_0010 = Opa! É você! <honorific m=O cara f=A garota> de quem tá todo mundo falando, que não tem memória e, mesmo assim, é mais forte do que parece!
+EVENT_04_05_15_0020 = Que foi? Mal amanheceu e já tá zanzando por aí com esse olhar vazio.|Se perdeu? Ou é sonambulismo?
+EVENT_04_05_15_0030 = Estou buscando informações do inimigo.<Voice=SC_PLYR_EVENT_04_05_15_0030_A>|Estou me preparando para a luta.<Voice=SC_PLYR_EVENT_04_05_15_0030_B>|... Que arrogância, hein?<Voice=SC_PLYR_EVENT_04_05_15_0030_C>
+EVENT_04_05_15_0030_00 = Hahaha! Foi mal! Sei lá por quê, mas quem me <ruby=SE.RA.PH>criou</ruby> me deu essa personalidade.|Isso aí não tem jeito!
+EVENT_04_05_15_0030_01 = Nesse sentido eu também sou esquisito,|mas quem você vai enfrentar é mais esquisito ainda!
+EVENT_04_05_16_0010 = Olha só. Parece que não tá nem aí,|mas de <honorific m=bobo f=boba> você não tem nada.|Por isso chegou tão longe na disputa.
+EVENT_04_05_16_0020 = ... Quem você vai enfrentar é aquela mulher de roupa vermelha, com uma máscara estranha, né?|De todos os participantes, é a mais esquisita!
+EVENT_04_05_16_0030 = É só pele e osso, anda cambaleando...|Dá pra ver de cara que é <color=RED><ruby=pirada>doente</ruby></color>. E olha que a aparência de quem participa é <ruby=avatar>fabricada</ruby>.
+EVENT_04_05_16_0040 = Outro dia mesmo, lá no refeitório, ela tava olhando pro meu bife com uma cara de vontade...|Aí perguntei se queria um pedaço, e...
+EVENT_04_05_16_0050 = Do nada, ela teve ânsia e vomitou ali mesmo.|Não faço ideia do motivo.
+EVENT_04_05_16_0060 = ... Fala sério, na Guerra do Santo Graal|só tem gente esquisita mesmo.
+EVENT_04_05_16_0070 = Claro, e isso inclui você,|que é Mestre e nem memória tem!
+EVENT_04_05_17_0010 = Quem você vai enfrentar é só pele e osso, anda cambaleando...|Dá pra ver de cara que é <color=RED><ruby=pirada>doente</ruby></color>.
+EVENT_04_05_17_0020 = ... Fala sério, na Guerra do Santo Graal|só tem gente esquisita mesmo!
+EVENT_04_05_17_0020_01 = Hihi... Hihihi...
+EVENT_04_05_18_0010 = Ouço uma risadinha estranha e olho naquela direção. Lá estão <color=BLUE>Run Ru</color>|e seu Servo, parados de costas para mim.<keywait>||O que será que os dois estão fazendo...?
+EVENT_04_05_18_0030 = Ah, minha esposa!|O que a aflige?
+EVENT_04_05_18_0030_00 = É que... <color=BLUE>Run Ru</color> está com a barriga vazia.|E um pouquinho sem força.
+EVENT_04_05_18_0070 = Mas agora <color=BLUE>Run Ru</color> está muito,|muito feliz!
+EVENT_04_05_18_0070_00 = Ah... até que enfim... Porque parece que vai dar para comer uma coisa gostosa, depois de três anos.
+EVENT_04_05_18_0090 = Oh... quanta crueldade!|Por que o Senhor permitiu tamanho destino, tamanha desgraça?
+EVENT_04_05_18_0100 = O mundo está distorcido desde a raiz.|Só poder levar à boca aquilo que se ama...
+EVENT_04_05_18_0110 = Que maneira de ser mais pura! Esta mulher, em verdade, guarda a sua <color=RED>fé</color>. Quem neste mundo! Quem! Quem poderia rir deste amor?!
+EVENT_04_05_18_0110_00 = Ah! Senhor, amparo da minha fé!|Tende piedade da minha esposa! Trazei-lhe a boa-nova!
+EVENT_04_05_18_0160 = Que tempero será que fica bom?|Mostarda amarela, não. Tem que ser ketchup, vermelho, bem vermelhinho, né?!
+EVENT_04_05_18_0190 = Hum. Na conversa dos dois,|tive a impressão de entrever|o que eles são de verdade.
+EVENT_04_05_18_0191 = Na conversa dos dois,|tive a impressão de entrever|o que eles são de verdade.
+EVENT_04_05_18_0192 = Hmm. O clima era de puro romance, mas, nessa conversa, acho que deu pra entrever|o que os dois são de verdade.
+EVENT_04_05_18_0200 = <color=BLUE><servant_rank></color> murmura com ar pensativo.<keywait>||O que eles são de verdade... O que diziam me pareceu difícil de entender, como sempre, mas...<keywait>||Tenho a impressão de que algum sentimento muito forte atormenta os dois e de que um compreende isso no outro.
+EVENT_04_05_18_0210 = Mas é difícil saber. Fé, Senhor...|Pelo visto, aquele homem se faz de discípulo devoto.
+EVENT_04_05_18_0211 = De fato, parece que aquele homem pedia,|àquilo em que tem fé, a salvação do sofrimento.
+EVENT_04_05_18_0212 = Mas as pessoas são mesmo uma caixinha de surpresas. Com esse papo de fé e de Senhor, será que ele é um discípulo devoto?
+EVENT_04_05_18_0220 = Não chega a ser uma informação que leve ao Nome Verdadeiro, mas talvez aquele homem seja alguém que se converteu a alguma religião.
+EVENT_04_05_18_0221 = Cada palavra transbordava a visão religiosa dele.|... Talvez aquele homem seja mesmo alguém que se converteu a alguma religião.
+EVENT_04_05_18_0222 = Não chega a ser uma informação que leve ao Nome Verdadeiro, mas talvez o inimigo da vez seja alguém que se converteu a alguma religião.
+EVENT_04_05_37_0010 = <center>Ora, ora, quanto fogo! Então eu e os meus bebezinhos|<center>vamos brincar com você!
+EVENT_04_05_38_0010 = Está bem.|Quando estivermos prontos para a luta,|voltaremos aqui mais uma vez.
+EVENT_04_05_38_0011 = Entendido.|Quando terminarmos de nos preparar para a luta,|voltamos aqui mais uma vez.
+EVENT_04_05_38_0012 = Entendido!|Então, quando estiver tudo pronto,|a gente volta aqui.
+EVENT_04_05_40_0010 = Muito bem, Maestro.|Agora, quando chegar o sétimo dia,|poderemos abrir as portas do Coliseu.
+EVENT_04_05_40_0010_00 = <color=BLUE><servant_rank></color> balança a cabeça várias vezes, com ar de satisfação.<keywait>||A segunda chave está em nossas mãos. Mas ainda não temos informações suficientes para chegar ao Nome Verdadeiro do inimigo.<keywait>||Eu queria obter aqui, a todo custo, alguma informação nova sobre o Servo inimigo, mas...
+EVENT_04_05_40_0011 = Certo.|Com isso, temos o direito de disputar a Batalha Decisiva.
 EVENT_04_05_40_0011_00 =
-EVENT_04_05_40_0012 =
-EVENT_04_05_40_0030 =
-EVENT_04_05_40_0030_00 =
-EVENT_04_05_40_0030_02 =
-EVENT_04_05_40_0030_03 =
-EVENT_04_05_40_0030_04 =
-EVENT_04_05_40_0031 =
-EVENT_04_05_40_0031_00 =
-EVENT_04_05_40_0031_01 =
-EVENT_04_05_40_0031_02 =
-EVENT_04_05_40_0032 =
-EVENT_04_05_40_0032_00 =
-EVENT_04_05_40_0032_01 =
-EVENT_04_05_40_0032_02 =
-EVENT_04_05_42_0010 =
-EVENT_04_05_42_0020 =
-EVENT_04_05_42_0020_00 =
-EVENT_04_05_42_0040_01 =
+EVENT_04_05_40_0012 = Segunda chave conquistada!|Com isso, estamos prontinhos pra Batalha Decisiva que vem aí!
+EVENT_04_05_40_0030 = Gosto dessa disposição, mas não há por que desanimar. Também se obtêm informações do inimigo fora da Arena e...
+EVENT_04_05_40_0030_00 = ... Hum?
+EVENT_04_05_40_0030_02 = Hmpf...! Você não é digno|de estar diante dos nossos olhos.|Retorne ao pó.
+EVENT_04_05_40_0030_03 = Hihihi. <color=BLUE>Lancer</color>, você está bravo?|<color=BLUE>Run Ru</color> fica triste...
+EVENT_04_05_40_0030_04 = Hum. Parece que eles também derrotaram o senhor da Arena.|... Que fazemos? Vamos lá cumprimentá-los?
+EVENT_04_05_40_0031 = Oh? Bela obstinação. Mas também dá para conseguir informações do inimigo fora daqui.|Não precisa desanimar tanto...
+EVENT_04_05_40_0031_00 = ... Hum?
+EVENT_04_05_40_0031_01 = Oh. Parece que eles também derrotaram o chefe da Arena.|... O que fazemos? Vamos lá dar um oi?
+EVENT_04_05_40_0031_02 = Nunca senti tamanha intensidade vindo daqueles dois.|Cuidado, <honorific m=Mestre f=Mestra>...!
+EVENT_04_05_40_0032 = Uau! Quanta disciplina!|Mas, antes, vamos comemorar com tudo que a gente conseguiu a chave...
+EVENT_04_05_40_0032_00 = ... Hm?
+EVENT_04_05_40_0032_01 = Parece que aquela dupla esquisitíssima também derrotou a coisa rosa-choque.|... E aí? Vamos lá dar um oi?
+EVENT_04_05_40_0032_02 = Que sensação é essa...?!|A energia mágica daquele Servo não é normal!
+EVENT_04_05_42_0010 = Hihihi. Você também estava aqui.|Está parecendo tão divertido!
+EVENT_04_05_42_0020 = No lugar onde o chefe do andar foi derrotado,|estão <color=BLUE>Run Ru</color> e seu Servo.<keywait>||Devem ter vencido o inimigo que barrava o caminho. <color=BLUE>Run Ru</color> ri, contente.<keywait>||Da outra vez, eu a vi sem forças, de cabeça baixa. Agora ela saltita, como quem se diverte muito...
+EVENT_04_05_42_0020_00 = ...
+EVENT_04_05_42_0040_01 = ... Não.<keywait>||Olhando bem, os olhos por baixo da máscara continuam perdidos, sem foco.<keywait>||Já cruzei com ela muitas vezes, mas sua estranheza volta a me gelar o corpo.<keywait>||Há nela algo de impossível de entender, quase como um monstro...
 EVENT_04_05_42_0070 = Monstro...? A <color=BLUE>Run Ru</color> é um mons... tro?
-EVENT_04_05_42_0070_00 =
-EVENT_04_05_42_0080 =
-EVENT_04_05_42_0090 =
-EVENT_04_05_42_0100 =
-EVENT_04_05_42_0110 =
-EVENT_04_05_42_0120 =
-EVENT_04_05_42_0130 =
-EVENT_04_05_42_0150 =
-EVENT_04_05_42_0160 =
-EVENT_04_05_42_0170 =
-EVENT_04_05_42_0190 =
-EVENT_04_05_42_0190_00 =
-EVENT_04_05_42_0190_10 =
-EVENT_04_05_42_0190_20 =
-EVENT_04_05_42_0190_30 =
-EVENT_04_05_43_0010 =
-EVENT_04_05_43_0020 =
-EVENT_04_05_43_0021 =
-EVENT_04_05_43_0022 =
-EVENT_04_05_43_0030 =
-EVENT_04_05_43_0030_00 =
-EVENT_04_05_43_0030_10 =
-EVENT_04_05_43_0030_20 =
-EVENT_04_05_43_0030_30 =
-EVENT_04_05_43_0031 =
-EVENT_04_05_43_0031_00 =
-EVENT_04_05_43_0031_01 =
-EVENT_04_05_43_0031_02 =
-EVENT_04_05_43_0032 =
-EVENT_04_05_43_0032_00 =
-EVENT_04_05_43_0032_01 =
-EVENT_04_05_43_0032_02 =
-EVENT_04_05_45_0010 =
-EVENT_04_05_45_0010_00 =
-EVENT_04_05_45_0010_10 =
-EVENT_04_05_45_0010_20 =
-EVENT_04_05_45_0020 =
-EVENT_04_05_45_0030 =
-EVENT_04_05_45_0040 =
-EVENT_04_05_45_0050 =
-EVENT_04_05_45_0060 =
-EVENT_04_05_45_0060_00 =
-EVENT_04_05_45_0070 =
-EVENT_04_05_45_0070_00 =
-EVENT_04_05_45_0070_10 =
-EVENT_04_05_45_0090 =
-EVENT_04_05_46_0010 =
-EVENT_04_05_46_0020 =
-EVENT_04_05_46_0030 =
-EVENT_04_05_47_0010 =
-EVENT_04_05_47_0020 =
-EVENT_04_05_47_0030 =
-EVENT_04_05_47_0030_00 =
-EVENT_04_05_47_0030_10 =
-EVENT_04_05_49_0000 =
-EVENT_04_05_49_0001 =
-EVENT_04_05_49_0002 =
-EVENT_04_05_49_0010 =
-EVENT_04_05_49_0011 =
-EVENT_04_05_49_0012 =
-EVENT_04_05_49_0020 =
-EVENT_04_05_49_0021 =
-EVENT_04_05_49_0022 =
-EVENT_04_05_49_0022_00 =
-EVENT_04_05_53_0010 =
-EVENT_04_05_53_0010_00 =
-EVENT_04_05_53_0010_10 =
-EVENT_04_05_53_0010_110 =
+EVENT_04_05_42_0070_00 = Hahahaha...|Disseram que <color=BLUE>Run Ru</color> é um monstro.
+EVENT_04_05_42_0080 = O quê...? Quem é você, que, diante desta beleza, fala em monstro?
+EVENT_04_05_42_0090 = Todos os seres humanos são abomináveis.|São fracos, são sujos, e quem não conhece a traição nem humano é.
+EVENT_04_05_42_0100 = Se, mesmo ciente desse fato, ainda chama minha esposa de monstro, então trate de provar o que diz, <honorific m=guerreiro f=guerreira>.
+EVENT_04_05_42_0110 = Terá sido a palavra “monstro” o gatilho?<keywait>||<color=BLUE>Run Ru</color> e seu Servo, tão exaltados até agora, mudam por completo e ficam com uma expressão sombria e abatida.<keywait>||Essas oscilações bruscas de emoção me dão medo.
+EVENT_04_05_42_0120 = Monstro! Monstro!!|Isso! <color=BLUE>Run Ru</color> é um monstro!!
+EVENT_04_05_42_0130 = Todo mundo! Tudo o que ela ama!|Tudo! Ela comeu tudo!|Monstro!!
+EVENT_04_05_42_0150 = Oh...! Como dói! Suas <ruby=vozes>críticas</ruby> são como zumbido de moscas. Até além do tempo e do espaço nos desprezam como <color=RED><ruby=Vampires>vampiros</ruby></color>?!
+EVENT_04_05_42_0160 = Ignorantes, que nem sequer sabem por que buscamos o sangue! A sede de sangue é o próprio amor.|É por amarmos tanto que devoramos sangue!
+EVENT_04_05_42_0170 = A verdade da minha fé! A verdade da <ruby=amor>voracidade</ruby> da minha esposa! Eis o desfecho que ninguém jamais compreenderá!
+EVENT_04_05_42_0190 = O bom senso e a retidão, no fim das contas,|são grandes demais para as mãos humanas!
+EVENT_04_05_42_0190_00 = Nunca senti tamanha intensidade vindo daqueles dois.|Toma cuidado, <ruby=Mestre>Maestro</ruby>...!
+EVENT_04_05_42_0190_10 = O que me diz, minha esposa?! Posso transformar estes miseráveis em pedaços de carne aqui mesmo?!
+EVENT_04_05_42_0190_20 = Pode, <color=BLUE>Lancer</color>!|Acaba com eeeeles!!
+EVENT_04_05_42_0190_30 = Pois bem!|Então, antes de tudo, é hora da matança!|Morram, da cabeça aos pés!
+EVENT_04_05_43_0010 = Monstro! <color=BLUE>Run Ru</color> é um monstro!!|Hiahahahahahahaha!!
+EVENT_04_05_43_0020 = Aquela palhaça parece ter perdido|a razão por completo.
+EVENT_04_05_43_0021 = Pelo visto, aquela Mestra perdeu a razão...
+EVENT_04_05_43_0022 = ... Hmm. Aquela Mestra, falando sério, de verdade, até a medula, não tem mais salvação.
+EVENT_04_05_43_0030 = Gente assim não difere de uma fera selvagem.|Toma cuidado, Maestro!
+EVENT_04_05_43_0030_00 = Ué? Acabou?|Acabou mesmo? Então...|Será que já é hora de comer...?
+EVENT_04_05_43_0030_10 = Ah... Até que enfim... até que enfim...|Dá para comer uma coisa gostosa...
+EVENT_04_05_43_0030_20 = Já não consigo... mexer nem um dedo...<keywait>||Minha visão... vai sendo coberta pela escuridão...
+EVENT_04_05_43_0030_30 = Foi mesmo um erro enfrentá-los agora?<keywait>||Aquela força imensa, impossível de decifrar. Quando me dei conta dela,|minha consciência já estava atravessada por incontáveis lanças...
+EVENT_04_05_43_0031 = Já não dava para saber o que essa gente podia aprontar.|Não baixe a guarda, <honorific m=Mestre f=Mestra>!
+EVENT_04_05_43_0031_00 = Hum. Então resistiu à minha lança.|Guerreiro sem nome, sua habilidade com a espada não é nada má.
+EVENT_04_05_43_0031_01 = Sim, eu também ouvi.|Antes da luta, o que foi que ele disse de si mesmo?
+EVENT_04_05_43_0031_02 = Isso mesmo. Você prestou bastante atenção.|Ele disse com todas as letras que foi “desprezado como <color=RED><ruby=Vampire>vampiro</ruby></color>”.
+EVENT_04_05_43_0032 = Já é tarde demais, nem tenho o que dizer a ela.|Aja com cautela, tá, <ruby=Mestre>meu amo</ruby>?!
+EVENT_04_05_43_0032_00 = Hum. Então resistiu à minha lança.|Digno de uma fera maligna. Que artes perversas você usa.
+EVENT_04_05_43_0032_01 = Hihi, seu ouvido já tá bem afiado, hein, <ruby=Mestre>meu amo</ruby>?|Antes da luta, o que foi que aquele Servo disse de si mesmo?
+EVENT_04_05_43_0032_02 = Isso, ouvido nota dez! Ele disse direitinho|que foi “desprezado como <color=RED><ruby=Vampire>vampiro</ruby></color>”.
+EVENT_04_05_45_0010 = Como sempre, depois de três embates, a luta é encerrada à força.<keywait>||Já tínhamos lutado uma vez, no andar anterior, mas a força dos dois|agora é imensa, sem comparação com a de antes.
+EVENT_04_05_45_0010_00 = Hum. Então resistiu à minha lança.|Soberana da tirania, sua habilidade com a espada não é nada má.
+EVENT_04_05_45_0010_10 = E... não pude transformá-los em pedaços de carne aqui, mas parece que minha esposa se distraiu um pouco.
+EVENT_04_05_45_0010_20 = Com essas palavras, o Servo inimigo volta um olhar quase terno|para a Mestra que chama de esposa.<keywait>||<color=BLUE>Run Ru</color> arregala os olhos por baixo da máscara|e inclina o pescoço fino.
+EVENT_04_05_45_0020 = Ué? Ué, ué, ué, ué?|Run Ru não estava agora mesmo|comendo uma coisa gostosa?
+EVENT_04_05_45_0030 = Por que será que <color=BLUE>Run Ru</color>|está tão suja de sangue?
+EVENT_04_05_45_0040 = Minha esposa, isso foi um sonho.|Mas, em breve, será realidade.
+EVENT_04_05_45_0050 = Nos próximos dias, eu mesmo levarei o banquete supremo aos seus braços, ao seu estômago e ao seu coração...
+EVENT_04_05_45_0060 = Ha... Haha, hahahaha!|Isso, falta pouco, falta muito pouco!|Lavem bem o pescoço e esperem! Ao pé da letra!
+EVENT_04_05_45_0060_00 = Uahahahahahaha!!
+EVENT_04_05_45_0070 = Os dois deixam no ar suas palavras inquietantes de sempre e desaparecem.
+EVENT_04_05_45_0070_00 = O Servo ficou furioso quando chamaram sua Mestra de monstro.<keywait>||Entre tudo o que ele despejou, acho que deixou escapar uma <ruby=pista>informação</ruby> importante, ligada à sua identidade.
+EVENT_04_05_45_0070_10 = Umu. Eu também ouvi muito bem.|Antes da luta, o que foi que ele disse de si mesmo?
+EVENT_04_05_45_0090 = Desprezado como vampiro.<Voice=SC_PLYR_EVENT_04_05_45_0090_A>|Temido como comilão.<Voice=SC_PLYR_EVENT_04_05_45_0090_B>|Xingado por só chegar atrasado.<Voice=SC_PLYR_EVENT_04_05_45_0090_C>
+EVENT_04_05_46_0010 = Não, não é isso.<keywait>||Nem <color=BLUE>Run Ru</color> nem seu Servo parecem, nem de longe, comer muito.<keywait>||... Preciso me lembrar de novo.
+EVENT_04_05_46_0020 = O Servo ficou furioso quando chamaram sua Mestra de monstro.<keywait>||Entre tudo o que ele despejou, uma coisa ele disse com certeza...
+EVENT_04_05_46_0030 = Desprezado como vampiro.<Voice=SC_PLYR_EVENT_04_05_46_0030_A>|Temido como comilão.<Voice=SC_PLYR_EVENT_04_05_46_0030_B>|Xingado por só chegar atrasado.<Voice=SC_PLYR_EVENT_04_05_46_0030_C>
+EVENT_04_05_47_0010 = Não, não é isso.<keywait>||Mesmo que, por um acaso improvável, eles vivessem chegando atrasados,|não consigo imaginar que isso levasse ao Nome Verdadeiro do Servo.<keywait>||... Preciso me lembrar de novo.
+EVENT_04_05_47_0020 = O Servo ficou furioso|quando chamaram sua Mestra de monstro.<keywait>||Entre tudo o que ele despejou, uma coisa ele disse com certeza...
+EVENT_04_05_47_0030 = Desprezado como vampiro.<Voice=SC_PLYR_EVENT_04_05_47_0030_A>|Temido como comilão.<Voice=SC_PLYR_EVENT_04_05_47_0030_B>|Xingado por só chegar atrasado.<Voice=SC_PLYR_EVENT_04_05_47_0030_C>
+EVENT_04_05_47_0030_00 = Umu. Ouviste muito bem.|Ele disse, sem sombra de dúvida, que foi “desprezado como <color=RED><ruby=Vampire>vampiro</ruby></color>”.
+EVENT_04_05_47_0030_10 = “<color=RED><ruby=Vampire>Vampiro</ruby></color>”... O nome, famosíssimo, de um monstro que suga sangue.<keywait>||Existam ou não os vampiros, são poucos, naturalmente,|os que receberam esse nome e poderiam ter se tornado Espíritos Heroicos.<keywait>||É uma pista importante, que leva ao Nome Verdadeiro do inimigo.
+EVENT_04_05_49_0000 = ... Vampiro, então.
+EVENT_04_05_49_0001 = ... Vampiro, então.
+EVENT_04_05_49_0002 = ... Vampiro, é?
+EVENT_04_05_49_0010 = Se isso é o que aquele homem é de fato|ou apenas um modo de chamá-lo, ainda não sabemos...
+EVENT_04_05_49_0011 = Se isso é o que aquele homem é de fato|ou só um modo de chamá-lo, ainda não sabemos...
+EVENT_04_05_49_0012 = Não dá pra saber se é isso que ele é de verdade|ou se é só um apelido...
+EVENT_04_05_49_0020 = O vampiro é, sem tirar nem pôr, um “monstro” das lendas.|Pelo visto, aquele homem não é um inimigo qualquer.
+EVENT_04_05_49_0021 = O vampiro é, sem tirar nem pôr, um “monstro” das lendas.|Pelo visto, aquele homem não é um inimigo qualquer.
+EVENT_04_05_49_0022 = Existem vários tipos de vampiro,|mas, em geral, todos são tidos como “monstros”.
+EVENT_04_05_49_0022_00 = Parece que ele não é mesmo um Espírito Heroico qualquer.
+EVENT_04_05_53_0010 = Umu. Já estou encharcada de suor.|Voltemos à base para nos refrescar.
+EVENT_04_05_53_0010_00 = ... Maestro.|Há uma presença que me intriga na biblioteca.
+EVENT_04_05_53_0010_10 = Que tal irmos até lá|antes de voltar ao My Room?
+EVENT_04_05_53_0010_110 = Na Moon Cell estão guardados os registros de trilhões, quatrilhões de vidas.|De uma única bactéria até, é claro, os seres humanos.
 EVENT_04_05_53_0010_120 = Conhecer a estrutura da Moon Cell|também poderia nos beneficiar,|a nós da Plutocracia da Europa Ocidental.
-EVENT_04_05_53_0010_130 =
-EVENT_04_05_53_0010_140 =
-EVENT_04_05_53_0010_150 =
-EVENT_04_05_53_0010_160 =
-EVENT_04_05_53_0010_170 =
-EVENT_04_05_53_0010_180 =
-EVENT_04_05_53_0010_190 =
-EVENT_04_05_53_0010_20 =
-EVENT_04_05_53_0010_200 =
-EVENT_04_05_53_0010_210 =
-EVENT_04_05_53_0010_220 =
-EVENT_04_05_53_0010_230 =
-EVENT_04_05_53_0010_240 =
-EVENT_04_05_53_0010_250 =
-EVENT_04_05_53_0010_260 =
-EVENT_04_05_53_0010_270 =
-EVENT_04_05_53_0010_270_00 =
-EVENT_04_05_53_0010_270_01 =
-EVENT_04_05_53_0010_270_02 =
-EVENT_04_05_53_0010_270_03 =
-EVENT_04_05_53_0010_270_04 =
-EVENT_04_05_53_0010_270_05 =
-EVENT_04_05_53_0010_270_06 =
-EVENT_04_05_53_0010_270_07 =
-EVENT_04_05_53_0010_270_08 =
-EVENT_04_05_53_0010_270_09 =
-EVENT_04_05_53_0010_270_10 =
-EVENT_04_05_53_0010_270_11 =
-EVENT_04_05_53_0010_270_12 =
-EVENT_04_05_53_0010_270_13 =
-EVENT_04_05_53_0010_270_14 =
-EVENT_04_05_53_0010_270_15 =
-EVENT_04_05_53_0010_270_16 =
-EVENT_04_05_53_0010_270_17 =
-EVENT_04_05_53_0010_280 =
-EVENT_04_05_53_0010_30 =
-EVENT_04_05_53_0010_310 =
-EVENT_04_05_53_0010_310_00_00 =
-EVENT_04_05_53_0010_310_00_01 =
-EVENT_04_05_53_0010_310_00_02 =
-EVENT_04_05_53_0010_310_00_03 =
-EVENT_04_05_53_0010_310_01 =
-EVENT_04_05_53_0010_310_02 =
-EVENT_04_05_53_0010_320 =
-EVENT_04_05_53_0010_330 =
-EVENT_04_05_53_0010_340 =
-EVENT_04_05_53_0010_340_00 =
-EVENT_04_05_53_0010_360 =
-EVENT_04_05_53_0010_370 =
-EVENT_04_05_53_0010_380 =
-EVENT_04_05_53_0010_390 =
-EVENT_04_05_53_0010_40 =
-EVENT_04_05_53_0010_400 =
-EVENT_04_05_53_0010_410 =
-EVENT_04_05_53_0010_420 =
-EVENT_04_05_53_0010_420_00 =
-EVENT_04_05_53_0010_430 =
-EVENT_04_05_53_0010_440 =
-EVENT_04_05_53_0010_450 =
-EVENT_04_05_53_0010_460 =
-EVENT_04_05_53_0010_470 =
-EVENT_04_05_53_0010_480 =
-EVENT_04_05_53_0010_490 =
-EVENT_04_05_53_0010_50 =
-EVENT_04_05_53_0010_500 =
-EVENT_04_05_53_0010_50_00 =
-EVENT_04_05_53_0010_50_01 =
-EVENT_04_05_53_0010_50_02 =
-EVENT_04_05_53_0010_50_03 =
-EVENT_04_05_53_0010_50_04 =
-EVENT_04_05_53_0010_510 =
-EVENT_04_05_53_0011 =
-EVENT_04_05_53_0011_00 =
-EVENT_04_05_53_0011_01 =
-EVENT_04_05_53_0011_02 =
-EVENT_04_05_53_0011_03 =
-EVENT_04_05_53_0011_04 =
-EVENT_04_05_53_0011_05 =
-EVENT_04_05_53_0011_06 =
-EVENT_04_05_53_0011_07 =
-EVENT_04_05_53_0011_08 =
-EVENT_04_05_53_0011_09 =
-EVENT_04_05_53_0012 =
-EVENT_04_05_53_0012_00 =
-EVENT_04_05_53_0012_01 =
-EVENT_04_05_53_0012_02 =
-EVENT_04_05_53_0012_03 =
-EVENT_04_05_53_0012_04 =
-EVENT_04_05_53_0012_05 =
-EVENT_04_05_53_0012_06 =
-EVENT_04_05_53_0012_07 =
-EVENT_04_05_53_0012_08 =
-EVENT_04_05_53_0012_09 =
-EVENT_04_05_62_0010 =
-EVENT_04_05_62_0011 =
-EVENT_04_05_62_0012 =
-EVENT_04_05_62_0012_00 =
-EVENT_04_05_62_0020 =
-EVENT_04_05_62_0021 =
-EVENT_04_05_62_0022 =
-EVENT_04_05_63_0010 =
-EVENT_04_05_63_0011 =
-EVENT_04_05_63_0012 =
-EVENT_04_05_64_0010 =
-EVENT_04_05_64_0010_00 =
-EVENT_04_05_64_0011 =
-EVENT_04_05_64_0011_00 =
-EVENT_04_05_64_0012 =
-EVENT_04_05_64_0012_00 =
+EVENT_04_05_53_0010_130 = O <color=BLUE>Leo</color> fala com calma, sem tirar os olhos do livro.<keywait>||Aliás, o que será essa “Moon Cell”?<keywait>||Já ouvi esse nome algumas vezes, mas, até agora, não sei direito o que significa.
+EVENT_04_05_53_0010_140 = Será que você não conhece a Moon Cell?|Se não se importar que seja eu, posso explicar por alto...
+EVENT_04_05_53_0010_150 = Por favor, Leo-kun!<Voice=SC_PLYR_EVENT_04_05_53_0010_150_A>|Seja breve...<Voice=SC_PLYR_EVENT_04_05_53_0010_150_B>
+EVENT_04_05_53_0010_160 = Certo.|Então, vou direto ao essencial.
+EVENT_04_05_53_0010_170 = Moon Cell é o nome do supercomputador que criou este <ruby=SE.RA.PH>Mundo Virtual de Spiritrons</ruby>.
+EVENT_04_05_53_0010_180 = E esse supercomputador é a Lua, aquela que nós contemplamos no céu do mundo real...
+EVENT_04_05_53_0010_190 = Sim, a própria Lua é a Moon Cell, o supercomputador que criou este <ruby=SE.RA.PH>Mundo Virtual de Spiritrons</ruby>.
+EVENT_04_05_53_0010_20 = Maestro, vais voltar direto ao My Room?
+EVENT_04_05_53_0010_200 = As palavras repentinas do <color=BLUE>Leo</color> me deixam sem reação.<keywait>||A própria Lua é um supercomputador? Aquela Lua enorme, que flutua no céu?!
+EVENT_04_05_53_0010_210 = Sim. Quando se descobriu que havia, no interior da Lua, uma estrutura deixada por alguém...|as pessoas devem ter reagido como você.
+EVENT_04_05_53_0010_220 = Acredita-se que este <ruby=SE.RA.PH>Mundo Virtual de Spiritrons</ruby> em que estamos foi criado dentro da Moon Cell.|Por isso esta luta se chama <color=RED>Guerra do Santo Graal Lunar</color>.
+EVENT_04_05_53_0010_230 = Não é uma história fácil de engolir,|mas também não acho que o <color=BLUE>Leo</color>, logo ele, esteja brincando.<keywait>||Além disso, este mundo é realista demais.|Que ele seja administrado por um computador do tamanho da Lua|tem lá a sua lógica... eu acho.
+EVENT_04_05_53_0010_240 = Ao longo de sua extensa história, a Lua sempre zelou pela Terra e pela trajetória da humanidade...
+EVENT_04_05_53_0010_250 = A Moon Cell é, por assim dizer,|“o olho que observa a Terra”.
+EVENT_04_05_53_0010_260 = É um banco de dados da humanidade. Dizem que nela estão registrados nosso modo de vida, nossa história, as ideias e até as almas. Mas quase nada se decifrou.
+EVENT_04_05_53_0010_270 = O <color=BLUE>Leo</color> faz uma pausa e abre um sorriso.<keywait>||Mas, não sei por quê, esse sorriso me parece ter uma ponta de felicidade...
+EVENT_04_05_53_0010_270_00 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>, conversar com você é mesmo um prazer.|Acabo me esquecendo do tempo.
+EVENT_04_05_53_0010_270_01 = Já que estamos aqui,|há mais alguma coisa que queira me perguntar?
+EVENT_04_05_53_0010_270_02 = O <color=BLUE>Leo</color> diz isso e me dirige um sorriso radiante.<keywait>||Alguma coisa que eu queira perguntar...
+EVENT_04_05_53_0010_270_03 = Com a pergunta, me vem à cabeça o nome de uma organização muito ligada a <color=BLUE>Leo</color>:|a <color=RED>Plutocracia da Europa Ocidental</color>.<keywait>||Ela também apareceu na conversa entre a <color=BLUE>Rin</color> e o <color=BLUE>Leo</color>,|no fim da terceira rodada...<keywait>||Já que surgiu a chance, quero que o <color=BLUE>Leo</color> me explique melhor que organização é essa.
+EVENT_04_05_53_0010_270_04 = A Plutocracia da Europa Ocidental é um gigantesco consórcio de empresas, formado por vários conglomerados, para além das fronteiras dos países.
+EVENT_04_05_53_0010_270_05 = Em território, 30% do mundo pertence às empresas ligadas à Plutocracia da Europa Ocidental. Em termos de PIB, são 60% da riqueza mundial.
+EVENT_04_05_53_0010_270_06 = A família Harwey, na qual nasci,|é quem lidera essa aliança...
+EVENT_04_05_53_0010_270_07 = Ela se encarrega da gestão da sociedade atual, com o ideal de repartir igualmente os recursos e as riquezas do mundo inteiro.
+EVENT_04_05_53_0010_270_08 = Na sociedade atual, em que os recursos se esgotaram,|é a Plutocracia da Europa Ocidental que faz a gestão deles...|Isso eu já tinha ouvido do <color=BLUE>Leo</color>.<keywait>||Mas será que a paz mundial e a divisão igualitária da riqueza|são mesmo possíveis?
+EVENT_04_05_53_0010_270_09 = ... Sim. É claro que são.
+EVENT_04_05_53_0010_270_10 = O governo de um rei ideal|mantém um mundo justo e perfeito.
+EVENT_04_05_53_0010_270_11 = É verdade que também há forças contrárias|ao domínio da Plutocracia da Europa Ocidental...
+EVENT_04_05_53_0010_270_12 = De fato, grupos armados que não compreendem os nossos ideais cometem atos de terrorismo pelo mundo. Nós os enfrentamos com as nossas próprias forças militares.
+EVENT_04_05_53_0010_270_13 = Não digo que a Plutocracia seja perfeita hoje. Até na cúpula há quem se ache privilegiado. Entendo a insatisfação de pessoas como <color=BLUE>Tohsaka Rin</color>.
+EVENT_04_05_53_0010_270_14 = Mas isso também vai acabar quando eu assumir a liderança.|A Plutocracia da Europa Ocidental e este século serão o ponto mais alto da humanidade.
+EVENT_04_05_53_0010_270_15 = Com toda a altivez, ele declara algo tão grandioso que chego a duvidar dos meus ouvidos.<keywait>||Não há nenhuma dúvida em suas palavras.|Nem apego algum à velha era, que deve ser deixada para trás.<keywait>||Talvez seja uma forma admirável de pensar,|mas, não sei, isso é tão...
+EVENT_04_05_53_0010_270_16 = A quem não puder aceitar isso, só restará perecer.|Assim é um novo mundo.
+EVENT_04_05_53_0010_270_17 = O <color=BLUE>Leo</color> afirma isso com uma expressão serena.<keywait>||Parece que é assim que pensam|a Plutocracia da Europa Ocidental e os Harwey...|É assim que o <color=BLUE>Leo</color> pensa.
+EVENT_04_05_53_0010_280 = ... Ora?
+EVENT_04_05_53_0010_30 = Havia uma presença que me intrigava na biblioteca.|Que tal passarmos lá antes de voltar ao My Room?
+EVENT_04_05_53_0010_310 = O que faz aqui, <color=BLUE><fullname></color>?|Alguém como você se aproximar deste senhor...
+EVENT_04_05_53_0010_310_00_00 = Ao me virar, vejo o <color=BLUE>Julius</color> parado atrás de mim.<keywait>||Ele me encara a certa distância. O olhar é frio, como sempre,|mas no fundo dele sinto um leve “calor”.
+EVENT_04_05_53_0010_310_00_01 = ...
+EVENT_04_05_53_0010_310_00_02 = Mas... o <color=BLUE>Julius</color> parece tentar conter esse calor de algum jeito.<keywait>||Talvez seja porque o <color=BLUE>Leo</color> está bem à sua frente.<keywait>||O sentimento que habita seus olhos deve ser por ver a mim e a <color=BLUE>Leo</color>|conversando com tanta intimidade...
+EVENT_04_05_53_0010_310_00_03 = Ciúme?<Voice=SC_PLYR_EVENT_04_05_53_0010_310_00_03_A>|Admiração?<Voice=SC_PLYR_EVENT_04_05_53_0010_310_00_03_B>|Complexo de inferioridade?<Voice=SC_PLYR_EVENT_04_05_53_0010_310_00_03_C>
+EVENT_04_05_53_0010_310_01 = ...!
+EVENT_04_05_53_0010_310_02 = <honorific m=Seu f=Sua>... O que está dizendo?!
+EVENT_04_05_53_0010_320 = Ora, não há problema.|Fui eu que <honorific m=o f=a> retive aqui.
+EVENT_04_05_53_0010_330 = Além disso, <honorific m=ele f=ela> foi da minha turma.|Que mal há em conversarmos com intimidade?
+EVENT_04_05_53_0010_340 = ... Tsc.
+EVENT_04_05_53_0010_340_00 = O <color=BLUE>Julius</color> continua me encarando com ódio, sem se voltar para o <color=BLUE>Leo</color>.<keywait>||Deve ter sido por causa do que eu disse. O que há agora em seus olhos é uma “raiva” em chamas.<keywait>||Mas por que ele sente tanto isso por mim...?
+EVENT_04_05_53_0010_360 = ... Então, o que houve?|Tem algo a relatar?
+EVENT_04_05_53_0010_370 = ... Sim. Descobrimos um fato novo sobre a SE.RA.PH.
+EVENT_04_05_53_0010_380 = É mesmo...?
+EVENT_04_05_53_0010_390 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Lamento interromper nossa conversa,|mas permita que fiquemos por aqui hoje.
+EVENT_04_05_53_0010_40 = Ora, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Está voltando da Arena agora?
+EVENT_04_05_53_0010_400 = Então, boa noite. Não sei em que noite será a próxima, mas, se me vir por aí,|venha falar comigo de novo.
+EVENT_04_05_53_0010_410 = Conversar a sós com você numa noite assim,|sem pensar nas batalhas,|foi muito divertido...
+EVENT_04_05_53_0010_420 = Ainda devo ter outras histórias para dividir com você. Não sei em que noite será a próxima, mas, se me vir por aí, venha falar comigo de novo.
+EVENT_04_05_53_0010_420_00 = ...
+EVENT_04_05_53_0010_430 = ... Suma daqui agora mesmo.|Não tenho nada para falar com você.
+EVENT_04_05_53_0010_440 = O que <color=BLUE>Leo</color> contou foi bem interessante.|Nem eu conheço a Moon Cell a fundo.
+EVENT_04_05_53_0010_450 = O <color=BLUE>Leo</color> disse que a própria Lua é um supercomputador,|o olho que observa a Terra.<keywait>||Quem diria que a Lua,|que eu via no céu todos os dias, guardava um segredo desses...
+EVENT_04_05_53_0010_460 = Umu. E <color=BLUE>Leo</color> disse ainda que, no interior da Lua que flutua no céu, há uma estrutura deixada por alguém.
+EVENT_04_05_53_0010_470 = Não é fácil acreditar nisso, mas, desde a Antiguidade, a Lua é uma <ruby=lugar>existência</ruby> além da razão humana.|Seja qual for o mistério, não me espanta.
+EVENT_04_05_53_0010_480 = O que me intriga é a natureza deste Santo Graal.|Nem eu, que sou um Espírito Heroico, faço a menor ideia.
+EVENT_04_05_53_0010_490 = Pensando bem, desde a primeira rodada <color=BLUE><servant_rank></color> se pergunta|como é o Santo Graal.<keywait>||O que é a Lua, o mistério do Santo Graal|e a organização do <color=BLUE>Leo</color>, a Plutocracia da Europa Ocidental...|Talvez seja porque não tenho memória,|mas não é só a Guerra do Santo Graal: são tantas as coisas que me intrigam...
+EVENT_04_05_53_0010_50 = Vim à biblioteca por sugestão de <color=BLUE><servant_rank></color>,|e aqui está o <color=BLUE>Leo</color>.<keywait>||Ele está numa cadeira,|com um livro de capa toda branca nas mãos.
+EVENT_04_05_53_0010_500 = ... Pois bem.|De tanto refletir, minha cabeça já se cansou.|Que tal nos recolhermos por esta noite?
+EVENT_04_05_53_0010_50_00 = O que faz aqui, tão tarde da noite?|Não vai voltar ao My Room?
+EVENT_04_05_53_0010_50_01 = O que está fazendo?<Voice=SC_PLYR_EVENT_04_05_53_0010_50_01_A>|É que vi você aqui.<Voice=SC_PLYR_EVENT_04_05_53_0010_50_01_B>|Nada, não.<Voice=SC_PLYR_EVENT_04_05_53_0010_50_01_C>
+EVENT_04_05_53_0010_50_02 = Eu?|Estava passando os olhos por documentos que só se encontram aqui.
+EVENT_04_05_53_0010_50_03 = É mesmo?|Eu estava passando os olhos por documentos que só se encontram aqui.
+EVENT_04_05_53_0010_50_04 = Tenho interesse na <color=RED>Moon Cell</color>, que dá forma a este <ruby=SE.RA.PH>Mundo Virtual de Spiritrons</ruby>.
+EVENT_04_05_53_0010_510 = Descansar<Voice=SC_PLYR_EVENT_04_05_53_0010_510_A>|Ainda não<Voice=SC_PLYR_EVENT_04_05_53_0010_510_B>
+EVENT_04_05_53_0011 = Então, vamos voltar à igreja e nos refrescar no My Room.|Ah, se ao menos a loja tivesse sorvete...
+EVENT_04_05_53_0011_00 = ... <honorific m=Mestre f=Mestra>.|Há uma presença que me intriga na biblioteca.
+EVENT_04_05_53_0011_01 = Vamos dar uma olhada|antes de voltar ao My Room?
+EVENT_04_05_53_0011_02 = <honorific m=Mestre f=Mestra>, por acaso pretende voltar ao My Room?
+EVENT_04_05_53_0011_03 = Senti uma presença que me intriga na biblioteca.|Que tal darmos uma olhada lá antes de voltar ao My Room?
+EVENT_04_05_53_0011_04 = O que <color=BLUE>Leo</color> contou na biblioteca é tão grandioso que não consigo sentir como algo real.
+EVENT_04_05_53_0011_05 = Se bem me lembro, <color=BLUE>Leo</color> disse que, no interior da Lua que flutua no céu, há uma estrutura deixada por alguém.
+EVENT_04_05_53_0011_06 = Essa estrutura é a Moon Cell,|e o que ela criou é esta SE.RA.PH, imagino.
+EVENT_04_05_53_0011_07 = Até aí, tudo bem. Os Servos invocados para a Guerra do Santo Graal Lunar já sabem disso.|A questão é o que vem a ser o Santo Graal nesta Lua.
+EVENT_04_05_53_0011_08 = ... Bem. Deixemos o mistério como está. Agora é hora de descansar o corpo para a luta.|Que tal parar por aqui hoje?
+EVENT_04_05_53_0011_09 = Parar por aqui<Voice=SC_PLYR_EVENT_04_05_53_0011_09_A>|Ficar mais um pouco<Voice=SC_PLYR_EVENT_04_05_53_0011_09_B>
+EVENT_04_05_53_0012 = Ufa! Já tô encharcada de suor com esse calor.|Quando a gente voltar pra igreja, é hora de se hidratar!
+EVENT_04_05_53_0012_00 = ... <ruby=Mestre>Meu amo</ruby>.|Tem uma presença que me intriga na biblioteca.
+EVENT_04_05_53_0012_01 = Que tal dar uma espiadinha|antes de voltar pro My Room?
+EVENT_04_05_53_0012_02 = <ruby=Mestre>Meu amo</ruby>, por acaso|você vai voltar direto pro My Room?
+EVENT_04_05_53_0012_03 = Senti uma presença que me intriga na biblioteca.|Que tal dar uma espiadinha lá antes de descansar no nosso ninho de amor?
+EVENT_04_05_53_0012_04 = A história do <color=BLUE>Leo-san</color> tem uma escala e tanto, hein?|Parecia até lenda urbana, mas ele não tem cara de quem acredita nesse tipo de coisa.
+EVENT_04_05_53_0012_05 = Sim. E ele também disse que, no interior da Lua, tem uma estrutura deixada por alguém, né?
+EVENT_04_05_53_0012_06 = Ela é a Moon Cell, e o que a Moon Cell criou|é esta SE.RA.PH aqui. É isso, então...
+EVENT_04_05_53_0012_07 = Quem é invocado como Servo pra Guerra do Santo Graal já sabe dessa história...|A questão é o que vem a ser o Santo Graal nesta Lua.
+EVENT_04_05_53_0012_08 = ... Mas, se a gente só ficar quebrando a cabeça, ela acaba explodindo.|Que tal parar por aqui hoje?
+EVENT_04_05_53_0012_09 = Parar por aqui<Voice=SC_PLYR_EVENT_04_05_53_0012_09_A>|Ficar mais um pouco<Voice=SC_PLYR_EVENT_04_05_53_0012_09_B>
+EVENT_04_05_62_0010 = Umu. É bom refletir sobre os mistérios que nos cercam, mas, antes de tudo, precisamos nos concentrar na luta que temos pela frente.
+EVENT_04_05_62_0011 = Certo. Agora, a prioridade máxima é vencer a quarta rodada.|Durma bem e recupere as energias.
+EVENT_04_05_62_0012 = Então vamos fazer isso!|Suei tanto naquela Arena cheia de magma que minha pele tá um horror.
+EVENT_04_05_62_0012_00 = Hoje a gente ouviu um monte de histórias misteriosas, mas o que tem que desvendar agora é o Nome Verdadeiro do inimigo.
+EVENT_04_05_62_0020 = Amanhã é o sexto dia do <ruby=Moratorium>período de preparação</ruby>.|Aproveitemos ao máximo este último dia...!
+EVENT_04_05_62_0021 = Amanhã já é o sexto dia|do <ruby=Moratorium>período de preparação</ruby>.|Vamos passar o último dia sem deixar arrependimentos.
+EVENT_04_05_62_0022 = Só resta um dia do <ruby=Moratorium>período de preparação</ruby>.|Amanhã, vamos desmascarar o inimigo com toda a elegância!
+EVENT_04_05_63_0010 = Está bem. Quando quiseres descansar, fala comigo de novo.
+EVENT_04_05_63_0011 = Está bem. Quando quiser descansar,|é só me chamar.
+EVENT_04_05_63_0012 = Opa, é mesmo?|Então, quando terminar de se arrumar pra dormir,|fala comigo de novo, tá?
+EVENT_04_05_64_0010 = Hum? O que foi, <ruby=Mestre>Maestro</ruby>?|Já te preparaste para descansar?
+EVENT_04_05_64_0010_00 = Descansar<Voice=SC_PLYR_EVENT_04_05_64_0010_00_A>|Ainda não<Voice=SC_PLYR_EVENT_04_05_64_0010_00_B>
+EVENT_04_05_64_0011 = O que foi, <honorific m=Mestre f=Mestra>?|Já se preparou para descansar?
+EVENT_04_05_64_0011_00 = Sim<Voice=SC_PLYR_EVENT_04_05_64_0011_00_A>|Só mais um pouco<Voice=SC_PLYR_EVENT_04_05_64_0011_00_B>
+EVENT_04_05_64_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Já vai descansar por hoje?
+EVENT_04_05_64_0012_00 = Descansar<Voice=SC_PLYR_EVENT_04_05_64_0012_00_A>|Ainda não<Voice=SC_PLYR_EVENT_04_05_64_0012_00_B>

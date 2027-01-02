@@ -1,219 +1,219 @@
-EVENT_04_07_01_0010 =
-EVENT_04_07_01_0020 =
-EVENT_04_07_01_0021 =
-EVENT_04_07_01_0022 =
-EVENT_04_07_01_0030 =
-EVENT_04_07_01_0031 =
-EVENT_04_07_01_0032 =
-EVENT_04_07_02_0010 =
-EVENT_04_07_02_0011 =
-EVENT_04_07_02_0012 =
-EVENT_04_07_02_0012_00 =
-EVENT_04_07_02_0020 =
-EVENT_04_07_03_0010 =
-EVENT_04_07_03_0011 =
-EVENT_04_07_03_0012 =
-EVENT_04_07_03_0020 =
-EVENT_04_07_04_0010 =
-EVENT_04_07_04_0011 =
-EVENT_04_07_04_0012 =
-EVENT_04_07_09_0010 =
-EVENT_04_07_09_0020 =
-EVENT_04_07_09_0020_00 =
-EVENT_04_07_10_0010 =
-EVENT_04_07_10_0011 =
+EVENT_04_07_01_0010 = O <ruby=Moratorium>período de preparação</ruby> enfim terminou. Chegou o último dia|da quarta rodada, o dia da Batalha Decisiva.<keywait>||Hoje, custe o que custar, preciso derrotar|os dois inimigos que estão no meu caminho.<keywait>||Para sobreviver e receber mais um “amanhã” ao lado de <color=BLUE><servant_rank></color>...
+EVENT_04_07_01_0020 = Umu. Vejo que transbordas de espírito de luta.|É assim que deve ser!
+EVENT_04_07_01_0021 = Bom dia, <honorific m=Mestre f=Mestra>.|Está com uma cara muito boa.|Pelo visto, já se preparou para lutar.
+EVENT_04_07_01_0022 = Uau! Quanta disposição logo de manhã!|Você está transbordando de espírito de luta, <ruby=Mestre>meu amo</ruby>!
+EVENT_04_07_01_0030 = Termina os últimos preparativos, e aguardemos a convocação de sempre.|Assim que estiveres com tudo pronto, fala comigo.
+EVENT_04_07_01_0031 = Então vamos nos preparar e aguardar a hora da Batalha Decisiva.|Fale comigo assim que tudo estiver pronto.
+EVENT_04_07_01_0032 = Então, nesse embalo, vamos deixar tudo pronto pra Batalha Decisiva.|Quando acabar, me avisa!
+EVENT_04_07_02_0010 = O que foi, Maestro?|Estás com tudo pronto para a Batalha Decisiva?
+EVENT_04_07_02_0011 = E então, <honorific m=Mestre f=Mestra>?|Tudo pronto para a Batalha Decisiva?
+EVENT_04_07_02_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Tudo certinho pra Batalha Decisiva?
+EVENT_04_07_02_0012_00 = Tudo certo!<Voice=SC_PLYR_EVENT_04_07_02_0012_00_A>|Só mais um pouco...<Voice=SC_PLYR_EVENT_04_07_02_0012_00_B>
+EVENT_04_07_02_0020 = Tudo certo!<Voice=SC_PLYR_EVENT_04_07_02_0020_A>|Peraí!<Voice=SC_PLYR_EVENT_04_07_02_0020_B>
+EVENT_04_07_03_0010 = Entendo.|Então aguardemos o aviso daquele padre.
+EVENT_04_07_03_0011 = Ótimo.|Agora é só esperar a chamada do padre.
+EVENT_04_07_03_0012 = Tá bom!|Então vamos esperar o aviso do padre, como sempre!
+EVENT_04_07_03_0020 = Um som agudo e irritante rompe o silêncio e ressoa pelo My Room.<keywait>||É uma chamada do <color=BLUE>Padre Kotomine</color>...
+EVENT_04_07_04_0010 = Entendo.|Então, quando estiveres com tudo pronto, fala comigo de novo.
+EVENT_04_07_04_0011 = Certo.|Quando terminar, é só me chamar de novo.|Prepare-se com calma.
+EVENT_04_07_04_0012 = Então, quando estiver tudo pronto, fala comigo de novo.
+EVENT_04_07_09_0010 = <center><honorific m=Mestre f=Mestra> <color=BLUE><fullname></color>.|<center>Está a postos para a Batalha Decisiva?
+EVENT_04_07_09_0020 = <center>É a sua vez.|<center>Peço que venha à <color=RED>capela</color>.
+EVENT_04_07_09_0020_00 = Chegou a hora.|Vamos, sem nervosismo.
+EVENT_04_07_10_0010 = O que foi, <ruby=Mestre>Maestro</ruby>?|É a chamada de sempre daquele padre, não é?|Atende depressa.
+EVENT_04_07_10_0011 = O que foi, <honorific m=Mestre f=Mestra>?|É a chamada do padre, não é?|Que tal atender o telefone?
 EVENT_04_07_10_0011_00 =
-EVENT_04_07_10_0012 =
-EVENT_04_07_10_0012_00 =
-EVENT_04_07_12_0010 =
-EVENT_04_07_12_0020 =
-EVENT_04_07_12_0030 =
-EVENT_04_07_13_0010 =
-EVENT_04_07_15_0010 =
-EVENT_04_07_15_0020 =
-EVENT_04_07_15_0030 =
-EVENT_04_07_15_0040 =
-EVENT_04_07_15_0050 =
-EVENT_04_07_15_0060 =
-EVENT_04_07_16_0010 =
-EVENT_04_07_16_0020 =
-EVENT_04_07_16_0030 =
-EVENT_04_07_16_0040 =
-EVENT_04_07_16_0050 =
-EVENT_04_07_17_0010 =
-EVENT_04_07_17_0020 =
-EVENT_04_07_17_0030 =
-EVENT_04_07_18_0010 =
-EVENT_04_07_18_0020 =
-EVENT_04_07_18_0030 =
-EVENT_04_07_19_0010 =
-EVENT_04_07_19_0020 =
-EVENT_04_07_19_0030 =
-EVENT_04_07_20_0010 =
-EVENT_04_07_20_0020 =
-EVENT_04_07_20_0030 =
-EVENT_04_07_21_0010 =
-EVENT_04_07_21_0010_00 =
-EVENT_04_07_21_0020 =
-EVENT_04_07_22_0010 =
-EVENT_04_07_22_0020 =
-EVENT_04_07_23_0010 =
-EVENT_04_07_23_0020 =
-EVENT_04_07_24_0010 =
-EVENT_04_07_24_0020 =
-EVENT_04_07_24_0030 =
-EVENT_04_07_24_0040 =
-EVENT_04_07_24_0050 =
-EVENT_04_07_24_0060 =
-EVENT_04_07_24_0070 =
-EVENT_04_07_25_0010 =
-EVENT_04_07_25_0020 =
-EVENT_04_07_25_0030 =
-EVENT_04_07_26_0010 =
-EVENT_04_07_26_0020 =
-EVENT_04_07_26_0030 =
-EVENT_04_07_26_0040 =
-EVENT_04_07_27_0010 =
-EVENT_04_07_27_0020 =
-EVENT_04_07_27_0030 =
-EVENT_04_07_27_0040 =
-EVENT_04_07_27_0050 =
-EVENT_04_07_27_0060 =
-EVENT_04_07_27_0070 =
-EVENT_04_07_27_0080 =
-EVENT_04_07_27_0090 =
-EVENT_04_07_27_0090_00 =
-EVENT_04_07_27_0100 =
-EVENT_04_07_27_0110 =
-EVENT_04_07_27_0120 =
-EVENT_04_07_27_0130 =
-EVENT_04_07_27_0130_00 =
-EVENT_04_07_27_0130_01 =
-EVENT_04_07_27_0130_02 =
-EVENT_04_07_27_0130_03 =
-EVENT_04_07_27_0130_04 =
-EVENT_04_07_27_0150 =
-EVENT_04_07_27_0160 =
-EVENT_04_07_27_0170 =
-EVENT_04_07_27_0180 =
-EVENT_04_07_27_0190 =
-EVENT_04_07_27_0191 =
-EVENT_04_07_27_0192 =
-EVENT_04_07_27_0200 =
-EVENT_04_07_27_0201 =
-EVENT_04_07_27_0202 =
-EVENT_04_07_27_0211 =
-EVENT_04_07_27_0212 =
-EVENT_04_07_27_0220 =
-EVENT_04_07_27_0230 =
-EVENT_04_07_27_0240 =
-EVENT_04_07_27_0250 =
-EVENT_04_07_27_0251 =
-EVENT_04_07_27_0252 =
-EVENT_04_07_28_0010 =
-EVENT_04_07_28_0020 =
-EVENT_04_07_28_0030 =
-EVENT_04_07_28_0040 =
-EVENT_04_07_29_0010 =
-EVENT_04_07_29_0020 =
-EVENT_04_07_29_0030 =
-EVENT_04_07_29_0040 =
-EVENT_04_07_29_0050 =
-EVENT_04_07_29_0060 =
-EVENT_04_07_29_0070 =
-EVENT_04_07_29_0080 =
-EVENT_04_07_29_0090 =
-EVENT_04_07_29_0100 =
-EVENT_04_07_30_0020_00 =
-EVENT_04_07_30_0020_01 =
-EVENT_04_07_30_0020_02 =
-EVENT_04_07_30_0020_03 =
-EVENT_04_07_30_0020_04 =
-EVENT_04_07_30_0020_05 =
-EVENT_04_07_30_0020_06 =
-EVENT_04_07_30_0020_07 =
-EVENT_04_07_31_0010 =
-EVENT_04_07_31_0020 =
-EVENT_04_07_31_0021 =
-EVENT_04_07_31_0022 =
-EVENT_04_07_31_0030 =
-EVENT_04_07_31_0040 =
-EVENT_04_07_32_0010 =
-EVENT_04_07_32_0020 =
-EVENT_04_07_32_0030 =
-EVENT_04_07_32_0040 =
-EVENT_04_07_32_0050 =
-EVENT_04_07_32_0060 =
-EVENT_04_07_32_0070 =
-EVENT_04_07_32_0070_04 =
-EVENT_04_07_32_0070_05 =
-EVENT_04_07_32_0070_06 =
-EVENT_04_07_32_0070_07 =
-EVENT_04_07_39_0062_00 =
-EVENT_04_07_39_0062_01 =
-EVENT_04_07_39_0062_02 =
-EVENT_04_07_39_0062_03 =
-EVENT_04_07_39_0062_04 =
-EVENT_04_07_39_0062_05 =
-EVENT_04_07_39_0062_06 =
-EVENT_04_07_39_0062_07 =
-EVENT_04_07_39_0062_08 =
-EVENT_04_07_39_0062_09 =
-EVENT_04_07_39_0062_10 =
-EVENT_04_07_39_0062_11 =
-EVENT_04_07_39_0062_12 =
-EVENT_04_07_39_0062_13 =
-EVENT_04_07_39_0062_14 =
-EVENT_04_07_39_0062_15 =
-EVENT_04_07_39_0062_16 =
-EVENT_04_07_39_0062_17 =
-EVENT_04_07_40_0010 =
-EVENT_04_07_40_0020_00 =
-EVENT_04_07_40_0020_10 =
-EVENT_04_07_40_0020_100 =
-EVENT_04_07_40_0020_110 =
-EVENT_04_07_40_0020_120 =
-EVENT_04_07_40_0020_20 =
-EVENT_04_07_40_0020_30 =
-EVENT_04_07_40_0020_40 =
-EVENT_04_07_40_0020_50 =
-EVENT_04_07_40_0020_60 =
-EVENT_04_07_40_0020_70 =
-EVENT_04_07_40_0020_80 =
-EVENT_04_07_40_0020_90 =
+EVENT_04_07_10_0012 = O que foi?|É só o padre chamando, como sempre.|Não precisa desconfiar. Atende o telefone.
+EVENT_04_07_10_0012_00 = Chegou a hora!|Vamos com tudo pra cima deles!
+EVENT_04_07_12_0010 = Que bom que veio, jovem combatente.|Estava ansiando por este fatídico momento?
+EVENT_04_07_12_0020 = Uma só porta. Uma só dupla voltará a esta igreja.|Se já firmou sua decisão, abrirei a porta do Coliseu.
+EVENT_04_07_12_0030 = Ir para o Coliseu.<Voice=SC_PLYR_EVENT_04_07_12_0030_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_04_07_12_0030_B>
+EVENT_04_07_13_0010 = Hum... Que assim seja. Esperarei aqui.|Volte quando tiver terminado os preparativos.
+EVENT_04_07_15_0010 = Sim. Já tem em mãos as chaves do Coliseu.|Tem, portanto, o direito de disputar a Batalha Decisiva.
+EVENT_04_07_15_0020 = Parece que seu oponente também acaba de concluir os preparativos.
+EVENT_04_07_15_0030 = Finalmente. Finalmente chegou este dia.|<color=BLUE>Run Ru</color> já está morrendo de fome.
+EVENT_04_07_15_0040 = Sim! Como você resistiu, minha esposa!|Essa barriga tão, tão vazia, vamos enchê-la com o sangue e a carne de loucos adoráveis!
+EVENT_04_07_15_0050 = Sigam em frente, os dois Mestres,|e também seus Servos.
+EVENT_04_07_15_0060 = Chegou a hora da Batalha Decisiva. Que seja abençoado o futuro que aqui se decide.|E que haja piedade para quem aqui encontrar seu fim.|Agora, podem se matar à vontade.
+EVENT_04_07_16_0010 = Quantas vezes já andamos nesta caixa?|Toda vez que ela se mexe, o estômago sacode...
+EVENT_04_07_16_0020 = <color=BLUE>Run Ru</color> vai vomitar!|Hahahahahaha...!
+EVENT_04_07_16_0030 = <color=BLUE>Run Ru</color> ri com voz estridente.<keywait>||Pelo visto, nem antes da Batalha Decisiva|<color=BLUE>Run Ru</color> muda seu jeito de ser.
+EVENT_04_07_16_0040 = ... Ei. Pra você, qual é a coisa mais gostosa deste mundo?
+EVENT_04_07_16_0050 = Um prato com os melhores ingredientes.<Voice=SC_PLYR_EVENT_04_07_16_0050_A>|A comida feita por quem eu amo.<Voice=SC_PLYR_EVENT_04_07_16_0050_B>|Não quero contar.<Voice=SC_PLYR_EVENT_04_07_16_0050_C>|A pessoa... que eu amo?<Voice=SC_PLYR_EVENT_04_07_16_0050_D>
+EVENT_04_07_17_0010 = Hihihi...|Você não sabe de nada.
+EVENT_04_07_17_0020 = Até a melhor carne do mundo vira lixo, se passar do ponto.
+EVENT_04_07_17_0030 = Cozinhar é muito delicado. Só ingrediente não basta pra ser o melhor.|Tem que fazer com carinho!
+EVENT_04_07_18_0010 = Você entende das coisas, hein? Acho que a gente vai se dar bem...!
+EVENT_04_07_18_0020 = Mas, se o ingrediente é ruim, nem a comida de quem você adora fica gostosa, sabia?
+EVENT_04_07_18_0030 = Nisso, você com certeza é um ingrediente perfeito.|... Slurrrrrp!
+EVENT_04_07_19_0010 = Hihihihi.|Que maldade a sua.|<color=BLUE>Run Ru</color> também tem um lado malvado.
+EVENT_04_07_19_0020 = Dizem que pato fica muito gostoso se for sufocado.|Dá muito medo, né?
+EVENT_04_07_19_0030 = Como será que fica com gente?|Quer experimentar?
+EVENT_04_07_20_0010 = ... Você diz cada coisa horrível.|<color=BLUE>Run Ru</color> não gosta desse tipo de brincadeira.
+EVENT_04_07_20_0020 = Fala isso, mas não entende nada.
+EVENT_04_07_20_0030 = ... Ah! <color=BLUE>Run Ru</color> perdeu um pouquinho da fome.
+EVENT_04_07_21_0010 = Hum.|A melhor das refeições exige a melhor das conversas.|Vamos, digno rival! Agora é a sua vez de perguntar!
+EVENT_04_07_21_0010_00 = Ué? Você tem uma pergunta pra <color=BLUE>Run Ru</color>?
+EVENT_04_07_21_0020 = Você gosta de cozinhar, Run Ru?<Voice=SC_PLYR_EVENT_04_07_21_0020_A>|... Você gosta de comer?<Voice=SC_PLYR_EVENT_04_07_21_0020_B>
+EVENT_04_07_22_0010 = Sabe, <color=BLUE>Run Ru</color> adora cozinhar.
+EVENT_04_07_22_0020 = Mas comer também é bom.|Comer o que adora é muito, muito melhor.
+EVENT_04_07_23_0010 = Sabe, <color=BLUE>Run Ru</color> adora comer.
+EVENT_04_07_23_0020 = Mas comer o que adora é muito, muito melhor.
+EVENT_04_07_24_0010 = Passarinho, peixe, flor, cachorro...
+EVENT_04_07_24_0020 = Quanto mais amor recebe, mais e mais gostoso fica.
+EVENT_04_07_24_0030 = O primeiro foi Peggy, um passarinho fofinho.
+EVENT_04_07_24_0040 = A asa quebrou, e Peggy não voava mais.|Então <color=BLUE>Run Ru</color> fez o favor de comer.
+EVENT_04_07_24_0050 = Estava tão gostoso.
+EVENT_04_07_24_0060 = Tão gostoso que nenhum banquete que Run Ru já comeu chega perto.
+EVENT_04_07_24_0070 = Você comeu... seu bichinho?<Voice=SC_PLYR_EVENT_04_07_24_0070_A>|... Você gosta de comer coisa esquisita, hein?<Voice=SC_PLYR_EVENT_04_07_24_0070_B>
+EVENT_04_07_25_0010 = Ter um banquete na frente e não comer é um desperdício, não acha?
+EVENT_04_07_25_0020 = Todo mundo sempre tira a vida de outros seres vivos pra ter o que comer, sabia?
+EVENT_04_07_25_0030 = <color=BLUE>Run Ru</color> gostava de Peggy.|Então agradeceu bem direitinho e só depois comeu.
+EVENT_04_07_26_0010 = Coisa esquisita? Que maldade!
+EVENT_04_07_26_0020 = Se não tem veneno, dá pra comer de tudo.|E tudo que dá pra comer é comida preciosa!
+EVENT_04_07_26_0030 = Não pode tratar comida de qualquer jeito.|Nunca, nunca.
+EVENT_04_07_26_0040 = Por isso Run Ru também vai tratar você com muito carinho.|Não precisa ter medo.
+EVENT_04_07_27_0010 = É que <color=BLUE>Run Ru</color> tem muita gula...
+EVENT_04_07_27_0020 = De tanto olhar o banquete na frente, a barriga roncou.|Aí Run Ru quis uma coisa mais gostosa ainda.
+EVENT_04_07_27_0030 = O papai, que Run Ru adora.|A mamãe, que Run Ru adora.|E todo mundo que Run Ru adora.
+EVENT_04_07_27_0040 = Um montão de banquetes.|Que alegria!
+EVENT_04_07_27_0050 = Ah! E então, minha esposa!|Justamente aquilo que você mais amava...
+EVENT_04_07_27_0060 = ... foi o melhor banquete de todos.|Tão gostoso que nenhum banquete que Run Ru já comeu chega perto.
+EVENT_04_07_27_0070 = O que <color=BLUE>Run Ru</color> mais adorava era o bebê de <color=BLUE>Run Ru</color>.
+EVENT_04_07_27_0080 = Pequenininho, molinho.|Um bebê tão, tão fofo.
+EVENT_04_07_27_0090 = Mas agora não tem mais ninguém.
+EVENT_04_07_27_0090_00 = O banquete acabou.
+EVENT_04_07_27_0100 = Barriga vazia deixa Run Ru triste.|Um mundo sem banquete não tem graça.
+EVENT_04_07_27_0110 = Por isso <color=BLUE>Run Ru</color> vai fazer um pedido ao Santo Graal.|Pra gostar de todas as pessoas do mundo inteiro.
+EVENT_04_07_27_0120 = Aí vai ter banquete à vontade. Tanto que nem dá pra comer tudo.
+EVENT_04_07_27_0130 = Com certeza vai ser um mundo maravilhoso.
+EVENT_04_07_27_0130_00 = Ei, você gosta de <color=BLUE>Run Ru</color>?
+EVENT_04_07_27_0130_01 = Gosto bastante de gente diferente.<Voice=SC_PLYR_EVENT_04_07_27_0130_01_A>|Sai de perto, aberração!<Voice=SC_PLYR_EVENT_04_07_27_0130_01_B>|Acho que não dá para ter amizade.<Voice=SC_PLYR_EVENT_04_07_27_0130_01_C>
+EVENT_04_07_27_0130_02 = De verdade?|Que alegria, que alegria.
+EVENT_04_07_27_0130_03 = Gostar é o avesso de odiar.|Hihihihihi...!
+EVENT_04_07_27_0130_04 = Hmm...|Que chato...
+EVENT_04_07_27_0150 = <color=BLUE>Run Ru</color> está quase gostando muito, muito de você.
+EVENT_04_07_27_0160 = Bochechas lisinhas. Bumbum redondinho.|Que gosto será que tem?|Dá vontade de morder.
+EVENT_04_07_27_0170 = Ei. Se Run Ru ganhar, será que vai poder provar você?
+EVENT_04_07_27_0180 = Todo mundo que lutou com Run Ru até agora sumiu.|Seria um desperdício se você sumisse também.
+EVENT_04_07_27_0190 = ... Francamente.|Não há gente pior que um gourmet.
+EVENT_04_07_27_0191 = ... Isto já passou do nível do mau gosto.|Essa palhaça... é um tempero de veneno mortal.
+EVENT_04_07_27_0192 = Morder o bumbum?|De jeito nenhum!|No <ruby=Mestre>meu amo</ruby>, você não encosta nem um dedo!
+EVENT_04_07_27_0200 = Também tenho o paladar apurado,|mas não sou tão exigente assim com o sabor.
+EVENT_04_07_27_0201 = Pelo visto, o que está dormente não é a língua, e sim o cérebro.|O que essa palhaça come já nem conta como culinária.
+EVENT_04_07_27_0202 = Só quem pode tocar e provar o <ruby=Mestre>meu amo</ruby> sou eu.|Não divido nem uma gota de sangue!
+EVENT_04_07_27_0211 = Dê a sua nota, <honorific m=Mestre f=Mestra>.|Diga que, com um gosto tão distorcido, ninguém chega nem perto de ser um chef três estrelas.
+EVENT_04_07_27_0212 = ... Ah, mas é claro que, sem a sua permissão, eu não saio tocando em você, tá?
+EVENT_04_07_27_0220 = ... Ah, que palavras cheias de confiança!|De fato, eu não estava enganado a seu respeito.
+EVENT_04_07_27_0230 = Empalar o coração deste inimigo nobre e forte, banhar o corpo inteiro em seu sangue...|Só de pensar nesse momento, meu peito dispara.
+EVENT_04_07_27_0240 = O instante supremo, o auge do prazer.|Ao pensar que está tão próximo, até o passo provocante deste elevador me parece adorável!
+EVENT_04_07_27_0250 = Hunf. O criado é tão peculiar quanto quem o comanda.|É tarde para dizer isto, mas vocês dois não seriam ambos Berserkers?
+EVENT_04_07_27_0251 = Não mudam o tom nem no fim?|Não me identifico, mas vocês dois formam um belo par.
+EVENT_04_07_27_0252 = O moço do espeto está falando umas coisas aí, mas não liga, tá?|Com esse tipo de gente, quem dá trela sai perdendo.
+EVENT_04_07_28_0010 = Clanc! O elevador para com um baque abafado.<keywait>||A palhaça vermelha e faminta deixa os ombros caírem num gesto exagerado.
+EVENT_04_07_28_0020 = Ah, a barriga está vazia, vazia.|Run Ru quer comer logo o banquete.
+EVENT_04_07_28_0030 = Hambúrguer é bom, mas ensopado também é.|Qual vai ser...?
+EVENT_04_07_28_0040 = Dos dois buracos abertos na máscara,|olhos de um negro profundo me fitam sem desgrudar.<keywait>||... Não posso ficar tremendo.|O pano acaba de subir para a Batalha Decisiva...
+EVENT_04_07_29_0010 = Fiz você esperar, minha esposa. Enfim, o jantar!|Esta refeição, sim, será deliciosa, sem a menor dúvida!
+EVENT_04_07_29_0020 = Sim. A barriga já está vazia, vazia.|Parece muito, muito gostoso.|Por isso <color=BLUE>Run Ru</color> fica triste.
+EVENT_04_07_29_0030 = É claro que sim, mulher que só leva à boca aquilo que ama.|Foi em você, assim como é, que eu vi o amor que um dia perdi.
+EVENT_04_07_29_0040 = Devore o amor tanto quanto desejar,|ó dama que rejeita o alimento.
+EVENT_04_07_29_0050 = Sua tristeza é diferente da tristeza das feras, que comem para viver.|Sua intensidade é diferente da intensidade dos ociosos, que vivem por passatempo.
+EVENT_04_07_29_0060 = Em você não há vaidade.|Só um desejo feroz. Uma súplica de amor sem mentiras.|... Uma paixão tão infantil, já em ruínas.
+EVENT_04_07_29_0070 = Sendo humano como você, não há como não sentir náusea.|Ah, e é justamente por isso...
+EVENT_04_07_29_0080 = ... que eu lhe digo: enlouqueça de amor.|Assim, você é bela.
+EVENT_04_07_29_0090 = Sim. Quer comer. Dói. É triste. Quer comer!|<color=BLUE>Run Ru</color> quer chorar, tanto que as lágrimas não iam parar.
+EVENT_04_07_29_0100 = Assim está bem, minha esposa.|A própria terra já é a nossa <ruby=Sodoma>utopia</ruby>.|Com minha lança, eu digo sim ao seu desejo!
+EVENT_04_07_30_0020_00 = Desde que os Selos de Comando se estilhaçaram,|sinto minhas forças se esvaírem.<keywait>||Não. Não é só a força. É algo mais fundo.|Minha própria existência vai desaparecendo.
+EVENT_04_07_30_0020_01 = Ah... Este êxtase, sim, é a <ruby=Sodoma>utopia</ruby> que busco!|Se este instante pudesse ser eterno, eu abriria mão do país, da glória, de tudo...!!
+EVENT_04_07_30_0020_02 = Não pode comer isto?
+EVENT_04_07_30_0020_03 = Não.|Pensei que desta vez seria diferente, mas, pelo visto, estes também não eram a oferenda dos céus.
+EVENT_04_07_30_0020_04 = A próxima! Na próxima, encontraremos uma alma digna do nosso amor.|Até lá, devemos passar fome juntos!
+EVENT_04_07_30_0020_05 = Tá booom.|Desculpa, <color=BLUE>Lancer</color>.
+EVENT_04_07_30_0020_06 = ... Ah.|Run Ru levou bronca.
+EVENT_04_07_30_0020_07 = Quando as costas dos dois somem na luz da chegada,|a escuridão envolve tudo ao redor.<keywait>||A risada que não para de rodopiar na minha cabeça|vai embotando meus sentidos e minhas emoções.<keywait>||E, depois, tudo vira nada...
+EVENT_04_07_31_0010 = O corpo do Servo de vestes negras cambaleia.<keywait>||Dos olhos, que perderam o brilho cortante, escorrem gotas cor de sangue.
+EVENT_04_07_31_0020 = Ngh... Ter diante dos olhos uma imperadora coberta de sangue e não poder lhe atravessar o pescoço...
+EVENT_04_07_31_0021 = Homem de ferro forjado e sem salvação, cristal dos pecados humanos...|Que pena... não poder saborear... esse seu amargor...
+EVENT_04_07_31_0022 = ... Foi um descuido meu. Mas talvez seja melhor assim.|Nem eu sou demônio o bastante para fazer minha amada esposa beber esse seu sangue envenenado.
+EVENT_04_07_31_0030 = O Servo insano se contorce na poça do sangue que lhe escorre do corpo inteiro.<keywait>||Ainda assim, sussurra, e chega a mostrar um sorriso destemido.
+EVENT_04_07_31_0040 = Ser transformado em <ruby=Drácula>monstro</ruby> pela ficção...|é um fim que só cabe a mim, que empalei tantos dos meus...
+EVENT_04_07_32_0010 = Ah... <color=BLUE>Lancer</color> morreu.|<color=BLUE>Run Ru</color> também vai morrer, né?
+EVENT_04_07_32_0020 = Você parece uma delícia, e Run Ru não pode comer. Que triste.
+EVENT_04_07_32_0030 = Ia ficar tão gostoso, feito por Run Ru.|<color=BLUE>Run Ru</color> ia amar você mais que todo mundo.
+EVENT_04_07_32_0040 = Ah... que fome.
+EVENT_04_07_32_0050 = Que fo...
+EVENT_04_07_32_0060 = De repente, <color=BLUE>Run Ru</color> sumiu.<keywait>||Como se alguém invisível tivesse desligado a televisão.
+EVENT_04_07_32_0070 = Foi um fim bem à altura de uma palhaça louca...<keywait>||Mas havia nela algo de cômico, triste e digno de pena.
+EVENT_04_07_32_0070_04 = Oh, Senhor!|Outra vez a minha fé é posta à prova?!|Ainda há dúvida da minha devoção?
+EVENT_04_07_32_0070_05 = Se é uma provação, devo superá-la.|Com tudo o que sou, responderei a esse amor!
+EVENT_04_07_32_0070_06 = Está doendo, <color=BLUE>Lancer</color>? Mas parece que você está se divertindo tanto.|Hahaha! <color=BLUE>Run Ru</color> também está ficando feliz.
+EVENT_04_07_32_0070_07 = Ah! Minha esposa!|Sua voz adorável me dá ainda mais força!|Sangue e carne dignos de serem comidos, eu os levarei sem falta ao seu ventre!
+EVENT_04_07_39_0062_00 = Erga a cabeça, <ruby=Mestre>meu amo</ruby>!|Desta vez foi uma vitória enooorme, sem sombra de dúvida.|Você já é <honorific m=um mago f=uma maga> de primeiríssima linha!
+EVENT_04_07_39_0062_01 = <honorific m=Um mago f=Uma maga> de primeiríssima linha, é?<keywait>||As palavras de <color=BLUE><servant_rank></color> me deixam feliz.|Sinto que fiquei mais forte e que a vitória foi bem merecida.<keywait>||Mas...
+EVENT_04_07_39_0062_02 = ... Acho que não deu pra compreender, não. Mas acho que é assim mesmo.
+EVENT_04_07_39_0062_03 = Às vezes, a gente precisa conhecer o outro e se esforçar pra chegar mais perto.|Mas, por mais longe que se vá, o outro é sempre o outro.
+EVENT_04_07_39_0062_04 = O ser humano é um bicho que sempre se vê como protagonista.|Ninguém consegue fugir do próprio ponto de vista. Nem do ponto de vista dos outros.
+EVENT_04_07_39_0062_05 = <color=BLUE><servant_rank></color> está de olhos meio baixos, mas afirma isso com todas as letras.<keywait>||Não dá para compreender os outros. Por mais longe que se vá, o outro é sempre o outro...<keywait>||As palavras dela são secas demais, mas talvez também sejam uma verdade.
+EVENT_04_07_39_0062_06 = <color=BLUE>Vlad III</color>...|Do ponto de vista dele, o empalamento e as crueldades deviam ter um sentido.
+EVENT_04_07_39_0062_07 = Mas a verdadeira intenção dele não chegou aos outros.|Ser visto como monstro, louco e demônio foi, de certo modo, um resultado natural.
+EVENT_04_07_39_0062_08 = Um resultado natural, é?<keywait>||Já faz um tempo que as palavras de <color=BLUE><servant_rank></color> parecem ter uns espinhos.<keywait>||O que houve? Será que algo no inimigo desta vez|mexeu com <color=BLUE><servant_rank></color>?
+EVENT_04_07_39_0062_09 = O monstro tem lá as suas “razões”...|Mesmo que tenha, no fim das contas, monstro é monstro.|Não passa de um ser que faz mal aos humanos.
+EVENT_04_07_39_0062_10 = As razões de um monstro não têm nada a ver com os humanos.|... Você não acha?
+EVENT_04_07_39_0062_11 = Acho.<Voice=SC_PLYR_EVENT_04_07_39_0062_11_A>|Não acho.<Voice=SC_PLYR_EVENT_04_07_39_0062_11_B>|Não sei.<Voice=SC_PLYR_EVENT_04_07_39_0062_11_C>
+EVENT_04_07_39_0062_12 = Concordo com a cabeça em resposta a <color=BLUE><servant_rank></color>.<keywait>||Se um ser chamado de monstro tem razão e consciência,|talvez haja lá os seus motivos para fazer mal aos humanos.<keywait>||Mas, se esse monstro fere e prejudica alguém,|isso não tem perdão, seja qual for o motivo.
+EVENT_04_07_39_0062_13 = É, né?|Acho que esse é o jeito certo de pensar...
+EVENT_04_07_39_0062_14 = Balanço a cabeça, negando, em resposta a <color=BLUE><servant_rank></color>.<keywait>||Se um ser chamado de monstro tem razão e consciência,|deve ter lá os seus motivos para fazer mal aos humanos.<keywait>||Ferir alguém é algo a ser condenado.|Mas, se existe um motivo por trás,|não se deve ignorá-lo só por ser o motivo de um monstro.
+EVENT_04_07_39_0062_15 = Entendi.|É um jeito de pensar bem a sua cara, meu amo.|Se é uma resposta comum ou não, aí já é outra história.
+EVENT_04_07_39_0062_16 = Sem querer, inclino a cabeça, em dúvida, diante da pergunta de <color=BLUE><servant_rank></color>.<keywait>||Se um ser chamado de monstro tem razão e consciência,|deve ter lá os seus motivos para fazer mal aos humanos.<keywait>||Ferir alguém é algo a ser condenado.|Mas, se existe um motivo, mesmo que venha de um monstro,|não se deve ignorá-lo... eu acho.
+EVENT_04_07_39_0062_17 = Entendi.|É um jeito de pensar bem a sua cara, meu amo.|Se é uma resposta comum ou não, aí já é outra história.
+EVENT_04_07_40_0010 = Mais uma vez... consegui vencer, sabe-se lá como.<keywait>||Ou seja, consegui sobreviver.
+EVENT_04_07_40_0020_00 = Foi uma vitória de dar orgulho.|Meu Maestro já é <honorific m=um Mestre f=uma Mestra> de primeira.|Recebe os meus aplausos!
+EVENT_04_07_40_0020_10 = Uma vitória de dar orgulho, é?<keywait>||As palavras de <color=BLUE><servant_rank></color> me deixam feliz.|Sinto que fiquei mais forte e que a vitória foi bem merecida.<keywait>||Mas...
+EVENT_04_07_40_0020_100 = Entendo...|Mas por que seriam loucos?|Por não serem “normais”?
+EVENT_04_07_40_0020_110 = Entendo...|Mas, para quem vê de fora, eles devem mesmo ser o que se chama de loucos.
+EVENT_04_07_40_0020_120 = Por que será que são loucos?|Por não serem “normais”?
+EVENT_04_07_40_0020_20 = <color=BLUE>Twice</color>, o homem de jaleco que encontrei certa noite, me disse uma coisa.<keywait>||Que eu devia compreender o adversário e só então <ruby=matá-lo>derrotá-lo</ruby>.|Do contrário, a luta não teria sentido.<keywait>||Será que consegui compreender aqueles dois nestes sete dias, contando o período de preparação?
+EVENT_04_07_40_0020_30 = É claro que não.|Mas... que seja assim.
+EVENT_04_07_40_0020_40 = Quem não conhece os outros não chega a ser humano.|É importante se esforçar para compreender o adversário.|Não nego as palavras do homem de jaleco, mas...
+EVENT_04_07_40_0020_50 = No fim, qualquer um além de nós mesmos é um estranho.|Não se pode compreender tudo do adversário.|Nem fazer com que ele compreenda tudo de nós.
+EVENT_04_07_40_0020_60 = <color=BLUE><servant_rank></color> diz isso e baixa um pouco os olhos.<keywait>||Será que a luta contra o inimigo desta vez mexeu com ela?
+EVENT_04_07_40_0020_70 = Dizem que <color=RED>Vlad III</color>, em vida, foi chamado de louco pela crueldade do empalamento e acabou virando até monstro.
+EVENT_04_07_40_0020_80 = ... E tu?|Também achas que aqueles dois são loucos?
+EVENT_04_07_40_0020_90 = Acho.<Voice=SC_PLYR_EVENT_04_07_40_0020_90_A>|Não acho.<Voice=SC_PLYR_EVENT_04_07_40_0020_90_B>|Não sei.<Voice=SC_PLYR_EVENT_04_07_40_0020_90_C>
 EVENT_04_07_40_0021_00 =
-EVENT_04_07_40_0021_10 =
-EVENT_04_07_40_0021_100 =
-EVENT_04_07_40_0021_11 =
-EVENT_04_07_40_0021_110 =
-EVENT_04_07_40_0021_12 =
-EVENT_04_07_40_0021_120 =
-EVENT_04_07_40_0021_123 =
-EVENT_04_07_40_0021_124 =
-EVENT_04_07_40_0021_125 =
-EVENT_04_07_40_0021_126 =
+EVENT_04_07_40_0021_10 = <honorific m=Um mago f=Uma maga> de primeira, é?<keywait>||As palavras de <color=BLUE><servant_rank></color> me deixam feliz.|Sinto que fiquei mais forte e que a vitória foi bem merecida.<keywait>||Mas...
+EVENT_04_07_40_0021_100 = Resposta franca.|Então o que faz dele um homem mau?|E o que ele teria de fazer para ser justo?
+EVENT_04_07_40_0021_11 = “Compreender o adversário”, é?|Para mim, achar que se pode compreender outra pessoa já é arrogância.
+EVENT_04_07_40_0021_110 = Entendo. Mas, para quem vê de fora,|os atos dele devem parecer os de um homem mau.
+EVENT_04_07_40_0021_12 = Não digo, é claro, que não haja valor em se esforçar para conhecer as pessoas.|Mas...
+EVENT_04_07_40_0021_120 = O que será que leva as pessoas a julgar alguém como mau?|Ou, pelo outro lado, qual é a definição de estar certo?
+EVENT_04_07_40_0021_123 = Justiça e mal, sanidade e loucura...|Tudo isso muda conforme a situação e a posição de cada um.
+EVENT_04_07_40_0021_124 = Sem uma definição clara nem uma linha que os separe, é apenas o ponto de vista de alguém.
+EVENT_04_07_40_0021_125 = Ou seja, conforme a época, o lugar, a cultura e as circunstâncias, qualquer um pode ser justo ou mau.
+EVENT_04_07_40_0021_126 = Pensando bem, talvez a história também seja assim.<keywait>||Até nas epopeias que exaltam a justiça|e engrandecem vitórias brilhantes, sempre há gente do lado que foi aniquilado.<keywait>||Seja qual for a interpretação,|é estranho decretar que só o lado derrotado é mau.
 EVENT_04_07_40_0021_127 =
-EVENT_04_07_40_0021_128 =
-EVENT_04_07_40_0021_129 =
-EVENT_04_07_40_0021_13 =
-EVENT_04_07_40_0021_14 =
-EVENT_04_07_40_0021_15 =
+EVENT_04_07_40_0021_128 = Mas ajudar alguém, criar um laço com essa pessoa...|Talvez a loucura seja justamente a sanidade que condena isso.|... Não acha?
+EVENT_04_07_40_0021_129 = Não é bem assim.<Voice=SC_PLYR_EVENT_04_07_40_0021_129_A>|... Talvez.<Voice=SC_PLYR_EVENT_04_07_40_0021_129_B>|Não sei.<Voice=SC_PLYR_EVENT_04_07_40_0021_129_C>
+EVENT_04_07_40_0021_13 = Você pode achar que entendeu e sentir pena, mas, no fim, não há como saber se aquilo é verdade.|As pessoas não são tão simples.
+EVENT_04_07_40_0021_14 = <color=BLUE><servant_rank></color> diz isso e baixa um pouco os olhos.<keywait>||É difícil compreender as pessoas...|Não deixa de ser lugar-comum,|mas parece ter um peso especial para <color=BLUE><servant_rank></color>.
+EVENT_04_07_40_0021_15 = Nosso inimigo desta vez, <color=BLUE>Vlad III</color>, foi tido como um homem mau em vida pela crueldade do empalamento e acabou virando modelo de monstro.
 EVENT_04_07_40_0021_16 =
-EVENT_04_07_40_0021_90 =
-EVENT_04_07_40_0110 =
-EVENT_04_07_40_0110_00 =
-EVENT_04_07_40_0120 =
-EVENT_04_07_40_0150 =
-EVENT_04_07_40_0160 =
-EVENT_04_07_40_0170 =
-EVENT_04_07_40_0180 =
-EVENT_04_07_40_0200 =
-EVENT_04_07_41_0010 =
-EVENT_04_07_41_0011 =
-EVENT_04_07_41_0012 =
-EVENT_04_07_41_0020 =
-EVENT_04_07_41_0021 =
-EVENT_04_07_41_0030 =
-EVENT_04_07_41_0031 =
-EVENT_04_07_41_0032 =
-EVENT_04_07_41_0040 =
+EVENT_04_07_40_0021_90 = Acho.<Voice=SC_PLYR_EVENT_04_07_40_0021_90_A>|Não acho.<Voice=SC_PLYR_EVENT_04_07_40_0021_90_B>|Não sei.<Voice=SC_PLYR_EVENT_04_07_40_0021_90_C>
+EVENT_04_07_40_0110 = E o que vem a ser o “normal”?|Não seria loucura bem maior impor aos outros um conceito tão vago e subjetivo?
+EVENT_04_07_40_0110_00 = Isto não passa de uma impressão minha, mas...
+EVENT_04_07_40_0120 = ... fico pensando.|Não seriam todos os grandes nomes e heróis que realizaram algo aquilo que se chama de loucos?
+EVENT_04_07_40_0150 = Talvez não valha para todos os grandes nomes, mas <color=BLUE><servant_rank></color> tem certa razão.<keywait>||Minamoto no Yoshitsune, que desceu um despenhadeiro a galope.|Aníbal, que cruzou os Alpes. Francisco Xavier, que atravessou os mares...<keywait>||Eles realizaram o que, na época, “não era normal”.|Deve ser por isso que até hoje são lembrados como grandes nomes.
+EVENT_04_07_40_0160 = Não discordo do que ela pensa...<keywait>||Mas me chamou a atenção a voz de <color=BLUE><servant_rank></color>,|melancólica como nunca.
+EVENT_04_07_40_0170 = Quero te perguntar mais uma coisa.|Ainda não revelei meu Nome Verdadeiro, mas...
+EVENT_04_07_40_0180 = Se eu fosse uma louca, marcada por uma alcunha desonrosa, o que farias?
+EVENT_04_07_40_0200 = Saber é Saber.<Voice=SC_PLYR_EVENT_04_07_40_0200_A>|Não consigo imaginar.<Voice=SC_PLYR_EVENT_04_07_40_0200_B>|... Acho que não ia gostar muito.<Voice=SC_PLYR_EVENT_04_07_40_0200_C>
+EVENT_04_07_41_0010 = ... Entendo.
+EVENT_04_07_41_0011 = Matar o próprio eu para estar sempre certo.|Houve um tolo que conservava a “sanidade” desse jeito.
+EVENT_04_07_41_0012 = Desculpa.|Você acabou de ter uma vitória enorme, meu amo, e eu aqui fazendo pergunta boba.
+EVENT_04_07_41_0020 = ...
+EVENT_04_07_41_0021 = Eu já devia estar farto dessa imagem vazia de justiça...|Mesmo assim, empurrei isso para cima <honorific m=do meu próprio Mestre f=da minha própria Mestra>.
+EVENT_04_07_41_0030 = Foi uma pergunta um tanto repentina.|Perdoa-me, Maestro.
+EVENT_04_07_41_0031 = ... Ora, ora.|Parece que eu também ainda tenho muito a aprender.
+EVENT_04_07_41_0032 = O que você pensa agora, meu amo, vou guardar bem gravado no peito...
+EVENT_04_07_41_0040 = Guardarei bem no peito a tua resposta.

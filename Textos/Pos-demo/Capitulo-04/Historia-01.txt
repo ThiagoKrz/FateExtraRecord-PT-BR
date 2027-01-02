@@ -1,374 +1,374 @@
-EVENT_04_01_01_0010 =
-EVENT_04_01_01_0020 =
-EVENT_04_01_01_0030 =
-EVENT_04_01_01_0040 =
-EVENT_04_01_01_0050 =
-EVENT_04_01_01_0060 =
-EVENT_04_01_01_0070 =
-EVENT_04_01_01_0071 =
-EVENT_04_01_01_0072 =
-EVENT_04_01_01_0072_00 =
-EVENT_04_01_01_0080 =
-EVENT_04_01_01_0081 =
-EVENT_04_01_01_0082 =
-EVENT_04_01_01_0090 =
-EVENT_04_01_01_0091 =
-EVENT_04_01_01_0092 =
-EVENT_04_01_01_0092_00 =
-EVENT_04_01_01_0100 =
-EVENT_04_01_01_0101 =
-EVENT_04_01_01_0110 =
-EVENT_04_01_01_0111 =
-EVENT_04_01_01_0112 =
-EVENT_04_01_02_0010 =
-EVENT_04_01_02_0011 =
-EVENT_04_01_02_0012 =
-EVENT_04_01_03_0010 =
+EVENT_04_01_01_0010 = Por terem poder, as pessoas se desviam do caminho.
+EVENT_04_01_01_0020 = E desejam um poder fora dos limites|para se desviarem do caminho.
+EVENT_04_01_01_0030 = Essa contradição também é uma prova de humanidade.
+EVENT_04_01_01_0040 = Mesmo num mundo sem conflitos,
+EVENT_04_01_01_0050 = mesmo num mundo cheio de harmonia, surgem exceções.
+EVENT_04_01_01_0060 = Para quê?
+EVENT_04_01_01_0070 = De repente, sinto um aperto e me sento na cama.<keywait>||Pelo silêncio, ainda deve ser|mais cedo do que a hora em que costumo acordar.<keywait>||Sem pensar em nada, olho para o lado e...
+EVENT_04_01_01_0071 = Ouço um leve ruído e abro os olhos.<keywait>||Eu me sento na cama, levanto o rosto e...
+EVENT_04_01_01_0072 = Sinto uma leve presença e abro os olhos.<keywait>||Eu me sento na cama, levanto o rosto e...
+EVENT_04_01_01_0072_00 = Mente serena como um espelho de água...|Coração vazio, vontade de ferro, lenha por cama, fel por ceia...|Dobram os sinos do mosteiro de Jetavana...
+EVENT_04_01_01_0080 = ...!!<keywait>||<color=BLUE><servant_rank></color> está bem ao meu lado, dormindo com gosto,|a respiração tranquila.<keywait>||É mesmo... Ontem à noite, dividi a cama com <color=BLUE><servant_rank></color>...
+EVENT_04_01_01_0081 = ...?!<keywait>||<color=BLUE><servant_rank></color> está de pé no meio do quarto,|brandindo as espadas sozinho.<keywait>||Está meio dormindo? Ou será que bateu a cabeça...?<keywait>||Pelo que me lembro, ontem à noite|ele dormia ao meu lado...
+EVENT_04_01_01_0082 = ...?!<keywait>||<color=BLUE><servant_rank></color> está sentada no meio do quarto, resmungando alguma coisa sozinha.<keywait>||Está meio dormindo ou jogando uma maldição em alguém...?<keywait>||Pelo que me lembro, ontem à noite <color=BLUE><servant_rank></color> dormia ao meu lado...
+EVENT_04_01_01_0090 = Uaaah...|Acordaste, Maestro? Já é de manhã?
+EVENT_04_01_01_0091 = Bom dia, <honorific m=Mestre f=Mestra>.|Ainda é mais cedo do que de costume, mas...
+EVENT_04_01_01_0092 = Esvazie a mente, e até o fogo fica fresco.|Passou da garganta, já se esquece que queimava.|Roma não se fez num dia, e quem tem boca vai a Nara...
+EVENT_04_01_01_0092_00 = Ah!|B-Bom dia, <ruby=Mestre>meu amo</ruby>!
+EVENT_04_01_01_0100 = Hum? O que foi?|Por que arregalas os olhos desse jeito...?
+EVENT_04_01_01_0101 = Por acaso acordei você?
+EVENT_04_01_01_0110 = B-Bom dia.<Voice=SC_PLYR_EVENT_04_01_01_0110_A>|Q-Q-Que dia lindo hoje, né?!<Voice=SC_PLYR_EVENT_04_01_01_0110_B>|... Dormiu bem?<Voice=SC_PLYR_EVENT_04_01_01_0110_C>
+EVENT_04_01_01_0111 = O que está fazendo?<Voice=SC_PLYR_EVENT_04_01_01_0111_A>|Está meio dormindo...?<Voice=SC_PLYR_EVENT_04_01_01_0111_B>|Dormiu bem?<Voice=SC_PLYR_EVENT_04_01_01_0111_C>
+EVENT_04_01_01_0112 = O que está fazendo?<Voice=SC_PLYR_EVENT_04_01_01_0112_A>|É um ritual de maldição?<Voice=SC_PLYR_EVENT_04_01_01_0112_B>|... Você pirou?<Voice=SC_PLYR_EVENT_04_01_01_0112_C>
+EVENT_04_01_02_0010 = Umu, bom dia, <ruby=Mestre>Maestro</ruby>.|Que bela noite foi a de ontem.|Todo o cansaço que eu trazia desapareceu.
+EVENT_04_01_02_0011 = Nada de mais.|Eu estava treinando com a espada.|Desde que acordei, não consigo sossegar.
+EVENT_04_01_02_0012 = ... O quê? Ora...|Eu tava aqui, desesperada, recitando um encantamento|pra ver se me controlava.
+EVENT_04_01_03_0010 = Hum? Mas, neste lugar, o tempo não é sempre o mesmo?|... Mal amanheceu e já estás com esquisitices, Maestro.
 EVENT_04_01_03_0011 =
-EVENT_04_01_03_0012 =
-EVENT_04_01_04_0010 =
-EVENT_04_01_04_0011 =
-EVENT_04_01_04_0012 =
-EVENT_04_01_04_0012_00 =
-EVENT_04_01_04_0012_01 =
-EVENT_04_01_05_0010 =
-EVENT_04_01_05_0011 =
-EVENT_04_01_05_0012 =
-EVENT_04_01_05_0020 =
-EVENT_04_01_05_0030 =
-EVENT_04_01_05_0031 =
-EVENT_04_01_05_0032 =
-EVENT_04_01_05_0040 =
-EVENT_04_01_05_0041 =
-EVENT_04_01_05_0041_00 =
-EVENT_04_01_05_0042 =
-EVENT_04_01_05_0050 =
-EVENT_04_01_05_0051 =
-EVENT_04_01_05_0051_00 =
-EVENT_04_01_05_0052 =
-EVENT_04_01_05_0060 =
-EVENT_04_01_05_0062 =
-EVENT_04_01_06_0010 =
-EVENT_04_01_06_0011 =
+EVENT_04_01_03_0012 = É, de certa forma, é uma maldição em mim mesma.|Eu tava aqui, desesperada, recitando um encantamento|pra ver se me controlava.
+EVENT_04_01_04_0010 = Umu.|Meu sono de ontem à noite foi profundo como poucos.|Todo o cansaço que eu trazia desapareceu.
+EVENT_04_01_04_0011 = Sim. Foi uma noite muito agradável.|Mas, não sei por quê, não consigo sossegar desde que acordei.|Eu estava treinando com a espada.
+EVENT_04_01_04_0012 = Não, é o contrário, o contrário!|Eu tava aqui, desesperada, recitando um encantamento|pra não pirar de vez.
+EVENT_04_01_04_0012_00 = Com a presa ali do lado, é instinto de raposa dar uma bocada.|Mas eu, hein! Eu resisti com todas as forças!|Me elogia, <ruby=Mestre>meu amo</ruby>!
+EVENT_04_01_04_0012_01 = Do que você está falando?<Voice=SC_PLYR_EVENT_04_01_04_0012_01_A>|Apareceu a raposa assanhada!<Voice=SC_PLYR_EVENT_04_01_04_0012_01_B>|... Uma bocada?<Voice=SC_PLYR_EVENT_04_01_04_0012_01_C>
+EVENT_04_01_05_0010 = Pois bem.|Ontem, o pano caiu sobre a terceira rodada.|Hoje, ele se ergue para a quarta.
+EVENT_04_01_05_0011 = Pois bem.|A terceira rodada terminou ontem.|Hoje, enfim, começa a quarta.
+EVENT_04_01_05_0012 = Tá booom, então vamos lá!|Ignorando com toda a elegância a cortada sem graça do <ruby=Mestre>meu amo</ruby>...|Acabou a terceira rodada, e hoje começa a quarta!
+EVENT_04_01_05_0020 = As palavras de <color=BLUE><servant_rank></color> me trazem à memória a luta que durou até ontem,|tudo o que aconteceu na terceira rodada.<keywait>||As duas <color=BLUE>Alices</color> que desapareceram.|E a <color=BLUE>Tohsaka Rin</color>, que se feriu na luta contra a <color=BLUE>Rani</color>.<keywait>||Falando nisso, o que terá sido da <color=BLUE>Tohsaka</color>?|Ela deve estar em tratamento na enfermaria...
+EVENT_04_01_05_0030 = Humpf. Mal despertas e já te preocupas com aquela rival?|... Não aprendes nunca, Maestro!
+EVENT_04_01_05_0031 = Francamente.|Mal acordou e já está se preocupando com os outros.|Você não muda mesmo.
+EVENT_04_01_05_0032 = Ééé?|Você se preocupa tanto assim|com a garota das maria-chiquinhas pretas?
+EVENT_04_01_05_0040 = Quanto ao que houve ontem, eu ainda não te perdoei.|Por que usaste um Selo de Comando num lugar daqueles?|Um Selo que se guarda para o momento decisivo!|
+EVENT_04_01_05_0041 = Quanto ao que houve ontem,|obedeci à sua ordem, <honorific m=Mestre f=Mestra>,|mas ainda não me convenci.
+EVENT_04_01_05_0041_00 = Usar um Selo de Comando num momento daqueles...|Para mim, que sou um Servo,|isso não passa de insanidade.
+EVENT_04_01_05_0042 = Aliás, sobre você ter usado o Selo de Comando...|Pra falar a verdade, eu ainda tô um pouquinho brava, viu?!
+EVENT_04_01_05_0050 = <color=BLUE><servant_rank></color> acordou de ótimo humor,|mas, de uma hora para outra, fica toda emburrada.<keywait>||“O que houve ontem” deve ser o fato|de eu ter usado um Selo de Comando para salvar a <color=BLUE>Tohsaka</color>.<keywait>||Mas...
+EVENT_04_01_05_0051 = <color=BLUE><servant_rank></color>, que parecia de ótimo humor,|fecha a cara de uma hora para outra.<keywait>||“O que houve ontem” deve ser o fato|de eu ter usado um Selo de Comando para salvar a <color=BLUE>Tohsaka</color>.<keywait>||<color=BLUE><servant_rank></color> deve estar irritado porque gastei à toa|um direito de ordem absoluta que só pode ser usado três vezes, mas...
+EVENT_04_01_05_0051_00 = Calma, calma.<Voice=SC_PLYR_EVENT_04_01_05_0051_00_A>|Não precisa se irritar tanto...<Voice=SC_PLYR_EVENT_04_01_05_0051_00_B>|“Insanidade” não é pesado demais?<Voice=SC_PLYR_EVENT_04_01_05_0051_00_C>
+EVENT_04_01_05_0052 = <color=BLUE><servant_rank></color>, que até agora há pouco estava tão comportada,|bufa de repente pelo nariz.<keywait>||“Ter usado o Selo de Comando” deve ser|o que fiz para salvar a <color=BLUE>Tohsaka</color>.<keywait>||Mas, se bem me lembro, naquela hora ela disse que jamais ficaria brava comigo...
+EVENT_04_01_05_0060 = Por que está tão brava?<Voice=SC_PLYR_EVENT_04_01_05_0060_A>|Calma, calma.<Voice=SC_PLYR_EVENT_04_01_05_0060_B>|... Está com dor de barriga?<Voice=SC_PLYR_EVENT_04_01_05_0060_C>
+EVENT_04_01_05_0062 = Por que está brava?<Voice=SC_PLYR_EVENT_04_01_05_0062_A>|O que foi que não te agradou?<Voice=SC_PLYR_EVENT_04_01_05_0062_B>|Você não gosta da Tohsaka?<Voice=SC_PLYR_EVENT_04_01_05_0062_C>
+EVENT_04_01_06_0010 = Ora, já chega!|Se <color=BLUE>Rin</color> te preocupa tanto assim,|vai até a <color=RED>enfermaria</color> de uma vez!
+EVENT_04_01_06_0011 = ... Hah. Bom, que seja.|Duvido que você entenda a gravidade do que fez,|mas discutir aqui não muda o passado.
 EVENT_04_01_06_0011_00 =
-EVENT_04_01_06_0012 =
-EVENT_04_01_06_0012_00 =
-EVENT_04_01_06_0012_01 =
-EVENT_04_01_07_0010 =
-EVENT_04_01_07_0011 =
-EVENT_04_01_07_0012 =
-EVENT_04_01_09_0010 =
-EVENT_04_01_09_0020 =
-EVENT_04_01_09_0030 =
-EVENT_04_01_09_0040 =
-EVENT_04_01_09_0041 =
-EVENT_04_01_09_0042 =
-EVENT_04_01_09_0050 =
-EVENT_04_01_09_0060 =
-EVENT_04_01_09_0070 =
-EVENT_04_01_09_0080 =
-EVENT_04_01_09_0090 =
-EVENT_04_01_09_0100 =
-EVENT_04_01_09_0110 =
-EVENT_04_01_09_0120 =
-EVENT_04_01_09_0130 =
-EVENT_04_01_10_0010 =
-EVENT_04_01_11_0010 =
-EVENT_04_01_11_0010_00 =
-EVENT_04_01_11_0010_01 =
-EVENT_04_01_12_0010 =
-EVENT_04_01_12_0020 =
-EVENT_04_01_12_0030 =
-EVENT_04_01_12_0040 =
-EVENT_04_01_12_0050 =
-EVENT_04_01_12_0060 =
-EVENT_04_01_12_0070 =
-EVENT_04_01_12_0080 =
-EVENT_04_01_12_0090 =
-EVENT_04_01_13_0010 =
-EVENT_04_01_13_0020 =
-EVENT_04_01_14_0010 =
-EVENT_04_01_14_0030 =
-EVENT_04_01_14_0030_00 =
-EVENT_04_01_15_0010 =
-EVENT_04_01_15_0020 =
-EVENT_04_01_15_0030 =
-EVENT_04_01_15_0040 =
-EVENT_04_01_15_0050 =
-EVENT_04_01_15_0060 =
-EVENT_04_01_15_0070 =
-EVENT_04_01_15_0080 =
-EVENT_04_01_15_0090 =
-EVENT_04_01_15_0100 =
-EVENT_04_01_15_0110 =
-EVENT_04_01_15_0120 =
-EVENT_04_01_15_0130 =
-EVENT_04_01_15_0140 =
-EVENT_04_01_15_0150 =
-EVENT_04_01_15_0150_00 =
-EVENT_04_01_15_0150_01 =
-EVENT_04_01_15_0160 =
-EVENT_04_01_15_0161 =
-EVENT_04_01_15_0162 =
-EVENT_04_01_15_0170 =
-EVENT_04_01_15_0170_00 =
-EVENT_04_01_15_0170_00_00 =
-EVENT_04_01_15_0170_00_01 =
-EVENT_04_01_15_0170_00_02 =
-EVENT_04_01_15_0170_01 =
-EVENT_04_01_15_0170_02 =
-EVENT_04_01_15_0170_03 =
-EVENT_04_01_15_0170_04 =
-EVENT_04_01_15_0170_05 =
-EVENT_04_01_15_0170_05_00 =
-EVENT_04_01_15_0170_06 =
-EVENT_04_01_15_0170_07 =
-EVENT_04_01_15_0170_08 =
-EVENT_04_01_15_0171 =
-EVENT_04_01_15_0172 =
-EVENT_04_01_15_0172_00 =
-EVENT_04_01_15_0172_01 =
-EVENT_04_01_15_0172_02 =
-EVENT_04_01_21_0010 =
-EVENT_04_01_21_0020 =
-EVENT_04_01_21_0030 =
-EVENT_04_01_21_0040 =
-EVENT_04_01_21_0050 =
-EVENT_04_01_22_0010 =
-EVENT_04_01_22_0020 =
-EVENT_04_01_23_0010 =
-EVENT_04_01_23_0020 =
-EVENT_04_01_24_0010 =
-EVENT_04_01_24_0020 =
-EVENT_04_01_25_0010 =
-EVENT_04_01_25_0010_00 =
-EVENT_04_01_25_0010_01 =
-EVENT_04_01_25_0010_02 =
-EVENT_04_01_25_0010_03 =
-EVENT_04_01_25_0010_04 =
-EVENT_04_01_25_0010_05 =
-EVENT_04_01_25_0010_06 =
-EVENT_04_01_25_0010_07 =
-EVENT_04_01_25_0010_08 =
-EVENT_04_01_25_0010_09 =
-EVENT_04_01_25_0010_10 =
-EVENT_04_01_25_0010_11 =
-EVENT_04_01_25_0010_12 =
-EVENT_04_01_25_0010_13 =
-EVENT_04_01_28_0010 =
-EVENT_04_01_28_0011 =
-EVENT_04_01_28_0012 =
-EVENT_04_01_28_0020 =
-EVENT_04_01_28_0021 =
-EVENT_04_01_28_0022 =
-EVENT_04_01_29_0030 =
-EVENT_04_01_29_0031 =
-EVENT_04_01_29_0032 =
-EVENT_04_01_29_0040 =
-EVENT_04_01_29_0040_00 =
-EVENT_04_01_29_0040_00_00 =
-EVENT_04_01_29_0040_10 =
-EVENT_04_01_29_0040_20 =
-EVENT_04_01_29_0040_30 =
-EVENT_04_01_29_0040_40 =
-EVENT_04_01_29_0040_50 =
+EVENT_04_01_06_0012 = Aff! É nisso que dá ter <honorific m=um Mestre tão desligado f=uma Mestra tão desligada>!|Co-ra-ção de don-ze-la!|Vê se entende isso! Vamos, repete comigo!
+EVENT_04_01_06_0012_00 = Co-ra-ção de don-ze-la!<Voice=SC_PLYR_EVENT_04_01_06_0012_00_A>|Bon-da-de de no-ve-la!<Voice=SC_PLYR_EVENT_04_01_06_0012_00_B>|Ro-ma-ri-a na ca-pe-la!<Voice=SC_PLYR_EVENT_04_01_06_0012_00_C>|Cãi-bra na ca-ne-la!<Voice=SC_PLYR_EVENT_04_01_06_0012_00_D>
+EVENT_04_01_06_0012_01 = ... Ufa, deixa pra lá!|Se quer tanto saber daquela garota,|por que não vai dar uma olhada na <color=RED>enfermaria</color>?
+EVENT_04_01_07_0010 = Já que despertamos tão cedo,|bem que podíamos rolar na cama mais um pouco...
+EVENT_04_01_07_0011 = Ontem, Tohsaka Rin parecia estar se forçando.|Espero que já esteja se recuperando...
+EVENT_04_01_07_0012 = Ganhar a preocupação do meu amo é luxo demais.|Dá até vontade de soltar uma alfinetada.
+EVENT_04_01_09_0010 = Ora, você...
+EVENT_04_01_09_0020 = Quando entro na enfermaria, vejo a <color=BLUE>Tohsaka</color> sentada na beira da cama.<keywait>||Ela levanta o rosto e me encara com estranheza.
+EVENT_04_01_09_0030 = Quer alguma coisa?|Por acaso veio rir do meu estado lamentável?
+EVENT_04_01_09_0040 = Há um quê de espinho nessas palavras.|E olha que meu Maestro se deu ao trabalho de vir visitá-la.
+EVENT_04_01_09_0041 = Que palavras mais ásperas.|Bom, eu já não contava com um agradecimento sincero.
+EVENT_04_01_09_0042 = Grrr! Que jeito mais espinhoso de falar!|O meu amo vem até aqui fazer uma visita|e ela trata assim, com esse pouco-caso!
+EVENT_04_01_09_0050 = Você se meteu na luta dos outros|e acha que me salvou?
+EVENT_04_01_09_0060 = Deve ser ótimo ser você, né?|Graças à sua <ruby=anomalia>intromissão</ruby>,|meus planos foram todos por água abaixo.
+EVENT_04_01_09_0070 = Eu perdi até o <color=BLUE>Lancer</color>...|Fiquei sem o meu Servo.|Você deve estar adorando isso.
+EVENT_04_01_09_0080 = Com essas palavras, a <color=BLUE>Tohsaka</color> me dirige uma raiva|que nem tenta esconder.<keywait>||... Ela tem razão de se zangar.|Tinha um desejo para realizar com o Santo Graal,|e devia ser algo que valia arriscar a própria vida.
+EVENT_04_01_09_0090 = Eu me intrometi na luta dela por conta própria e só arranquei esse desejo ainda em botão.<keywait>||Achar que fui eu quem a salvou|não passa de presunção.<keywait>||É claro que não fiz por mal.|Mas, sem memórias e sem nem sequer um motivo para lutar,|acabei roubando o desejo dela.
+EVENT_04_01_09_0100 = ... E, com essa história,|o seu mistério ficou ainda maior.
+EVENT_04_01_09_0110 = Pensa bem.|Interferir na luta dos outros é uma quebra de regras|que abala as bases do sistema, sabia?
+EVENT_04_01_09_0120 = Não me parece que você seja|um daqueles raros gênios da magia...|Afinal, quem é você?
+EVENT_04_01_09_0130 = Não sei.<Voice=SC_PLYR_EVENT_04_01_09_0130_A>|Eu sou eu.<Voice=SC_PLYR_EVENT_04_01_09_0130_B>|... Sou um raro gênio da magia.<Voice=SC_PLYR_EVENT_04_01_09_0130_C>
+EVENT_04_01_10_0010 = ... Quem sou eu?<keywait>||Minhas memórias continuam sem voltar e não encontro sentido em lutar.|Por isso, nem à pergunta da <color=BLUE>Tohsaka</color>|consigo dar uma resposta satisfatória.
+EVENT_04_01_11_0010 = Eu sou eu...<keywait>||Minhas memórias continuam sem voltar e não encontro sentido em lutar.|Tudo o que consigo dar|é essa resposta vaga.
+EVENT_04_01_11_0010_00 = Não fala coisa engraçada com essa cara de quem pede licença.|E se isso repercutir nas minhas feridas, hein?
+EVENT_04_01_11_0010_01 = A <color=BLUE>Tohsaka</color> franze a testa, contrariada.<keywait>||Mas minhas memórias continuam sem voltar e não encontro sentido em lutar. Só me resta fazer uma piada e desconversar.
+EVENT_04_01_12_0010 = E, para começo de conversa, mesmo que a <color=BLUE>Tohsaka</color> diga que quebrei as regras,|isso ainda não faz o menor sentido para mim.<keywait>||Será que, sem perceber,|acabei fazendo algo tão absurdo assim?
+EVENT_04_01_12_0020 = ... Hunf. Nem se deu conta, é?|Bom, esse jeito avoado é bem a sua cara.
+EVENT_04_01_12_0030 = Ainda não perdoei você por ter me salvado, mas...
+EVENT_04_01_12_0040 = você me derrubou da disputa.|Se não lutar de um jeito que me convença,|a conta não fecha.
+EVENT_04_01_12_0050 = <center>Foram anunciados os confrontos|<center>da quarta rodada.
+EVENT_04_01_12_0060 = <center>Pedimos aos participantes que consultem a <color=RED>tela</color>|<center>no salão.
+EVENT_04_01_12_0070 = Parece que já saiu quem você vai enfrentar na quarta rodada.|Ei, não fica aí no mundo da lua!|Endireita essa postura!!
+EVENT_04_01_12_0080 = Se está com pena de mim, dispenso.|O que eu vou fazer daqui pra frente, eu mesma penso.
+EVENT_04_01_12_0090 = O anúncio deve estar no salão, como sempre.|Por que não vai logo ver?
+EVENT_04_01_13_0010 = Se está com pena de mim, dispenso.|O que eu vou fazer daqui pra frente, eu mesma penso.
+EVENT_04_01_13_0020 = A quarta rodada vai começar, não vai?|Por que não confere quem é o adversário|e vai pra Arena?
+EVENT_04_01_14_0010 = Por insistência da <color=BLUE>Tohsaka</color>, venho ao salão|conferir quem será meu adversário.<keywait>||Quando volto os olhos para a tela,|as letras começam a correr num ritmo vertiginoso e...
+EVENT_04_01_14_0030 = Estou olhando para o nome que apareceu na tela|quando, de repente, um calafrio me sobe pela espinha.<keywait>||O que sinto às minhas costas não é uma simples intenção de matar.|É um olhar viscoso, que se enrosca em mim...
+EVENT_04_01_14_0030_00 = ... Você...
+EVENT_04_01_15_0010 = ...
+EVENT_04_01_15_0020 = Cabelos ruivos e cacheados, uma máscara de expressão cômica.|Um vestido que passa dos joelhos,|num corpo alto e magro.<keywait>||A cara de palhaço e o traje carmesim|têm algo de distorcido e despertam em mim|uma inquietação que não sei explicar.
+EVENT_04_01_15_0030 = É... Gostei...|Você parece muito... muito... “uma delícia”.
+EVENT_04_01_15_0040 = Essa figura chamada <color=BLUE>Run Ru</color> deve ser quem vou enfrentar desta vez.<keywait>||No fundo dos buracos da máscara, dois olhos de um brilho escuro e viscoso,|como os de uma cobra, me encaram sem desviar.<keywait>||Enquanto suporto aquele olhar, que tem algo de loucura...
+EVENT_04_01_15_0050 = O palhaço, <color=BLUE>Run Ru</color>...
+EVENT_04_01_15_0060 = A voz que ouço de repente é a do <color=BLUE>Julius</color>.<keywait>||Seus olhos, frios como gelo, estão voltados para <color=BLUE>Run Ru</color>.
+EVENT_04_01_15_0070 = Não esperava que esta mulher chegasse tão longe.
+EVENT_04_01_15_0080 = Mas faz sentido.|Ela matou vários participantes no local das preliminares.|É uma força que age nas sombras...
+EVENT_04_01_15_0090 = As palavras dele me espantam.<keywait>||Então o <color=BLUE>Julius</color> não era o único que eliminava candidatos|nas preliminares para reduzir a concorrência...?
+EVENT_04_01_15_0100 = Errado.|O que ela quer é só uma refeição.|Não está reduzindo a concorrência.
+EVENT_04_01_15_0110 = Ela me poupou o trabalho de acabar com você.|Para <honorific m=um Mestre indigno f=uma Mestra indigna>, é a adversária ideal.|Hunf. Matem-se à vontade.
+EVENT_04_01_15_0120 = Com essas palavras, o <color=BLUE>Julius</color> se afasta.<keywait>||<color=BLUE>Run Ru</color> nem olha para ele.|Continua a me encarar|como se me lambesse com os olhos.
+EVENT_04_01_15_0130 = Que conversa foi essa?|<color=BLUE>Run Ru</color> não lembra de nada, nada!
+EVENT_04_01_15_0140 = Ah, mas que fome...|Se for você, será que dá para comer?
+EVENT_04_01_15_0150 = Ah, é. Pode chamar <color=BLUE>Run Ru</color>|de <color=BLUE>Run Ru</color>, tá?
+EVENT_04_01_15_0150_00 = Senão, é triste.|Nome de verdade, essas coisas... é triste.|<color=BLUE>Run Ru</color> é <color=BLUE>Run Ru</color>.
+EVENT_04_01_15_0150_01 = É um palhaço que todo mundo adora, sabia?|Então... me dá essa carne, tá?|Hihihihihi...
+EVENT_04_01_15_0160 = Hum...|Essa palhaça diz coisas um tanto inquietantes.|O vermelho do traje não é nada mau, mas...
+EVENT_04_01_15_0161 = Ora, mais uma Mestra que diz coisas sinistras.|Assustadora demais para uma palhaça...
+EVENT_04_01_15_0162 = Nossa. Eu achava que todo Mestre fosse humano,|mas também tem youkai no meio, né?
+EVENT_04_01_15_0170 = Que tipo de Servo há de seguir|uma Mestra palhaça como aquela?|Mal posso esperar para enfrentá-lo.
+EVENT_04_01_15_0170_00 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Fiquei vendo tudo daqui, de fininho.|Então seu próximo adversário é aquela pessoa de vermelho.
+EVENT_04_01_15_0170_00_00 = A voz do anúncio me chega aos ouvidos.|Não sei por quê, parece mais nítida do que de costume.<keywait>||... Ah, claro. O torneio chegou à metade.|O número de Mestres sobreviventes diminuiu,|e a igreja inteira perdeu a agitação.<keywait>||A Guerra do Santo Graal enfim chega à quarta rodada.|Preciso retomar o foco e encarar a luta...
+EVENT_04_01_15_0170_00_01 = A primeira metade da Arena da quarta rodada, o <color=RED>7º andar</color>, foi liberada.
+EVENT_04_01_15_0170_00_02 = Todos os participantes devem chegar ao fim do andar em até três dias e obter a <color=RED><ruby=Primary Trigger>primeira Chave Criptográfica</ruby></color>.
+EVENT_04_01_15_0170_01 = Como atendente da loja, sou imparcial com todos.|Na verdade, eu nem deveria dizer isto, mas...
+EVENT_04_01_15_0170_02 = Sinto uma <color=RED>presença assustadora</color> atrás daquela pessoa.|Com certeza, é do Servo dela.
+EVENT_04_01_15_0170_03 = Deve ser um Espírito Heroico de muito renome.|Compre bastante coisa|e prepare-se para a luta, tá?
+EVENT_04_01_15_0170_04 = Que Espírito Heroico é esse?<Voice=SC_PLYR_EVENT_04_01_15_0170_04_A>|... Isso é assustar para vender?<Voice=SC_PLYR_EVENT_04_01_15_0170_04_B>
+EVENT_04_01_15_0170_05 = Como não consigo vê-lo,|não sei os detalhes...
+EVENT_04_01_15_0170_05_00 = O que sinto é vermelho e preto...|É um Espírito Heroico que lembra sangue e trevas.|Tome muito cuidado.
+EVENT_04_01_15_0170_06 = Meio a meio, é claro.|É mesmo conversa de vendedora,|mas a preocupação também é de verdade, viu?
+EVENT_04_01_15_0170_07 = A propósito, aquela Mestra de vermelho|nunca comprou <color=RED>comida</color> na nossa loja,|nem uma única vez até esta quarta rodada...
+EVENT_04_01_15_0170_08 = Acho natural acabar torcendo|por Mestres que compram bastante.|Hihihi.
+EVENT_04_01_15_0171 = Os Servos são escolhidos pela afinidade com o Mestre.|Pois bem, que tipo de Servo será que segue|uma Mestra palhaça?
+EVENT_04_01_15_0172 = Acho que é humana.<Voice=SC_PLYR_EVENT_04_01_15_0172_A>|Acho que não é youkai.<Voice=SC_PLYR_EVENT_04_01_15_0172_B>|Acho que é só uma pessoa bizarra.<Voice=SC_PLYR_EVENT_04_01_15_0172_C>
+EVENT_04_01_15_0172_00 = Hein? Aquilo também é gente, tecnicamente?|Então aquela cara... é maquiagem?
+EVENT_04_01_15_0172_01 = ... Será que aquilo era pra assustar|o <ruby=Mestre>meu amo</ruby>?|Dá mais vontade de rir do que medo.
+EVENT_04_01_15_0172_02 = Isso me deixou um pouquinho curiosa.|Que tipo de Servo será que segue uma Mestra dessas,|com quem nem dá pra conversar...?
+EVENT_04_01_21_0010 = Ora, passou também pela terceira rodada.|<honorific m=Um Mestre astuto f=Uma Mestra astuta>, como eu esperava.|Já reunindo informações logo cedo?
+EVENT_04_01_21_0020 = Eu estava aqui prestando homenagem|a uma Mestra que morreu na terceira rodada.|Este era o lugar de sempre dela.
+EVENT_04_01_21_0030 = Quem morreu foi uma menina chamada <color=BLUE>Kiriko Arkham</color>.|De vez em quando, trocávamos informações.|Era atrevida, mas não dava para não gostar dela.
+EVENT_04_01_21_0040 = ... Ora? O que foi?|Com os olhos arregalados assim...|Isso mexeu com você de algum jeito?
+EVENT_04_01_21_0050 = Kiriko morreu?<Voice=SC_PLYR_EVENT_04_01_21_0050_A>|Deve ser algum engano...<Voice=SC_PLYR_EVENT_04_01_21_0050_B>|Por que ela perdeu?<Voice=SC_PLYR_EVENT_04_01_21_0050_C>
+EVENT_04_01_22_0010 = Sim, não há engano.|A prova é que ela não está aqui agora...
+EVENT_04_01_22_0020 = Pelo visto, foi <color=BLUE>Leo</color> quem a derrotou.|Topar com ele já nesta altura...|Só posso dizer que foi falta de sorte.
+EVENT_04_01_23_0010 = Não há engano nenhum.|Como você sabe, nesta guerra, perder é o fim.|Não seria nada estranho ela cair aqui, não acha?
+EVENT_04_01_23_0020 = Pelo visto, foi <color=BLUE>Leo</color> quem a derrotou.|Topar com ele já nesta altura...|Só posso dizer que foi falta de sorte.
+EVENT_04_01_24_0010 = Por quê? Ora, simplesmente deve ter faltado a ela|força para vencer o adversário.
+EVENT_04_01_24_0020 = Parece que o adversário dela era <color=BLUE>Leo</color>.|Topar com ele já nesta altura...|Só posso dizer que foi falta de sorte.
+EVENT_04_01_25_0010 = Na quarta rodada, as lutas ficam ainda mais intensas.|Os participantes que restaram são todos cheios de truques.|E sua adversária não é exceção, é claro...
+EVENT_04_01_25_0010_00 = Dizem que ela matou todos os que enfrentou até agora|de um <color=RED>jeito muito cruel</color>.|Bem, não passa de boato.
+EVENT_04_01_25_0010_01 = Sinto algo horrendo por baixo daquela máscara cômica.|Trate de lutar sem baixar a guarda.
+EVENT_04_01_25_0010_02 = Não passa de boato, mas dizem que a sua adversária|matou todos os que enfrentou até agora|de um <color=RED>jeito muito cruel</color>.
+EVENT_04_01_25_0010_03 = Sinto algo horrendo por baixo daquela máscara cômica.|Trate de lutar sem baixar a guarda.
+EVENT_04_01_25_0010_04 = E aí? Já estamos na quarta rodada, a metade da Guerra do Santo Graal.|Você está sabendo usar os Code Casts|ligados aos Artefatos Místicos?
+EVENT_04_01_25_0010_05 = Claro.<Voice=SC_PLYR_EVENT_04_01_25_0010_05_A>|Ainda não.<Voice=SC_PLYR_EVENT_04_01_25_0010_05_B>|Code... Cast?<Voice=SC_PLYR_EVENT_04_01_25_0010_05_C>
+EVENT_04_01_25_0010_06 = Que bom. Então vou te contar uma curiosidade.|Isto vai quebrar um pouco a imersão, mas...
+EVENT_04_01_25_0010_07 = É? Então trate de se acostumar o quanto antes.|Daqui pra frente, sem aproveitar os Code Casts ao máximo,|não vai dar pra vencer.
+EVENT_04_01_25_0010_08 = Hã? Não conhecer já é demais. Só pode ser mentira, né?|Daqui pra frente, sem aproveitar os Code Casts também,|não vai dar pra vencer.
+EVENT_04_01_25_0010_09 = Pra quando os Comandos que você recebe não ajudam,|tem um Code Cast bem útil. Com ele, você|<color=RED>descarta um Comando e compra mais dois</color>.
+EVENT_04_01_25_0010_10 = O Code Cast de “<ruby=Redraw>troca de Comandos</ruby>” pode ser usado|com o Artefato Místico <color=RED>Amuleto de truques</color>.|Se empacar numa batalha, experimente!
+EVENT_04_01_25_0010_11 = Pra quando os Comandos que você recebe não ajudam,|tem um Code Cast bem útil. Com ele, você|<color=RED>descarta um Comando e compra mais dois</color>.
+EVENT_04_01_25_0010_12 = O Code Cast de “<ruby=Redraw>troca de Comandos</ruby>” pode ser usado|com o Artefato Místico <color=RED>Amuleto de truques</color>.|Se empacar numa batalha, experimente!
+EVENT_04_01_25_0010_13 = ... Mas, olha, não é só pra você|que eu digo essas palavras de incentivo.|Não vá entender errado, viu?
+EVENT_04_01_28_0010 = Hum.|Uma selva... Bem diferente do andar anterior.
+EVENT_04_01_28_0011 = Parece que isto imita uma selva tropical.|Que Arena mais abafada.
+EVENT_04_01_28_0012 = Nossa! Que Arena abafada.|Será que isso imita uma selva?
+EVENT_04_01_28_0020 = Mas que calor!|Maestro, sempre que pudermos, vamos pela sombra.
+EVENT_04_01_28_0021 = Num ambiente destes, não se deve correr demais.|<honorific m=Mestre f=Mestra>, cuidado com o aumento repentino da temperatura do corpo.
+EVENT_04_01_28_0022 = É o extremo oposto daquele mundo de gelo.|É só andar um pouquinho que já começo a suar.
+EVENT_04_01_29_0030 = Humpf.|Assim não podemos avançar.|Se querem quebrar algo, que não seja o caminho.
+EVENT_04_01_29_0031 = Que problema.|Assim não dá para avançar.|Uma hora a SE.RA.PH deve se reparar sozinha, mas...
+EVENT_04_01_29_0032 = Hummm, e agora?|Assim não dá pra avançar.|Que gente mais inconveniente, viu?!
+EVENT_04_01_29_0040 = Pois bem.|Numa hora destas, não é com a força de <honorific m=um mago f=uma maga> que se deve contar?|Não podes dar um jeito nisso?
+EVENT_04_01_29_0040_00 = ... Ora, ora!!
+EVENT_04_01_29_0040_00_00 = Hum, nada mau!|Então interferiste no reparo automático da SE.RA.PH.
+EVENT_04_01_29_0040_10 = Levanto o rosto ao ouvir aquela voz.<keywait>||Do alto de uma árvore,|<color=BLUE>Run Ru</color> e o Servo inimigo nos observam.
+EVENT_04_01_29_0040_20 = Aldeias, cidades, fortalezas...|Em nome de uma causa maior, é forçoso reduzi-las a cinzas.|No entanto...
+EVENT_04_01_29_0040_30 = Pode quebrar, quebrar,|que aquela criança conserta tudo.|Então vamos quebrar um montão, tá?
+EVENT_04_01_29_0040_40 = Sim! Vamos, minha esposa.|O banquete de sangue nos aguarda mais adiante...!!
+EVENT_04_01_29_0040_50 = Que gente mais egoísta.|Meu Maestro não é oficina de consertos!
 EVENT_04_01_29_0041 =
-EVENT_04_01_29_0041_00 =
-EVENT_04_01_29_0041_01 =
-EVENT_04_01_29_0042 =
-EVENT_04_01_29_0042_00 =
-EVENT_04_01_29_0042_01 =
-EVENT_04_01_30_0010 =
+EVENT_04_01_29_0041_00 = Francamente. Quebram tudo o que querem|e deixam o conserto por nossa conta.
+EVENT_04_01_29_0041_01 = Hum. Hacker é hacker, mesmo.|Você acessou o programa de reparo da SE.RA.PH, então.
+EVENT_04_01_29_0042 = E aí, <ruby=Mestre>meu amo</ruby>? Não tem nenhuma magia útil|ou <ruby=Habilidade>técnica secreta</ruby> bem conveniente|pra tirar a gente deste aperto?
+EVENT_04_01_29_0042_00 = Ai, que máximo! Você acessou o programa de reparo|da SE.RA.PH assim, num zás, foi?|Arrasou, <ruby=Mestre>meu amo</ruby>!
+EVENT_04_01_29_0042_01 = Esses dois vão sair quebrando tudo daqui pra frente também.|Que dupla de demolidores!
+EVENT_04_01_30_0010 = ... Mas teu conserto não foi nada mau.|Não sei como o fizeste, mas é digno de <honorific m=um mago f=uma maga>.
 EVENT_04_01_30_0011 =
-EVENT_04_01_30_0012 =
-EVENT_04_01_38_0010 =
-EVENT_04_01_38_0011 =
-EVENT_04_01_38_0012 =
-EVENT_04_01_38_0020 =
-EVENT_04_01_38_0021 =
-EVENT_04_01_38_0022 =
-EVENT_04_01_39_0010 =
-EVENT_04_01_39_0011 =
-EVENT_04_01_39_0012 =
-EVENT_04_01_39_0020 =
+EVENT_04_01_30_0012 = Com a magia de reparo tão útil do <ruby=Mestre>meu amo</ruby>,|vamos em frente rapidinho!
+EVENT_04_01_38_0010 = Avançar quebrando a Arena, com tamanha liberdade...|Bem que eu gostaria de imitá-los, mas...
+EVENT_04_01_38_0011 = Pelo jeito, eles não estão quebrando a Arena|para nos atrapalhar.
+EVENT_04_01_38_0012 = Nossa! Aqueles dois|tão arrebentando a Arena ali também!
+EVENT_04_01_38_0020 = O caminho dos tiranos não combina conosco.|Sigamos sempre o caminho dos reis.
+EVENT_04_01_38_0021 = Francamente... Esses dois fazem o que bem entendem.
+EVENT_04_01_38_0022 = Isso aí até eu consigo fazer, mas destruir|infraestrutura pública já é demais!
+EVENT_04_01_39_0010 = ... Hum?|Pretendes mesmo ir além daqui ainda hoje?
+EVENT_04_01_39_0011 = Espere, <honorific m=Mestre f=Mestra>.|Ainda pretende avançar?
+EVENT_04_01_39_0012 = Espera aí, <ruby=Mestre>meu amo</ruby>.|Você pretende ir assim até o fundo?
+EVENT_04_01_39_0020 = Daqui em diante, o programa de reparo da SE.RA.PH|não parece estar ativo.|Assim, nem tu podes refazer o caminho.
 EVENT_04_01_39_0021 =
-EVENT_04_01_39_0022 =
-EVENT_04_01_39_0030 =
-EVENT_04_01_39_0031 =
-EVENT_04_01_39_0032 =
-EVENT_04_01_41_0010_00 =
-EVENT_04_01_41_0010_01 =
-EVENT_04_01_41_0010_02 =
-EVENT_04_01_41_0010_03 =
-EVENT_04_01_41_0010_04 =
-EVENT_04_01_41_0010_05 =
-EVENT_04_01_41_0010_06 =
-EVENT_04_01_41_0010_07 =
-EVENT_04_01_41_0010_08 =
-EVENT_04_01_41_0010_09 =
-EVENT_04_01_41_0010_10 =
-EVENT_04_01_41_0010_11 =
-EVENT_04_01_41_0010_12 =
-EVENT_04_01_41_0010_13 =
-EVENT_04_01_41_0010_14 =
-EVENT_04_01_41_0010_15 =
-EVENT_04_01_41_0010_16 =
-EVENT_04_01_41_0010_17 =
-EVENT_04_01_41_0010_18 =
-EVENT_04_01_41_0010_19 =
-EVENT_04_01_41_0010_20 =
-EVENT_04_01_41_0010_21 =
-EVENT_04_01_41_0010_22 =
-EVENT_04_01_41_0010_23 =
-EVENT_04_01_41_0010_24 =
-EVENT_04_01_41_0010_25 =
-EVENT_04_01_41_0011_00 =
-EVENT_04_01_41_0011_01 =
-EVENT_04_01_41_0011_02 =
-EVENT_04_01_41_0011_03 =
-EVENT_04_01_41_0011_04 =
-EVENT_04_01_41_0011_05 =
-EVENT_04_01_41_0011_06 =
-EVENT_04_01_41_0011_07 =
-EVENT_04_01_41_0011_08 =
-EVENT_04_01_41_0011_09 =
-EVENT_04_01_41_0011_10 =
-EVENT_04_01_41_0011_11 =
-EVENT_04_01_41_0011_12 =
-EVENT_04_01_41_0012 =
-EVENT_04_01_41_0012_00 =
-EVENT_04_01_41_0012_01 =
-EVENT_04_01_41_0012_02 =
-EVENT_04_01_41_0012_03 =
-EVENT_04_01_41_0012_04 =
-EVENT_04_01_41_0012_05 =
-EVENT_04_01_41_0012_06 =
-EVENT_04_01_41_0012_07 =
-EVENT_04_01_41_0012_08 =
-EVENT_04_01_41_0012_09 =
-EVENT_04_01_41_0012_10 =
-EVENT_04_01_41_0012_11 =
-EVENT_04_01_41_0012_12 =
-EVENT_04_01_41_0260 =
-EVENT_04_01_41_0260_00 =
-EVENT_04_01_41_0260_10 =
-EVENT_04_01_41_0260_100 =
-EVENT_04_01_41_0260_110 =
-EVENT_04_01_41_0260_20 =
-EVENT_04_01_41_0260_30 =
-EVENT_04_01_41_0260_40 =
-EVENT_04_01_41_0260_50 =
-EVENT_04_01_41_0260_60 =
-EVENT_04_01_41_0260_70 =
-EVENT_04_01_41_0260_80 =
-EVENT_04_01_41_0260_90 =
-EVENT_04_01_42_0010 =
-EVENT_04_01_42_0011 =
-EVENT_04_01_42_0012 =
-EVENT_04_01_42_0020 =
-EVENT_04_01_42_0020_00 =
-EVENT_04_01_42_0021 =
-EVENT_04_01_42_0022 =
-EVENT_04_01_45_0010 =
-EVENT_04_01_45_0011 =
-EVENT_04_01_45_0012 =
-EVENT_04_01_46_0010 =
-EVENT_04_01_46_0011 =
-EVENT_04_01_46_0012 =
-EVENT_04_01_46_0020 =
-EVENT_04_01_46_0021 =
-EVENT_04_01_46_0022 =
-EVENT_04_01_47_0010 =
-EVENT_04_01_47_0010_13_00 =
-EVENT_04_01_47_0010_14 =
-EVENT_04_01_47_0010_15 =
-EVENT_04_01_47_0011 =
-EVENT_04_01_47_0011_14 =
-EVENT_04_01_47_0012 =
-EVENT_04_01_47_0020 =
-EVENT_04_01_47_0021 =
-EVENT_04_01_47_0022 =
-EVENT_04_01_47_0030 =
-EVENT_04_01_47_0040 =
-EVENT_04_01_47_0041 =
-EVENT_04_01_47_0042 =
-EVENT_04_01_47_0050 =
-EVENT_04_01_47_0051 =
-EVENT_04_01_47_0052 =
-EVENT_04_01_47_0060 =
-EVENT_04_01_47_0061 =
-EVENT_04_01_47_0062 =
-EVENT_04_01_47_0070 =
-EVENT_04_01_47_0071 =
-EVENT_04_01_47_0071_00 =
-EVENT_04_01_47_0071_01 =
-EVENT_04_01_47_0072 =
-EVENT_04_01_47_0072_00 =
-EVENT_04_01_47_0072_01 =
-EVENT_04_01_47_0072_02 =
-EVENT_04_01_47_0072_03 =
-EVENT_04_01_47_0072_04 =
-EVENT_04_01_47_0072_05 =
-EVENT_04_01_47_0072_06 =
-EVENT_04_01_47_0072_07 =
-EVENT_04_01_47_0072_08 =
-EVENT_04_01_47_0072_09 =
-EVENT_04_01_52_0010 =
-EVENT_04_01_52_0011 =
-EVENT_04_01_52_0012 =
-EVENT_04_01_53_0010 =
-EVENT_04_01_53_0010_00 =
-EVENT_04_01_53_0010_01 =
-EVENT_04_01_53_0010_02 =
-EVENT_04_01_53_0010_03 =
-EVENT_04_01_53_0010_04 =
-EVENT_04_01_53_0010_05 =
-EVENT_04_01_53_0010_06 =
-EVENT_04_01_53_0010_07 =
-EVENT_04_01_53_0011 =
-EVENT_04_01_53_0011_00 =
-EVENT_04_01_53_0011_01 =
+EVENT_04_01_39_0022 = Daqui pra frente, o programa de reparo da SE.RA.PH|não parece estar ativo.|Assim, nem o <ruby=Mestre>meu amo</ruby> consegue consertar o caminho.
+EVENT_04_01_39_0030 = Encerremos por hoje a exploração da Arena|e voltemos amanhã.
+EVENT_04_01_39_0031 = Vamos encerrar por hoje a exploração da Arena|e voltar amanhã.
+EVENT_04_01_39_0032 = Vamos encerrar por hoje a exploração da Arena|e voltar amanhã, tá?
+EVENT_04_01_41_0010_00 = Oh! Se isto não é um milagre,|o que mais poderia ser?!
+EVENT_04_01_41_0010_01 = Por milagre nos encontramos, por milagre nos matamos.|Eis, precisamente...
+EVENT_04_01_41_0010_02 = O tal do destino?|Ou será uma provação?|Huhuhuhuhu...
+EVENT_04_01_41_0010_03 = <color=BLUE>Run Ru</color> ri de um jeito sinistro, e, ao seu lado,|um homem exibe uma expressão de puro êxtase.<keywait>||Não há dúvida. Esse homem|é o Servo inimigo que enfrentaremos na quarta rodada!
+EVENT_04_01_41_0010_04 = Veja, <color=RED>minha esposa</color>!|Eis, sem dúvida, a oferenda suprema|que Deus nos concedeu!
+EVENT_04_01_41_0010_05 = ... Suprema, é?|Então será que <color=BLUE>Run Ru</color>|também vai conseguir comer?
+EVENT_04_01_41_0010_06 = Sim!|E veja aquele Espírito Heroico de vermelho!
+EVENT_04_01_41_0010_07 = Diante de seu olhar altivo, até a Lua no céu perde o brilho.|É ela a musa que eu sempre busquei!
+EVENT_04_01_41_0010_08 = Vou trespassar com esta lança aquele corpo esguio!|Não posso deixar de trespassá-lo!|E por quê...?
+EVENT_04_01_41_0010_09 = Sim, por quê?|Porque em vocês há beleza.
+EVENT_04_01_41_0010_10 = Hunf.|Que modo mais teatral de falar.|Em matéria de teatro, eu também não perco, mas...
+EVENT_04_01_41_0010_11 = Oferenda? O que queres dizer com isso?|Não somos flores nem doces, sabias?
+EVENT_04_01_41_0010_12 = Pois bem.|Vou lhes ensinar a verdade, grandes rivais.
+EVENT_04_01_41_0010_13 = Nos funerais, diz o padre:|por ter sido amado demais por Deus,|o falecido foi chamado ao Céu.
+EVENT_04_01_41_0010_14 = Exato! Amor é morte. A morte é que é amor!|É justamente por amor que...|não consigo conter a vontade de matar vocês!
+EVENT_04_01_41_0010_15 = O homem arregala os olhos injetados de sangue|e solta um brado feroz.<keywait>||As palavras dele já não fazem sentido,|mas é a vontade crua de matar naqueles olhos|que faz meu corpo se encolher.
+EVENT_04_01_41_0010_16 = E então, minha esposa?|Posso banhá-los em sangue aqui e agora?
+EVENT_04_01_41_0010_17 = Hummm... Deixa ver...|Mas parece que aquela criança|ainda não se preparou.
+EVENT_04_01_41_0010_18 = O quê?! Você aí, <honorific m=Mestre f=Mestra>!|Será possível que ainda nem começou|o preparo para subir à nossa mesa?!
+EVENT_04_01_41_0010_19 = Preparo?<Voice=SC_PLYR_EVENT_04_01_41_0010_19_A>|Hã, não estou entendendo...<Voice=SC_PLYR_EVENT_04_01_41_0010_19_B>|... J-Já comecei!<Voice=SC_PLYR_EVENT_04_01_41_0010_19_C>
+EVENT_04_01_41_0010_20 = Um ingrediente de primeira,|e que desperdício...|Meu faro se embotou. Assim, não há o que fazer.
+EVENT_04_01_41_0010_21 = Não! Não está nem perto do ponto!|E, se nem isso sabe sobre si,|de fato ainda era cedo demais!
+EVENT_04_01_41_0010_22 = É.|Aquela criança parece uma delícia, mas...|o apetite não vem. Agora não precisa.
+EVENT_04_01_41_0010_23 = Se é assim, que seja.|Não é sempre que alguém desperta o seu interesse.|Convém tratar bem.
+EVENT_04_01_41_0010_24 = Sim.|Por pouco não deixei escapar a ocasião certa.|Agradeçam ao olho apurado da minha esposa!!
+EVENT_04_01_41_0010_25 = Uahahahahahahaaa!!
+EVENT_04_01_41_0011_00 = Um olhar tão intenso que parece querer abater até a Lua.|É ele o Apolo que eu sempre busquei!
+EVENT_04_01_41_0011_01 = Vou trespassar com esta lança aquele corpo vigoroso!|Não posso deixar de trespassá-lo!|E por quê...?
+EVENT_04_01_41_0011_02 = Heh.|Que jeito mais teatral de falar.|Por acaso é o Espírito Heroico de algum ator de palco?
+EVENT_04_01_41_0011_03 = Se for, tudo bem, mas não temos tanto tempo livre|para assistir ao espetáculo de um canastrão.
+EVENT_04_01_41_0011_04 = Ora, ora.|Quebrar a Arena para abrir caminho onde não há...|Desta vez, os inimigos fazem mesmo o que bem entendem.
+EVENT_04_01_41_0011_05 = A propósito, <honorific m=Mestre f=Mestra>.|Nas ações daquele homem, já houve algo|que pode dar uma pista do Nome Verdadeiro dele.
+EVENT_04_01_41_0011_06 = Ele arremessou uma arma contra nós|junto com um inimigo, não foi?|Que arma era?
+EVENT_04_01_41_0011_07 = Não, não era isso.|Um machado não teria se cravado no inimigo daquele jeito.
+EVENT_04_01_41_0011_08 = Tente lembrar mais uma vez.|Que arma aquele homem|arremessou contra nós?
+EVENT_04_01_41_0011_09 = Ora, vamos, não era isso.|Será que a emboscada assustou tanto você|que nem deu para olhar direito?
+EVENT_04_01_41_0011_10 = Tente lembrar mais uma vez.|Que arma aquele homem|arremessou contra nós?
+EVENT_04_01_41_0011_11 = Isso. Se a arma é uma lança,|é bem provável que o inimigo seja um <color=RED>Lancer</color>.|Claro que ainda não dá para afirmar.
+EVENT_04_01_41_0011_12 = Saber que é um Lancer ainda nos deixa longe do Nome Verdadeiro,|mas não é um mau começo.|Vamos continuar reunindo informações nesse ritmo.
+EVENT_04_01_41_0012 = Sim!|E veja aquela fera enigmática!
+EVENT_04_01_41_0012_00 = Diante de seu olhar afiado,|até relíquias malditas manchadas de sangue perdem o brilho.|É ela a raposa de Teumesso que eu sempre busquei!
+EVENT_04_01_41_0012_01 = Vou trespassar com esta lança aquele corpo sedutor!|Não posso deixar de trespassá-lo!|E por quê...?
+EVENT_04_01_41_0012_02 = Que eu sou bela é óbvio, mas esse jeito de falar|não é pomposo demais? Aliás,|nem dá pra entender o que ele diz.
+EVENT_04_01_41_0012_03 = Mergulhar no próprio mundinho, tudo bem,|mas o que será que ele quer dizer com “oferenda”?
+EVENT_04_01_41_0012_04 = Concordo.|Aquele ali já perdeu o juízo todinho.
+EVENT_04_01_41_0012_05 = Mas olha só, <ruby=Mestre>meu amo</ruby>!|Com o que o Servo inimigo fez, a gente já conseguiu|uma pista do Nome Verdadeiro dele.
+EVENT_04_01_41_0012_06 = A arma que aquele Servo inimigo jogou na gente|junto com um inimigo mixuruca!|Você lembra o que era, né?
+EVENT_04_01_41_0012_07 = Hummm. Acho que não era, não.|Com um machado, não ia dar|pra trespassar um corpo daquele jeito.
+EVENT_04_01_41_0012_08 = Tenta lembrar mais uma vez.|Que arma aquele homem jogou na gente|junto com o inimigo?
+EVENT_04_01_41_0012_09 = Hummm... Por acaso o <ruby=Mestre>meu amo</ruby> é do tipo|que nem enxerga o que não interessa?|Aquilo não era uma katana, não.
+EVENT_04_01_41_0012_10 = Tenta lembrar mais uma vez.|Que arma aquele homem jogou na gente|junto com o inimigo?
+EVENT_04_01_41_0012_11 = Isso! Se a arma é uma lança,|é bem provável que o inimigo seja um <color=RED>Lancer</color>.|Mas ainda não dá pra cravar.
+EVENT_04_01_41_0012_12 = Que começo promissor!|Saber que é um Lancer ainda deixa a gente longe|do Nome Verdadeiro, mas já ajuda a desmascarar ele!
+EVENT_04_01_41_0260 = Ao lado de <color=BLUE><servant_rank></color>, fico sem palavras diante da cena.<keywait>||Pelo visto, os inimigos seguiram em frente|destruindo a Arena pelo caminho.<keywait>||Desta vez, não são só as palavras. As ações dos adversários também passam de qualquer limite.
+EVENT_04_01_41_0260_00 = Humpf.|Que dupla de fala mais desconexa.|E ainda por cima falam alto. Meus ouvidos doem.
+EVENT_04_01_41_0260_10 = Mas ouve, Maestro.|Nas ações daquele homem, já houve algo|que pode dar uma pista do Nome Verdadeiro dele.
+EVENT_04_01_41_0260_100 = Umu. Pela arma que usa,|é bem provável que seja um <color=RED>Lancer</color>.|Mas ainda não posso afirmar.
+EVENT_04_01_41_0260_110 = Muito bem, Maestro.|Saber que é um Lancer não basta para chegar ao Nome Verdadeiro,|mas continuemos a reunir informações sobre o inimigo.
+EVENT_04_01_41_0260_20 = Ele arremessou uma arma contra nós|junto com um inimigo, não foi?|Que arma era?
+EVENT_04_01_41_0260_30 = Um machado.<Voice=SC_PLYR_EVENT_04_01_41_0260_30_A>|Uma lança.<Voice=SC_PLYR_EVENT_04_01_41_0260_30_B>|Uma katana.<Voice=SC_PLYR_EVENT_04_01_41_0260_30_C>
+EVENT_04_01_41_0260_40 = Humpf. Não era, não.|Aquilo te pareceu uma machadinha ou algo assim?
+EVENT_04_01_41_0260_50 = Tenta lembrar mais uma vez.|Que arma o Servo inimigo|arremessou contra nós?
+EVENT_04_01_41_0260_60 = Um machado.<Voice=SC_PLYR_EVENT_04_01_41_0260_60_A>|Uma lança.<Voice=SC_PLYR_EVENT_04_01_41_0260_60_B>|Uma katana.<Voice=SC_PLYR_EVENT_04_01_41_0260_60_C>
+EVENT_04_01_41_0260_70 = Hum? Será que ainda não entendeste a relação|entre a Classe de um Servo e a arma que ele usa?
+EVENT_04_01_41_0260_80 = Tenta lembrar mais uma vez.|Que arma o Servo inimigo|arremessou contra nós?
+EVENT_04_01_41_0260_90 = Um machado.<Voice=SC_PLYR_EVENT_04_01_41_0260_90_A>|Uma lança.<Voice=SC_PLYR_EVENT_04_01_41_0260_90_B>|Uma katana.<Voice=SC_PLYR_EVENT_04_01_41_0260_90_C>
+EVENT_04_01_42_0010 = ... Mas que destruição espalhafatosa.
+EVENT_04_01_42_0011 = Mas, francamente, que estado deplorável.
+EVENT_04_01_42_0012 = Mas olha, esses dois tão passando da conta.|Avançar quebrando a Arena!
+EVENT_04_01_42_0020 = A ousadia me agrada, mas não posso fechar os olhos|à destruição do que é público.
+EVENT_04_01_42_0020_00 = De repente, algo me parece estranho e olho para a Arena adiante.<keywait>||Mas isto... A estrutura da Arena foi arrancada do lugar e está cruelmente destruída.<keywait>||Será que foi atingida pela investida daquele Servo?
+EVENT_04_01_42_0021 = Ora, ora. Eles não são os únicos|que usam esta Arena.
+EVENT_04_01_42_0022 = Até fera ferida tem mais juízo.|Que levem um processo por dano ao patrimônio!
+EVENT_04_01_45_0010 = Não suporto o calor daqui.|Vamos embora depressa.
+EVENT_04_01_45_0011 = Eu também estava querendo me refrescar.|Vamos recuperar o fôlego na igreja.
+EVENT_04_01_45_0012 = Nesta sauna de Arena, já tô pingando de suor.|Vamos voltar pra igreja e nos refrescar.
+EVENT_04_01_46_0010 = Ufa, que bom que aqui é fresco.|Francamente, que Arena mais abafada.
+EVENT_04_01_46_0011 = Ufa. Aqui está fresco.|O suor secou na hora.
+EVENT_04_01_46_0012 = Ufaaa! Que fresquinho!|A igreja à noite, geladinha assim... Renasci!
+EVENT_04_01_46_0020 = Quero lavar este suor o quanto antes.|Que saudade das termas!
+EVENT_04_01_46_0021 = Quem diria que chegaria o dia|em que eu me sentiria bem nesta igreja.
+EVENT_04_01_46_0022 = Agora, se desse pra emendar com um banho ao ar livre,|bem refinado, aí seria perfeito...
+EVENT_04_01_47_0010 = Maestro.|Hoje também te saíste muito bem|na exploração da Arena.
+EVENT_04_01_47_0010_13_00 = Pois bem.|Andar por aquele caminho ruim me cansou um pouco.|Que tal descansarmos por esta noite?
+EVENT_04_01_47_0010_14 = Descansar<Voice=SC_PLYR_EVENT_04_01_47_0010_14_A>|Ainda não<Voice=SC_PLYR_EVENT_04_01_47_0010_14_B>
+EVENT_04_01_47_0010_15 = Umu. Então, sem demora,|vamos ao leito.
+EVENT_04_01_47_0011 = Os inimigos desta vez são diferentes dos anteriores.|São inimigos e nada mais, obstáculos e nada mais.|Ainda que lhes falte um pouco de razão.
+EVENT_04_01_47_0011_14 = Descansar<Voice=SC_PLYR_EVENT_04_01_47_0011_14_A>|Ainda não<Voice=SC_PLYR_EVENT_04_01_47_0011_14_B>
+EVENT_04_01_47_0012 = <ruby=Mestre>Meu amo</ruby>, hoje na Arena você também brilhou|de um jeito que dá gosto de ver!
+EVENT_04_01_47_0020 = Depois de três batalhas, já tens porte de verdade.|Tens até a imponência de quem superou muitas lutas.
+EVENT_04_01_47_0021 = Mas aquela energia mágica,|capaz de abrir caminho quebrando a Arena...|A força dos dois parece ser autêntica.
+EVENT_04_01_47_0022 = Depois de três batalhas, sua magia|evoluiu a olhos vistos, né?|Não deixo mais ninguém chamar você de principiante!
+EVENT_04_01_47_0030 = Ainda te falta lapidação, mas,|quando vejo o quanto cresceste,|sinto assim, bem fundo, o peito ferver.
+EVENT_04_01_47_0040 = <color=BLUE><servant_rank></color> diz isso e sorri.|Essas palavras me alegram, mas...<keywait>||Quando penso nos inimigos desta vez,|não posso ficar só na alegria.<keywait>||Aqueles dois, que avançam quebrando a Arena|enquanto soltam palavras inquietantes, são adversários difíceis e insondáveis.
+EVENT_04_01_47_0041 = Concordo com as palavras de <color=BLUE><servant_rank></color>.<keywait>||A Guerra do Santo Graal já está na quarta batalha.|Ou seja, eles mataram pelo menos três Mestres.<keywait>||Não há dúvida de que aqueles dois também são fortes e já escaparam da morte inúmeras vezes.
+EVENT_04_01_47_0042 = <color=BLUE><servant_rank></color> fala com alegria, como se a conquista fosse dela. Essas palavras me deixam feliz.<keywait>||Mas, quando penso nos inimigos desta vez,|não posso ficar só na alegria.<keywait>||Aqueles dois, que avançam quebrando a Arena|enquanto soltam palavras inquietantes, são adversários difíceis e insondáveis.
+EVENT_04_01_47_0050 = Umu. O que me intriga|é aquele Servo chamar a Mestra de “minha esposa”.
+EVENT_04_01_47_0051 = Bom, a força deles eu até entendo,|mas não consigo acompanhar|nada do que os dois dizem e fazem.
+EVENT_04_01_47_0052 = Pois é.|Os adversários desta vez são|os mais esquisitos de todos até agora.
+EVENT_04_01_47_0060 = Há vários tipos de relação entre servo e senhor,|mas talvez aqueles dois estejam unidos|por algum laço especial.
+EVENT_04_01_47_0061 = Um Servo que chama a Mestra de esposa,|uma Mestra que só ri, como boa palhaça...|Não faço ideia do que vem pela frente.
+EVENT_04_01_47_0062 = Um Servo chamar a Mestra de “minha esposa”...|Que inve...|Digo, que coisa rara, né?
+EVENT_04_01_47_0070 = Se bem que...|se nós conseguiremos compreender aqueles dois|é outra história.
+EVENT_04_01_47_0071 = Se bem que talvez o erro seja achar|que dá para entendê-los ou prever alguma coisa.
+EVENT_04_01_47_0071_00 = Pois bem.|O calor da Arena deve ter consumido suas forças.|Que tal descansar por hoje?
+EVENT_04_01_47_0071_01 = Sim.|É o mais sensato.
+EVENT_04_01_47_0072 = ... Já sei! Desde a antiguidade se diz que, pra conhecer|o inimigo, comece pela boa esposa. Que tal me chamar|de “minha esposa” também, <ruby=Mestre>meu amo</ruby>?
+EVENT_04_01_47_0072_00 = Melhor não.<Voice=SC_PLYR_EVENT_04_01_47_0072_00_A>|Ainda é cedo.<Voice=SC_PLYR_EVENT_04_01_47_0072_00_B>|... Minha esposa!<Voice=SC_PLYR_EVENT_04_01_47_0072_00_C>
+EVENT_04_01_47_0072_01 = Aaah, que maldade, <ruby=Mestre>meu amo</ruby>!|Deixa de vergonha e me chama,|assim, na brincadeira, vai!
+EVENT_04_01_47_0072_02 = Bom, a gente já é um casal no verdadeiro sentido da palavra.|A esta altura, o jeito de chamar|nem faz tanta diferença!
+EVENT_04_01_47_0072_03 = Ainda é cedo!|Deixou uma porta aberta aí, hein...?
+EVENT_04_01_47_0072_04 = Se é “ainda”, quer dizer que um dia vai ser!|Vou interpretar assim, a meu favor, viu?
+EVENT_04_01_47_0072_05 = Aaaaah!|Chegou, chegou, o “minha esposa” chegou!|Ai, de tanta alegria, acho que vou subir aos céus...!
+EVENT_04_01_47_0072_06 = Mas é tão forte que minhas mãos podem até sair do controle.|Use o “minha esposa” do jeito certo,|respeitando o modo de usar e a dose, tá?
+EVENT_04_01_47_0072_07 = Bom, bom.|Nossa hora da farra de sempre fica por aqui.|Que tal descansar por hoje?
+EVENT_04_01_47_0072_08 = Descansar<Voice=SC_PLYR_EVENT_04_01_47_0072_08_A>|Ainda não<Voice=SC_PLYR_EVENT_04_01_47_0072_08_B>
+EVENT_04_01_47_0072_09 = Tá bom!|Então vamos já pra cama.
+EVENT_04_01_52_0010 = Está bem.|Quando quiseres descansar,|fala comigo de novo.
+EVENT_04_01_52_0011 = Está bem.|Quando terminar o que tem a fazer,|fale comigo de novo.
+EVENT_04_01_52_0012 = Tá bom.|Então, quando for descansar, fala comigo de novo.
+EVENT_04_01_53_0010 = O que foi?|Vamos descansar por hoje?
+EVENT_04_01_53_0010_00 = Descansar<Voice=SC_PLYR_EVENT_04_01_53_0010_00_A>|Ainda não<Voice=SC_PLYR_EVENT_04_01_53_0010_00_B>
+EVENT_04_01_53_0010_01 = Quando me deito, queira ou não,|a imagem da Mestra e do Servo inimigos me vem à mente.<keywait>||E, ao mesmo tempo, ecoam na minha cabeça|as palavras que a <color=BLUE>Tohsaka</color> disse na enfermaria.
+EVENT_04_01_53_0010_02 = “Você me derrubou da disputa.|Se não lutar de um jeito que me convença,|a conta não fecha.”<keywait>||Foi o que ela disse.<keywait>||Não sei o que seria “convencer”,|mas, também pela <color=BLUE>Tohsaka</color>, não posso lutar de um jeito vergonhoso.
+EVENT_04_01_53_0010_03 = Hum.|Aquela garota outra vez?
+EVENT_04_01_53_0010_04 = Desde que invadimos aquela luta,|só pensas nela.|Foste salvá-la e acabaste por te afeiçoar?
+EVENT_04_01_53_0010_05 = Um pouco.<Voice=SC_PLYR_EVENT_04_01_53_0010_05_A>|Não é isso.<Voice=SC_PLYR_EVENT_04_01_53_0010_05_B>|Sinto que a responsabilidade é minha.<Voice=SC_PLYR_EVENT_04_01_53_0010_05_C>
+EVENT_04_01_53_0010_06 = Hunf!|É certo que não se maltrata um pássaro ferido.|Mas aquela ali está longe de ser tão indefesa...
+EVENT_04_01_53_0010_07 = Hum? Dizes isso de coração?|É claro que não se maltrata um pássaro ferido,|mas aquela ali está longe de ser tão indefesa...
+EVENT_04_01_53_0011 = O que foi?|Já vai descansar por hoje?
+EVENT_04_01_53_0011_00 = O que foi?|É <color=BLUE>Tohsaka Rin</color> de novo?
+EVENT_04_01_53_0011_01 = Desde o fim da terceira rodada,|você parece só ter cabeça para ela.|Foi salvá-la e acabou se apegando?
 EVENT_04_01_53_0011_02 =
-EVENT_04_01_53_0011_03 =
-EVENT_04_01_53_0012 =
-EVENT_04_01_53_0012_00 =
-EVENT_04_01_53_0012_01 =
-EVENT_04_01_53_0012_02 =
-EVENT_04_01_53_0012_03 =
-EVENT_04_01_53_0012_04 =
-EVENT_04_01_53_0012_05 =
-EVENT_04_01_53_0012_06 =
-EVENT_04_01_54_0020 =
-EVENT_04_01_54_0021 =
-EVENT_04_01_54_0022 =
-EVENT_04_01_54_0030 =
-EVENT_04_01_54_0032 =
-EVENT_04_01_54_0032_00 =
-EVENT_04_01_54_0040 =
-EVENT_04_01_54_0041 =
-EVENT_04_01_54_0042 =
-EVENT_04_01_54_0050 =
-EVENT_04_01_54_0051 =
-EVENT_04_01_54_0052 =
-EVENT_04_01_54_0060 =
-EVENT_04_01_54_0061 =
-EVENT_04_01_54_0062 =
-EVENT_04_01_54_0070 =
-EVENT_04_01_54_0071 =
-EVENT_04_01_54_0072 =
-EVENT_04_01_55_0010 =
-EVENT_04_01_55_0011 =
+EVENT_04_01_53_0011_03 = Não minta. Está na sua cara.|No fundo, você se preocupa com ela, não é?
+EVENT_04_01_53_0012 = O que foi?|Já vai descansar por hoje?
+EVENT_04_01_53_0012_00 = Hummmmm...|De nooovo a garota das maria-chiquinhas pretas?
+EVENT_04_01_53_0012_01 = Desde que salvou a <color=BLUE>Rin-san</color>,|você fala dela a cada oportunidade...|Ah! Será que... é pra me provocar?!
+EVENT_04_01_53_0012_02 = Provocar?<Voice=SC_PLYR_EVENT_04_01_53_0012_02_A>|Não é isso.<Voice=SC_PLYR_EVENT_04_01_53_0012_02_B>|Na verdade, é.<Voice=SC_PLYR_EVENT_04_01_53_0012_02_C>
+EVENT_04_01_53_0012_03 = Ficar fazendo charminho desse jeito|pra me deixar com ciúme,|tipo isso, tipo assim!
+EVENT_04_01_53_0012_04 = Hummm, jura?|Não tá fazendo charminho|pra me deixar com ciúme?
+EVENT_04_01_53_0012_05 = Eu sabia!|Você queria me deixar com ciúme.|Meu amo, que pessoa terrível!
+EVENT_04_01_53_0012_06 = Só pra avisar, não precisa desses joguinhos.|Eu só tenho olhos pro meu amo!
+EVENT_04_01_54_0020 = <color=BLUE><servant_rank></color> murmura com ar intrigado|e solta um suspiro.<keywait>||Normalmente, ela diria algo como|“Muito bem! Eu protegerei <color=BLUE>Rin</color> também!”.
+EVENT_04_01_54_0021 = Talvez seja impressão minha, mas, desde que usei um Selo de Comando para salvar a <color=BLUE>Tohsaka</color>, as palavras de <color=BLUE><servant_rank></color> parecem mais duras.<keywait>||É natural que um Espírito Heroico se importe com o modo como se usa um Selo de Comando. Isso eu entendo, mas...<keywait>||Quando o assunto é ela, ele fica mais ranzinza do que de costume. ... Ah, será que isso é...
+EVENT_04_01_54_0022 = <color=BLUE><servant_rank></color> dispara, endurecendo o tom.<keywait>||Desde hoje de manhã, <color=BLUE><servant_rank></color> parece|querer distância da <color=BLUE>Tohsaka</color>.<keywait>||Será que ainda está brava por eu ter usado um Selo de Comando para salvar a <color=BLUE>Tohsaka</color>?
+EVENT_04_01_54_0030 = Ultimamente, <color=BLUE><servant_rank></color> fica de mau humor sempre que o assunto é a <color=BLUE>Tohsaka</color>.<keywait>||Até na visita à enfermaria,|ela ficou o tempo todo de cara emburrada.|Achei que fosse por causa do Selo de Comando, mas...<keywait>||... Já sei! Será que isso é...
+EVENT_04_01_54_0032 = Lá vem você de novo com algo nada a ver!|Por acaso tá querendo virar protagonista sem noção|de comédia romântica, <ruby=Mestre>meu amo</ruby>?
+EVENT_04_01_54_0032_00 = Se quiser, a gente repete mais uma vez|aquilo de hoje de manhã?
+EVENT_04_01_54_0040 = É ciúme!<Voice=SC_PLYR_EVENT_04_01_54_0040_A>|É dor de cotovelo!<Voice=SC_PLYR_EVENT_04_01_54_0040_B>|É mal de amor!<Voice=SC_PLYR_EVENT_04_01_54_0040_C>
+EVENT_04_01_54_0041 = Quer que eu me concentre na luta?<Voice=SC_PLYR_EVENT_04_01_54_0041_A>|Você gosta da Tohsaka?<Voice=SC_PLYR_EVENT_04_01_54_0041_B>|Dor de cotovelo?<Voice=SC_PLYR_EVENT_04_01_54_0041_C>
+EVENT_04_01_54_0042 = Aquilo de hoje de manhã?<Voice=SC_PLYR_EVENT_04_01_54_0042_A>|Co-ra-ção de don-ze-la!<Voice=SC_PLYR_EVENT_04_01_54_0042_B>|Ki-tsu-ne u-don!<Voice=SC_PLYR_EVENT_04_01_54_0042_C>
+EVENT_04_01_54_0050 = Hunf, guarda os disparates para os teus sonhos.|Isto, ciúme...?|É claro que não!
+EVENT_04_01_54_0051 = Francamente.|Se já sabe, não me pergunte.
+EVENT_04_01_54_0052 = Poxa! É disso que eu tô falando!|Ficar com surdez repentina e repetir tudo feito papagaio|é reação clássica de protagonista de comédia romântica!
+EVENT_04_01_54_0060 = Hunf, guarda os disparates para os teus sonhos.|Isto, dor de cotovelo...?|É claro que não!
+EVENT_04_01_54_0061 = Hum?|Não entendi a pergunta.|Como foi que a conversa chegou a esse ponto?
+EVENT_04_01_54_0062 = Poxa! Então você sabe, sim!|Não me faz repetir tantas vezes!
+EVENT_04_01_54_0070 = Hunf, guarda os disparates para os teus sonhos.|Isto, mal de amor...?|É claro que não!
+EVENT_04_01_54_0071 = O quê?|Ciúme, eu? De quem, por que razão|e que tipo de ciúme seria esse?
+EVENT_04_01_54_0072 = Aaargh! Eu gosto, sim!|Disso aí eu também gosto, e muito!
+EVENT_04_01_55_0010 = Só não me agrada que teu interesse|se volte para alguém que não seja eu.|Basta que olhes só para mim!
+EVENT_04_01_55_0011 = Já que é assim, vou ser claro.|O que me incomoda não é|o uso do Selo de Comando em si.
 EVENT_04_01_55_0011_00 =
-EVENT_04_01_55_0011_01 =
-EVENT_04_01_55_0012 =
-EVENT_04_01_55_0012_00 =
-EVENT_04_01_55_0020 =
-EVENT_04_01_55_0021 =
-EVENT_04_01_55_0022 =
-EVENT_04_01_55_0030 =
+EVENT_04_01_55_0011_01 = Acima de tudo, pense primeiro em vencer,|em sobreviver, e aja de acordo com isso.|Do contrário, não vai conseguir vencer daqui para a frente.
+EVENT_04_01_55_0012 = Quem está ao seu lado sou eu, meu amo.|Então, antes de perder a cabeça por outra pessoa,|quero que olhe pra boa esposa bem aqui pertinho.
+EVENT_04_01_55_0012_00 = Mas vou parar esse assunto por aqui.|Já não tô mais brava e também não quero insistir|até você me achar uma chata.
+EVENT_04_01_55_0020 = Hunf! <color=BLUE><servant_rank></color> estufa o peito, toda exaltada.<keywait>||Pensando bem, o Servo que enfrentamos na segunda rodada|a chamava de “nobre”.<keywait>||É... faz todo o sentido.|Diante desse ar tão aristocrático, acabo sorrindo.
+EVENT_04_01_55_0021 = <color=BLUE><servant_rank></color> fala como quem aconselha, com um olhar sério.<keywait>||Pensar primeiro em mim...?<keywait>||O que <color=BLUE><servant_rank></color> diz é sensato e, claro, não tenho nada contra. Só que... buscar apenas a minha vitória, sem olhar para os outros, também não me parece certo...
+EVENT_04_01_55_0022 = A voz é séria, mas <color=BLUE><servant_rank></color> fala como quem está emburrada.<keywait>||Há algo de muito tocante nesse jeito dela,|e também de adorável.<keywait>||Ao ver de lado seu rosto, com o bico todo armado,|deixo escapar um sorriso.
+EVENT_04_01_55_0030 = E-Ei, o que há de tão engraçado?|Eu... não estou gostando nada disto!
 EVENT_04_01_55_0031 =
-EVENT_04_01_55_0032 =
-EVENT_04_01_55_0040 =
-EVENT_04_01_55_0041 =
-EVENT_04_01_55_0041_00 =
-EVENT_04_01_55_0042 =
+EVENT_04_01_55_0032 = Ngh, gah?!|M-Meu amo, do que é que você tá rindo?!|Poxa! Não quero mais saber!
+EVENT_04_01_55_0040 = Seja como for, esquece aquela garota por ora.|Esta noite, sonha que te divertes comigo|num jardim de rosas.
+EVENT_04_01_55_0041 = Bom, amanhã continuamos a explorar a selva.|Vamos encerrar a conversa de hoje por aqui.
+EVENT_04_01_55_0041_00 = <honorific m=Mestre f=Mestra>, ao menos na hora de dormir,|pense só em si e descanse bem.
+EVENT_04_01_55_0042 = Por hoje, vamos mesmo parar por aqui.|Amanhã tem mais selva abafada.|Descanse bem e se prepare, tá?

@@ -1,322 +1,322 @@
-EVENT_04_06_02_0010 =
-EVENT_04_06_02_0011 =
-EVENT_04_06_02_0012 =
-EVENT_04_06_02_0020 =
-EVENT_04_06_02_0030 =
-EVENT_04_06_02_0031 =
-EVENT_04_06_02_0031_00 =
-EVENT_04_06_02_0032 =
-EVENT_04_06_02_0032_00 =
-EVENT_04_06_02_0040 =
-EVENT_04_06_03_0010 =
-EVENT_04_06_03_0010_10 =
-EVENT_04_06_03_0010_20 =
-EVENT_04_06_03_0010_30 =
-EVENT_04_06_03_0010_40 =
-EVENT_04_06_03_0010_50 =
-EVENT_04_06_03_0010_60 =
-EVENT_04_06_03_0010_70 =
-EVENT_04_06_03_0010_80 =
-EVENT_04_06_03_0010_90 =
-EVENT_04_06_03_0011 =
-EVENT_04_06_03_0012 =
-EVENT_04_06_04_0010 =
-EVENT_04_06_04_0010_110 =
-EVENT_04_06_04_0010_120 =
-EVENT_04_06_04_0020 =
-EVENT_04_06_04_0030 =
-EVENT_04_06_04_0040 =
-EVENT_04_06_04_0050 =
-EVENT_04_06_04_0060 =
-EVENT_04_06_04_0070 =
-EVENT_04_06_04_0080 =
-EVENT_04_06_04_0090 =
-EVENT_04_06_04_0100 =
-EVENT_04_06_04_0110 =
-EVENT_04_06_04_0120 =
-EVENT_04_06_04_0130 =
-EVENT_04_06_04_0140 =
-EVENT_04_06_04_0150 =
-EVENT_04_06_04_0160 =
-EVENT_04_06_04_0170 =
-EVENT_04_06_04_0180 =
-EVENT_04_06_04_0190 =
-EVENT_04_06_04_0200 =
-EVENT_04_06_04_0210 =
-EVENT_04_06_04_0220 =
-EVENT_04_06_05_0010 =
-EVENT_04_06_05_0020 =
-EVENT_04_06_17_0010 =
-EVENT_04_06_17_0020 =
-EVENT_04_06_18_0010 =
-EVENT_04_06_19_0010 =
-EVENT_04_06_20_0010 =
-EVENT_04_06_21_0010 =
-EVENT_04_06_21_0020 =
-EVENT_04_06_21_0030 =
-EVENT_04_06_21_0040 =
-EVENT_04_06_21_0050 =
-EVENT_04_06_21_0060 =
-EVENT_04_06_21_0070 =
-EVENT_04_06_21_0070_00 =
-EVENT_04_06_22_0010 =
-EVENT_04_06_22_0020 =
-EVENT_04_06_23_0010 =
-EVENT_04_06_23_0011 =
-EVENT_04_06_23_0012 =
-EVENT_04_06_23_0020 =
-EVENT_04_06_23_0021 =
-EVENT_04_06_23_0022 =
-EVENT_04_06_23_0030 =
-EVENT_04_06_23_0031 =
-EVENT_04_06_23_0032 =
-EVENT_04_06_23_0040 =
-EVENT_04_06_23_0041 =
-EVENT_04_06_23_0042 =
-EVENT_04_06_23_0050 =
-EVENT_04_06_23_0051 =
-EVENT_04_06_23_0052 =
-EVENT_04_06_23_0060 =
-EVENT_04_06_23_0061 =
-EVENT_04_06_23_0062 =
-EVENT_04_06_23_0062_00 =
-EVENT_04_06_23_0062_01 =
-EVENT_04_06_24_0010 =
-EVENT_04_06_24_0011 =
-EVENT_04_06_24_0012 =
-EVENT_04_06_25_0010 =
-EVENT_04_06_25_0011 =
-EVENT_04_06_25_0012 =
-EVENT_04_06_25_0020 =
-EVENT_04_06_25_0021 =
-EVENT_04_06_25_0022 =
-EVENT_04_06_25_0030 =
-EVENT_04_06_25_0031 =
-EVENT_04_06_25_0032 =
-EVENT_04_06_25_0040 =
-EVENT_04_06_25_0041 =
-EVENT_04_06_26_0010 =
-EVENT_04_06_26_0011 =
-EVENT_04_06_26_0012 =
-EVENT_04_06_26_0020 =
-EVENT_04_06_26_0021 =
-EVENT_04_06_26_0022 =
-EVENT_04_06_27_0010 =
-EVENT_04_06_27_0020 =
-EVENT_04_06_27_0021 =
-EVENT_04_06_27_0022 =
-EVENT_04_06_27_0022_00 =
-EVENT_04_06_27_0030 =
-EVENT_04_06_28_0010 =
-EVENT_04_06_28_0011 =
-EVENT_04_06_28_0012 =
-EVENT_04_06_29_0010 =
-EVENT_04_06_29_0011 =
-EVENT_04_06_29_0012 =
-EVENT_04_06_30_0010 =
-EVENT_04_06_30_0011 =
-EVENT_04_06_30_0012 =
-EVENT_04_06_30_0020 =
-EVENT_04_06_30_0021 =
-EVENT_04_06_30_0022 =
-EVENT_04_06_31_0010 =
-EVENT_04_06_31_0011 =
-EVENT_04_06_31_0012 =
-EVENT_04_06_31_0012_00 =
-EVENT_04_06_31_0020 =
-EVENT_04_06_32_0010 =
-EVENT_04_06_32_0020 =
-EVENT_04_06_32_0030 =
-EVENT_04_06_32_0040 =
-EVENT_04_06_33_0010 =
-EVENT_04_06_33_0011 =
-EVENT_04_06_33_0012 =
-EVENT_04_06_34_0010 =
-EVENT_04_06_34_0011 =
-EVENT_04_06_34_0012 =
-EVENT_04_06_34_0020 =
-EVENT_04_06_34_0021 =
-EVENT_04_06_34_0021_00 =
-EVENT_04_06_34_0021_01 =
-EVENT_04_06_34_0021_02 =
-EVENT_04_06_34_0021_03 =
-EVENT_04_06_34_0022 =
-EVENT_04_06_34_0022_00 =
-EVENT_04_06_34_0022_01 =
-EVENT_04_06_34_0022_02 =
-EVENT_04_06_34_0022_03 =
-EVENT_04_06_34_0030 =
-EVENT_04_06_34_0040 =
-EVENT_04_06_34_0040_00 =
-EVENT_04_06_34_0040_10 =
-EVENT_04_06_34_0040_20 =
-EVENT_04_06_34_0040_30 =
-EVENT_04_06_34_0040_40 =
-EVENT_04_06_34_0040_50 =
-EVENT_04_06_34_0040_60 =
-EVENT_04_06_34_0040_70 =
-EVENT_04_06_35_0010 =
-EVENT_04_06_35_0011 =
-EVENT_04_06_35_0012 =
-EVENT_04_06_35_0020 =
-EVENT_04_06_35_0021 =
-EVENT_04_06_35_0022 =
-EVENT_04_06_35_0030 =
-EVENT_04_06_35_0040 =
-EVENT_04_06_35_0050 =
-EVENT_04_06_35_0051 =
-EVENT_04_06_35_0052 =
-EVENT_04_06_36_0010 =
-EVENT_04_06_36_0011 =
-EVENT_04_06_36_0012 =
-EVENT_04_06_36_0020 =
-EVENT_04_06_36_0030 =
-EVENT_04_06_36_0031 =
-EVENT_04_06_36_0032 =
-EVENT_04_06_36_0040 =
-EVENT_04_06_36_0050 =
-EVENT_04_06_36_0060 =
-EVENT_04_06_36_0061 =
-EVENT_04_06_36_0062 =
-EVENT_04_06_36_0070 =
-EVENT_04_06_36_0080 =
-EVENT_04_06_36_0090 =
-EVENT_04_06_36_0091 =
-EVENT_04_06_36_0092 =
-EVENT_04_06_37_0010 =
-EVENT_04_06_37_0010_00 =
-EVENT_04_06_37_0050 =
-EVENT_04_06_37_0051 =
-EVENT_04_06_37_0052 =
-EVENT_04_06_37_0060 =
-EVENT_04_06_37_0070 =
-EVENT_04_06_37_0080 =
-EVENT_04_06_37_0081 =
-EVENT_04_06_37_0082 =
-EVENT_04_06_38_0010 =
-EVENT_04_06_38_0020 =
-EVENT_04_06_38_0030 =
-EVENT_04_06_38_0030_00 =
-EVENT_04_06_38_0030_01 =
-EVENT_04_06_38_0030_02 =
-EVENT_04_06_38_0031 =
-EVENT_04_06_38_0031_02 =
-EVENT_04_06_38_0032 =
-EVENT_04_06_38_0032_02 =
-EVENT_04_06_39_0010 =
-EVENT_04_06_39_0011 =
-EVENT_04_06_39_0012 =
-EVENT_04_06_39_0020 =
-EVENT_04_06_39_0030 =
-EVENT_04_06_39_0031 =
-EVENT_04_06_39_0032 =
-EVENT_04_06_40_0010 =
-EVENT_04_06_40_0020 =
-EVENT_04_06_40_0021 =
-EVENT_04_06_40_0022 =
-EVENT_04_06_40_0030 =
-EVENT_04_06_40_0040 =
+EVENT_04_06_02_0010 = Acordaste, Maestro?|Hoje termina o <ruby=Moratorium>período de preparação</ruby> da quarta rodada.|Há algo que ainda queiras resolver?
+EVENT_04_06_02_0011 = Bom dia, <honorific m=Mestre f=Mestra>.|Hoje termina o <ruby=Moratorium>período de preparação</ruby> da quarta rodada.|Há algo que queira resolver antes da Batalha Decisiva?
+EVENT_04_06_02_0012 = Já acordou, <ruby=Mestre>meu amo</ruby>?|Hoje é o último dia do <ruby=Moratorium>período de preparação</ruby>.|Tem alguma coisa que você ainda queira resolver?
+EVENT_04_06_02_0020 = Algo a resolver, é?|... Ao ouvir isso, o rosto da <color=BLUE>Tohsaka</color> me vem à cabeça.<keywait>||Faz alguns dias que conversamos. Como será que ela está desde então?<keywait>||Será que já terminou o cantinho que estava montando no 2º andar?
+EVENT_04_06_02_0030 = Hum. <color=BLUE>Tohsaka Rin</color> outra vez?|Tu não aprendes, Maestro.
+EVENT_04_06_02_0031 = Ora, ora. <color=BLUE>Tohsaka Rin</color> de novo?|Pelo visto, você se preocupa mais com os feridos alheios do que consigo.
+EVENT_04_06_02_0031_00 = Bem, que seja.|Vá falar com ela também, como parte da coleta de informações.
+EVENT_04_06_02_0032 = Hum... É verdade.|A de cabelo preto e maria-chiquinha anda meio apagada ultimamente.
+EVENT_04_06_02_0032_00 = Por mim e pelo meu coração de donzela, ela podia até sair de cena assim mesmo.|Mas, se você se preocupa, meu amo, quer ir lá falar com ela?
+EVENT_04_06_02_0040 = Que remédio. Será apenas parte da busca por informações sobre o Nome Verdadeiro do inimigo.|Podes passar também por onde <color=BLUE>Rin</color> está...
+EVENT_04_06_03_0010 = Nesta noite, temos de desvendar o Nome Verdadeiro do inimigo.|Reunamos o máximo de informações.
+EVENT_04_06_03_0010_10 = Não são só pessoas que existiram.|Até personagens de ficção podem virar Espíritos Heroicos.|Disso você já sabe, não é?
+EVENT_04_06_03_0010_20 = E a ficção é bem variada.|Parece que há até casos de <color=RED>monstros lendários</color> que se manifestaram como Servos.
+EVENT_04_06_03_0010_30 = Tanto a história quanto a mitologia estão cheias de seres tidos como monstros.|E muitos deles, claro, devem ser pura invenção.
+EVENT_04_06_03_0010_40 = Mas eu penso o seguinte.|Mesmo entre os monstros ditos inventados, talvez haja alguns que tiveram pessoas reais como <ruby=modelo>referência</ruby>.
+EVENT_04_06_03_0010_50 = Pessoas reais?<Voice=SC_PLYR_EVENT_04_06_03_0010_50_A>|Modelo?<Voice=SC_PLYR_EVENT_04_06_03_0010_50_B>
+EVENT_04_06_03_0010_60 = Sim. É só uma opinião pessoal, mas a imaginação e a compreensão humanas têm limites...
+EVENT_04_06_03_0010_70 = Quem superava a imaginação, quem ninguém conseguia compreender, era chamado de “monstro”.|Em alguns casos, isso deve ter acabado virando lenda.
+EVENT_04_06_03_0010_80 = Há muitos monstros assustadores.|Mas eu penso o seguinte.|O que há de mais assustador neste mundo é o ser humano!
+EVENT_04_06_03_0010_90 = Você também, tome muito cuidado com os <ruby=monstros>humanos</ruby>!
+EVENT_04_06_03_0011 = Esta noite, precisamos desvendar o Nome Verdadeiro do inimigo.|Não desperdice o tempo que resta.
+EVENT_04_06_03_0012 = Hoje à noite, a gente precisa descobrir o Nome Verdadeiro do inimigo.|Fala com outras pessoas também, não só com a Rin-san, tá?
+EVENT_04_06_04_0010 = Ora, bom dia, <color=BLUE><fullname></color>.|Última coleta de informações logo de manhã, é?
+EVENT_04_06_04_0010_110 = Há muitos monstros assustadores.|Mas eu penso o seguinte.|O que há de mais assustador neste mundo é o ser humano!
+EVENT_04_06_04_0010_120 = Você também, tome muito cuidado com os <ruby=monstros>humanos</ruby>!
+EVENT_04_06_04_0020 = A <color=BLUE>Tohsaka</color> perdeu a aspereza de antes e sorri para mim.<keywait>||Pelo visto, ela já se instalou de vez por aqui.
+EVENT_04_06_04_0030 = E então? Como vai isso?|Já virou <honorific m=um Mestre f=uma Mestra> que me convença?
+EVENT_04_06_04_0040 = ... Do que a gente estava falando mesmo?<Voice=SC_PLYR_EVENT_04_06_04_0040_A>|Ainda não.<Voice=SC_PLYR_EVENT_04_06_04_0040_B>|É claro que sim...!<Voice=SC_PLYR_EVENT_04_06_04_0040_C>
+EVENT_04_06_04_0050 = ... Eu já disse, não disse?|Foi você que me tirou da disputa.|Então vire <honorific m=um Mestre f=uma Mestra> que me convença.
+EVENT_04_06_04_0060 = ... É, imaginei.|Só faz alguns dias que a gente teve aquela conversa.
+EVENT_04_06_04_0070 = ... Você faz bem pouco de mim, hein?|Até parece que é fácil assim.|A gente teve aquela conversa outro dia mesmo.
+EVENT_04_06_04_0080 = A <color=BLUE>Tohsaka</color> solta um pequeno suspiro.<keywait>||Talvez seja impressão minha, mas senti naquele gesto|a frustração de não poder lutar.<keywait>||No fim das contas, naquela hora,|quando interferi na luta dela contra a <color=BLUE>Rani</color>, eu...
+EVENT_04_06_04_0090 = Que cara séria é essa de repente?|Vamos, nada disso.|Tá até com ruga na testa.
+EVENT_04_06_04_0100 = Ao dizer isso, a <color=BLUE>Tohsaka</color> encosta o dedo entre as minhas sobrancelhas e esfrega com força.<keywait>||... A mão dos outros é uma coisa curiosa.|Mesmo num toque tão leve, sinto que algo chega até mim.<keywait>||Neste caso, a gentileza desajeitada da <color=BLUE>Tohsaka</color>...
+EVENT_04_06_04_0110 = Bom, pode fazer a cara que quiser.|É que ficar devendo a quem salvou a minha vida vai contra os meus princípios.
+EVENT_04_06_04_0120 = E-Então, daqui pra frente, até posso te dar uns conselhos.|E ouvir o que você tiver pra dizer... quando quiser.
+EVENT_04_06_04_0130 = Dizendo isso, ela me cutuca a testa.<keywait>||A <color=BLUE>Tohsaka</color> dá um sorriso e, logo em seguida, fecha os olhos com ar sério.
+EVENT_04_06_04_0140 = Loucura, monstro...|Um ser humano que ninguém conseguiu compreender...
+EVENT_04_06_04_0150 = Mas, por mais que pareça um monstro, por baixo disso há um ser humano como a gente.|Não tem por que você não conseguir vencer.
+EVENT_04_06_04_0160 = Um ser humano, é?<keywait>||Mesmo que eu exista sem um corpo,|sou, sim, um ser humano. Agora posso dizer isso de cabeça erguida.<keywait>||E, acima de tudo...
+EVENT_04_06_04_0170 = ...?
+EVENT_04_06_04_0180 = Hoje, pelo menos, não tenho nada. Mas, ao meu lado, estão a <color=BLUE>Tohsaka</color> e <color=BLUE><servant_rank></color>.<keywait>||Sim. Pessoas que me compreendem, mesmo sem eu ter nada.<keywait>||Por isso, seja qual for o adversário, tenho certeza de que...
+EVENT_04_06_04_0190 = ... não vou ficar para trás.<Voice=SC_PLYR_EVENT_04_06_04_0190_A>|... posso vencer.<Voice=SC_PLYR_EVENT_04_06_04_0190_B>|... posso lutar sem medo.<Voice=SC_PLYR_EVENT_04_06_04_0190_C>
+EVENT_04_06_04_0200 = Hehehe.|Olha só quem aprendeu a falar grosso.
+EVENT_04_06_04_0210 = Do jeito que você está agora, vai dar tudo certo.|Vá lá e derrote o inimigo de cabeça erguida.
+EVENT_04_06_04_0220 = ... Eu fico aqui, esperando você voltar.
+EVENT_04_06_05_0010 = Por mais que pareça um monstro, por baixo disso há um ser humano como a gente.|Não tem por que você não conseguir vencer.
+EVENT_04_06_05_0020 = Do jeito que você está agora, vai dar tudo certo.|Vá lá e vença de cabeça erguida.|... Eu fico esperando você voltar.
+EVENT_04_06_17_0010 = Uma pergunta assim, do nada.|Pra você, qual é o maior tabu, aquele que o ser humano não pode quebrar de jeito nenhum?
+EVENT_04_06_17_0020 = Assassinato.<Voice=SC_PLYR_EVENT_04_06_17_0020_A>|Roubo.<Voice=SC_PLYR_EVENT_04_06_17_0020_B>|Fumar andando na rua.<Voice=SC_PLYR_EVENT_04_06_17_0020_C>
+EVENT_04_06_18_0010 = Opa! Matar é mesmo um crime dos grandes.|O ser humano, que é inteligente, não tem nada que tirar uma vida humana, que é tão preciosa.
+EVENT_04_06_19_0010 = Opa! Roubar é um crime dos grandes, é claro.|Tirar o que é dos outros por pura ganância não tem desculpa.
+EVENT_04_06_20_0010 = Opa! Fumar andando na rua é mesmo um crime dos grandes.|Onde já se viu sair espalhando fumaça só pra matar a própria vontade?!
+EVENT_04_06_21_0010 = Só que tá fraco! Muito fraco!|Eu não quero ouvir uma resposta melosa dessas, doce que nem calda de açúcar!
+EVENT_04_06_21_0020 = Tabu tem aos montes, mas, pra mim, gente comer gente, o <color=RED>canibalismo</color>, é o que o ser humano menos pode quebrar.
+EVENT_04_06_21_0030 = Dizem que, quanto mais evoluído o bicho, mais raro é ver um comendo outro da mesma espécie.
+EVENT_04_06_21_0040 = Deve ser o <ruby=vontade>instinto</ruby> que não deixa.|O lobo, em geral, por mais fome que tenha, não come um lobo velho...
+EVENT_04_06_21_0050 = Mas, de vez em quando, o ser humano quebra essa proibição.
+EVENT_04_06_21_0060 = Motivo tem de todo tipo.|Um ritual, um jeito de dar vazão a um desejo distorcido ou só a vontade de escapar da morte que tá bem ali na frente...
+EVENT_04_06_21_0070 = Só de imaginar, não dá um arrepio?|Vai ver o ser humano quebra um <color=RED>tabu dos seres vivos</color> justamente por ser evoluído demais.
+EVENT_04_06_21_0070_00 = ... Ah, e mais uma coisa, só por curiosidade.|Dizem que o QI médio de quem comete assassinatos macabros é maior que o das pessoas em geral!
+EVENT_04_06_22_0010 = Tabu tem aos montes, mas, pra mim, gente comer gente, o <color=RED>canibalismo</color>, é o que o ser humano menos pode quebrar.
+EVENT_04_06_22_0020 = Vai ver o ser humano quebra um <color=RED>tabu dos seres vivos</color> justamente por ser evoluído demais.
+EVENT_04_06_23_0010 = Já temos em mãos a segunda chave necessária|para participar da Batalha Decisiva.
+EVENT_04_06_23_0011 = Já estamos com a segunda chave.
+EVENT_04_06_23_0012 = A segunda chave, que a gente precisa pra Batalha Decisiva, já está garantida.
+EVENT_04_06_23_0020 = Hoje, exploremos a Arena sem maiores preocupações.
+EVENT_04_06_23_0021 = Hoje podemos explorar a Arena à vontade.
+EVENT_04_06_23_0022 = Hoje, sem preocupação nenhuma, vamos à nossa última expedição na selva!
+EVENT_04_06_23_0030 = Ainda não obtivemos a segunda chave necessária|para participar da Batalha Decisiva...
+EVENT_04_06_23_0031 = Ainda não conseguimos a segunda chave,|necessária para participar da Batalha Decisiva.
+EVENT_04_06_23_0032 = A gente ainda não conseguiu a segunda chave, que é necessária pra Batalha Decisiva.
+EVENT_04_06_23_0040 = Hoje é também o último dia do período de preparação.|Temos de obter a chave antes que ele termine, sem falta.
+EVENT_04_06_23_0041 = O período de preparação termina hoje.|Vamos conseguir a chave ainda hoje, sem falta.
+EVENT_04_06_23_0042 = O período de preparação termina hoje.|Vamos conseguir a chave ainda hoje, custe o que custar!
+EVENT_04_06_23_0050 = Por acaso pretendes voltar à base?|Ainda não temos em mãos a segunda chave, necessária para participar da Batalha Decisiva.
+EVENT_04_06_23_0051 = <honorific m=Mestre f=Mestra>, está pensando em voltar para a igreja?|Esqueceu que, sem a segunda chave, não podemos participar da Batalha Decisiva?
+EVENT_04_06_23_0052 = Espera aí!|A gente ainda não conseguiu a segunda chave, que é necessária pra participar da Batalha Decisiva, viu?
+EVENT_04_06_23_0060 = O período de preparação termina hoje.|Voltemos à base só depois de obter a chave.
+EVENT_04_06_23_0061 = O período de preparação só vai até hoje.|Vamos voltar à igreja só depois de conseguir a chave.
+EVENT_04_06_23_0062 = Eu entendo que você queira se refrescar logo,|mas vamos garantir a chave direitinho|e só depois voltar pra igreja!
+EVENT_04_06_23_0062_00 = Espera aí!|A gente ainda não conseguiu a segunda chave, que é necessária pra participar da Batalha Decisiva, viu?
+EVENT_04_06_23_0062_01 = Eu entendo que você queira se refrescar logo,|mas vamos garantir a chave direitinho|e só depois voltar pra igreja!
+EVENT_04_06_24_0010 = Tu te empenhaste bem também neste último dia.|Voltemos à base para nos preparar para a Batalha Decisiva.
+EVENT_04_06_24_0011 = Certo. Por hoje, basta.|Agora é voltar à igreja e se preparar para a Batalha Decisiva.
+EVENT_04_06_24_0012 = Hora de dar adeus a essa Arena abafada.|Vamos nos preparar pra Batalha Decisiva lá na igreja, que é fresquinha.
+EVENT_04_06_25_0010 = Umu. Mais uma vez, voltamos à base em segurança.
+EVENT_04_06_25_0011 = Ótimo. Conseguimos voltar à igreja em segurança.
+EVENT_04_06_25_0012 = Eba! Mais uma vez, a gente voltou pra igreja numa boa!
+EVENT_04_06_25_0020 = Esta noite terminam o <ruby=Moratorium>período de preparação</ruby> da quarta rodada e a exploração da Arena.|Maestro, lutaste bem nestes seis dias.
+EVENT_04_06_25_0021 = Hoje termina o <ruby=Moratorium>período de preparação</ruby> da quarta rodada, e a exploração da Arena acaba aqui.|Você lutou bem nestes seis dias.
+EVENT_04_06_25_0022 = Hoje é também o último dia do <ruby=Moratorium>período de preparação</ruby> da quarta rodada.|Foi uma longa exploração da Arena. Bom trabalho!
+EVENT_04_06_25_0030 = Para a Batalha Decisiva de amanhã, só resta organizar as informações que reunimos sobre o inimigo...
+EVENT_04_06_25_0031 = Agora só falta desvendar o Nome Verdadeiro do inimigo para a Batalha Decisiva de amanhã.
+EVENT_04_06_25_0032 = Agora só falta organizar as informações sobre o inimigo pra Batalha Decisiva de amanhã.|Bora pra biblioteca, como sempre!
+EVENT_04_06_25_0040 = Também quero descobrir logo o Nome Verdadeiro do inimigo.|Vamos depressa para a biblioteca.
+EVENT_04_06_25_0041 = Vamos, <honorific m=Mestre f=Mestra>.|Hora de organizar na biblioteca as informações que reunimos.
+EVENT_04_06_26_0010 = Maestro, hoje é a véspera da Batalha Decisiva.|Antes de voltarmos ao My Room, precisamos organizar as informações que reunimos.
+EVENT_04_06_26_0011 = <honorific m=Mestre f=Mestra>. Não quero nem acreditar, mas você pretende voltar ao My Room assim mesmo?
+EVENT_04_06_26_0012 = <ruby=Mestre>Meu amo</ruby>, amanhã é a Batalha Decisiva.|Antes de ir descansar, que tal organizar as informações sobre o inimigo?
+EVENT_04_06_26_0020 = Que tal irmos primeiro à biblioteca?
+EVENT_04_06_26_0021 = Hoje é o último dia do período de preparação.|Vamos organizar as informações sobre o inimigo na biblioteca e só depois descansar no My Room.
+EVENT_04_06_26_0022 = Pra organizar as informações, a biblioteca é melhor que o My Room.|Vamos lá, você e eu.
+EVENT_04_06_27_0010 = Com a decisão tomada, paro diante do sofá de sempre.<keywait>||Ninguém pode deter o tempo. Amanhã, enfim, é o dia da Batalha Decisiva.<keywait>||O que posso fazer agora para vencer|é organizar as informações que reunimos até aqui.
+EVENT_04_06_27_0020 = Umu.|Maestro, estás com tudo pronto?
+EVENT_04_06_27_0021 = Certo.|<honorific m=Mestre f=Mestra>, tudo pronto?
+EVENT_04_06_27_0022 = Então, <ruby=Mestre>meu amo</ruby>, tudo pronto?
+EVENT_04_06_27_0022_00 = Tudo.<Voice=SC_PLYR_EVENT_04_06_27_0022_00_A>|Espera aí.<Voice=SC_PLYR_EVENT_04_06_27_0022_00_B>
+EVENT_04_06_27_0030 = Tudo pronto.<Voice=SC_PLYR_EVENT_04_06_27_0030_A>|Espera aí.<Voice=SC_PLYR_EVENT_04_06_27_0030_B>
+EVENT_04_06_28_0010 = Entendo.|Então, quando estiveres com tudo pronto,|voltemos aqui.
+EVENT_04_06_28_0011 = Opa, entendi.|Então voltamos aqui quando tudo estiver pronto.
+EVENT_04_06_28_0012 = Tá bom! Então, quando você estiver com tudo pronto, a gente volta aqui de novo!
+EVENT_04_06_29_0010 = Ótimo. Recordemos então, mais uma vez, as informações que obtivemos.
+EVENT_04_06_29_0011 = Certo.|Vamos organizar as informações que reunimos até aqui.
+EVENT_04_06_29_0012 = Muuuito bem!|Então vamos relembrar, uma por uma, as informações que a gente juntou até agora!
+EVENT_04_06_30_0010 = ... Hum? Espera, Maestro.|As palavras-chave estão reunidas, mas não te falta ler os livros relacionados a elas?
+EVENT_04_06_30_0011 = Espere, <honorific m=Mestre f=Mestra>.|As palavras-chave estão reunidas, mas você leu todos os livros relacionados?
+EVENT_04_06_30_0012 = Ué? Mas, <ruby=Mestre>meu amo</ruby>, será que você não deixou de ler algum livro ligado às palavras-chave que a gente conseguiu?
+EVENT_04_06_30_0020 = Lê os livros e adquire conhecimento.|Só depois vai em busca do Nome Verdadeiro do Servo inimigo.
+EVENT_04_06_30_0021 = O que aprendermos nos livros pode levar ao Nome Verdadeiro do inimigo.|Vamos organizar as informações depois da leitura.
+EVENT_04_06_30_0022 = Às vezes, o que a gente aprende nos livros leva ao Nome Verdadeiro do inimigo.|Vamos ler primeiro e organizar as informações depois!
+EVENT_04_06_31_0010 = Hum.|Maestro, estás com tudo pronto para organizar as informações sobre o inimigo?
+EVENT_04_06_31_0011 = E então, <honorific m=Mestre f=Mestra>?|Tudo pronto para organizar as informações sobre o inimigo?
+EVENT_04_06_31_0012 = E aí?|Tudo pronto pra organizar as informações sobre o inimigo?
+EVENT_04_06_31_0012_00 = Prontíssimo.<Voice=SC_PLYR_EVENT_04_06_31_0012_00_A>|Espera aí.<Voice=SC_PLYR_EVENT_04_06_31_0012_00_B>
+EVENT_04_06_31_0020 = Tudo pronto.<Voice=SC_PLYR_EVENT_04_06_31_0020_A>|Espera aí.<Voice=SC_PLYR_EVENT_04_06_31_0020_B>
+EVENT_04_06_32_0010 = Quem enfrentamos desta vez é <color=BLUE>Run Ru</color>, uma Mestra misteriosa de máscara de palhaço.<keywait>||Os olhos sem riso por trás do sorriso, as frases inquietantes que solta a todo momento...|Havia loucura em tudo aquilo.
+EVENT_04_06_32_0020 = Seu Servo é um guerreiro robusto que chama a própria Mestra de esposa.<keywait>||Com a lança que empunha, ele parece ser um <color=RED>Lancer</color>.|E cometia certa crueldade contra os inimigos da Arena.<keywait>||Esse ato, que dava vontade de desviar os olhos, era...
+EVENT_04_06_32_0030 = O ato cruel que o Servo inimigo comete é...
+EVENT_04_06_32_0040 = Empalamento.<Voice=SC_PLYR_EVENT_04_06_32_0040_A>|Tortura com água.<Voice=SC_PLYR_EVENT_04_06_32_0040_B>|Morte na fogueira.<Voice=SC_PLYR_EVENT_04_06_32_0040_C>|Açoitamento.<Voice=SC_PLYR_EVENT_04_06_32_0040_D>
+EVENT_04_06_33_0010 = Umu. Há inúmeras maneiras de dar fim a um inimigo, mas o “<color=RED>empalamento</color>” é um método bem peculiar.|Será uma pista para sabermos quem ele é.
+EVENT_04_06_33_0011 = Sim. Há inúmeros meios de dar fim a um inimigo, mas o “<color=RED>empalamento</color>” é um método bem singular.|Deve servir de pista para sabermos quem ele é.
+EVENT_04_06_33_0012 = Isso. Com tanto jeito de executar e torturar, não deve ter muita gente que adora empalar os outros.|Acho que é uma pista importante!
+EVENT_04_06_34_0010 = Hum. Não deve ser isso.|Ele não fazia nenhuma tortura com água, fazia?
+EVENT_04_06_34_0011 = Não, acho que não era isso.|Havia gêiseres na Arena, mas não devem ter sido obra deles.
+EVENT_04_06_34_0012 = Ué?|Será que você não está confundindo com os gêiseres que tinha na Arena?
+EVENT_04_06_34_0020 = Busca de novo na memória.|Que ato cruel era aquele que ele cometia na Arena?
+EVENT_04_06_34_0021 = <honorific m=Mestre f=Mestra>, pense mais uma vez.|O ato cruel que aquele homem cometia na Arena... qual era, afinal?
+EVENT_04_06_34_0021_00 = Não, não era isso.|O calor da selva foi tanto que deixou você delirando?
+EVENT_04_06_34_0021_01 = <honorific m=Mestre f=Mestra>, pense mais uma vez.|O ato cruel que aquele homem cometia na Arena... qual era, afinal?
+EVENT_04_06_34_0021_02 = Não, errado.|Para começar, a arma daquele homem era uma lança.|Ele não usava chicote.
+EVENT_04_06_34_0021_03 = <honorific m=Mestre f=Mestra>, pense mais uma vez.|O ato cruel que aquele homem cometia na Arena... qual era, afinal?
+EVENT_04_06_34_0022 = Tenta lembrar mais uma vez.|Qual era o ato cruel que o inimigo cometia na Arena?
+EVENT_04_06_34_0022_00 = Isso, isso! Na Arena tinha uns inimigos assados com uma cara ótima...|Ei! Não tinha nada disso, né?
+EVENT_04_06_34_0022_01 = Tenta lembrar mais uma vez.|Qual era o ato cruel que o inimigo cometia na Arena?
+EVENT_04_06_34_0022_02 = Hã... Era isso mesmo?|Pra começar, a arma do inimigo era uma lança.|Acho que chicote não tem nada a ver...
+EVENT_04_06_34_0022_03 = Tenta lembrar mais uma vez.|Qual era o ato cruel que o inimigo cometia na Arena?
+EVENT_04_06_34_0030 = O ato cruel que o Servo inimigo comete é...
+EVENT_04_06_34_0040 = Empalamento.<Voice=SC_PLYR_EVENT_04_06_34_0040_30_A>|Tortura com água.<Voice=SC_PLYR_EVENT_04_06_34_0040_30_B>|Morte na fogueira.<Voice=SC_PLYR_EVENT_04_06_34_0040_30_C>|Açoitamento.<Voice=SC_PLYR_EVENT_04_06_34_0040_30_D>
+EVENT_04_06_34_0040_00 = Hum? Não deve ser isso.|Ele não queimava ninguém na fogueira, ao menos não diante de nós.
+EVENT_04_06_34_0040_10 = Busca de novo na memória.|Que ato cruel era aquele que ele cometia na Arena?
+EVENT_04_06_34_0040_20 = O ato cruel que o Servo inimigo comete é...
+EVENT_04_06_34_0040_30 = Empalamento.<Voice=SC_PLYR_EVENT_04_06_34_0040_70_A>|Tortura com água.<Voice=SC_PLYR_EVENT_04_06_34_0040_70_B>|Morte na fogueira.<Voice=SC_PLYR_EVENT_04_06_34_0040_70_C>|Açoitamento.<Voice=SC_PLYR_EVENT_04_06_34_0040_70_D>
+EVENT_04_06_34_0040_40 = Não. Não deve ser isso.|O que ele usava era uma lança. Nunca o vi com um chicote nas mãos.
+EVENT_04_06_34_0040_50 = Busca de novo na memória.|Que ato cruel era aquele que ele cometia na Arena?
+EVENT_04_06_34_0040_60 = O ato cruel que o Servo inimigo comete é...
+EVENT_04_06_34_0040_70 = Empalamento.<Voice=SC_PLYR_EVENT_04_06_34_0040_A>|Tortura com água.<Voice=SC_PLYR_EVENT_04_06_34_0040_B>|Morte na fogueira.<Voice=SC_PLYR_EVENT_04_06_34_0040_C>|Açoitamento.<Voice=SC_PLYR_EVENT_04_06_34_0040_D>
+EVENT_04_06_35_0010 = ... E há mais.|Sim, a todo momento ele falava da <color=RED>proteção da fé</color>.
+EVENT_04_06_35_0011 = ... E há mais.|Sim, a todo momento aquele homem falava da <color=RED>proteção da fé</color>.
+EVENT_04_06_35_0012 = ... E tem mais.|Isso, a todo momento o Servo inimigo falava da <color=RED>proteção da fé</color>.
+EVENT_04_06_35_0020 = As palavras e os atos dele não tinham pé nem cabeça e eram difíceis de compreender, mas...
+EVENT_04_06_35_0021 = As palavras e os atos daquele homem eram incoerentes e difíceis de compreender, mas...
+EVENT_04_06_35_0022 = Aqueles dois falavam e agiam como num teatro, e não dava pra entender nada.|Mas a uma coisa eles reagiam, e com toda a clareza.
+EVENT_04_06_35_0030 = O Servo inimigo repetia sem parar palavras sem sentido,|num tom teatral.<keywait>||Mas, quando <color=BLUE>Run Ru</color> foi chamada de “monstro”,|ele se enfureceu e disse algo que nos aproximou de sua identidade.<keywait>||E o nome desse monstro, famoso no mundo inteiro, é...
+EVENT_04_06_35_0040 = O nome do monstro, famoso no mundo inteiro, é...
+EVENT_04_06_35_0050 = Chupa-cabra.<Voice=SC_PLYR_EVENT_04_06_35_0050_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_35_0050_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_35_0050_C>|Nurarihyon.<Voice=SC_PLYR_EVENT_04_06_35_0050_D>
+EVENT_04_06_35_0051 = Pé-Grande.<Voice=SC_PLYR_EVENT_04_06_35_0051_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_35_0051_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_35_0051_C>|Azukiarai.<Voice=SC_PLYR_EVENT_04_06_35_0051_D>
+EVENT_04_06_35_0052 = Tsuchinoko.<Voice=SC_PLYR_EVENT_04_06_35_0052_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_35_0052_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_35_0052_C>|Hyousube.<Voice=SC_PLYR_EVENT_04_06_35_0052_D>
+EVENT_04_06_36_0010 = ... Não. Se não me engano, esse é um criptídeo|que dizem ter sido visto em lugares como a América do Sul.<keywait>||Tanto a Mestra quanto o Servo inimigos parecem fora do comum, mas com certeza são humanos.<keywait>||Vou tentar lembrar mais uma vez. O nome do monstro, famoso|no mundo inteiro, que o próprio Servo disse é...
+EVENT_04_06_36_0011 = ... Não. Se não me engano, esse é um criptídeo|que dizem ter sido visto em lugares como a América do Norte.<keywait>||Tanto a Mestra quanto o Servo inimigos parecem fora do comum, mas com certeza são humanos.<keywait>||Vou tentar lembrar mais uma vez. O nome do monstro, famoso|no mundo inteiro, que o próprio Servo disse é...
+EVENT_04_06_36_0012 = ... Não. Se não me engano, esse é um criptídeo|de que se fala no Japão desde tempos antigos.<keywait>||Tanto a Mestra quanto o Servo inimigos parecem fora do comum, mas com certeza são humanos.<keywait>||Vou tentar lembrar mais uma vez.|O nome do monstro, famoso no mundo inteiro,|que o próprio Servo disse é...
+EVENT_04_06_36_0020 = O nome do monstro, famoso no mundo inteiro, é...
+EVENT_04_06_36_0030 = Chupa-cabra.<Voice=SC_PLYR_EVENT_04_06_36_0030_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0030_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0030_C>|Nurarihyon.<Voice=SC_PLYR_EVENT_04_06_36_0030_D>
+EVENT_04_06_36_0031 = Pé-Grande.<Voice=SC_PLYR_EVENT_04_06_36_0031_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0031_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0031_C>|Azukiarai.<Voice=SC_PLYR_EVENT_04_06_36_0031_D>
+EVENT_04_06_36_0032 = Tsuchinoko.<Voice=SC_PLYR_EVENT_04_06_36_0032_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0032_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0032_C>|Hyousube.<Voice=SC_PLYR_EVENT_04_06_36_0032_D>
+EVENT_04_06_36_0040 = ... Não, não é isso.|Se não me engano, esse é um dos tipos de vida extraterrestre,|o alienígena cinzento de olhos enormes.<keywait>||Por mais difícil que seja compreender esse adversário, não acho que aquele Servo seja um alienígena.<keywait>||Vou tentar lembrar mais uma vez. O nome do monstro, famoso|no mundo inteiro, que o Servo inimigo disse é...
+EVENT_04_06_36_0050 = O nome do monstro, famoso no mundo inteiro, é...
+EVENT_04_06_36_0060 = Chupa-cabra.<Voice=SC_PLYR_EVENT_04_06_36_0040_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0040_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0040_C>|Nurarihyon.<Voice=SC_PLYR_EVENT_04_06_36_0040_D>
+EVENT_04_06_36_0061 = Pé-Grande.<Voice=SC_PLYR_EVENT_04_06_36_0061_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0061_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0061_C>|Azukiarai.<Voice=SC_PLYR_EVENT_04_06_36_0061_D>
+EVENT_04_06_36_0062 = Tsuchinoko.<Voice=SC_PLYR_EVENT_04_06_36_0062_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0062_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0062_C>|Hyousube.<Voice=SC_PLYR_EVENT_04_06_36_0062_D>
+EVENT_04_06_36_0070 = ... Não, não é isso. Se não me engano, esse é o nome de um youkai que vive no Japão.<keywait>||Não acho que ele seja um youkai japonês.|Quase com certeza, esse nome não tem nada a ver.<keywait>||Vou tentar lembrar mais uma vez. O nome do monstro, famoso|no mundo inteiro, que o próprio Servo disse é...
+EVENT_04_06_36_0080 = O nome do monstro, famoso no mundo inteiro, é...
+EVENT_04_06_36_0090 = Chupa-cabra.<Voice=SC_PLYR_EVENT_04_06_36_0070_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0070_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0070_C>|Nurarihyon.<Voice=SC_PLYR_EVENT_04_06_36_0070_D>
+EVENT_04_06_36_0091 = Pé-Grande.<Voice=SC_PLYR_EVENT_04_06_36_0091_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0091_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0091_C>|Azukiarai.<Voice=SC_PLYR_EVENT_04_06_36_0091_D>
+EVENT_04_06_36_0092 = Tsuchinoko.<Voice=SC_PLYR_EVENT_04_06_36_0092_A>|Grey.<Voice=SC_PLYR_EVENT_04_06_36_0092_B>|Vampiro.<Voice=SC_PLYR_EVENT_04_06_36_0092_C>|Hyousube.<Voice=SC_PLYR_EVENT_04_06_36_0092_D>
+EVENT_04_06_37_0010 = “<color=RED><ruby=Vampire>Vampiro</ruby></color>”... Sim, foi isso mesmo que ele disse.<keywait>||Pelo bom senso, vampiros não existem no mundo real.|Mas a <color=BLUE>Rani</color> disse, na terceira rodada, que até personagens inventados podem se tornar Servos.<keywait>||Ainda não sei a verdade, mas não há dúvida|de que ele é alguém chamado de <ruby=Vampire>vampiro</ruby>.
+EVENT_04_06_37_0010_00 = Com a informação sobre o vampiro, consultei um livro.<keywait>||Nele constavam os nomes de muitos vampiros famosos no mundo inteiro.<keywait>||Mas só com esses nomes|não dá para identificar o Servo inimigo.
+EVENT_04_06_37_0050 = ... Umu.|Mas há mais uma pista, Maestro.|Sim, os trajes dele.
+EVENT_04_06_37_0051 = ... Sim.|Mas havia mais uma pista, não havia, <honorific m=Mestre f=Mestra>?|Os trajes daquele homem.
+EVENT_04_06_37_0052 = ... É verdade.|Mas acho que tinha mais uma pista, <ruby=Mestre>meu amo</ruby>.|Isso, o jeito como aquele homem se veste.
+EVENT_04_06_37_0060 = ... É verdade. A roupa é um espelho da época e dos costumes|e pode ser a chave para identificar um Servo.<keywait>||E o Servo inimigo desta vez também ia ao campo de batalha|com uma aparência bem peculiar.<keywait>||O traje característico que ele usava era...
+EVENT_04_06_37_0070 = O traje característico do Servo inimigo é...
+EVENT_04_06_37_0080 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_37_0080_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_37_0080_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_37_0080_C>|Uma roupa de empregada.<Voice=SC_PLYR_EVENT_04_06_37_0080_D>
+EVENT_04_06_37_0081 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_37_0081_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_37_0081_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_37_0081_C>|Uma fantasia de cachorrinho.<Voice=SC_PLYR_EVENT_04_06_37_0081_D>
+EVENT_04_06_37_0082 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_37_0082_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_37_0082_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_37_0082_C>|Uma roupa de coelhinha.<Voice=SC_PLYR_EVENT_04_06_37_0082_D>
+EVENT_04_06_38_0010 = Errado, não é isso.<keywait>||Já o vi muitas vezes em combate, mas ele não usava uma roupa tão moderna.<keywait><keywait>||Preciso lembrar. O traje característico que o Servo inimigo usava era...
+EVENT_04_06_38_0020 = O traje característico do Servo inimigo é...
+EVENT_04_06_38_0030 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_38_0030_02_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_38_0030_02_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_38_0030_02_C>|Uma roupa de empregada.<Voice=SC_PLYR_EVENT_04_06_38_0030_02_D>
+EVENT_04_06_38_0030_00 = Não, não é isso. Já vi a figura dele muitas vezes em combate, mas ele não usava uma roupa tão japonesa.<keywait><keywait>||Preciso lembrar. O traje característico que o Servo inimigo usava era...
+EVENT_04_06_38_0030_01 = O traje característico do Servo inimigo é...
+EVENT_04_06_38_0030_02 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_38_0030_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_38_0030_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_38_0030_C>|Uma roupa de empregada.<Voice=SC_PLYR_EVENT_04_06_38_0030_D>
+EVENT_04_06_38_0031 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_38_0031_02_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_38_0031_02_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_38_0031_02_C>|Uma fantasia de cachorrinho.<Voice=SC_PLYR_EVENT_04_06_38_0031_02_D>
+EVENT_04_06_38_0031_02 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_38_0031_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_38_0031_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_38_0031_C>|Uma fantasia de cachorrinho.<Voice=SC_PLYR_EVENT_04_06_38_0031_D>
+EVENT_04_06_38_0032 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_38_0032_02_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_38_0032_02_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_38_0032_02_C>|Uma roupa de coelhinha.<Voice=SC_PLYR_EVENT_04_06_38_0032_02_D>
+EVENT_04_06_38_0032_02 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_38_0032_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_38_0032_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_38_0032_C>|Uma roupa de coelhinha.<Voice=SC_PLYR_EVENT_04_06_38_0032_D>
+EVENT_04_06_39_0010 = Errado. Não é isso, de jeito nenhum.<keywait>||Se ele usasse uma roupa de empregada,|eu poderia desmaiar, só que por outro motivo.<keywait>||Preciso lembrar. O traje característico|que o Servo inimigo usava era...
+EVENT_04_06_39_0011 = Errado. Não é isso, de jeito nenhum.<keywait>||Se ele usasse uma fantasia de bichinho,|eu poderia desmaiar, só que por outro motivo.<keywait>||Preciso lembrar. O traje característico|que o Servo inimigo usava era...
+EVENT_04_06_39_0012 = Errado. Não é isso, de jeito nenhum.<keywait>||Se ele se vestisse de coelhinha,|eu poderia desmaiar, só que por outro motivo.<keywait>||Preciso lembrar. O traje característico|que o Servo inimigo usava era...
+EVENT_04_06_39_0020 = O traje característico do Servo inimigo é...
+EVENT_04_06_39_0030 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_39_0010_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_39_0010_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_39_0010_C>|Uma roupa de empregada.<Voice=SC_PLYR_EVENT_04_06_39_0010_D>
+EVENT_04_06_39_0031 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_39_0031_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_39_0031_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_39_0031_C>|Uma fantasia de cachorrinho.<Voice=SC_PLYR_EVENT_04_06_39_0031_D>
+EVENT_04_06_39_0032 = Um terno de três peças.<Voice=SC_PLYR_EVENT_04_06_39_0032_A>|Um haori com hakama.<Voice=SC_PLYR_EVENT_04_06_39_0032_B>|Uma armadura de aço.<Voice=SC_PLYR_EVENT_04_06_39_0032_C>|Uma roupa de coelhinha.<Voice=SC_PLYR_EVENT_04_06_39_0032_D>
+EVENT_04_06_40_0010 = Isso. O Servo inimigo usava sempre uma “<color=RED>armadura de aço</color>” que parecia bem resistente.<keywait>||Só que os vampiros das histórias costumam usar roupas <ruby=góticas>elegantes</ruby>, como capas longas e vestidos.<keywait>||Deve haver exceções, claro, mas nenhum dos vampiros que me vêm à cabeça usa armadura.
+EVENT_04_06_40_0020 = ... Ora.|Sendo assim, é mais provável que ele seja uma <color=RED>pessoa que existiu</color>, e não um personagem inventado?
+EVENT_04_06_40_0021 = Concordo.|É bem provável que aquele homem seja um <color=RED>herói que existiu</color>, e não um personagem imaginário.
+EVENT_04_06_40_0022 = Concordo.|Quer dizer que, pelo jeito, aquele homem é um <color=RED>herói que existiu</color>, e não um personagem de ficção, né?
+EVENT_04_06_40_0030 = Um guerreiro de armadura, mestre da lança e de fé profunda.|Uma pessoa real chamada de vampiro...<keywait>||Com todas essas informações,|parece que dá para descobrir o Nome Verdadeiro dele.
+EVENT_04_06_40_0040 = Ouçamos então a tua resposta.|Pelas informações que temos, o Nome Verdadeiro do inimigo desta vez é...
 EVENT_04_06_40_0041 =
-EVENT_04_06_40_0042 =
-EVENT_04_06_40_0050 =
-EVENT_04_06_40_0060 =
-EVENT_04_06_41_0010 =
-EVENT_04_06_41_0020 =
-EVENT_04_06_41_0030 =
-EVENT_04_06_42_0010 =
-EVENT_04_06_42_0020 =
-EVENT_04_06_42_0030 =
-EVENT_04_06_42_0030_00 =
-EVENT_04_06_42_0030_01 =
-EVENT_04_06_42_0030_02 =
-EVENT_04_06_42_0030_03 =
-EVENT_04_06_42_0030_04 =
-EVENT_04_06_45_0010 =
-EVENT_04_06_45_0011 =
-EVENT_04_06_45_0012 =
-EVENT_04_06_45_0020 =
-EVENT_04_06_45_0021 =
-EVENT_04_06_45_0022 =
-EVENT_04_06_45_0022_00 =
-EVENT_04_06_45_0030 =
-EVENT_04_06_45_0031 =
-EVENT_04_06_45_0032 =
-EVENT_04_06_45_0040 =
-EVENT_04_06_45_0041 =
-EVENT_04_06_45_0042 =
-EVENT_04_06_45_0050 =
-EVENT_04_06_45_0051 =
-EVENT_04_06_45_0052 =
-EVENT_04_06_45_0070 =
-EVENT_04_06_45_0071 =
-EVENT_04_06_45_0072 =
-EVENT_04_06_47_0010 =
-EVENT_04_06_47_0011 =
-EVENT_04_06_47_0012 =
-EVENT_04_06_47_0020 =
-EVENT_04_06_47_0021 =
-EVENT_04_06_47_0022 =
-EVENT_04_06_47_0030 =
-EVENT_04_06_47_0040 =
-EVENT_04_06_47_0040_00 =
-EVENT_04_06_47_0041 =
-EVENT_04_06_47_0041_00 =
-EVENT_04_06_47_0042 =
-EVENT_04_06_47_0042_00 =
-EVENT_04_06_48_0010 =
-EVENT_04_06_48_0011 =
-EVENT_04_06_48_0012 =
-EVENT_04_06_49_0010 =
-EVENT_04_06_49_0011 =
-EVENT_04_06_49_0012 =
-EVENT_04_06_50_0010 =
-EVENT_04_06_50_0010_00 =
-EVENT_04_06_50_0011 =
-EVENT_04_06_50_0011_00 =
-EVENT_04_06_50_0012 =
-EVENT_04_06_51_0010 =
-EVENT_04_06_51_0011 =
-EVENT_04_06_51_0012 =
-EVENT_04_06_51_0020 =
-EVENT_04_06_51_0021 =
-EVENT_04_06_51_0022 =
-EVENT_04_06_51_0030 =
-EVENT_04_06_51_0031 =
-EVENT_04_06_51_0032 =
-EVENT_04_06_51_0040 =
+EVENT_04_06_40_0042 = Então, <ruby=Mestre>meu amo</ruby>, sem rodeios:|o Nome Verdadeiro do inimigo desta vez é...
+EVENT_04_06_40_0050 = O Nome Verdadeiro do inimigo é...
+EVENT_04_06_40_0060 = Condessa Carmilla.<Voice=SC_PLYR_EVENT_04_06_40_0060_A>|Vlad III.<Voice=SC_PLYR_EVENT_04_06_40_0060_B>|Conde Drácula.<Voice=SC_PLYR_EVENT_04_06_40_0060_C>|Doutor Frankenstein.<Voice=SC_PLYR_EVENT_04_06_40_0060_D>
+EVENT_04_06_41_0010 = ... Não, não é isso.<keywait>||A Condessa Carmilla é uma vampira da ficção. Acho que ela nunca existiu de verdade.<keywait>||Pelas características, é difícil pensar|que o Servo inimigo seja um vampiro saído de uma obra de ficção.<keywait>||Sendo assim, o Nome Verdadeiro que combina com ele é...
+EVENT_04_06_41_0020 = O Nome Verdadeiro do inimigo é...
+EVENT_04_06_41_0030 = Condessa Carmilla.<Voice=SC_PLYR_EVENT_04_06_41_0030_A>|Vlad III.<Voice=SC_PLYR_EVENT_04_06_41_0030_B>|Conde Drácula.<Voice=SC_PLYR_EVENT_04_06_41_0030_C>|Doutor Frankenstein.<Voice=SC_PLYR_EVENT_04_06_41_0030_D>
+EVENT_04_06_42_0010 = ... Errado, não é isso.<keywait>||Pelas características, não acho que o Servo inimigo seja um vampiro saído de uma obra de ficção. O Conde Drácula deve ter tido um modelo, mas não foi uma pessoa real.<keywait>|Sendo assim, o Nome Verdadeiro que pode ser o dele é...
+EVENT_04_06_42_0020 = O Nome Verdadeiro do inimigo é...
+EVENT_04_06_42_0030 = Condessa Carmilla.<Voice=SC_PLYR_EVENT_04_06_42_0030_02_A>|Vlad III.<Voice=SC_PLYR_EVENT_04_06_42_0030_02_B>|Conde Drácula.<Voice=SC_PLYR_EVENT_04_06_42_0030_02_C>|Doutor Frankenstein.<Voice=SC_PLYR_EVENT_04_06_42_0030_02_D>
+EVENT_04_06_42_0030_00 = ... Não, não é isso.<keywait>||O Doutor Frankenstein, se não me engano, foi o cientista que criou um monstro famoso.<keywait>||Ele mesmo era um homem comum, nem monstro nem vampiro.
+EVENT_04_06_42_0030_01 = Vou pensar mais uma vez.<keywait>||Pelas informações que temos,|o Nome Verdadeiro do inimigo é...
+EVENT_04_06_42_0030_02 = Condessa Carmilla.<Voice=SC_PLYR_EVENT_04_06_42_0030_A>|Vlad III.<Voice=SC_PLYR_EVENT_04_06_42_0030_B>|Conde Drácula.<Voice=SC_PLYR_EVENT_04_06_42_0030_C>|Doutor Frankenstein.<Voice=SC_PLYR_EVENT_04_06_42_0030_D>
+EVENT_04_06_42_0030_03 = <center>Rei da Valáquia que horrorizou as nações de sua época por seus atos cruéis.<keywait>||<center>Para defender a pátria do exército turco que invadia a cristandade,|<center>expurgou os nobres que arruinavam o país e empalou 20 mil soldados inimigos.|<center>Mas o rigor de suas punições despertou revolta,|<center>e ele acabou assassinado pelos nobres de seu próprio país.<keywait>||<center>Pelos “meios” terríveis com que protegeu o país, foi chamado de demônio|<center>e, mais tarde, serviu de modelo para o vampiro da ficção.|<center>Mas ele foi, na verdade, um herói ponderado, aflito pelo destino da pátria.
+EVENT_04_06_42_0030_04 = <color=RED>Vlad III</color>...<keywait>||Conhecido também como Príncipe Drácula e o Empalador,|foi o soberano do Principado da Valáquia.<keywait>||O “<color=RED>empalamento</color>” deu origem a esse nome. Além de rei, ele foi um militar que comandou guerras.<keywait>||A figura de armadura, com a lança em punho,|condiz com o que se conta de Vlad III.
+EVENT_04_06_45_0010 = Provavelmente, aquele Espírito Heroico nunca bebeu sangue de verdade.|É o típico caso em que a história distorce os fatos.
+EVENT_04_06_45_0011 = Provavelmente, ele nunca bebeu sangue de verdade.|É o típico caso em que a história distorce os fatos.
+EVENT_04_06_45_0012 = Se vampiros existem ou não, aí já é outra discussão.|Mas Vlad III, pelo menos, não devia ser um vampiro de verdade.
+EVENT_04_06_45_0020 = O mesmo vale para as obras de ficção.|Eu também não me conformo que, com o passar do tempo, sejam contadas como se fossem fatos, mas...
+EVENT_04_06_45_0021 = Nesse ponto, Espírito Heroico sem nome vive tranquilo.|Ninguém deturpa seus feitos nem aumenta a história, como acontece com os grandes nomes.
+EVENT_04_06_45_0022 = É comum o medo, o rancor ou a política distorcerem a história.|Dá pra dizer que aquele homem é um caso típico.
+EVENT_04_06_45_0022_00 = Os atritos do mundo humano acabam gerando monstros e assombrações...|Seja no Oriente, seja no Ocidente, isso acontece em todo lugar.
+EVENT_04_06_45_0030 = <color=BLUE><servant_rank></color> dá um suspiro e fala com sentimento.<keywait>||... “Eu também”? Será que algo ali a faz pensar no próprio passado?
+EVENT_04_06_45_0031 = <color=BLUE><servant_rank></color> diz isso e dá de ombros.<keywait>||Antes, <color=BLUE><servant_rank></color> tinha dito que era um Espírito Heroico pouco conhecido.<keywait>||Pelo que acabo de ouvir,|será que os feitos dele em vida foram transmitidos de forma próxima à verdade?
+EVENT_04_06_45_0032 = Num tom meio solene, <color=BLUE><servant_rank></color> fala sem demonstrar emoção.<keywait>||Os atritos do mundo humano acabam gerando monstros...?<keywait>||Sinto que há algo nas entrelinhas.
+EVENT_04_06_45_0040 = Isso... Faz, sim.|Faz, e muito. Mas, por ora, deixemos.
+EVENT_04_06_45_0041 = Ora, quem sabe?|Duvido até que algo meu tenha chegado à posteridade...|Bem, não precisamos falar de mim.
+EVENT_04_06_45_0042 = Hããã?|Não era bem essa a minha intenção, mas, ah, deixa isso pra lá!
+EVENT_04_06_45_0050 = Maestro, muito bem deduzido o Nome Verdadeiro do inimigo!|Agora poderemos lutar com mais eficiência e ter <color=RED>mais ações por turno</color>.
+EVENT_04_06_45_0051 = Bom trabalho ao desvendar o Nome Verdadeiro do inimigo, <honorific m=Mestre f=Mestra>.|Agora podemos lutar com mais eficiência e ter <color=RED>mais ações por turno</color>.
+EVENT_04_06_45_0052 = Enfim, a gente descobriu o Nome Verdadeiro. Viva!|Agora dá pra lutar com mais eficiência na Batalha Decisiva e até ganhar <color=RED>mais ações por turno</color>!
+EVENT_04_06_45_0070 = Umu.|Organizaste as informações de forma esplêndida.|Os preparativos para a luta estão completos.
+EVENT_04_06_45_0071 = Ótimo.|Está tudo pronto para a Batalha Decisiva.|Agora é só enfrentar o Empalador com todas as forças.
+EVENT_04_06_45_0072 = Conseguimos, <ruby=Mestre>meu amo</ruby>!|Desta vez também a gente desvendou direitinho o Nome Verdadeiro do inimigo.|Agora estamos prontos pra luta!
+EVENT_04_06_47_0010 = Desvendamos o Nome Verdadeiro do inimigo.|Agora só resta esperar a Batalha Decisiva de amanhã.
+EVENT_04_06_47_0011 = Descobrimos o Nome Verdadeiro do inimigo.|O mínimo necessário para a Batalha Decisiva de amanhã está feito.
+EVENT_04_06_47_0012 = Amanhã é, finalmente, a Batalha Decisiva.|É hora de descontar toda a dor de cabeça que aquela falação sem pé nem cabeça deu pra gente!
+EVENT_04_06_47_0020 = Que a angústia e a hesitação contrariam as minhas virtudes, tu já deves saber bem.
+EVENT_04_06_47_0021 = Já que chegamos até aqui, agora é só tomar coragem e agarrar a vitória.
+EVENT_04_06_47_0022 = Os ataques deles doem quando acertam, mas é só defender direitinho.|Vamos resolver isso rapidinho e mandar os dois embora de cena!
+EVENT_04_06_47_0030 = ... Sendo assim, basta que me ordenes vencer.|A ti oferecerei a vitória, e nada além dela.
+EVENT_04_06_47_0040 = Então, Maestro...|Que tal irmos para o leito por hoje e nos preparar para amanhã?
+EVENT_04_06_47_0040_00 = Descansar<Voice=SC_PLYR_EVENT_04_06_47_0040_00_A>|Ainda não<Voice=SC_PLYR_EVENT_04_06_47_0040_00_B>
+EVENT_04_06_47_0041 = Bem, <honorific m=Mestre f=Mestra>.|Por hoje, que tal descansar um pouco e se preparar para amanhã?
+EVENT_04_06_47_0041_00 = Descansar<Voice=SC_PLYR_EVENT_04_06_47_0041_00_A>|Ainda não<Voice=SC_PLYR_EVENT_04_06_47_0041_00_B>
+EVENT_04_06_47_0042 = Então, <ruby=Mestre>meu amo</ruby>...|Você me conta na cama o que decidiu pra Batalha Decisiva.|Vamos parar por aqui hoje?
+EVENT_04_06_47_0042_00 = Parar por aqui<Voice=SC_PLYR_EVENT_04_06_47_0042_00_A>|Ainda não<Voice=SC_PLYR_EVENT_04_06_47_0042_00_B>
+EVENT_04_06_48_0010 = Umu. Então, sem demora, vamos ao leito.
+EVENT_04_06_48_0011 = Sim.|É a decisão mais sensata...
+EVENT_04_06_48_0012 = Tá bom!|Então vamos pra cama...
+EVENT_04_06_49_0010 = Hum, entendo.|Então chama por mim quando quiseres descansar.
+EVENT_04_06_49_0011 = Certo. Quando quiser descansar,|me chame de novo.
+EVENT_04_06_49_0012 = Tá bom! Quando for dormir,|me chama de novo, tá?
+EVENT_04_06_50_0010 = O que foi, Maestro?|Já vais descansar por hoje?
+EVENT_04_06_50_0010_00 = Descansar<Voice=SC_PLYR_EVENT_04_06_50_0010_00_A>|Ainda não<Voice=SC_PLYR_EVENT_04_06_50_0010_00_B>
+EVENT_04_06_50_0011 = O que foi, <honorific m=Mestre f=Mestra>?|Vai descansar por hoje e se preparar para amanhã?
+EVENT_04_06_50_0011_00 = Descansar<Voice=SC_PLYR_EVENT_04_06_50_0011_00_A>|Ainda não<Voice=SC_PLYR_EVENT_04_06_50_0011_00_B>
+EVENT_04_06_50_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Já vai descansar por hoje?
+EVENT_04_06_51_0010 = ... <color=RED>Vlad III</color>.|Alguém cuja verdade foi encoberta pela infâmia...
+EVENT_04_06_51_0011 = <color=RED>Vlad III</color>, é...?|Talvez as pessoas não o tenham compreendido porque sua fé era intensa demais.
+EVENT_04_06_51_0012 = <color=RED>Vlad III</color>...|O herói que salvou o país e deixou seu nome na história como monstro.|Acho que ele era puro demais.
+EVENT_04_06_51_0020 = Ele se sacrificou pelos valores em que acreditava.|E sua convicção era tão forte que não deixou espaço para o que os outros pensavam.
+EVENT_04_06_51_0021 = E aquilo em que ele se transformou, no fim, foi um “monstro”.|É essa a má fama que chegou à posteridade.
+EVENT_04_06_51_0022 = “Proteger a pátria que ama.”|Ele seguiu isso até o fim, com frieza e rigor.|E o resultado foi entrar pra história como um “monstro”...
+EVENT_04_06_51_0030 = E o fim disso...|O fim de quem lamentou não ser compreendido é aquela figura.|... Tenho pena dele, mas não terei clemência.
+EVENT_04_06_51_0031 = Nós também podemos acabar assim, se dermos um passo em falso.|Se bem que eu gostaria de acreditar que as pessoas são capazes de se entender.
+EVENT_04_06_51_0032 = Olha, nem eu me aguento,|mas, por alguém assim, eu até sinto um tiquinho de pena. Ou não sinto.
+EVENT_04_06_51_0040 = Pensando bem, da primeira à terceira rodada, só pegaste adversários difíceis de enfrentar.
 EVENT_04_06_51_0041 =
-EVENT_04_06_51_0042 =
-EVENT_04_06_51_0050 =
-EVENT_04_06_51_0060 =
-EVENT_04_06_51_0070 =
-EVENT_04_06_51_0071 =
-EVENT_04_06_51_0072 =
-EVENT_04_06_51_0080 =
+EVENT_04_06_51_0042 = Bom, deixando isso de lado...|Até agora, <ruby=Mestre>meu amo</ruby>, você só pegou inimigos difíceis de enfrentar, né?
+EVENT_04_06_51_0050 = É verdade...<keywait>||O <color=BLUE>Shinji</color> foi meu amigo nos tempos de escola.|Até o fim, não conseguiu encarar esta luta como algo real.|De certo modo, também foi uma vítima.<keywait>||<color=BLUE>Sir Dan</color> mostrou o caminho a alguém sem memória como eu.|Foi um cavaleiro digno de respeito,|que entrou nesta luta com orgulho próprio.
+EVENT_04_06_51_0060 = E <color=BLUE>Alice</color> era só uma criança inocente, que se sentia sozinha e queria alguém para brincar.<keywait>||Eu <ruby=matei>superei</ruby> todos eles para chegar até aqui.
+EVENT_04_06_51_0070 = Mas o adversário de agora deve ser alguém contra quem podes usar toda a tua força, sem receio.
+EVENT_04_06_51_0071 = É.|E o adversário de agora é um “monstro” além da compreensão.
+EVENT_04_06_51_0072 = É. E o inimigo de agora é um “monstro” além da compreensão.
+EVENT_04_06_51_0080 = Na Batalha Decisiva de amanhã, quero que me mostres teu verdadeiro valor.|... Entendido?
 EVENT_04_06_51_0081 =
-EVENT_04_06_51_0082 =
-EVENT_04_06_51_0090 =
-EVENT_04_06_51_0091 =
-EVENT_04_06_51_0092 =
-EVENT_04_06_52_0010 =
-EVENT_04_06_52_0011 =
-EVENT_04_06_52_0012 =
-EVENT_04_06_53_0010 =
+EVENT_04_06_51_0082 = O destino do monstro é ser derrotado pelo protagonista.|Dá pra ter pena, mas não precisa pegar leve.|Amanhã, acabe com eles sem medo, tá?
+EVENT_04_06_51_0090 = Entendido.<Voice=SC_PLYR_EVENT_04_06_51_0090_A>|Vamos lutar lado a lado.<Voice=SC_PLYR_EVENT_04_06_51_0090_B>|... Não tenho confiança.<Voice=SC_PLYR_EVENT_04_06_51_0090_C>
+EVENT_04_06_51_0091 = Claro!<Voice=SC_PLYR_EVENT_04_06_51_0091_A>|... Não tenho confiança.<Voice=SC_PLYR_EVENT_04_06_51_0091_B>|Força, Archer!<Voice=SC_PLYR_EVENT_04_06_51_0091_C>
+EVENT_04_06_51_0092 = Entendido.<Voice=SC_PLYR_EVENT_04_06_51_0092_A>|Vamos lutar lado a lado.<Voice=SC_PLYR_EVENT_04_06_51_0092_B>|Caster, o resto é com você!<Voice=SC_PLYR_EVENT_04_06_51_0092_C>
+EVENT_04_06_52_0010 = Boa resposta.|Pelo visto, não tenho com que me preocupar.
+EVENT_04_06_52_0011 = Certo. Boa resposta.|Achei que a falta de memória pudesse trazer insegurança, mas não parece haver motivo para preocupação.
+EVENT_04_06_52_0012 = Sim! Pelo que vejo, <ruby=Mestre>meu amo</ruby>, você tem alma inabalável de protagonista.|A vitória de amanhã é mais do que certa.
+EVENT_04_06_53_0010 = Sem dúvida.|Como teu Servo, também darei tudo de mim.
 EVENT_04_06_53_0011 =
-EVENT_04_06_53_0012 =
-EVENT_04_06_53_0021 =
-EVENT_04_06_54_0010 =
-EVENT_04_06_54_0010_00 =
-EVENT_04_06_54_0010_10 =
-EVENT_04_06_54_0010_20 =
+EVENT_04_06_53_0012 = Mas é claro!|Não vou deixar que você leve nem um arranhão, <ruby=Mestre>meu amo</ruby>. Aliás, nem um grão de poeira!
+EVENT_04_06_53_0021 = Sem memória, é natural sentir insegurança de vez em quando.|Mas não se torture demais com isso.
+EVENT_04_06_54_0010 = Ora, modéstia a esta altura?|Hoje, tens força de sobra.|Basta que lutes de cabeça erguida.
+EVENT_04_06_54_0010_00 = E não te aflijas tanto com a falta de memória.|Ainda encontraremos alguma pista, tenho certeza.
+EVENT_04_06_54_0010_10 = Saltei para dentro da luz, mas não recuperei minhas memórias. E a <color=BLUE>Rani</color> me disse que eu “não sou um ser humano”.<keywait>||Não sei de onde venho, por que entrei nesta luta nem sequer o que eu queria pedir ao Santo Graal.<keywait>||Agora, só me resta o mais básico dos desejos: “não quero morrer”...
+EVENT_04_06_54_0010_20 = Mas...||Mesmo assim, tenho um Servo que me protege|e uma amiga que me ajuda, a <color=BLUE>Tohsaka</color>.<keywait>||Por isso, agora só preciso seguir em frente como <honorific m=Mestre f=Mestra>...!
 EVENT_04_06_54_0011 =
-EVENT_04_06_54_0012 =
-EVENT_04_06_54_0012_00 =
-EVENT_04_06_54_0021 =
-EVENT_04_06_55_0010 =
-EVENT_04_06_55_0010_00 =
-EVENT_04_06_55_0011 =
-EVENT_04_06_55_0011_00 =
-EVENT_04_06_55_0012 =
-EVENT_04_06_55_0012_00 =
-EVENT_04_06_55_0020 =
-EVENT_04_06_55_0021 =
+EVENT_04_06_54_0012 = Sim!|... Peraí, a essa altura você vai jogar tudo nas minhas costas?|Poxa! É pra gente se esforçar junto, <ruby=Mestre>meu amo</ruby>!
+EVENT_04_06_54_0012_00 = A falta de memória ainda deixa você com medo, mas uma hora a gente encontra uma pista.|Por isso... vamos vencer amanhã, sem falta.
+EVENT_04_06_54_0021 = Sem memória, é natural sentir insegurança de vez em quando.|Mas não se torture demais com isso.
+EVENT_04_06_55_0010 = Umu.|Escuta bem, Maestro...
+EVENT_04_06_55_0010_00 = Desde os tempos antigos, quem abate aquilo que virou monstro é sempre o ser humano.
+EVENT_04_06_55_0011 = É.|O adversário de agora é um homem que virou monstro justamente por ser puro, mas...
+EVENT_04_06_55_0011_00 = Não importa de onde veio.|Se ele se põe no caminho como inimigo, não há outra saída senão passar por cima.
+EVENT_04_06_55_0012 = Isso!|É assim que se fala!
+EVENT_04_06_55_0012_00 = Com a força do nosso amor, vamos mandar esse pobre monstro pro outro mundo...!
+EVENT_04_06_55_0020 = Na Batalha Decisiva, com toda a nossa força, vamos dar àqueles infelizes um sono tranquilo.
+EVENT_04_06_55_0021 = Amanhã, <honorific m=Mestre f=Mestra>, você e eu daremos o golpe de misericórdia nesse herói sedento de sangue.

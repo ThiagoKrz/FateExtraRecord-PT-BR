@@ -1,234 +1,234 @@
-EVENT_04_17_01_0010 =
-EVENT_04_17_02_0010 =
-EVENT_04_17_02_0011 =
-EVENT_04_17_02_0012 =
-EVENT_04_17_02_0020 =
-EVENT_04_17_02_0021 =
-EVENT_04_17_02_0022 =
-EVENT_04_17_03_0010 =
-EVENT_04_17_03_0011 =
-EVENT_04_17_03_0012 =
-EVENT_04_17_03_0020 =
-EVENT_04_17_03_0022 =
-EVENT_04_17_04_0010 =
-EVENT_04_17_04_0011 =
-EVENT_04_17_04_0012 =
-EVENT_04_17_04_0020 =
-EVENT_04_17_05_0010 =
-EVENT_04_17_05_0011 =
-EVENT_04_17_05_0012 =
-EVENT_04_17_07_0010 =
-EVENT_04_17_07_0011 =
-EVENT_04_17_07_0012 =
-EVENT_04_17_11_0010 =
-EVENT_04_17_11_0020 =
-EVENT_04_17_14_0010 =
+EVENT_04_17_01_0010 = O <ruby=Moratorium>período de preparação</ruby> enfim terminou. Chegou o último dia|da quarta rodada, o dia da Batalha Decisiva.<keywait>||Hoje, custe o que custar, preciso derrotar|os dois inimigos que estão no meu caminho.<keywait>||Para sobreviver e receber mais um “amanhã” ao lado de <color=BLUE><servant_rank></color>...
+EVENT_04_17_02_0010 = Umu. Vejo que transbordas de espírito de luta.|É assim que deve ser!
+EVENT_04_17_02_0011 = Bom dia, <honorific m=Mestre f=Mestra>.|Está com uma cara muito boa.|Pelo visto, já se preparou para lutar.
+EVENT_04_17_02_0012 = Uau! Quanta disposição logo de manhã!|Você está transbordando de espírito de luta, <ruby=Mestre>meu amo</ruby>!
+EVENT_04_17_02_0020 = Termina os últimos preparativos, e aguardemos a convocação de sempre.|Assim que estiveres com tudo pronto, fala comigo.
+EVENT_04_17_02_0021 = Então vamos nos preparar e aguardar a hora da Batalha Decisiva.|Fale comigo assim que tudo estiver pronto.
+EVENT_04_17_02_0022 = Então, nesse embalo, vamos deixar tudo pronto pra Batalha Decisiva.|Quando acabar, me avisa!
+EVENT_04_17_03_0010 = O que foi, Maestro?|Estás com tudo pronto para a Batalha Decisiva?
+EVENT_04_17_03_0011 = E então, <honorific m=Mestre f=Mestra>?|Tudo pronto para a Batalha Decisiva?
+EVENT_04_17_03_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Tudo certinho pra Batalha Decisiva?
+EVENT_04_17_03_0020 = Tudo certo!<Voice=SC_PLYR_EVENT_04_17_03_0020_A>|<honorific m=Peraí! f=Só um momento.><Voice=SC_PLYR_EVENT_04_17_03_0020_B>
+EVENT_04_17_03_0022 = Tudo certo!<Voice=SC_PLYR_EVENT_04_17_03_0022_A>|Só mais um pouco...<Voice=SC_PLYR_EVENT_04_17_03_0022_B>
+EVENT_04_17_04_0010 = Entendo.|Então aguardemos o aviso daquele padre.
+EVENT_04_17_04_0011 = Ótimo.|Agora é só esperar a chamada do padre.
+EVENT_04_17_04_0012 = Tá bom!|Então vamos esperar o aviso do padre, como sempre!
+EVENT_04_17_04_0020 = Um som agudo e irritante rompe o silêncio.<keywait>||É uma chamada do <color=BLUE>Padre Kotomine</color>...
+EVENT_04_17_05_0010 = Entendo.|Então, quando estiveres com tudo pronto, fala comigo de novo.
+EVENT_04_17_05_0011 = Certo.|Quando terminar, é só me chamar de novo.|Prepare-se com calma.
+EVENT_04_17_05_0012 = Então, quando estiver tudo pronto, fala comigo de novo.
+EVENT_04_17_07_0010 = O que foi, Maestro?|É a chamada de sempre daquele padre, não é?|Atende depressa.
+EVENT_04_17_07_0011 = O que foi, <honorific m=Mestre f=Mestra>?|É a chamada do padre, não é?|Que tal atender o telefone?
+EVENT_04_17_07_0012 = O que foi?|É só o padre chamando, como sempre.|Não precisa desconfiar. Atende o telefone.
+EVENT_04_17_11_0010 = <center><honorific m=Mestre f=Mestra> <color=BLUE><fullname></color>.|<center>Está a postos para a Batalha Decisiva?
+EVENT_04_17_11_0020 = <center>É a sua vez.|<center>Peço que venha à <color=RED>capela</color>.
+EVENT_04_17_14_0010 = Chegou a hora.|Vamos, sem nervosismo.
 EVENT_04_17_14_0011 =
-EVENT_04_17_14_0012 =
-EVENT_04_17_17_0010 =
-EVENT_04_17_17_0020 =
-EVENT_04_17_17_0030 =
-EVENT_04_17_18_0010 =
-EVENT_04_17_19_0010 =
-EVENT_04_17_20_0010 =
-EVENT_04_17_20_0020 =
-EVENT_04_17_20_0030 =
-EVENT_04_17_20_0040 =
-EVENT_04_17_20_0050 =
-EVENT_04_17_20_0060 =
-EVENT_04_17_21_0010 =
-EVENT_04_17_21_0020 =
-EVENT_04_17_21_0030 =
-EVENT_04_17_21_0040 =
-EVENT_04_17_22_0010 =
-EVENT_04_17_22_0020 =
-EVENT_04_17_22_0030 =
-EVENT_04_17_22_0040 =
-EVENT_04_17_22_0050 =
-EVENT_04_17_23_0010 =
-EVENT_04_17_23_0020 =
-EVENT_04_17_23_0030 =
-EVENT_04_17_23_0040 =
-EVENT_04_17_23_0050 =
-EVENT_04_17_24_0010 =
-EVENT_04_17_24_0020 =
-EVENT_04_17_24_0030 =
-EVENT_04_17_24_0040 =
-EVENT_04_17_24_0050 =
-EVENT_04_17_25_0010 =
-EVENT_04_17_25_0020 =
-EVENT_04_17_25_0030 =
-EVENT_04_17_26_0010 =
-EVENT_04_17_26_0020 =
-EVENT_04_17_26_0030 =
-EVENT_04_17_26_0040 =
-EVENT_04_17_26_0050 =
-EVENT_04_17_26_0060 =
-EVENT_04_17_27_0010 =
-EVENT_04_17_27_0020 =
-EVENT_04_17_27_0030 =
-EVENT_04_17_27_0040 =
-EVENT_04_17_27_0050 =
-EVENT_04_17_27_0060 =
-EVENT_04_17_28_0010 =
-EVENT_04_17_28_0020 =
-EVENT_04_17_28_0030 =
-EVENT_04_17_28_0040 =
-EVENT_04_17_28_0050 =
-EVENT_04_17_28_0060 =
-EVENT_04_17_28_0070 =
-EVENT_04_17_28_0080 =
-EVENT_04_17_28_0090 =
-EVENT_04_17_28_0100 =
-EVENT_04_17_29_0010 =
-EVENT_04_17_29_0020 =
-EVENT_04_17_29_0021 =
-EVENT_04_17_29_0022 =
-EVENT_04_17_29_0030 =
+EVENT_04_17_14_0012 = Chegou a hora!|Vamos com tudo pra cima deles!
+EVENT_04_17_17_0010 = Que bom que veio, jovem combatente.|Estava ansiando por este fatídico momento?
+EVENT_04_17_17_0020 = Uma só porta. Uma só dupla voltará a esta igreja.|Se já firmou sua decisão, abrirei a porta do Coliseu.
+EVENT_04_17_17_0030 = Ir para o Coliseu.<Voice=SC_PLYR_EVENT_04_17_17_0030_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_04_17_17_0030_B>
+EVENT_04_17_18_0010 = Hum... Que assim seja. Esperarei aqui.|Volte quando tiver terminado os preparativos.
+EVENT_04_17_19_0010 = Sim. Já tem em mãos as chaves do Coliseu.|Tem, portanto, o direito de disputar a Batalha Decisiva.
+EVENT_04_17_20_0010 = Parece que seu oponente também acaba de concluir os preparativos.
+EVENT_04_17_20_0020 = O dia do Juízo chegou!|Com o poder divino, vamos abater os inimigos de Buda, ó minha deusa!
+EVENT_04_17_20_0030 = ...
+EVENT_04_17_20_0040 = Oh! Esse augusto semblante!|“Entendido. Venha, meu fiel!”, é o que diz!|Eu a acompanharei até onde for!
+EVENT_04_17_20_0050 = ... Sigam em frente, os dois Mestres,|e também seus Servos.
+EVENT_04_17_20_0060 = Chegou a hora da Batalha Decisiva. Que seja abençoado o futuro que aqui se decide.|E que haja piedade para quem aqui encontrar seu fim.|Agora, podem se matar à vontade.
+EVENT_04_17_21_0010 = Então veio até esta terra, palco da guerra santa!|Ao menos essa coragem é digna de louvor!
+EVENT_04_17_21_0020 = Porém!|Você ainda tem medo de mim.
+EVENT_04_17_21_0030 = A prova é que mantém certa distância e se recusa a chegar mais perto.|Estou errado?
+EVENT_04_17_21_0040 = Não, é que você fala alto demais...<Voice=SC_PLYR_EVENT_04_17_21_0040_A>|De certo modo, dá medo mesmo.<Voice=SC_PLYR_EVENT_04_17_21_0040_B>|Só de chegar perto, parece que esquenta...<Voice=SC_PLYR_EVENT_04_17_21_0040_C>|Não tenho medo nenhum!<Voice=SC_PLYR_EVENT_04_17_21_0040_D>
+EVENT_04_17_22_0010 = É a coisa mais natural do mundo que minha voz ressoe até os confins!
+EVENT_04_17_22_0020 = Pois também recebi a missão de levar a voz divina a este mundo passageiro!
+EVENT_04_17_22_0030 = Portanto, esta voz fala em nome da divindade!|Ela atravessa Gaia como Idaten...
+EVENT_04_17_22_0040 = ... e precisa levar a voz divina ao céu e à terra|mais depressa que o próprio Ramiel!
+EVENT_04_17_22_0050 = Ou seja, saiba que minha voz tem mais peso|do que o campanário da Sagrada Família!
+EVENT_04_17_23_0010 = Entendo, entendo!|Ter consciência do próprio medo não é coisa ruim.
+EVENT_04_17_23_0020 = É a prova de que sua mente julga corretamente!
+EVENT_04_17_23_0030 = Quanta sabedoria!|É como se eu visse o próprio Robert Grosseteste!
+EVENT_04_17_23_0040 = Eu lhe concederei a consagração que transmite o Dharma!
+EVENT_04_17_23_0050 = Não, não, dispenso agradecimentos.|Tudo se deve à minha deusa, que nos guia!
+EVENT_04_17_24_0010 = Não é mesmo?!|O ardor da minha fé supera até o Inferno Abrasador!
+EVENT_04_17_24_0020 = Com o calor deste amor pela minha deusa,|pretendo derreter até o gelo e a neve de Niflheim!
+EVENT_04_17_24_0030 = Um mundo de eterna primavera, iluminado pela glória divina!|Esta, sim, é a utopia!
+EVENT_04_17_24_0040 = E você pode sentir de perto esse calor.|Que felicidade a sua!
+EVENT_04_17_24_0050 = Aqueça bem o corpo antes de atravessar o Aqueronte!
+EVENT_04_17_25_0010 = Muito bem dito!|Mas essa é uma mentira tão grande que deixaria até Flauros pálido!
+EVENT_04_17_25_0020 = Os olhos da minha deusa são o Olho da Providência.|Logo, os meus também enxergam a verdade!
+EVENT_04_17_25_0030 = Não precisa se fazer de forte!|Aceite o curso natural do Dharma e reconheça a própria fraqueza!
+EVENT_04_17_26_0010 = ... Mas você também dá pena.|Se ao menos não tivesse cruzado o caminho de quem recebeu o mandato dos céus...
+EVENT_04_17_26_0020 = ... talvez sua vida ainda se prolongasse um pouco...
+EVENT_04_17_26_0030 = Pobre ovelha.|Ontem à noite, pôde ao menos saborear sua última ceia?
+EVENT_04_17_26_0040 = ...
+EVENT_04_17_26_0050 = O que foi? Não ouço resposta!|Prostrou-se diante do meu poder, que é como o relâmpago?
+EVENT_04_17_26_0060 = ... Só quero que me deixe em paz.<Voice=SC_PLYR_EVENT_04_17_26_0060_A>|Não entendo direito a sua religião.<Voice=SC_PLYR_EVENT_04_17_26_0060_B>
+EVENT_04_17_27_0010 = Não se entregue ao desespero, <honorific m=rapazinho f=mocinha>!|Desistir no meio da vida é um ato tão imperdoável quanto a iconoclastia!
+EVENT_04_17_27_0020 = É verdade que sua derrota e sua morte virão, certas, absolutas e inabaláveis.
+EVENT_04_17_27_0030 = Porém!|Nem por isso se pode admitir que abandone o apego à vida!
+EVENT_04_17_27_0040 = E por quê?!|Porque a alma que morre com esperança até o fim sempre entra na roda da reencarnação!
+EVENT_04_17_27_0050 = Sim! Se deseja renascer, você não pode desistir.
+EVENT_04_17_27_0060 = Nem que o Armagedom aconteça diante dos seus olhos!|Ah, não. Nesse caso, pode desistir mesmo.
+EVENT_04_17_28_0010 = Não me faça rir! Que pergunta mais tola!|É verdade que estudei todas as religiões e pus em prática todos os ensinamentos.
+EVENT_04_17_28_0020 = Porém!|Certo dia, eu percebi uma coisa.
+EVENT_04_17_28_0030 = Que há contradições em cada um desses ensinamentos e que cada um deles traz uma resposta egoísta!
+EVENT_04_17_28_0040 = Um ensinamento cheio de contradições não pode mudar o mundo.
+EVENT_04_17_28_0050 = Foi quando eu me desesperava com isso que surgiu diante de mim...
+EVENT_04_17_28_0060 = Sim, nem é preciso dizer: esta encarnação de alvura imaculada...|A verdadeira divindade!
+EVENT_04_17_28_0070 = ...
+EVENT_04_17_28_0080 = Uma beleza que lembra a Virgem Maria!|Uma imponência que evoca Fudo Myoo!|Aaah, Taj Mahal!
+EVENT_04_17_28_0090 = Naquele instante, alcancei a iluminação!|Entendi minha missão, meu destino!|You are my, my destiny!
+EVENT_04_17_28_0100 = Já não tenho nenhum ensinamento em que acreditar.|Acredito única e exclusivamente na minha deusa!
+EVENT_04_17_29_0010 = Hahaha! E então?|Já começou a entender, <honorific m=rapazinho f=mocinha>?!
+EVENT_04_17_29_0020 = Umu, já sei o que é isto.|Este homem é o que chamam de artista de circo, não é? Daqueles que animam a plateia com cantigas bobas.
+EVENT_04_17_29_0021 = Francamente, esse homem...|Já passou de fanático e está a um passo de coisa pior.|Uma doutrina em que se joga de tudo na panela? Que falta de critério.
+EVENT_04_17_29_0022 = <ruby=Mestre>Meu amo</ruby>, tape os ouvidos.|Os disparates que esse monge solta já equivalem a um feitiço de contaminação mental.
+EVENT_04_17_29_0030 = Não havia disso no meu tempo, por isso eu queria ver um ao menos uma vez.|Umu, foi um bom passatempo.
 EVENT_04_17_29_0031 =
-EVENT_04_17_29_0031_00 =
-EVENT_04_17_29_0032 =
-EVENT_04_17_29_0032_00 =
-EVENT_04_17_29_0032_01 =
-EVENT_04_17_29_0040 =
-EVENT_04_17_29_0050 =
-EVENT_04_17_29_0060 =
-EVENT_04_17_29_0070 =
-EVENT_04_17_30_0010 =
-EVENT_04_17_30_0020 =
-EVENT_04_17_30_0030 =
-EVENT_04_17_30_0040 =
-EVENT_04_17_31_0010 =
-EVENT_04_17_31_0020 =
-EVENT_04_17_31_0030 =
-EVENT_04_17_31_0040 =
-EVENT_04_17_31_0050 =
-EVENT_04_17_32_0010 =
-EVENT_04_17_32_0020 =
-EVENT_04_17_32_0030 =
-EVENT_04_17_32_0040 =
-EVENT_04_17_32_0050 =
-EVENT_04_17_33_0010 =
-EVENT_04_17_33_0020 =
-EVENT_04_17_33_0030 =
-EVENT_04_17_33_0040 =
-EVENT_04_17_33_0050 =
-EVENT_04_17_34_0010 =
-EVENT_04_17_34_0020 =
-EVENT_04_17_34_0030 =
-EVENT_04_17_34_0031 =
-EVENT_04_17_34_0032 =
-EVENT_04_17_34_0040 =
-EVENT_04_17_34_0041 =
-EVENT_04_17_34_0042 =
-EVENT_04_17_34_0050 =
-EVENT_04_17_34_0051 =
-EVENT_04_17_34_0052 =
-EVENT_04_17_34_0060 =
-EVENT_04_17_36_0010 =
-EVENT_04_17_36_0020 =
-EVENT_04_17_36_0030 =
-EVENT_04_17_36_0040 =
-EVENT_04_17_36_0050 =
-EVENT_04_17_37_0010 =
-EVENT_04_17_37_0020 =
-EVENT_04_17_37_0030 =
-EVENT_04_17_37_0040 =
-EVENT_04_17_37_0050 =
-EVENT_04_17_37_0060 =
-EVENT_04_17_37_0070 =
-EVENT_04_17_37_0080 =
-EVENT_04_17_38_0110 =
-EVENT_04_17_38_0120 =
-EVENT_04_17_38_0130 =
-EVENT_04_17_38_0140 =
-EVENT_04_17_38_0150 =
-EVENT_04_17_38_0160 =
-EVENT_04_17_38_0170 =
-EVENT_04_17_38_0170_00 =
-EVENT_04_17_38_0170_01 =
-EVENT_04_17_38_0180 =
-EVENT_04_17_38_0190 =
-EVENT_04_17_38_0200 =
-EVENT_04_17_38_0210 =
-EVENT_04_17_38_0220 =
-EVENT_04_17_38_0230 =
-EVENT_04_17_38_0240 =
-EVENT_04_17_38_0250 =
-EVENT_04_17_38_0260 =
-EVENT_04_17_38_0261 =
-EVENT_04_17_38_0262 =
-EVENT_04_17_38_0270 =
-EVENT_04_17_38_0271 =
-EVENT_04_17_38_0272 =
-EVENT_04_17_38_0280 =
-EVENT_04_17_38_0281 =
-EVENT_04_17_38_0282 =
-EVENT_04_17_46_0010 =
-EVENT_04_17_46_0020 =
+EVENT_04_17_29_0031_00 = Bom, se cansar, vá concordando de qualquer jeito. Gente assim interpreta tudo à própria maneira, não importa o que se diga.
+EVENT_04_17_29_0032 = Se você levar aquilo a sério, <ruby=Mestre>meu amo</ruby>, vai acabar pirando também!
+EVENT_04_17_29_0032_00 = Vamos, rápido, <ruby=Mestre>meu amo</ruby>!|Se quiser, eu mesma tapo os seus ouvidos!
+EVENT_04_17_29_0032_01 = Ah, comigo não precisa se preocupar.|Mesmo que eu quisesse tapar os meus, ia faltar mão...
+EVENT_04_17_29_0040 = ... Hunf.|O Servo que você traz consigo continua irritante feito uma mosca.
+EVENT_04_17_29_0050 = Porém! Seja qual for o Servo que você comande, para mim, todas as coisas são desprovidas de eu!
+EVENT_04_17_29_0060 = E por quê?!|Porque eu sigo a verdadeira divindade!
+EVENT_04_17_29_0070 = Você segue um Servo?<Voice=SC_PLYR_EVENT_04_17_29_0070_A>|A verdadeira divindade... é Berserker?<Voice=SC_PLYR_EVENT_04_17_29_0070_B>
+EVENT_04_17_30_0010 = Ridículo! Mais que ridículo!|Neste mundo passageiro, a divindade é absoluta!
+EVENT_04_17_30_0020 = O ápice de todas as leis!|O Messias que guia a humanidade inteira!|E todos os caminhos voltam a Karbala!
+EVENT_04_17_30_0030 = Quem seria capaz de ter a seu serviço uma divindade tão absoluta?!
+EVENT_04_17_30_0040 = Por isso!|É mais do que natural que eu siga a divindade!
+EVENT_04_17_31_0010 = Bela resposta! É admirável que tenha percebido!|Meus elogios: é uma sabedoria digna de um aiatolá!
+EVENT_04_17_31_0020 = Se minha deusa não pode emitir a voz, é porque esta é a última provação que os céus me deram!
+EVENT_04_17_31_0030 = Quando eu vencer esta luta e tiver nas mãos o recipiente onipotente...
+EVENT_04_17_31_0040 = ... minha deusa sorrirá pela primeira vez|e me deixará ouvir sua voz!
+EVENT_04_17_31_0050 = ...
+EVENT_04_17_32_0010 = Humpf. Agora que chegamos a este ponto, enfim entendeu?|Desde o começo, minha determinação está em outro nível!
+EVENT_04_17_32_0020 = O que eu faço é a salvação do mundo!|E você, que se põe no meu caminho, seria algo como Lúcifer.
+EVENT_04_17_32_0030 = Maldito anjo caído! Tenha vergonha!|Só porque suas asas são negras,|precisa se vestir feito astro de visual kei?!
+EVENT_04_17_32_0040 = Não sou um anjo caído.<Voice=SC_PLYR_EVENT_04_17_32_0040_A>|Quem caiu não foi você?<Voice=SC_PLYR_EVENT_04_17_32_0040_B>|Já não entendo mais nada do que você diz...<Voice=SC_PLYR_EVENT_04_17_32_0040_C>
+EVENT_04_17_32_0050 = ... Heh, late o quanto quiser.|Mas ainda lhe faltam mil anos para poder contestar a mim, que ajo pela vontade divina.
+EVENT_04_17_33_0010 = Ecoa o som de máquinas que vibram com força|e se chocam umas contra as outras.<keywait>||Fim da conversa fiada. Vai começar... a luta.
+EVENT_04_17_33_0020 = Parece que chegamos.|Este é o ponto final das suas idas e vindas.
+EVENT_04_17_33_0030 = Para que ao menos alcance o Nirvana sem arrependimentos, vou enfrentar você com todas as minhas forças!
+EVENT_04_17_33_0040 = ...
+EVENT_04_17_33_0050 = <color=BLUE>Gatou</color> solta um brado de guerra.<keywait>||E seu Servo me encara com olhos vermelhos e sinistros.<keywait>||Não posso me deixar intimidar.|O pano acaba de subir para a Batalha Decisiva...
+EVENT_04_17_34_0010 = Chegou o Juízo Final!|Agora, sim, é o Ragnarok!
+EVENT_04_17_34_0020 = Vamos, receba o trovão divino!|Mandarei seu corpo impuro para além, muito além do Jardim do Éden!
+EVENT_04_17_34_0030 = ... No Ragnarok, até os deuses perecem.|Será que aquele homem é do tipo que diz bobagens à espera de que alguém o corrija?
+EVENT_04_17_34_0031 = Ora, ora. Aquele homem tem bem mais cara de <ruby=Berserker>guerreiro insano</ruby> do que o Servo que traz consigo...|Enfim, vamos nos livrar dele.
+EVENT_04_17_34_0032 = Aaaaah!|Eu não aguento mais!
+EVENT_04_17_34_0040 = ... Hum.|“Se é agradável, está tudo certo.”|Não digo que eu não entenda esse sentimento, mas...
+EVENT_04_17_34_0041 = De tanta alegria, talvez eu erre na medida da força.|Mas, ora, isso também deve ser o que ele deseja.
+EVENT_04_17_34_0042 = Não posso deixar <ruby=Mestre>meu amo</ruby> respirar por mais tempo o mesmo ar que aquele desmiolado.
+EVENT_04_17_34_0050 = ... Não, não serve.|Antes de mais nada, não é belo!
+EVENT_04_17_34_0051 = “Crepúsculo dos deuses”, foi bem lembrado.|Nenhum deus sobrevive a essa batalha, monge asceta.
+EVENT_04_17_34_0052 = Vou arruinar você até a pontinha da alma, pra que nunca mais se volte contra <ruby=Mestre>meu amo</ruby>, nem que renasça um milhão de vezes!
+EVENT_04_17_34_0060 = Ponhamos fim a isto.|Derrotada por nós, até a vida dele há de se desfolhar em beleza.
+EVENT_04_17_36_0010 = Desde que os Selos de Comando se estilhaçaram,|sinto minhas forças se esvaírem.<keywait>||Não. Não é só a força. É algo mais fundo.|Minha própria existência vai desaparecendo.
+EVENT_04_17_36_0020 = Não há o que lamentar.|Este é um destino inevitável.
+EVENT_04_17_36_0030 = Você pôde se tornar alicerce do mundo que minha deusa ilumina.|Parta com orgulho disso!
+EVENT_04_17_36_0040 = Aleluia!|E que alcance o Nirvana!
+EVENT_04_17_36_0050 = Quando as costas dos dois somem na luz da chegada,|a escuridão envolve tudo ao redor.<keywait>||A risada que não para de rodopiar na minha cabeça|vai embotando meus sentidos e minhas emoções.<keywait>||E, depois, tudo vira nada...
+EVENT_04_17_37_0010 = Impossíveeeeeel!!|Ou melhor, impossíveeeeeel!!
+EVENT_04_17_37_0020 = Com um grito de rasgar a garganta,|o corpo de aço desaba.
+EVENT_04_17_37_0030 = Não pode ser! Juro por Satã que não pode ser!|A derrota de uma divindade é algo que não deveria acontecer jamais!!
+EVENT_04_17_37_0040 = De quatro no chão, <color=BLUE>Gatou</color> se arrasta até o próprio Servo.<keywait>||A cena me faz pensar num bebê que ainda só sabe engatinhar|e se agarra desesperado à mãe.
+EVENT_04_17_37_0050 = Ó deusa! Responda!|Responda... à minha voz!
+EVENT_04_17_37_0060 = ...
+EVENT_04_17_37_0070 = ... Por quê?|Por que minha deusa não me respondeeeee?!
+EVENT_04_17_37_0080 = ... Até esse grito vai ficando cada vez mais distante.<keywait>||Percebo que a voz chega cada vez mais fraca aos meus ouvidos. É sinal de que|o próprio <color=BLUE>Gatou</color> está desaparecendo deste espaço.
+EVENT_04_17_38_0110 = Adeus, Mestre de coração puro.|Ainda sobrou reencarnação na sua doutrina?|Então, a gente se vê na próxima vida!
+EVENT_04_17_38_0120 = Mas que força tem uma ideia fixa, hein?|Me tratar como deusa... Olha, que belo engano o dele.
+EVENT_04_17_38_0130 = Eu sou uma extensão do planeta, igual a um fenômeno natural.|E “deus” é só essa percepção rebaixada até uma forma que os humanos conseguem aceitar, não é?
+EVENT_04_17_38_0140 = Ele dizia que ia fazer de mim uma deusa de verdade, mas isso por si só já é estranho.
+EVENT_04_17_38_0150 = Rebaixar o verdadeiro a falso...|Quem é que ganha com isso?
+EVENT_04_17_38_0160 = Aliás, que lugar é este?|Ei, meu corpo está meio formigando...|Será que eu não vim parar no lugar errado?
+EVENT_04_17_38_0170 = Ela diz isso e caminha até a parede lateral do espaço fechado...||
+EVENT_04_17_38_0170_00 = Um lampejo.<keywait>
+EVENT_04_17_38_0170_01 = Num piscar de olhos, sem que eu entenda o que aconteceu,|surge um buraco perfeito na parede que barrava o caminho dela.
+EVENT_04_17_38_0180 = Um buraco na medida exata para ela passar.<keywait>||Como se este espaço consentisse a passagem dela.|Como se aqui não houvesse nada com o direito de detê-la.
+EVENT_04_17_38_0190 = ... Ah, é mesmo.|Você aí.
+EVENT_04_17_38_0200 = Eu estava inconsciente, mas parece que você fez um belo estrago, hein?|É a segunda vez que quase me matam, sabia?
+EVENT_04_17_38_0210 = Você me fez sentir saudade.|Como agradecimento, vou retribuir direitinho.
+EVENT_04_17_38_0220 = Se tiver chance, brinco com você de novo.|E aí... você vai assumir direitinho a responsabilidade por ter me derrotado.
+EVENT_04_17_38_0230 = A garota diz isso com um sorriso.<keywait>||É um sorriso cheio de um encanto radiante,|capaz de cativar qualquer um...
+EVENT_04_17_38_0240 = A gente ainda se vê.|Tchau!
+EVENT_04_17_38_0250 = A garota acena, como se houvesse amizade entre nós, e dá meia-volta.<keywait>||E desaparece no espaço que ela mesma rasgou.
+EVENT_04_17_38_0260 = “A gente ainda se vê”, é?|Nada mau. Essa inimiga está à minha altura.|É uma adversária que vale a pena enfrentar.
+EVENT_04_17_38_0261 = Que Servo diferente.|Pelo visto, até na origem ela não é como os Servos comuns...
+EVENT_04_17_38_0262 = Aquele Servo é meio absurdo em tudo, né?|Pra começo de conversa, nem parece caber na <ruby=categoria>classificação</ruby> de Espírito Heroico.
+EVENT_04_17_38_0270 = Afinal, inimigos fracos não realçam a minha força.|Pois bem! Quando esta Guerra do Santo Graal estiver resolvida, vamos atrás dela para derrotá-la!
+EVENT_04_17_38_0271 = Seja como for, o Mestre dela desapareceu.|Não devemos encontrá-la de novo.|Não há por que se preocupar.
+EVENT_04_17_38_0272 = Bom, melhor a gente não fuçar mais do que isso.|Afinal, já derrotamos ela!
+EVENT_04_17_38_0280 = <color=BLUE><servant_rank></color> parece ter gostado dela, sei lá por quê, mas eu,|que mal saí de uma luta, não consigo entrar nesse clima.<keywait>||Agora, só uma coisa me vem à cabeça:|venci também a quarta rodada e consegui sobreviver de novo.
+EVENT_04_17_38_0281 = <color=BLUE><servant_rank></color> tem razão. Melhor parar de especular sobre ela.<keywait>||As últimas palavras que ela deixou me intrigam um pouco,|mas não posso me dar ao luxo de carregar outro problema além da Guerra do Santo Graal.<keywait>||Agora, só uma coisa me vem à cabeça:|venci também a quarta rodada e consegui sobreviver de novo.
+EVENT_04_17_38_0282 = <color=BLUE><servant_rank></color> tem razão. Melhor parar de ficar pensando nela.<keywait>||As últimas palavras que ela deixou me intrigam um pouco,|mas não posso me dar ao luxo de carregar outro problema além da Guerra do Santo Graal.<keywait>||Agora, só uma coisa me vem à cabeça:|venci também a quarta rodada e consegui sobreviver de novo.
+EVENT_04_17_46_0010 = Mais uma vez... consegui vencer, sabe-se lá como.<keywait>||Ou seja, consegui sobreviver.
+EVENT_04_17_46_0020 = Foi uma vitória de dar orgulho.|Meu Maestro já é <honorific m=um Mestre f=uma Mestra> de primeira.|Recebe os meus aplausos!
 EVENT_04_17_46_0021 =
-EVENT_04_17_46_0022 =
-EVENT_04_17_46_0030 =
-EVENT_04_17_46_0031 =
-EVENT_04_17_46_0032 =
-EVENT_04_17_46_0040 =
-EVENT_04_17_46_0050 =
-EVENT_04_17_46_0051 =
-EVENT_04_17_46_0052 =
-EVENT_04_17_46_0060 =
-EVENT_04_17_46_0061 =
-EVENT_04_17_46_0062 =
-EVENT_04_17_46_0070 =
-EVENT_04_17_46_0071 =
-EVENT_04_17_46_0072 =
-EVENT_04_17_46_0080 =
-EVENT_04_17_46_0081 =
-EVENT_04_17_46_0082 =
-EVENT_04_17_46_0090 =
-EVENT_04_17_46_0091 =
-EVENT_04_17_46_0092 =
-EVENT_04_17_46_0100 =
+EVENT_04_17_46_0022 = Erga a cabeça, <ruby=Mestre>meu amo</ruby>!|Desta vez foi uma vitória enooorme, sem sombra de dúvida.|Você já é <honorific m=um mago f=uma maga> de primeiríssima linha!
+EVENT_04_17_46_0030 = Uma vitória de dar orgulho, é?<keywait>||As palavras de <color=BLUE><servant_rank></color> me deixam feliz.|Sinto que fiquei mais forte e que a vitória foi bem merecida.<keywait>||Mas...
+EVENT_04_17_46_0031 = <honorific m=Um mago f=Uma maga> de primeira, é?<keywait>||As palavras de <color=BLUE><servant_rank></color> me deixam feliz.|Sinto que fiquei mais forte e que a vitória foi bem merecida.<keywait>||Mas...
+EVENT_04_17_46_0032 = <honorific m=Um mago f=Uma maga> de primeiríssima linha, é?<keywait>||As palavras de <color=BLUE><servant_rank></color> me deixam feliz.|Sinto que fiquei mais forte e que a vitória foi bem merecida.<keywait>||Mas...
+EVENT_04_17_46_0040 = <color=BLUE>Twice</color>, o homem de jaleco que encontrei certa noite, me disse uma coisa.<keywait>||Que eu devia compreender o adversário e só então <ruby=matá-lo>derrotá-lo</ruby>.|Do contrário, a luta não teria sentido.<keywait>||Será que consegui compreender Gatou Monji nestes sete dias, contando o período de preparação?
+EVENT_04_17_46_0050 = É claro que não.|Mas... que seja assim.
+EVENT_04_17_46_0051 = “Compreender o adversário”, é?|Para mim, achar que se pode compreender outra pessoa já é arrogância.
+EVENT_04_17_46_0052 = ... Acho que não deu pra compreender, não. Mas acho que é assim mesmo.
+EVENT_04_17_46_0060 = Quem não conhece os outros não chega a ser humano.|É importante se esforçar para compreender o adversário.|Não nego as palavras do homem de jaleco, mas...
+EVENT_04_17_46_0061 = Não digo, é claro, que não haja valor em se esforçar para conhecer as pessoas.|Mas...
+EVENT_04_17_46_0062 = Às vezes, a gente precisa conhecer o outro e se esforçar pra chegar mais perto.|Mas, por mais longe que se vá, o outro é sempre o outro.
+EVENT_04_17_46_0070 = No fim, qualquer um além de nós mesmos é um estranho.|Não se pode compreender tudo do adversário.|Nem fazer com que ele compreenda tudo de nós.
+EVENT_04_17_46_0071 = Você pode achar que entendeu e sentir pena, mas, no fim, não há como saber se aquilo é verdade.|As pessoas não são tão simples.
+EVENT_04_17_46_0072 = O ser humano é um bicho que sempre se vê como protagonista.|Ninguém consegue fugir do próprio ponto de vista. Nem do ponto de vista dos outros.
+EVENT_04_17_46_0080 = <color=BLUE><servant_rank></color> diz isso e baixa um pouco os olhos.<keywait>||Será que a luta contra o inimigo desta vez mexeu com ela?
+EVENT_04_17_46_0081 = <color=BLUE><servant_rank></color> diz isso e baixa um pouco os olhos.<keywait>||É difícil compreender as pessoas...|Não deixa de ser lugar-comum,|mas parece ter um peso especial para <color=BLUE><servant_rank></color>.
+EVENT_04_17_46_0082 = <color=BLUE><servant_rank></color> está de olhos meio baixos, mas afirma isso com todas as letras.<keywait>||Não dá para compreender os outros. Por mais longe que se vá, o outro é sempre o outro...<keywait>||As palavras dela são secas demais, mas talvez também sejam uma verdade.
+EVENT_04_17_46_0090 = Espalhar ensinamentos estranhos, berrar, extasiar-se.|A conduta cega e fanática de <color=BLUE>Gatou Monji</color> jamais será compreendida por quem está em volta.
+EVENT_04_17_46_0091 = Durante a luta, ao ver aquele homem reto demais, eu disse:|“Até a justiça, se for imposta, pode virar um mal.”
+EVENT_04_17_46_0092 = Dentro dele, o mundo tava no fim, os humanos tinham que ser salvos, e aquela encarnação era, sem a menor dúvida, uma deusa.
+EVENT_04_17_46_0100 = Visto de fora, aquele homem deve parecer um louco.|Não achas?
 EVENT_04_17_46_0101 =
-EVENT_04_17_46_0102 =
-EVENT_04_17_46_0102_00 =
-EVENT_04_17_46_0102_01 =
-EVENT_04_17_46_0102_02 =
-EVENT_04_17_46_0102_03 =
-EVENT_04_17_46_0110 =
-EVENT_04_17_46_0111 =
-EVENT_04_17_46_0112 =
-EVENT_04_17_47_0010 =
-EVENT_04_17_47_0011 =
-EVENT_04_17_47_0012 =
-EVENT_04_17_47_0012_00 =
-EVENT_04_17_48_0010 =
-EVENT_04_17_48_0011 =
-EVENT_04_17_48_0011_00 =
-EVENT_04_17_48_0012 =
-EVENT_04_17_48_0020 =
-EVENT_04_17_48_0022 =
-EVENT_04_17_48_0022_00 =
-EVENT_04_17_48_0022_01 =
-EVENT_04_17_49_0010 =
-EVENT_04_17_49_0011 =
-EVENT_04_17_49_0020 =
-EVENT_04_17_49_0021 =
-EVENT_04_17_49_0021_02 =
-EVENT_04_17_49_0030 =
-EVENT_04_17_49_0031 =
-EVENT_04_17_49_0040 =
+EVENT_04_17_46_0102 = Só que tudo isso era dentro dele.|Sair gritando um “sentimento” tão pessoal e querer empurrar isso pros outros...
+EVENT_04_17_46_0102_00 = É isso que as pessoas chamam de louco, de monstro.
+EVENT_04_17_46_0102_01 = Louco, monstro...<keywait>||Já faz um tempo que as palavras de <color=BLUE><servant_rank></color> parecem ter uns espinhos.<keywait>||O que houve? Será que <color=BLUE><servant_rank></color> tem uma opinião muito própria|sobre o modo de ser do inimigo desta vez?
+EVENT_04_17_46_0102_02 = O monstro tem lá os seus sentimentos...|Mesmo que tenha, no fim das contas, monstro é monstro.|Não passa de um ser que faz mal aos humanos.
+EVENT_04_17_46_0102_03 = Os sentimentos de um monstro não têm nada a ver com os humanos.|... Você não acha?
+EVENT_04_17_46_0110 = Acho.<Voice=SC_PLYR_EVENT_04_17_46_0110_A>|Não acho.<Voice=SC_PLYR_EVENT_04_17_46_0110_B>|Não sei.<Voice=SC_PLYR_EVENT_04_17_46_0110_C>
+EVENT_04_17_46_0111 = Era justo.<Voice=SC_PLYR_EVENT_04_17_46_0111_A>|Era mau.<Voice=SC_PLYR_EVENT_04_17_46_0111_B>|Não dá para dizer ao certo.<Voice=SC_PLYR_EVENT_04_17_46_0111_C>
+EVENT_04_17_46_0112 = Acho.<Voice=SC_PLYR_EVENT_04_17_46_0112_A>|Não acho.<Voice=SC_PLYR_EVENT_04_17_46_0112_B>|Não sei.<Voice=SC_PLYR_EVENT_04_17_46_0112_C>
+EVENT_04_17_47_0010 = Entendo...|Mas por que ele seria louco?|Por “seguir o caminho em que acreditou”?
+EVENT_04_17_47_0011 = Entendo. Mas quem estava em volta não deve pensar assim. Para muita gente, a justiça em que ele acreditou é uma <ruby=perturbação>maldade</ruby>.
+EVENT_04_17_47_0012 = Uma pessoa que ninguém em volta compreende,|um ser chamado de louco ou de monstro...|Mesmo que tenha algum “sentimento”, se ele não chega até mim, não tem sentido.|Além disso...<keywait>||Por mais nobre que seja esse sentimento que não chega a ninguém,|se os atos dele ferem e prejudicam alguém, é claro que não têm perdão.
+EVENT_04_17_47_0012_00 = É, né?|Acho que esse é o jeito certo de pensar...
+EVENT_04_17_48_0010 = Entendo...|Mas, para quem vê de fora, ele deve mesmo ser tido como louco.
+EVENT_04_17_48_0011 = É verdade.|Só aquele homem acreditava na própria justiça.|Desse ponto de vista, ele era mau.
+EVENT_04_17_48_0011_00 = De fato, não dá para reduzir tudo a bem e mal.|Mas, para a grande maioria em volta, a justiça em que ele acreditou deve ser pura <ruby=perturbação>maldade</ruby>.
+EVENT_04_17_48_0012 = Uma pessoa que ninguém em volta compreende,|um ser chamado de louco ou de monstro...|Mesmo que tenha algum “sentimento”, se ele não chega até mim, não tem sentido.|E acho que ferir alguém é algo a ser condenado.<keywait>||Mas, se existe ali algum sentimento, mesmo que unilateral,|não quer dizer que se possa ignorá-lo... eu acho.
+EVENT_04_17_48_0020 = Por que será que ele é louco?|Por “avançar às cegas no caminho em que acreditou”?
+EVENT_04_17_48_0022 = Entendi.|É um jeito de pensar bem a sua cara, meu amo.|Se é o mais comum ou não, aí já é outra história.
+EVENT_04_17_48_0022_00 = Uma pessoa que ninguém em volta compreende,|um ser chamado de louco ou de monstro...|Mesmo que tenha algum “sentimento”, se ele não chega até mim, não tem sentido.|E acho que ferir alguém é algo a ser condenado.<keywait>||Mas, se existe ali algum sentimento, mesmo que unilateral,|será que se pode ignorá-lo? Acho que também não é assim.
+EVENT_04_17_48_0022_01 = Entendi.|É um jeito de pensar bem a sua cara, meu amo.|Se é o mais comum ou não, aí já é outra história.
+EVENT_04_17_49_0010 = Isto não passa de uma impressão minha, mas...
+EVENT_04_17_49_0011 = Justiça e mal, sanidade e loucura...|Tudo isso muda conforme a situação e a posição de cada um.
+EVENT_04_17_49_0020 = ... fico pensando.|Não seriam todos os grandes nomes e heróis que realizaram algo pessoas que correram sem parar pelo caminho em que acreditavam?
+EVENT_04_17_49_0021 = Sem uma definição clara nem uma linha que os separe, é apenas o ponto de vista de alguém.
+EVENT_04_17_49_0021_02 = Ou seja, conforme a época, o lugar, a cultura e as circunstâncias, qualquer um pode ser justo ou mau.
+EVENT_04_17_49_0030 = Talvez não valha para todos os grandes nomes, mas <color=BLUE><servant_rank></color> tem certa razão.|Minamoto no Yoshitsune, que desceu um despenhadeiro a galope.|Aníbal, que cruzou os Alpes. Francisco Xavier, que atravessou os mares...<keywait>||Aos olhos dos outros, pareciam até anormais. Mas correram|pelo “caminho em que acreditavam” e alcançaram seus objetivos.|Deve ser por isso que até hoje são lembrados como grandes nomes.
+EVENT_04_17_49_0031 = Pensando bem, talvez a história também seja assim.<keywait>||Até nas epopeias que exaltam a justiça|e engrandecem vitórias brilhantes, sempre há gente do lado que foi aniquilado.<keywait>||Seja qual for a interpretação,|é estranho decretar que só o lado derrotado é mau.
+EVENT_04_17_49_0040 = Não discordo do que ela pensa...<keywait>||Mas me chamou a atenção a voz de <color=BLUE><servant_rank></color>,|melancólica como nunca.
 EVENT_04_17_49_0041 =
-EVENT_04_17_49_0050 =
-EVENT_04_17_49_0060 =
-EVENT_04_17_49_0061 =
-EVENT_04_17_49_0070 =
-EVENT_04_17_49_0071 =
-EVENT_04_17_50_0010 =
-EVENT_04_17_50_0011 =
-EVENT_04_17_50_0012 =
-EVENT_04_17_50_0020 =
-EVENT_04_17_50_0021 =
-EVENT_04_17_50_0030 =
-EVENT_04_17_50_0031 =
-EVENT_04_17_50_0040 =
-EVENT_04_17_50_0042 =
+EVENT_04_17_49_0050 = Quero te perguntar mais uma coisa.|Ainda não revelei meu Nome Verdadeiro, mas...
+EVENT_04_17_49_0060 = E se eu fosse um ser que não faz caso da vontade dos outros, daqueles que chamam de loucos...|O que farias?
+EVENT_04_17_49_0061 = Mas ajudar alguém, criar um laço com essa pessoa...|Talvez a loucura seja justamente a sanidade que condena isso.|... Não acha?
+EVENT_04_17_49_0070 = Saber é Saber.<Voice=SC_PLYR_EVENT_04_17_49_0070_A>|Não consigo imaginar.<Voice=SC_PLYR_EVENT_04_17_49_0070_B>|... Acho que não ia gostar muito.<Voice=SC_PLYR_EVENT_04_17_49_0070_C>
+EVENT_04_17_49_0071 = Não é bem assim.<Voice=SC_PLYR_EVENT_04_17_49_0071_A>|... Talvez.<Voice=SC_PLYR_EVENT_04_17_49_0071_B>|Não sei.<Voice=SC_PLYR_EVENT_04_17_49_0071_C>
+EVENT_04_17_50_0010 = ... Entendo.
+EVENT_04_17_50_0011 = Matar o próprio eu para estar sempre certo.|Houve um tolo que conservava a “sanidade” desse jeito.
+EVENT_04_17_50_0012 = Desculpa.|Você acabou de ter uma vitória enorme, meu amo, e eu aqui fazendo pergunta boba.
+EVENT_04_17_50_0020 = ...
+EVENT_04_17_50_0021 = Eu já devia estar farto dessa imagem vazia de justiça...|Mesmo assim, empurrei isso para cima <honorific m=do meu próprio Mestre f=da minha própria Mestra>.
+EVENT_04_17_50_0030 = Foi uma pergunta um tanto repentina.|Perdoa-me, Maestro.
+EVENT_04_17_50_0031 = ... Ora, ora.|Parece que eu também ainda tenho muito a aprender.
+EVENT_04_17_50_0040 = Guardarei bem no peito a tua resposta.
+EVENT_04_17_50_0042 = O que você pensa agora, meu amo, vou guardar bem gravado no peito...

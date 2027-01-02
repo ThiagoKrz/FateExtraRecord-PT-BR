@@ -1,359 +1,359 @@
-NPC_04_0001_0010 =
-NPC_04_0001_0020 =
-NPC_04_0001_0030 =
-NPC_04_0001_0040 =
-NPC_04_0001_0050 =
-NPC_04_0001_0060 =
-NPC_04_0001_0070 =
-NPC_04_0002_0010 =
-NPC_04_0002_0020 =
-NPC_04_0002_0030 =
-NPC_04_0002_0040 =
-NPC_04_0002_0050 =
-NPC_04_0002_0060 =
-NPC_04_0002_0070 =
-NPC_04_0002_0080 =
-NPC_04_0002_0090 =
-NPC_04_0003_0010 =
-NPC_04_0003_0020 =
-NPC_04_0003_0030 =
-NPC_04_0004_0010 =
-NPC_04_0005_0010 =
-NPC_04_0006_0010 =
-NPC_04_0006_0020 =
-NPC_04_0007_0010 =
-NPC_04_0007_0020 =
-NPC_04_0007_0030 =
-NPC_04_0007_0040 =
-NPC_04_0007_0050 =
-NPC_04_0007_0060 =
-NPC_04_0007_0070 =
-NPC_04_0008_0010 =
-NPC_04_0008_0010_00 =
-NPC_04_0008_0020 =
-NPC_04_0008_0030 =
-NPC_04_0008_0040 =
-NPC_04_0008_0050 =
-NPC_04_0009_0010 =
-NPC_04_0009_0020 =
-NPC_04_0009_0030 =
-NPC_04_0009_0040 =
-NPC_04_0009_0050 =
-NPC_04_0009_0060 =
-NPC_04_0009_0070 =
-NPC_04_0009_0080 =
-NPC_04_0009_0090 =
-NPC_04_0011_0010 =
-NPC_04_0011_0010_00 =
-NPC_04_0011_0010_01 =
-NPC_04_0011_0010_02 =
-NPC_04_0011_0010_03 =
-NPC_04_0012_0010 =
-NPC_04_0012_0010_00 =
-NPC_04_0012_0010_01 =
-NPC_04_0012_0010_02 =
-NPC_04_0012_0010_03 =
-NPC_04_0012_0010_04 =
-NPC_04_0012_0010_05 =
-NPC_04_0012_0010_06 =
-NPC_04_0012_0010_07 =
-NPC_04_0012_0010_08 =
-NPC_04_0012_0010_09 =
-NPC_04_0012_0010_10 =
-NPC_04_0012_0010_11 =
-NPC_04_0012_0010_12 =
-NPC_04_0012_0010_13 =
-NPC_04_0012_0010_14 =
-NPC_04_0012_0010_15 =
-NPC_04_0012_0010_16 =
-NPC_04_0012_0010_17 =
-NPC_04_0012_0010_18 =
-NPC_04_0012_0010_19 =
-NPC_04_0012_0010_20 =
-NPC_04_0012_0010_21 =
-NPC_04_0012_0010_22 =
-NPC_04_0012_0010_23 =
-NPC_04_0012_0010_24 =
-NPC_04_0012_0010_25 =
-NPC_04_0013_0010 =
-NPC_04_0013_0010_00 =
-NPC_04_0013_0010_01 =
-NPC_04_0013_0010_02 =
-NPC_04_0013_0010_03 =
-NPC_04_0013_0010_04 =
-NPC_04_0013_0010_05 =
-NPC_04_0013_0010_06 =
-NPC_04_0013_0010_07 =
-NPC_04_0013_0010_08 =
-NPC_04_0013_0010_09 =
-NPC_04_0013_0010_10 =
-NPC_04_0013_0010_11 =
-NPC_04_0013_0010_12 =
-NPC_04_0025_0030_00 =
-NPC_04_0025_0030_01 =
-NPC_04_0025_0030_02 =
-NPC_04_0025_0030_03 =
-NPC_04_0026_0010 =
-NPC_04_0026_0020 =
-NPC_04_0027_0010 =
-NPC_04_0027_0010_00 =
-NPC_04_0027_0020 =
-NPC_04_0027_0020_00 =
-NPC_04_0027_0020_01 =
-NPC_04_0027_0020_02 =
-NPC_04_0027_0020_03 =
-NPC_04_0027_0020_04 =
-NPC_04_0027_0020_05 =
-NPC_04_0027_0020_06 =
-NPC_04_0027_0020_07 =
-NPC_04_0027_0020_08 =
-NPC_04_0027_0020_09 =
-NPC_04_0027_0020_10 =
-NPC_04_0027_0020_11 =
-NPC_04_0027_0020_12 =
-NPC_04_0027_0020_13 =
-NPC_04_0027_0020_14 =
-NPC_04_0027_0020_15 =
-NPC_04_0027_0020_16 =
-NPC_04_0027_0020_17 =
-NPC_04_0027_0020_18 =
-NPC_04_0027_0020_19 =
-NPC_04_0027_0020_20 =
-NPC_04_0027_0020_21 =
-NPC_04_0027_0020_22 =
-NPC_04_0027_0020_23 =
-NPC_04_0027_0020_24 =
-NPC_04_0027_0020_25 =
-NPC_04_0027_0020_26 =
-NPC_04_0027_0020_27 =
-NPC_04_0027_0020_28 =
-NPC_04_0027_0020_29 =
-NPC_04_0027_0020_30 =
-NPC_04_0027_0020_31 =
-NPC_04_0027_0020_32 =
-NPC_04_0027_0020_33 =
-NPC_04_0027_0020_34 =
-NPC_04_0027_0020_35 =
-NPC_04_0027_0020_36 =
-NPC_04_0027_0020_37 =
-NPC_04_0027_0020_38 =
-NPC_04_0027_0020_39 =
-NPC_04_0027_0020_40 =
-NPC_04_0027_0020_41 =
-NPC_04_0027_0020_42 =
-NPC_04_0027_0020_43 =
-NPC_04_0027_0020_44 =
-NPC_04_0027_0020_45 =
-NPC_04_0027_0020_46 =
-NPC_04_0027_0020_47 =
-NPC_04_0027_0020_48 =
-NPC_04_0027_0020_49 =
-NPC_04_0027_0020_50 =
-NPC_04_0027_0020_51 =
-NPC_04_0027_0020_52 =
-NPC_04_0027_0020_53 =
-NPC_04_0027_0020_54 =
-NPC_04_0027_0020_55 =
-NPC_04_0027_0020_56 =
-NPC_04_0027_0020_57 =
-NPC_04_0027_0020_58 =
-NPC_04_0027_0020_59 =
-NPC_04_0027_0020_60 =
-NPC_04_0027_0020_61 =
-NPC_04_0027_0020_62 =
-NPC_04_0027_0020_63 =
-NPC_04_0027_0020_64 =
-NPC_04_0027_0020_65 =
-NPC_04_0027_0020_66 =
-NPC_04_0027_0020_67 =
-NPC_04_0027_0020_68 =
-NPC_04_0027_0020_69 =
-NPC_04_0070_0010 =
-NPC_04_0070_0020 =
-NPC_04_0071_0010 =
-NPC_04_0071_0020 =
-NPC_04_0072_0020 =
-NPC_04_0072_0030 =
-NPC_04_0072_0040 =
-NPC_04_0073_0010 =
-NPC_04_0073_0020 =
-NPC_04_0076_0010 =
-NPC_04_0076_0020 =
-NPC_04_0076_0030 =
-NPC_04_0076_0030_00 =
-NPC_04_0080_0010 =
-NPC_04_0080_0020 =
-NPC_04_0081_0010 =
-NPC_04_0081_0020 =
-NPC_04_0082_0010 =
-NPC_04_0082_0020 =
-NPC_04_0083_0010 =
-NPC_04_0083_0020 =
-NPC_04_0084_0010 =
-NPC_04_0084_0020 =
-NPC_04_0086_0010 =
-NPC_04_0086_0020 =
-NPC_04_0088_0010 =
-NPC_04_0088_0020 =
-NPC_04_0088_0020_00 =
-NPC_04_0089_0010 =
-NPC_04_0089_0020 =
-NPC_04_0090_0010 =
-NPC_04_0090_0010_00 =
-NPC_04_0091_0010 =
-NPC_04_0091_0020 =
-NPC_04_0093_0010 =
-NPC_04_0093_0020 =
-NPC_04_0095_0010 =
-NPC_04_0095_0020 =
-NPC_04_0095_0030 =
-NPC_04_0096_0010 =
-NPC_04_0096_0020 =
-NPC_04_0099_0010 =
-NPC_04_0099_0020 =
-NPC_04_0099_0020_00 =
-NPC_04_0100_0010 =
-NPC_04_0100_0010_00 =
-NPC_04_0101_0010 =
-NPC_04_0101_0020 =
-NPC_04_0101_0020_00 =
-NPC_04_0102_0010 =
-NPC_04_0102_0020 =
-NPC_04_0102_0030 =
-NPC_04_0103_0010 =
-NPC_04_0103_0020 =
-NPC_04_0104_0010 =
-NPC_04_0104_0020 =
-NPC_04_0105_0010 =
-NPC_04_0105_0020 =
-NPC_04_0105_0030 =
-NPC_04_0112_0010 =
-NPC_04_0112_0020 =
-NPC_04_0112_0020_00 =
-NPC_04_0113_0010 =
-NPC_04_0113_0020 =
-NPC_04_0114_0010 =
-NPC_04_0114_0020 =
-NPC_04_0115_0010 =
-NPC_04_0115_0020 =
-NPC_04_0117_0010 =
-NPC_04_0117_0020 =
-NPC_04_0118_0010 =
-NPC_04_0118_0020 =
-NPC_04_0119_0010 =
-NPC_04_0119_0020 =
-NPC_04_0120_0010 =
-NPC_04_0120_0020 =
-NPC_04_0122_0010 =
-NPC_04_0122_0020 =
-NPC_04_0122_0030 =
-NPC_04_0123_0010 =
-NPC_04_0123_0020 =
-NPC_04_0124_0010 =
-NPC_04_0124_0020 =
-NPC_04_0125_0010 =
-NPC_04_0125_0020 =
-NPC_04_0127_0010 =
-NPC_04_0127_0020 =
-NPC_04_0127_0020_00 =
-NPC_04_0128_0010 =
-NPC_04_0128_0020 =
-NPC_04_0129_0010 =
-NPC_04_0129_0020 =
-NPC_04_0130_0010 =
-NPC_04_0130_0020 =
-NPC_04_0132_0010 =
-NPC_04_0132_0020 =
-NPC_04_0132_0030 =
-NPC_04_0133_0010 =
-NPC_04_0133_0020 =
-NPC_04_0134_0010 =
-NPC_04_0134_0020 =
-NPC_04_0134_0020_00 =
-NPC_04_0135_0010 =
-NPC_04_0135_0020 =
-NPC_04_0137_0010 =
-NPC_04_0137_0020 =
-NPC_04_0138_0010 =
-NPC_04_0138_0020 =
-NPC_04_0139_0010 =
-NPC_04_0139_0020 =
-NPC_04_0140_0010 =
-NPC_04_0140_0020 =
-NPC_04_0140_0030 =
-NPC_04_0142_0010 =
-NPC_04_0142_0020 =
-NPC_04_0143_0010 =
-NPC_04_0143_0020 =
-NPC_04_0143_0030 =
-NPC_04_0143_0030_00 =
-NPC_04_0144_0010 =
-NPC_04_0144_0020 =
-NPC_04_0145_0010 =
-NPC_04_0145_0020 =
-NPC_04_0147_0010 =
-NPC_04_0147_0020 =
-NPC_04_0147_0020_00 =
-NPC_04_0148_0010 =
-NPC_04_0148_0020 =
-NPC_04_0149_0010 =
-NPC_04_0149_0020 =
-NPC_04_0149_0030 =
-NPC_04_0150_0010 =
-NPC_04_0150_0020 =
-NPC_04_0150_0020_00 =
-NPC_04_0150_0020_01 =
-NPC_04_0150_0020_02 =
-NPC_04_0152_0010 =
-NPC_04_0152_0020 =
-NPC_04_0152_0030 =
-NPC_04_0153_0010 =
-NPC_04_0153_0020 =
-NPC_04_0153_0030 =
-NPC_04_0154_0010 =
-NPC_04_0154_0020 =
-NPC_04_0154_0020_00 =
-NPC_04_0155_0010 =
-NPC_04_0155_0020 =
-NPC_04_0155_0020_00 =
-NPC_04_0157_0010 =
-NPC_04_0157_0020 =
-NPC_04_0158_0010 =
-NPC_04_0158_0020 =
-NPC_04_0159_0010 =
-NPC_04_0159_0020 =
-NPC_04_0159_0020_00 =
-NPC_04_0160_0010 =
-NPC_04_0160_0020 =
-NPC_04_0160_0030 =
-NPC_04_0162_0010 =
-NPC_04_0162_0020 =
-NPC_04_0163_0010 =
-NPC_04_0163_0020 =
-NPC_04_0163_0030 =
-NPC_04_0164_0010 =
-NPC_04_0164_0020 =
-NPC_04_0164_0020_00 =
-NPC_04_0165_0010 =
-NPC_04_0165_0020 =
-NPC_04_0165_0020_00 =
-NPC_04_0167_0010 =
-NPC_04_0167_0020 =
-NPC_04_0167_0020_00 =
-NPC_04_0168_0010 =
-NPC_04_0168_0020 =
-NPC_04_0169_0010 =
-NPC_04_0169_0020 =
-NPC_04_0170_0010 =
-NPC_04_0170_0010_00 =
-NPC_04_0172_0010 =
-NPC_04_0172_0020 =
-NPC_04_0173_0010 =
-NPC_04_0173_0020 =
-NPC_04_0173_0020_00 =
-NPC_04_0174_0010 =
-NPC_04_0174_0020 =
-NPC_04_0175_0010 =
-NPC_04_0175_0020 =
-NPC_04_0175_0030 =
-NPC_04_0175_0030_00 =
+NPC_04_0001_0010 = O quê?! Então o que você pensa do juízo divino? Do Dies Irae, que já está às portas!
+NPC_04_0001_0020 = É claro que isso não existe. Deus não passa de uma desculpa. Ou será que você prefere que eu chame de consolo?
+NPC_04_0001_0030 = Se ele quer nos salvar, está atrasado demais. Se não quer, que fique quieto. Não há mal pior do que dar falsas esperanças.
+NPC_04_0001_0040 = O-Ora, que afronta...! Chegar ao ponto de chamar Deus de mal! Não será você a encarnação de uma rakshasi?!
+NPC_04_0001_0050 = Hehe. Você acha bonito enfileirar essas palavras que não querem dizer nada?
+NPC_04_0001_0060 = Se acha, é melhor parar agora mesmo. As palavras devem sempre ser dirigidas a alguém. Se quer que entendam você, faça um esforço para isso.
+NPC_04_0001_0070 = Grrr! Somos Ares e Antares! Entre nós não haverá acordo jamais. Prepare-se para quando nos virmos frente a frente no campo de batalha!
+NPC_04_0002_0010 = O palhaço <color=BLUE>Run Ru</color>, não é? Seus trajes são tão insólitos quanto dizem.
+NPC_04_0002_0020 = A propósito, você tem comido direito? Este é um mundo digital, onde não é preciso comer, mas um corpo magro assim me preocupa um pouco.
+NPC_04_0002_0030 = Preocupa? Por que você se preocupa com <color=BLUE>Run Ru</color>?|Isso é divertido? Ou será que é triste?
+NPC_04_0002_0040 = Hum? Do que está falando? Não pode ser... Isto é um diálogo zen?!
+NPC_04_0002_0050 = Aqui eu me visto assim, mas a pessoa em que fui baseado vem de um certo templo. Diálogos zen são a minha especialidade.
+NPC_04_0002_0060 = Se é isso que você quer, aceito quantos desafios vierem, mas...
+NPC_04_0002_0070 = Diá... logo... zen? Será que <color=BLUE>Run Ru</color> consegue amar isso?|Até <color=BLUE>Run Ru</color> consegue comer e achar gostoso?
+NPC_04_0002_0080 = Hum? Comer um diálogo zen e achar gostoso?|Mas que pergunta mais difícil de decifrar...!
+NPC_04_0002_0090 = É mesmo digno de quem venceu até aqui. Pelo visto, com você, nem um simples diálogo zen é coisa simples.
+NPC_04_0003_0010 = Hum? O que houve?! Que cara é essa, de <honorific m=cachorrinho perdido f=gatinha perdida>?!
+NPC_04_0003_0020 = Esta luta é como as tentações no deserto. Aposto que você se atormenta com o próprio modo de ser. E então? Acertei em cheio?
+NPC_04_0003_0030 = Na verdade...<Voice=SC_PLYR_NPC_04_0003_0030_A>|Não é nada disso.<Voice=SC_PLYR_NPC_04_0003_0030_B>|Tentações no deserto?<Voice=SC_PLYR_NPC_04_0003_0030_C>
+NPC_04_0004_0010 = Hum, muito bem. Admitir o próprio tormento é o primeiro passo. Então eu, como monge asceta, vou lhe pregar um sermão!
+NPC_04_0005_0010 = Ngh! Assim não dá, não dá mesmo! Admitir o próprio tormento é o primeiro passo. Eu, como monge asceta, vou lhe pregar um sermão!
+NPC_04_0006_0010 = O quê?! Não conhece uma passagem tão famosa?!|Que falta de estudo! Que falta de devoção!!
+NPC_04_0006_0020 = Não admira que viva em tormento. Eu, como monge asceta, vou lhe pregar um sermão!
+NPC_04_0007_0010 = Vai levar... deixe-me ver, por baixo, umas sete horas. Vamos, vamos, está tudo pronto?!
+NPC_04_0007_0020 = Sete horas?!<Voice=SC_PLYR_NPC_04_0007_0020_A>|I-Isso já é demais...<Voice=SC_PLYR_NPC_04_0007_0020_B>|Se for uma meia hora...<Voice=SC_PLYR_NPC_04_0007_0020_C>
+NPC_04_0007_0030 = Hum... Se não lhe agrada, deixemos para depois. Eu também ando em apuros com quem enfrento desta vez. A bem da verdade, não estou em condições de pregar!
+NPC_04_0007_0040 = Então, assim que a luta terminar, darei fim a seus tormentos e dúvidas. Serão dez horas de sermão, pode esperar com alegria!
+NPC_04_0007_0050 = Quem enfrento desta vez é mesmo uma parada dura. Não se curva a nada e não crê nem no que habita os céus. É uma pessoa forte, de vontade de ferro.
+NPC_04_0007_0060 = Porém! Assim também foram Ashoka e Paulo! Quanto mais lúcida é a pessoa, mais ela percebe a própria imaturidade. É evidente que acabará por buscar o amor de Deus!
+NPC_04_0007_0070 = Assim que esta luta terminar, darei fim a seus tormentos e dúvidas, sem falta. Espere com alegria!
+NPC_04_0008_0010 = Uuuh... Que fome...|A pessoa contra quem Run Ru vai lutar também não parece nem um pouco gostosa, né?
+NPC_04_0008_0010_00 = Cheio de músculos, Justiça, Justiça, tem muita energia... Mas isso não enche a barriga.
+NPC_04_0008_0020 = Aaah. Será que não tem por aí alguém que <color=BLUE>Run Ru</color> consiga amar? Alguém que ela consiga comer, achar gostoso e não vomitar...
+NPC_04_0008_0030 = ... Não. O <color=BLUE>Lancer</color> diz isso, mas...
+NPC_04_0008_0040 = Assim não dá. Tem que ser alguém que dê pra amar do fundo do coração.
+NPC_04_0008_0050 = Ei, <color=BLUE>Lancer</color>... <color=BLUE>Run Ru</color>... daqui a pouco...|talvez... não aguente mais...
+NPC_04_0009_0010 = Se vier de você, que é irmão dele, o <color=BLUE>Leo</color> com certeza vai escutar. Não quer falar com ele por mim?
+NPC_04_0009_0020 = ... Irmão? Não está me confundindo com alguém? Não faço ideia do que você está falando.
+NPC_04_0009_0030 = Entendo. Vai se fazer de desentendido até o fim?
+NPC_04_0009_0040 = Alguém que mata participantes, rouba os dados pessoais deles, muda de aparência e age nas sombras pelo <color=BLUE>Leo</color>... Esse é você, não é?
+NPC_04_0009_0050 = Eu sei quem você é de verdade.|Por isso... conto com você, sim?
+NPC_04_0009_0060 = Hahaha! Parece que o desespero bateu, hein? Você quer tanto assim se agarrar ao prestígio do <color=BLUE>Leo</color>, o próximo rei?
+NPC_04_0009_0070 = Para ser sincero, não estou entendendo nada dessa conversa, mas...
+NPC_04_0009_0080 = Mesmo que eu fosse quem você imagina, ele jamais daria ouvidos a mim. Ele e eu vivemos em mundos diferentes.
+NPC_04_0009_0090 = Bem, eu também tenho muito o que fazer. Será que dá para sumir da minha frente?
+NPC_04_0011_0010 = Então você invadiu uma Batalha Decisiva e salvou <color=BLUE>Tohsaka Rin</color>? Você também apronta cada absurdo.
+NPC_04_0011_0010_00 = Em princípio, caberia até uma punição, mas devem ter julgado que, por um triz, era tolerável. Se a SE.RA.PH fez vista grossa, não há problema.
+NPC_04_0011_0010_01 = Mas logo <color=BLUE>Tohsaka Rin</color>... Até que é uma escolha bem a sua cara, mas...
+NPC_04_0011_0010_02 = Quando a vejo, algo se agita dentro de mim. É como se reencontrasse uma velha rival, uma inimiga com quem não posso viver sob o mesmo céu.
+NPC_04_0011_0010_03 = Talvez a pessoa que me serviu de modelo tivesse alguma rixa com ela...
+NPC_04_0012_0010 = Então você invadiu uma Batalha Decisiva e salvou <color=BLUE>Tohsaka Rin</color>? Você também apronta cada absurdo.
+NPC_04_0012_0010_00 = Em princípio, caberia até uma punição, mas devem ter julgado que, por um triz, era tolerável. Se a SE.RA.PH fez vista grossa, não há problema.
+NPC_04_0012_0010_01 = Mas logo <color=BLUE>Tohsaka Rin</color>... Até que é uma escolha bem a sua cara, mas...
+NPC_04_0012_0010_02 = Quando a vejo, algo se agita dentro de mim. É como se reencontrasse uma velha rival, uma inimiga com quem não posso viver sob o mesmo céu.
+NPC_04_0012_0010_03 = Talvez a pessoa que me serviu de modelo tivesse alguma rixa com ela...
+NPC_04_0012_0010_04 = Então você invadiu uma Batalha Decisiva e salvou <color=BLUE>Rani VIII</color>? Você também apronta cada absurdo.
+NPC_04_0012_0010_05 = Em princípio, caberia até uma punição, mas devem ter julgado que, por um triz, era tolerável. Se a SE.RA.PH fez vista grossa, não há problema.
+NPC_04_0012_0010_06 = Mas logo <color=BLUE>Rani VIII</color>... Até que é uma escolha bem a sua cara, mas...
+NPC_04_0012_0010_07 = Talvez pela origem que tem, ela é educada e gentil até com os NPCs. Na verdade, há muitos fãs dela escondidos dentro da administração.
+NPC_04_0012_0010_08 = Hum? Eu? Eu, bem, como direi, esse tipo recatado e calado não me desagrada... quer dizer, não que não deixe de não me desagradar.
+NPC_04_0012_0010_09 = Então você invadiu uma Batalha Decisiva e salvou <color=BLUE>Rani VIII</color>? Você também apronta cada absurdo.
+NPC_04_0012_0010_10 = Em princípio, caberia até uma punição, mas devem ter julgado que, por um triz, era tolerável. Se a SE.RA.PH fez vista grossa, não há problema.
+NPC_04_0012_0010_11 = Mas logo <color=BLUE>Rani VIII</color>... Até que é uma escolha bem a sua cara, mas...
+NPC_04_0012_0010_12 = Talvez pela origem que tem, ela é educada e gentil até com os NPCs. Na verdade, há muitos fãs dela escondidos dentro da administração.
+NPC_04_0012_0010_13 = Hum? Eu? Eu, bem, como direi, esse tipo recatado e calado não me desagrada... quer dizer, não que não deixe de não me desagradar.
+NPC_04_0012_0010_14 = <color=BLUE>Run Ru</color>, o palhaço misterioso, não é? Lá vem você com mais um Mestre esquisito pela frente.
+NPC_04_0012_0010_15 = O nome dele... não, dela, está na lista de participantes que a administração mantém sob vigilância. Parece que já matava gente às escondidas desde as preliminares.
+NPC_04_0012_0010_16 = Dizem que existe no mundo o <ruby=coulrofobia>medo de palhaços</ruby>. O rosto por baixo daquela máscara deve ser mesmo pavoroso.
+NPC_04_0012_0010_17 = <color=BLUE>Run Ru</color>, o palhaço misterioso, não é? Lá vem você com mais um Mestre esquisito pela frente.
+NPC_04_0012_0010_18 = O nome dele... não, dela, está na lista de participantes que a administração mantém sob vigilância. Parece que já matava gente às escondidas desde as preliminares.
+NPC_04_0012_0010_19 = Dizem que existe no mundo o <ruby=coulrofobia>medo de palhaços</ruby>. O rosto por baixo daquela máscara deve ser mesmo pavoroso.
+NPC_04_0012_0010_20 = <color=BLUE>Gatou Monji</color>, o misterioso monge asceta, não é? Lá vem você com mais um Mestre esquisito pela frente.
+NPC_04_0012_0010_21 = O nome daquele homem está na lista de participantes que a administração mantém sob vigilância. Parece que anda pela igreja pregando uns sermões estranhos.
+NPC_04_0012_0010_22 = Cada um acredita no que quiser, mas pregar doutrinas esquisitas perturba a moral e a ordem. Pessoalmente, não posso fazer vista grossa ao que ele faz.
+NPC_04_0012_0010_23 = <color=BLUE>Gatou Monji</color>, o misterioso monge asceta, não é? Lá vem você com mais um Mestre esquisito pela frente.
+NPC_04_0012_0010_24 = O nome daquele homem está na lista de participantes que a administração mantém sob vigilância. Parece que anda pela igreja pregando uns sermões estranhos.
+NPC_04_0012_0010_25 = Cada um acredita no que quiser, mas pregar doutrinas esquisitas perturba a moral e a ordem. Pessoalmente, não posso fazer vista grossa ao que ele faz.
+NPC_04_0013_0010 = Em princípio, nós, da administração, somos NPCs sem consciência própria, que existem para que esta Guerra do Santo Graal corra sem percalços, mas...
+NPC_04_0013_0010_00 = Chegando à quarta rodada, as experiências se acumulam e uma certa personalidade se forma. Em suma, vamos adquirindo humanidade.
+NPC_04_0013_0010_01 = No começo da primeira rodada, eu achava a humanidade um estorvo improdutivo. Bem, até que não é ruim.
+NPC_04_0013_0010_02 = Em princípio, nós, da administração, somos NPCs sem consciência própria, que existem para que esta Guerra do Santo Graal corra sem percalços, mas...
+NPC_04_0013_0010_03 = Chegando à quarta rodada, as experiências se acumulam e uma certa personalidade se forma. Em suma, vamos adquirindo humanidade.
+NPC_04_0013_0010_04 = No começo da primeira rodada, eu achava a humanidade um estorvo improdutivo. Bem, até que não é ruim.
+NPC_04_0013_0010_05 = A propósito, você sabe que vida nós, os NPCs da administração, levamos no dia a dia?
+NPC_04_0013_0010_06 = Na verdade, os NPCs da administração também têm My Room. Em suma, assim como vocês, vivemos como se fôssemos humanos.
+NPC_04_0013_0010_07 = Durante o dia, enquanto os participantes estão na Arena, costumamos cuidar do trabalho administrativo, como corrigir bugs e procurar erros na Arena, mas...
+NPC_04_0013_0010_08 = Por incrível que pareça, há também quem passe o tempo à toa, fazendo rodinhas para jogar conversa fora. Em geral, quem puxa a turma é a <color=BLUE>Fujimura-sensei</color>.
+NPC_04_0013_0010_09 = A propósito, você sabe que vida nós, os NPCs da administração, levamos no dia a dia?
+NPC_04_0013_0010_10 = Na verdade, os NPCs da administração também têm My Room. Em suma, assim como vocês, vivemos como se fôssemos humanos.
+NPC_04_0013_0010_11 = Durante o dia, enquanto os participantes estão na Arena, costumamos cuidar do trabalho administrativo, como corrigir bugs e procurar erros na Arena, mas...
+NPC_04_0013_0010_12 = Por incrível que pareça, há também quem passe o tempo à toa, fazendo rodinhas para jogar conversa fora. Em geral, quem puxa a turma é a <color=BLUE>Fujimura-sensei</color>.
+NPC_04_0025_0030_00 = Ufa, que bom que a <color=BLUE>Tohsaka-san</color> está bem de novo. Agora a enfermaria também volta aos seus dias tranquilos.
+NPC_04_0025_0030_01 = Ufa, que bom que a <color=BLUE>Rani-san</color> está bem de novo. Agora a enfermaria também volta aos seus dias tranquilos.
+NPC_04_0025_0030_02 = Já devia ter dito isto antes, mas fico muito feliz que tenha chegado bem até aqui. Você se tornou <honorific m=um Mestre f=uma Mestra> de respeito, não é?
+NPC_04_0025_0030_03 = Chegamos à metade da Guerra do Santo Graal e, bem nessa hora, enfim vou poder entregar a você um <color=RED>item de distribuição</color>.
+NPC_04_0026_0010 = Só posso entregar uma vez por rodada e distribuo para todos os Mestres por igual, então não é que seja uma coisa especial, mas...
+NPC_04_0026_0020 = Aproveitei uma habilidade que eu já tinha e fiz isto nas horas vagas do trabalho. Por favor, experimente.
+NPC_04_0027_0010 = Será que você já comeu o bentô que eu entreguei?
+NPC_04_0027_0010_00 = Se comeu, que bom. Espero que tenha sido do seu agrado...
+NPC_04_0027_0020 = Pelo regulamento, só posso entregar uma vez por rodada. Se avançar para a próxima, venha de novo, está bem?
+NPC_04_0027_0020_00 = Resgatar um Mestre de dentro do Coliseu... Que coisa incrível você fez.
+NPC_04_0027_0020_01 = Deixe a <color=BLUE>Tohsaka-san</color> comigo, vou cuidar bem dela. Pode ir à Arena sem preocupação.
+NPC_04_0027_0020_02 = Resgatar um Mestre de dentro do Coliseu... Que coisa incrível você fez.
+NPC_04_0027_0020_03 = Deixe a <color=BLUE>Tohsaka-san</color> comigo, vou cuidar bem dela. Pode ir à Arena sem preocupação.
+NPC_04_0027_0020_04 = Que bom que voltou bem da Arena. Veio porque estava com preocupação com a <color=BLUE>Tohsaka-san</color>?
+NPC_04_0027_0020_05 = Eu tentei segurar a <color=BLUE>Tohsaka-san</color> aqui, mas ela disse que não podia ficar deitada para sempre e foi embora...
+NPC_04_0027_0020_06 = Mas acho que ela volta logo. Se quiser notícias dela, venha de novo amanhã.
+NPC_04_0027_0020_07 = Que bom que voltou bem da Arena. Veio porque estava com preocupação com a <color=BLUE>Tohsaka-san</color>?
+NPC_04_0027_0020_08 = Eu tentei segurar a <color=BLUE>Tohsaka-san</color> aqui, mas ela disse que não podia ficar deitada para sempre e foi embora...
+NPC_04_0027_0020_09 = Mas acho que ela volta logo. Se quiser notícias dela, venha de novo amanhã.
+NPC_04_0027_0020_10 = A <color=BLUE>Tohsaka-san</color> está assim desde cedo. Por mais que eu fale, ela não sai daí...
+NPC_04_0027_0020_11 = Será que você também não poderia dizer uma palavrinha a ela...?
+NPC_04_0027_0020_12 = A <color=BLUE>Tohsaka-san</color> está assim desde cedo. Por mais que eu fale, ela não sai daí...
+NPC_04_0027_0020_13 = Será que você também não poderia dizer uma palavrinha a ela...?
+NPC_04_0027_0020_14 = Ah, o que faz aqui tão tarde? Veio visitar a <color=BLUE>Tohsaka-san</color> hoje também?
+NPC_04_0027_0020_15 = Mas parece que a <color=BLUE>Tohsaka-san</color> já se recuperou por completo. Saiu agora há pouco para algum lugar.
+NPC_04_0027_0020_16 = Acho que amanhã ela deve estar de volta...
+NPC_04_0027_0020_17 = Ah, o que faz aqui tão tarde? Veio visitar a <color=BLUE>Tohsaka-san</color> hoje também?
+NPC_04_0027_0020_18 = Mas parece que a <color=BLUE>Tohsaka-san</color> já se recuperou por completo. Saiu agora há pouco para algum lugar.
+NPC_04_0027_0020_19 = Acho que amanhã ela deve estar de volta...
+NPC_04_0027_0020_20 = Quando pensei que a <color=BLUE>Tohsaka-san</color> tinha voltado do passeio, ela ficou assim de novo, desde cedo. Por mais que eu fale, não sai daí.
+NPC_04_0027_0020_21 = Será que você também não poderia dizer uma palavrinha a ela? Tipo “parece que a <color=BLUE>Sakura</color> quer que você saia”...
+NPC_04_0027_0020_22 = Ah, não estou querendo dizer que ela atrapalha, nem nada do tipo. Não atrapalha... nem um pouco.
+NPC_04_0027_0020_23 = Quando pensei que a <color=BLUE>Tohsaka-san</color> tinha voltado do passeio, ela ficou assim de novo, desde cedo. Por mais que eu fale, não sai daí.
+NPC_04_0027_0020_24 = Será que você também não poderia dizer uma palavrinha a ela? Tipo “parece que a <color=BLUE>Sakura</color> quer que você saia”...
+NPC_04_0027_0020_25 = Ah, não estou querendo dizer que ela atrapalha, nem nada do tipo. Não atrapalha... nem um pouco.
+NPC_04_0027_0020_26 = Que bom que voltou bem da Arena.
+NPC_04_0027_0020_27 = A <color=BLUE>Tohsaka-san</color> também não está hoje. Parece que ela tem algum plano, mas o que será que anda fazendo todas as noites?
+NPC_04_0027_0020_28 = Se quiser notícias dela, venha de novo amanhã.
+NPC_04_0027_0020_29 = Que bom que voltou bem da Arena.
+NPC_04_0027_0020_30 = A <color=BLUE>Tohsaka-san</color> também não está hoje. Parece que ela tem algum plano, mas o que será que anda fazendo todas as noites?
+NPC_04_0027_0020_31 = Se quiser notícias dela, venha de novo amanhã.
+NPC_04_0027_0020_32 = Parece que a <color=BLUE>Tohsaka-san</color> encontrou um cantinho só dela. Que bom.
+NPC_04_0027_0020_33 = Ela ocupar minha mesa era um estorvo... quer dizer, prejudicava um pouco o trabalho. Mas, sem ela aqui, dá uma certa saudade.
+NPC_04_0027_0020_34 = Parece que a <color=BLUE>Tohsaka-san</color> encontrou um cantinho só dela. Que bom.
+NPC_04_0027_0020_35 = Ela ocupar minha mesa era um estorvo... quer dizer, prejudicava um pouco o trabalho. Mas, sem ela aqui, dá uma certa saudade.
+NPC_04_0027_0020_36 = Resgatar um Mestre de dentro do Coliseu... Que coisa incrível você fez.
+NPC_04_0027_0020_37 = Deixe a <color=BLUE>Rani-san</color> comigo, vou cuidar bem dela. Pode ir à Arena sem preocupação.
+NPC_04_0027_0020_38 = Resgatar um Mestre de dentro do Coliseu... Que coisa incrível você fez.
+NPC_04_0027_0020_39 = Deixe a <color=BLUE>Rani-san</color> comigo, vou cuidar bem dela. Pode ir à Arena sem preocupação.
+NPC_04_0027_0020_40 = Que bom que voltou bem da Arena.
+NPC_04_0027_0020_41 = A <color=BLUE>Rani-san</color> passou o dia inteiro dormindo. Parece que o cansaço é mais mental...
+NPC_04_0027_0020_42 = Numa hora dessas, uma visita com certeza dá força ao paciente. Se puder, venha vê-la de novo, está bem?
+NPC_04_0027_0020_43 = Que bom que voltou bem da Arena.
+NPC_04_0027_0020_44 = A <color=BLUE>Rani-san</color> passou o dia inteiro dormindo. Parece que o cansaço é mais mental...
+NPC_04_0027_0020_45 = Numa hora dessas, uma visita com certeza dá força ao paciente. Se puder, venha vê-la de novo, está bem?
+NPC_04_0027_0020_46 = Parece que a <color=BLUE>Rani-san</color> ainda não tem ânimo para se levantar, mas...
+NPC_04_0027_0020_47 = Os sinais vitais estão estáveis e ela não corre risco de vida. Não precisa se preocupar tanto.
+NPC_04_0027_0020_48 = Parece que a <color=BLUE>Rani-san</color> ainda não tem ânimo para se levantar, mas...
+NPC_04_0027_0020_49 = Os sinais vitais estão estáveis e ela não corre risco de vida. Não precisa se preocupar tanto.
+NPC_04_0027_0020_50 = Ah, o que faz aqui tão tarde? Veio visitar a <color=BLUE>Rani-san</color> hoje também?
+NPC_04_0027_0020_51 = A saúde da <color=BLUE>Rani-san</color> não tem nenhum problema. Parece que ela está dormindo profundamente. Não pode acordá-la, viu?
+NPC_04_0027_0020_52 = Ah, o que faz aqui tão tarde? Veio visitar a <color=BLUE>Rani-san</color> hoje também?
+NPC_04_0027_0020_53 = A saúde da <color=BLUE>Rani-san</color> não tem nenhum problema. Parece que ela está dormindo profundamente. Não pode acordá-la, viu?
+NPC_04_0027_0020_54 = Parece que a <color=BLUE>Rani-san</color> está dormindo hoje também. Fisicamente, já não deveria haver mais problema nenhum...
+NPC_04_0027_0020_55 = Por enquanto, parece melhor deixá-la quietinha. Venha visitá-la de novo quando surgir uma oportunidade.
+NPC_04_0027_0020_56 = Parece que a <color=BLUE>Rani-san</color> está dormindo hoje também. Fisicamente, já não deveria haver mais problema nenhum...
+NPC_04_0027_0020_57 = Por enquanto, parece melhor deixá-la quietinha. Venha visitá-la de novo quando surgir uma oportunidade.
+NPC_04_0027_0020_58 = Que bom que voltou bem da Arena.
+NPC_04_0027_0020_59 = O estado da <color=BLUE>Rani-san</color> não mudou. Parece que ela está dormindo profundamente. Não pode acordá-la, viu?
+NPC_04_0027_0020_60 = Que bom que voltou bem da Arena.
+NPC_04_0027_0020_61 = O estado da <color=BLUE>Rani-san</color> não mudou. Parece que ela está dormindo profundamente. Não pode acordá-la, viu?
+NPC_04_0027_0020_62 = Você voltou da Arena. Hoje também explorou e treinou bastante, não foi? Bom trabalho.
+NPC_04_0027_0020_63 = Dizer que ela recebeu alta seria exagero, mas a <color=BLUE>Rani-san</color> já não está mais aqui. Disse que tinha alguma coisa para resolver.
+NPC_04_0027_0020_64 = Não se preocupe. Mesmo que agora não a veja por aqui, a partir de amanhã ela com certeza vai aparecer cheia de saúde.
+NPC_04_0027_0020_65 = Você voltou da Arena. Hoje também explorou e treinou bastante, não foi? Bom trabalho.
+NPC_04_0027_0020_66 = Dizer que ela recebeu alta seria exagero, mas a <color=BLUE>Rani-san</color> já não está mais aqui. Disse que tinha alguma coisa para resolver.
+NPC_04_0027_0020_67 = Não se preocupe. Mesmo que agora não a veja por aqui, a partir de amanhã ela com certeza vai aparecer cheia de saúde.
+NPC_04_0027_0020_68 = Entendi.|Então aquela menina, na terceira rodada, acabou mesmo...
+NPC_04_0027_0020_69 = ...
+NPC_04_0070_0010 = A Guerra do Santo Graal já chegou à quarta rodada, hein? A esta altura, só devem ter sobrado <ruby=Wizards>Magos</ruby> de talento de verdade.
+NPC_04_0070_0020 = Não há dúvida de que você também é um desses talentos. Ou seja, é mais um dos meus rivais.
+NPC_04_0071_0010 = Não sei como você anda fortalecendo seus Comandos, mas, se puder, restaurar algum ao estado inicial também é um bom recurso.
+NPC_04_0071_0020 = Quando você restaura um Comando, recebe de volta todos os PPT gastos. Se aparecer outro que queira fortalecer, restaure os que não usa e levante a verba.
+NPC_04_0072_0020 = Numa luta entre gente habilidosa, os Comandos que saem na sua mão é que decidem quem ganha...
+NPC_04_0072_0030 = Em vez de se virar no aperto com uma mão ruim, pedir uma <ruby=Redraw>nova distribuição</ruby> com um Code Cast deixa você mais perto da vitória.
+NPC_04_0072_0040 = ... Até parece. A minha luta também já tá por um fio. Não tenho mais folga pra bancar o talentoso e te dar conselhos.
+NPC_04_0073_0010 = O livro que estou lendo agora diz exatamente isto: “A vida é uma sucessão de surpresas, e uma vida sem surpresas não tem valor”.
+NPC_04_0073_0020 = Foi uma surpresa ver você sobreviver até a quarta rodada. Agradeço por dar valor à minha vida.
+NPC_04_0076_0010 = Lendo livros sobre grandes figuras, penso sempre a mesma coisa: quem não tem uns parafusos a menos jamais consegue realizar algo.
+NPC_04_0076_0020 = Com os hackers de Spiritrons do topo é a mesma coisa. Entrar na Guerra do Santo Graal, matar os outros participantes... Ninguém em seu juízo perfeito faria isso.
+NPC_04_0076_0030 = Eu me considero normal, mas, aos olhos dos outros, com certeza também sou uma pessoa fora de si.
+NPC_04_0076_0030_00 = ... E você também, é claro.
+NPC_04_0080_0010 = Há pouco vi <color=BLUE><heroine 0=Tohsaka Rin 1=Rani VIII></color> na enfermaria. Pelo visto, perdeu os Selos de Comando e o Servo. Que existência mais irregular a dela agora.
+NPC_04_0080_0020 = Pensando bem, você, sem memória, também é uma irregularidade. Agora, você e ela formam uma bela dupla de irregulares.
+NPC_04_0081_0010 = <color=BLUE>Nicola Touré</color>, hein? Eis mais alguém que, assim como eu, se pode dizer que pertence à elite dos Mestres.
+NPC_04_0081_0020 = Se não me engano, ganhou fama da noite para o dia ao invadir o servidor da família Harwey... O que será que procurava lá?
+NPC_04_0082_0010 = A Guerra do Santo Graal já está na quarta rodada. Por outro lado, ainda é só a quarta. Estamos apenas na metade da luta.
+NPC_04_0082_0020 = Quem se descuida aqui jamais porá as mãos no Santo Graal. Ora, sendo da elite, eu não me descuido, é claro.
+NPC_04_0083_0010 = Tenho orgulho de ser da elite. Berço, formação, histórico de combate... Por qualquer um desses critérios, sou da elite, sem sombra de dúvida.
+NPC_04_0083_0020 = Porém... deve haver lutas que não se vencem só por ser da elite. Neste exato momento, sinto essa realidade na pele...!
+NPC_04_0084_0010 = Quem escolhe contra qual Mestre a gente luta deve ser a Moon Cell... Mas como ela escolhe é um mistério, né?
+NPC_04_0084_0020 = É aleatório mesmo ou tem alguma intenção por trás da escolha? As minhas dúvidas não acabam nunca.
+NPC_04_0086_0010 = Às vezes me dão bronca, dizendo que eu questiono tudo demais... Mas eu tenho orgulho de ser assim.
+NPC_04_0086_0020 = Sem dúvidas, ninguém pensa. Pra mim, é a dúvida que serve de alicerce pro progresso humano.|... E aí? Tem alguma dúvida sobre essa ideia?
+NPC_04_0088_0010 = A Guerra do Santo Graal já tá na quarta rodada. Morreu um monte de participantes, né?
+NPC_04_0088_0020 = Bom, eu até tenho pena, mas a culpa é deles. Entraram sabendo que era uma matança e só morreram porque eram fracos.
+NPC_04_0088_0020_00 = No fundo, guerra não tem lógica. Com palavras bonitas ninguém vence. Se não quer perder, tem que usar de malícia.
+NPC_04_0089_0010 = No começo, isso até mexeu um pouco comigo. Mas agora já me acostumei, inclusive a matar gente.
+NPC_04_0089_0020 = Aliás, fico até me coçando pra decidir de que jeito vou pegar o próximo.|... Será que isso é esquisito?
+NPC_04_0090_0010 = Já tô começando a enxergar os truques de quem vou enfrentar. E agora, que armadilha será que eu uso pra matar?
+NPC_04_0090_0010_00 = É muito mais eficiente pegar o inimigo numa armadilha do que lutar de frente. Não tá na hora de você experimentar também?
+NPC_04_0091_0010 = Dizem por aí que eu luto com muita malícia, mas eu não acho isso nem um pouco.
+NPC_04_0091_0020 = Pelo contrário, eu penso: se é pra viver, se é pra não morrer, qual o problema de usar de malícia? Pretendo ir até o fim com essa postura.
+NPC_04_0093_0010 = Ouvi dizer que você salvou <color=BLUE><heroine 0=Tohsaka Rin 1=Rani VIII></color>.|... Francamente, você faz cada coisa estranha.
+NPC_04_0093_0020 = Se ela e <color=BLUE><heroine 0=Rani VIII 1=Tohsaka Rin></color> tivessem caído juntas, a igreja estaria bem mais silenciosa. É mesmo uma pena.
+NPC_04_0095_0010 = Por acaso você salvou <color=BLUE><heroine 0=Tohsaka Rin 1=Rani VIII></color> para que ela virasse sua aliada?
+NPC_04_0095_0020 = Não, você não parece ser do tipo que age por cálculo.
+NPC_04_0095_0030 = Mas tome cuidado para não levar uma facada enquanto dorme. Esta é uma guerra pela máquina onipotente que realiza desejos. Se for traição, nem adianta reclamar.
+NPC_04_0096_0010 = Ei, tem alguém com quem você falou algumas vezes e que, de uma hora para outra, nunca mais viu por aí?
+NPC_04_0096_0020 = Essa pessoa com certeza já morreu. Sem nem ter tempo de se despedir. Afinal, isto é uma <ruby=matança>guerra</ruby> em que se aposta a vida.
+NPC_04_0099_0010 = Eu gosto de noites silenciosas, mas ultimamente ando pensando que silêncio demais também não é bom...
+NPC_04_0099_0020 = Pensando bem, a época em que os Mestres trocavam hostilidades às claras era muito mais pacífica.
+NPC_04_0099_0020_00 = Sentir que querem matar você dá medo, mas não perceber que querem matar você é muito mais assustador.
+NPC_04_0100_0010 = Na linguagem das flores, a camélia significa “amor perfeito”. Se existe algo assim neste mundo, eu não sei, mas...
+NPC_04_0100_0010_00 = Você já amou alguém tão profundamente a ponto de achar que podia jogar fora a própria vida?
+NPC_04_0101_0010 = Entre os significados do gladíolo na linguagem das flores está o “esquecimento”.
+NPC_04_0101_0020 = Existe algum passado que você queira esquecer?|Ou só tem coisas que não quer esquecer?
+NPC_04_0101_0020_00 = Eu... não consigo esquecer. Ao menos, não quem enfrentei e matei.
+NPC_04_0102_0010 = A Guerra do Santo Graal enfim entrou na segunda metade. Restam menos pessoas, mas só ficaram as mais singulares. Não poderia haver alegria maior.
+NPC_04_0102_0020 = E quem é mais singular é você. Há em você um encanto misterioso, que dá vontade de observar.
+NPC_04_0102_0030 = ... Embora talvez eu só me preocupe porque você parece correr perigo o tempo todo.
+NPC_04_0103_0010 = Será que quem você vai enfrentar não consegue agir de um jeito um pouco mais normal?
+NPC_04_0103_0020 = O comportamento é tão bizarro que, ao contrário do que se espera, não consigo me concentrar na observação.
+NPC_04_0104_0010 = A <ruby=irregular>Mestra derrotada</ruby> com quem você se preocupa deveria, em princípio, ter sido eliminada. Há quem, na administração, veja nisso um problema.
+NPC_04_0104_0020 = Mas é claro que, por mim, ela é muito bem-vinda. É raro aparecer um objeto de observação como esse.
+NPC_04_0105_0010 = Você realmente faz coisas impossíveis de prever. Quem diria que se jogaria na <ruby=Fluxo de Fótons>torrente de luz</ruby>.
+NPC_04_0105_0020 = Você é mesmo mais interessante do que qualquer outra pessoa... Um magnífico objeto de observação.
+NPC_04_0105_0030 = ... Como? Quer saber como eu sei que você se jogou lá dentro? Hihihi, meus métodos de observação são segredo.
+NPC_04_0112_0010 = Ouvi dizer que você arriscou a vida pra salvar outra participante.
+NPC_04_0112_0020 = Que coisa esquisita, né? Porque, mesmo que um inimigo da Arena esteja à beira da morte, você não salva...
+NPC_04_0112_0020_00 = ... Ah! Essa foi brincadeira, é claro. No fim das contas, o destino dos inimigos é cair e desaparecer. Dá pena, mas a beleza deles também tá em durarem tão pouco.
+NPC_04_0113_0010 = Dizem que a Arena desta vez é uma selva quente e abafada.|... Fico preocupada com a saúde dos inimigos.
+NPC_04_0113_0020 = Depois do gelo, uma Arena tropical... Até a SE.RA.PH maltrata os inimigos, hein?
+NPC_04_0114_0010 = Ei, ei, por acaso tinha na Arena algum inimigo <heroine 0=empalado 1=transformado em carniçal>?
+NPC_04_0114_0020 = Meu sensor de inimigos disparou! Fazer uma maldade dessas com os meus queridos inimigos... Eu não perdoo de jeito nenhum!
+NPC_04_0115_0010 = Os dados dos inimigos que você derrota são apagados automaticamente pelo sistema. Por isso, não precisa pensar em dar um enterro a eles.
+NPC_04_0115_0020 = ... Hã? Nunca nem passou pela sua cabeça enterrar os inimigos?|Que horror... Você não tem mesmo coração, né?
+NPC_04_0117_0010 = Antes da Batalha Decisiva da terceira rodada, você resgatou a <color=BLUE><heroine 0=Rin-san 1=Rani-san></color> do Coliseu, não foi?
+NPC_04_0117_0020 = Foi assim também na Guerra do Santo Graal de que me lembro, mas sinto que o momento e o número de Selos de Comando usados eram diferentes e...|... Uuugh, minha cabeça!!
+NPC_04_0118_0010 = Na Guerra do Santo Graal Lunar de que me lembro, não existia nada parecido com um jardim botânico.
+NPC_04_0118_0020 = Do lado de fora da escola que servia de base havia uma igreja e, nela, uma grande fonte e belas flores e...|... Ugugh, minha cabeça!!
+NPC_04_0119_0010 = Eu me lembro. Você foi até a “oscilação” da Arena, aquela que põe a vida em risco ao menor toque, não foi?
+NPC_04_0119_0020 = ... Como? Foi à “<ruby=Fluxo de Fótons>torrente de luz</ruby>”? Ugugh, pelo visto, os detalhes são mesmo diferentes da luta de que me lembro...
+NPC_04_0120_0010 = Uma dupla estranha, Mestre e Servo, que sai destruindo a Arena, é isso?
+NPC_04_0120_0020 = Na Guerra do Santo Graal Lunar de que me lembro, a quarta rodada teve um evento chamado Hunting e...|... Uoogh, minha cabeça!!
+NPC_04_0122_0010 = Invadir o Coliseu de outros participantes e trazer uma Mestra de lá... Que absurdo você foi fazer, hein?
+NPC_04_0122_0020 = Em princípio, os dois lados seriam deletados por violar as regras... Mas, se não tomaram nenhuma medida, então tudo bem.
+NPC_04_0122_0030 = Mesmo que pareça violação das regras, se a Moon Cell não puniu, não tem problema. É uma dica útil, não esqueça.
+NPC_04_0123_0010 = Você confere de vez em quando a opção “Matrix”, que fica no menu? Ela não traz informações ligadas diretamente ao Nome Verdadeiro, mas...
+NPC_04_0123_0020 = ... mostra dados detalhados dos Espíritos Heroicos. Garanto que você vai aprender muita curiosidade. Quando der vontade, abra pra ver.
+NPC_04_0124_0010 = Os móveis que vendem na loja, é claro que você já garantiu, né?
+NPC_04_0124_0020 = Eles não servem só pra enfeitar o quarto, também têm vários <color=RED>efeitos que fortalecem capacidades</color>. Consiga todos e prepare-se pra luta.
+NPC_04_0125_0010 = Conhecendo você, aposto que já percebeu faz tempo, mas os baús da Arena <color=RED>são de tipos diferentes conforme a cor</color>.
+NPC_04_0125_0020 = Verde é recuperação, branco é PPT, amarelo é Artefato Místico, roxo é... Ah, não tem graça eu contar tudo. O resto, confira por conta própria.
+NPC_04_0127_0010 = Ai, que correria, que correria! E sabe por quê? Na Batalha Decisiva da terceira rodada, uma participante se autodestruiu.
+NPC_04_0127_0020 = Por causa disso, o Coliseu ficou uma bagunça só. E eu aqui, soterrada de trabalho pra arrumar o que sobrou.
+NPC_04_0127_0020_00 = ... Não quero nem pensar nisso, mas você não teve nada a ver com essa autodestruição, né?
+NPC_04_0128_0010 = Uuuf! Que correria, que correria! A Guerra do Santo Graal chega à quarta rodada e eu nunca estive tão ocupada.
+NPC_04_0128_0020 = Por quê?! Porque quem você vai enfrentar anda destruindo a Arena inteira! Você aí! Dê um jeito de acabar com isso!!
+NPC_04_0129_0010 = Ai, que correria, que correria! Um Servo que sai quebrando a Arena desse jeito é coisa nunca vista!
+NPC_04_0129_0020 = O que é que o <color=BLUE><ruby=chefe>Padre Kotomine</ruby></color> está fazendo? Acho que esse <ruby=Destroyer>destruidor</ruby>, que me deixa tão ocupada, merecia uma penalidade!
+NPC_04_0130_0010 = Aaargh! Que correria! Que correria! Eu arrumo, arrumo, e não param de quebrar a Arena. Nunca houve correria igual na história!
+NPC_04_0130_0020 = Conserto aqui, conserto ali e, enquanto isso, quebram lá do outro lado...|Uaaai! Que correria! Que correria!
+NPC_04_0132_0010 = Hohoho! Como tem passado, <honorific m=caro Mestre f=cara Mestra>?|Os tesouros da Arena têm sido do seu agrado?
+NPC_04_0132_0020 = Pois saiba que eu, a distinta pessoa que vos fala, sou a NPC da administração encarregada de estudar onde vai cada tesouro da Arena!
+NPC_04_0132_0030 = Os tesouros da Arena são pura caridade da SE.RA.PH. Trate de aceitá-los com muita gratidão!
+NPC_04_0133_0010 = Quanto mais olho, mais acho que você tem cara de quem anda sem um tostão, viu?
+NPC_04_0133_0020 = A pessoas assim, recomendo catar com todo o empenho os PPT que flutuam pela Arena. É a mesada que a administração lhes dá.
+NPC_04_0134_0010 = E então? Hoje também andou abrindo os baús da Arena com toda a ganância?
+NPC_04_0134_0020 = Abrir baús, abrir gavetas, quebrar vasos... Já contamos com isso no comportamento dos participantes. Por favor, fique à vontade.
+NPC_04_0134_0020_00 = Se bem que gavetas que se abram e vasos que se quebrem, nesta SE.RA.PH, não existem!
+NPC_04_0135_0010 = Os baús colocados na Arena são de muito bom gosto, não acha?
+NPC_04_0135_0020 = Parecem deixados de qualquer jeito, mas o conteúdo e o equilíbrio são todos calculados. Cada vez que abrir um, agradeça à administração, viu?
+NPC_04_0137_0010 = Ouvi dizer que cê invadiu uma Batalha Decisiva e tirou uma Mestra de lá, hein?|... Cê continua aprontando umas boas!
+NPC_04_0137_0020 = E ela, como é que tá de saúde? Se quiser, eu preparo o meu mingau de arroz especial. Se for fazer uma visita e quiser levar, é só falar, hein?
+NPC_04_0138_0010 = Quem cê vai enfrentar <heroine 0=é pele e osso, dá pra ver de longe 1=tem energia que não acaba mais>, né?|Não sei por quê, mas ver aquela figura... me deixa inquieto.
+NPC_04_0138_0020 = Numa hora dessas, o melhor é comer carne! E aí? Já é tarde da noite, mas cê também vai querer um bife?
+NPC_04_0139_0010 = Dizem que a Arena da quarta rodada é quente pra burro, hein? Cê tá bebendo água direito?
+NPC_04_0139_0020 = No calor, também é importante comer coisa gelada pra refrescar o corpo por dentro. Vai uma raspadinha ou um macarrão chinês gelado?
+NPC_04_0140_0010 = Eu acerto o prato preferido de qualquer pessoa só de bater o olho. É o que chamam por aí de “talento”.
+NPC_04_0140_0020 = ... O seu prato preferido, deixa eu ver... Deve ser hambúrguer, frango frito, lámen, sushi, curry ou espaguete!
+NPC_04_0140_0030 = Mas... de quem cê vai enfrentar, não faço ideia do que gosta... Aliás, não dá pra saber nem o que passa naquela cabeça, hein?
+NPC_04_0142_0010 = Infiltrar-se no Coliseu de outras pessoas... Que atitude ousada a sua.
+NPC_04_0142_0020 = Mas, pensando normalmente, um deslocamento que ultrapassa assim as permissões deveria ser impossível... Que truque você usou?
+NPC_04_0143_0010 = Na superfície, parece que a morte em massa de hackers já começa a cair no esquecimento.
+NPC_04_0143_0020 = Há também a manipulação de informações da Plutocracia da Europa Ocidental, mas pode-se dizer que o pouco interesse da população é outro dos fatores.
+NPC_04_0143_0030 = Dizem que, desde o esgotamento dos recursos, as pessoas da superfície pensam ainda mais só em si mesmas e perderam o interesse pelos outros.
+NPC_04_0143_0030_00 = Talvez a consideração e a compaixão já sejam <ruby=conceitos>sentimentos</ruby> velhos e embolorados.
+NPC_04_0144_0010 = Ao monitorar o comportamento das pessoas que acessam a SE.RA.PH de fora, pode-se vislumbrar diversas características do ser humano.
+NPC_04_0144_0020 = No entanto... é raro haver alguém tão excêntrico quanto quem você vai enfrentar. Aquela criatura é mesmo humana...?
+NPC_04_0145_0010 = Comer e beber para aumentar as próprias capacidades é um ato aprovado pela Moon Cell. Mas...
+NPC_04_0145_0020 = Comer em qualquer lugar é questionável. Com um refeitório tão bom à disposição! É nessas horas que se vê a educação de cada um.
+NPC_04_0147_0010 = Fiquei sabendo! Você usou um Selo de Comando pra resgatar uma Mestra amiga sua, não foi?
+NPC_04_0147_0020 = Arrasou, hein? Lembrei da história do herói Perseu, que salvou a princesa Andrômeda de Ceto, o monstro marinho.
+NPC_04_0147_0020_00 = Sejam quais forem as circunstâncias, salvar uma vida é um ato nobre, não é? Digam o que disserem, ande de cabeça erguida!
+NPC_04_0148_0010 = Parece que você tem ido visitar a <color=BLUE><heroine 0=Rin-chan 1=Rani-chan></color> com bastante frequência, né?
+NPC_04_0148_0020 = Hihihi, é por isso que você é meu xodó. Que coração bom você tem, de verdade. Assim eu me apaixono de novo!
+NPC_04_0149_0010 = Avançar destruindo a Arena... Tem cada Servo absurdo por aí, hein?
+NPC_04_0149_0020 = Com uma força bruta dessas, eu suspeitaria de Pedro, o Grande... Mas, infelizmente, não é ele.
+NPC_04_0149_0030 = É que, pelo que ouvi, Pedro, o Grande, foi eliminado na segunda rodada.
+NPC_04_0150_0010 = A exploração da Arena da selva vai bem? O calor não tá derrubando você, né?
+NPC_04_0150_0020 = O famoso Humboldt também explorou a selva e fez muitas descobertas que ficaram pra posteridade. Força pra você também!
+NPC_04_0150_0020_00 = O <color=BLUE>Leo-chan</color> aparece de vez em quando na biblioteca. Mas parece que ele nem toca nos livros sobre o adversário.
+NPC_04_0150_0020_01 = Outro dia, ele lia um mangá bem bobo e sorria, dizendo “isto é muito interessante”...
+NPC_04_0150_0020_02 = O jovem senhor dos Harwey não deve ler mangá no dia a dia. Com certeza foi uma grande novidade pra ele.
+NPC_04_0152_0010 = Resgatar outro Mestre é uma trapaça que não se pode tolerar. Terá de se preparar para a punição.
+NPC_04_0152_0020 = ... É o que eu gostaria de dizer, mas a Moon Cell não se manifestou. Também não há nenhuma penalidade contra você.
+NPC_04_0152_0030 = Devem ter julgado que alguém que escapou da morte por pouco e perdeu o Servo não afeta a Guerra do Santo Graal. Agradeça a tolerância da organização.
+NPC_04_0153_0010 = Para mim, sair destruindo a Arena é uma trapaça gravíssima.
+NPC_04_0153_0020 = Porém, mais uma vez, a Moon Cell não se manifestou. Também não há penalidade para <color=BLUE><heroine 0=Run Ru 1=Gatou Monji></color>.
+NPC_04_0153_0030 = É verdade que apertar demais o cerco tolhe a liberdade dos participantes de lutar. Mas... será que está certo assim?
+NPC_04_0154_0010 = Fiquei sabendo. Dizem que você se jogou na <ruby=Fluxo de Fótons>torrente de luz</ruby> que há na Arena.
+NPC_04_0154_0020 = É um ato perigosíssimo, mas é só perigoso, não é trapaça. Se quiser fazer, faça quantas vezes quiser.
+NPC_04_0154_0020_00 = ... Bem, isso se você não der valor à própria vida.
+NPC_04_0155_0010 = Talvez você nunca tenha visto, mas há casos em que alguém trapaceia e recebe de fato uma penalidade da Moon Cell.
+NPC_04_0155_0020 = Dependendo do caso, parece que obrigam a pessoa a revelar informações do Servo ou restringem suas ações em combate.
+NPC_04_0155_0020_00 = A Moon Cell parece tolerante, mas é rigorosa com trapaças evidentes que atrapalham a organização. Você também, não trapaceie de maneira nenhuma.
+NPC_04_0157_0010 = A Mestra que você salvou ficou largada por aí, sem Selos de Comando. Deve tá se sentindo bem deslocada, né?
+NPC_04_0157_0020 = Mas, já que escapou com vida, tomara que logo tenha um cantinho onde possa passar o tempo em paz.
+NPC_04_0158_0010 = E aí, como foi na Arena? Correr pela selva e ainda encarar os inimigos... Só posso dizer uma coisa: bom trabalho, viu?
+NPC_04_0158_0020 = Já regulei a temperatura e a umidade da igreja. Descansa bem até amanhecer, num ambiente confortável!
+NPC_04_0159_0010 = Avançar quebrando a Arena toda... Tem cada participante sem noção, hein? É destruição ambiental das graves.
+NPC_04_0159_0020 = A SE.RA.PH tem função de reparo automático. Por mais que quebrem, ela deve se consertar sozinha... Mas nem por isso pode quebrar!
+NPC_04_0159_0020_00 = Os NPCs que cuidam da Arena tão numa correria danada pra entender o tamanho do estrago.|... Ainda bem que eu cuido do ambiente da igreja.
+NPC_04_0160_0010 = Você tá com cara de cansaço, hein? Então é verdade o boato de que anda passando maus bocados na Arena.
+NPC_04_0160_0020 = Se quiser, posso ir aí cantar uma canção de ninar. O <color=BLUE>Padre Kotomine</color> recusou o serviço de canções de ninar, mas, por conta própria, não deve ter problema!
+NPC_04_0160_0030 = Pra tirar o cansaço, nada melhor que dormir bem. Se precisar de uma canção de ninar, é só falar!
+NPC_04_0162_0010 = Usar um Selo de Comando pra salvar outra pessoa, e não a si mesmo... É raro um Mestre assim. Eu entendo do assunto!
+NPC_04_0162_0020 = Mas tem um ditado: quem faz o bem aos outros acaba recebendo o bem de volta. Se bem que eu também não acho que você salvou a menina por pena.
+NPC_04_0163_0010 = <color=BLUE>Rani VIII</color>, um homúnculo criado pelo Instituto Atlas, hein?
+NPC_04_0163_0020 = O chamado “Covil dos Gigantes” fica nos montes Atlas, no Egito... Não, talvez o certo seja dizer “ficava”.
+NPC_04_0163_0030 = Se não me engano, o Instituto Atlas era um grupo de alquimistas que tentava desvendar as leis do mundo... Mas nem eu, que sei das coisas, conheço os detalhes.
+NPC_04_0164_0010 = A origem dos palhaços remonta a mais ou menos 2400 antes de Cristo. E aí, eu entendo do assunto, não entendo?
+NPC_04_0164_0020 = Com os caracteres de “monge que busca o caminho”, a leitura certa é “gudousou”. Não é “kyuudousou”. E aí, eu entendo do assunto, não entendo?
+NPC_04_0164_0020_00 = Mas você também, hein? Foi pegar cada Mestre esquisito... Aquilo ali é um personagem raríssimo.
+NPC_04_0165_0010 = Parece que o chef do refeitório gosta muito de você. Eu entendo do assunto.
+NPC_04_0165_0020 = “Aquela cara de quem quer comer tudo atiça os meus cinco sentidos de cozinheiro”... Ele disse isso bufando de empolgação.
+NPC_04_0165_0020_00 = O modelo dele deve ser um estudioso de culinária da superfície, cheio de exigências... Vai ver você tem talento pra conquistar as pessoas.
+NPC_04_0167_0010 = A Guerra do Santo Graal já está na quarta rodada. De tanto andar, meus sapatos enfim se desmancharam.
+NPC_04_0167_0020 = ... Como? Acha que se desmancharam rápido demais?
+NPC_04_0167_0020_00 = Eu não ando só enquanto você está olhando, sabia? É natural acabar com uns dois ou três pares de sapatos!
+NPC_04_0168_0010 = Andando assim, noite após noite, às vezes vejo Servos raros vagando pela igreja.
+NPC_04_0168_0020 = Outro dia, vi bem aqui o famoso Arsène Lupin, o grande ladrão. É um Espírito Heroico que mostra como a SE.RA.PH é aberta a todos.
+NPC_04_0169_0010 = Avançar destruindo a Arena... Que Servo mais audacioso, não?
+NPC_04_0169_0020 = De vez em quando, eu também queria sair da rota definida e andar à vontade por aí... Mas, como sou da administração, aguento firme.
+NPC_04_0170_0010 = Talvez você não entenda o que vou dizer, mas, outro dia, enquanto fazia a ronda pela igreja, esbarrei em alguém invisível.
+NPC_04_0170_0010_00 = Só ouvi uma voz dizendo “Ka, ka, ka! Desculpe, desculpe!”...|O que será que foi aquilo?
+NPC_04_0172_0010 = É verdade que você tirou uma Mestra do Coliseu e voltou sem nenhum arranhão?|... Incrível! Incrível demais!
+NPC_04_0172_0020 = Sim! De repente, fiquei com muito interesse em você. Ei, não me deixaria dissecar você agora, só um pouquinho? Pelo amor de Deus!
+NPC_04_0173_0010 = Neste mundo existem inúmeras “leis”. Você sabe o que é importante para descobrir uma lei?
+NPC_04_0173_0020 = É identificar o que é “anormal”. Quando sabemos o que é anormal, conseguimos encontrar a lei.
+NPC_04_0173_0020_00 = Podemos trocar “lei” por “normal”. A anormalidade é o barômetro com que se distingue o que é normal, entende?
+NPC_04_0174_0010 = É verdade que você se jogou na <ruby=Fluxo de Fótons>torrente de luz</ruby> e voltou sem nenhum arranhão?|... Raríssimo! Raro demais!
+NPC_04_0174_0020 = Ah! Não consigo conter o impulso! Não me deixaria dissecar você agora mesmo?! Eu monto tudo de volta até a Batalha Decisiva! Pode ser?
+NPC_04_0175_0010 = Entre os grandes cientistas, houve quem fosse xingado de excêntrico e esquisito. Mas eles também são heróis da história da ciência.
+NPC_04_0175_0020 = Não ser compreendido não é um mal. Certas coisas só são descobertas justamente porque a sensibilidade de alguém é diferente da dos outros.
+NPC_04_0175_0030 = É porque existem excêntricos que o mundo passa por transformações. Por isso, por mais excêntrico que alguém seja, não trate essa pessoa com desprezo.
+NPC_04_0175_0030_00 = ... Hum? Eu? Ora, sou uma pessoa perfeitamente normal. Olhe de onde quiser, está na cara, não está?

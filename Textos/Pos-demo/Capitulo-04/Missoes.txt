@@ -1,657 +1,657 @@
-SQ04_0003_0010 =
-SQ04_0003_0020 =
-SQ04_0004_0010 =
-SQ04_0004_0020 =
-SQ04_0004_0030 =
-SQ04_0004_0040 =
-SQ04_0005_0010 =
-SQ04_0005_0020 =
-SQ04_0005_0030 =
-SQ04_0005_0040 =
-SQ04_0006_0010 =
-SQ04_0007_0010 =
-SQ04_0007_0020 =
-SQ04_0007_0030 =
-SQ04_0007_0040 =
-SQ04_0007_0050 =
-SQ04_0007_0060 =
-SQ04_0007_0070 =
-SQ04_0008_0010 =
-SQ04_0008_0020 =
-SQ04_0009_0010 =
-SQ04_0009_0020 =
-SQ04_0010_0010 =
-SQ04_0010_0020 =
-SQ04_0011_0010 =
-SQ04_0012_0010 =
-SQ04_0012_0020 =
-SQ04_0012_0021 =
-SQ04_0012_0022 =
-SQ04_0012_0030 =
-SQ04_0012_0040 =
-SQ04_0012_0041 =
-SQ04_0012_0042 =
-SQ04_0012_0050 =
-SQ04_0012_0051 =
-SQ04_0012_0052 =
-SQ04_0013_0010 =
-SQ04_0013_0011 =
-SQ04_0013_0011_00 =
-SQ04_0013_0012 =
-SQ04_0013_0012_00 =
-SQ04_0013_0012_01 =
-SQ04_0014_0010 =
-SQ04_0014_0011 =
-SQ04_0014_0011_00 =
-SQ04_0014_0012 =
-SQ04_0014_0012_00 =
-SQ04_0014_0012_01 =
-SQ04_0014_0012_02 =
-SQ04_0015_0010 =
-SQ04_0015_0011 =
-SQ04_0015_0011_00 =
-SQ04_0015_0012 =
-SQ04_0016_0010 =
-SQ04_0016_0011 =
-SQ04_0017_0010 =
-SQ04_0017_0020 =
-SQ04_0018_0010 =
-SQ04_0018_0020 =
-SQ04_0019_0010 =
-SQ04_0019_0020 =
-SQ04_0019_0030 =
-SQ04_0019_0040 =
-SQ04_0019_0050 =
-SQ04_0019_0060 =
-SQ04_0020_0010 =
-SQ04_0020_0020 =
-SQ04_0020_0030 =
-SQ04_0020_0040 =
-SQ04_0020_0050 =
-SQ04_0022_0010 =
-SQ04_0022_0010_00 =
-SQ04_0022_0010_01 =
-SQ04_0022_0010_02 =
-SQ04_0022_0020 =
-SQ04_0022_0030 =
-SQ04_0022_0030_00 =
-SQ04_0022_0030_01 =
-SQ04_0022_0030_02 =
-SQ04_0022_0030_03 =
-SQ04_0022_0030_04 =
-SQ04_0022_0060 =
-SQ04_0023_0010 =
-SQ04_0023_0010_00 =
-SQ04_0024_0010 =
-SQ04_0024_0010_00 =
-SQ04_0024_0010_01 =
-SQ04_0024_0010_02 =
-SQ04_0024_0010_03 =
-SQ04_0025_0010 =
-SQ04_0026_0010 =
-SQ04_0026_0010_00 =
-SQ04_0026_0010_01 =
-SQ04_0027_0010 =
-SQ04_0027_0020 =
-SQ04_0028_0010 =
-SQ04_0029_0010 =
-SQ04_0029_0010_00 =
-SQ04_0030_0010 =
-SQ04_0030_0011 =
-SQ04_0030_0012 =
-SQ04_0030_0020 =
-SQ04_0030_0021 =
-SQ04_0030_0022 =
-SQ04_0031_0020 =
-SQ04_0031_0020_00 =
-SQ04_0031_0020_01 =
-SQ04_0031_0020_02 =
-SQ04_0031_0020_03 =
-SQ04_0031_0030 =
-SQ04_0031_0030_00 =
-SQ04_0031_0030_01 =
-SQ04_0031_0030_02 =
-SQ04_0031_0040 =
-SQ04_0032_0020 =
-SQ04_0032_0021 =
-SQ04_0032_0022 =
-SQ04_0032_0030 =
-SQ04_0032_0030_00 =
-SQ04_0032_0030_01 =
-SQ04_0032_0031 =
-SQ04_0032_0032 =
-SQ04_0033_0010 =
-SQ04_0033_0011 =
-SQ04_0033_0012 =
-SQ04_0034_0010 =
-SQ04_0034_0010_00 =
-SQ04_0034_0010_01 =
-SQ04_0034_0010_02 =
-SQ04_0034_0010_03 =
-SQ04_0034_0010_04 =
-SQ04_0034_0010_05 =
-SQ04_0034_0011 =
-SQ04_0034_0011_00 =
-SQ04_0034_0011_01 =
-SQ04_0034_0011_02 =
-SQ04_0034_0011_03 =
-SQ04_0034_0012 =
-SQ04_0034_0012_00 =
-SQ04_0034_0012_01 =
-SQ04_0034_0012_02 =
-SQ04_0034_0012_03 =
-SQ04_0034_0030 =
-SQ04_0034_0031 =
-SQ04_0034_0032 =
-SQ04_0034_0040 =
-SQ04_0034_0040_00 =
-SQ04_0034_0041 =
-SQ04_0034_0041_00 =
-SQ04_0034_0042 =
-SQ04_0034_0042_00 =
-SQ04_0035_0010 =
-SQ04_0035_0011 =
-SQ04_0035_0011_00 =
-SQ04_0035_0011_01 =
+SQ04_0003_0010 = Uau! Você chegou na hora certa!|A professora tá na mais perfeita das emergências!|Ei! Será que dá pra ouvir um pedido meu?
+SQ04_0003_0020 = O que foi?<Voice=SC_PLYR_SQ04_0003_0020_A>|De novo?<Voice=SC_PLYR_SQ04_0003_0020_B>|... Já chega, Fujimura.<Voice=SC_PLYR_SQ04_0003_0020_C>
+SQ04_0004_0010 = ...!!
+SQ04_0004_0020 = Chamando a professora só de Fujimura!|Que horror! O que é isso?|Tá querendo entrar pra delinquência, é?
+SQ04_0004_0030 = Não pode falar desse jeito!|De castigo, agora você vai ter que atender ao pedido da professora de qualquer maneira! Entendido?
+SQ04_0004_0040 = Fazer o quê...<Voice=SC_PLYR_SQ04_0004_0040_A>|O que foi desta vez?<Voice=SC_PLYR_SQ04_0004_0040_B>|... Já chega, Tigresa.<Voice=SC_PLYR_SQ04_0004_0040_C>
+SQ04_0005_0010 = ...?!
+SQ04_0005_0020 = A-A-Agora me chamou de Tigresa?!|Você tem muita coragem, hein!|Quer que eu peça pra organização te deletar?
+SQ04_0005_0030 = Se não quer, já sabe, né?|Vai ouvir o pedido da professora, né?|Né? Né? Né?!
+SQ04_0005_0040 = Fazer o quê...<Voice=SC_PLYR_SQ04_0005_0040_A>|O que foi desta vez?<Voice=SC_PLYR_SQ04_0005_0040_B>|Não vou.<Voice=SC_PLYR_SQ04_0005_0040_C>
+SQ04_0006_0010 = Ah, mas não po-de!|Depois de soltar um desaforo desses pra professora, ouvir é o mínimo que você vai fazer!!
+SQ04_0007_0010 = Então, fazia tempo que a professora não caprichava na cozinha, e aí eu fiz uma comida tão incrível que dá pra chamar de <color=RED>prato perfeito</color>, mas...
+SQ04_0007_0020 = Do nada, a SE.RA.PH achou que o prato era um bug de dados e transferiu ele pra algum lugar.
+SQ04_0007_0030 = Parece que esse tipo de dado fica na Arena, esperando a hora de ser deletado...|Por isso, quero recuperar o meu o quanto antes!
+SQ04_0007_0040 = Me deu tanto trabalho fazer um prato <color=RED>perfeito</color>! É um desperdício uma <color=RED>perfeição</color> daquelas sumir. Não é todo dia que se vê tamanha <color=RED>perfeição</color>.
+SQ04_0007_0050 = O que ele tem de perfeito?<Voice=SC_PLYR_SQ04_0007_0050_A>|Perfeito como?<Voice=SC_PLYR_SQ04_0007_0050_B>|O que você fez?<Voice=SC_PLYR_SQ04_0007_0050_C>
+SQ04_0007_0060 = Hihihi, isso ainda é segredo.|Procure e você vai descobrir. É sur-pre-sa!
+SQ04_0007_0070 = E então? Que tal?|Vai aceitar a Perfeita Operação de Resgate do Prato Perfeito da professora?
+SQ04_0008_0010 = Uau! Eu sabia, você é mesmo um coração mo...|Quer dizer, um amor de pessoa.|Obrigada!!
+SQ04_0008_0020 = Então a professora vai esperar aqui.|Ache o <color=RED>prato perfeito</color> na Arena e traga pra mim até o <color=RED>3º dia</color> do período de preparação!
+SQ04_0009_0010 = Aaah, me deixou falar até aqui pra depois dizer não...?|Que maldade, hein?
+SQ04_0009_0020 = Tudo bem. A professora vai ficar esperando aqui. Se mudar de ideia, fala comigo de novo.|Antes que a minha perfeição deixe de ser perfeita!
+SQ04_0010_0010 = Ué? Será que mudou de ideia?|Vai aceitar o pedido da professora?
+SQ04_0010_0020 = E aí? E aí?|Aceita a Perfeita Operação de Resgate do Prato Perfeito da professora?
+SQ04_0011_0010 = A professora vai esperar aqui.|Ache o <color=RED>prato perfeito</color> na Arena e traga pra mim até o <color=RED>3º dia</color> do período de preparação!
+SQ04_0012_0010 = Enquanto ando pela Arena, avisto ALGO que brilha em tom dourado.<keywait>||Será que é este o <color=RED>prato perfeito</color> de que a <color=BLUE>Fujimura-sensei</color> falou?!
+SQ04_0012_0020 = Hum? O que é isto?|Uma omelete... de caranguejo?|E uma coisa destas seria o prato perfeito?
+SQ04_0012_0021 = Ora. Omelete de caranguejo.|Nem barbatana de tubarão, nem ninho de andorinha. Quem diria que o prato perfeito é omelete de caranguejo.
+SQ04_0012_0022 = Hmm? O que é isso?|Não vai me dizer que é... omelete de caranguejo?|O prato perfeito é uma omelete de caranguejo?!
+SQ04_0012_0030 = ... É isto.<keywait>||Depois de tanto alarde, perfeito pra cá, perfeito pra lá, no fim é só uma omelete de caranguejo...<keywait>||Nada é menos confiável do que um elogio em boca própria. Uma coisa que a própria <color=BLUE>Tigresa</color> vive chamando de perfeita jamais poderia ser perfeita.<keywait>||... Mas, pensando bem, por que omelete de caranguejo? WHY omelete de caranguejo?
+SQ04_0012_0040 = Não, Maestro. Esse prato parece bem saboroso.|Deixa-me ver, vou prová-lo.
+SQ04_0012_0041 = De fato, por que omelete de caranguejo é um mistério. Mas essa aí talvez seja mesmo perfeita, sabia?
+SQ04_0012_0042 = É mesmo um mistério por que é omelete de caranguejo, mas até que parece bem gostosa, não parece? Uma dessas... eu não consigo fazer igual.
+SQ04_0012_0050 = Nem pense nisso.<Voice=SC_PLYR_SQ04_0012_0050_A>|Essa comida estava no chão!<Voice=SC_PLYR_SQ04_0012_0050_B>|... Só uma mordida, tá?<Voice=SC_PLYR_SQ04_0012_0050_C>
+SQ04_0012_0051 = Por quê?<Voice=SC_PLYR_SQ04_0012_0051_A>|O que tem de perfeito nela?<Voice=SC_PLYR_SQ04_0012_0051_B>|O que... você... está dizendo?<Voice=SC_PLYR_SQ04_0012_0051_C>
+SQ04_0012_0052 = Você não cozinha bem?<Voice=SC_PLYR_SQ04_0012_0052_A>|Gosta de omelete de caranguejo?<Voice=SC_PLYR_SQ04_0012_0052_B>|... Quer provar, então?<Voice=SC_PLYR_SQ04_0012_0052_C>
+SQ04_0013_0010 = Hmm. É mesmo?|Um prato tão fofo e tão belo...|Eu queria provar ao menos um bocado.
+SQ04_0013_0011 = No mínimo, essa textura fofa não é coisa que um amador consiga facilmente. Em matéria de fofura, dá para dizer que é perfeita.
+SQ04_0013_0011_00 = Perfeita em matéria de fofura?<keywait>||... Este Servo, que vive se fazendo de sério e sereno, de repente me sai com cada coisa.<keywait>||E que ar é esse de quem é autoridade em culinária?
+SQ04_0013_0012 = Pois é... Eu dou conta de quase todo o serviço de casa, mas cozinhar não é bem o meu forte...
+SQ04_0013_0012_00 = Nos dias de hoje, dizer que cozinhar é tarefa da esposa é um absurdo! Mas, mas... um dia eu queria servir ao meu amado amo uma comidinha feita por mim...!
+SQ04_0013_0012_01 = Opa! Agora que já deixei escapar um ponto fraco meu, na primeira chance a gente leva essa omelete de caranguejo perfeita pra <color=BLUE>Tigresa-sensei</color>!
+SQ04_0014_0010 = Hmm. De fato, tens razão.|Se soubessem que comi um prato achado no chão, minha dignidade ficaria abalada.
+SQ04_0014_0011 = No mínimo, a distribuição dessas ervilhas pode ser chamada de perfeita sem exagero. É nesses detalhes que mora a perfeição.
+SQ04_0014_0011_00 = A distribuição das ervilhas é perfeita?<keywait>||... Este Servo, que vive se fazendo de sério e sereno, de repente me sai com cada coisa.<keywait>||E que ar é esse de quem é autoridade em culinária?
+SQ04_0014_0012 = Não é que eu goste tanto assim. É que eu queria aprender a fazer direitinho esse tipo de comida caseira, do dia a dia.
+SQ04_0014_0012_00 = Nos dias de hoje, dizer que cozinhar é tarefa da esposa é um absurdo! Mas, mas... um dia eu queria servir ao meu amado amo uma comidinha feita por mim...!
+SQ04_0014_0012_01 = Opa! Agora que já deixei escapar um ponto fraco meu, na primeira chance a gente leva essa omelete de caranguejo perfeita pra <color=BLUE>Tigresa-sensei</color>!
+SQ04_0014_0012_02 = Hein? Pode comer o item do pedido?|<ruby=Mestre>Meu amo</ruby>, você, que leva tudo tão a sério... Nem parece coisa sua.
+SQ04_0015_0010 = ... Foi o que pensei, mas vem dele um cheiro bem forte.|Pelo visto, esse prato... está estragado.
+SQ04_0015_0011 = Eu também entendo um pouco de cozinha, e fritar ovos com essa beleza é dificílimo. Talvez isso seja a perfeição do “mundo das omeletes de caranguejo”.
+SQ04_0015_0011_00 = A perfeição do “mundo das omeletes de caranguejo”?<keywait>||... Este Servo, que vive se fazendo de sério e sereno, de repente me sai com cada coisa.<keywait>||E que ar é esse de quem é autoridade em culinária?
+SQ04_0015_0012 = Mas eu não sou gulosa a ponto de comer omelete de caranguejo achada no chão. Vamos levar pra professora do jeitinho que tá!
+SQ04_0016_0010 = Então, Maestro, no momento oportuno, vamos levar esse tal prato perfeito à <ruby=Tigresa>professora</ruby>.
+SQ04_0016_0011 = Pois bem, <honorific m=Mestre f=Mestra>.|Vamos entregar essa omelete de caranguejo perfeita a quem a pediu, enquanto ainda está fofa.
+SQ04_0017_0010 = Uau! É essa, é essa!|O prato perfeito da professora, a “Omelete de Caranguejo Fujimura”! Já pode me devolver?
+SQ04_0017_0020 = Aqui está.<Voice=SC_PLYR_SQ04_0017_0020_A>|Não posso fazer isso.<Voice=SC_PLYR_SQ04_0017_0020_B>
+SQ04_0018_0010 = Quêêê?! Como assim?!|Foi bater a gula logo agora?
+SQ04_0018_0020 = Fazer o quê, né?|Aproveite mais um pouquinho o cheiro e a aparência e depois devolva pra professora, tá?
+SQ04_0019_0010 = Obrigada!|Deu pra recuperar antes que fosse deletada.|Que bom que escapamos da mais perfeita das perdas!
+SQ04_0019_0020 = Você entregou à Tigresa o item que ela pediu!
+SQ04_0019_0030 = Mas olha, chamar de bug de dados só porque leva um pouquinho de farinha de trigo...|Você não acha um horror? Acha, né?
+SQ04_0019_0040 = Eu entendo quem é contra farinha na omelete de caranguejo, mas é que nem abacaxi no porco agridoce.|No fim das contas, é questão de gosto.
+SQ04_0019_0050 = Uva-passa no curry seco, óleo de pimenta no ovo frito, até shoyu no sorvete de baunilha...|A professora não condena nada disso.
+SQ04_0019_0060 = Você também, trate de crescer com um coração vasto como o oceano, capaz de aceitar qualquer coisa.|Tá bom? É uma promessa com a professora, hein!
+SQ04_0020_0010 = ... Hã? “Mas, afinal, o que essa omelete de caranguejo tinha de perfeito?”|É isso que você quer saber?
+SQ04_0020_0020 = É só olhar que dá pra ver, não?|Don't ask! Look!!
+SQ04_0020_0030 = Este dourado reluzente, sem nenhum queimadinho! Esta fofura que parece que vai sair flutuando! E estas ervilhas distribuídas com perfeição!!
+SQ04_0020_0040 = Se isto não é perfeito, o que mais seria?!|Ah, isto sim é perfeição! Isto é que é ultimate!
+SQ04_0020_0050 = Se me der vontade, faço uma pra você também.|Mas espere sem criar expectativa, até a vontade da professora aparecer!
+SQ04_0022_0010 = Opa, se não é <honorific m=o Mestre f=a Mestra> que adora ajudar os outros, de quem todo mundo fala!|Ajudar é mesmo o seu passatempo?
+SQ04_0022_0010_00 = É, mais ou menos.<Voice=SC_PLYR_SQ04_0022_0010_00_A>|Não é bem assim...<Voice=SC_PLYR_SQ04_0022_0010_00_B>
+SQ04_0022_0010_01 = De um jeito ou de outro, se você veio falar comigo, vai ver foi o seu sensor de ajuda que apitou.|É que eu tô mesmo com um problema.
+SQ04_0022_0010_02 = Não vou esconder: tenho uma <ruby=meu amor>namorada</ruby> que é tudo pra mim. A gente se viu cara a cara pela primeira vez aqui na SE.RA.PH.|Tá na hora de pedir a mão dela, mas...
+SQ04_0022_0020 = Pedido de casamento precisa de presente, né?|Quero que você procure os ingredientes do presente que vou dar pro <color=BLUE>meu amor</color>.
+SQ04_0022_0030 = Um presente para o <color=BLUE>amor</color> dele...<keywait>||Pensando bem, aqui na igreja, acho que já vi algumas vezes|uma <ruby=casal>dupla</ruby> que se chamava pelos apelidos de “<color=BLUE>Meu Amor</color>” e “<color=BLUE>Querido</color>”...<keywait>||Ele deve ser o Querido da história. Mas a Guerra do Santo Graal começou há pouco mais de quatro semanas.|Se os dois se viram pela primeira vez na SE.RA.PH...
+SQ04_0022_0030_00 = Não é cedo pra pedir em casamento?<Voice=SC_PLYR_SQ04_0022_0030_00_A>|Não é cedo até pra namorar?<Voice=SC_PLYR_SQ04_0022_0030_00_B>
+SQ04_0022_0030_01 = Que nada! Romeu e Julieta se conheceram, se apaixonaram e morreram em só cinco dias.|Pra alguém amar alguém, o tempo não importa!
+SQ04_0022_0030_02 = Enfim! Eu vou pedir o <color=BLUE>meu amor</color> em casamento antes que seja tarde demais. Ninguém segura o <ruby=Love Passion>impulso de amor</ruby> que transborda de mim!
+SQ04_0022_0030_03 = Certo, então aqui vai uma pergunta.|Eu mesmo quero fazer o <color=RED>presente</color> que vou dar junto com o pedido...
+SQ04_0022_0030_04 = E aí, o que você acha que eu vou dar pro <color=BLUE>meu amor</color>?
+SQ04_0022_0060 = Um anel?<Voice=SC_PLYR_SQ04_0022_0060_A>|Um colar?<Voice=SC_PLYR_SQ04_0022_0060_B>|Alguma comida?<Voice=SC_PLYR_SQ04_0022_0060_C>|Fala logo, sem suspense.<Voice=SC_PLYR_SQ04_0022_0060_D>
+SQ04_0023_0010 = Não, não. Errou.|O <color=BLUE>meu amor</color> é um ser especial.|Uma coisa comum como um anel não combina com ela!
+SQ04_0023_0010_00 = Hehehe, como você não acertou, o presente vai ficar em segredo.|Quanto mais suspense, melhor!
+SQ04_0024_0010 = Não, errou.|O <color=BLUE>meu amor</color> não vive sem liberdade.|Não posso dar pra ela uma coisa que parece coleira!
+SQ04_0024_0010_00 = Hehehe, como você não acertou, o presente vai ficar em segredo.|Quanto mais suspense, melhor!
+SQ04_0024_0010_01 = Oh! Passou bem perto!|Você é mesmo profissional em ajudar os outros.|Que intuição!
+SQ04_0024_0010_02 = Bom, mas por enquanto o presente vai ficar em segredo.|Quanto mais suspense, melhor!
+SQ04_0024_0010_03 = Hehehe, isso eu não posso fazer.|Por enquanto, o presente vai ficar em segredo.|Quanto mais suspense, melhor!
+SQ04_0025_0010 = É por isso que eu preciso juntar os ingredientes do presente pro <color=BLUE>meu amor</color>.|Você me ajuda, né?
+SQ04_0026_0010 = Isso, isso, assim é que se fala!|Fico te devendo essa, <honorific m=Mestre f=Mestra> que adora ajudar.|Depois do <color=BLUE>meu amor</color>, você é a melhor pessoa que existe!
+SQ04_0026_0010_00 = Pra fazer o presente pro <color=BLUE>meu amor</color>, eu quero <color=RED>trigo</color> de boa qualidade e <color=RED>ovos</color> frescos.|Talvez o <color=BLUE>chef</color> do refeitório tenha, mas...
+SQ04_0026_0010_01 = Como conseguir é com você.|Arranje o <color=RED>trigo</color> e os <color=RED>ovos</color> <color=RED>ainda hoje</color> e traga pra mim!
+SQ04_0027_0010 = Quê?! Então era mentira o boato de que ajudar os outros é o seu passatempo?
+SQ04_0027_0020 = Vou ficar mais um pouco por aqui.|Se mudar de ideia, fala comigo de novo!
+SQ04_0028_0010 = Oh! <honorific m=O Mestre f=A Mestra> que adora ajudar!|Resolveu me ajudar a juntar os ingredientes do presente pro <color=BLUE>meu amor</color>?
+SQ04_0029_0010 = Pra fazer o presente pro <color=BLUE>meu amor</color>, eu quero <color=RED>trigo</color> de boa qualidade e <color=RED>ovos</color> frescos.|Talvez o <color=BLUE>chef</color> do refeitório tenha, mas...
+SQ04_0029_0010_00 = Como conseguir é com você.|Arranje o <color=RED>trigo</color> e os <color=RED>ovos</color> <color=RED>ainda hoje</color> e traga pra mim!
+SQ04_0030_0010 = Hum. Por que o presente de um pedido de casamento precisa de trigo e ovos?
+SQ04_0030_0011 = Não creio que um romance entre Mestres possa ter final feliz...
+SQ04_0030_0012 = Aaai! Juventude! Amor! Casamento!|Fico até arrepiada!
+SQ04_0030_0020 = ... Bem, que seja. Por ora, que tal consultarmos o chef do refeitório?
+SQ04_0030_0021 = Isso à parte, sobre o trigo e os ovos, que tal consultar o chef?
+SQ04_0030_0022 = Vamos espiar, digo, colaborar, sem falta!|Que tal começar perguntando pro chef do refeitório?
+SQ04_0031_0020 = Opa, opa! Sempre com esse olhar de cachorrinho faminto, hein?|E aí? O que vai querer comer hoje?
+SQ04_0031_0020_00 = Não é isso...<Voice=SC_PLYR_SQ04_0031_0020_00_A>|Na verdade...<Voice=SC_PLYR_SQ04_0031_0020_00_B>
+SQ04_0031_0020_01 = ... Hã? Quer <color=RED>trigo</color> e <color=RED>ovos</color> pra fazer um presente de pedido de casamento?!
+SQ04_0031_0020_02 = Não entendi nada dessa história, mas, se é você que tá pedindo, não tem como negar.|Vou ver o estoque, espera aí.
+SQ04_0031_0020_03 = Demorei, mas voltei.|Trigo eu tinha, e ninguém tava usando.|Toma, pode levar!
+SQ04_0031_0030 = Só que foi mal, os ovos acabaram.|É que ontem me deu uma vontade doida de omelete enrolada, e o estoque inteiro virou omelete.
+SQ04_0031_0030_00 = Não dá pra dar um jeito?<Voice=SC_PLYR_SQ04_0031_0030_00_A>|Vontade de omelete enrolada?<Voice=SC_PLYR_SQ04_0031_0030_00_B>
+SQ04_0031_0030_01 = Hã? Você não tem isso?|Aquela vontade repentina de enrolar e enrolar umas omeletes? Eu tenho! Semana sim, semana não!
+SQ04_0031_0030_02 = ... Hmm, vejamos.|A Arena da quarta rodada é bem uma selva.|Se procurar, algum ovo deve ter caído por lá.
+SQ04_0031_0040 = Enfim, vai procurar uns ovos lá na <color=RED>Arena</color>.|E, se tiver outro problema, vem falar comigo!
+SQ04_0032_0020 = Procurar ovos na Arena...|Desde quando somos a equipe de suprimentos da cozinha?
+SQ04_0032_0021 = Procurar ovos na Arena... Ora, ora.|Que eu saiba, não somos a equipe de suprimentos da cozinha.
+SQ04_0032_0022 = Um pedido de casamento que vira caça aos ovos... É mistério demais pra mim.
+SQ04_0032_0030 = ... Bem, que seja. Procuremos os ovos enquanto nos aprimoramos na Arena.
+SQ04_0032_0030_00 = ... Hmm, vejamos.|A Arena da quarta rodada é bem uma selva.|Se procurar, algum ovo deve ter caído por lá.
+SQ04_0032_0030_01 = Então é isso, vai procurar uns <color=RED>ovos</color> lá na <color=RED>Arena</color>.|E, se tiver outro problema, vem falar comigo!
+SQ04_0032_0031 = Bom, já que vamos procurar, tratemos de achar um ovo de primeiríssima.
+SQ04_0032_0032 = Mas, pra acompanhar o romance do Mestre Querido até o fim, vamos arregaçar as mangas.
+SQ04_0033_0010 = Hum? O que houve, Maestro?|Algo mais à frente chamou tua atenção?
+SQ04_0033_0011 = Hum? O que foi, <honorific m=Mestre f=Mestra>?|Algo mais à frente chamou sua atenção?
+SQ04_0033_0012 = Opa, opa! Você também sentiu, meu amo?|Mais à frente, provavelmente, está aquilo...!
+SQ04_0034_0010 = Oh? Isto é um <color=RED>ovo</color>?|O Mestre chamado <color=BLUE>Querido</color> nos encomendou um, mas este aqui é, ora, ora...
+SQ04_0034_0010_00 = É enorme!<Voice=SC_PLYR_SQ04_0034_0010_00_A>|É incrível!<Voice=SC_PLYR_SQ04_0034_0010_00_B>|Dá medo!<Voice=SC_PLYR_SQ04_0034_0010_00_C>
+SQ04_0034_0010_01 = Umu. Quanto maior, melhor.|Levemos já este ovo para a nossa base.
+SQ04_0034_0010_02 = Com um sorriso, acenando que sim, <color=BLUE><servant_rank></color> estende a mão para o ovo.<keywait>||Mas como vamos levar embora um ovo deste tamanho?<keywait>||Além disso, com um ovo num lugar destes,|a ave mãe não deve estar por perto?
+SQ04_0034_0010_03 = Hum. Pesa-te levá-lo sem dizer nada?|Aprecio a bondade do teu coração, mas esse é um pensamento um tanto ingênuo.
+SQ04_0034_0010_04 = No mundo vale a lei do mais forte.|Além do mais, errado é quem deixa um ovo largado num lugar destes.
+SQ04_0034_0010_05 = <color=BLUE><servant_rank></color> declara isso com toda a firmeza.<keywait>||Talvez ela até tenha razão. Só que...<keywait>||... é bem simples: se a ave mãe voltar, não somos nós que corremos perigo?
+SQ04_0034_0011 = Isto é... um <color=RED>ovo</color>?|O tal Mestre Querido nos encomendou um, mas este aqui...
+SQ04_0034_0011_00 = É, não faço a menor ideia de quantas porções de omelete enrolada isso rende, mas...|vamos dar um jeito de levá-lo para a igreja.
+SQ04_0034_0011_01 = Com a cara de tédio de sempre, <color=BLUE><servant_rank></color> estende a mão para o ovo.<keywait>||Mas como vamos levar embora um ovo deste tamanho?<keywait>||Além disso, com um ovo num lugar destes, a ave mãe não deve estar por perto?
+SQ04_0034_0011_02 = Opa. Está com peso na consciência por levar o ovo sem dizer nada?|Bom, não é que eu não entenda.
+SQ04_0034_0011_03 = Tanto gente quanto bicho vive da vida que recebe de outros.|Se você se preocupar demais, não vai encher a barriga.
+SQ04_0034_0012 = Uau! O Mestre Querido encomendou um, mas esse <color=RED>ovo</color> aqui...
+SQ04_0034_0012_00 = ... foge de qualquer padrão!|Vamos levar já esse ovo pra igreja!
+SQ04_0034_0012_01 = Com um sorriso, acenando que sim, <color=BLUE><servant_rank></color> estende a mão para o ovo.<keywait>||Mas como vamos levar embora um ovo deste tamanho?<keywait>||Além disso, com um ovo num lugar destes,|a ave mãe não deve estar por perto?
+SQ04_0034_0012_02 = Hmm? Ficou com peso na consciência, achando que levar o ovo é raposice, digo, gatunagem?|Bom, eu entendo o que você sente, mas...
+SQ04_0034_0012_03 = Essa bondade a gente joga fora aqui mesmo.|Bondade não enche barriga, já dizia alguém importante de antigamente. Ou não dizia.
+SQ04_0034_0030 = <honorific m=Viu só?! f=Eu sabia!><Voice=SC_PLYR_SQ04_0034_0030_A>|<honorific m=Tá vendo?! f=Eu avisei!><Voice=SC_PLYR_SQ04_0034_0030_B>|<honorific m=Olha aí! f=S-Saber?!><Voice=SC_PLYR_SQ04_0034_0030_C>
+SQ04_0034_0031 = <honorific m=Viu só?! f=Eu sabia!><Voice=SC_PLYR_SQ04_0034_0031_A>|<honorific m=Tá vendo?! f=Eu avisei!><Voice=SC_PLYR_SQ04_0034_0031_B>|<honorific m=Olha aí! f=A-Archer?!><Voice=SC_PLYR_SQ04_0034_0031_C>
+SQ04_0034_0032 = <honorific m=Viu só?! f=Eu sabia!><Voice=SC_PLYR_SQ04_0034_0032_A>|<honorific m=Tá vendo?! f=Eu avisei!><Voice=SC_PLYR_SQ04_0034_0032_B>|<honorific m=Olha aí! f=C-Caster?!><Voice=SC_PLYR_SQ04_0034_0032_C>
+SQ04_0034_0040 = Não há outro jeito.|Maestro, à luta!
+SQ04_0034_0040_00 = Mamãe Pássaro, então.|Tinha um corpo tão delgado...|Como foi que pôs um <color=RED>ovo</color> gigantesco destes?
+SQ04_0034_0041 = Opa. Bom, para isso eu já estava preparado.|O jeito é lutar, <honorific m=Mestre f=Mestra>.
+SQ04_0034_0041_00 = Mamãe Pássaro, então.|Pelo visto, conseguimos não virar a caça.
+SQ04_0034_0042 = Uhul! Eu sabia que ia dar nisso!|Vamos lutar, <ruby=Mestre>meu amo</ruby>!
+SQ04_0034_0042_00 = Mamãe Pássaro, é?|Ela tinha um corpinho tão fininho...|Como será que pôs um <color=RED>ovo</color> enorme desses?
+SQ04_0035_0010 = Bem, este é o mundo digital.|É melhor não pensar demais nos detalhes.|Fiquemos com este ovo.
+SQ04_0035_0011 = Então vamos logo recolher aquele <color=RED>ovo</color> gigantesco.
+SQ04_0035_0011_00 = Certo, conseguimos o <color=RED>ovo</color>.|Mas, repito, é gigantesco.|Não faço ideia de quantas omeletes dá para fazer com ele.
+SQ04_0035_0011_01 = Não era omelete enrolada?<Voice=SC_PLYR_SQ04_0035_0011_01_A>|Você gosta de cozinhar?<Voice=SC_PLYR_SQ04_0035_0011_01_B>|Você gosta de ovos?<Voice=SC_PLYR_SQ04_0035_0011_01_C>
 SQ04_0035_0011_02 =
-SQ04_0035_0011_03 =
-SQ04_0035_0011_04 =
-SQ04_0035_0012 =
-SQ04_0035_0012_00 =
-SQ04_0035_0012_01 =
-SQ04_0035_0012_02 =
-SQ04_0035_0012_03 =
-SQ04_0035_0012_04 =
-SQ04_0036_0010 =
-SQ04_0036_0010_00 =
-SQ04_0036_0010_01 =
-SQ04_0036_0010_02 =
-SQ04_0036_0010_03 =
-SQ04_0037_0010 =
-SQ04_0037_0010_00 =
-SQ04_0037_0010_01 =
-SQ04_0037_0010_02 =
-SQ04_0037_0010_03 =
-SQ04_0037_0010_04 =
-SQ04_0037_0010_05 =
-SQ04_0037_0010_06 =
-SQ04_0037_0010_07 =
-SQ04_0037_0010_08 =
-SQ04_0037_0010_09 =
-SQ04_0037_0010_10 =
-SQ04_0037_0010_11 =
-SQ04_0037_0010_12 =
-SQ04_0037_0010_13 =
-SQ04_0037_0010_14 =
-SQ04_0037_0010_15 =
-SQ04_0037_0010_16 =
-SQ04_0037_0010_18 =
-SQ04_0037_0010_19 =
-SQ04_0037_0010_20 =
-SQ04_0037_0010_21 =
-SQ04_0037_0010_22 =
-SQ04_0037_0010_23 =
-SQ04_0037_0010_24 =
-SQ04_0037_0010_25 =
-SQ04_0037_0010_26 =
-SQ04_0037_0010_27 =
-SQ04_0037_0010_29 =
-SQ04_0037_0010_30 =
-SQ04_0037_0010_31 =
-SQ04_0037_0010_32 =
-SQ04_0037_0010_33 =
-SQ04_0037_0010_34 =
-SQ04_0037_0010_35 =
-SQ04_0037_0010_36 =
-SQ04_0037_0010_37 =
-SQ04_0037_0010_38 =
-SQ04_0037_0010_39 =
-SQ04_0037_0010_40 =
-SQ04_0037_0010_41 =
-SQ04_0037_0010_42 =
-SQ04_0037_0010_43 =
-SQ04_0037_0010_44 =
-SQ04_0037_0010_45 =
-SQ04_0037_0010_46 =
-SQ04_0037_0010_47 =
-SQ04_0037_0010_48 =
-SQ04_0037_0010_49 =
-SQ04_0037_0010_50 =
-SQ04_0037_0010_51 =
-SQ04_0037_0010_52 =
-SQ04_0037_0010_53 =
-SQ04_0037_0010_54 =
-SQ04_0037_0010_55 =
-SQ04_0037_0010_56 =
-SQ04_0037_0010_57 =
-SQ04_0037_0010_58 =
-SQ04_0037_0010_59 =
-SQ04_0037_0010_60 =
-SQ04_0037_0010_61 =
-SQ04_0037_0010_62 =
-SQ04_0037_0010_63 =
-SQ04_0037_0010_64 =
-SQ04_0037_0011 =
-SQ04_0037_0011_00 =
-SQ04_0037_0011_01 =
-SQ04_0037_0011_02 =
-SQ04_0037_0011_09 =
-SQ04_0037_0012 =
-SQ04_0037_0012_00 =
-SQ04_0037_0012_01 =
-SQ04_0037_0012_02 =
-SQ04_0037_0012_09 =
-SQ04_0039_0020 =
-SQ04_0039_0020_00 =
-SQ04_0039_0020_01 =
-SQ04_0039_0020_02 =
-SQ04_0039_0020_03 =
-SQ04_0039_0080 =
-SQ04_0039_0090 =
-SQ04_0039_0100 =
-SQ04_0039_0110 =
-SQ04_0039_0110_00 =
-SQ04_0039_0110_01 =
-SQ04_0041_0010 =
-SQ04_0042_0020 =
-SQ04_0043_0010 =
-SQ04_0044_0010 =
-SQ04_0045_0010 =
-SQ04_0046_0010 =
-SQ04_0046_0010_03 =
-SQ04_0047_0010 =
-SQ04_0047_0020 =
-SQ04_0047_0020_00 =
-SQ04_0047_0030 =
-SQ04_0047_0030_00 =
-SQ04_0047_0030_01 =
-SQ04_0047_0030_02 =
-SQ04_0047_0031 =
-SQ04_0047_0031_00 =
-SQ04_0047_0031_01 =
-SQ04_0047_0031_02 =
-SQ04_0047_0032 =
-SQ04_0047_0032_00 =
-SQ04_0047_0032_01 =
-SQ04_0047_0032_02 =
-SQ04_0048_0010 =
-SQ04_0048_0011 =
-SQ04_0048_0012 =
-SQ04_0048_0020 =
-SQ04_0048_0020_00 =
-SQ04_0048_0020_01 =
-SQ04_0048_0020_02 =
-SQ04_0048_0020_03 =
-SQ04_0048_0020_04 =
-SQ04_0048_0020_05 =
-SQ04_0048_0020_06 =
-SQ04_0048_0020_07 =
-SQ04_0048_0020_08 =
-SQ04_0048_0020_09 =
-SQ04_0048_0020_10 =
-SQ04_0048_0020_11 =
-SQ04_0048_0020_12 =
-SQ04_0048_0020_13 =
-SQ04_0048_0020_14 =
-SQ04_0048_0020_15 =
-SQ04_0048_0020_16 =
-SQ04_0048_0020_18 =
-SQ04_0048_0020_19 =
-SQ04_0048_0020_20 =
-SQ04_0048_0020_21 =
-SQ04_0048_0020_22 =
-SQ04_0048_0020_23 =
-SQ04_0048_0020_24 =
-SQ04_0048_0020_25 =
-SQ04_0048_0020_26 =
-SQ04_0048_0020_27 =
-SQ04_0048_0020_28 =
-SQ04_0048_0020_29 =
-SQ04_0048_0020_30 =
-SQ04_0048_0020_31 =
-SQ04_0048_0020_32 =
-SQ04_0048_0020_33 =
-SQ04_0048_0020_34 =
-SQ04_0048_0020_35 =
-SQ04_0048_0020_36 =
-SQ04_0048_0020_37 =
-SQ04_0048_0020_38 =
-SQ04_0048_0020_39 =
-SQ04_0048_0020_41 =
-SQ04_0048_0020_42 =
-SQ04_0048_0020_43 =
-SQ04_0048_0020_44 =
-SQ04_0048_0020_45 =
-SQ04_0048_0020_46 =
-SQ04_0048_0020_47 =
-SQ04_0048_0020_48 =
-SQ04_0048_0020_49 =
-SQ04_0048_0020_50 =
-SQ04_0048_0020_51 =
-SQ04_0048_0020_52 =
-SQ04_0048_0020_53 =
-SQ04_0048_0020_54 =
-SQ04_0048_0020_55 =
-SQ04_0048_0020_56 =
-SQ04_0048_0020_57 =
-SQ04_0048_0020_58 =
-SQ04_0048_0020_59 =
-SQ04_0048_0020_60 =
-SQ04_0048_0020_61 =
-SQ04_0048_0020_62 =
-SQ04_0048_0020_64 =
-SQ04_0048_0020_65 =
-SQ04_0048_0020_66 =
-SQ04_0048_0020_67 =
-SQ04_0048_0020_68 =
-SQ04_0048_0020_69 =
-SQ04_0048_0020_70 =
-SQ04_0048_0020_71 =
-SQ04_0048_0020_72 =
-SQ04_0048_0020_73 =
-SQ04_0048_0020_74 =
-SQ04_0048_0020_75 =
-SQ04_0048_0020_76 =
-SQ04_0048_0020_77 =
-SQ04_0048_0020_78 =
-SQ04_0048_0020_79 =
-SQ04_0048_0020_80 =
-SQ04_0048_0020_81 =
-SQ04_0048_0020_82 =
-SQ04_0048_0020_83 =
-SQ04_0048_0020_84 =
-SQ04_0048_0020_85 =
-SQ04_0048_0020_87 =
-SQ04_0048_0020_88 =
-SQ04_0048_0020_89 =
-SQ04_0048_0021 =
+SQ04_0035_0011_03 = Enxergar as coisas por muitos ângulos é sinal de atenção.|Em si, isso é bom, mas...
+SQ04_0035_0011_04 = Meus gostos não vêm ao caso agora.|Da próxima vez que voltarmos à igreja, vamos entregar esse ovo a quem o pediu.
+SQ04_0035_0012 = B-Bom, aqui é o mundo digital, né? Se eu falar demais, vão implicar comigo de novo.|Vamos levar o ovo bem caladinhos.
+SQ04_0035_0012_00 = Conseguimos!|Esse <color=RED>ovo</color> enorme, fora de qualquer padrão, é nosso! Assim o Mestre Querido vai ficar mais do que satisfeito!
+SQ04_0035_0012_01 = Mas continuo achando muito estranho.|Meu amo, onde foi que você guardou um ovo tão absurdamente grande?
+SQ04_0035_0012_02 = Bom, sabe como é...<Voice=SC_PLYR_SQ04_0035_0012_02_A>|Tem um treco quadridimensional...<Voice=SC_PLYR_SQ04_0035_0012_02_B>|Vamos logo, Caster.<Voice=SC_PLYR_SQ04_0035_0012_02_C>
+SQ04_0035_0012_03 = D-Desculpa! Logo eu, fazendo uma pergunta tão sem graça.|Aqui também é proibido falar demais, né?
+SQ04_0035_0012_04 = Então, meu amo, da próxima vez que a gente voltar pra igreja, vamos fazer o delivery desse ovo pro Mestre Querido!
+SQ04_0036_0010 = Umu. Conseguiste o <color=RED>ovo</color>, muito bem.|Com isto, quem fez o pedido deve ficar satisfeito.
+SQ04_0036_0010_00 = ... Mas continuo achando muito estranho.|Onde foi que guardaste um ovo tão gigantesco?
+SQ04_0036_0010_01 = Bom, sabe como é...<Voice=SC_PLYR_SQ04_0036_0010_01_A>|Tem um treco quadridimensional...<Voice=SC_PLYR_SQ04_0036_0010_01_B>|Vamos indo, Saber.<Voice=SC_PLYR_SQ04_0036_0010_01_C>
+SQ04_0036_0010_02 = Hum, que seja.|Este é o mundo digital.|Seria falta de graça prender-se a detalhes.
+SQ04_0036_0010_03 = Então, Maestro, da próxima vez que voltarmos à base, vamos entregar esse ovo ao Mestre chamado <color=BLUE>Querido</color>.
+SQ04_0037_0010 = Mas o que será que esse Mestre Querido pretende fazer com ovo e trigo...?
+SQ04_0037_0010_00 = Uhuuul! Você trouxe o ovo e o trigo que eu pedi!|Fico te devendo essa!|Toma, aceita já a recompensa!
+SQ04_0037_0010_01 = Mas que ovo e que trigo de primeira!|Com isto, dá pra fazer a <color=RED>rosquinha de noivado</color> que vou dar pro <color=BLUE>meu amor</color>!!
+SQ04_0037_0010_02 = Rosquinha de... noivado?<Voice=SC_PLYR_SQ04_0037_0010_02_A>|O... que... é... isso?<Voice=SC_PLYR_SQ04_0037_0010_02_B>|A-Ah, que legal!<Voice=SC_PLYR_SQ04_0037_0010_02_C>
+SQ04_0037_0010_03 = Hã? Será que você não conhece anel de noivado?|Pedido de casamento é com anel, claro!
+SQ04_0037_0010_04 = N-Não, anel de noivado eu sei o que é.<keywait>||Mas será que ele pretende mesmo dar uma rosquinha no lugar do anel?<keywait>||A rosquinha também tem forma de anel, é verdade, mas não há algo de fundamentalmente errado nisso...?
+SQ04_0037_0010_05 = Não é? Não é?!|Não existe pedido de casamento sem anel.|O <color=BLUE>meu amor</color> vai adorar, com certeza!
+SQ04_0037_0010_06 = O <color=BLUE>Querido</color> diz isso e estufa o peito, todo orgulhoso.<keywait>||Será que ele pretende mesmo dar uma rosquinha no lugar do anel?<keywait>||A rosquinha também tem forma de anel, é verdade, mas não há algo de fundamentalmente errado nisso...?
+SQ04_0037_0010_07 = Só que aí vem mais um problema!|Eu não tenho a menor, a mais remota ideia de como se faz uma rosquinha de noivado!
+SQ04_0037_0010_08 = E então, o que me diz?|Você sabe fazer uma rosquinha de noivado bem bonita?
+SQ04_0037_0010_09 = Não sei.<Voice=SC_PLYR_SQ04_0037_0010_09_A>|Que tal perguntar pro chef?<Voice=SC_PLYR_SQ04_0037_0010_09_B>|... Saber, você não sabe?<Voice=SC_PLYR_SQ04_0037_0010_09_C>
+SQ04_0037_0010_10 = Quêêê...? Você pega a recompensa e depois me trata com essa frieza?|Isso é golpe! Um novo tipo de golpe do amor!
+SQ04_0037_0010_11 = É nessas horas que quem faz de tudo tem que mostrar serviço, não?|Será que você não dá um jeito de descobrir como se faz uma rosquinha de noivado?
+SQ04_0037_0010_12 = Não tem jeito nenhum!<Voice=SC_PLYR_SQ04_0037_0010_12_A>|Que tal perguntar pro chef?<Voice=SC_PLYR_SQ04_0037_0010_12_B>|... Saber, você não sabe?<Voice=SC_PLYR_SQ04_0037_0010_12_C>
+SQ04_0037_0010_13 = Hein?! É a mim que passas a palavra agora?|Fui pega completamente desprevenida!
+SQ04_0037_0010_14 = Para ser franca, não entendo de cozinha.|Minha especialidade é antes comer.|E, tratando-se de uma rosquinha de noivado, então...
+SQ04_0037_0010_15 = Então vamos desistir.<Voice=SC_PLYR_SQ04_0037_0010_15_A>|Que tal perguntar pro chef?<Voice=SC_PLYR_SQ04_0037_0010_15_B>
+SQ04_0037_0010_16 = O <color=BLUE>chef</color> do refeitório? Ótima ideia!|Vamos falar com ele agora mesmo.|Anda, anda, vem comigo!
+SQ04_0037_0010_18 = Hã? Como se faz uma rosquinha de noivado?
+SQ04_0037_0010_19 = Que troço é esse?|De noivado é anel, não?|Você bateu a cabeça, foi?
+SQ04_0037_0010_20 = Pois... é...<Voice=SC_PLYR_SQ04_0037_0010_20_A>|É que o Querido...<Voice=SC_PLYR_SQ04_0037_0010_20_B>|Na verdade, bati, sim...<Voice=SC_PLYR_SQ04_0037_0010_20_C>
+SQ04_0037_0010_21 = Ah, tudo bem.|No fundo, é só uma rosquinha, né?|Aí é moleza.
+SQ04_0037_0010_22 = Eu vou fazer pra você ver. Enquanto me ajuda a trazer os ingredientes, aprende de olho.|Combinado?
+SQ04_0037_0010_23 = ... Ouviu, Querido?<Voice=SC_PLYR_SQ04_0037_0010_23_A>|Quem vai fazer não sou eu...<Voice=SC_PLYR_SQ04_0037_0010_23_B>|Entendido, chef!<Voice=SC_PLYR_SQ04_0037_0010_23_C>
+SQ04_0037_0010_24 = Não, eu fico aqui olhando.|Não parece, mas sou desastrado que é uma coisa.|A ajuda fica por sua conta!
+SQ04_0037_0010_25 = Anda, anda! Menos papo e mais mão na massa!|Assim você nunca vai cozinhar como gente grande!|Agora, bora cozinhar!!
+SQ04_0037_0010_26 = Hã?! Menos papo e mais mão na massa!|Assim você nunca vai cozinhar como gente grande!|Agora, bora cozinhar!!
+SQ04_0037_0010_27 = Aí, sim! Bela resposta!|Pra cozinhar bem, tudo começa com uma boa resposta.|Agora, bora cozinhar!
+SQ04_0037_0010_29 = O segredo da rosquinha é a massa bem úmida e a temperatura do óleo.|Primeiro, pega aquele <color=RED>óleo</color> ali pra mim!
+SQ04_0037_0010_30 = Eu sou um desastrado como poucos na face da Terra.|Ainda bem que você se ofereceu pra carregar os ingredientes.
+SQ04_0037_0010_31 = ... Hã? “Carregar ingrediente não exige habilidade, até um desastrado pode ajudar”?|É isso que você diz?
+SQ04_0037_0010_32 = Que foi? Você é do tipo que acha que pode dizer qualquer coisa só porque tem razão?|Não pode, não! Às vezes, a razão machuca!
+SQ04_0037_0010_33 = Anda, anda, o chef tá chamando.|Pelo bem do <color=BLUE>meu amor</color>, leva logo os ingredientes pra ele!
+SQ04_0037_0010_34 = Mas me diz uma coisa: como foi que você trouxe até aqui um ovo tão absurdamente grande?
+SQ04_0037_0010_35 = Bom, aqui é o mundo digital.|Implicar com detalhes é falta de graça.|Faz de conta que eu não perguntei nada!
+SQ04_0037_0010_36 = Escuta bem: na cozinha, o mais importante é controlar a temperatura.|Eu tenho que cuidar da temperatura da massa da rosquinha e da panela!
+SQ04_0037_0010_37 = O <color=RED>óleo</color> que eu pedi tá em algum lugar desta cozinha.|Procura e traz pra mim!
+SQ04_0037_0010_38 = Esse troço sem pé nem cabeça de rosquinha de noivado eu nunca fiz, claro, mas é só jogar um chocolate por cima que deve dar certo.
+SQ04_0037_0010_39 = O <color=RED>chocolate</color> de que a gente precisa tá em algum lugar desta cozinha.|Procura e traz pra mim!
+SQ04_0037_0010_40 = É isso, é isso mesmo! Com esse óleo, até rosquinha sai crocantinha rapidinho.|Então traz ele pra cá, rapidinho!
+SQ04_0037_0010_41 = Pronto, já dá pra fritar.|Só que uma rosquinha simples, sem nada, não tem muito clima de noivado.
+SQ04_0037_0010_42 = Certo! Então vai ser rosquinha com cobertura de chocolate!|Procura o <color=RED>chocolate</color> que tá na cozinha e traz aqui pra mim!
+SQ04_0037_0010_43 = Opa, óleo não precisa mais.|Se eu jogar óleo numa rosquinha frita no óleo, vira uma rosquinha de óleo duplo, né?!
+SQ04_0037_0010_44 = Rosquinha encharcada de gordura nem cachorro quer.|Dá outra boa olhada na cozinha e traz o ingrediente que falta!
+SQ04_0037_0010_45 = Eita, isso aí é molho de ostra!|Vai me dizer que você tem mania de pôr molho de ostra em rosquinha?
+SQ04_0037_0010_46 = Não quero pôr defeito no seu paladar, mas essa eu dispenso.|Traz de novo o ingrediente que eu pedi!
+SQ04_0037_0010_47 = Hmm, isso aí é <ruby=nam pla>molho de peixe</ruby>.|Uma rosquinha com cheiro de peixe até que podia ser original e divertida, mas...
+SQ04_0037_0010_48 = Não combina com a ideia de hoje.|Dá outra boa olhada na cozinha e traz o ingrediente que falta!
+SQ04_0037_0010_49 = Opa, opa, é isso, é isso mesmo!|Com um choquinho desse chocolate, eu faço sair uma rosquinha de lamber os dedos!
+SQ04_0037_0010_50 = É isso aí!|O resto é comigo!
+SQ04_0037_0010_51 = Opa? Isso aí é calda de chocolate!|Se eu enfiar a massa no chocolate antes de fritar, não sai rosquinha nenhuma!
+SQ04_0037_0010_52 = Dá outra boa olhada na cozinha e traz o <color=RED>óleo</color> de que a gente precisa pra fritar a rosquinha!
+SQ04_0037_0010_53 = Hã? Isso aí é mentaiko, ova de peixe apimentada!|Bom, uma rosquinha de mentaiko até que podia não ser ruim, mas...
+SQ04_0037_0010_54 = Dá outra boa olhada na cozinha e traz o que eu pedi!
+SQ04_0037_0010_55 = Eita! Isso aí é talher!|Serve pra comer a comida, não pra pôr dentro da rosquinha!
+SQ04_0037_0010_56 = Rosquinha não precisa de talher pra ficar crocante.|Dá mais uma boa olhada na cozinha e traz o que eu pedi!
+SQ04_0037_0010_57 = Hã? Isso aí é lentilha cozida em lata.|Nunca ouvi falar de rosquinha com lentilha, e não tem cara de que combina.
+SQ04_0037_0010_58 = Dá mais uma boa olhada na cozinha e traz o que eu pedi!
+SQ04_0037_0010_59 = Opa, esse aí é o osso de um inimigo raro que consegui por um canal ultrassecreto.|Queria fazer um caldo divino com ele.
+SQ04_0037_0010_60 = Só que rosquinha não precisa de caldo.|Dá mais uma olhada direito na cozinha e vê se traz o que eu pedi, hein!
+SQ04_0037_0010_61 = Ei, ei, isso aí é bolo!|Você quer socar um bolo dentro da rosquinha, é?!
+SQ04_0037_0010_62 = Até gosto dessa ideia ousada, mas bolo com rosquinha é uma bomba de calorias.|Traz direitinho o que eu pedi!
+SQ04_0037_0010_63 = Eita! Isso aí é lenço de papel!|Dava pra errar, mas não desse jeito!
+SQ04_0037_0010_64 = Se você não é cabra, não come lenço de papel.|Dá outra boa olhada na cozinha e traz o que eu pedi!
+SQ04_0037_0011 = Mas o que será que esse Mestre Querido pretende fazer com ovo e trigo?
+SQ04_0037_0011_00 = Não tem jeito nenhum!<Voice=SC_PLYR_SQ04_0037_0011_00_A>|Que tal perguntar pro chef?<Voice=SC_PLYR_SQ04_0037_0011_00_B>|... Archer, você não sabe?<Voice=SC_PLYR_SQ04_0037_0011_00_C>
+SQ04_0037_0011_01 = Hum. Também estou pensando nisso há algum tempo, mas não me ocorre nenhuma boa ideia.
+SQ04_0037_0011_02 = Fazer rosquinha eu até sei, mas, tratando-se de uma rosquinha de noivado, não tenho ideia de por onde começar...
+SQ04_0037_0011_09 = Não tem jeito nenhum!<Voice=SC_PLYR_SQ04_0037_0011_09_A>|Que tal perguntar pro chef?<Voice=SC_PLYR_SQ04_0037_0011_09_B>|... Archer, você não sabe?<Voice=SC_PLYR_SQ04_0037_0011_09_C>
+SQ04_0037_0012 = Mas o que será que esse Mestre Querido quer fazer com ovo e trigo, hein?
+SQ04_0037_0012_00 = Não tem jeito nenhum!<Voice=SC_PLYR_SQ04_0037_0012_09_A>|Que tal perguntar pro chef?<Voice=SC_PLYR_SQ04_0037_0012_09_B>|... Caster, você não sabe?<Voice=SC_PLYR_SQ04_0037_0012_09_C>
+SQ04_0037_0012_01 = Hein?! L-L-Logo agora você passa a bola pra mim?|Pra falar a verdade, eu tava no mundo da lua!
+SQ04_0037_0012_02 = Na cozinha, ainda sou aprendiz, e a matéria “rosquinha” eu nem cheguei a cursar.|E, se ainda por cima é de noivado...
+SQ04_0037_0012_09 = Não tem jeito nenhum!<Voice=SC_PLYR_SQ04_0037_0012_00_A>|Que tal perguntar pro chef?<Voice=SC_PLYR_SQ04_0037_0012_00_B>|... Caster, você não sabe?<Voice=SC_PLYR_SQ04_0037_0012_00_C>
+SQ04_0039_0020 = Aí! Tá pronta!|Especialidade do <color=BLUE>Chef Yamahara</color>: rosquinha de noivado com cobertura de chocolate!
+SQ04_0039_0020_00 = Oh! Só podia ser o <color=BLUE>chef</color>!|Vou dizer que fui eu que fiz e dar de presente pro <color=BLUE>meu amor</color>!
+SQ04_0039_0020_01 = O <color=BLUE>Querido</color> contempla a rosquinha com um sorriso de orelha a orelha.<keywait>||... Mas um momento. Quem juntou os ingredientes fui eu, e quem fez a rosquinha de fato foi o <color=BLUE>chef</color>.<keywait>||Transformar uma rosquinha feita pelos outros, sem mais nem menos, em rosquinha de noivado... Para ele, está bem assim?
+SQ04_0039_0020_02 = É claro! O que vale é o sentimento!|Enquanto vocês trabalhavam, eu assisti a tudo com muito sentimento.|Isso já basta!
+SQ04_0039_0020_03 = É verdade. O melhor tempero da comida é o sentimento de querer que alguém coma e goste.|E esse sentimento o <color=BLUE>Querido</color> tem... Acho!
+SQ04_0039_0080 = ... Até o <color=BLUE>chef</color>?<keywait>||O sentimento é importante, claro, mas será que até o presente de uma declaração pode ser feito assim, só na base do sentimento...?<keywait>||Enfim, se para ele está bom, então está bom. É, isso não é coisa para quem está de fora se preocupar.
+SQ04_0039_0090 = Muito bem, agora só faltam as palavras do pedido.|Tem uma ideia que eu venho pensando faz tempo!
+SQ04_0039_0100 = “De agora em diante, lave as minhas cuecas todos os dias.”|Acho que vai ser essa!|Que tal? Não é o máximo?
+SQ04_0039_0110 = Ééé...<Voice=SC_PLYR_SQ04_0039_0110_A>|Melhor não.<Voice=SC_PLYR_SQ04_0039_0110_B>|Q-Que lindas palavras.<Voice=SC_PLYR_SQ04_0039_0110_C>
+SQ04_0039_0110_00 = Hã? Que cara é essa, de quem tá rolando um inseto amargo na língua?|Então você tem outra ideia boa?
+SQ04_0039_0110_01 = Hã? Por quê?|Passei três dias e três noites sem dormir pra bolar essa frase...|Então você tem outra ideia boa?
+SQ04_0041_0010 = Hã? É sério?|Mas você nem tá conseguindo me olhar nos olhos...|Será que tem outra ideia boa?
+SQ04_0042_0020 = “Sem rodeios: case comigo.”<Voice=SC_PLYR_SQ04_0042_0020_A>|“Não diga nada e venha comigo.”<Voice=SC_PLYR_SQ04_0042_0020_B>|“Um encontro encantador no Mundo do Amor!”<Voice=SC_PLYR_SQ04_0042_0020_C>|“Me deixe lavar suas calcinhas todos os dias.”<Voice=SC_PLYR_SQ04_0042_0020_D>
+SQ04_0043_0010 = Entendi. Simples e direto.|Talvez o sentimento chegue melhor com palavras francas assim.
+SQ04_0044_0010 = Hum, hum. Bem à moda antiga, né?|Mas talvez uma mensagem forte dessas toque mais fundo.
+SQ04_0045_0010 = Hã? Por acaso era pra “amor” rimar com “encantador”?|Acho que ficou meio forçado...
+SQ04_0046_0010 = Ah, ao contrário! É mesmo, pedir pra lavarem a minha cueca é coisa de outro século.|Eu é que tenho que ter a garra de lavar as dela!
+SQ04_0046_0010_03 = Certo! Vou usar a sua ideia!|Agora os preparativos da declaração estão perfeitos!
+SQ04_0047_0010 = Ao dizer isso, os olhos do <color=BLUE>Querido</color> brilham. Nesse olhar límpido, dá para sentir o quanto ele ama a <color=BLUE>Meu Amor</color>.<keywait>||Faz umas quatro semanas que a Guerra do Santo Graal começou. É pouco tempo, mas o amor que cresceu aqui entre dois Mestres deve ser verdadeiro.<keywait>||Como o <color=BLUE>Querido</color> disse, para alguém amar alguém, talvez o tempo não importe.
+SQ04_0047_0020 = Então eu vou antes que a rosquinha esfrie.|Vou me declarar pro <color=BLUE>meu amor</color>!|Obrigado! Devo tudo a você!
+SQ04_0047_0020_00 = Com um sorriso satisfeito, o <color=BLUE>Querido</color> vai embora.<keywait>||Como ele disse, agora deve ir se declarar para a <color=BLUE>Meu Amor</color>.<keywait>||Vai levando palavras que <ruby=outra pessoa>eu</ruby> inventei e, em vez de um anel de noivado, uma rosquinha de noivado que o <color=BLUE><ruby=outra pessoa>chef</ruby></color> fez.
+SQ04_0047_0030 = Umu. De um jeito um tanto torto, está enfim aberto o caminho para a declaração.|Podemos dar o pedido por cumprido.
+SQ04_0047_0030_00 = Porém...
+SQ04_0047_0030_01 = Hm?<Voice=SC_PLYR_SQ04_0047_0030_01_A>|Saber...?<Voice=SC_PLYR_SQ04_0047_0030_01_B>|Algum... problema?<Voice=SC_PLYR_SQ04_0047_0030_01_C>
+SQ04_0047_0030_02 = ...
+SQ04_0047_0031 = Parece um pouco torto, mas tanto o jeito de amar quanto o de se declarar variam de pessoa para pessoa.
+SQ04_0047_0031_00 = Com isso, felizmente, o pedido está cumprido.|Vamos voltar à nossa verdadeira luta.|Certo, <honorific m=Mestre f=Mestra>?
+SQ04_0047_0031_01 = ...<Voice=SC_PLYR_SQ04_0047_0031_01_A>
+SQ04_0047_0031_02 = Hum?|Aconteceu alguma coisa?
+SQ04_0047_0032 = Ficou um tiquinho torto, mas agora o caminho pra declaração tá aberto, que maravilha!|Pedido cumprido com sucesso!
+SQ04_0047_0032_00 = Po-rém...!!
+SQ04_0047_0032_01 = Hm?<Voice=SC_PLYR_SQ04_0047_0032_01_A>|Caster?<Voice=SC_PLYR_SQ04_0047_0032_01_B>|Algum... problema?<Voice=SC_PLYR_SQ04_0047_0032_01_C>
+SQ04_0047_0032_02 = Hihihi, agora, é claro, só pode ser... let's jump!!
+SQ04_0048_0010 = Quando abro os olhos, estou dentro do jardim botânico.<keywait>||Diante de mim, um homem e uma mulher, frente a frente, com todo o jeito de quem está a um passo do pedido de casamento.<keywait>||M-Mas o que é isto?! ... <color=BLUE>S-Saber</color>?
+SQ04_0048_0011 = Q-Que lugar é este?!|Ora, é o jardim botânico.|Por quê? Quando foi que...
+SQ04_0048_0012 = Quando abro os olhos, estou dentro do jardim botânico.<keywait>||Diante de mim, um homem e uma mulher, frente a frente, com todo o jeito de quem está a um passo do pedido de casamento.<keywait>||M-Mas o que é isto?!|... <color=BLUE>C-Caster</color>?
+SQ04_0048_0020 = Depois de nos envolverem a tal ponto, não podemos deixar de assistir ao momento da declaração.|Temos o dever de acompanhar o desfecho.
+SQ04_0048_0020_00 = <color=BLUE><servant_rank></color> diz isso e bufa pelo nariz.<keywait>||Pelo visto, sem que eu percebesse, <color=BLUE><servant_rank></color> me arrastou até aqui.<keywait>||Desfecho, dever... <color=BLUE><servant_rank></color> enfileira palavras bonitas, mas será que isso não é pura bisbilhotice...?
+SQ04_0048_0020_01 = Shh! Maestro, faz silêncio.|O <color=BLUE>Querido</color> vai abrir a boca...
+SQ04_0048_0020_02 = <color=BLUE>Meu amor</color>, eu não sei nada de você no mundo real. Só conheço o avatar que vejo aqui...|Mas, pra mim, <color=BLUE>meu amor</color>, você é uma pessoa <ruby=Special>especial</ruby>.
+SQ04_0048_0020_03 = No mundo real, me chamavam de hacker genial, e ninguém conseguia me ver como outra coisa.|Mas você é diferente, <color=BLUE>meu amor</color>.
+SQ04_0048_0020_04 = <color=BLUE>Meu amor</color>, antes de ver em mim um hacker, você viu uma pessoa.|Isso... me deixou muito feliz.
+SQ04_0048_0020_05 = <color=BLUE>Meu querido</color>...
+SQ04_0048_0020_06 = Por isso, <color=BLUE>meu amor</color>!|Primeiro, quero que aceite isto!
+SQ04_0048_0020_07 = Dito isso, o <color=BLUE>Querido</color> estende não um anel, mas uma rosquinha de noivado.<keywait>||A <color=BLUE>Meu Amor</color> a recebe, inclina a cabeça, sem entender, e...
+SQ04_0048_0020_08 = Isto é...! A rosquinha das minhas lembranças!|É uma verdadeira rosquinha de noivado, né?!|Ai, que felicidade!!
+SQ04_0048_0020_09 = Quêêê...?<Voice=SC_PLYR_SQ04_0048_0020_09_A>|Olha só...<Voice=SC_PLYR_SQ04_0048_0020_09_B>
+SQ04_0048_0020_10 = <color=BLUE>Meu amor</color>, sei que o momento é estranho, mas é sério, eu quero me casar com você...
+SQ04_0048_0020_11 = Por isso!|“Sem rodeios: case comigo”!!
+SQ04_0048_0020_12 = ... Falou! Na hora decisiva do pedido de casamento, ele disse as palavras que sugeri, tal e qual!<keywait>||A <color=BLUE>Meu Amor</color> fica atônita, mas logo faz uma cara meio encabulada.<keywait>||Os dois viviam aos chamegos em plena Guerra do Santo Graal. A resposta da <color=BLUE>Meu Amor</color> só pode ser...
+SQ04_0048_0020_13 = Me desculpa!!!!
+SQ04_0048_0020_14 = Hein?!<Voice=SC_PLYR_SQ04_0048_0020_14_A>|... Tá brincando, né?<Voice=SC_PLYR_SQ04_0048_0020_14_B>
+SQ04_0048_0020_15 = <color=BLUE>Meu querido</color>, é claro que o seu sentimento me deixa feliz.|Mas... já é tarde demais.
+SQ04_0048_0020_16 = Não posso corresponder ao seu amor, <color=BLUE>meu querido</color>. Se era pra me pedir em casamento, podia pelo menos ter sido antes de começar a quarta rodada...
+SQ04_0048_0020_18 = Não pode ser! É mentira, né?!|Espera! Pensa melhor, <color=BLUE>meu amor</color>!|Uaaaaaaaaaaaaah!!!!
+SQ04_0048_0020_19 = Hum. Quem diria que ele seria recusado depois disso tudo.|Os caminhos do amor são mesmo profundos.|Neles, nada é simples.
+SQ04_0048_0020_20 = Intriga-me por que aquela moça recusou, mas não podemos viver às voltas com os amores alheios. É hora de voltar à nossa verdadeira luta.
+SQ04_0048_0020_21 = Quando abro os olhos, estou dentro do jardim botânico.<keywait>||Diante de mim, um homem e uma mulher, frente a frente, com todo o jeito de quem está a um passo do pedido de casamento.<keywait>||M-Mas o que é isto?! ... <color=BLUE>S-Saber</color>?
+SQ04_0048_0020_22 = Depois de nos envolverem a tal ponto, não podemos deixar de assistir ao momento da declaração.|Temos o dever de acompanhar o desfecho.
+SQ04_0048_0020_23 = <color=BLUE><servant_rank></color> diz isso e bufa pelo nariz.<keywait>||Pelo visto, sem que eu percebesse, <color=BLUE><servant_rank></color> me arrastou até aqui.<keywait>||Desfecho, dever... <color=BLUE><servant_rank></color> enfileira palavras bonitas, mas será que isso não é pura bisbilhotice...?
+SQ04_0048_0020_24 = Shh! Maestro, faz silêncio.|O <color=BLUE>Querido</color> vai abrir a boca...
+SQ04_0048_0020_25 = <color=BLUE>Meu amor</color>, eu não sei nada de você no mundo real. Só conheço o avatar que vejo aqui...|Mas, pra mim, <color=BLUE>meu amor</color>, você é uma pessoa <ruby=Special>especial</ruby>.
+SQ04_0048_0020_26 = No mundo real, me chamavam de hacker genial, e ninguém conseguia me ver como outra coisa.|Mas você é diferente, <color=BLUE>meu amor</color>.
+SQ04_0048_0020_27 = <color=BLUE>Meu amor</color>, antes de ver em mim um hacker, você viu uma pessoa.|Isso... me deixou muito feliz.
+SQ04_0048_0020_28 = <color=BLUE>Meu querido</color>...
+SQ04_0048_0020_29 = Por isso, <color=BLUE>meu amor</color>!|Primeiro, quero que aceite isto!
+SQ04_0048_0020_30 = Dito isso, o <color=BLUE>Querido</color> estende não um anel, mas uma rosquinha de noivado.<keywait>||A <color=BLUE>Meu Amor</color> a recebe, inclina a cabeça, sem entender, e...
+SQ04_0048_0020_31 = Isto é...! A rosquinha das minhas lembranças!|É uma verdadeira rosquinha de noivado, né?!|Ai, que felicidade!!
+SQ04_0048_0020_32 = Quêêê...?<Voice=SC_PLYR_SQ04_0048_0020_32_A>|Olha só...<Voice=SC_PLYR_SQ04_0048_0020_32_B>
+SQ04_0048_0020_33 = <color=BLUE>Meu amor</color>, sei que o momento é estranho, mas é sério, eu quero me casar com você...
+SQ04_0048_0020_34 = Por isso!|“Não diga nada e venha comigo”!!
+SQ04_0048_0020_35 = ... Falou! Na hora decisiva do pedido de casamento, ele disse as palavras que sugeri, tal e qual!<keywait>||A <color=BLUE>Meu Amor</color> fica atônita, mas logo faz uma cara meio encabulada.<keywait>||Os dois viviam aos chamegos em plena Guerra do Santo Graal. A resposta da <color=BLUE>Meu Amor</color> só pode ser...
+SQ04_0048_0020_36 = Me desculpa!!!!
+SQ04_0048_0020_37 = Hein?!<Voice=SC_PLYR_SQ04_0048_0020_37_A>|... Tá brincando, né?<Voice=SC_PLYR_SQ04_0048_0020_37_B>
+SQ04_0048_0020_38 = <color=BLUE>Meu querido</color>, é claro que o seu sentimento me deixa feliz.|Mas... já é tarde demais.
+SQ04_0048_0020_39 = Não posso corresponder ao seu amor, <color=BLUE>meu querido</color>. Se era pra me pedir em casamento, podia pelo menos ter sido antes de começar a quarta rodada...
+SQ04_0048_0020_41 = Não pode ser! É mentira, né?!|Espera! Pensa melhor, <color=BLUE>meu amor</color>!|Uaaaaaaaaaaaaah!!!!
+SQ04_0048_0020_42 = Hum. Quem diria que ele seria recusado depois disso tudo.|Os caminhos do amor são mesmo profundos.|Neles, nada é simples.
+SQ04_0048_0020_43 = Intriga-me por que aquela moça recusou, mas não podemos viver às voltas com os amores alheios. É hora de voltar à nossa verdadeira luta.
+SQ04_0048_0020_44 = Quando abro os olhos, estou dentro do jardim botânico.<keywait>||Diante de mim, um homem e uma mulher, frente a frente, com todo o jeito de quem está a um passo do pedido de casamento.<keywait>||M-Mas o que é isto?! ... <color=BLUE>S-Saber</color>?
+SQ04_0048_0020_45 = Depois de nos envolverem a tal ponto, não podemos deixar de assistir ao momento da declaração.|Temos o dever de acompanhar o desfecho.
+SQ04_0048_0020_46 = <color=BLUE><servant_rank></color> diz isso e bufa pelo nariz.<keywait>||Pelo visto, sem que eu percebesse, <color=BLUE><servant_rank></color> me arrastou até aqui.<keywait>||Desfecho, dever... <color=BLUE><servant_rank></color> enfileira palavras bonitas, mas será que isso não é pura bisbilhotice...?
+SQ04_0048_0020_47 = Shh! Maestro, faz silêncio.|O <color=BLUE>Querido</color> vai abrir a boca...
+SQ04_0048_0020_48 = <color=BLUE>Meu amor</color>, eu não sei nada de você no mundo real. Só conheço o avatar que vejo aqui...|Mas, pra mim, <color=BLUE>meu amor</color>, você é uma pessoa <ruby=Special>especial</ruby>.
+SQ04_0048_0020_49 = No mundo real, me chamavam de hacker genial, e ninguém conseguia me ver como outra coisa.|Mas você é diferente, <color=BLUE>meu amor</color>.
+SQ04_0048_0020_50 = <color=BLUE>Meu amor</color>, antes de ver em mim um hacker, você viu uma pessoa.|Isso... me deixou muito feliz.
+SQ04_0048_0020_51 = <color=BLUE>Meu querido</color>...
+SQ04_0048_0020_52 = Por isso, <color=BLUE>meu amor</color>!|Primeiro, quero que aceite isto!
+SQ04_0048_0020_53 = Dito isso, o <color=BLUE>Querido</color> estende não um anel, mas uma rosquinha de noivado.<keywait>||A <color=BLUE>Meu Amor</color> a recebe, inclina a cabeça, sem entender, e...
+SQ04_0048_0020_54 = Isto é...! A rosquinha das minhas lembranças!|É uma verdadeira rosquinha de noivado, né?!|Ai, que felicidade!!
+SQ04_0048_0020_55 = Quêêê...?<Voice=SC_PLYR_SQ04_0048_0020_55_A>|Olha só...<Voice=SC_PLYR_SQ04_0048_0020_55_B>
+SQ04_0048_0020_56 = <color=BLUE>Meu amor</color>, sei que o momento é estranho, mas é sério, eu quero me casar com você...
+SQ04_0048_0020_57 = Por isso!|“Um encontro encantador no Mundo do Amor”!!
+SQ04_0048_0020_58 = ... Falou! Na hora decisiva do pedido de casamento, ele disse as palavras que sugeri, tal e qual!<keywait>||A <color=BLUE>Meu Amor</color> fica atônita, mas logo faz uma cara meio encabulada.<keywait>||Os dois viviam aos chamegos em plena Guerra do Santo Graal. A resposta da <color=BLUE>Meu Amor</color> só pode ser...
+SQ04_0048_0020_59 = Me desculpa!!!!
+SQ04_0048_0020_60 = Hein?!<Voice=SC_PLYR_SQ04_0048_0020_60_A>|... Tá brincando, né?<Voice=SC_PLYR_SQ04_0048_0020_60_B>
+SQ04_0048_0020_61 = <color=BLUE>Meu querido</color>, é claro que o seu sentimento me deixa feliz.|Mas... já é tarde demais.
+SQ04_0048_0020_62 = Não posso corresponder ao seu amor, <color=BLUE>meu querido</color>. Se era pra me pedir em casamento, podia pelo menos ter sido antes de começar a quarta rodada...
+SQ04_0048_0020_64 = Não pode ser! É mentira, né?!|Espera! Pensa melhor, <color=BLUE>meu amor</color>!|Uaaaaaaaaaaaaah!!!!
+SQ04_0048_0020_65 = Hum. Quem diria que ele seria recusado depois disso tudo.|Os caminhos do amor são mesmo profundos.|Neles, nada é simples.
+SQ04_0048_0020_66 = Intriga-me por que aquela moça recusou, mas não podemos viver às voltas com os amores alheios. É hora de voltar à nossa verdadeira luta.
+SQ04_0048_0020_67 = Quando abro os olhos, estou dentro do jardim botânico.<keywait>||Diante de mim, um homem e uma mulher, frente a frente, com todo o jeito de quem está a um passo do pedido de casamento.<keywait>||M-Mas o que é isto?! ... <color=BLUE>S-Saber</color>?
+SQ04_0048_0020_68 = Depois de nos envolverem a tal ponto, não podemos deixar de assistir ao momento da declaração.|Temos o dever de acompanhar o desfecho.
+SQ04_0048_0020_69 = <color=BLUE><servant_rank></color> diz isso e bufa pelo nariz.<keywait>||Pelo visto, sem que eu percebesse, <color=BLUE><servant_rank></color> me arrastou até aqui.<keywait>||Desfecho, dever... <color=BLUE><servant_rank></color> enfileira palavras bonitas, mas será que isso não é pura bisbilhotice...?
+SQ04_0048_0020_70 = Shh! Maestro, faz silêncio.|O <color=BLUE>Querido</color> vai abrir a boca...
+SQ04_0048_0020_71 = <color=BLUE>Meu amor</color>, eu não sei nada de você no mundo real. Só conheço o avatar que vejo aqui...|Mas, pra mim, <color=BLUE>meu amor</color>, você é uma pessoa <ruby=Special>especial</ruby>.
+SQ04_0048_0020_72 = No mundo real, me chamavam de hacker genial, e ninguém conseguia me ver como outra coisa.|Mas você é diferente, <color=BLUE>meu amor</color>.
+SQ04_0048_0020_73 = <color=BLUE>Meu amor</color>, antes de ver em mim um hacker, você viu uma pessoa.|Isso... me deixou muito feliz.
+SQ04_0048_0020_74 = <color=BLUE>Meu querido</color>...
+SQ04_0048_0020_75 = Por isso, <color=BLUE>meu amor</color>!|Primeiro, quero que aceite isto!
+SQ04_0048_0020_76 = Dito isso, o <color=BLUE>Querido</color> estende não um anel, mas uma rosquinha de noivado.<keywait>||A <color=BLUE>Meu Amor</color> a recebe, inclina a cabeça, sem entender, e...
+SQ04_0048_0020_77 = Isto é...! A rosquinha das minhas lembranças!|É uma verdadeira rosquinha de noivado, né?!|Ai, que felicidade!!
+SQ04_0048_0020_78 = Quêêê...?<Voice=SC_PLYR_SQ04_0048_0020_78_A>|Olha só...<Voice=SC_PLYR_SQ04_0048_0020_78_B>
+SQ04_0048_0020_79 = <color=BLUE>Meu amor</color>, sei que o momento é estranho, mas é sério, eu quero me casar com você...
+SQ04_0048_0020_80 = Por isso!|“Me deixe lavar suas calcinhas todos os dias”!!
+SQ04_0048_0020_81 = ... Falou! Na hora decisiva do pedido de casamento, ele disse as palavras que sugeri, tal e qual!<keywait>||A <color=BLUE>Meu Amor</color> fica atônita, mas logo faz uma cara meio encabulada.<keywait>||Os dois viviam aos chamegos em plena Guerra do Santo Graal. A resposta da <color=BLUE>Meu Amor</color> só pode ser...
+SQ04_0048_0020_82 = Me desculpa!!!!
+SQ04_0048_0020_83 = Hein?!<Voice=SC_PLYR_SQ04_0048_0020_83_A>|... Tá brincando, né?<Voice=SC_PLYR_SQ04_0048_0020_83_B>
+SQ04_0048_0020_84 = <color=BLUE>Meu querido</color>, é claro que o seu sentimento me deixa feliz.|Mas... já é tarde demais.
+SQ04_0048_0020_85 = Não posso corresponder ao seu amor, <color=BLUE>meu querido</color>. Se era pra me pedir em casamento, podia pelo menos ter sido antes de começar a quarta rodada...
+SQ04_0048_0020_87 = Não pode ser! É mentira, né?!|Espera! Pensa melhor, <color=BLUE>meu amor</color>!|Uaaaaaaaaaaaaah!!!!
+SQ04_0048_0020_88 = Hum. Quem diria que ele seria recusado depois disso tudo.|Os caminhos do amor são mesmo profundos.|Neles, nada é simples.
+SQ04_0048_0020_89 = Intriga-me por que aquela moça recusou, mas não podemos viver às voltas com os amores alheios. É hora de voltar à nossa verdadeira luta.
+SQ04_0048_0021 = Ao cabeça-dura do <color=BLUE><servant_rank></color>, eu digo: que pergunta mais tola.<keywait>||Pode não ser de muito bom gosto, mas, depois de me envolverem a tal ponto, como eu ia deixar de ver o momento da declaração?<keywait>||Isso mesmo. Eu só vim por acaso ao jardim botânico e, por acaso, tenho bem à minha frente um homem e uma mulher a um passo do pedido de casamento.
 SQ04_0048_0021_00 =
-SQ04_0048_0021_01 =
-SQ04_0048_0021_02 =
-SQ04_0048_0021_03 =
-SQ04_0048_0021_04 =
-SQ04_0048_0021_05 =
+SQ04_0048_0021_01 = Shh! Vai começar!<Voice=SC_PLYR_SQ04_0048_0021_01_A>|Olha! O Querido vai abrir a boca...!<Voice=SC_PLYR_SQ04_0048_0021_01_B>
+SQ04_0048_0021_02 = Quem diria que ele seria recusado depois disso tudo.|Não sou bom nesse tipo de assunto, é verdade, mas o coração humano é mesmo imprevisível.
+SQ04_0048_0021_03 = Fico curioso para saber por que ela recusou, mas não podemos viver atrás dos amores alheios.|É hora de voltar à nossa verdadeira luta.
+SQ04_0048_0021_04 = Q-Que lugar é este?!|Ora, é o jardim botânico.|Por quê? Quando foi que...
+SQ04_0048_0021_05 = Ao cabeça-dura do <color=BLUE><servant_rank></color>, eu digo: que pergunta mais tola.<keywait>||Pode não ser de muito bom gosto, mas, depois de me envolverem a tal ponto, como eu ia deixar de ver o momento da declaração?<keywait>||Isso mesmo. Eu só vim por acaso ao jardim botânico e, por acaso, tenho bem à minha frente um homem e uma mulher a um passo do pedido de casamento.
 SQ04_0048_0021_06 =
-SQ04_0048_0021_07 =
-SQ04_0048_0021_08 =
-SQ04_0048_0021_09 =
-SQ04_0048_0021_10 =
-SQ04_0048_0021_11 =
+SQ04_0048_0021_07 = Shh! Vai começar!<Voice=SC_PLYR_SQ04_0048_0021_07_A>|Olha! O Querido vai abrir a boca...!<Voice=SC_PLYR_SQ04_0048_0021_07_B>
+SQ04_0048_0021_08 = Quem diria que ele seria recusado depois disso tudo.|Não sou bom nesse tipo de assunto, é verdade, mas o coração humano é mesmo imprevisível.
+SQ04_0048_0021_09 = Fico curioso para saber por que ela recusou, mas não podemos viver atrás dos amores alheios.|É hora de voltar à nossa verdadeira luta.
+SQ04_0048_0021_10 = Q-Que lugar é este?!|Ora, é o jardim botânico.|Por quê? Quando foi que...
+SQ04_0048_0021_11 = Ao cabeça-dura do <color=BLUE><servant_rank></color>, eu digo: que pergunta mais tola.<keywait>||Pode não ser de muito bom gosto, mas, depois de me envolverem a tal ponto, como eu ia deixar de ver o momento da declaração?<keywait>||Isso mesmo. Eu só vim por acaso ao jardim botânico e, por acaso, tenho bem à minha frente um homem e uma mulher a um passo do pedido de casamento.
 SQ04_0048_0021_12 =
-SQ04_0048_0021_13 =
-SQ04_0048_0021_14 =
-SQ04_0048_0021_15 =
-SQ04_0048_0021_16 =
-SQ04_0048_0021_17 =
+SQ04_0048_0021_13 = Shh! Vai começar!<Voice=SC_PLYR_SQ04_0048_0021_13_A>|Olha! O Querido vai abrir a boca...!<Voice=SC_PLYR_SQ04_0048_0021_13_B>
+SQ04_0048_0021_14 = Quem diria que ele seria recusado depois disso tudo.|Não sou bom nesse tipo de assunto, é verdade, mas o coração humano é mesmo imprevisível.
+SQ04_0048_0021_15 = Fico curioso para saber por que ela recusou, mas não podemos viver atrás dos amores alheios.|É hora de voltar à nossa verdadeira luta.
+SQ04_0048_0021_16 = Q-Que lugar é este?!|Ora, é o jardim botânico.|Por quê? Quando foi que...
+SQ04_0048_0021_17 = Ao cabeça-dura do <color=BLUE><servant_rank></color>, eu digo: que pergunta mais tola.<keywait>||Pode não ser de muito bom gosto, mas, depois de me envolverem a tal ponto, como eu ia deixar de ver o momento da declaração?<keywait>||Isso mesmo. Eu só vim por acaso ao jardim botânico e, por acaso, tenho bem à minha frente um homem e uma mulher a um passo do pedido de casamento.
 SQ04_0048_0021_18 =
-SQ04_0048_0021_19 =
-SQ04_0048_0021_20 =
-SQ04_0048_0021_21 =
-SQ04_0048_0022 =
-SQ04_0048_0022_00 =
-SQ04_0048_0022_01 =
-SQ04_0048_0022_02 =
-SQ04_0048_0022_03 =
-SQ04_0048_0022_04 =
-SQ04_0048_0022_05 =
-SQ04_0048_0022_06 =
-SQ04_0048_0022_07 =
-SQ04_0048_0022_08 =
-SQ04_0048_0022_09 =
-SQ04_0048_0022_10 =
-SQ04_0048_0022_11 =
-SQ04_0048_0022_12 =
-SQ04_0048_0022_13 =
-SQ04_0048_0022_14 =
-SQ04_0048_0022_15 =
-SQ04_0048_0022_16 =
-SQ04_0048_0022_17 =
-SQ04_0048_0022_18 =
-SQ04_0048_0022_19 =
-SQ04_0048_0022_20 =
-SQ04_0048_0022_22 =
-SQ04_0052_0010 =
-SQ04_0052_0011 =
-SQ04_0052_0012 =
-SQ04_0052_0020 =
-SQ04_0052_0021 =
-SQ04_0052_0022 =
-SQ04_0053_0010 =
-SQ04_0053_0020 =
-SQ04_0054_0010 =
-SQ04_0054_0020 =
-SQ04_0055_0010 =
-SQ04_0056_0010 =
-SQ04_0057_0010 =
-SQ04_0058_0010 =
-SQ04_0058_0010_00 =
-SQ04_0059_0010 =
-SQ04_0059_0020 =
-SQ04_0059_0030 =
-SQ04_0059_0040 =
-SQ04_0060_0010 =
-SQ04_0060_0010_00 =
-SQ04_0061_0010 =
-SQ04_0062_0010 =
-SQ04_0062_0010_00 =
-SQ04_0062_0010_01 =
-SQ04_0062_0020 =
-SQ04_0062_0020_00 =
-SQ04_0062_0040 =
-SQ04_0062_0050 =
-SQ04_0063_0010 =
-SQ04_0063_0010_00 =
-SQ04_0064_0010 =
-SQ04_0064_0020 =
-SQ04_0064_0020_00 =
-SQ04_0064_0020_01 =
-SQ04_0064_0020_02 =
-SQ04_0064_0020_03 =
-SQ04_0064_0020_04 =
-SQ04_0064_0020_05 =
-SQ04_0064_0020_06 =
-SQ04_0064_0020_07 =
-SQ04_0069_0010 =
-SQ04_0069_0010_00 =
-SQ04_0069_0010_01 =
-SQ04_0069_0020 =
-SQ04_0069_0020_00 =
-SQ04_0070_0010 =
-SQ04_0070_0020 =
-SQ04_0070_0030 =
-SQ04_0071_0010 =
-SQ04_0071_0020 =
-SQ04_0072_0010 =
-SQ04_0072_0020 =
-SQ04_0072_0030 =
-SQ04_0073_0010 =
+SQ04_0048_0021_19 = Shh! Vai começar!<Voice=SC_PLYR_SQ04_0048_0021_19_A>|Olha! O Querido vai abrir a boca...!<Voice=SC_PLYR_SQ04_0048_0021_19_B>
+SQ04_0048_0021_20 = Quem diria que ele seria recusado depois disso tudo.|Não sou bom nesse tipo de assunto, é verdade, mas o coração humano é mesmo imprevisível.
+SQ04_0048_0021_21 = Fico curioso para saber por que ela recusou, mas não podemos viver atrás dos amores alheios.|É hora de voltar à nossa verdadeira luta.
+SQ04_0048_0022 = Não dá pra deixar de assistir ao momento da declaração. Depois de envolverem a gente a tal ponto, temos o dever de acompanhar o desfecho.
+SQ04_0048_0022_00 = <color=BLUE><servant_rank></color> fala em tom sério, mas com um sorriso bem animado.||Pelo visto, sem que eu percebesse,|<color=BLUE><servant_rank></color> me arrastou até aqui.<keywait>||Desfecho, dever... São palavras bonitas.<keywait>||Mas será que isso não é pura bisbilhotice...?
+SQ04_0048_0022_01 = Shh! <ruby=Mestre>Meu amo</ruby>, silêncio.|O <color=BLUE>Querido</color> vai abrir a boca...
+SQ04_0048_0022_02 = Cruzes! Ser recusado depois disso tudo...|Dá pra perder até quando a vitória parece garantida.|O amor é uma coisa assustadora, viu?
+SQ04_0048_0022_03 = Fico curiosa pra saber por que a <color=BLUE>Meu Amor</color> recusou, mas, se a gente continuar nisso, a história muda de <ruby=gênero>rumo</ruby>.|Hora de voltar pra nossa verdadeira luta!
+SQ04_0048_0022_04 = Quando abro os olhos, estou dentro do jardim botânico.<keywait>||Diante de mim, um homem e uma mulher, frente a frente, com todo o jeito de quem está a um passo do pedido de casamento.<keywait>||M-Mas o que é isto?!|... <color=BLUE>C-Caster</color>?
+SQ04_0048_0022_05 = Não dá pra deixar de assistir ao momento da declaração. Depois de envolverem a gente a tal ponto, temos o dever de acompanhar o desfecho.
+SQ04_0048_0022_06 = <color=BLUE><servant_rank></color> fala em tom sério, mas com um sorriso bem animado.<keywait>||Pelo visto, sem que eu percebesse,|<color=BLUE><servant_rank></color> me arrastou até aqui.<keywait>||Desfecho, dever... São palavras bonitas.<keywait>||Mas será que isso não é pura bisbilhotice...?
+SQ04_0048_0022_07 = Shh! <ruby=Mestre>Meu amo</ruby>, silêncio.|O <color=BLUE>Querido</color> vai abrir a boca...
+SQ04_0048_0022_08 = Cruzes! Ser recusado depois disso tudo...|Dá pra perder até quando a vitória parece garantida.|O amor é uma coisa assustadora, viu?
+SQ04_0048_0022_09 = Fico curiosa pra saber por que a Meu Amor recusou, mas, se a gente continuar nisso, a história muda de <ruby=gênero>rumo</ruby>.|Hora de voltar pra nossa verdadeira luta!
+SQ04_0048_0022_10 = Quando abro os olhos, estou dentro do jardim botânico.<keywait>||Diante de mim, um homem e uma mulher, frente a frente, com todo o jeito de quem está a um passo do pedido de casamento.<keywait>||M-Mas o que é isto?!|... <color=BLUE>C-Caster</color>?
+SQ04_0048_0022_11 = Não dá pra deixar de assistir ao momento da declaração. Depois de envolverem a gente a tal ponto, temos o dever de acompanhar o desfecho.
+SQ04_0048_0022_12 = <color=BLUE><servant_rank></color> fala em tom sério, mas com um sorriso bem animado.<keywait>||Pelo visto, sem que eu percebesse,|<color=BLUE><servant_rank></color> me arrastou até aqui.<keywait>||Desfecho, dever... São palavras bonitas.<keywait>||Mas será que isso não é pura bisbilhotice...?
+SQ04_0048_0022_13 = Shh! <ruby=Mestre>Meu amo</ruby>, silêncio.|O <color=BLUE>Querido</color> vai abrir a boca...
+SQ04_0048_0022_14 = Cruzes! Ser recusado depois disso tudo...|Dá pra perder até quando a vitória parece garantida.|O amor é uma coisa assustadora, viu?
+SQ04_0048_0022_15 = Fico curiosa pra saber por que a Meu Amor recusou, mas, se a gente continuar nisso, a história muda de <ruby=gênero>rumo</ruby>.|Hora de voltar pra nossa verdadeira luta!
+SQ04_0048_0022_16 = Quando abro os olhos, estou dentro do jardim botânico.<keywait>||Diante de mim, um homem e uma mulher, frente a frente, com todo o jeito de quem está a um passo do pedido de casamento.<keywait>||M-Mas o que é isto?!|... <color=BLUE>C-Caster</color>?
+SQ04_0048_0022_17 = Não dá pra deixar de assistir ao momento da declaração. Depois de envolverem a gente a tal ponto, temos o dever de acompanhar o desfecho.
+SQ04_0048_0022_18 = <color=BLUE><servant_rank></color> fala em tom sério, mas com um sorriso bem animado.<keywait>||Pelo visto, sem que eu percebesse,|<color=BLUE><servant_rank></color> me arrastou até aqui.<keywait>||Desfecho, dever... São palavras bonitas.<keywait>||Mas será que isso não é pura bisbilhotice...?
+SQ04_0048_0022_19 = Shh! <ruby=Mestre>Meu amo</ruby>, silêncio.|O <color=BLUE>Querido</color> vai abrir a boca...
+SQ04_0048_0022_20 = Cruzes! Ser recusado depois disso tudo...|Dá pra perder até quando a vitória parece garantida.|O amor é uma coisa assustadora, viu?
+SQ04_0048_0022_22 = Fico curiosa pra saber por que a Meu Amor recusou, mas, se a gente continuar nisso, a história muda de <ruby=gênero>rumo</ruby>.|Hora de voltar pra nossa verdadeira luta!
+SQ04_0052_0010 = Dar um doce no lugar de um anel... Até eu me surpreendi, mas...
+SQ04_0052_0011 = Nunca imaginei que ele fosse fazer uma rosquinha no lugar do anel de noivado.
+SQ04_0052_0012 = As palavras que <ruby=Mestre>meu amo</ruby> inventou pro pedido de casamento foram lindas demais!
+SQ04_0052_0020 = Também quero provar essa tal rosquinha. Um dia desses, trata de me oferecer uma.
+SQ04_0052_0021 = Mas isso é assunto dos dois. Não cabe a nós dar palpite.
+SQ04_0052_0022 = Se hoje à noite você sussurrasse aquilo no meu ouvido, eu ia adorar... Brincadeirinha!
+SQ04_0053_0010 = Obrigado pelo outro dia.|Graças a você, os preparativos do pedido de casamento estão perfeitos.
+SQ04_0053_0020 = No último dia da quarta rodada, vou pedir a mão dela.|Tenho certeza de que ela vai ficar feliz.
+SQ04_0054_0010 = Foi você que fez a rosquinha com o <color=BLUE>meu querido</color>, não foi?|Ele me contou tudo.
+SQ04_0054_0020 = E foi você, né? Que pensou nas palavras do pedido de casamento também.|Eu já imaginava, mais ou menos.
+SQ04_0055_0010 = Quando ele me disse “case comigo”, levei um sustinho, mas fiquei muito feliz.|A franqueza dele tocou meu coração.
+SQ04_0056_0010 = Quando ele me disse “não diga nada e venha comigo”, achei meio antiquado, mas a força daquela mensagem tocou meu coração.
+SQ04_0057_0010 = “Um encontro encantador no Mundo do Amor”, veja só.|Não achei lá grande coisa como frase.|Mas aquela falta de jeito foi uma gracinha.
+SQ04_0058_0010 = “Me deixe lavar suas calcinhas todos os dias”!! Veja só.|Na hora, pra ser sincera, achei nojento.|Mas depois pensei que isso também era uma forma de amor.
+SQ04_0058_0010_00 = E, acima de tudo, aquela rosquinha de noivado foi maravilhosa...
+SQ04_0059_0010 = Eu nasci numa família muito pobre, sabe?|Quando era criança, o maior banquete pra mim era uma rosquinha.
+SQ04_0059_0020 = Ele deve ter se lembrado dessa história, e por isso me deu uma rosquinha na hora do pedido.
+SQ04_0059_0030 = “Vamos formar uma família maravilhosa, onde dê pra comer rosquinha à vontade...”|Acho que era essa a mensagem.
+SQ04_0059_0040 = Então por que você recusou?<Voice=SC_PLYR_SQ04_0059_0040_A>|E aí? Cadê o Querido?<Voice=SC_PLYR_SQ04_0059_0040_B>
+SQ04_0060_0010 = Recusar era a única escolha.|Nós dois não tínhamos futuro mesmo...
+SQ04_0060_0010_00 = ... O <color=BLUE>meu querido</color>... fui eu que matei.
+SQ04_0061_0010 = ... O <color=BLUE>meu querido</color>... fui eu que matei.
+SQ04_0062_0010 = É lógico, né?|O meu adversário na quarta rodada era o <color=BLUE>meu querido</color>.
+SQ04_0062_0010_00 = Afinal, o que eu podia fazer?|Se eu não matasse, ele é que me matava.|Eu ainda não quero morrer.
+SQ04_0062_0010_01 = No dia da Batalha Decisiva, lá no <ruby=Colosseo>Coliseu</ruby>, ele me disse: “Me mate.”
+SQ04_0062_0020 = Essa era a intenção do <color=BLUE>meu querido</color> desde o começo.|Acho que foi por isso que ele me pediu em casamento antes do dia da Batalha Decisiva.
+SQ04_0062_0020_00 = Naquela hora, pra ser sincera, eu pensei:|... que homem mais egoísta.
+SQ04_0062_0040 = Aai, ai.|Mas, por culpa do <color=BLUE>meu querido</color>, agora é que eu não posso mais perder esta guerra de jeito nenhum.
+SQ04_0062_0050 = Eu vou vencer a Guerra do Santo Graal, custe o que custar.|E aí vou pedir ao Santo Graal que me deixe ver o <color=BLUE>meu querido</color> mais uma vez.
+SQ04_0063_0010 = Hehehe. Pra sobreviver, eu levantei a mão contra o <color=BLUE>meu querido</color>, que eu tanto amo...
+SQ04_0063_0010_00 = Quem é... o próximo...?|Agora eu consigo matar qualquer um...
+SQ04_0064_0010 = Oh! Ora, ora! Seu adversário da quarta rodada parece ser dos mais difíceis, mas vejo que você está aguentando firme!
+SQ04_0064_0020 = Muito bem, muito bem. Depois de passar por três lutas duras, até esse seu corpo tão franzino deve ter ganhado os devidos músculos...
+SQ04_0064_0020_00 = N-Não ganhou?!|Mas que coisa é esta?!|Você está com algum problema de saúde?!
+SQ04_0064_0020_01 = Não é da sua conta.<Voice=SC_PLYR_SQ04_0064_0020_01_A>|Ganhei um pouquinho, sim.<Voice=SC_PLYR_SQ04_0064_0020_01_B>|<honorific m=Me deixa! f=Me deixa em paz!><Voice=SC_PLYR_SQ04_0064_0020_01_C>
+SQ04_0064_0020_02 = Pois você! Você deveria fazer a versão extrema do <color=RED><ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby></color>, aquele que já fez antes: a Edição MAX!
+SQ04_0064_0020_03 = A carga deste treino é muito maior que a do anterior.|Talvez o seu corpo não aguente e você acabe morrendo, mas...
+SQ04_0064_0020_04 = Se você chegou até aqui, também não passa de um obstáculo para mim, que busco o Santo Graal...
+SQ04_0064_0020_05 = Para ser franco, tudo bem se você morrer no meio do treino!
+SQ04_0064_0020_06 = Opa! Deixe-me esconder essa minha opinião sincera, de fininho, rapidinho...
+SQ04_0064_0020_07 = E então? Quer fazer o meu <color=RED><ruby=Treino intensivo do Max: Edição MAX>Curso Militar Intensivo de Justiça: Versão Extrema</ruby></color>?
+SQ04_0069_0010 = Oh! Eu não esperava menos de você!|Então, mais uma vez, com sua licença...
+SQ04_0069_0010_00 = O Programa Extremo do Max foi instalado!
+SQ04_0069_0010_01 = Instalei um programa de treino no seu <ruby=corpo>músculo</ruby>.|E aceite isto também, por favor!
+SQ04_0069_0020 = É a minha já conhecida Proteeeína especial.|Esta é a versão extrema, à altura de um treino pesado. Não se esqueça de tomar antes da luta!
+SQ04_0069_0020_00 = Como da outra vez, basta ir até o ponto marcado na Arena para o programa ser ativado e o treino começar. Derrote o parceiro de treino <color=RED>durante o período de preparação</color>!
+SQ04_0070_0010 = Hmm?! Isso é verdade?|Jura pela sua Justiça?!
+SQ04_0070_0020 = Mas eu ouço a voz dos seus músculos pedindo um treino pesado. “Ah, queremos ganhar força logo!”
+SQ04_0070_0030 = Estarei esperando aqui.|Se mudar de ideia, volte a falar comigo.
+SQ04_0071_0010 = Ora! O que houve?|Você está com toda a cara de quem quer músculos!
+SQ04_0071_0020 = Por acaso ficou com vontade de fazer o <color=RED><ruby=Treino intensivo do Max: Edição MAX>Curso Militar Intensivo de Justiça: Versão Extrema</ruby></color>?
+SQ04_0072_0010 = E então? Acha que consegue fazer o <ruby=Treino intensivo do Max: Edição MAX>Curso Militar Intensivo de Justiça: Versão Extrema</ruby>?
+SQ04_0072_0020 = Vou deixar o parceiro de treino pronto na Arena.|Para saber o lugar, basta olhar o mapa.
+SQ04_0072_0030 = Vamos, os músculos estão chamando! Derrote o <color=RED>inimigo indicado</color> durante o <ruby=Moratorium>período de preparação</ruby> e depois me avise!
+SQ04_0073_0010 = Um treino para criar músculos, e agora em versão extrema.
 SQ04_0073_0011 =
-SQ04_0073_0012 =
-SQ04_0073_0020 =
-SQ04_0073_0021 =
-SQ04_0073_0022 =
-SQ04_0074_0010 =
-SQ04_0074_0010_00 =
-SQ04_0074_0010_01 =
-SQ04_0074_0010_02 =
-SQ04_0074_0011 =
-SQ04_0074_0011_04 =
+SQ04_0073_0012 = A gente se meteu em outra história esquisita, né? O que é bem a cara do meu amo.
+SQ04_0073_0020 = Espero que desta vez também não aconteça nada...
+SQ04_0073_0021 = Bom, vamos rezar para que ao menos este treino sirva de alguma coisa.
+SQ04_0073_0022 = Mas aquele bombado é bem suspeito, não é? Ele sorri, mas os olhos não...
+SQ04_0074_0010 = Hum. Este parece ser o tal ponto de treino de que falou o <ruby=Max>homem dos músculos</ruby>.|Então aquele inimigo é...
+SQ04_0074_0010_00 = <ruby=Treino intensivo do Max: Edição MAX>CURSO MILITAR INTENSIVO DE JUSTIÇA: VERSÃO EXTREMA</ruby>, PROGRAMA ATIVADO!
+SQ04_0074_0010_01 = DESTA VEZ TAMBÉM VOCÊ CHEGOU AO PONTO MARCADO. VERY GOOD!
+SQ04_0074_0010_02 = ENTÃO, VAMOS COMEÇAR O TREINO AGORA MESMO! <ruby=Are You Ready>TUDO PRONTO</ruby>?
+SQ04_0074_0011 = <honorific m=Mestre f=Mestra>, parece que este é o tal ponto de treino de que o <color=BLUE>Max</color> falou.|Então aquele inimigo é...
+SQ04_0074_0011_04 = Você comandou bem, <honorific m=Mestre f=Mestra>.|Era mais forte que o parceiro de treino anterior, mas não foi páreo para nós.
 SQ04_0074_0011_05 =
-SQ04_0074_0011_06 =
-SQ04_0074_0011_07 =
-SQ04_0074_0012 =
-SQ04_0074_0012_04 =
-SQ04_0074_0012_05 =
-SQ04_0074_0012_06 =
-SQ04_0074_0012_07 =
-SQ04_0074_0020 =
-SQ04_0074_0020_00 =
-SQ04_0074_0020_01 =
-SQ04_0074_0020_02 =
-SQ04_0074_0020_03 =
-SQ04_0074_0020_04 =
-SQ04_0074_0020_05 =
-SQ04_0074_0020_06 =
-SQ04_0074_0020_07 =
-SQ04_0077_0030 =
-SQ04_0077_0030_00 =
-SQ04_0077_0031 =
-SQ04_0077_0032 =
-SQ04_0077_0040 =
-SQ04_0077_0040_00 =
-SQ04_0077_0040_01 =
-SQ04_0077_0040_02 =
-SQ04_0077_0040_03 =
-SQ04_0077_0040_04 =
-SQ04_0077_0040_05 =
-SQ04_0077_0040_06 =
-SQ04_0077_0040_07 =
-SQ04_0077_0040_08 =
-SQ04_0077_0040_09 =
-SQ04_0077_0040_10 =
-SQ04_0077_0040_11 =
-SQ04_0077_0040_12 =
-SQ04_0077_0040_13 =
-SQ04_0077_0040_14 =
-SQ04_0077_0040_14_00 =
-SQ04_0077_0040_15 =
-SQ04_0077_0040_16 =
-SQ04_0077_0041 =
-SQ04_0077_0041_00 =
-SQ04_0077_0041_02 =
-SQ04_0077_0041_03 =
-SQ04_0077_0041_04 =
-SQ04_0077_0041_05 =
-SQ04_0077_0041_06 =
-SQ04_0077_0041_07 =
-SQ04_0077_0041_08 =
-SQ04_0077_0042 =
-SQ04_0077_0042_00 =
-SQ04_0077_0042_02 =
-SQ04_0077_0042_03 =
-SQ04_0077_0042_04 =
-SQ04_0077_0042_05 =
-SQ04_0077_0042_06 =
-SQ04_0077_0042_07 =
-SQ04_0077_0042_08 =
-SQ04_0079_0060 =
-SQ04_0079_0060_00 =
-SQ04_0079_0060_01 =
-SQ04_0079_0060_02 =
-SQ04_0079_0060_02_00 =
-SQ04_0079_0060_02_01 =
-SQ04_0079_0060_02_04 =
-SQ04_0079_0060_02_05 =
-SQ04_0081_0020 =
-SQ04_0081_0020_02 =
-SQ04_0081_0020_03 =
-SQ04_0081_0030 =
-SQ04_0081_0031 =
-SQ04_0081_0032 =
-SQ04_0081_0040 =
-SQ04_0081_0040_00 =
-SQ04_0081_0040_00_00 =
-SQ04_0081_0040_01 =
-SQ04_0081_0041 =
-SQ04_0081_0041_00 =
+SQ04_0074_0011_06 = Também tenho lá minhas ideias sobre justiça, mas quem vive repetindo “Justiça, Justiça” daquele jeito me parece um tanto suspeito.
+SQ04_0074_0011_07 = <color=BLUE><servant_rank></color> murmura, inclinando a cabeça.<keywait>||É como ele diz. Há mesmo algo de suspeito no senso de justiça tão escancarado de <color=BLUE>Max</color>.<keywait>||Se bem me lembro, ele já falou alguma coisa sobre suas “convicções”, mas...
+SQ04_0074_0012 = <ruby=Mestre>Meu amo</ruby>, parece que aqui é o tal ponto de treino que o bombado falou.|Então aquele inimigo ali é...
+SQ04_0074_0012_04 = Que bela direção, <ruby=Mestre>meu amo</ruby>!|Era mais durinho que o parceiro de treino anterior, mas a gente derrubou direitinho!
+SQ04_0074_0012_05 = ... A propósito, tem uma coisa que já tá na hora de perguntar: o que você acha daquele bombado?
+SQ04_0074_0012_06 = Um sorriso que parece colado na cara, obsessão por músculos, “Justiça” pra cá e pra lá, na marra...|Pra mim, é suspeito de todos os ângulos.
+SQ04_0074_0012_07 = <color=BLUE><servant_rank></color> murmura, inclinando a cabeça.<keywait>||A obsessão por músculos, tudo bem, mas há mesmo algo de suspeito no senso de justiça tão escancarado de <color=BLUE>Max</color>.<keywait>||Se bem me lembro, ele já falou alguma coisa sobre suas “convicções”, mas...
+SQ04_0074_0020 = Justiça!<Voice=SC_PLYR_SQ04_0074_0020_A>|... Espera aí!<Voice=SC_PLYR_SQ04_0074_0020_B>
+SQ04_0074_0020_00 = <ruby=GOOD>MUITO BEM</ruby>! ENTÃO, VAMOS COM TODA A GARRA!
+SQ04_0074_0020_01 = OH! OK. QUANDO TERMINAR OS PREPARATIVOS, VOLTE AQUI!
+SQ04_0074_0020_02 = <ruby=Welcome Back>QUE BOM TER VOCÊ DE VOLTA</ruby>! <ruby=Treino intensivo do Max>CURSO MILITAR INTENSIVO DE JUSTIÇA</ruby>, <ruby=Are You Ready>TUDO PRONTO</ruby>?
+SQ04_0074_0020_03 = Justiça!<Voice=SC_PLYR_SQ04_0074_0020_03_A>|... Espera aí!<Voice=SC_PLYR_SQ04_0074_0020_03_B>
+SQ04_0074_0020_04 = Hum. Era mais duro que o parceiro de treino anterior, mas não foi páreo para nós.
+SQ04_0074_0020_05 = <ruby=Treino intensivo do Max>Curso Militar Intensivo de Justiça</ruby>...|Maestro, aproveito a ocasião para te perguntar: o que pensas daquele homem dos músculos?
+SQ04_0074_0020_06 = Aquele sorriso que parece colado no rosto, a obsessão por músculos, o hábito de repetir “Justiça, Justiça”...|Para mim, é suspeito por onde quer que se olhe.
+SQ04_0074_0020_07 = <color=BLUE><servant_rank></color> murmura, inclinando a cabeça.<keywait>||A obsessão por músculos, tudo bem, mas há mesmo algo de suspeito no senso de justiça tão escancarado de <color=BLUE>Max</color>.<keywait>||Se bem me lembro, ele já falou alguma coisa sobre suas “convicções”, mas...
+SQ04_0077_0030 = O-O que é isso?!|Que bando de coisas redondas é aquele?!|Será... mais uma investida do inimigo?!
+SQ04_0077_0030_00 = HAHAHA! EU JÁ NÃO TINHA AVISADO? NO CAMPO DE BATALHA, UM DESCUIDO CUSTA A VIDA!
+SQ04_0077_0031 = Hum?!|Que bando é aquele?|Será... mais uma investida do inimigo?!
+SQ04_0077_0032 = Eita!|Q-Q-Quem é essa turma toda?!|Será... tipo mais uma investida do inimigo?!
+SQ04_0077_0040 = E-Estamos cercados.|... Aí vêm eles, <ruby=Mestre>Maestro</ruby>!!
+SQ04_0077_0040_00 = Pensando bem, no treino anterior também sofremos uma segunda investida do inimigo.|Ora essa! Que treino mais insolente!
+SQ04_0077_0040_01 = PREPAREI PARCEIROS DE TREINO QUE DÁ GOSTO DE SOCAR!
+SQ04_0077_0040_02 = Mas como?!|Derrotamos um atrás do outro, e vêm sempre mais!
+SQ04_0077_0040_03 = Assim não chegaremos a lugar nenhum.|Se continuar deste jeito...
+SQ04_0077_0040_04 = O que está acontecendo?!|Os reforços do inimigo não dão sinal de parar!
+SQ04_0077_0040_05 = Maestro, eu já me cansei.|Recuemos por ora e avaliemos a situação...!
+SQ04_0077_0040_06 = Ao ouvir <color=BLUE><servant_rank></color>, saio da luta por um momento.<keywait>||Por mais que derrotemos, os inimigos continuam surgindo. E os que restaram, mesmo agora que saímos da luta, seguem com a mira em nós.<keywait>||Por mais pesado que seja o treino, isto já é...
+SQ04_0077_0040_07 = Ao nos fazer o pedido, aquele homem disse: “Você não passa de um obstáculo no caminho do Santo Graal. Tudo bem se morrer no meio do treino.”
+SQ04_0077_0040_08 = Sinto uma clara intenção de matar nos movimentos do inimigo.|Desta vez, não há dúvida: caímos na armadilha do homem dos músculos!
+SQ04_0077_0040_09 = Se agora ainda chegarem mais reforços do inimigo, nós...
+SQ04_0077_0040_10 = Hahaha! Já se rendeu por tão pouco?!|Eu bem que avisei!
+SQ04_0077_0040_11 = Eu já tinha dito a você, não tinha?|Que a carga é tão alta que você podia morrer!
+SQ04_0077_0040_12 = Aceitar um treino destes é otimismo demais! Mas que tolice a sua!
+SQ04_0077_0040_13 = De repente, surge um inimigo cheio de músculos. A voz que sai dele é, sem dúvida, a de <color=BLUE>Max</color>.<keywait>||Será que... são os reforços do inimigo que <color=BLUE><servant_rank></color> temia?<keywait>||Então desta vez <color=BLUE>Max</color> quer mesmo a nossa vida...?!
+SQ04_0077_0040_14 = Hahahahaha!|Brincadeirinha!
+SQ04_0077_0040_14_00 = Foi só uma espirituosa piada MAX!|Levou um susto?
+SQ04_0077_0040_15 = Houve um pequeno erro, mas, agora que eu cheguei, pode ficar tranquilo.|Só vou pegar um pouquinho da sua <ruby=recursos>força</ruby> e...
+SQ04_0077_0040_16 = Hnnnnnnnnnng!|JUSTIÇAAAAAAAAAAA!!!!
+SQ04_0077_0041 = Estamos cercados.|... Aí vêm eles, <honorific m=Mestre f=Mestra>!!
+SQ04_0077_0041_00 = Pensando bem, no treino anterior também sofremos uma segunda investida do inimigo.|Ora, ora. Que treino mais trabalhoso.
+SQ04_0077_0041_02 = Tsc. Derrubamos um atrás do outro, e vêm sempre mais.
+SQ04_0077_0041_03 = Ei, ei. Não vai me dizer que isso é a tal multiplicação infinita.|Se continuar assim...
+SQ04_0077_0041_04 = Mais outro?|Mesmo que a luta continue, não vejo fim para isso.
+SQ04_0077_0041_05 = <honorific m=Mestre f=Mestra>, vamos recuar por ora e nos reorganizar.
+SQ04_0077_0041_06 = É. Ao fazer o pedido, aquele homem disse: “Você não passa de um obstáculo no caminho do Santo Graal. Tudo bem se morrer no meio do treino.”
+SQ04_0077_0041_07 = Sinto uma clara intenção de matar nos movimentos do inimigo.|Desta vez... talvez tenhamos caído na armadilha daquele homem.
+SQ04_0077_0041_08 = Se agora ainda chegarem mais reforços do inimigo, isso pode ser fatal...
+SQ04_0077_0042 = Aaai, cercaram a gente!|... <ruby=Mestre>Meu amo</ruby>, aí vêm eles!
+SQ04_0077_0042_00 = Agora que me lembrei, no treino anterior também teve uma segunda investida do inimigo, né?|Francamente! Que treino mais cheio de rodeios!
+SQ04_0077_0042_02 = Grrr... A gente derruba um atrás do outro, e vêm sempre mais.|Assim não dá pra chegar a lugar nenhum.
+SQ04_0077_0042_03 = Podem ser só um bando de zés-ninguém, mas, atacando sem parar desse jeito...
+SQ04_0077_0042_04 = De novo, de novo e de novo, mais inimigos!|Será que isso vai continuar pra sempre?
+SQ04_0077_0042_05 = Desse jeito, não dá pra ver o fim disso.|<ruby=Mestre>Meu amo</ruby>, vamos recuar por enquanto!
+SQ04_0077_0042_06 = Quando fez o pedido, aquele bombado disse: “Você não passa de um obstáculo no caminho do Santo Graal. Tudo bem se morrer no meio do treino.”
+SQ04_0077_0042_07 = Tô sentindo a vontade de matar que sai daquela turma, e é forte.|Desta vez... acho que a gente caiu na armadilha daquele bombado.
+SQ04_0077_0042_08 = Se agora ainda chegarem mais reforços do inimigo, a coisa pode ficar feia de verdade...
+SQ04_0079_0060 = Com isto, está <ruby=No Problem>tudo certo</ruby>.|Vamos, hora de retomar o treino!
+SQ04_0079_0060_00 = Sinto muitíssimo. Por um erro meu de configuração, aqueles parceiros de treino que dá gosto de socar estavam programados para surgir sem fim.
+SQ04_0079_0060_01 = Já desativei o surgimento infinito.|E agora eu estarei de olho, logo atrás de você.|Pode se dedicar ao treino sem preocupação!
+SQ04_0079_0060_02 = Então! Ao meu comando, vamos ao treino!!
+SQ04_0079_0060_02_00 = OH! Mas o que é isto?!|Eu tinha desativado o surgimento infinito!|Como foram surgir parceiros de treino tão parrudos?!
+SQ04_0079_0060_02_01 = Deixe comigo: vou hackear os movimentos daqueles dois e mantê-los fazendo pose de musculação.|Aproveite a brecha e acabe com eles!
+SQ04_0079_0060_02_04 = M-Mas isto é...! Parece que o <color=RED>modo de autodestruição</color>, que deveria estar desligado, foi acionado!!|É um erro de nível infernal!!
+SQ04_0079_0060_02_05 = Se ele for ativado, os músculos do inimigo explodirão, e você levará um dano gigantesco, daqueles que matam na hora. Derrote-os ainda neste turno, sem falta!
+SQ04_0081_0020 = Com a ajuda de <color=BLUE>Max</color>, conseguimos derrotar os parceiros de treino.<keywait>||Mas o que será que ele pretendia...?
+SQ04_0081_0020_02 = Opa! Parece que cheguei ao meu limite de atividade.|Se eu continuar, meu corpo real vai sofrer morte digital!
+SQ04_0081_0020_03 = Então, eu me despeço! Aceite a recompensa por ter concluído o <ruby=Boot Camp>treino intensivo</ruby>.|Nós nos vemos mais tarde, na igreja!
+SQ04_0081_0030 = Será que ele... veio mesmo só para nos ajudar?|Se for assim... que coisa mais estranha de se fazer.
+SQ04_0081_0031 = Será que ele... veio pura e simplesmente nos ajudar?|Se for assim, que atitude estranha.
+SQ04_0081_0032 = Será que ele... veio simplesmente ajudar a gente?|Se for isso, que jogada mais misteriosa!
+SQ04_0081_0040 = Esta Arena deveria ser um espaço especial, em que só entram os Mestres que se enfrentam e seus Servos...
+SQ04_0081_0040_00 = Para um Servo, vá lá, mas um Mestre que interfere na Arena de fora com certeza também põe a si mesmo em perigo.
+SQ04_0081_0040_00_00 = Ele deve ter controlado os inimigos da Arena a distância, por meio do programa que instalou em ti, mas...
+SQ04_0081_0040_01 = Será que o homem dos músculos correu tamanho perigo só para nos ajudar?
+SQ04_0081_0041 = Esta Arena é um espaço fechado, em que só entram os Mestres que se enfrentam e seus Servos.
+SQ04_0081_0041_00 = Para um Servo, vá lá, mas um Mestre que interfere na Arena de fora também põe a si mesmo em perigo.
 SQ04_0081_0041_00_00 =
-SQ04_0081_0041_01 =
-SQ04_0081_0042 =
-SQ04_0081_0042_00 =
-SQ04_0081_0042_00_00 =
-SQ04_0081_0042_01 =
-SQ04_0081_0050 =
-SQ04_0081_0060 =
-SQ04_0081_0070 =
-SQ04_0081_0070_00 =
-SQ04_0081_0070_01 =
-SQ04_0081_0070_01_00 =
-SQ04_0081_0070_01_01 =
-SQ04_0081_0070_02 =
-SQ04_0081_0071 =
-SQ04_0081_0071_00 =
-SQ04_0081_0071_01 =
-SQ04_0081_0071_02 =
-SQ04_0081_0071_03 =
-SQ04_0081_0072 =
-SQ04_0081_0072_00 =
-SQ04_0081_0072_01 =
-SQ04_0081_0072_02 =
-SQ04_0081_0072_03 =
-SQ04_0082_0010 =
-SQ04_0082_0010_00 =
-SQ04_0082_0011 =
-SQ04_0082_0011_00 =
-SQ04_0082_0012 =
-SQ04_0082_0012_00 =
-SQ04_0083_0010 =
-SQ04_0083_0020 =
-SQ04_0083_0040 =
-SQ04_0083_0050 =
-SQ04_0084_0010 =
-SQ04_0084_0010_00 =
-SQ04_0085_0010 =
-SQ04_0086_0010 =
-SQ04_0086_0010_00 =
-SQ04_0086_0010_01 =
-SQ04_0086_0010_01_00 =
-SQ04_0086_0010_01_01 =
-SQ04_0086_0010_01_02 =
-SQ04_0086_0010_01_03 =
-SQ04_0086_0010_01_04 =
-SQ04_0086_0010_01_05 =
-SQ04_0086_0010_01_06 =
-SQ04_0086_0010_02 =
-SQ04_0086_0010_03 =
-SQ04_0086_0010_04 =
-SQ04_0086_0010_05 =
-SQ04_0087_0010 =
-SQ04_0087_0010_00 =
-SQ04_0087_0010_00_00 =
-SQ04_0087_0010_00_01 =
-SQ04_0088_0010 =
-SQ04_0089_0010 =
-SQ04_0089_0010_00 =
-SQ04_0089_0020 =
-SQ04_0089_0030 =
-SQ04_0089_0040 =
-SQ04_0089_0050 =
-SQ04_0089_0060 =
-SQ04_0089_0060_00 =
-SQ04_0089_0070 =
-SQ04_0089_0090 =
-SQ04_0089_0100 =
-SQ04_0089_0110 =
-SQ04_0089_0120 =
-SQ04_0089_0130 =
-SQ04_0089_0140 =
-SQ04_0089_0150 =
-SQ04_0089_0180 =
-SQ04_0089_0180_00 =
-SQ04_0089_0190 =
-SQ04_0089_0190_00 =
-SQ04_0089_0200 =
-SQ04_0089_0210 =
-SQ04_0089_0220 =
-SQ04_0089_0220_00 =
-SQ04_0089_0230 =
-SQ04_0089_0240 =
-SQ04_0089_0240_00 =
-SQ04_0089_0240_01 =
-SQ04_0090_0010 =
-SQ04_0090_0011 =
-SQ04_0090_0012 =
-SQ04_0090_0020 =
-SQ04_0090_0021 =
-SQ04_0090_0022 =
-SQ04_0091_0010 =
-SQ04_0091_0020 =
-SQ04_0091_0020_00 =
-SQ04_0091_0020_01 =
-SQ04_0091_0020_02 =
-SQ04_0091_0020_03 =
-SQ04_0091_0020_04 =
-SQ04_0091_0020_05 =
-SQ04_0092_0010 =
-SQ04_0092_0020 =
-SQ04_0092_0030 =
+SQ04_0081_0041_01 = Será que aquele homem se deu a todo esse trabalho só para nos ajudar?
+SQ04_0081_0042 = Esta Arena é um espaço fechado, em que só entram os Mestres que se enfrentam e os Servos deles.
+SQ04_0081_0042_00 = Pra um Servo, vá lá, mas um Mestre interferir na Arena pelo lado de fora é danger puro: a própria vida dele corre risco.
+SQ04_0081_0042_00_00 = Aquele bombado deve ter controlado a distância os inimigos <ruby=da Arena>daqui</ruby>, com o programa que instalou no meu amo, mas...
+SQ04_0081_0042_01 = Será que o bombado se deu a todo esse trabalho só pra ajudar a gente?
+SQ04_0081_0050 = Entendo. A dúvida de <color=BLUE><servant_rank></color> faz todo o sentido.<keywait>||De fato, <color=BLUE>Max</color> disse que, se continuasse, seu corpo real sofreria morte digital.<keywait>||Não sei se é verdade o que ele contou sobre o erro na configuração do treino, mas...
+SQ04_0081_0060 = Como o próprio <color=BLUE>Max</color> falou, nós dois buscamos o Santo Graal. Se eu morresse aqui, para ele seria motivo de festa.<keywait>||Para começar, <color=BLUE>Max</color> não ganha nada em nos ajudar.<keywait>||Então por que ele fez aquilo, a ponto de arriscar a própria vida...?
+SQ04_0081_0070 = Umu. E há mais.|A verdade é que algo me intriga há tempos...
+SQ04_0081_0070_00 = Por que um homem com tamanha obsessão por músculos é hacker?
+SQ04_0081_0070_01 = A julgar pelos gostos dele, ser soldado, ir ao campo de batalha e lutar cara a cara com o inimigo combinaria mais. Não te parece?
+SQ04_0081_0070_01_00 = É verdade...<Voice=SC_PLYR_SQ04_0081_0070_01_00_A>|Vai ver é um hacker braçal.<Voice=SC_PLYR_SQ04_0081_0070_01_00_B>|Jus... tiça...<Voice=SC_PLYR_SQ04_0081_0070_01_00_C>
+SQ04_0081_0070_01_01 = Hum.|Também pode ser isso, é claro, mas...
+SQ04_0081_0070_02 = Muito bem, aproveitemos a ocasião.|Assim que voltarmos à base, vamos ter outra conversa com o homem dos músculos.
+SQ04_0081_0071 = E tem mais uma coisa.|Na verdade, é uma dúvida que tenho há tempos...
+SQ04_0081_0071_00 = Por que um homem com tamanha obsessão por músculos é hacker?
+SQ04_0081_0071_01 = A julgar pelos gostos dele, ser soldado, ir ao campo de batalha e lutar cara a cara com o inimigo combinaria mais. Não acha?
+SQ04_0081_0071_02 = É verdade.|Claro que também deve haver hackers musculosos.|Aquele homem pode ser só um deles, mas...
+SQ04_0081_0071_03 = É uma boa oportunidade.|Assim que voltarmos à igreja, vamos conversar com calma com aquele homem.
+SQ04_0081_0072 = E, já que tocamos no assunto, tem mais uma coisinha que me intriga faz tempo...
+SQ04_0081_0072_00 = Por que será que um homem com tanta obsessão por músculos resolveu ser logo hacker?
+SQ04_0081_0072_01 = Pelos gostos daquele bombado, ser soldado, ir pro campo de batalha e lutar cara a cara com o inimigo combina bem mais. Não acha?
+SQ04_0081_0072_02 = É verdade.|Claro que não tem nada de estranho em existir um hacker todo musculoso, mas...
+SQ04_0081_0072_03 = Talvez este seja um bom momento.|Assim que a gente voltar pra igreja, vamos conversar com calma com aquele bombado!
+SQ04_0082_0010 = Justiça, músculos... Aquelas falas e atitudes estranhas vinham me confundindo, mas...
+SQ04_0082_0010_00 = Ora essa, é um homem cheio de mistérios.
+SQ04_0082_0011 = Um hacker misterioso, obcecado por justiça e músculos.
+SQ04_0082_0011_00 = Também tenho certa curiosidade em saber qual é o objetivo daquele homem...
+SQ04_0082_0012 = É “Justiça” pra cá, “Justiça” pra lá...|Que homem mais misterioso, viu?
+SQ04_0082_0012_00 = Que tal a gente contar quantas vezes ele vai dizer “Justiça” daqui pra frente?
+SQ04_0083_0010 = Justiça! Você concluiu o <ruby=Treino intensivo do Max: Edição MAX>Curso Militar Intensivo de Justiça: Versão Extrema</ruby>! Magnífico!!
+SQ04_0083_0020 = Peço mil desculpas por ter errado na configuração da carga do treino.|O mais importante é que você está bem!
+SQ04_0083_0040 = ... Hum?|Você está com cara de quem não se convenceu. Ficou com alguma dúvida?
+SQ04_0083_0050 = Por que errou na configuração?<Voice=SC_PLYR_SQ04_0083_0050_A>|Por que foi nos ajudar?<Voice=SC_PLYR_SQ04_0083_0050_B>|Não foi de propósito, na verdade?<Voice=SC_PLYR_SQ04_0083_0050_C>
+SQ04_0084_0010 = É que ficou na configuração do modo infernal, que é o que eu costumo fazer.|Foi um alívio do fundo do coração ver que você está bem.
+SQ04_0084_0010_00 = Afinal, se você tivesse caído lá, as minhas convicções ficariam manchadas.
+SQ04_0085_0010 = Por que fui ajudar? Ora, é claro!|Se você tivesse caído lá, as minhas convicções ficariam manchadas.
+SQ04_0086_0010 = Hmmm?! Será possível?|Você! Estava achando que eu tinha armado uma cilada para matar você?
+SQ04_0086_0010_00 = Uma coisa dessas é impossível!!|A minha Justiça não permite!!|O que você pensa que é a minha Justiça?!!!
+SQ04_0086_0010_01 = O berro de <color=BLUE>Max</color> ecoa pelo hall de entrada.<keywait>||Nunca pensei que <color=BLUE>Max</color>, sempre tão afável, fosse se exaltar a esse ponto...
+SQ04_0086_0010_01_00 = Ser fiel à Justiça: essa é a minha convicção.|Se eu agisse contra ela, não poderia mais ser quem sou!!
+SQ04_0086_0010_01_01 = Se for o caso, peço perdão com a minha vida!|Se quiser, faço um harakiri à moda oriental!|Assim você acredita que não é mentira?
+SQ04_0086_0010_01_02 = Eu acredito, então para com isso!<Voice=SC_PLYR_SQ04_0086_0010_01_02_A>|C-C-Calma, antes de mais nada!<Voice=SC_PLYR_SQ04_0086_0010_01_02_B>|Então mostra pra mim...<Voice=SC_PLYR_SQ04_0086_0010_01_02_C>
+SQ04_0086_0010_01_03 = Entendido! Então, vamos a um harakiri cheio de dignidade.|Você poderia me fazer o tal “kaishaku” e dar o golpe final?
+SQ04_0086_0010_01_04 = Era brincadeira!<Voice=SC_PLYR_SQ04_0086_0010_01_04_A>|Não precisa chegar a esse ponto!<Voice=SC_PLYR_SQ04_0086_0010_01_04_B>|Desta vez, deixo passar.<Voice=SC_PLYR_SQ04_0086_0010_01_04_C>
+SQ04_0086_0010_01_05 = Justiça!|Aceito a sua clemência com gratidão.|Afinal, eu não posso morrer aqui!
+SQ04_0086_0010_01_06 = Dito isso, <color=BLUE>Max</color> passa a mão no peito largo, aliviado.<keywait>||É esquisito vê-lo repetir “Justiça, Justiça”, mas suas palavras devem ser sinceras.<keywait>||Seja qual for o seu jeito, pelo visto ele defende a Justiça a sério, como uma convicção inabalável.
+SQ04_0086_0010_02 = <color=BLUE>Max</color> dá uma importância enorme à Justiça.<keywait>||Ele já disse que quer devolver à sua pátria, que um dia teve a hegemonia do mundo, o antigo poder, e restaurar a ordem com a Justiça dela.<keywait>||Ele diz que foi enviado como agente da pátria. Se conquistar o Santo Graal, o que será que vai pedir?
+SQ04_0086_0010_03 = Hum.|O que vou pedir ao Santo Graal?
+SQ04_0086_0010_04 = Hehehe, não creio que você saiba, mas tente adivinhar.|Qual acha que é o meu desejo ao Santo Graal?
+SQ04_0086_0010_05 = O ressurgimento da pátria.<Voice=SC_PLYR_SQ04_0086_0010_05_A>|O fim da Plutocracia da Europa Ocidental.<Voice=SC_PLYR_SQ04_0086_0010_05_B>|Músculos ainda mais poderosos.<Voice=SC_PLYR_SQ04_0086_0010_05_C>|Virar presidente da pátria.<Voice=SC_PLYR_SQ04_0086_0010_05_D>|Ter um corpo saudável.<Voice=SC_PLYR_SQ04_0086_0010_05_E>
+SQ04_0087_0010 = Hmm, resposta errada.|Você passou perto, mas o meu desejo não é esse tipo de coisa.
+SQ04_0087_0010_00 = Eu, presidente? Só pode ser piada!|Chegar à presidência por meio do Santo Graal iria contra a Justiça do meu país!
+SQ04_0087_0010_00_00 = Isso eu não pediria ao Santo Graal.|A Plutocracia da Europa Ocidental, a minha pátria vai derrubar com as próprias forças!
+SQ04_0087_0010_00_01 = O quê?! Músculos obtidos com o poder do Santo Graal não têm valor nenhum.|Músculo só vale se vier do treino!
+SQ04_0088_0010 = Oh! Resposta certa!|Por onde quer que se olhe, aqui eu sou a saúde em pessoa. Como foi que você adivinhou?!
+SQ04_0089_0010 = Muito bem. Isto é <ruby=Top Secret>assunto confidencial</ruby>, mas vou lhe contar, como desculpa pelo erro na configuração.|O meu desejo ao Santo Graal é...
+SQ04_0089_0010_00 = ... recuperar os quatro membros que perdi na guerra e voltar ao campo de batalha.
+SQ04_0089_0020 = ... Os quatro membros?<keywait>||<color=BLUE>Max</color> conta isso com um sorriso de orelha a orelha, mas não consigo captar o que ele quer dizer.<keywait>||Recuperar os quatro membros? Os membros de que ele fala são...
+SQ04_0089_0030 = Os braços e as pernas, é claro.|No mundo real, não tenho nenhum deles.|Esta aparência é só a minha <ruby=avatar>forma ideal</ruby>.
+SQ04_0089_0040 = Há dez anos, num conflito em que lutei, perdi os dois braços e as duas pernas.|Meu corpo nunca mais poderia pisar num campo de batalha.
+SQ04_0089_0050 = Era o meu primeiro dia no campo de batalha.|Depois de treinar e treinar sem parar, enfim! Finalmente! Quando achei que tinha chegado lá...
+SQ04_0089_0060 = ... a artilharia inimiga me atingiu e, quando dei por mim, estava deitado numa cama de hospital.|Como uma <ruby=Caterpillar>lagarta</ruby> de membros arrancados.
+SQ04_0089_0060_00 = Você consegue entender?! O desespero de perder os meios no instante em que finalmente achei que ia fazer Justiça no campo de batalha!!
+SQ04_0089_0070 = O brado de <color=BLUE>Max</color> me deixa sem palavras.<keywait>||Por que <color=BLUE>Max</color>, que só fala em músculos, não é um soldado que usa o corpo no campo de batalha, e sim um hacker, alguém que fica nos bastidores?<keywait>||Talvez seja porque...
+SQ04_0089_0090 = Era o único caminho que me restava.|Sem os quatro membros, só pude servir na retaguarda, numa unidade do <ruby=Cyber Command>comando unificado de combate digital</ruby>!
+SQ04_0089_0100 = Mas foi lá que eu soube do Santo Graal, e aí pensei...
+SQ04_0089_0110 = ... que, se recuperasse os quatro membros, desta vez poderia fazer Justiça com as minhas próprias mãos e pernas e ser fiel às minhas convicções!
+SQ04_0089_0120 = <color=BLUE>Max</color> diz que quer recuperar os quatro membros para fazer Justiça com as próprias mãos.<keywait>||Mas será essa a vontade da pátria que o enviou à Guerra do Santo Graal?<keywait>||Pelo que ele conta, esse desejo é dele, um desejo...
+SQ04_0089_0130 = Isso mesmo. É um desejo pessoal.|É diferente da missão que o presidente deu a nós, agentes.
+SQ04_0089_0140 = O presidente disse: “Com o poder do Santo Graal, façam ressurgir a força da nossa Justiça.”|Mas...!!
+SQ04_0089_0150 = Está errado! Completamente errado!!|Uma Justiça feita com um poder dado por outra pessoa não é a verdadeira Justiça!!
+SQ04_0089_0180 = A voz de <color=BLUE>Max</color> transborda de uma raiva intensa.<keywait>||Mesmo que ele recupere o corpo e volte ao campo de batalha,|tenho minhas dúvidas de que consiga, sozinho, fazer a Justiça de que fala...<keywait>||Mas, diante do olhar sério e franco de <color=BLUE>Max</color>, não tenho coragem de dizer isso em voz alta.
+SQ04_0089_0180_00 = Só que...<keywait>||Mesmo que ele peça ao Santo Graal e recupere os braços e as pernas, se voltar ao perigo do campo de batalha, pode acabar passando pela mesma coisa.<keywait>||Ele não tem medo, simplesmente? Para ele, está mesmo bem assim?
+SQ04_0089_0190 = OH, <ruby=My Justice Friend>camarada da minha Justiça</ruby>!|Que pergunta mais tola.
+SQ04_0089_0190_00 = Escute bem: no mundo, há pessoas que querem lutar e pessoas que não querem.|Eu, é claro, sou do primeiro tipo...
+SQ04_0089_0200 = Para quem quer lutar, a maior das infelicidades não é, de forma alguma, a morte.|É não poder lutar.
+SQ04_0089_0210 = Eu não vivo para morrer.|Quero morrer para viver.|Essa é a minha convicção.
+SQ04_0089_0220 = Brincadeirinha!|Tudo o que eu disse agora era mentira, era uma <ruby=Justice Joke>Justiça de mentira</ruby>!|Você acreditou?
+SQ04_0089_0220_00 = E, com essa minha historinha espirituosa, está concluído o <ruby=Treino intensivo do Max: Edição MAX>Curso Militar Intensivo de Justiça: Versão Extrema</ruby>. Aceite a sua recompensa!
+SQ04_0089_0230 = Ah, sim! A Proteeeína Extrema que dei a você desta vez também está à venda na loja, graças à minha insistência.|Compre para acompanhar você nas lutas!
+SQ04_0089_0240 = Então! Aproveite os frutos do treino e vença esta rodada também.|Nós nos vemos de novo na próxima, a quinta!
+SQ04_0089_0240_00 = Eu, é claro, também vou vencer esta rodada, com toda a certeza.|... Afinal, não é o que dizem desde sempre?
+SQ04_0089_0240_01 = A Justiça sempre vence!
+SQ04_0090_0010 = Sem braços nem pernas... Ele disse que era piada, mas...
+SQ04_0090_0011 = “A Justiça sempre vence”, é? Como seria bom se fosse assim.
+SQ04_0090_0012 = “A maior das infelicidades não é a morte, é não poder lutar”, né...
+SQ04_0090_0020 = A aparência que ele tem aqui é apenas provisória. Não há como saber o que é verdade.
+SQ04_0090_0021 = Quem fala de justiça muitas vezes é o próprio mal. Bom, não digo que seja o caso dele.
+SQ04_0090_0022 = Bom, acho que até entendo o que ele sente. Se bem que uma luta que nunca acaba também é uma infelicidade, claro.
+SQ04_0091_0010 = Mas olhe, perceber que você estava em apuros na Arena e ir ajudar me deu um trabalhão!
+SQ04_0091_0020 = Na verdade, entrar na Arena de outros participantes é a mais difícil das dificuldades. Com a minha habilidade de hacker, foi impossível.
+SQ04_0091_0020_00 = Por isso, hackeei a partir da igreja um inimigo que estava dentro da Arena e o controlei para ajudar você.
+SQ04_0091_0020_01 = Aliás, todos os parceiros de treino até agora também foram providenciados pelo mesmo método...
+SQ04_0091_0020_02 = Seja no <ruby=aqui>mundo virtual</ruby>, seja no mundo real, como comandante remoto, eu sou um hacker de classe SSS!
+SQ04_0091_0020_03 = Hehehe, é natural que eu seja tão competente como comandante remoto, não acha?
+SQ04_0091_0020_04 = Afinal, sem os quatro membros, sou profissional em comandar soldados e fazê-los lutar de fora do campo de batalha!
+SQ04_0091_0020_05 = Opa! Essa história de não ter os quatro membros era só uma <ruby=Justice Joke>Justiça de mentira</ruby>, não era?|Esqueça o que eu disse agora!
+SQ04_0092_0010 = Boas-vindas à loja! E então?|Tem sentido os músculos se contorcerem ultimamente?
+SQ04_0092_0020 = É que, outro dia, aquele Mestre todo musculoso apareceu de novo e me obrigou a encomendar uma bebida suspeita.
+SQ04_0092_0030 = De novo, parecia ruim demais, então joguei metade fora e completei com um saborizante.|Se quiser, experimente!
