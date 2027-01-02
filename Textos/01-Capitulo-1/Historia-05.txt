@@ -215,7 +215,7 @@ EVENT_01_05_35_0012 = Humm, não acho que dê pra usar agora.|Meu Fantasma Nobre
 EVENT_01_05_36_0010 = Bem, esquece meu Fantasma Nobre por ora.|Hei de usá-lo quando chegar a hora.
 EVENT_01_05_36_0011 = Bem, não adianta falar de uma arma que ainda não dá pra usar. Mais importante que isso...
 EVENT_01_05_36_0012 = Quando você ficar mais forte, <ruby=Mestre>meu amo</ruby>,|vou estrear meu Fantasma Nobre com todo o estrondo!|Então...
-EVENT_01_05_36_0020 = O Fantasma Nobre é o símbolo do Espírito Heroico.|Por isso, pode ser uma pista decisiva|pra descobrir o Nome Verdadeiro.
+EVENT_01_05_36_0020 = O Fantasma Nobre é o símbolo do Espírito Heroico.|Por isso, pode ser uma pista decisiva|para descobrir o Nome Verdadeiro.
 EVENT_01_05_36_0021 = Pense no Fantasma Nobre que a inimiga acabou de usar.|O Fantasma Nobre simboliza o Servo,|então pode revelar seu Nome Verdadeiro.
 EVENT_01_05_36_0022 = Vamos pensar no Fantasma Nobre da inimiga.|É o símbolo de um Servo.|Então deve dar uma pista sobre o Nome Verdadeiro dela.
 EVENT_01_05_36_0030 = Maestro, viste bem o que ela invocou|para nos atacar com seu Fantasma Nobre?

@@ -19,6 +19,6 @@ CV_00_2004_0012 = Muito bem, <ruby=Mestre>meu amo</ruby>, daqui pra frente...
 CV_00_2004_0020 = No ataque ou na defesa, faze-me soar como bem entenderes.
 CV_00_2004_0021 = No ataque ou na defesa, dê as ordens que quiser.
 CV_00_2004_0022 = Pode me mandar atacar ou defender à vontade!
-CV_00_2100_0010 = Que batalha esplêndida!|Pode se encantar comigo, sabia?
+CV_00_2100_0010 = Que batalha magnífica!|Podes te encantar comigo, sabias?
 CV_00_2100_0011 = Hum. Para uma primeira batalha, foi um belo desempenho.
 CV_00_2100_0012 = Conseguimos! Uma vitória à altura da nossa estreia como dupla!

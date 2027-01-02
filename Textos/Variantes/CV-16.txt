@@ -1,4 +1,4 @@
-CV_16_0001_0010 = Meu arqui-inimigo, empunhe sua lança.
+CV_16_0001_0010 = Meu arqui-inimigo, empunha tua lança.
 CV_16_0001_0011 = Heh, então é aqui que termina essa velha rixa, hein?
 CV_16_0001_0012 = Já que a dona não faz, eu mesma vou dar uma lição nesse vira-lata malcriado!
 CV_16_0001_0020 = Ora, uma tirana que entende das coisas! Faz jus ao título de Imperium, hein?
@@ -15,7 +15,7 @@ CV_16_0002_0020 = Mas, como estamos agora, não ficaremos para trás. Vamos, Mae
 CV_16_0002_0021 = Mas hoje podemos dizer o mesmo de nós. Vamos, <honorific m=Mestre f=Mestra>!
 CV_16_0002_0022 = Mas agora a gente consegue acompanhar! Vamos nessa, <ruby=Mestre>meu amo</ruby>!
 CV_16_0002_0110 = Vou manter a pressão até vencer.
-CV_16_0002_0120 = Hum, não será tão fácil. Você bem sabe que não desistimos, certo?
+CV_16_0002_0120 = Hum, não será tão fácil. Bem sabes que não desistimos, certo?
 CV_16_0002_0121 = Heh, não vai ser tão fácil. A gente não desiste assim.
 CV_16_0002_0122 = Não vai ser tão fácil, viu?! Não subestime a nossa teimosia!
 CV_16_0002_0210 = Já que você vai perder aqui mesmo, que tal deixar comigo os PPT que juntou?

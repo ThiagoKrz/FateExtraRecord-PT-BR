@@ -74,7 +74,7 @@ EVENT_01_04_19_0070 = Calma aí.|Eu não gosto desse tipo de selvageria.|Encurra
 EVENT_01_04_19_0080 = Foi pra isso que preparei um presentinho pra você.|O meu <color=RED>Shinji the World</color>!
 EVENT_01_04_19_0090 = Shinji the World?!<Voice=SC_PLYR_EVENT_01_04_19_0090_A>|... Que é isso?<Voice=SC_PLYR_EVENT_01_04_19_0090_B>
 EVENT_01_04_20_0010 = Hunf! Daqui a pouco você vai entender. Vou mostrar o que é diversão de primeira. Espero que vocês dois se divirtam!
-EVENT_01_04_20_0020 = Shinji the World! Mas que péssimo gosto pra dar nomes!|Ainda assim, não lhe falta originalidade... acho eu!
+EVENT_01_04_20_0020 = Shinji the World! Mas que péssimo gosto para dar nomes!|Ainda assim, não lhe falta originalidade... acho eu!
 EVENT_01_04_20_0021 = Shinji the World, hein? Um nome pomposo,|mas é quase certo que daí não vem coisa boa.
 EVENT_01_04_20_0022 = Shinji the World...|O que será que esse menino comeu a vida toda|pra ter uma ideia de nome tão cafona?
 EVENT_01_04_20_0030 = Admiro, acima de tudo, a audácia de anunciar tal nome!|Quem sabe o que nos aguarda daqui em diante?|Avancemos com cautela...!
@@ -213,7 +213,7 @@ EVENT_01_04_57_0010 = Idiota, idiota, idiota! O que é que você tá fazendoooo?
 EVENT_01_04_57_0020 = Esses aí... são mesmo uns tolos, não?
 EVENT_01_04_57_0021 = Hm. Tá mais pra muralha de palhaços do que de Shinjis.
 EVENT_01_04_57_0022 = Ai, ai. Essa gente não aprende, né?
-EVENT_01_04_58_0010 = Achei você, garoto das bombas!
+EVENT_01_04_58_0010 = Aí estás, garoto das bombas!
 EVENT_01_04_58_0011 = Ali. É o garoto das bombas.
 EVENT_01_04_58_0012 = Ali! O Cabeça de Alga em miniatura com as bombas!
 EVENT_01_04_58_0020 = Maestro, conto contigo.
@@ -314,7 +314,7 @@ EVENT_01_04_87_0012 = Sim. Mas, antes de ir pra cama,|vamos fazer uma reunião d
 EVENT_01_04_88_0010 = Hum, entendo. Termina o que tens a fazer|e vem falar comigo de novo.
 EVENT_01_04_88_0011 = Entendo. Então me chame quando for descansar.
 EVENT_01_04_88_0012 = Entendi.|Quando terminar seus afazeres, me chame de novo.
-EVENT_01_04_89_0010 = O que foi, <honorific m=Mestre f=Mestra>?|Vai se recolher por hoje?
+EVENT_01_04_89_0010 = O que foi, <honorific m=Mestre f=Mestra>?|Vamos descansar por hoje?
 EVENT_01_04_89_0010_00 = Descansar.<Voice=SC_PLYR_EVENT_01_04_89_0010_00_A>|Ainda não.<Voice=SC_PLYR_EVENT_01_04_89_0010_00_B>
 EVENT_01_04_89_0011 = O que foi, <honorific m=Mestre f=Mestra>? Vai descansar por hoje?
 EVENT_01_04_89_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Vai descansar por hoje?

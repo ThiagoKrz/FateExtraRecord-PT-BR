@@ -145,7 +145,7 @@ SCENE_00_0200_0100 = <color=BLUE>Touma</color> pisa nos meus dedos sem piedade.<
 SCENE_00_0200_0130 = O céu se afasta.|Meu corpo cai sem parar.<keywait>||Por mais que eu estendesse a mão, já não havia...|nada a que me agarrar.
 SCENE_00_0260_0010 = <Voice=SC_SCENE_00_0260_0010><center>... O que foi isso? Acho que tive um sonho|<center>em que faltava alguma coisa.
 SCENE_00_0260_0020 = Acordei. Aqui é... a enfermaria da escola?<keywait>||O que estou fazendo aqui? Ainda com a cabeça|meio confusa, tento pôr as lembranças em ordem.<page>De repente, uma cena após a outra me vem à cabeça.<page>A escola desmoronando, os bonecos que me atacaram|e a figura misteriosa que veio me salvar...<page>Claro que foi um sonho. É o que faz sentido.|Mas...<keywait>||Essas imagens são reais demais para terem sido só um sonho...
-SCENE_00_0260_0030 = Enfim despertou.
+SCENE_00_0260_0030 = Enfim despertaste.
 SCENE_00_0260_0031 = Ora, ora. Até que enfim acordou.
 SCENE_00_0260_0032 = Bom dia, meu amo!
 SCENE_00_0260_0040 = Francamente, até para a fraqueza há limites.
@@ -159,7 +159,7 @@ SCENE_00_0260_0061 = Se já se recuperou, gostaria de partir logo.
 SCENE_00_0260_0062 = Mas isso é coisa do passado.|O importante aqui é que você está bem!
 SCENE_00_0260_0070 = E então?
 SCENE_00_0260_0072 = Pois bem, chegou a hora de começar a fase principal!
-SCENE_00_0260_0080 = Já se sente bem?
+SCENE_00_0260_0080 = Já te sentes bem?
 SCENE_00_0260_0092 = Mais uma vez, conto com você, <ruby=Mestre>meu amo</ruby>!
 SCENE_00_9010_0010 = Vim atrás das duas musas da escola|e acabei no terraço.<keywait>||É proibido entrar aqui.|A porta estava destrancada, mas não há ninguém à vista.
 SCENE_00_9010_0020 = Que pôr do sol bonito...

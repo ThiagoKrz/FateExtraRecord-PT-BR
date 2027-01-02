@@ -125,7 +125,7 @@ SERVANT_FAV_0003_0110_01 = Qual é o seu Nome Verdadeiro?<Voice=SC_PLYR_SERVANT_
 SERVANT_FAV_0003_0111_00 = Mal acabamos de nos conhecer.|Ele podia ter um pouco mais de consideração ao falar comigo.<keywait>||Muito bem. Pelo bem da minha relação com o <color=BLUE><servant_rank></color> daqui pra frente,|agora eu vou...
 SERVANT_FAV_0003_0111_01 = Não tá sendo antipático demais?<Voice=SC_PLYR_SERVANT_FAV_0003_0111_01_A>|<honorific m=Isso lá é jeito de responder? f=Que atitude é essa? Tá de brincadeira?><Voice=SC_PLYR_SERVANT_FAV_0003_0111_01_B>|... Tá, também vou ficar em silêncio.<Voice=SC_PLYR_SERVANT_FAV_0003_0111_01_C>
 SERVANT_FAV_0003_0111_02 = O <color=BLUE>Archer</color> falou em “alguma intenção”.<keywait>||Será que a escolha de uma escola como palco das preliminares tinha mesmo algum significado?
-SERVANT_FAV_0004_0010 = Hum. Refere-se ao aspecto físico? Ou ao mental? Ou à alma? A resposta muda conforme o aspecto, sabe?
+SERVANT_FAV_0004_0010 = Hum. Tu te referes ao aspecto físico? Ou ao mental? Ou à alma? A resposta muda conforme o aspecto, sabias?
 SERVANT_FAV_0004_0010_00 = ... Aspecto?<Voice=SC_PLYR_SERVANT_FAV_0004_0010_00_A>|Muda como?<Voice=SC_PLYR_SERVANT_FAV_0004_0010_00_B>|Quero os detalhes!<Voice=SC_PLYR_SERVANT_FAV_0004_0010_00_C>
 SERVANT_FAV_0004_0011_00 = Não, não estou falando do significado do cenário,|e sim de quem o preparou.
 SERVANT_FAV_0004_0011_01 = Se foi obra do próprio Santo Graal, deve ter sido mera coincidência. Mas...

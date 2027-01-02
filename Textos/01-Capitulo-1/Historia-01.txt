@@ -342,7 +342,7 @@ EVENT_01_01_55_0031_00 = Hum? Já vai voltar à igreja?
 EVENT_01_01_55_0031_01 = Acabamos de chegar à Arena.|Que tal avançar mais um pouco antes de voltar à igreja?
 EVENT_01_01_55_0031_02 = <honorific m=Mestre f=Mestra>, vai seguir em frente assim mesmo?
 EVENT_01_01_55_0031_03 = Que tal voltar à igreja por hoje e descansar um pouco? Podemos explorar o resto do caminho amanhã.
-EVENT_01_01_55_0040 = Hum? Não me diga que já pretende voltar à base!
+EVENT_01_01_55_0040 = Hum? Não me digas que já pretendes voltar à base!
 EVENT_01_01_55_0040_00 = Mas acabamos de chegar à Arena! Que tal avançar um pouco mais antes de voltar à base?
 EVENT_01_01_55_0040_01 = <honorific m=Mestre f=Mestra>, pretende seguir em frente assim mesmo?
 EVENT_01_01_55_0040_02 = Já perdi a concentração. Que tal voltarmos à base e descansarmos por hoje?

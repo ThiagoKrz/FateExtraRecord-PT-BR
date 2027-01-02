@@ -1,5 +1,5 @@
 CV_17_0001_0010 = Você eu faço questão de matar com as minhas próprias mãos... Vou te levar pro inferno!
-CV_17_0001_0020 = Admiro sua obstinação. Mas aprenda a hora de recuar!
+CV_17_0001_0020 = Tua obstinação é esplêndida. Mas aprende a hora de recuar!
 CV_17_0001_0021 = Dou valor à sua persistência. Mas seu desejo não vai se realizar.
 CV_17_0001_0022 = Que papelão. Ninguém gosta de um assassino grudento, sabia?
 CV_17_0001_0110 = ...Técnica su...
@@ -9,7 +9,7 @@ CV_17_0001_0211 = Admiro a persistência. Mas... já está na hora de acabarmos 
 CV_17_0001_0212 = Já vencemos esse aí uma vez. Pode usar quantas artes proibidas quiser, não vamos perder!
 CV_17_0001_0220 = Gaaaaah! Ainda não! Eu ainda...!!
 CV_17_0002_0010 = <growl>15678</growl>
-CV_17_0002_0020 = Um mestre das artes marciais de tal calibre... Que lástima. Eu mesma porei fim ao seu sofrimento!
+CV_17_0002_0020 = Um mestre das artes marciais de tal calibre... Que lástima. Eu mesma porei fim ao teu sofrimento!
 CV_17_0002_0021 = Um mestre lendário das artes marciais transformado em Berserker, hein? Vai dar trabalho.
 CV_17_0002_0022 = Ai, esse urro continua de arrepiar! Que tal a gente responder à altura? Kon, kon!
 CV_17_0002_0110 = Espectro desavergonhado! Até para se agarrar à vida há limites.

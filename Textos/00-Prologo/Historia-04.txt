@@ -171,7 +171,7 @@ EVENT_00_04_51_0010 = Esta é nossa primeira batalha. Dou-te licença para te de
 EVENT_00_04_51_0011 = Uma boa oportunidade.|Vejamos do que <honorific m=meu Mestre f=minha Mestra> é capaz.
 EVENT_00_04_51_0012 = É a nossa primeira batalha! Seja num encontro,|numa conversa com um pretendente ou no emprego novo,|a primeira impressão é tudo!
 EVENT_00_04_51_0020 = Ora, não te aflijas. Deixa a luta comigo e apenas dá as ordens.|Mesmo que não entendas no começo, logo te acostumarás.
-EVENT_00_04_51_0020_00 = Basta vencer. Por ora, nada mais lhe peço.
+EVENT_00_04_51_0020_00 = Basta vencer. Por ora, nada mais te peço.
 EVENT_00_04_51_0021 = Ora, não precisa se cobrar tanto.|Com <honorific m=um Mestre f=uma Mestra> inexperiente, nem eu posso dar tudo de mim, mas...
 EVENT_00_04_51_0022 = Ah, mas não precisa ficar com os nervos à flor da pele!|<honorific m=Mestre f=Mestra>, por favor, relaxe e me diga como devo lutar.
 EVENT_00_04_51_0030 = Vamos à luta, <color=RED><honorific m=Mestre f=Mestra></color>!
