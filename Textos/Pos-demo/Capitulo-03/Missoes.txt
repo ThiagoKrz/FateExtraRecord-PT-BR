@@ -1,605 +1,605 @@
-SQ03_0013_0010 =
-SQ03_0013_0020 =
-SQ03_0013_0030 =
-SQ03_0014_0010 =
-SQ03_0015_0010 =
-SQ03_0015_0020 =
-SQ03_0016_0010 =
-SQ03_0017_0010 =
-SQ03_0017_0020 =
-SQ03_0018_0010 =
-SQ03_0018_0020 =
-SQ03_0019_0010 =
-SQ03_0019_0020 =
-SQ03_0020_0010 =
-SQ03_0021_0010 =
-SQ03_0022_0010 =
-SQ03_0022_0020 =
-SQ03_0022_0021 =
-SQ03_0022_0022 =
-SQ03_0022_0030 =
-SQ03_0022_0031 =
-SQ03_0022_0032 =
-SQ03_0022_0040 =
-SQ03_0023_0010 =
-SQ03_0023_0011 =
-SQ03_0023_0012 =
-SQ03_0024_0010 =
-SQ03_0024_0011 =
-SQ03_0024_0012 =
-SQ03_0025_0010 =
-SQ03_0025_0011 =
-SQ03_0025_0012 =
-SQ03_0026_0010 =
-SQ03_0026_0011 =
-SQ03_0026_0012 =
-SQ03_0027_0010 =
-SQ03_0027_0020 =
-SQ03_0028_0010 =
-SQ03_0028_0020 =
-SQ03_0029_0010 =
-SQ03_0029_0020 =
-SQ03_0029_0030 =
-SQ03_0029_0040 =
-SQ03_0030_0010 =
-SQ03_0031_0010 =
-SQ03_0032_0010 =
-SQ03_0033_0010 =
-SQ03_0033_0020 =
-SQ03_0034_0010 =
-SQ03_0034_0020 =
-SQ03_0034_0030 =
-SQ03_0035_0010 =
-SQ03_0035_0020 =
-SQ03_0036_0010 =
-SQ03_0037_0010 =
-SQ03_0038_0010 =
-SQ03_0038_0020 =
-SQ03_0038_0020_00 =
-SQ03_0038_0030 =
-SQ03_0038_0040_00 =
-SQ03_0038_0040_01 =
-SQ03_0038_0040_02 =
-SQ03_0038_0040_03 =
-SQ03_0038_0050 =
-SQ03_0039_0010 =
-SQ03_0040_0010 =
-SQ03_0040_0020 =
-SQ03_0041_0010 =
-SQ03_0041_0020 =
-SQ03_0042_0010 =
-SQ03_0042_0020 =
-SQ03_0042_0030 =
-SQ03_0043_0010 =
-SQ03_0043_0011 =
-SQ03_0043_0012 =
-SQ03_0043_0020 =
-SQ03_0043_0021 =
-SQ03_0043_0022 =
-SQ03_0044_0010 =
-SQ03_0044_0020 =
-SQ03_0045_0010 =
-SQ03_0045_0020 =
-SQ03_0045_0040 =
-SQ03_0046_0010 =
-SQ03_0046_0020 =
-SQ03_0046_0040 =
-SQ03_0047_0010 =
-SQ03_0047_0020 =
-SQ03_0047_0020_00 =
-SQ03_0047_0020_01 =
-SQ03_0047_0020_02 =
-SQ03_0047_0020_03 =
-SQ03_0047_0020_04 =
-SQ03_0047_0020_05 =
-SQ03_0047_0020_06 =
-SQ03_0047_0030 =
-SQ03_0047_0040 =
-SQ03_0047_0040_00 =
-SQ03_0047_0040_01 =
-SQ03_0047_0040_02 =
-SQ03_0047_0040_03 =
-SQ03_0047_0040_04 =
-SQ03_0048_0010 =
-SQ03_0048_0011 =
-SQ03_0048_0012 =
-SQ03_0048_0020 =
-SQ03_0048_0021 =
-SQ03_0048_0022 =
-SQ03_0049_0010 =
-SQ03_0049_0020 =
-SQ03_0049_0030 =
-SQ03_0049_0030_00 =
-SQ03_0050_0020 =
-SQ03_0050_0021 =
-SQ03_0050_0022 =
-SQ03_0050_0040 =
-SQ03_0050_0041 =
-SQ03_0050_0042 =
-SQ03_0050_0050 =
-SQ03_0050_0050_00 =
-SQ03_0050_0050_01 =
-SQ03_0050_0050_02 =
-SQ03_0050_0051 =
-SQ03_0050_0051_00 =
-SQ03_0050_0051_01 =
-SQ03_0050_0051_02 =
-SQ03_0050_0052 =
-SQ03_0050_0052_00 =
-SQ03_0050_0052_01 =
-SQ03_0050_0052_02 =
-SQ03_0052_0010 =
-SQ03_0052_0010_00 =
-SQ03_0052_0010_01 =
-SQ03_0052_0011 =
-SQ03_0052_0011_00 =
-SQ03_0052_0011_01 =
-SQ03_0052_0012 =
-SQ03_0052_0012_00 =
-SQ03_0052_0012_01 =
-SQ03_0053_0020 =
-SQ03_0053_0020_00 =
-SQ03_0053_0021 =
-SQ03_0053_0021_00 =
-SQ03_0053_0022 =
-SQ03_0053_0022_00 =
-SQ03_0054_0010 =
-SQ03_0054_0011 =
-SQ03_0054_0012 =
-SQ03_0054_0020 =
-SQ03_0054_0020_00 =
-SQ03_0054_0021 =
-SQ03_0054_0021_00 =
-SQ03_0054_0022 =
-SQ03_0054_0022_00 =
-SQ03_0056_0010 =
-SQ03_0056_0020 =
-SQ03_0056_0021 =
-SQ03_0056_0022 =
-SQ03_0056_0030 =
-SQ03_0056_0030_00 =
-SQ03_0056_0031 =
-SQ03_0056_0032 =
-SQ03_0056_0040 =
-SQ03_0056_0040_00 =
-SQ03_0056_0041 =
-SQ03_0056_0041_00 =
-SQ03_0056_0042 =
-SQ03_0056_0042_00 =
-SQ03_0057_0010 =
-SQ03_0057_0011 =
-SQ03_0057_0012 =
-SQ03_0057_0020 =
-SQ03_0057_0030 =
-SQ03_0057_0031 =
-SQ03_0057_0032 =
-SQ03_0057_0040 =
-SQ03_0057_0041 =
-SQ03_0057_0042 =
-SQ03_0057_0050 =
-SQ03_0057_0051 =
-SQ03_0057_0052 =
-SQ03_0057_0060 =
-SQ03_0057_0061 =
-SQ03_0057_0062 =
-SQ03_0057_0070 =
-SQ03_0057_0071 =
-SQ03_0057_0072 =
-SQ03_0057_0080 =
-SQ03_0057_0081 =
-SQ03_0057_0082 =
-SQ03_0057_0090 =
-SQ03_0057_0090_00 =
-SQ03_0057_0090_01 =
-SQ03_0057_0091 =
-SQ03_0057_0091_00 =
-SQ03_0057_0091_01 =
-SQ03_0057_0092 =
-SQ03_0057_0092_00 =
-SQ03_0057_0092_01 =
-SQ03_0058_0010 =
-SQ03_0058_0020 =
-SQ03_0058_0020_00 =
-SQ03_0058_0020_01 =
-SQ03_0058_0020_02 =
-SQ03_0058_0030 =
-SQ03_0058_0030_00 =
-SQ03_0058_0030_01 =
-SQ03_0058_0030_02 =
-SQ03_0058_0030_03 =
-SQ03_0058_0030_04 =
-SQ03_0058_0030_05 =
-SQ03_0058_0030_06 =
-SQ03_0058_0030_07 =
-SQ03_0058_0030_08 =
-SQ03_0058_0030_09 =
-SQ03_0058_0030_10 =
-SQ03_0058_0030_11 =
-SQ03_0058_0030_12 =
-SQ03_0061_0010 =
-SQ03_0061_0011 =
-SQ03_0061_0012 =
-SQ03_0061_0020 =
-SQ03_0061_0021 =
-SQ03_0061_0022 =
-SQ03_0062_0010 =
-SQ03_0062_0030 =
-SQ03_0063_0010 =
-SQ03_0063_0020 =
-SQ03_0063_0030 =
-SQ03_0063_0030_00 =
-SQ03_0063_0040 =
-SQ03_0063_0040_00 =
-SQ03_0063_0040_01 =
-SQ03_0063_0050 =
-SQ03_0063_0060 =
-SQ03_0063_0070 =
-SQ03_0063_0080 =
-SQ03_0063_0090 =
-SQ03_0063_0100 =
-SQ03_0063_0100_00 =
-SQ03_0063_0110 =
-SQ03_0063_0120 =
-SQ03_0063_0130 =
-SQ03_0063_0140 =
-SQ03_0063_0150 =
-SQ03_0063_0150_00 =
-SQ03_0063_0150_01 =
-SQ03_0063_0150_02 =
-SQ03_0063_0160 =
-SQ03_0063_0170 =
-SQ03_0063_0180 =
-SQ03_0063_0190 =
-SQ03_0063_0200_00 =
-SQ03_0063_0200_01 =
-SQ03_0063_0200_02 =
-SQ03_0063_0200_03 =
-SQ03_0063_0200_04 =
-SQ03_0063_0200_05 =
-SQ03_0063_0200_06 =
-SQ03_0063_0210 =
-SQ03_0063_0220 =
-SQ03_0063_0230 =
-SQ03_0064_0010 =
-SQ03_0064_0020 =
-SQ03_0064_0030 =
-SQ03_0065_0010 =
-SQ03_0065_0011 =
-SQ03_0065_0012 =
-SQ03_0065_0020 =
-SQ03_0065_0021 =
-SQ03_0065_0022 =
-SQ03_0066_0010 =
-SQ03_0066_0020 =
-SQ03_0066_0030 =
-SQ03_0066_0040 =
-SQ03_0066_0050 =
-SQ03_0066_0060 =
-SQ03_0066_0070 =
-SQ03_0067_0010 =
-SQ03_0067_0020 =
-SQ03_0067_0020_00 =
-SQ03_0067_0020_01 =
-SQ03_0067_0030 =
-SQ03_0068_0010 =
-SQ03_0068_0010_00 =
-SQ03_0068_0010_01 =
-SQ03_0068_0010_02 =
-SQ03_0068_0010_03 =
-SQ03_0068_0010_04 =
-SQ03_0068_0020 =
-SQ03_0068_0020_00 =
-SQ03_0068_0020_01 =
-SQ03_0068_0020_02 =
-SQ03_0068_0020_03 =
-SQ03_0068_0020_04 =
-SQ03_0068_0020_05 =
-SQ03_0068_0020_06 =
-SQ03_0068_0020_07 =
-SQ03_0068_0020_08 =
-SQ03_0068_0020_09 =
-SQ03_0068_0020_09_00 =
-SQ03_0068_0020_10 =
-SQ03_0068_0030 =
-SQ03_0068_0030_00 =
-SQ03_0068_0030_01 =
-SQ03_0068_0030_02 =
-SQ03_0068_0030_03 =
-SQ03_0068_0030_04 =
-SQ03_0068_0030_05 =
-SQ03_0068_0030_06 =
-SQ03_0068_0030_07 =
-SQ03_0068_0030_08 =
-SQ03_0068_0030_09 =
-SQ03_0068_0030_10 =
-SQ03_0068_0030_11 =
-SQ03_0068_0030_12 =
-SQ03_0068_0030_13 =
-SQ03_0068_0030_14 =
-SQ03_0068_0030_15 =
-SQ03_0068_0030_16 =
-SQ03_0068_0030_17 =
-SQ03_0068_0030_18 =
-SQ03_0075_0010 =
-SQ03_0075_0020 =
-SQ03_0076_0010 =
-SQ03_0076_0020 =
-SQ03_0076_0030 =
-SQ03_0077_0010 =
-SQ03_0077_0011 =
-SQ03_0077_0012 =
-SQ03_0077_0020 =
-SQ03_0077_0021 =
-SQ03_0077_0022 =
-SQ03_0078_0010 =
-SQ03_0078_0010_00 =
-SQ03_0078_0011 =
-SQ03_0078_0011_00 =
-SQ03_0078_0012 =
-SQ03_0078_0012_00 =
-SQ03_0079_0010 =
-SQ03_0079_0020 =
-SQ03_0080_0010 =
-SQ03_0080_0010_00 =
-SQ03_0080_0010_01 =
-SQ03_0080_0010_02 =
-SQ03_0080_0010_03 =
-SQ03_0080_0010_04 =
-SQ03_0080_0010_05 =
-SQ03_0080_0010_06 =
-SQ03_0080_0010_07 =
-SQ03_0081_0010 =
-SQ03_0081_0020 =
-SQ03_0082_0010 =
-SQ03_0082_0010_00 =
-SQ03_0082_0020 =
-SQ03_0083_0010 =
-SQ03_0084_0010 =
-SQ03_0084_0010_00 =
-SQ03_0085_0010 =
-SQ03_0085_0020 =
-SQ03_0085_0020_00 =
-SQ03_0085_0030 =
-SQ03_0085_0030_00 =
-SQ03_0085_0030_01 =
-SQ03_0085_0030_02 =
-SQ03_0085_0030_03 =
-SQ03_0085_0040 =
-SQ03_0086_0010 =
-SQ03_0086_0020 =
-SQ03_0087_0010 =
-SQ03_0087_0010_00 =
-SQ03_0087_0010_00_00 =
-SQ03_0087_0010_01 =
-SQ03_0087_0010_01_00 =
-SQ03_0087_0010_01_01 =
-SQ03_0087_0010_01_02 =
-SQ03_0087_0010_01_03 =
-SQ03_0087_0010_01_04 =
-SQ03_0087_0010_03 =
-SQ03_0087_0010_04 =
-SQ03_0087_0010_05 =
-SQ03_0091_0010 =
-SQ03_0091_0020 =
-SQ03_0091_0020_00 =
-SQ03_0091_0020_01 =
-SQ03_0091_0020_01_00 =
-SQ03_0091_0020_02 =
-SQ03_0091_0020_03 =
-SQ03_0091_0020_04 =
-SQ03_0091_0021_00 =
-SQ03_0091_0021_01 =
-SQ03_0091_0021_01_00 =
-SQ03_0091_0021_02 =
-SQ03_0091_0021_03 =
-SQ03_0091_0021_04 =
-SQ03_0091_0022_00 =
-SQ03_0091_0022_01 =
-SQ03_0091_0022_01_00 =
-SQ03_0091_0022_02 =
-SQ03_0091_0022_03 =
-SQ03_0091_0022_04 =
-SQ03_0092_0010 =
-SQ03_0092_0020 =
-SQ03_0092_0030 =
-SQ03_0092_0030_00 =
-SQ03_0092_0030_01 =
-SQ03_0092_0030_02 =
-SQ03_0092_0030_03 =
-SQ03_0093_0010 =
-SQ03_0093_0011 =
-SQ03_0093_0012 =
-SQ03_0093_0020 =
-SQ03_0093_0020_00 =
-SQ03_0093_0020_01 =
-SQ03_0093_0020_02 =
-SQ03_0093_0020_02_00 =
-SQ03_0093_0020_03 =
-SQ03_0093_0021 =
-SQ03_0093_0021_00 =
-SQ03_0093_0021_01 =
+SQ03_0013_0010 = Até outro dia isto aqui era um mundo de conto de fadas, e de repente esfriou, hein?|Você não ficou doente, ficou?
+SQ03_0013_0020 = Desta vez você vai enfrentar aquelas menininhas, né?|Não tá fazendo maldade com elas, tá?
+SQ03_0013_0030 = Não estou.<Voice=SC_PLYR_SQ03_0013_0030_A>|Estou.<Voice=SC_PLYR_SQ03_0013_0030_B>|Elas é que fazem comigo.<Voice=SC_PLYR_SQ03_0013_0030_C>
+SQ03_0014_0010 = Então tudo bem. Mas não pode, hein?|Nada de achar as duas sem dó no esconde-esconde|nem de correr a sério no pega-pega!
+SQ03_0015_0010 = Ah, para com isso!|A professora sabe muuuito bem que você não é de fazer uma coisa dessas!
+SQ03_0015_0020 = ... Mas, com criança, nada de achar sem dó no esconde-esconde nem de correr a sério no pega-pega, viu?
+SQ03_0016_0010 = Minha nossa, que horror!|Criança tem um lado mais cruel do que a gente imagina, né?|Na hora de dar bronca, tem que dar bronca de verdade, viu?
+SQ03_0017_0010 = Bom, deixa as meninas pra lá.|Sabe, a professora tá querendo uma coisa desta Arena toda congelada.
+SQ03_0017_0020 = Quero um <color=RED>gelo picado</color> caprichado, pra usar numas coisinhas aqui, outras ali...|E aí? Faz esse favor pra mim?
+SQ03_0018_0010 = Nossa, obrigada!|Eu sabia que você era mesmo um amor de pessoa.|Já separei uma recompensa desta vez também, então conto com você!
+SQ03_0018_0020 = Pra que eu quero...? É um se-gre-do só de adultos!|Então, ache o <color=RED>gelo picado</color> na Arena e traga pra professora até o <color=RED>6º dia</color> do <ruby=Moratorium>período de preparação</ruby>!
+SQ03_0019_0010 = Quêêê?! Que choque!|E a professora querendo curtir aquela coisa de adulto com gelo picado!
+SQ03_0019_0020 = Se mudar de ideia, volta aqui e aceita o pedido da professora?|Por favor, vai. Tá?
+SQ03_0020_0010 = A professora quer um <color=RED>gelo picado</color> deste mundo congelado.|Faz esse favor pra mim?
+SQ03_0021_0010 = Então, ache o <color=RED>gelo picado</color> na Arena e traga pra professora até o <color=RED>6º dia</color> do <ruby=Moratorium>período de preparação</ruby>.|Pra que eu quero...? É um se-gre-do de adulto!
+SQ03_0022_0010 = Encontro um saco de gelo caído num canto da Arena.|Pelo visto, este é o <color=RED>gelo picado</color> que a <color=BLUE>Fujimura-sensei</color> queria.<keywait>||Por que está num saco é um enorme mistério, mas é melhor não questionar muito.
+SQ03_0022_0020 = Gelo picado, então.|A professora que leva o nome de tigresa disse que o uso era segredo...
+SQ03_0022_0021 = Gelo picado, hein?|Se não me engano, quem fez o pedido disse que o uso era segredo...
+SQ03_0022_0022 = Gelo picado, é?|Aquela professora, a tal <color=BLUE>Tigresa</color>, disse que o uso era segredo, mas...
+SQ03_0022_0030 = Um gelo destes...|Para que será que ela o quer?
+SQ03_0022_0031 = Foi um jeito bem insinuante de falar.|Que uso de gelo precisaria ficar em segredo?
+SQ03_0022_0032 = Se é gelo picado, só pode ser pra usar naquilo, não acha...?
+SQ03_0022_0040 = Pôr na testa, talvez?<Voice=SC_PLYR_SQ03_0022_0040_A>|Pôr num machucado, talvez?<Voice=SC_PLYR_SQ03_0022_0040_B>|Pôr num drinque, talvez?<Voice=SC_PLYR_SQ03_0022_0040_C>
+SQ03_0023_0010 = Hum, uma bolsa de gelo?|A própria <color=BLUE>Tigresa</color> parecia esbanjar saúde, mas talvez haja algum participante com febre.
+SQ03_0023_0011 = Para usar como bolsa de gelo, então.|De fato, a saúde debilitada de um participante é assunto a esconder. Se alguém está com febre, entendo o segredo, mas...
+SQ03_0023_0012 = Bolsa de gelo?|É mesmo, aquela ali vive ligada no 220.|Deve ser perfeito pra ela esfriar a cabeça.
+SQ03_0024_0010 = Hum.|A própria <color=BLUE>Tigresa</color> parecia esbanjar saúde, mas talvez haja algum participante ferido.
+SQ03_0024_0011 = Para uma compressa fria, então.|De fato, a saúde debilitada de um participante é assunto a esconder. Se alguém se feriu, entendo o segredo, mas...
+SQ03_0024_0012 = Ora, compressa de gelo?|A NPC que cuida da enfermaria é a Sakura-san, mas, bom, se for só pra pôr em cima do machucado...
+SQ03_0025_0010 = Hum. No teu país bebem de tudo gelado, não é?|Ouvi dizer que até a moda do café gelado veio de lá.
+SQ03_0025_0011 = Beber escondido, com gelo... Será? É, pode ser. Ela deve ter arranjado um belo saquê.
+SQ03_0025_0012 = Na mosca! Eu também voto nessa teoria.|Uma professora, que devia ser NPC da administração, bebendo no expediente... Mas que indecência!
+SQ03_0026_0010 = Bem, ficar aqui pensando não vai nos dar a resposta. Quando houver ocasião, vamos entregar esse gelo picado à professora.
+SQ03_0026_0011 = Seja como for, aquele jeito de falar é suspeito.|Quando formos entregar o gelo, vamos perguntar para que ele serve.
+SQ03_0026_0012 = Seja como for, aquele jeito de falar foi suspeito no grau máximo.|Vamos entregar o gelo e tirar essa história a limpo!
+SQ03_0027_0010 = Uau! Que gelo picado lindo!|Já pode passar pra professora?|... É que vai derreter!
+SQ03_0027_0020 = Claro, aqui está.<Voice=SC_PLYR_SQ03_0027_0020_A>|Não posso fazer isso.<Voice=SC_PLYR_SQ03_0027_0020_B>
+SQ03_0028_0010 = Hã? Por que nãããão?|Também bateu vontade de usar esse gelo picado?
+SQ03_0028_0020 = Se mudar de ideia, entregue pra professora, tá?|Se demorar, vai derreter, então... conto com você, hein?
+SQ03_0029_0010 = É isso, é isso mesmo!|As noites de adulto pedem um gelo de qualidade, né?|Obrigada.
+SQ03_0029_0020 = Você entregou à Tigresa o item que ela pediu!
+SQ03_0029_0030 = Ué? O que foi?|Tá com cara de “professora, tenho uma pergunta!”...
+SQ03_0029_0040 = Pra que serve esse gelo?<Voice=SC_PLYR_SQ03_0029_0040_A>|Que segredo de adulto é esse?<Voice=SC_PLYR_SQ03_0029_0040_B>|Não é nada.<Voice=SC_PLYR_SQ03_0029_0040_C>
+SQ03_0030_0010 = Ai, credo.|Eu já não disse que é segredo de adulto?|Não pode querer saber demais!
+SQ03_0031_0010 = Ah, não pode, não.|Querendo saber demais dos segredos de adulto...|Você é menor de idade, ainda é muito cedo!
+SQ03_0032_0010 = Ah, é? Então tudo bem.|E continue sem querer saber demais, viu?|Você é menor de idade, ainda é muito cedo!
+SQ03_0033_0010 = ... Hmm, que gelo bom!|O charme é pôr pra boiar um gelo criado pela natureza.|É, adulto que é adulto vai de on the rocks!
+SQ03_0033_0020 = Hã? Nããão, não é nada.|Mergulhar num banho de gelo pra emagrecer?|... Não é nada disso, não. De jeito nenhum.
+SQ03_0034_0010 = Pôr gelo na banheira e ficar lá dentro por umas quatro ou cinco horas...|Parece que ia deixar o corpo bem firme, não parece?
+SQ03_0034_0020 = Mas menor de idade não pode imitar, hein?|Gente nova nem precisa fazer dieta, e banho de gelo é emoção forte demais pra criança.
+SQ03_0034_0030 = Ah, opa!|Não tô dizendo que é a professora que vai entrar, tá?|Não entenda errado. De jeito nenhum.
+SQ03_0035_0010 = Ora, como vai, <honorific m=Mestre f=Mestra> sem memória?|Por acaso hoje também está por aí ouvindo pedidos dos outros participantes e dos NPCs da administração?
+SQ03_0035_0020 = Até que sim.<Voice=SC_PLYR_SQ03_0035_0020_A>|Não é bem isso.<Voice=SC_PLYR_SQ03_0035_0020_B>|Como você sabe?<Voice=SC_PLYR_SQ03_0035_0020_C>
+SQ03_0036_0010 = Hihi, então os boatos são verdade.|Você vive correndo para fazer “favores”, e isso já tem certa fama por aqui.
+SQ03_0037_0010 = Hihi, que tal parar com essa mentira mal contada?|Você vive correndo para fazer “favores”, e isso já virou assunto por aqui.
+SQ03_0038_0010 = Você é uma pessoa curiosa.|À primeira vista, parece o “bem” em pessoa.|Mesmo que a essência humana seja o “mal”...
+SQ03_0038_0020 = <color=BLUE>Nicola</color> murmura, com certa frieza no olhar.<keywait>||A essência humana é o mal, é...?|De repente, <color=BLUE>Nicola</color> fala como quem filosofa.|Será que há alguma razão para isso?
+SQ03_0038_0020_00 = Não é nada de mais.|Eu apenas não consigo acreditar na bondade das pessoas.|É um assunto sem graça.
+SQ03_0038_0030 = ... É verdade. Para vencer a Guerra do Santo Graal, é preciso ter grandeza para aceitar tanto o bem quanto o mal.|Que tal você também sujar as mãos de vez em quando?
+SQ03_0038_0040_00 = Por causa de “certa investigação”, quero saber quem comprou o quê na loja e quando...
+SQ03_0038_0040_01 = Será que você consegue levar a atendente na conversa e me trazer o <color=RED>histórico de compras da loja</color>?|É claro que haverá uma recompensa.
+SQ03_0038_0040_02 = Bem diferente de há pouco, <color=BLUE>Nicola</color> diz isso com um sorriso nos lábios.<keywait>||Uma maldade, é...? Não acho certo enrolar a <color=BLUE>Ciel-san</color>, e o histórico de compras da loja é uma espécie de informação pessoal.<keywait>||Mas reunir informações é algo que já venho fazendo. Não me parece que chegue a ser uma maldade.
+SQ03_0038_0040_03 = Sim. A parte da maldade foi brincadeira.|Esta Guerra do Santo Graal é uma guerra de informação, não é?|Reunir informações é um direito natural.
+SQ03_0038_0050 = Vou perguntar de novo.|E então? Você me traz o histórico de compras da loja?
+SQ03_0039_0010 = Hihi, boa resposta.|Então consiga o <color=RED>histórico de compras da loja</color> e me entregue até o <color=RED>3º dia</color> do <ruby=Moratorium>período de preparação</ruby>, por favor.
+SQ03_0040_0010 = Ah, é?|Se essa é a sua escolha, não vou insistir.
+SQ03_0040_0020 = Se mudar de ideia, fale comigo outra vez.|Vou esperar por você.
+SQ03_0041_0010 = Ora!|Resolveu pensar de novo no que eu disse sobre sujar as mãos de vez em quando?
+SQ03_0041_0020 = Vou perguntar de novo.|E então? Você leva a atendente na conversa e me traz o histórico de compras da loja?
+SQ03_0042_0010 = E então?|O que pedi está correndo bem?
+SQ03_0042_0020 = O que eu quero é o <color=RED>histórico de compras da loja</color>.|Ou seja...
+SQ03_0042_0030 = Você não deveria negociar na loja para ver se consegue acesso ao histórico?|Que tal começar conversando com <color=RED>aquela atendente</color>?
+SQ03_0043_0010 = A essência humana é o mal? Não sei por que Nicola diria tal coisa, mas...
+SQ03_0043_0011 = A essência humana é o mal, é?|É uma frase carregada de sentido, mas...
+SQ03_0043_0012 = A essência humana é o mal...|Que jeito mais misterioso de falar, hein?
+SQ03_0043_0020 = Se é o histórico de compras da loja,|só há um lugar aonde ir.
+SQ03_0043_0021 = Primeiro, o histórico de compras da loja.|Só deve haver um lugar aonde ir.
+SQ03_0043_0022 = Bom, antes de mais nada, o histórico de compras da loja.|Só tem um lugar pra ir, né?
+SQ03_0044_0010 = Ora, ora?|Parece que você está querendo me dizer alguma coisa...|O que foi?
+SQ03_0044_0020 = Quero o histórico de compras.<Voice=SC_PLYR_SQ03_0044_0020_A>|Queria variar e comer <honorific m=ramen f=ensopado de carne>.<Voice=SC_PLYR_SQ03_0044_0020_B>|... A essência humana é o mal?<Voice=SC_PLYR_SQ03_0044_0020_C>
+SQ03_0045_0010 = Hã? Variar e comer <honorific m=ramen f=ensopado de carne>?|Então existe esse tipo de demanda...|Vou levar isso em conta nos próximos produtos!
+SQ03_0045_0020 = ... Mas era isso mesmo que você queria dizer?|Não tem mais nada que queira me falar?
+SQ03_0045_0040 = Quero o histórico de compras.<Voice=SC_PLYR_SQ03_0045_0040_A>|Queria variar e comer <honorific m=ramen f=ensopado de carne>.<Voice=SC_PLYR_SQ03_0045_0040_B>|... A essência humana é o mal?<Voice=SC_PLYR_SQ03_0045_0040_C>
+SQ03_0046_0010 = Hum?!|Que pergunta mais profunda assim, de repente!|Não consigo responder na hora a um tema tão pesado!
+SQ03_0046_0020 = ... E então? Era isso mesmo que você queria perguntar?|Não tem mais nada que queira me falar?
+SQ03_0046_0040 = Quero o histórico de compras.<Voice=SC_PLYR_SQ03_0046_0040_A>|Queria variar e comer <honorific m=ramen f=ensopado de carne>.<Voice=SC_PLYR_SQ03_0046_0040_B>|... A essência humana é o mal?<Voice=SC_PLYR_SQ03_0046_0040_C>
+SQ03_0047_0010 = Hã?|Quer o histórico de compras daqui?|Q-Q-Que ousadia!
+SQ03_0047_0020 = Saber o que foi comprado e quando é informação valiosa, que pesa até na luta.|Não posso entregar fácil... Tão fácil assim, não posso!
+SQ03_0047_0020_00 = Vai, dá um jeitinho!<Voice=SC_PLYR_SQ03_0047_0020_00_A>|Tão fácil assim, não...?<Voice=SC_PLYR_SQ03_0047_0020_00_B>|Tomo de você, nem que seja à força.<Voice=SC_PLYR_SQ03_0047_0020_00_C>
+SQ03_0047_0020_01 = É claro que não!|Mesmo sendo pedido de quem já é de casa, não posso entregar tão fácil assim!
+SQ03_0047_0020_02 = O que eu preciso fazer?<Voice=SC_PLYR_SQ03_0047_0020_02_A>|Quer pedir um favor? Pode falar.<Voice=SC_PLYR_SQ03_0047_0020_02_B>
+SQ03_0047_0020_03 = I-Isso mesmo!|Não posso entregar tão fácil assim.|Tão fácil assim, não...!!
+SQ03_0047_0020_04 = O que eu preciso fazer?<Voice=SC_PLYR_SQ03_0047_0020_04_A>|Quer pedir um favor? Pode falar.<Voice=SC_PLYR_SQ03_0047_0020_04_B>
+SQ03_0047_0020_05 = Aiii! Vai partir para a força bruta?!|Mas o que não pode, não pode.|Não posso entregar tão fácil assim!
+SQ03_0047_0020_06 = O que eu preciso fazer?<Voice=SC_PLYR_SQ03_0047_0020_06_A>|Quer pedir um favor? Pode falar.<Voice=SC_PLYR_SQ03_0047_0020_06_B>
+SQ03_0047_0030 = Ah... É... Então, na verdade, estou justamente desenvolvendo um prato novo que não é curry.|E tem um ingrediente que eu quero de qualquer jeito.
+SQ03_0047_0040 = O nome é <color=RED><ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH</color>.|Se você conseguir uma na Arena, posso mostrar só um tiquiiinho do histórico de compras...
+SQ03_0047_0040_00 = Ah! Não!|Pensando bem, isso não pode de jeito nenhum!|Esqueça o que eu disse! ... Tá?
+SQ03_0047_0040_01 = Certo, vou esquecer.<Voice=SC_PLYR_SQ03_0047_0040_01_A>|Certo, vou buscar a Pimenta Infernal da SE.RA.PH.<Voice=SC_PLYR_SQ03_0047_0040_01_B>
+SQ03_0047_0040_02 = Sim, faça isso, por favor!|É que, se eu ganhar uma <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH, acho que vou acabar atendendo a qualquer pedido!!
+SQ03_0047_0040_03 = Mesmo que consiga uma <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH na Arena, não entregue para mim de jeito nenhum... Tá?!
+SQ03_0047_0040_04 = Aiii! B-B-Bom, eu não vou impedir!|A <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH fica na Arena.|Se for buscar, tome cuidado...!
+SQ03_0048_0010 = Aquela moça tem a vontade fraca.|Bem, um histórico de compras não há de ser grande segredo.
+SQ03_0048_0011 = Íamos levá-la na conversa, mas tenho a impressão de que saímos de lá com uma encomenda.
+SQ03_0048_0012 = Aquela mocinha de óculos tem a vontade bem fraquinha, né?|Se bem que histórico de compras nem é grande segredo.
+SQ03_0048_0020 = <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH, então.|Vamos procurá-la na Arena?
+SQ03_0048_0021 = <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH, hein?|E então? Vamos procurá-la na Arena?
+SQ03_0048_0022 = E agora, <ruby=Mestre>meu amo</ruby>?|Vamos procurar a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH?
+SQ03_0049_0010 = ... Entendi.|Se você levar a <color=RED><ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH</color>, ela mostra o histórico de compras, não é?
+SQ03_0049_0020 = Muito bem.|Acertei mesmo em pedir a você.|Comigo, não teria dado tão certo.
+SQ03_0049_0030 = Então entregue a <color=RED><ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH</color> à moça da loja até o <color=RED>3º dia</color> do <ruby=Moratorium>período de preparação</ruby> e me traga o <color=RED>histórico de compras da loja</color>.
+SQ03_0049_0030_00 = Caminho pela Arena quando um objeto misterioso, que arde em vermelho vivo, me chama a atenção.<keywait>||Olhando bem, parece uma planta, mas um cheiro fortíssimo de especiarias toma conta do lugar, e o ar... arde!<keywait>||I-Isto não seria...?
+SQ03_0050_0020 = Umu, não há dúvida. É a <color=RED><ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH</color> que a moça da loja nos pediu.|Mas uma especiaria em chamas... Só de olhar, já é...
+SQ03_0050_0021 = Sim. Aquela deve ser a <color=RED><ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH</color> que nos pediram na loja.|Mas não esperava que a própria especiaria estivesse em chamas...
+SQ03_0050_0022 = Pois é. Aquela deve ser a <color=RED><ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH</color> que a mocinha de óculos da loja pediu.|Só que, sei lá, ela tá pegando fogo sozinha...
+SQ03_0050_0040 = ... Hum?
+SQ03_0050_0041 = ... Hum?
+SQ03_0050_0042 = ... Ué?
+SQ03_0050_0050 = O-O quê? Quem é aquele?!|Ele... fugiu com a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH?!
+SQ03_0050_0050_00 = Ter a presa roubada bem diante dos meus olhos!|Isso é indigno de mim.|Vamos atrás dele, <ruby=Mestre>Maestro</ruby>!
+SQ03_0050_0050_01 = Vê! O corpo daquele sujeito|também começou a arder!
+SQ03_0050_0050_02 = Aquele Soldado de Baralho... Será que...
+SQ03_0050_0051 = Oh, um roubo digno de manual.|Será que aquele Soldado de Baralho tem interesse em especiarias...?
+SQ03_0050_0051_00 = E agora, <honorific m=Mestre f=Mestra>?|Vamos atrás daquele Soldado de Baralho?
+SQ03_0050_0051_01 = Hm? Aquele Soldado de Baralho... Até o corpo dele começou a pegar fogo?
+SQ03_0050_0051_02 = Aquilo pode ser...
+SQ03_0050_0052 = Que arrancada maravilhosa!|Aquele fininho acabou de passar a mão na nossa <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH?!
+SQ03_0050_0052_00 = Grrr!|E a gente viu primeiro!|Isso não tem perdão! Vamos atrás dele, <ruby=Mestre>meu amo</ruby>!
+SQ03_0050_0052_01 = Olha só, <ruby=Mestre>meu amo</ruby>!|O corpo dele também começou a pegar fogo!
+SQ03_0050_0052_02 = Aquele fininho... Será que...
+SQ03_0052_0010 = Hum! Mesmo com o corpo em chamas,|esse sujeito foge depressa.
+SQ03_0052_0010_00 = Não podemos deixá-lo escapar.|Maestro, continuemos a perseguição!
+SQ03_0052_0010_01 = Hahaha! Estás encurralado, ladrão!|Agora a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH...
+SQ03_0052_0011 = Correr desse jeito em chamas...|Aquele Soldado de Baralho é bem resistente.
+SQ03_0052_0011_00 = Mas não podemos deixá-lo fugir.|<honorific m=Mestre f=Mestra>, vamos continuar atrás dele!
+SQ03_0052_0011_01 = Certo, encurralamos o ladrão.|Agora a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH...
+SQ03_0052_0012 = Correr desse jeito, todo em chamas!|Isso é que é fugir com fogo no traseiro, né?
+SQ03_0052_0012_00 = Não dá pra deixar ele escapar assim.|Vamos lá!
+SQ03_0052_0012_01 = Hu-hu-hu, te encurralamos, fininho flamejante!|Antes que seu corpo vire cinza, a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH que você roubou...
+SQ03_0053_0020 = O quê? O que foi isso?|Aquele Soldado de Baralho saiu correndo pelo ar?
+SQ03_0053_0020_00 = E não me pareceu usar nenhuma técnica especial...|O que fazemos agora, <ruby=Mestre>Maestro</ruby>?
+SQ03_0053_0021 = Oh? Tive a impressão de que aquele Soldado de Baralho andou pelo ar...
+SQ03_0053_0021_00 = E agora... o que fazemos, <honorific m=Mestre f=Mestra>?
+SQ03_0053_0022 = Quê?! Aquele fininho flamejante não saiu andando pelo ar?|Mas que poder mais trapaceiro!
+SQ03_0053_0022_00 = Péra! Um fininho daqueles não pode ter nenhum poder especial.|E agora... o que a gente faz, <ruby=Mestre>meu amo</ruby>?
+SQ03_0054_0010 = Oh! Um chão transparente? Que divertido!|Agora podemos ir atrás dele.
+SQ03_0054_0011 = Um chão invisível, é?|Que capricho.
+SQ03_0054_0012 = Olha só! Um chão invisível!|Que recurso de luxo, hein?
+SQ03_0054_0020 = Mas temo que possamos cair.|Não há nada que nos sirva de guia?
+SQ03_0054_0020_00 = Desta vez estás encurralado, Soldado de Baralho.|Roubar um tesouro que é meu e do Maestro...|Que carta mais pecadora!
+SQ03_0054_0021 = Mas um passo em falso e vamos direto lá para baixo.|Seria bom se houvesse algo que nos servisse de guia...
+SQ03_0054_0021_00 = Fim da linha, Soldado de Baralho.|Devolva a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH que você roubou.
+SQ03_0054_0022 = Bora! Vamos encurralar|aquele fininho flamejante!
+SQ03_0054_0022_00 = Prontinho! Acabou a brincadeira!|Antes que você queime e vire cinza, pode ir devolvendo a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH!
+SQ03_0056_0010 = Arde, arde, arde e pega fogo.|Mas esta especiaria, tesouro da floresta,|a gente insolente eu não posso entregar.
+SQ03_0056_0020 = Chamar-me de insolente?|Insolência é isso!|Entrega essa especiaria sem reclamar, a mim e ao Maestro...
+SQ03_0056_0021 = Gente insolente, é?|Não é palavra que eu queira ouvir de um ladrão. Mas, se devolver a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH por bem...
+SQ03_0056_0022 = Mas que desaforo!|Além de ladrão, é cara de pau!|Passa pra cá essa <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH, sem dar um pio...
+SQ03_0056_0030 = ... Hum?!
+SQ03_0056_0030_00 = Cercaram a gente!<Voice=SC_PLYR_SQ03_0056_0030_00_A>|Vêm pelos dois lados?!<Voice=SC_PLYR_SQ03_0056_0030_00_B>
+SQ03_0056_0031 = ... Hum?
+SQ03_0056_0032 = ... Hm?
+SQ03_0056_0040 = Hum!|Aí vêm eles, <ruby=Mestre>Maestro</ruby>!
+SQ03_0056_0040_00 = Muito bem.|Derrotamos o insolente Soldado de Baralho em chamas e o bando dele.
+SQ03_0056_0041 = Então caímos na armadilha.|Aí vêm eles, <honorific m=Mestre f=Mestra>!
+SQ03_0056_0041_00 = Certo.|Derrotamos o insolente Soldado de Baralho e o bando dele.
+SQ03_0056_0042 = Ai! Isso é trapaça!|Lá vêm eles, <ruby=Mestre>meu amo</ruby>!
+SQ03_0056_0042_00 = Conseguimos!|O fininho em chamas virou cinza direitinho.
+SQ03_0057_0010 = Aquele Soldado de Baralho...|Dizia, com tanta nobreza, que protegia o tesouro da floresta, mas...
+SQ03_0057_0011 = Aquele Soldado de Baralho...|Dizia, como se fosse verdade, que protegia o tesouro da floresta, mas...
+SQ03_0057_0012 = Aquele fininho atrevido...|Dizia, todo convincente, que protegia o tesouro da floresta, mas...
+SQ03_0057_0020 = Sigo o olhar de <color=BLUE><servant_rank></color> e reparo em inúmeros baús de tesouro abertos, espalhados por toda parte.<keywait>||Pelo visto, estão todos vazios...
+SQ03_0057_0030 = Hum. Não devia passar de um simples ladrão guloso.|Essa história de proteger o tesouro era só pretexto.
+SQ03_0057_0031 = Com certeza, aqueles Soldados de Baralho juntavam os baús de tesouro da Arena e dividiam tudo entre si.
+SQ03_0057_0032 = Aquele fininho devia ser só um ladrão.|Com certeza eles juntavam os baús de tesouro da Arena e dividiam tudo.
+SQ03_0057_0040 = Talvez tenha mandado os comparsas contra nós, pelas costas, para tomar o que levávamos.|Francamente, que inimigo mais vil.
+SQ03_0057_0041 = E deve ter mandado os comparsas contra nós, pelas costas, para tomar o que levávamos.|Francamente, há cada inimigo ruim por aí.
+SQ03_0057_0042 = E deve ter mandado os comparsas pelas costas pra roubar as nossas coisas.|Francamente, tem cada inimigo maldoso por aí.
+SQ03_0057_0050 = <color=BLUE>Nicola</color> dizia que a essência humana é o mal, mas os inimigos daqui também não ficam atrás...
+SQ03_0057_0051 = Na igreja, <color=BLUE>Nicola</color> dizia que a essência humana é o mal, mas os inimigos daqui também não ficam atrás...
+SQ03_0057_0052 = <color=BLUE>Nicola-san</color>, não era isso?|Dizia que a essência humana é o mal, mas os inimigos daqui também não são flor que se cheire.
+SQ03_0057_0060 = Pois bem, Maestro. Aquilo que arde ali deve ser a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH.|Apressa-te em recolhê-la.
+SQ03_0057_0061 = <honorific m=Mestre f=Mestra>, aquilo que está em chamas ali deve ser a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH.|É melhor recolhê-la depressa.
+SQ03_0057_0062 = <ruby=Mestre>Meu amo</ruby>, a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH que a gente queria tá ali, ardendo em chamas.|Vamos pegar rapidinho!
+SQ03_0057_0070 = Umu.|Conseguimos a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH, ainda que a custo.
+SQ03_0057_0071 = Certo.|Finalmente conseguimos a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH.
+SQ03_0057_0072 = Oba!|A gente deu um jeito e conseguiu a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH!
+SQ03_0057_0080 = Mas quanto trabalho tivemos,|só para ver o histórico de compras de uma loja!
+SQ03_0057_0081 = Mas quanto trabalho tivemos,|só para ver o histórico de compras de uma loja.
+SQ03_0057_0082 = Mas olha o trabalhão que a gente teve,|só pra ver o histórico de compras de uma loja!
+SQ03_0057_0090 = Aliás, <color=BLUE>Nicola</color> falou em “certa investigação”.|De quem será o histórico de compras que quer ver?
+SQ03_0057_0090_00 = ... Bem, não importa.|Já temos a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH que buscávamos.|Assim que voltarmos à base, vamos entregá-la à moça da loja.
+SQ03_0057_0090_01 = Maestro, ali no fundo há um prato que sobe e desce.|Se subirmos nele, creio que podemos voltar.
+SQ03_0057_0091 = Pensando bem, de quem será o histórico de compras que <color=BLUE>Nicola</color> quer ver?|Se não me engano, falou em “certa investigação”...
+SQ03_0057_0091_00 = Bom, a resposta, só perguntando a <color=BLUE>Nicola</color>.|Já temos a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH que buscávamos.|Primeiro, vamos voltar à igreja e passar na loja.
+SQ03_0057_0091_01 = <honorific m=Mestre f=Mestra>, há um pires estranho ali no fundo.|Sobe e desce como um elevador...
+SQ03_0057_0092 = Aliás, <color=BLUE>Nicola-san</color> falou em “certa investigação”...|De quem será o histórico de compras que quer ver?
+SQ03_0057_0092_00 = Bom, a resposta, só perguntando a <color=BLUE>Nicola-san</color>.|Primeiro, vamos levar a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH pra mocinha de óculos da igreja!
+SQ03_0057_0092_01 = <ruby=Mestre>Meu amo</ruby>, tem um pires subindo e descendo ali no fundo.|Aquilo não é o que chamam de atalho?
+SQ03_0058_0010 = Este cheiro forte...|N-N-Não me diga que foi mesmo buscar a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH!
+SQ03_0058_0020 = Eu trouxe!<Voice=SC_PLYR_SQ03_0058_0020_A>|Acabei trazendo!<Voice=SC_PLYR_SQ03_0058_0020_B>|Eu? Não trouxe, não.<Voice=SC_PLYR_SQ03_0058_0020_C>
+SQ03_0058_0020_00 = Uaaah... Se você me traz uma dessas, não me resta alternativa a não ser atender ao seu pedido...
+SQ03_0058_0020_01 = Meu nariz ninguém engana!|Assim, não me resta alternativa a não ser atender ao seu pedido...
+SQ03_0058_0020_02 = D-D-De qualquer forma, já que você teve o trabalho de ir buscar...|Me dá a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH?
+SQ03_0058_0030 = Claro, aqui está.<Voice=SC_PLYR_SQ03_0058_0030_A>|Troco pelo histórico de compras!<Voice=SC_PLYR_SQ03_0058_0030_B>|Melhor não entregar.<Voice=SC_PLYR_SQ03_0058_0030_C>
+SQ03_0058_0030_00 = Uuuh...|Com você falando desse jeito tão firme, fica ainda mais difícil recusar...
+SQ03_0058_0030_01 = D-D-De qualquer forma, já que você teve o trabalho de ir buscar...|Me dá a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH?
+SQ03_0058_0030_02 = Claro, aqui está.<Voice=SC_PLYR_SQ03_0058_0030_02_A>|Troco pelo histórico de compras!<Voice=SC_PLYR_SQ03_0058_0030_02_B>|Melhor não entregar.<Voice=SC_PLYR_SQ03_0058_0030_02_C>
+SQ03_0058_0030_03 = Grrr...|Com você fazendo suspense desse jeito, aí é que eu fico com mais vontade...
+SQ03_0058_0030_04 = Mmmgh...|Com você fazendo suspense desse jeito, aí é que eu fico com mais vontade...
+SQ03_0058_0030_05 = D-D-De qualquer forma, já que você teve o trabalho de ir buscar...|Me dá a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH?
+SQ03_0058_0030_06 = Claro, aqui está.<Voice=SC_PLYR_SQ03_0058_0030_06_A>|Troco pelo histórico de compras!<Voice=SC_PLYR_SQ03_0058_0030_06_B>|Melhor não entregar.<Voice=SC_PLYR_SQ03_0058_0030_06_C>
+SQ03_0058_0030_07 = Quanta sinceridade!|Com você me entregando assim, de coração aberto, fica ainda mais difícil recusar...
+SQ03_0058_0030_08 = B-B-Bom, é só um histórico de compras. Aqui só vendemos produtos muito decentes, e nem é uma informação que decida a vitória... Ou é?
+SQ03_0058_0030_09 = Isso, isso, tudo bem!<Voice=SC_PLYR_SQ03_0058_0030_09_A>|Não vou fazer nada de mau!<Voice=SC_PLYR_SQ03_0058_0030_09_B>|... Não quero forçar, tá?<Voice=SC_PLYR_SQ03_0058_0030_09_C>
+SQ03_0058_0030_10 = Aiii! Ouvindo isso, meu corpo se mexe sozinho...
+SQ03_0058_0030_11 = Você obteve o “histórico de compras da loja”!
+SQ03_0058_0030_12 = Mas olhe! Por respeito à privacidade, apaguei os registros mais... comprometedores.|Contente-se com isso, por favoooor!!
+SQ03_0061_0010 = Umu, já temos o histórico de compras da loja.
+SQ03_0061_0011 = Certo, já temos o histórico de compras da loja.
+SQ03_0061_0012 = Oba! Já temos o histórico de compras da loja!
+SQ03_0061_0020 = Então vamos entregá-lo agora mesmo a Nicola?
+SQ03_0061_0021 = E então? Vamos levar direto a quem fez o pedido,|ou seja, a Nicola?
+SQ03_0061_0022 = E aí? Vamos levar direto pra Nicola-san?
+SQ03_0062_0010 = Huhu.|Você me trouxe o histórico de compras da loja?|Então, pode me dar?
+SQ03_0062_0030 = Claro, aqui está.<Voice=SC_PLYR_SQ03_0062_0030_A>|Pensando bem, não.<Voice=SC_PLYR_SQ03_0062_0030_B>
+SQ03_0063_0010 = Agradeço.|Então vou conferir agora mesmo.
+SQ03_0063_0020 = Com essas palavras, <color=BLUE>Nicola</color> baixa os olhos para os dados que entreguei.<keywait>||Confere o histórico de compras com uma expressão séria.|Mas, afinal, de quem será o histórico que queria verificar?
+SQ03_0063_0030 = O que eu queria conferir era o histórico de compras de <color=BLUE>Leo</color>... não, do <color=RED>Leo-sama</color>.
+SQ03_0063_0030_00 = Eu queria o histórico de compras da loja para sondar os passos dele.
+SQ03_0063_0040 = Mas então este é o histórico de compras do <color=BLUE>Leo-sama</color>.|Eu não esperava um conteúdo destes...
+SQ03_0063_0040_00 = Será que o <color=BLUE>Leo-sama</color> não precisa de nada que o ajude na luta?|Ou pretende vencer sem depender de coisa alguma?
+SQ03_0063_0040_01 = Como assim?<Voice=SC_PLYR_SQ03_0063_0040_01_A>|O que o Leo comprou?<Voice=SC_PLYR_SQ03_0063_0040_01_B>
+SQ03_0063_0050 = Vejamos. Até esta terceira rodada, o <color=BLUE>Leo-sama</color> só comprou dois pães de yakisoba.|Fora isso, não comprou nada.
+SQ03_0063_0060 = ... Como é? Até agora, só comprou pão de yakisoba?<keywait>||Lutei até aqui|e conheço na pele a dureza da Guerra do Santo Graal.<keywait>||Será que é possível avançar nestas batalhas tão cruéis|sem comprar quase nenhum item que ajude na luta?
+SQ03_0063_0070 = Em se tratando do <color=BLUE>Leo-sama</color>, é possível.|Vencer sem depender de coisa alguma...|Então é este o caminho trilhado por um verdadeiro rei.
+SQ03_0063_0080 = Mesmo com a surpresa, <color=BLUE>Nicola</color> sorri com satisfação.<keywait>||Chega a examinar informações tão banais quanto|o histórico de compras da loja para saber mais sobre <color=BLUE>Leo</color>.<keywait>||Aliás, fez questão de chamá-lo de “<color=BLUE>Leo-sama</color>”.|Entendi. Talvez <color=BLUE>Nicola</color> seja...
+SQ03_0063_0090 = É fã do Leo?<Voice=SC_PLYR_SQ03_0063_0090_A>|Vive seguindo o Leo?<Voice=SC_PLYR_SQ03_0063_0090_B>|Trabalha para o Leo?<Voice=SC_PLYR_SQ03_0063_0090_C>
+SQ03_0063_0100 = Hihihi, quem sabe?|Isso eu deixo por conta da sua imaginação.
+SQ03_0063_0100_00 = Então, com isso, o pedido está cumprido.|Aceite a recompensa, por favor.
+SQ03_0063_0110 = Mas...|Sei que é tarde para perguntar, mas por que você aceitou o meu pedido?
+SQ03_0063_0120 = Você não tem um pingo de cautela nem de desconfiança.|Afinal, quem é você?
+SQ03_0063_0130 = Só uma pessoa de bem.<Voice=SC_PLYR_SQ03_0063_0130_A>|Um gênio do mal que atua muito bem.<Voice=SC_PLYR_SQ03_0063_0130_B>|Só <honorific m=um Mestre f=uma Mestra> sem memória.<Voice=SC_PLYR_SQ03_0063_0130_C>
+SQ03_0063_0140 = Hihi, responder uma coisa dessas a esta altura...|Talvez você seja mesmo o “bem” em pessoa.
+SQ03_0063_0150 = Hihi, isso é para disfarçar a vergonha?|Talvez você seja mesmo o “bem” em pessoa.
+SQ03_0063_0150_00 = ... O bem em pessoa, é?<keywait>||Aliás, quando fez o pedido, <color=BLUE>Nicola</color> disse que a essência humana é o mal.<keywait>||O que será que essas palavras querem dizer?
+SQ03_0063_0150_01 = É verdade.|Se quiser ouvir, eu conto, como agradecimento.|Não é uma história agradável, mas...
+SQ03_0063_0150_02 = Passei a vida inteira vendo apenas a maldade das pessoas.|Desde que nasci.
+SQ03_0063_0160 = Minha terra natal era um povoado pequeno e pobre, longe de tudo. Meu pai era o chefe do povoado.|Tínhamos pouco, mas era uma vida feliz.
+SQ03_0063_0170 = Mas, com o esgotamento dos recursos no mundo todo, as pessoas de lá se tornaram uma turba violenta.|Meu pai, minha mãe, meu irmãozinho, minha irmãzinha... Mataram todos.
+SQ03_0063_0180 = No continente onde fica a minha terra, tudo ainda está por se desenvolver, tanto a consciência das pessoas quanto os órgãos de governo.
+SQ03_0063_0190 = A Plutocracia da Europa Ocidental praticamente a abandonou e nem sequer a inclui no que administra.|É um verdadeiro “inferno”, onde o mal se espalha às claras.
+SQ03_0063_0200_00 = Por causa dos próprios desejos ou para sobreviver, as pessoas são capazes de sujar as mãos com qualquer maldade.|O ser humano é isso... Não acha?
+SQ03_0063_0200_01 = Acho.<Voice=SC_PLYR_SQ03_0063_0200_01_A>|Não acho.<Voice=SC_PLYR_SQ03_0063_0200_01_B>
+SQ03_0063_0200_02 = Diante das palavras de <color=BLUE>Nicola</color>, balanço a cabeça em negativa.<keywait>||É verdade que as pessoas têm um lado egoísta e talvez tenham até um lado que mereça ser chamado de mau.<keywait>||Mas, quando olho, por exemplo, para a <color=BLUE>Tohsaka</color> ou a <color=BLUE>Rani</color>, penso que, em essência, o ser humano é uma criatura gentil.
+SQ03_0063_0200_03 = Ah, é? Se é assim que você pensa, não vou negar, é claro.|Mas acho uma ideia ingênua.
+SQ03_0063_0200_04 = Diante das palavras de <color=BLUE>Nicola</color>, concordo sem pensar.<keywait>||Quando olho para a <color=BLUE>Tohsaka</color> ou a <color=BLUE>Rani</color>, acho que o ser humano é uma criatura gentil. Mas essa deve ser só uma das faces dele.<keywait>||Depois de ouvir o passado de <color=BLUE>Nicola</color>, não consigo afirmar que a essência humana não seja o mal.
+SQ03_0063_0200_05 = Ah, é? Fico feliz que você entenda.|É claro que eu também quero acreditar que o ser humano é uma criatura gentil, mas...
+SQ03_0063_0200_06 = Com essas palavras, <color=BLUE>Nicola</color> sorri com um quê de tristeza.<keywait>||A família, perdida no caos causado pelo esgotamento dos recursos. A terra natal, transformada num inferno em que o mal se alastra.<keywait>||Em meio a tudo isso, por que <color=BLUE>Nicola</color> entrou na Guerra do Santo Graal?<keywait>||Será que o desejo que tem é...
+SQ03_0063_0210 = Trazer a família de volta à vida?<Voice=SC_PLYR_SQ03_0063_0210_A>|Levar paz à sua terra natal?<Voice=SC_PLYR_SQ03_0063_0210_B>
+SQ03_0063_0220 = Não, não é isso.|Desejar algo assim não resolveria nada.|Por isso, ao <color=BLUE>Leo-sama</color>, eu...
+SQ03_0063_0230 = ... Não. Vamos parar por aqui.|Hoje me deixei levar por você e falei demais.|Se houver outra oportunidade, eu conto o resto.
+SQ03_0064_0010 = ... Aconteceu alguma coisa?|Você não precisa disso, não é?
+SQ03_0064_0020 = Vamos, pode me dar esse histórico de compras da loja?
+SQ03_0064_0030 = Dou.<Voice=SC_PLYR_SQ03_0064_0030_A>|Pensando bem, não dou.<Voice=SC_PLYR_SQ03_0064_0030_B>
+SQ03_0065_0010 = Intriga-me que Nicola quisesse ver o histórico de compras de Leo, mas...
+SQ03_0065_0011 = Há quem diga que o ser humano nasce mau e quem diga que nasce bom.|Qual das duas é a essência dele, nem eu sei.
+SQ03_0065_0012 = Então Nicola-san é do tipo que carrega um passado barra-pesada.
+SQ03_0065_0020 = Ainda teremos ocasião de saber.|Contanto que Nicola continue com vida até lá.
+SQ03_0065_0021 = Só acho que não convém decretar que seja o mal e perder a esperança no futuro.
+SQ03_0065_0022 = Parece só frieza, mas no fundo tem até um certo fogo.|Olha, eu não desgosto de Nicola-san.
+SQ03_0066_0010 = Quero agradecer mais uma vez.|Foi muito bom você ter me trazido o histórico de compras.
+SQ03_0066_0020 = Eu só queria ver o histórico para saber dos passos do <color=BLUE>Leo-sama</color>.|Não pretendo usar para nada de mau, pode confiar.
+SQ03_0066_0030 = Aliás, parece que você se dá bem com o <color=BLUE>Leo-sama</color>.|Para falar a verdade, sinto inveja.
+SQ03_0066_0040 = Mas acho que também entendi um pouco do seu encanto, que desperta o interesse até do <color=BLUE>Leo-sama</color>.
+SQ03_0066_0050 = Você procura uma especiaria com toda a inocência, reúne dados com toda a inocência e entrega tudo a outra pessoa.|O que existe na sua raiz é o bem...
+SQ03_0066_0060 = Não, talvez eu deva dizer que você é “das antigas”.|Há em você uma espécie de calor, de ternura, que as pessoas de hoje perderam.
+SQ03_0066_0070 = É por isso que você é “uma pessoa estranha”.|Para <ruby=mim>alguém de hoje</ruby>, isso é esquisito, mas pode se orgulhar desse seu jeito de ser.
+SQ03_0067_0010 = Ah!|Chegou bem na hora!
+SQ03_0067_0020 = Com a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH que você me trouxe, acabei de concluir um produto novo!
+SQ03_0067_0020_00 = Que produto?<Voice=SC_PLYR_SQ03_0067_0020_00_A>|Que curry?<Voice=SC_PLYR_SQ03_0067_0020_00_B>
+SQ03_0067_0020_01 = Hã? Pare com isso!|Falando desse jeito, até parece que eu só me interesso por curry!
+SQ03_0067_0030 = São novas versões do <color=RED>pão de curry</color> e do <color=RED>pão de yakisoba</color>, com o efeito reforçado pela <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH.|Tenho muito orgulho deles, então prove um dia!
+SQ03_0068_0010 = Hehehe. Então você veio falar comigo.|É o fruto da aura de “fale comigo” que venho emanando sem parar, com toda a <ruby=Passion>paixão</ruby>.
+SQ03_0068_0010_00 = Passion?<Voice=SC_PLYR_SQ03_0068_0010_00_A>|Aura de “fale comigo”?<Voice=SC_PLYR_SQ03_0068_0010_00_B>
+SQ03_0068_0010_01 = Estou sabendo, viu?|Você anda por aí ouvindo pedidos, tanto dos participantes quanto da administração.
+SQ03_0068_0010_02 = Quero dar um jeito nesta <ruby=Passion>paixão</ruby> que transborda de mim!|E, para isso...|tenho um pedido a lhe fazer!
+SQ03_0068_0010_03 = Estou sabendo, viu?|Você anda por aí ouvindo pedidos, tanto dos Mestres participantes quanto da administração.
+SQ03_0068_0010_04 = Por isso eu...!|Emanei desesperadamente a aura de “fale comigo” e fiquei à espera de que você me chamasse!
+SQ03_0068_0020 = O tom é educado, mas o NPC da administração bufa de tanta empolgação.<keywait>||Já estamos na terceira rodada da Guerra do Santo Graal e, sem que eu percebesse, um certo público passou a me ver como “a pessoa que ouve pedidos”.<keywait>||E então, qual será o pedido dele...?
+SQ03_0068_0020_00 = É que tenho interesse em “certa pessoa” entre os participantes.|Quero investigar o comportamento dessa “certa pessoa”.|Afinal, essa “certa pessoa” é certa...
+SQ03_0068_0020_01 = Quantas “certas”, hein?<Voice=SC_PLYR_SQ03_0068_0020_01_A>|Que “certa pessoa” é essa?<Voice=SC_PLYR_SQ03_0068_0020_01_B>
+SQ03_0068_0020_02 = Opa, peço desculpas.|Essa “certa pessoa” é <color=BLUE>Rani VIII</color>.
+SQ03_0068_0020_03 = Meu <ruby=trabalho>papel</ruby> é observar o comportamento dos participantes. Também venho acompanhando de perto a <color=BLUE>Rani-san</color>, mas nela não existe absolutamente nada que se chame “emoção”.
+SQ03_0068_0020_04 = Nem pela Guerra do Santo Graal, em que deve ter entrado por vontade própria, nem pelo dia a dia, nem pela sobrevivência...|Ela não parece ter “<ruby=Passion>paixão</ruby>” por nada.
+SQ03_0068_0020_05 = A “<ruby=Passion>paixão</ruby>” é uma <ruby=elemento>emoção</ruby> essencial, que todo ser humano deve ter.|Fiquei preocupado com ela, que não tem paixão, e, ao mesmo tempo, interessado!
+SQ03_0068_0020_06 = Não tive muitas ocasiões de falar com ela, mas a <color=BLUE>Rani</color> de fato encara tudo com calma e nunca se abala.<keywait>||Bem que eu gostaria de vê-la, ao menos uma vez, com um interesse profundo por algo, tomada pela emoção... eu acho.
+SQ03_0068_0020_07 = Isso! Emoção é <ruby=Passion>paixão</ruby>! E paixão é <ruby=Passion>emoção</ruby>!|Por isso, quero que você me ajude a mexer com as emoções de <color=BLUE>Rani VIII</color>.
+SQ03_0068_0020_08 = E então?|Aceita o meu pedido?
+SQ03_0068_0020_09 = Hehehe, é assim que se fala!|Ninguém entre os participantes cai tão fácil num pe...|Digo, ninguém é tão confiável quanto você!
+SQ03_0068_0020_09_00 = Pois bem, vamos direto ao assunto.|Você teria alguma ideia para despertar as emoções que devem dormir dentro da <color=BLUE>Rani-san</color>?
+SQ03_0068_0020_10 = Uma forma de despertar as emoções da <color=BLUE>Rani</color>, é...? Falar é fácil, mas, pelo jeito dela, não vai ser nada simples.<keywait>||Mas, se eu conseguir chamar a atenção dela de algum modo e despertar seu interesse, talvez dê para fazê-la rir ou se surpreender.<keywait>||Isso. Por exemplo...
+SQ03_0068_0030 = Mostrar um número cômico.<Voice=SC_PLYR_SQ03_0068_0030_A>|Dançar break.<Voice=SC_PLYR_SQ03_0068_0030_B>|Convidar para almoçar.<Voice=SC_PLYR_SQ03_0068_0030_C>|Dar um presente.<Voice=SC_PLYR_SQ03_0068_0030_D>
+SQ03_0068_0030_00 = U-Um número cômico? Para a <color=BLUE>Rani-san</color>?|Tenho alguns na manga, mas não acho que a minha arte consiga despertar as emoções da <color=BLUE>Rani-san</color>!
+SQ03_0068_0030_01 = E o que mais?|Não há um jeito bom de despertar as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0068_0030_02 = Mostrar um número cômico.<Voice=SC_PLYR_SQ03_0068_0030_02_A>|Dançar break.<Voice=SC_PLYR_SQ03_0068_0030_02_B>|Convidar para almoçar.<Voice=SC_PLYR_SQ03_0068_0030_02_C>|Dar um presente.<Voice=SC_PLYR_SQ03_0068_0030_02_D>
+SQ03_0068_0030_03 = Br-Br-Br-Break? Para a <color=BLUE>Rani-san</color>?|Posso rodopiar feito louco bem na frente dela, que só consigo imaginar que vou ser completamente ignorado!
+SQ03_0068_0030_04 = E o que mais?|Não há um jeito bom de despertar as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0068_0030_05 = Mostrar um número cômico.<Voice=SC_PLYR_SQ03_0068_0030_05_A>|Dançar break.<Voice=SC_PLYR_SQ03_0068_0030_05_B>|Convidar para almoçar.<Voice=SC_PLYR_SQ03_0068_0030_05_C>|Dar um presente.<Voice=SC_PLYR_SQ03_0068_0030_05_D>
+SQ03_0068_0030_06 = A <color=BLUE>Rani-san</color>?! P-P-Para almoçar?|Com certeza eu ia ficar sem assunto.|Não me sinto capaz de manter uma conversa charmosa com ela!
+SQ03_0068_0030_07 = E o que mais?|Não há um jeito bom de despertar as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0068_0030_08 = Mostrar um número cômico.<Voice=SC_PLYR_SQ03_0068_0030_08_A>|Dançar break.<Voice=SC_PLYR_SQ03_0068_0030_08_B>|Convidar para almoçar.<Voice=SC_PLYR_SQ03_0068_0030_08_C>|Dar um presente.<Voice=SC_PLYR_SQ03_0068_0030_08_D>
+SQ03_0068_0030_09 = Um presente! De fato, se dermos à <color=BLUE>Rani-san</color> algo que desperte o interesse dela, talvez consigamos fazer aflorar suas emoções!
+SQ03_0068_0030_10 = Muito bem! O próximo passo é decidir o que dar à <color=BLUE>Rani-san</color>...
+SQ03_0068_0030_11 = Meu bom gosto para essas coisas é zero.|O seu também, não é?|Está escrito na sua cara que não tem muito!
+SQ03_0068_0030_12 = Que falta de educação!<Voice=SC_PLYR_SQ03_0068_0030_12_A>|É, não tenho mesmo...<Voice=SC_PLYR_SQ03_0068_0030_12_B>|Claro que tenho!<Voice=SC_PLYR_SQ03_0068_0030_12_C>
+SQ03_0068_0030_13 = Hehe. Essa irritação toda é a prova de que falta bom gosto.|E é justamente por isso que o melhor agora é recorrer a outra pessoa!
+SQ03_0068_0030_14 = Hehehe, a sinceridade é uma virtude.|Então vamos recorrer a outra pessoa, sem a menor vergonha!
+SQ03_0068_0030_15 = Primeiro, quero que você dê uma volta pela igreja e <color=RED>pesquise um presente</color> à altura da <color=BLUE>Rani-san</color>.
+SQ03_0068_0030_16 = Quando tiver conversado com algumas pessoas e terminado a pesquisa, <color=RED>consiga o presente</color> e traga para mim <color=RED>até o fim do período de preparação</color>!
+SQ03_0068_0030_17 = Quê? Vai recusar?|Depois de ouvir a conversa toda?|Você tem um gosto bem peculiar...
+SQ03_0068_0030_18 = Se mudar de ideia, fale comigo outra vez.|Eu acredito que essa mudança virá.
+SQ03_0075_0010 = Hehehe, você voltou.|Eu acreditava na sua <ruby=Passion>paixão</ruby>.
+SQ03_0075_0020 = Quero que você me ajude a mexer com as emoções de <color=BLUE>Rani VIII</color>.|E então? Aceita o meu pedido?
+SQ03_0076_0010 = E então? A procura do presente para <color=BLUE>Rani VIII</color> está correndo bem?
+SQ03_0076_0020 = Primeiro, quero que você dê uma volta pela igreja e <color=RED>pesquise um presente</color> à altura da <color=BLUE>Rani-san</color>.
+SQ03_0076_0030 = Quando tiver conversado com algumas pessoas e terminado a pesquisa, <color=RED>consiga o presente</color> e traga para mim <color=RED>até o fim do período de preparação</color>.
+SQ03_0077_0010 = Um presente que mexa com as emoções de Rani?|Eu mesma poderia pensar em algo, mas...
+SQ03_0077_0011 = Um presente que mexa com as emoções de Rani, é?
+SQ03_0077_0012 = Um presente que mexa com as emoções da Rani-san...|Tofu frito não serve, né?
+SQ03_0077_0020 = Há também as modas desta época.|Convém perguntar ao pessoal da base.
+SQ03_0077_0021 = Também não tenho experiência nessas coisas.|Vamos recorrer a alguém da igreja.
+SQ03_0077_0022 = Melhor não forçar a barra|e contar com o pessoal da igreja!
+SQ03_0078_0010 = Maestro, vais direto para a Arena?
+SQ03_0078_0010_00 = Quanto ao presente para <color=BLUE>Rani</color>, não convém investigar um pouco mais?|Vamos à Arena depois de terminar a pesquisa.
+SQ03_0078_0011 = <honorific m=Mestre f=Mestra>, pretende ir direto para a Arena?
+SQ03_0078_0011_00 = Pelo visto, a pesquisa do presente para <color=BLUE>Rani</color> ainda não acabou.|Vamos à Arena depois de terminá-la.
+SQ03_0078_0012 = <ruby=Mestre>Meu amo</ruby>, você quer ir direto pra Arena?
+SQ03_0078_0012_00 = E o presente pra <color=BLUE>Rani-san</color>? Não é melhor pesquisar mais um pouquinho?|A gente vai pra Arena depois de terminar isso!
+SQ03_0079_0010 = Ora, ora. Então você quer dar à <color=BLUE>Rani VIII</color> um presente que desperte as emoções dela...|Mas por que isso agora?
+SQ03_0079_0020 = Foi um pedido que recebi.<Voice=SC_PLYR_SQ03_0079_0020_A>|Quero me aproximar da Rani.<Voice=SC_PLYR_SQ03_0079_0020_B>|Isso é segredo.<Voice=SC_PLYR_SQ03_0079_0020_C>
+SQ03_0080_0010 = Ah, para com essa história!|Aposto que você gosta mesmo é da <color=BLUE>Rani VIII</color>, né?|Não subestime as minhas curiosidades.
+SQ03_0080_0010_00 = Hum... Então você é do time da <color=BLUE>Rani</color>.|Eu podia jurar que era do time da <color=BLUE>Tohsaka Rin</color>.
+SQ03_0080_0010_01 = Nesse caso, espere só um pouquinho.|Das curiosidades acumuladas no meu cérebro, vou extrair o presente certo pra você dar.
+SQ03_0080_0010_02 = Hmm... Deixa eu ver...
+SQ03_0080_0010_03 = Toc, toc, toc, toc, toc, toc...
+SQ03_0080_0010_04 = Plim! O resultado é que, nessas horas, o melhor é escolher algo mais leve.|É isso! Sem sombra de dúvida, tem que ser comida ou bebida!
+SQ03_0080_0010_05 = Segundo as minhas curiosidades, a <color=BLUE>Rani</color> é do Oriente Médio.|Que tal dar a ela um <color=RED>sahlab</color>, uma bebida famosa por lá?
+SQ03_0080_0010_06 = Se provar um sabor da terra natal neste mundo virtual, ela vai ficar contente.|Garanto que vai explodir de emoção... em silêncio!
+SQ03_0080_0010_07 = Sobre o sahlab, pergunte na loja.|Acho que a <color=RED>dificuldade</color> de conseguir é <color=RED>baixa</color>.
+SQ03_0081_0010 = Sobre o <color=RED>sahlab</color>, que deve agradar à <color=BLUE>Rani VIII</color>, é melhor perguntar na loja.
+SQ03_0081_0020 = Acho que a <color=RED>dificuldade</color> de conseguir é <color=RED>baixa</color>.|Que tal dar um pulinho lá?
+SQ03_0082_0010 = ... Hum, hum.|Então você tá pesquisando o que dar de presente pra <color=BLUE>Rani VIII</color>, é?
+SQ03_0082_0010_00 = Um presente pra <color=BLUE>Rani VIII</color>!|Não acredito, <color=BLUE><givenname>-chan</color>!|É LOVE total por aquela menina?!
+SQ03_0082_0020 = Não é bem isso.<Voice=SC_PLYR_SQ03_0082_0020_A>|É LOVE total!<Voice=SC_PLYR_SQ03_0082_0020_B>|Bom, deixando isso de lado...<Voice=SC_PLYR_SQ03_0082_0020_C>
+SQ03_0083_0010 = Ah, não é?|Ela parece fria, mas tem cara de ser bem gentil.|Não seria nada estranho você ter interesse, mas...
+SQ03_0084_0010 = Minha nossa! Quanto fogo!|É complicado ver a pessoa por quem eu torço suspirar por outra, mas eu aguento firme.
+SQ03_0084_0010_00 = Aaaai!|Desconversar assim é o que há de mais suspeito!|Tudo bem, vai ser um segredinho só nosso!
+SQ03_0085_0010 = ... Vejamos.|Um presente pra despertar as emoções da <color=BLUE>Rani-chan</color>...|Eu, que sou mestre no amor, acho que o caminho é...
+SQ03_0085_0020 = Já sei! Vamos de operação susto.|Que tal entregar um “<color=RED>item amaldiçoado da pesada</color>” e pegar a <color=BLUE>Rani-chan</color> de surpresa?
+SQ03_0085_0020_00 = Hã?<Voice=SC_PLYR_SQ03_0085_0020_00_A>|Item amaldiçoado da pesada?<Voice=SC_PLYR_SQ03_0085_0020_00_B>|... Do que você está falando?<Voice=SC_PLYR_SQ03_0085_0020_00_C>
+SQ03_0085_0030 = Ela é de poucas emoções, não é?|Então tentar alegrar ou divertir não causa impacto suficiente...
+SQ03_0085_0030_00 = Por isso, você entrega a “<color=RED>cauda do Guarda-chuva Negro</color>”, o item mais amaldiçoado da Arena da terceira rodada, e dá um susto daqueles nela!
+SQ03_0085_0030_01 = O Guarda-chuva Negro é um inimigo de arrepiar. Dizem os boatos que ele suga o “rancor” dos Mestres que derrotou pra ficar mais forte.
+SQ03_0085_0030_02 = Ao ver a cauda de um inimigo com tanta cara de amaldiçoado, até a <color=BLUE>Rani-chan</color> vai gritar “Ai, que medo!”.|A emoção é garantida!
+SQ03_0085_0030_03 = Ah, mas não é nada perigoso, que amaldiçoe na hora quem põe a mão.|Quanto a isso, não precisa se preocupar!
+SQ03_0085_0040 = A <color=RED>dificuldade</color> de conseguir talvez seja <color=RED>alta</color>, mas derrote o “<color=RED>Guarda-chuva Negro</color>” na Arena e traga a cauda dele!
+SQ03_0086_0010 = A “<color=RED>cauda do Guarda-chuva Negro</color>”, que deve assustar a <color=BLUE>Rani-chan</color>, dá pra conseguir derrotando o inimigo na Arena.
+SQ03_0086_0020 = A <color=RED>dificuldade</color> de conseguir talvez seja <color=RED>alta</color>, mas capriche e traga essa cauda!
+SQ03_0087_0010 = Entendi, um presente para a <color=BLUE>Rani-san</color>.|Dar presente a alguém que pode virar sua adversária... Você faz umas coisas curiosas, sabia?
+SQ03_0087_0010_00 = Ah, não deve ser o caso, mas...|você não tem nenhuma intenção impura com a <color=BLUE>Rani-san</color>, tem?
+SQ03_0087_0010_00_00 = Não entendo muito de assuntos do coração, mas será que esse ar misterioso da <color=BLUE>Rani-san</color> tem um encanto que atrai as pessoas...?
+SQ03_0087_0010_01 = De jeito nenhum.<Voice=SC_PLYR_SQ03_0087_0010_01_A>|Impura como?<Voice=SC_PLYR_SQ03_0087_0010_01_B>|... Tenho, sim.<Voice=SC_PLYR_SQ03_0087_0010_01_C>
+SQ03_0087_0010_01_00 = Ah, é?|Então não há problema.|Desculpe a pergunta estranha.
+SQ03_0087_0010_01_01 = Ah, não é nada.|Não quis dizer nada de mais com isso...|Desculpe a pergunta estranha.
+SQ03_0087_0010_01_02 = A-Ah, é mesmo?|Então, como NPC da administração, não posso ajudar em atos impuros...!
+SQ03_0087_0010_01_03 = Mentira, mentira!<Voice=SC_PLYR_SQ03_0087_0010_01_03_A>|É brincadeira!<Voice=SC_PLYR_SQ03_0087_0010_01_03_B>|Está com ciúme?<Voice=SC_PLYR_SQ03_0087_0010_01_03_C>
+SQ03_0087_0010_01_04 = Não é nada disso.|Não pode ficar brincando assim com NPCs, viu?
+SQ03_0087_0010_03 = Um presente para despertar as emoções da <color=BLUE>Rani-san</color>...|Que tal não inventar muito e dar algo bonito?
+SQ03_0087_0010_04 = Há uma pedra rara dos campos de neve, a <color=RED>criolita</color>.|Se der uma a ela, acho que até a <color=BLUE>Rani-san</color> vai se encantar com o brilho.
+SQ03_0087_0010_05 = Deve ser possível encontrar criolita na Arena.|Acho que a <color=RED>dificuldade</color> de conseguir é <color=RED>média</color>, então tente procurar.
+SQ03_0091_0010 = Deve ser possível encontrar <color=RED>criolita</color>, que deve agradar à <color=BLUE>Rani-san</color>, em algum lugar da Arena.
+SQ03_0091_0020 = A <color=RED>dificuldade</color> de conseguir é <color=RED>média</color>, e tenho certeza de que a <color=BLUE>Rani-san</color> vai gostar do presente.|Se tiver a oportunidade, procure.
+SQ03_0091_0020_00 = Umu. Creio que já reunimos informações suficientes.|Temos três candidatos a presente para mexer com as emoções de <color=BLUE>Rani</color>.
+SQ03_0091_0020_01 = O “sahlab”, que se consegue na loja, a “criolita”, que está na Arena, e a “cauda do Guarda-chuva Negro”, que está com um inimigo...
+SQ03_0091_0020_01_00 = Alegrá-la com um sabor da terra natal, encantá-la com uma bela pedra ou surpreendê-la com um presente extravagante.|É uma das três opções.
+SQ03_0091_0020_02 = Para cumprir o pedido, deve bastar um.|Mas, se levarmos todos, talvez a recompensa seja maior.
+SQ03_0091_0020_03 = Só que... a dificuldade de conseguir cada um parece ser diferente.|Quantos levar e quais levar, decide como bem entenderes.
+SQ03_0091_0020_04 = Perguntar na loja, procurar na Arena ou tomar do inimigo...|Então, o que fazemos?
+SQ03_0091_0021_00 = Certo. Creio que já reunimos informações suficientes.|Temos três candidatos a presente para mexer com as emoções de <color=BLUE>Rani</color>.
+SQ03_0091_0021_01 = O “sahlab”, que se consegue na loja, a “criolita”, que está na Arena, e a “cauda do Guarda-chuva Negro”, que está com um inimigo...
+SQ03_0091_0021_01_00 = Alegrá-la com um sabor da terra natal, encantá-la com uma bela pedra ou surpreendê-la com um presente extravagante.|É uma das três opções.
+SQ03_0091_0021_02 = Para cumprir o pedido, deve bastar um.|Mas, se levarmos todos, talvez a recompensa seja maior.
+SQ03_0091_0021_03 = Só que... a dificuldade de conseguir cada um parece ser diferente.|Quantos levar e quais levar, a decisão é sua, <honorific m=Mestre f=Mestra>.
+SQ03_0091_0021_04 = Perguntar na loja, procurar na Arena ou tomar do inimigo...|E então, o que fazemos?
+SQ03_0091_0022_00 = Hmm. Acho que já deu de juntar informação, né?|São três candidatos a presente pra mexer com as emoções da <color=BLUE>Rani-san</color>.
+SQ03_0091_0022_01 = O “sahlab”, que dá pra conseguir na loja, a “criolita”, que tá na Arena, e a “cauda do Guarda-chuva Negro”, que tá com um inimigo...
+SQ03_0091_0022_01_00 = Alegrar com um sabor da terra natal, encantar com uma pedra linda ou surpreender com um presente extravagante.|É uma das três opções, né?
+SQ03_0091_0022_02 = Pra cumprir o pedido, um só deve bastar.|Mas, se a gente levar tudo, pode ser que ganhe mais recompensa!
+SQ03_0091_0022_03 = Só que... a dificuldade de conseguir cada um parece ser diferente.|Quantos levar e quais levar, quem decide é você, <ruby=Mestre>meu amo</ruby>!
+SQ03_0091_0022_04 = Perguntar na loja, procurar na Arena ou tomar do inimigo...|E aí, o que a gente faz?
+SQ03_0092_0010 = Hã?|Está procurando uma bebida chamada “sahlab” para dar à <color=BLUE>Rani-san</color>?
+SQ03_0092_0020 = Acabei de pegar uns ingredientes com o chef para desenvolver um produto novo.|Sabendo o modo de preparo, talvez dê para fazer.
+SQ03_0092_0030 = Sendo assim...|pesquise na biblioteca como se faz sahlab e volte aqui!
+SQ03_0092_0030_00 = Brincadeira.|Você acabou de pensar “ai, que preguiça”, não foi?|Pode deixar comigo, que eu resolvo num instante!
+SQ03_0092_0030_01 = Avante!|Protocolo Sahlab, abrir...!
+SQ03_0092_0030_02 = Desculpe a demora!|O “sahlab” especial da loja está pronto, em grande estilo.|Hmm, que aroma bom, simples e suave!
+SQ03_0092_0030_03 = Acabou de entrar no estoque da loja.|Quer aproveitar e já levar um?
+SQ03_0093_0010 = Hum. Então essa é a tal bebida chamada sahlab?|Que consistência cremosa mais curiosa. Interessante.
+SQ03_0093_0011 = Entendo. Então essa é a tal bebida chamada sahlab?|O aroma é muito bom.|Dá até vontade de provar, mas...
+SQ03_0093_0012 = Olha só, então isso é sahlab?|Que bebida mais adorável!|É puro sah-love, sacou?
+SQ03_0093_0020 = Maestro.|Também quero desse chá.|Antes de o entregares a <color=BLUE>Rani</color>, deixa-me prová-lo.
+SQ03_0093_0020_00 = Pode.<Voice=SC_PLYR_SQ03_0093_0020_00_A>|Tenha modos.<Voice=SC_PLYR_SQ03_0093_0020_00_B>
+SQ03_0093_0020_01 = Hum, quanta severidade a tua.|Bem, isso é mesmo um presente para <color=BLUE>Rani</color>.|Um dia, prepara um presente só para mim.
+SQ03_0093_0020_02 = Umu. Assim é que se fala.|Então, um golinho...
+SQ03_0093_0020_02_00 = Era o que eu ia fazer, mas isso é um presente para <color=BLUE>Rani</color>. Não sou tão sem tato a ponto de tomar o presente de outra pessoa.|Um dia, prepara um só para mim.
+SQ03_0093_0020_03 = ... Pois bem.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?
+SQ03_0093_0021 = ...<Voice=SC_PLYR_SQ03_0093_0021_A>
+SQ03_0093_0021_00 = Hm? Ei, ei, <honorific m=Mestre f=Mestra>.|Não vai inventar de tomar um gole antes de entregar a quem pediu, vai?
+SQ03_0093_0021_01 = Vou tomar um gole antes de entregar.<Voice=SC_PLYR_SQ03_0093_0021_01_A>|... Não, aí também já é demais.<Voice=SC_PLYR_SQ03_0093_0021_01_B>
 SQ03_0093_0021_02 =
-SQ03_0093_0021_03 =
-SQ03_0093_0021_04 =
-SQ03_0093_0021_05 =
-SQ03_0093_0022_00 =
-SQ03_0093_0022_01 =
-SQ03_0093_0022_02 =
-SQ03_0093_0022_03 =
-SQ03_0093_0022_03_00 =
-SQ03_0093_0022_04 =
-SQ03_0093_0022_05 =
-SQ03_0094_0010 =
-SQ03_0094_0010_01 =
-SQ03_0094_0010_02 =
-SQ03_0094_0010_02_00 =
-SQ03_0094_0010_03 =
-SQ03_0094_0010_04 =
-SQ03_0094_0010_05 =
-SQ03_0094_0011 =
-SQ03_0094_0011_01 =
-SQ03_0094_0011_01_00 =
-SQ03_0094_0011_02 =
-SQ03_0094_0011_03 =
-SQ03_0094_0011_04 =
-SQ03_0094_0012 =
-SQ03_0094_0012_01 =
-SQ03_0094_0012_02 =
-SQ03_0094_0012_02_00 =
-SQ03_0094_0012_03 =
-SQ03_0094_0012_04 =
-SQ03_0094_0012_05 =
-SQ03_0095_0010 =
-SQ03_0095_0011 =
-SQ03_0095_0012 =
-SQ03_0095_0020 =
-SQ03_0095_0020_00 =
-SQ03_0095_0020_01 =
-SQ03_0095_0020_02 =
-SQ03_0095_0020_03 =
-SQ03_0095_0021 =
-SQ03_0095_0021_00 =
-SQ03_0095_0021_01 =
-SQ03_0095_0021_02 =
-SQ03_0095_0022 =
-SQ03_0095_0022_00 =
-SQ03_0095_0022_01 =
-SQ03_0095_0022_02 =
-SQ03_0096_0010 =
-SQ03_0096_0011 =
-SQ03_0096_0012 =
-SQ03_0096_0020 =
-SQ03_0096_0020_00 =
-SQ03_0096_0020_00_00 =
-SQ03_0096_0020_01 =
-SQ03_0096_0020_02 =
-SQ03_0096_0020_03 =
-SQ03_0096_0020_04 =
-SQ03_0096_0020_05 =
-SQ03_0096_0020_06 =
-SQ03_0096_0020_07 =
-SQ03_0096_0020_08 =
-SQ03_0096_0020_09 =
-SQ03_0096_0021 =
+SQ03_0093_0021_03 = Se eu souber a receita, posso até preparar um dia.|Por isso, nada de prova.
+SQ03_0093_0021_04 = Que pergunta tola a minha.|Se eu souber a receita, posso até preparar um.|Por isso, desista da prova.
+SQ03_0093_0021_05 = ... Pois bem.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?
+SQ03_0093_0022_00 = ... M-Mas parece que falta um tchã.|E se a gente puser alguma coisa por cima?|Shichimi, pimenta sansho...
+SQ03_0093_0022_01 = Boa!<Voice=SC_PLYR_SQ03_0093_0022_01_A>|Tenha modos.<Voice=SC_PLYR_SQ03_0093_0022_01_B>|...<Voice=SC_PLYR_SQ03_0093_0022_01_C>
+SQ03_0093_0022_02 = Ai, <ruby=Mestre>meu amo</ruby>, você topa tudo mesmo, adoro!|Então deixa eu pegar aqui o meu shichimi particular...
+SQ03_0093_0022_03 = ... Péra, eu nem tenho shichimi particular!|Logo eu, com tamanha falta de preparo!
+SQ03_0093_0022_03_00 = Não tem jeito, né?|Desta vez, a <color=BLUE>Rani-san</color> vai ficar com o sahlab puro mesmo!
+SQ03_0093_0022_04 = Buááá, <ruby=Mestre>meu amo</ruby>, que severidade!|Foi só uma piadinha de raposa.|Eu não ia mexer no presente dos outros sem pedir!
+SQ03_0093_0022_05 = ... Bom, bom.|Eram três candidatos a presente pra <color=BLUE>Rani-san</color>.|O que a gente faz agora?
+SQ03_0094_0010 = Vê. Pela cauda peculiar e pelo corpo negro, aquele inimigo só pode ser o “Guarda-chuva Negro” de que falou o bibliotecário.
+SQ03_0094_0010_01 = Sem derrotá-lo, não teremos a cauda.|Maestro, o que fazemos?
+SQ03_0094_0010_02 = Lutar.<Voice=SC_PLYR_SQ03_0094_0010_02_A>|Observar.<Voice=SC_PLYR_SQ03_0094_0010_02_B>
+SQ03_0094_0010_02_00 = Muito bem.|Vamos então confiscar a cauda daquele inimigo.
+SQ03_0094_0010_03 = Pelo corpo todo negro e pela cauda peculiar, aquele inimigo deve ter a “cauda do Guarda-chuva Negro”, um dos candidatos a presente para <color=BLUE>Rani</color>.
+SQ03_0094_0010_04 = Sem derrotá-lo, não teremos o que buscamos.|Maestro, o que fazemos?
+SQ03_0094_0010_05 = Lutar.<Voice=SC_PLYR_SQ03_0094_0010_05_A>|Observar.<Voice=SC_PLYR_SQ03_0094_0010_05_B>
+SQ03_0094_0011 = Pela cauda peculiar e pelo corpo negro, aquele deve ser o “Guarda-chuva Negro” de que falou o bibliotecário.
+SQ03_0094_0011_01 = Derrotar para tomar algo me incomoda um pouco, mas aquilo é só um tipo de dado criado pela SE.RA.PH.|Não há com que se preocupar. ... Vamos lutar, <honorific m=Mestre f=Mestra>?
+SQ03_0094_0011_01_00 = Certo, às suas ordens...!
+SQ03_0094_0011_02 = Pelo corpo todo negro e pela cauda peculiar, aquele inimigo deve ter a “cauda do Guarda-chuva Negro”, um dos candidatos a presente para <color=BLUE>Rani</color>.
+SQ03_0094_0011_03 = Se não o derrotarmos, não teremos o que buscamos.|O que fazemos, <honorific m=Mestre f=Mestra>?
+SQ03_0094_0011_04 = Lutar.<Voice=SC_PLYR_SQ03_0094_0011_04_A>|Observar.<Voice=SC_PLYR_SQ03_0094_0011_04_B>
+SQ03_0094_0012 = Opa, opa? Corpo todo negro, cauda peculiar...|Aquele inimigo deve ser o “Guarda-chuva Negro” que o bibliotecário falou!
+SQ03_0094_0012_01 = Se a gente não derrotar, pelo visto não consegue o que veio buscar.|... Vamos acabar com ele agora mesmo?
+SQ03_0094_0012_02 = Acabar com ele.<Voice=SC_PLYR_SQ03_0094_0012_02_A>|Observar.<Voice=SC_PLYR_SQ03_0094_0012_02_B>
+SQ03_0094_0012_02_00 = Então tá!|Inimigo amaldiçoado não mete medo na gente.|Vamos arrancar a cauda dele!
+SQ03_0094_0012_03 = Corpo todo negro, cauda peculiar...|Acho que aquele inimigo tem a “cauda do Guarda-chuva Negro”, um dos candidatos a presente pra <color=BLUE>Rani-san</color>.
+SQ03_0094_0012_04 = Se a gente não derrotar, pelo visto não consegue o que veio buscar.|... Vamos acabar com ele agora mesmo?
+SQ03_0094_0012_05 = Acabar com ele.<Voice=SC_PLYR_SQ03_0094_0012_05_A>|Observar.<Voice=SC_PLYR_SQ03_0094_0012_05_B>
+SQ03_0095_0010 = Conseguiste a “cauda do Guarda-chuva Negro”, e com maestria.|Umu... É uma cauda deveras horripilante.
+SQ03_0095_0011 = Certo.|Conseguimos a “cauda do Guarda-chuva Negro”.|Entendo... É uma cauda bem esquisita.
+SQ03_0095_0012 = Êêê!|Conseguimos a “cauda do Guarda-chuva Negro”!|Hmm, realmente, é uma cauda de arrepiar ♡
+SQ03_0095_0020 = Mas aquele NPC da administração é peculiar, querendo despertar as emoções de <color=BLUE>Rani</color>.|Não achas?
+SQ03_0095_0020_00 = Acho.<Voice=SC_PLYR_SQ03_0095_0020_00_A>|Não acho.<Voice=SC_PLYR_SQ03_0095_0020_00_B>|Por quê?<Voice=SC_PLYR_SQ03_0095_0020_00_C>
+SQ03_0095_0020_01 = Os NPCs da administração deviam ser apenas seres de cérebro artificial, feitos para que a Guerra do Santo Graal corra sem tropeços.
+SQ03_0095_0020_02 = E um deles se preocupa até com as emoções de uma participante.|É um tanto estranho.|Bem, não deve ser da nossa conta, mas...
+SQ03_0095_0020_03 = Pois bem, tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?|Voltamos a quem fez o pedido?
+SQ03_0095_0021 = Mas aquele NPC da administração é peculiar, querendo despertar a <ruby=Passion>paixão</ruby> de <color=BLUE>Rani</color>.|Não acha?
+SQ03_0095_0021_00 = Os NPCs da administração são seres de cérebro artificial, feitos para que a Guerra do Santo Graal corra sem tropeços.|E um deles se preocupa até com as emoções de uma participante...
+SQ03_0095_0021_01 = Bem, em si, isso não deve fazer mal a ninguém, mas...
+SQ03_0095_0021_02 = Pois bem, tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?|Voltamos a quem fez o pedido?
+SQ03_0095_0022 = Mas querer despertar a <ruby=Passion>paixão</ruby> da <color=BLUE>Rani-san</color>...|Tem cada NPC esquisito nessa administração.|Você não acha?
+SQ03_0095_0022_00 = O papel dos NPCs da administração é tocar a Guerra do Santo Graal sem alarde. A <ruby=Passion>paixão</ruby> dos participantes não devia ter nada a ver com isso...
+SQ03_0095_0022_01 = Bom, deve ser que, de vez em quando, um deles sai do programa.|O que também deixa a gente um pouquinho preocupada.
+SQ03_0095_0022_02 = Bom, eram três candidatos a presente pra <color=BLUE>Rani-san</color>, ao todo.|O que a gente faz agora?
+SQ03_0096_0010 = Oh! Então essa é a “criolita”, o candidato a presente para <color=BLUE>Rani</color> de que falou a moça da enfermaria?|Umu, com isso ela há de se alegrar!
+SQ03_0096_0011 = Oh, então essa é a “criolita”, o candidato a presente para <color=BLUE>Rani</color> de que falou <color=BLUE>Matou Sakura</color>?|Com essa beleza, talvez até o coração dela se mova.
+SQ03_0096_0012 = Uau! Essa é a “criolita” que a <color=BLUE>Sakura-san</color> falou, um dos candidatos a presente pra <color=BLUE>Rani-san</color>!|Ai, que pedra linda ♡
+SQ03_0096_0020 = A propósito, Maestro.|Ouvi dizer que essa <color=BLUE>Rani</color> era uma das duas musas da escola das preliminares, não era?
+SQ03_0096_0020_00 = Como assim?<Voice=SC_PLYR_SQ03_0096_0020_00_A>|É bem o meu tipo.<Voice=SC_PLYR_SQ03_0096_0020_00_B>|É difícil chegar perto dela.<Voice=SC_PLYR_SQ03_0096_0020_00_C>|Por que não pode deixar passar?<Voice=SC_PLYR_SQ03_0096_0020_00_D>
+SQ03_0096_0020_00_00 = Uma musa, dizem. Isso eu não posso deixar passar.|O que pensas dessa moça?
+SQ03_0096_0020_01 = Hum, responder a uma pergunta com outra!|Que Maestro sem tato.|Ora, “como assim” nada!
+SQ03_0096_0020_02 = ... Bem, não importa.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?
+SQ03_0096_0020_03 = Oh? Então gostas de moças assim, caladas e misteriosas?
+SQ03_0096_0020_04 = ... Bem, não importa.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|E agora, o que fazemos?
+SQ03_0096_0020_05 = Hum. Entendo o que sentes, mas ela é franca e pura, e não me desagrada.|... Se bem que, como inimiga, há de dar trabalho.
+SQ03_0096_0020_06 = Pois bem.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?
+SQ03_0096_0020_07 = É que, em matéria de musas, tenho opiniões muito firmes.|Em vida, eu mesma, de certo modo, fui uma musa...
+SQ03_0096_0020_08 = ... Não, este não é o momento de falar disso.|Só complicaria a conversa.
+SQ03_0096_0020_09 = Pois bem.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?
+SQ03_0096_0021 = Por falar nisso, <honorific m=Mestre f=Mestra>, ouvi dizer que <color=BLUE>Rani</color> era uma das duas musas da escola das preliminares, ao lado de <color=BLUE>Tohsaka Rin</color>...
 SQ03_0096_0021_00 =
-SQ03_0096_0021_01 =
+SQ03_0096_0021_01 = Até que sim.<Voice=SC_PLYR_SQ03_0096_0021_01_A>|Nem tanto.<Voice=SC_PLYR_SQ03_0096_0021_01_B>|Você se interessa por isso?<Voice=SC_PLYR_SQ03_0096_0021_01_C>
 SQ03_0096_0021_02 =
-SQ03_0096_0021_03 =
+SQ03_0096_0021_03 = Pois bem.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?
 SQ03_0096_0021_04 =
-SQ03_0096_0021_05 =
-SQ03_0096_0021_06 =
+SQ03_0096_0021_05 = Pois bem.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?
+SQ03_0096_0021_06 = Ora, conhecer <honorific m=o meu Mestre f=a minha Mestra> faz parte do dever de um Servo.|Não há nenhum sentido oculto nisso.
 SQ03_0096_0021_06_00 =
-SQ03_0096_0021_07 =
-SQ03_0096_0022 =
-SQ03_0096_0022_00 =
-SQ03_0096_0022_01 =
-SQ03_0096_0022_02 =
-SQ03_0096_0022_03 =
-SQ03_0096_0022_04 =
-SQ03_0096_0022_05 =
-SQ03_0096_0022_06 =
-SQ03_0096_0022_07 =
-SQ03_0097_0010 =
-SQ03_0097_0010_00 =
-SQ03_0097_0020 =
-SQ03_0098_0010 =
-SQ03_0098_0010_00 =
-SQ03_0098_0020 =
-SQ03_0099_0010 =
-SQ03_0099_0010_00 =
-SQ03_0099_0020 =
-SQ03_0100_0010 =
-SQ03_0100_0010_00 =
-SQ03_0100_0020 =
-SQ03_0101_0010 =
-SQ03_0101_0010_00 =
-SQ03_0101_0020 =
-SQ03_0102_0010 =
-SQ03_0102_0010_0 =
-SQ03_0102_0020 =
-SQ03_0103_0010 =
-SQ03_0103_0010_00 =
-SQ03_0103_0020 =
-SQ03_0104_0010 =
-SQ03_0105_0010 =
-SQ03_0105_0020 =
-SQ03_0106_0010 =
-SQ03_0106_0010_00 =
-SQ03_0107_0010 =
-SQ03_0107_0010_00 =
-SQ03_0108_0010 =
-SQ03_0108_0020 =
-SQ03_0109_0010 =
-SQ03_0109_0010_00 =
-SQ03_0110_0010 =
-SQ03_0110_0010_00 =
-SQ03_0111_0010 =
-SQ03_0111_0020 =
-SQ03_0112_0010 =
-SQ03_0112_0010_00 =
-SQ03_0113_0010 =
-SQ03_0113_0010_00 =
-SQ03_0114_0010 =
-SQ03_0114_0010_00 =
-SQ03_0114_0010_01 =
-SQ03_0114_0010_02 =
-SQ03_0114_0020 =
-SQ03_0114_0020_00 =
-SQ03_0114_0030 =
-SQ03_0115_0010 =
-SQ03_0115_0010_00 =
-SQ03_0115_0020 =
-SQ03_0115_0030 =
-SQ03_0115_0030_00 =
-SQ03_0116_0010 =
-SQ03_0116_0010_00 =
-SQ03_0116_0020 =
-SQ03_0116_0030 =
-SQ03_0116_0030_00 =
-SQ03_0117_0010 =
-SQ03_0117_0010_00 =
-SQ03_0117_0020 =
-SQ03_0117_0030 =
-SQ03_0117_0030_00 =
-SQ03_0118_0010 =
-SQ03_0118_0020 =
-SQ03_0118_0020_00 =
-SQ03_0118_0020_01 =
-SQ03_0118_0020_02 =
-SQ03_0118_0020_03 =
-SQ03_0118_0020_04 =
-SQ03_0118_0020_05 =
-SQ03_0118_0020_06 =
-SQ03_0118_0020_07 =
-SQ03_0118_0020_08 =
-SQ03_0118_0020_09 =
-SQ03_0118_0020_10 =
-SQ03_0119_0070 =
-SQ03_0119_0080 =
-SQ03_0119_0090 =
-SQ03_0119_0100 =
-SQ03_0119_0100_00 =
-SQ03_0119_0100_01 =
-SQ03_0119_0100_01_00 =
-SQ03_0119_0100_02 =
-SQ03_0119_0100_03 =
-SQ03_0119_0100_04 =
-SQ03_0119_0100_05 =
-SQ03_0119_0100_05_00 =
-SQ03_0119_0100_06 =
-SQ03_0119_0100_07 =
-SQ03_0122_0010 =
-SQ03_0122_0011 =
-SQ03_0122_0012 =
-SQ03_0122_0020 =
-SQ03_0122_0021 =
-SQ03_0122_0022 =
-SQ03_0123_0010 =
-SQ03_0123_0020 =
-SQ03_0123_0030 =
-SQ03_0123_0040 =
-SQ03_0123_0050_00 =
-SQ03_0123_0050_01 =
-SQ03_0123_0050_02 =
-SQ03_0123_0050_03 =
-SQ03_0123_0050_04 =
+SQ03_0096_0021_07 = Pois bem.|Tínhamos três candidatos a presente para <color=BLUE>Rani</color>.|O que fazemos agora?
+SQ03_0096_0022 = Aliás, meu amo, dizem por aí que a <color=BLUE>Rani-san</color> era uma das duas musas da escola das preliminares, né?
+SQ03_0096_0022_00 = Não me diga, meu amo, que você ficou rodando a escola atrás das musas, com aquela cara de bobo...|Você não fez isso, fez?
+SQ03_0096_0022_01 = N-N-N-Não fiz!<Voice=SC_PLYR_SQ03_0096_0022_01_A>|Eu só fui fazer companhia...<Voice=SC_PLYR_SQ03_0096_0022_01_B>|Como você sabe?<Voice=SC_PLYR_SQ03_0096_0022_01_C>
+SQ03_0096_0022_02 = Meu amo, essa mentira tá na cara!|Se bem que esse seu jeitinho, todo atrapalhado, é sempre uma graça.
+SQ03_0096_0022_03 = ... Bom, enfim.|Eram três candidatos a presente pra <color=BLUE>Rani-san</color>.|O que a gente faz agora?
+SQ03_0096_0022_04 = Ahaaam, só fazer companhia, é?|Tooodo mundo dá essa desculpa.|... Bom, deixa pra lá.
+SQ03_0096_0022_05 = Enfim.|Eram três candidatos a presente pra <color=BLUE>Rani-san</color>.|O que a gente faz agora?
+SQ03_0096_0022_06 = Hu-hum! Comigo não tem segredo.|Tá escrito na sua cara que você foi com um amigo procurar as musas!
+SQ03_0096_0022_07 = ... Bom, enfim.|Eram três candidatos a presente pra <color=BLUE>Rani-san</color>.|O que a gente faz agora?
+SQ03_0097_0010 = Oh?!|Por acaso me trouxe um candidato a presente para mexer com as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0097_0010_00 = Então me entregue agora mesmo!|Vamos, vamos, vamos!
+SQ03_0097_0020 = Entregar o sahlab.<Voice=SC_PLYR_SQ03_0097_0020_A>|... Procurar outros presentes.<Voice=SC_PLYR_SQ03_0097_0020_B>
+SQ03_0098_0010 = Oh?!|Por acaso me trouxe um candidato a presente para mexer com as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0098_0010_00 = Então me entregue agora mesmo!|Vamos, vamos, vamos!
+SQ03_0098_0020 = Entregar a criolita.<Voice=SC_PLYR_SQ03_0098_0020_A>|... Procurar outros presentes.<Voice=SC_PLYR_SQ03_0098_0020_B>
+SQ03_0099_0010 = Oh?!|Por acaso me trouxe um candidato a presente para mexer com as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0099_0010_00 = Então me entregue agora mesmo!|Vamos, vamos, vamos!
+SQ03_0099_0020 = Entregar a cauda do Guarda-chuva Negro.<Voice=SC_PLYR_SQ03_0099_0020_A>|... Procurar outros presentes.<Voice=SC_PLYR_SQ03_0099_0020_B>
+SQ03_0100_0010 = Oh?!|Por acaso me trouxe um candidato a presente para mexer com as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0100_0010_00 = Não existe resposta certa para um presente, mas só vamos dar um à <color=BLUE>Rani-san</color>.|Se tiver mais de um, me entregue o que mais recomenda!
+SQ03_0100_0020 = Entregar o sahlab.<Voice=SC_PLYR_SQ03_0100_0020_A>|Entregar a criolita.<Voice=SC_PLYR_SQ03_0100_0020_B>|... Procurar outros presentes.<Voice=SC_PLYR_SQ03_0100_0020_C>
+SQ03_0101_0010 = Oh?!|Por acaso me trouxe um candidato a presente para mexer com as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0101_0010_00 = Não existe resposta certa para um presente, mas só vamos dar um à <color=BLUE>Rani-san</color>.|Se tiver mais de um, me entregue o que mais recomenda!
+SQ03_0101_0020 = Entregar o sahlab.<Voice=SC_PLYR_SQ03_0101_0020_A>|Entregar a cauda do Guarda-chuva Negro.<Voice=SC_PLYR_SQ03_0101_0020_B>|... Procurar outros presentes.<Voice=SC_PLYR_SQ03_0101_0020_C>
+SQ03_0102_0010 = Oh?!|Por acaso me trouxe um candidato a presente para mexer com as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0102_0010_0 = Não existe resposta certa para um presente, mas só vamos dar um à <color=BLUE>Rani-san</color>.|Se tiver mais de um, me entregue o que mais recomenda!
+SQ03_0102_0020 = Entregar a criolita.<Voice=SC_PLYR_SQ03_0102_0020_A>|Entregar a cauda do Guarda-chuva Negro.<Voice=SC_PLYR_SQ03_0102_0020_B>|... Procurar outros presentes.<Voice=SC_PLYR_SQ03_0102_0020_C>
+SQ03_0103_0010 = Oh?!|Por acaso me trouxe um candidato a presente para mexer com as emoções da <color=BLUE>Rani-san</color>?
+SQ03_0103_0010_00 = Não existe resposta certa para um presente, mas só vamos dar um à <color=BLUE>Rani-san</color>.|Se tiver mais de um, me entregue o que mais recomenda!
+SQ03_0103_0020 = Entregar o sahlab.<Voice=SC_PLYR_SQ03_0103_0020_A>|Entregar a criolita.<Voice=SC_PLYR_SQ03_0103_0020_B>|Entregar a cauda do Guarda-chuva Negro.<Voice=SC_PLYR_SQ03_0103_0020_C>|... Procurar outros presentes.<Voice=SC_PLYR_SQ03_0103_0020_D>
+SQ03_0104_0010 = M-Mas quanto suspense!|Então, quando o presente estiver pronto, traga para mim.
+SQ03_0105_0010 = Oh! Uma bebida da terra natal da <color=BLUE>Rani-san</color>!|De fato, com isso ela vai se lembrar do sabor de casa e com certeza ficará feliz!
+SQ03_0105_0020 = Muito obrigado.|O presente da <color=BLUE>Rani-san</color> está mais do que resolvido!
+SQ03_0106_0010 = Ora! Por acaso me trouxe também outros candidatos a presente?
+SQ03_0106_0010_00 = Isso é magnífico.|Vou melhorar a recompensa que entregarei mais tarde.
+SQ03_0107_0010 = Hum?|Não, não pode ser! Você me trouxe mais um candidato a presente?
+SQ03_0107_0010_00 = Mas que trabalho caprichado!|Vou turbinar ainda mais a recompensa que entregarei mais tarde!
+SQ03_0108_0010 = Oh! Que pedra bonita!|De fato, diante dela, até a <color=BLUE>Rani-san</color> vai estreitar os olhos, encantada.
+SQ03_0108_0020 = Muito obrigado.|Com isso, o presente da <color=BLUE>Rani-san</color> está mais do que resolvido!
+SQ03_0109_0010 = Ora! Por acaso me trouxe também outros candidatos a presente?
+SQ03_0109_0010_00 = Isso é magnífico.|Vou melhorar a recompensa que entregarei mais tarde.
+SQ03_0110_0010 = Hum? Você me trouxe mais um candidato a presente, não foi?
+SQ03_0110_0010_00 = Mas que trabalho caprichado!|Vou turbinar ainda mais a recompensa que entregarei mais tarde!
+SQ03_0111_0010 = Hum, que item mais horripilante.|De fato, se mostrarmos isto à <color=BLUE>Rani-san</color>, talvez ela se assuste e se emocione...
+SQ03_0111_0020 = Muito obrigado.|O presente da <color=BLUE>Rani-san</color> está mais do que resolvido!
+SQ03_0112_0010 = Ora! Por acaso me trouxe também outros candidatos a presente?
+SQ03_0112_0010_00 = Isso é magnífico.|Vou melhorar a recompensa que entregarei mais tarde.
+SQ03_0113_0010 = Hum? Você me trouxe mais um candidato a presente, não foi?
+SQ03_0113_0010_00 = Mas que trabalho caprichado!|Vou turbinar ainda mais a recompensa que lhe entregarei.
+SQ03_0114_0010 = Graças a você, o presente está pronto.|Agora precisamos bolar um plano para entregá-lo à <color=BLUE>Rani-san</color>.
+SQ03_0114_0010_00 = Para despertar uma emoção mais forte, acho que deveríamos preparar algum tipo de surpresa...
+SQ03_0114_0010_01 = Não tem nenhuma boa ideia?
+SQ03_0114_0010_02 = Isso você decide, tá?<Voice=SC_PLYR_SQ03_0114_0010_02_A>|Cuidar até da surpresa já é demais!<Voice=SC_PLYR_SQ03_0114_0010_02_B>|Hmm, deixa eu ver...<Voice=SC_PLYR_SQ03_0114_0010_02_C>
+SQ03_0114_0020 = Surpresas são desnecessárias.
+SQ03_0114_0020_00 = Ouvi dizer que uma dupla estranha andava fazendo perguntas a meu respeito.|Então eram vocês.
+SQ03_0114_0030 = Oh! É a <color=BLUE>Rani-san</color>!|Como sempre, sem nenhuma oscilação de emoção!|Então vou direto ao ponto! Aceite isto, por favor!!
+SQ03_0115_0010 = Isto é...|Sahlab, a bebida que, segundo os boatos, apareceu de repente na loja?
+SQ03_0115_0010_00 = Porém, comer e beber não tem sentido no mundo virtual.|Seria diferente se houvesse algum efeito adicional, mas esta bebida também não parece ter.
+SQ03_0115_0020 = <color=BLUE>Rani</color> diz isso e olha para o sahlab sem nenhum calor.<keywait>||Diante da bebida de sua terra natal, em vez de se alegrar, ela começa a analisar seu desempenho como item.<keywait>||Mesmo à vista de algo que deveria lhe trazer saudade, ela continua fria. De fato, as emoções dela são...
+SQ03_0115_0030 = Mas... o aroma me traz certa nostalgia.|Há pessoas e lugares que me vêm à memória com ele.
+SQ03_0115_0030_00 = Já que tiveram o trabalho, aceito o sahlab.
+SQ03_0116_0010 = Isto é... criolita, que dizem aparecer de tempos em tempos na Arena de gelo?
+SQ03_0116_0010_00 = Uma pedra com esta pureza é raríssima na Terra.|Talvez possa ser usada como material de alquimia.
+SQ03_0116_0020 = <color=BLUE>Rani</color> diz isso e olha|para a criolita sem nenhum calor.<keywait>||Diante do minério de brilho branco, em vez de se encantar,|ela começa a analisá-lo com toda a calma.<keywait>||Mesmo à vista de algo tão bonito,|<color=BLUE>Rani</color> continua fria. De fato, as emoções dela são...
+SQ03_0116_0030 = No entanto...|Olhando bem, é uma pedra bonita.|Tenho a impressão de que observá-la me conforta.
+SQ03_0116_0030_00 = Já que tiveram o trabalho, aceito esta criolita.
+SQ03_0117_0010 = Isto é... a cauda do Guarda-chuva Negro, famosa como o item mais amaldiçoado da Arena da terceira rodada?
+SQ03_0117_0010_00 = Porém, este item amaldiçoado não parece ameaçar a sobrevivência da humanidade.|Não é algo que mereça entrar para o acervo de Atlas.
+SQ03_0117_0020 = <color=BLUE>Rani</color> diz isso e olha para a cauda do inimigo sem nenhum calor.<keywait>||Recebeu de repente a cauda enorme de um inimigo e, em vez de se zangar ou se assustar, começa a analisá-la com toda a calma.<keywait>||Derrotamos um inimigo só para consegui-la, mas <color=BLUE>Rani</color> continua fria.|De fato, as emoções dela são...
+SQ03_0117_0030 = ... No entanto...|Embora seja de baixo nível como item amaldiçoado, esta cauda parece servir de material para instrumentos de maldição.
+SQ03_0117_0030_00 = Maldições não são a minha especialidade, mas, para conhecer a ordem do mundo, também devo aprofundar o que sei sobre elas.|Já que tiveram o trabalho, eu aceito.
+SQ03_0118_0010 = Oh! Então você aceita?|E-E-E-E então? Como foi?|O presente mexeu com as suas emoções?!
+SQ03_0118_0020 = Emoções?|... Do que você está falando?
+SQ03_0118_0020_00 = Sou apenas alguém que enviaram para cumprir até o fim a missão confiada por quem me ensinou...
+SQ03_0118_0020_01 = Não devo me deixar levar por um elemento incerto como as emoções.|Portanto, não preciso de emoção alguma.
+SQ03_0118_0020_02 = Se é da administração, você também deveria apagar emoções supérfluas.|Podem tomá-las por um bug ou um erro, e a Moon Cell acabaria <ruby=deletando>eliminando</ruby> você.
+SQ03_0118_0020_03 = Como é?!|Esta minha emoção, a de me preocupar com você, é um bug, um erro...?!
+SQ03_0118_0020_04 = Emoções são desnecessárias e vistas como bugs ou erros... <color=BLUE>Rani</color> afirma isso no tom de sempre.<keywait>||Para um NPC da administração da Guerra do Santo Graal, até pode ser. Mas dizer que emoções são desnecessárias me parece um exagero.<keywait>||Ditas assim, justamente sem emoção nenhuma, essas palavras são mesmo o que <color=BLUE>Rani</color> sente...?
+SQ03_0118_0020_05 = É claro que são.|Apenas...
+SQ03_0118_0020_06 = Talvez “ser humano” seja justamente isto: deixar-se levar por algo incerto como as emoções e oscilar.
+SQ03_0118_0020_07 = “O <ruby=interior>coração</ruby> das pessoas”, de que falava quem me ensinou...|Deve ser sinônimo de emoção.
+SQ03_0118_0020_08 = Se eu cumprir a missão que me foi dada e, por acaso, chegar o dia em que eu possa ter um <ruby=interior>coração</ruby>...
+SQ03_0118_0020_09 = Talvez não seja má ideia tentar viver ao sabor das <ruby=calor>emoções</ruby> que brotarem naturalmente.
+SQ03_0118_0020_10 = Concluo que a dupla estranha que fazia perguntas a meu respeito não tinha hostilidade.|Então, passem bem.
+SQ03_0119_0070 = ... É verdade.|A vocês, que prepararam o presente, minha gratidão.
+SQ03_0119_0080 = Quem me ensinou disse: retribua com gratidão o cuidado que as pessoas lhe dedicam e mostre a alegria com atitudes.
+SQ03_0119_0090 = Vou guardar com carinho o presente que recebi.|Muito obrigada pela gentileza.
+SQ03_0119_0100 = Ngh... Nhuuuuuh...|E-E-E-Essa é a <color=BLUE>Rani-san</color>?|Nunca tínhamos conversado assim tão de perto, mas...
+SQ03_0119_0100_00 = ...
+SQ03_0119_0100_01 = <color=BLUE>Rani VIII</color>!!|Ela é demais!! Que emoção!!|Move my heaaaaart!
+SQ03_0119_0100_01_00 = Ah! Mas vejam só!|Logo em mim nasceu uma “<ruby=Passion>paixão</ruby>” pela <color=BLUE>Rani-san</color>!!
+SQ03_0119_0100_02 = A administração deve ser imparcial e está proibida de favorecer quem quer que seja.|Mas... mas... maaaaaas!!
+SQ03_0119_0100_03 = A partir de agora, sou fã da <color=BLUE>Rani-san</color>!|E, se bobear, crio até um fã-clube, escondido do <color=BLUE>Padre Kotomine</color>!
+SQ03_0119_0100_04 = Vou torcer pela <color=BLUE>Rani-san</color> até o limite de ser apagado por violar as regras da administração!|Está decidido!!
+SQ03_0119_0100_05 = Força!<Voice=SC_PLYR_SQ03_0119_0100_05_A>|Quanta passion!<Voice=SC_PLYR_SQ03_0119_0100_05_B>|Vê se não exagera...<Voice=SC_PLYR_SQ03_0119_0100_05_C>
+SQ03_0119_0100_05_00 = Muito obrigado por preparar o presente.|Aceite a recompensa, por favor!
+SQ03_0119_0100_06 = A <color=BLUE>Rani-san</color> também é uma das Mestras participantes.|Se você continuar avançando, a chance de ter que lutar contra ela não é zero.
+SQ03_0119_0100_07 = Quando essa hora chegar, por favor!|Ceda a vitória à <color=BLUE>Rani-san</color>!|Eu imploro! É a nossa promessa, hein?!
+SQ03_0122_0010 = Sejam quais forem as circunstâncias,|é agradável ganhar um presente.
+SQ03_0122_0011 = Seja qual for a forma, é precioso ver alguém gostar de alguém... Mas um fã-clube, é?
+SQ03_0122_0012 = Fã-clube é uma coisa boa, né?|Acho que também vou criar o fã-clube do meu amo!
+SQ03_0122_0020 = Maestro, tu também podes me dar|um presente cheio de amor, sabias?
+SQ03_0122_0021 = Só me preocupa um pouco que aquele NPC entre na mira dos superiores.
+SQ03_0122_0022 = Claro que a única integrante sou eu.|Via de regra, não divido meu amo com outras fãs, tá?
+SQ03_0123_0010 = A <color=BLUE>Rani-san</color> disse, não foi?|Que as minhas emoções podem ser tratadas como um bug pela Moon Cell.
+SQ03_0123_0020 = Meu cérebro é uma IA criada para a administração.|Pensar em algo além de cumprir o papel que me deram talvez seja mesmo uma espécie de bug.
+SQ03_0123_0030 = Mas, por mais eletrônico que seja o cérebro, ele aprende com a experiência, e as emoções acabam brotando.|Isso é inevitável...
+SQ03_0123_0040 = Por isso a própria Moon Cell tolera, até certo ponto, que os NPCs desenvolvam emoções.
+SQ03_0123_0050_00 = Mas, se as emoções se acumulam demais, começam a atrapalhar a imparcialidade da administração.|Isso também é um fato incontestável...
+SQ03_0123_0050_01 = É por isso que o nosso destino é ser apagados no instante em que a Guerra do Santo Graal terminar.
+SQ03_0123_0050_02 = Isso mesmo.|Faltam pouco mais de 30 dias para o fim da Guerra do Santo Graal, e esse é também o nosso tempo de vida!
+SQ03_0123_0050_03 = Opa, não preciso de compaixão.|A vida... ou melhor, a vida de NPC só tem graça porque tem fim.
+SQ03_0123_0050_04 = Hehehe.|Vou continuar sendo fã da <color=BLUE>Rani-san</color> até o dia em que a Moon Cell me apagar!

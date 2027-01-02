@@ -1,404 +1,404 @@
-EVENT_03_06_02_0010 =
-EVENT_03_06_02_0010_00 =
-EVENT_03_06_02_0010_01 =
-EVENT_03_06_02_0010_02 =
-EVENT_03_06_02_0010_03 =
-EVENT_03_06_02_0010_04 =
-EVENT_03_06_02_0010_05 =
-EVENT_03_06_02_0010_06 =
-EVENT_03_06_02_0010_07 =
-EVENT_03_06_02_0010_08 =
-EVENT_03_06_02_0010_09 =
-EVENT_03_06_02_0010_10 =
-EVENT_03_06_02_0011 =
-EVENT_03_06_02_0011_00 =
-EVENT_03_06_02_0011_01 =
-EVENT_03_06_02_0011_02 =
-EVENT_03_06_02_0011_08 =
-EVENT_03_06_02_0011_09 =
-EVENT_03_06_02_0011_10 =
-EVENT_03_06_02_0011_12 =
-EVENT_03_06_02_0011_12_00 =
-EVENT_03_06_02_0011_12_01 =
-EVENT_03_06_02_0011_12_02 =
-EVENT_03_06_02_0012 =
-EVENT_03_06_02_0012_00 =
-EVENT_03_06_02_0012_01 =
-EVENT_03_06_02_0012_02 =
-EVENT_03_06_02_0012_08 =
-EVENT_03_06_02_0012_10 =
-EVENT_03_06_02_0012_12 =
-EVENT_03_06_02_0012_12_00 =
-EVENT_03_06_02_0012_12_01 =
-EVENT_03_06_02_0012_12_02 =
-EVENT_03_06_04_0010 =
-EVENT_03_06_04_0020 =
-EVENT_03_06_05_0010 =
-EVENT_03_06_06_0010 =
-EVENT_03_06_07_0010 =
-EVENT_03_06_07_0020 =
-EVENT_03_06_08_0010 =
-EVENT_03_06_08_0020 =
-EVENT_03_06_08_0030 =
-EVENT_03_06_08_0040 =
-EVENT_03_06_08_0050 =
-EVENT_03_06_08_0060 =
-EVENT_03_06_08_0070 =
-EVENT_03_06_08_0080 =
-EVENT_03_06_08_0090 =
-EVENT_03_06_08_0100 =
-EVENT_03_06_08_0110 =
-EVENT_03_06_08_0110_00 =
-EVENT_03_06_08_0110_01 =
-EVENT_03_06_08_0110_02 =
-EVENT_03_06_09_0010 =
-EVENT_03_06_09_0010_00 =
-EVENT_03_06_09_0010_01 =
-EVENT_03_06_10_0010 =
-EVENT_03_06_10_0020 =
-EVENT_03_06_10_0030 =
-EVENT_03_06_10_0040 =
-EVENT_03_06_10_0050 =
-EVENT_03_06_10_0060 =
-EVENT_03_06_10_0070 =
-EVENT_03_06_10_0080 =
-EVENT_03_06_11_0010 =
-EVENT_03_06_11_0010_00 =
-EVENT_03_06_11_0010_01 =
-EVENT_03_06_12_0010 =
-EVENT_03_06_12_0020 =
-EVENT_03_06_12_0030 =
-EVENT_03_06_12_0040 =
-EVENT_03_06_12_0050 =
-EVENT_03_06_12_0060 =
-EVENT_03_06_12_0070 =
-EVENT_03_06_12_0080 =
-EVENT_03_06_13_0010 =
-EVENT_03_06_13_0010_00 =
-EVENT_03_06_13_0010_01 =
-EVENT_03_06_13_0010_02 =
-EVENT_03_06_13_0010_03 =
-EVENT_03_06_13_0010_04 =
-EVENT_03_06_13_0010_05 =
-EVENT_03_06_13_0010_06 =
-EVENT_03_06_13_0010_07 =
-EVENT_03_06_13_0010_08 =
-EVENT_03_06_13_0010_09 =
-EVENT_03_06_13_0010_10 =
-EVENT_03_06_14_0010 =
-EVENT_03_06_14_0010_00 =
-EVENT_03_06_14_0010_01 =
-EVENT_03_06_14_0011 =
-EVENT_03_06_14_0011_00 =
-EVENT_03_06_14_0011_01 =
-EVENT_03_06_14_0012 =
-EVENT_03_06_14_0012_00 =
-EVENT_03_06_14_0012_01 =
-EVENT_03_06_14_0020 =
-EVENT_03_06_14_0021 =
-EVENT_03_06_14_0022 =
-EVENT_03_06_15_0010 =
-EVENT_03_06_15_0010_00 =
-EVENT_03_06_15_0010_01 =
-EVENT_03_06_15_0010_02 =
-EVENT_03_06_15_0011 =
-EVENT_03_06_15_0011_00 =
-EVENT_03_06_15_0011_01 =
-EVENT_03_06_15_0011_02 =
-EVENT_03_06_15_0012 =
-EVENT_03_06_15_0012_00 =
-EVENT_03_06_15_0012_01 =
-EVENT_03_06_15_0012_02 =
-EVENT_03_06_20_0010 =
-EVENT_03_06_20_0010_00 =
-EVENT_03_06_20_0010_01 =
-EVENT_03_06_20_0011 =
-EVENT_03_06_20_0011_00 =
-EVENT_03_06_20_0011_01 =
-EVENT_03_06_20_0012 =
-EVENT_03_06_20_0012_00 =
-EVENT_03_06_20_0012_01 =
-EVENT_03_06_22_0010 =
-EVENT_03_06_22_0011 =
-EVENT_03_06_22_0012 =
-EVENT_03_06_22_0020 =
-EVENT_03_06_22_0021 =
-EVENT_03_06_22_0022 =
-EVENT_03_06_22_0030 =
-EVENT_03_06_22_0031 =
-EVENT_03_06_22_0032 =
-EVENT_03_06_22_0040 =
-EVENT_03_06_22_0040_00 =
-EVENT_03_06_22_0040_01 =
-EVENT_03_06_22_0040_02 =
-EVENT_03_06_22_0040_03 =
-EVENT_03_06_22_0040_04 =
-EVENT_03_06_22_0040_05 =
-EVENT_03_06_22_0041 =
-EVENT_03_06_22_0041_00 =
-EVENT_03_06_22_0041_02 =
+EVENT_03_06_02_0010 = Acordaste, Maestro.|O corpo que esfriou naquela Arena gélida|já se aqueceu?
+EVENT_03_06_02_0010_00 = Totalmente.<Voice=SC_PLYR_EVENT_03_06_02_0010_00_A>|Mais ou menos.<Voice=SC_PLYR_EVENT_03_06_02_0010_00_B>|Na verdade, estou com calor.<Voice=SC_PLYR_EVENT_03_06_02_0010_00_C>
+EVENT_03_06_02_0010_01 = Ora, então és de sentir calor?|Eu, se for para escolher, prefiro o calor.|Nas termas, gosto até de suar.
+EVENT_03_06_02_0010_02 = Pensando bem, a Projeção de Realidade que cobria aquela Arena gélida era um mundo bem ao gosto das crianças.
+EVENT_03_06_02_0010_03 = Talvez aquele <ruby=Servo>Espírito Heroico</ruby> estivesse recriando, com uma Projeção de Realidade, o mundo dos sonhos da criança.|Deve ser esse o Fantasma Nobre dela.
+EVENT_03_06_02_0010_04 = Tenho a impressão de que os Fantasmas Nobres dos Servos inimigos que enfrentei até agora eram sobretudo ataques contra <ruby=nós>o adversário</ruby>. Então o do Servo de <color=BLUE>Alice</color> é diferente...<keywait>||Que Espírito Heroico será esse, que usa um Fantasma Nobre capaz de recriar um sonho?
+EVENT_03_06_02_0010_05 = Famoso ou anônimo, todo Espírito Heroico deixa transparecer em algum ponto o modo de pensar que tinha ou o contexto histórico em que viveu...
+EVENT_03_06_02_0010_06 = Nela, porém, não há nada disso.|Por mais que eu olhe, só vejo uma simples menina.
+EVENT_03_06_02_0010_07 = Foi <color=BLUE>Rani</color> quem disse que este Servo|talvez seja um Espírito Heroico de altíssima empatia.<keywait>||Uma existência sem forma definida...|Será que o Servo também parece uma simples menina justamente porque quem o comanda é uma menina assim?
+EVENT_03_06_02_0010_08 = Seja como for, amanhã já é a Batalha Decisiva.|Precisamos ligar os pontos que reunimos até agora|e formar uma linha.
+EVENT_03_06_02_0010_09 = É o último dia. Vamos passá-lo com a devida atenção.
+EVENT_03_06_02_0010_10 = Nunca a coleta de informações foi tão valiosa quanto agora.|Vamos ouvir o que teus conhecidos têm a dizer.
+EVENT_03_06_02_0011 = Bom dia, <honorific m=Mestre f=Mestra>.|O corpo que esfriou na Arena de gelo|já esquentou?
+EVENT_03_06_02_0011_00 = Totalmente.<Voice=SC_PLYR_EVENT_03_06_02_0011_00_A>|Mais ou menos.<Voice=SC_PLYR_EVENT_03_06_02_0011_00_B>|Bem quentinho!<Voice=SC_PLYR_EVENT_03_06_02_0011_00_C>
+EVENT_03_06_02_0011_01 = ... Francamente.|Motivação é uma ótima coisa, mas tome cuidado para não queimar tudo antes da Batalha Decisiva, sim?
+EVENT_03_06_02_0011_02 = Pensando bem, a Projeção de Realidade que cobria aquela Arena gélida era um mundo bem ao gosto das crianças.
+EVENT_03_06_02_0011_08 = De todo modo, amanhã é a Batalha Decisiva.|Precisamos conseguir ainda hoje informações úteis e descobrir o Nome Verdadeiro do Servo inimigo.
+EVENT_03_06_02_0011_09 = Querendo ou não, hoje é o último dia.|Vamos aproveitar bem o tempo.
+EVENT_03_06_02_0011_10 = A coleta de informações nunca foi tão valiosa quanto agora.|Vamos ouvir a opinião dos seus conhecidos.
+EVENT_03_06_02_0011_12 = Aquele Servo devia estar recriando, com uma Projeção de Realidade, o mundo dos sonhos de uma criança.|Ou seja, é esse o Fantasma Nobre dela.
+EVENT_03_06_02_0011_12_00 = É verdade.|Se ela é um Espírito Heroico, não há dúvida de que é alguma coisa que gravou o nome na história da humanidade.
+EVENT_03_06_02_0011_12_01 = Mas não percebo naquela garota nem ideias nem um passado que sejam só dela.|Parece lhe faltar a “individualidade” de um Espírito Heroico.
+EVENT_03_06_02_0011_12_02 = Foi o que <color=BLUE>Rani</color> disse.<keywait>||Este Servo talvez seja|um Espírito Heroico de altíssima empatia.<keywait>||Será que é justamente por ter tanta empatia|que lhe falta a “individualidade” de um Espírito Heroico?<keywait>||Nesse caso, a identidade dela é...
+EVENT_03_06_02_0012 = Bom dia, <ruby=Mestre>meu amo</ruby>!|E o corpo, que gelou todo naquela Arena congelante?|Já esquentou?
+EVENT_03_06_02_0012_00 = Totalmente.<Voice=SC_PLYR_EVENT_03_06_02_0012_00_A>|Mais ou menos.<Voice=SC_PLYR_EVENT_03_06_02_0012_00_B>|Aaatchim!<Voice=SC_PLYR_EVENT_03_06_02_0012_00_C>
+EVENT_03_06_02_0012_01 = Oh, que espirro poderoso!|Será que pegou um resfriado com o frio da Arena...?|Ah, não dá, a gente tá no mundo virtual! ☆
+EVENT_03_06_02_0012_02 = Aliás, falando em corpo gelado, a Projeção de Realidade que cobria aquela Arena congelante era bem o tipo de mundo que criança adora, né?
+EVENT_03_06_02_0012_08 = Seja como for, hoje é o último dia do <ruby=Moratorium>período de preparação</ruby>.|Vamos juntar informações do inimigo até o último minuto!
+EVENT_03_06_02_0012_10 = <ruby=Mestre>Meu amo</ruby>, é hora de usar esse seu talento pra coletar informações.|Vamos pedir uma ajudinha aos seus conhecidos!
+EVENT_03_06_02_0012_12 = Aquilo com certeza era o mundo ideal da <ruby=Mestra>menina de azul</ruby>...|Acho que a <ruby=Servo>menina de preto</ruby> usava o Fantasma Nobre pra fazer esse mundo aparecer.
+EVENT_03_06_02_0012_12_00 = Pra virar Espírito Heroico, a origem dela tem que ser alguma coisa que influenciou de algum jeito a história da humanidade.
+EVENT_03_06_02_0012_12_01 = Mas a <ruby=Servo>menina de preto</ruby> parece que só fica ali, do lado da <ruby=Mestra>menina de azul</ruby>, e mais nada.|É como se ela não tivesse a “individualidade” de um Espírito Heroico.
+EVENT_03_06_02_0012_12_02 = Foi o que <color=BLUE>Rani</color> disse.<keywait>||Este Servo talvez seja|um Espírito Heroico de altíssima empatia.<keywait>||Será que é justamente por ter tanta empatia|que lhe falta a “individualidade” de um Espírito Heroico?<keywait>||Nesse caso, a identidade dela é...
+EVENT_03_06_04_0010 = ... Ora.|Faz um tempinho que a gente não se fala, hein?|E aí? Os preparativos pra Batalha Decisiva vão bem?
+EVENT_03_06_04_0020 = Muito bem!<Voice=SC_PLYR_EVENT_03_06_04_0020_A>|... Mais ou menos.<Voice=SC_PLYR_EVENT_03_06_04_0020_B>|E você, Tohsaka?<Voice=SC_PLYR_EVENT_03_06_04_0020_C>
+EVENT_03_06_05_0010 = ... Ah, é? Será mesmo?|Pra quem diz isso, sua cara tá cheia de preocupação.
+EVENT_03_06_06_0010 = ... Que resposta mais insegura.|Bem que eu achei que você tava com cara de preocupação.
+EVENT_03_06_07_0010 = ... Eu? Ah, vou indo.|Desta vez, o inimigo não é como os outros. Não parece alguém que eu vá vencer fácil.
+EVENT_03_06_07_0020 = E você também não deve estar indo lá muito bem, né?|Tá estampado na sua cara que tem alguma coisa te preocupando.
+EVENT_03_06_08_0010 = Tá bom! Pra mudar um pouco de ares, vou pensar nisso com você.|Me conta o que descobriu até agora.
+EVENT_03_06_08_0020 = ... Hum, entendi.|Pelo que ouvi, o que me intriga é a Mestra e o Servo terem o mesmo rosto.
+EVENT_03_06_08_0030 = Um Servo é um Espírito Heroico do passado, então tem uma personalidade só dele.|O normal seria ter também um rosto próprio, é claro.
+EVENT_03_06_08_0040 = O mesmo rosto da Mestra.|Um espelho diante do outro... autoprojeção...|a forma de uma criança, a aliada das crianças...
+EVENT_03_06_08_0050 = ...
+EVENT_03_06_08_0060 = ... Ei, você já ouviu falar|em “<color=RED>Nursery Rhyme</color>”?
+EVENT_03_06_08_0070 = Nursery Rhyme...|É o <color=RED>nome geral das cantigas infantis</color>,|aquelas que as crianças ouvem e cantam.
+EVENT_03_06_08_0080 = As cantigas infantis têm muitos significados.|São amigas das crianças, são o amparo delas|e também o espelho que as reflete...
+EVENT_03_06_08_0090 = Se for uma coisa assim, sem forma definida, talvez não seja tão estranho que apareça com o mesmo rosto da Mestra...
+EVENT_03_06_08_0100 = É só uma possibilidade, tá?|Um Servo que é a encarnação de uma coisa sem forma... Até eu acho que é uma ideia sem pé nem cabeça.
+EVENT_03_06_08_0110 = ... Olha só, era pra ser uma distração e acabei pensando a sério demais.|O resto você põe em ordem por conta própria.
+EVENT_03_06_08_0110_00 = Ah, é mesmo! Já que estamos aqui, também tenho uma coisa pra dizer.|Talvez eu e você já...
+EVENT_03_06_08_0110_01 = ...
+EVENT_03_06_08_0110_02 = ... Não.|Deixa pra lá, não é nada.|Vamos sobreviver, você e eu, e nos ver de novo.
+EVENT_03_06_09_0010 = <color=RED>Nursery Rhyme</color>...|É o <color=RED>nome geral das cantigas infantis</color>,|aquelas que as crianças ouvem e cantam.
+EVENT_03_06_09_0010_00 = As cantigas infantis têm muitos significados.|São amigas das crianças, são o amparo delas|e também o espelho que as reflete...
+EVENT_03_06_09_0010_01 = Se for uma coisa assim, sem forma definida, talvez não seja tão estranho que apareça com o mesmo rosto da Mestra.
+EVENT_03_06_10_0010 = Oh? O que houve?|Os músculos do seu rosto parecem bem tensos...|Há algo que preocupa você?
+EVENT_03_06_10_0020 = ... Sei, sei. Você reuniu informações, mas não consegue descobrir o Nome Verdadeiro do Servo inimigo, é isso?
+EVENT_03_06_10_0030 = Pelo que ouvi, não seria razoável concluir que o Servo inimigo é o <color=RED>Jabberwock</color>, o monstro que atacou você?
+EVENT_03_06_10_0040 = A única base para achar que esse monstro não é o Servo é o que a sua adversária disse, não é?|É uma base fraca demais!
+EVENT_03_06_10_0050 = Acredito que você já saiba, mas há casos em que personagens de ficção, que nunca existiram, tornam-se Servos...
+EVENT_03_06_10_0060 = Entendo que queira confiar na menina.|Mas engolir tudo o que a adversária diz não seria um tanto <ruby=sem Justiça>sem sentido</ruby>?
+EVENT_03_06_10_0070 = Ah, sim! Quando estiver em dúvida, recomendo também um diálogo com os músculos.
+EVENT_03_06_10_0080 = “SEU... SERVO... INIMIGO...|SER... JABBERWOCK!”|E então? Não é isso que os seus músculos sussurram?
+EVENT_03_06_11_0010 = Pelo que ouvi, não seria razoável concluir que o Servo inimigo é o <color=RED>Jabberwock</color>, o monstro que atacou você?
+EVENT_03_06_11_0010_00 = Acredito que você já saiba, mas há casos em que personagens de ficção, que nunca existiram, tornam-se Servos...
+EVENT_03_06_11_0010_01 = Entendo que queira confiar na menina.|Mas engolir tudo o que a adversária diz não seria um tanto <ruby=sem Justiça>sem sentido</ruby>?
+EVENT_03_06_12_0010 = Ora, você está com um ar preocupado.|Aconteceu alguma coisa?
+EVENT_03_06_12_0020 = ... Entendo.|Reuniu algumas informações, mas elas não levam ao Nome Verdadeiro do Servo inimigo.
+EVENT_03_06_12_0030 = Informação demais só traz confusão.|É em horas assim que convém voltar ao começo e pensar de forma simples.
+EVENT_03_06_12_0040 = O mundo de “Através do Espelho” que cobre a Arena, o Coelho Branco que serve de guia, os Soldados de Baralho, a Floresta sem Nome...
+EVENT_03_06_12_0050 = Pela ordem natural das coisas, o Nome Verdadeiro do Servo não seria <color=RED>Lewis Carroll</color>, o autor de “Através do Espelho”?
+EVENT_03_06_12_0060 = Ele é um escritor, não um guerreiro, mas, pelo que realizou, há boas chances de ter se tornado um Espírito Heroico...
+EVENT_03_06_12_0070 = Além disso, para as crianças, um escritor que cria contos de fadas é um herói, não acha?|Combina perfeitamente com a imagem deste Servo.
+EVENT_03_06_12_0080 = Bem, só ouvi informações soltas e não tenho nenhuma certeza...|Que tal incluí-lo entre os candidatos?
+EVENT_03_06_13_0010 = Pela ordem natural das coisas, o Nome Verdadeiro do Servo não seria <color=RED>Lewis Carroll</color>, o autor de “Através do Espelho”?
+EVENT_03_06_13_0010_00 = Para as crianças, um escritor que cria contos de fadas é um verdadeiro herói.|Não combina perfeitamente com a imagem deste Servo?
+EVENT_03_06_13_0010_01 = Você continua andando por aí com o mesmo ar alheio a tudo.|Conseguiu informações sobre a sua adversária?
+EVENT_03_06_13_0010_02 = ... Hum.|Um Espírito Heroico <ruby=Caster>mago</ruby> com o mesmo rosto da Mestra?
+EVENT_03_06_13_0010_03 = Como você sabe, faço parte da administração.|Não posso dizer nada que favoreça um dos lados, mas...
+EVENT_03_06_13_0010_04 = Você já ouviu falar|em “<color=RED>doppelganger</color>”?
+EVENT_03_06_13_0010_05 = É quando uma pessoa com o mesmo rosto que o seu aparece bem na sua frente. Isso é um doppelganger.|Em resumo, um duplo idêntico a você.
+EVENT_03_06_13_0010_06 = Também é visto como um <color=RED>presságio de morte</color>, mas dizem que não tem corpo físico.|Há quem o chame de alucinação e há quem o chame de fenômeno sobrenatural.
+EVENT_03_06_13_0010_07 = É uma ideia extravagante, eu sei. Mas, em se tratando de um Servo <ruby=Caster>mago</ruby>, pensei que talvez não fosse impossível.
+EVENT_03_06_13_0010_08 = Nas condições certas, talvez até uma existência dessas possa se tornar um Espírito Heroico.|Bem, considere todas as possibilidades.
+EVENT_03_06_13_0010_09 = É quando uma pessoa com o mesmo rosto que o seu aparece bem na sua frente. Isso é um <color=RED>doppelganger</color>.|Em resumo, um duplo idêntico a você.
+EVENT_03_06_13_0010_10 = Nas condições certas, talvez até uma existência dessas possa se tornar um Espírito Heroico.|Bem, considere todas as possibilidades.
+EVENT_03_06_14_0010 = Umu. Parece que já temos quase todas as informações que levam ao Nome Verdadeiro do Servo inimigo.
+EVENT_03_06_14_0010_00 = Mesmo quem não luta de arma em punho, mesmo um ser de ficção, mesmo algo como um conceito pode ser um Servo...
+EVENT_03_06_14_0010_01 = São apenas fragmentos, mas isto também há de ser uma pista útil.
+EVENT_03_06_14_0011 = Certo. Parece que já temos quase todas as informações sobre o Nome Verdadeiro do Servo inimigo.
+EVENT_03_06_14_0011_00 = Mesmo quem não luta de arma em punho, mesmo um personagem que nunca existiu, até um conceito pode se tornar Servo...
+EVENT_03_06_14_0011_01 = Muito bom. Isto deve ser uma dica importante para descobrirmos o Nome Verdadeiro do inimigo.
+EVENT_03_06_14_0012 = Tá indo bem! Acho que a gente já tem quase todas as informações que podem levar ao Nome Verdadeiro do Servo inimigo.
+EVENT_03_06_14_0012_00 = Não precisa ser uma figura que existiu de verdade. Um ser de ficção ou um conceito também pode virar Servo...
+EVENT_03_06_14_0012_01 = Isso, isso! Acho que essa informação vai ser uma dica importante pra gente descobrir quem é o Servo inimigo desta vez!
+EVENT_03_06_14_0020 = Hoje é o último dia antes da Batalha Decisiva.|Assim que voltarmos da Arena, vamos organizar as informações reunidas até agora.
+EVENT_03_06_14_0021 = O <ruby=Moratorium>período de preparação</ruby> termina hoje.|Depois do último treino na Arena, vamos organizar as informações reunidas até agora.
+EVENT_03_06_14_0022 = O <ruby=Moratorium>período de preparação</ruby> termina hoje.|Assim que a gente voltar da Arena, vamos organizar as informações que juntamos até agora!
+EVENT_03_06_15_0010 = Até ontem, já havíamos posto as mãos na segunda chave.
+EVENT_03_06_15_0010_00 = Hoje é o sexto dia do período de preparação,|mas ainda não obtivemos a segunda chave...
+EVENT_03_06_15_0010_01 = Hoje podemos explorar a Arena com afinco e sem preocupações.
+EVENT_03_06_15_0010_02 = Precisamos obter a chave ainda hoje.|Maestro, não te esqueças disso.
+EVENT_03_06_15_0011 = Já estamos com a segunda chave.
+EVENT_03_06_15_0011_00 = Hoje é o sexto dia do período de preparação,|mas ainda não temos a segunda chave...
+EVENT_03_06_15_0011_01 = Hoje, nada de pressa.|Vamos nos concentrar no treino.
+EVENT_03_06_15_0011_02 = Escute, <honorific m=Mestre f=Mestra>.|Você tem que conseguir a chave ainda hoje, sem falta.
+EVENT_03_06_15_0012 = A gente já pegou a segunda chave, tudo certinho.
+EVENT_03_06_15_0012_00 = Hoje é o último dia do período de preparação,|mas a gente ainda não pegou a segunda chave.
+EVENT_03_06_15_0012_01 = Hoje dá pra explorar a Arena sem compromisso.
+EVENT_03_06_15_0012_02 = Sem a chave até o fim do dia, é desclassificação.|Fica de olho nisso, hein, <ruby=Mestre>meu amo</ruby>!
+EVENT_03_06_20_0010 = Maestro. Hoje é o sexto dia do <ruby=Moratorium>período de preparação</ruby>,|mas ainda não obtivemos a segunda chave...
+EVENT_03_06_20_0010_00 = Então, façamos os últimos preparativos para a Batalha Decisiva de amanhã.
+EVENT_03_06_20_0010_01 = Amanhã já é a Batalha Decisiva.|Só voltaremos à base depois de obter a chave nas profundezas da Arena.
+EVENT_03_06_20_0011 = Espere, <honorific m=Mestre f=Mestra>.|Hoje é o sexto dia do <ruby=Moratorium>período de preparação</ruby>, mas ainda não obtivemos a segunda chave...
+EVENT_03_06_20_0011_00 = Então, vamos fazer na igreja os últimos preparativos para a Batalha Decisiva de amanhã.
+EVENT_03_06_20_0011_01 = A Batalha Decisiva é amanhã.|Vamos voltar à base só depois de obter a chave.
+EVENT_03_06_20_0012 = Espera aí, <ruby=Mestre>meu amo</ruby>.|Hoje é o sexto dia do <ruby=Moratorium>período de preparação</ruby>, mas a gente ainda não pegou a segunda chave.
+EVENT_03_06_20_0012_00 = Então tá! Vamos caprichar nos últimos preparativos lá na igreja pra Batalha Decisiva de amanhã?
+EVENT_03_06_20_0012_01 = Amanhã é a Batalha Decisiva. Vamos voltar pra igreja só depois de pegar a chave na Arena.
+EVENT_03_06_22_0010 = Umu. Mais uma vez, voltamos à base em segurança.
+EVENT_03_06_22_0011 = Ufa, conseguimos voltar em segurança.|O calor da igreja até conforta a alma.
+EVENT_03_06_22_0012 = Ufa. Hoje também deu pra voltar pra igreja numa boa, né?
+EVENT_03_06_22_0020 = Esta é a última noite do <ruby=Moratorium>período de preparação</ruby> da terceira rodada,|e aqui cai o pano sobre a exploração da Arena.|Tu te empenhaste muito nestes seis dias.
+EVENT_03_06_22_0021 = Na terceira rodada, a Projeção de Realidade do inimigo nos fez de joguete do começo ao fim, mas você se esforçou muito.
+EVENT_03_06_22_0022 = Na terceira rodada, a Projeção de Realidade do inimigo fez a gente de gato e sapato o tempo todo, mas, de algum jeito, chegamos até aqui!
+EVENT_03_06_22_0030 = Para a Batalha Decisiva de amanhã, só resta organizar as informações que reunimos sobre o inimigo...
+EVENT_03_06_22_0031 = Com isso, termina o <ruby=Moratorium>período de preparação</ruby> da terceira rodada.|Já está na hora de resolver todos os mistérios.
+EVENT_03_06_22_0032 = Com isso, acaba o <ruby=Moratorium>período de preparação</ruby> da terceira rodada e só falta descobrir o Nome Verdadeiro do inimigo.|A farra das pirralhinhas tá com as horas contadas.
+EVENT_03_06_22_0040 = Também quero descobrir logo o Nome Verdadeiro do inimigo.|Vamos depressa para a biblioteca.
+EVENT_03_06_22_0040_00 = O que faremos?|Organizamos as informações reunidas até agora e vamos atrás do Nome Verdadeiro do inimigo?
+EVENT_03_06_22_0040_01 = Descobrir o Nome Verdadeiro.<Voice=SC_PLYR_EVENT_03_06_22_0040_01_A>|... Só um momento.<Voice=SC_PLYR_EVENT_03_06_22_0040_01_B>
+EVENT_03_06_22_0040_02 = Hum, está bem.|Voltemos assim que estiver tudo pronto.
+EVENT_03_06_22_0040_03 = Hum. Mas parece que ainda não passaste os olhos pelos livros que podem nos dar pistas.
+EVENT_03_06_22_0040_04 = Só começaremos a organizar as informações|depois que todos os três livros estiverem lidos.
+EVENT_03_06_22_0040_05 = Umu. Comecemos sem demora.
+EVENT_03_06_22_0041 = Bem, vamos para a biblioteca.
+EVENT_03_06_22_0041_00 = Então, vamos organizar as informações reunidas até agora e ir atrás do Nome Verdadeiro do inimigo.|Tudo pronto, <honorific m=Mestre f=Mestra>?
+EVENT_03_06_22_0041_02 = Entendo. Então, quando tudo estiver pronto, voltaremos aqui.
 EVENT_03_06_22_0041_03 =
-EVENT_03_06_22_0041_04 =
-EVENT_03_06_22_0041_05 =
-EVENT_03_06_22_0042 =
-EVENT_03_06_22_0042_00 =
-EVENT_03_06_22_0042_02 =
-EVENT_03_06_22_0042_03 =
-EVENT_03_06_22_0042_04 =
-EVENT_03_06_22_0042_05 =
-EVENT_03_06_26_0010 =
-EVENT_03_06_26_0020 =
-EVENT_03_06_26_0030 =
-EVENT_03_06_26_0031 =
-EVENT_03_06_26_0031_00 =
-EVENT_03_06_26_0031_01 =
-EVENT_03_06_26_0032 =
-EVENT_03_06_26_0032_00 =
-EVENT_03_06_26_0032_01 =
-EVENT_03_06_26_0040 =
-EVENT_03_06_26_0050 =
-EVENT_03_06_26_0060 =
-EVENT_03_06_26_0070 =
-EVENT_03_06_26_0070_00 =
-EVENT_03_06_27_0020 =
-EVENT_03_06_27_0021 =
-EVENT_03_06_27_0021_00 =
-EVENT_03_06_27_0022 =
-EVENT_03_06_27_0022_00 =
-EVENT_03_06_27_0030 =
-EVENT_03_06_27_0040 =
-EVENT_03_06_27_0050 =
-EVENT_03_06_27_0060 =
-EVENT_03_06_27_0061 =
-EVENT_03_06_27_0061_00 =
-EVENT_03_06_27_0061_01 =
-EVENT_03_06_27_0062 =
-EVENT_03_06_27_0062_00 =
-EVENT_03_06_27_0062_01 =
-EVENT_03_06_27_0070 =
-EVENT_03_06_27_0080 =
-EVENT_03_06_27_0090 =
-EVENT_03_06_27_0100 =
-EVENT_03_06_27_0101 =
-EVENT_03_06_27_0101_00 =
-EVENT_03_06_27_0102 =
-EVENT_03_06_27_0102_00 =
-EVENT_03_06_27_0110 =
-EVENT_03_06_27_0120 =
-EVENT_03_06_28_0010 =
-EVENT_03_06_28_0020 =
-EVENT_03_06_28_0021 =
-EVENT_03_06_28_0022 =
-EVENT_03_06_28_0030 =
-EVENT_03_06_28_0040 =
-EVENT_03_06_28_0050 =
-EVENT_03_06_28_0051 =
-EVENT_03_06_28_0052 =
-EVENT_03_06_29_0010 =
-EVENT_03_06_29_0020 =
-EVENT_03_06_29_0030 =
-EVENT_03_06_29_0031 =
-EVENT_03_06_29_0032 =
-EVENT_03_06_30_0010 =
-EVENT_03_06_30_0020 =
-EVENT_03_06_30_0030 =
-EVENT_03_06_30_0031 =
-EVENT_03_06_30_0032 =
-EVENT_03_06_30_0040 =
+EVENT_03_06_22_0041_04 = Primeiro, a pesquisa.|Leia direito os três livros e, depois disso, começamos a organizar as informações.
+EVENT_03_06_22_0041_05 = Certo.|Vamos começar...
+EVENT_03_06_22_0042 = Vamos, <ruby=Mestre>meu amo</ruby>!|Partiu biblioteca, organizar as informações que a gente juntou até agora!
+EVENT_03_06_22_0042_00 = Bora organizar as informações que a gente juntou até agora e descobrir o Nome Verdadeiro do inimigo?|Tudo pronto, <ruby=Mestre>meu amo</ruby>?
+EVENT_03_06_22_0042_02 = Opa, entendi.|Então, assim que você terminar os preparativos, a gente volta aqui.
+EVENT_03_06_22_0042_03 = ... Ué? Mas, meu amo, você ainda não terminou de ler os livros que podem dar pistas, terminou?
+EVENT_03_06_22_0042_04 = A gente começa a organizar as informações só depois que você ler os três livros inteirinhos.
+EVENT_03_06_22_0042_05 = Muuuito bem!|Vamos começar já!
+EVENT_03_06_26_0010 = Para organizar as informações sobre o Servo inimigo,|sento no sofá da biblioteca.
+EVENT_03_06_26_0020 = ... Chegou a hora.<keywait>||Se eu não superar essa pequena adversária,|que me abriu um sorriso tão inocente, a vida que se apagará será a minha...<keywait>||Por mais que eu pense, essa escolha entre dois caminhos é cruel a ponto de dar vertigem.|Mas não posso... morrer aqui.
+EVENT_03_06_26_0030 = Umu. Então, organizemos um a um os acontecimentos até agora.
+EVENT_03_06_26_0031 = Então, tente relembrar, uma a uma, as informações que você viu e ouviu.
+EVENT_03_06_26_0031_00 = <color=BLUE>Alice</color>, que me chamava de <honorific m=maninho f=maninha> e <color=BLUE><servant_rank></color> de tio,|abriu um sorriso e quis brincar com a gente.<keywait>||Por insistência dela, entramos em uma brincadeira de faz de conta:|eu fazia o papel do herói, e as duas <color=BLUE>Alices</color>, o das princesas.
+EVENT_03_06_26_0031_01 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_26_0031_01_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_26_0031_01_B>|“Tenho Medo de Manjuu”.<Voice=SC_PLYR_EVENT_03_06_26_0031_01_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_26_0031_01_D>
+EVENT_03_06_26_0032 = Isso! E, pra isso, quero ver todo o seu poder de dedução, meu amo!
+EVENT_03_06_26_0032_00 = <color=BLUE>Alice</color>, que me chamava de <honorific m=maninho f=maninha>,|abriu um sorriso inocente e quis brincar comigo.<keywait>||Por insistência dela, entramos em uma brincadeira de faz de conta:|eu fazia o papel do herói, e as duas <color=BLUE>Alices</color>, o das princesas.
+EVENT_03_06_26_0032_01 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_26_0032_01_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_26_0032_01_B>|“O Conto do Cortador de Bambu”.<Voice=SC_PLYR_EVENT_03_06_26_0032_01_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_26_0032_01_D>
+EVENT_03_06_26_0040 = <color=BLUE>Alice</color>, que me chamava de <honorific m=maninho f=maninha>,|abriu um sorriso inocente e quis brincar comigo.<keywait>||Por insistência dela, entramos em uma brincadeira de faz de conta:|eu fazia o papel do herói, e as duas <color=BLUE>Alices</color>, o das princesas.
+EVENT_03_06_26_0050 = Foi aí que surgiu o Jabberwock, um monstro gigantesco.|E também o Coelho Branco, que servia de guia.<keywait>||Os dois são personagens|que aparecem em um mesmo <color=RED>conto de fadas</color>.<keywait>||E esse conto mundialmente famoso, cheio de personagens tão marcantes, é...
+EVENT_03_06_26_0060 = O conto de fadas em que aparecem o coelho e o monstro é...
+EVENT_03_06_26_0070 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_26_0070_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_26_0070_B>|“Ivan, o Tolo”.<Voice=SC_PLYR_EVENT_03_06_26_0070_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_26_0070_D>
+EVENT_03_06_26_0070_00 = Não, não é isso.<keywait>||Se bem me lembro, foi <color=BLUE>Kiriko</color> quem falou de Branca de Neve,|mas acho que nesse conto não aparecem nem monstro gigantesco nem coelho.
+EVENT_03_06_27_0020 = Então, tenta lembrar mais uma vez.|O conto de fadas em que aparecem o monstro gigantesco e o coelho é...
+EVENT_03_06_27_0021 = Então, pense mais uma vez.|O conto de fadas em que aparecem aquele monstro e o coelho é...
+EVENT_03_06_27_0021_00 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0021_00_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0021_00_B>|“Tenho Medo de Manjuu”.<Voice=SC_PLYR_EVENT_03_06_27_0021_00_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0021_00_D>
+EVENT_03_06_27_0022 = Então, tenta lembrar mais uma vez.|O conto de fadas em que aparecem aquele monstro e o coelho é...
+EVENT_03_06_27_0022_00 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0022_00_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0022_00_>|“O Conto do Cortador de Bambu”.<Voice=SC_PLYR_EVENT_03_06_27_0022_00_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0022_00_D>
+EVENT_03_06_27_0030 = O conto de fadas em que aparecem o monstro e o coelho é...
+EVENT_03_06_27_0040 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0040_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0040_B>|“Ivan, o Tolo”.<Voice=SC_PLYR_EVENT_03_06_27_0040_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0040_D>
+EVENT_03_06_27_0050 = Não, não é isso.<keywait>||Aquele mundo colorido e alegre até lembrava, em alguns pontos,|a casa de doces de João e Maria.<keywait>||Mas acho que personagens como o monstro gigantesco e o coelho|não aparecem nesse conto.
+EVENT_03_06_27_0060 = Então, tenta lembrar mais uma vez.|O conto de fadas em que aparecem o monstro gigantesco e o coelho é...
+EVENT_03_06_27_0061 = Então, pense mais uma vez.|O conto de fadas em que aparecem aquele monstro e o coelho é...
+EVENT_03_06_27_0061_00 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0061_00_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0061_00_B>|“Tenho Medo de Manjuu”.<Voice=SC_PLYR_EVENT_03_06_27_0061_00_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0061_00_D>
+EVENT_03_06_27_0061_01 = ... Não, não deve ser isso.<keywait>||Se não me engano, isso é uma das histórias do rakugo japonês,|ou algo do gênero.<keywait>||Não tem nada a ver com personagens como o monstro gigantesco e o coelho.
+EVENT_03_06_27_0062 = Então, tenta lembrar mais uma vez.|O conto de fadas em que aparecem aquele monstro e o coelho é...
+EVENT_03_06_27_0062_00 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0062_00_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0062_00_B>|“O Conto do Cortador de Bambu”.<Voice=SC_PLYR_EVENT_03_06_27_0062_00_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0062_00_D>
+EVENT_03_06_27_0062_01 = ... Não, provavelmente não é isso.<keywait>||É verdade que havia alguns elementos em comum|com O Conto do Cortador de Bambu, como o coelho e a lua.<keywait>||Mas a princesa Kaguya não apareceu, e o monstro gigantesco e o ar de conto de fadas|não devem ter relação com uma antiga história japonesa.
+EVENT_03_06_27_0070 = O conto de fadas em que aparecem o monstro e o coelho é...
+EVENT_03_06_27_0080 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0080_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0080_B>|“Ivan, o Tolo”.<Voice=SC_PLYR_EVENT_03_06_27_0080_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0080_D>
+EVENT_03_06_27_0090 = ... Provavelmente não é isso.<keywait>||Se não me engano, esse é o nome de um personagem|ligado aos contos populares de algum país.<keywait>||Não deve ter relação com personagens como o monstro gigantesco e o coelho.
+EVENT_03_06_27_0100 = Hum. Então, tenta lembrar mais uma vez.|O conto de fadas em que aparecem o monstro gigantesco e o coelho é...
+EVENT_03_06_27_0101 = Certo. Então, tente lembrar mais uma vez.|O conto de fadas em que aparecem aquele monstro e o coelho é...
+EVENT_03_06_27_0101_00 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0101_00_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0101_00_B>|“Tenho Medo de Manjuu”.<Voice=SC_PLYR_EVENT_03_06_27_0101_00_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0101_00_D>
+EVENT_03_06_27_0102 = Então, tenta lembrar mais uma vez.|O conto de fadas em que aparecem aquele monstro e o coelho é...
+EVENT_03_06_27_0102_00 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0102_00_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0102_00_B>|“O Conto do Cortador de Bambu”.<Voice=SC_PLYR_EVENT_03_06_27_0102_00_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0102_00_D>
+EVENT_03_06_27_0110 = O conto de fadas em que aparecem o monstro e o coelho é...
+EVENT_03_06_27_0120 = “Branca de Neve”.<Voice=SC_PLYR_EVENT_03_06_27_0120_A>|“João e Maria”.<Voice=SC_PLYR_EVENT_03_06_27_0120_B>|“Ivan, o Tolo”.<Voice=SC_PLYR_EVENT_03_06_27_0120_C>|“Através do Espelho”.<Voice=SC_PLYR_EVENT_03_06_27_0120_D>
+EVENT_03_06_28_0010 = Isso mesmo. Quem encontrei na Arena foram os personagens fictícios|do conto do escritor inglês <color=BLUE>Lewis Carroll</color>.<keywait>||Foi entre um e outro, ora me atrapalhando, ora me ajudando, que avancei pela Arena.
+EVENT_03_06_28_0020 = Umu. Para começar, a própria Arena desta terceira rodada estava toda enfeitada com motivos de contos de fadas.
+EVENT_03_06_28_0021 = Sim. A Arena da terceira rodada estava alterada para acompanhar as brincadeiras e os sonhos das meninas.
+EVENT_03_06_28_0022 = É mesmo, né? A Arena da terceira rodada tinha sido toda refeita com motivos de contos de fadas, bem ao gosto das pirralhinhas.
+EVENT_03_06_28_0030 = Os inúmeros enfeites vistosos e alegres|que tomavam a Arena inteira.<keywait>||Aquele mundo de ar artificial devia ter sido materializado pelo Servo|com a energia mágica de sua Mestra, <color=BLUE>Alice</color>.<keywait>||E a verdadeira natureza dessa decoração, criada pela energia mágica e pela magia das duas, é...
+EVENT_03_06_28_0040 = A verdadeira natureza|da decoração da Arena é...
+EVENT_03_06_28_0050 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_28_0050_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_28_0050_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_28_0050_C>|Uma promoção de sabão de qualidade.<Voice=SC_PLYR_EVENT_03_06_28_0050_D>
+EVENT_03_06_28_0051 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_28_0051_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_28_0051_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_28_0051_C>|Uma divisão da conta por unidade.<Voice=SC_PLYR_EVENT_03_06_28_0051_D>
+EVENT_03_06_28_0052 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_28_0052_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_28_0052_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_28_0052_C>|Uma procissão de coalas.<Voice=SC_PLYR_EVENT_03_06_28_0052_D>
+EVENT_03_06_29_0010 = Magia de grande alcance...<keywait>||Tenho a impressão de que isso não chega a estar errado,|mas não foi bem esse o nome que <color=BLUE><servant_rank></color> usou.<keywait>||Preciso me lembrar. A verdadeira natureza da decoração da Arena,|provavelmente criada pelo Servo de <color=BLUE>Alice</color>, é...
+EVENT_03_06_29_0020 = A verdadeira natureza|da decoração da Arena é...
+EVENT_03_06_29_0030 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_29_0030_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_29_0030_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_29_0030_C>|Uma promoção de sabão de qualidade.<Voice=SC_PLYR_EVENT_03_06_29_0030_D>
+EVENT_03_06_29_0031 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_29_0031_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_29_0031_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_29_0031_C>|Uma divisão da conta por unidade.<Voice=SC_PLYR_EVENT_03_06_29_0031_D>
+EVENT_03_06_29_0032 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_29_0032_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_29_0032_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_29_0032_C>|Uma procissão de coalas.<Voice=SC_PLYR_EVENT_03_06_29_0032_D>
+EVENT_03_06_30_0010 = ... Não, não é isso.<keywait>||O que cobria a Arena não era uma magia com um nome desses,|que parece verso de quem dança em meio às chamas.<keywait>||Preciso me lembrar. A verdadeira natureza da decoração da Arena, provavelmente criada pelo Servo de <color=BLUE>Alice</color>, é...
+EVENT_03_06_30_0020 = A verdadeira natureza|da decoração da Arena é...
+EVENT_03_06_30_0030 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_30_0030_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_30_0030_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_30_0030_C>|Uma promoção de sabão de qualidade.<Voice=SC_PLYR_EVENT_03_06_30_0030_D>
+EVENT_03_06_30_0031 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_30_0031_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_30_0031_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_30_0031_C>|Uma divisão da conta por unidade.<Voice=SC_PLYR_EVENT_03_06_30_0031_D>
+EVENT_03_06_30_0032 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_30_0032_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_30_0032_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_30_0032_C>|Uma procissão de coalas.<Voice=SC_PLYR_EVENT_03_06_30_0032_D>
+EVENT_03_06_30_0040 = Tu... não disseste uma tolice dessas antes?|A esta altura, poupa-me das piadas sem graça.
 EVENT_03_06_30_0041 =
-EVENT_03_06_30_0042 =
-EVENT_03_06_30_0050 =
-EVENT_03_06_30_0052 =
-EVENT_03_06_30_0060 =
-EVENT_03_06_30_0070 =
-EVENT_03_06_30_0071 =
-EVENT_03_06_30_0072 =
-EVENT_03_06_31_0010 =
-EVENT_03_06_31_0020 =
-EVENT_03_06_31_0020_00 =
-EVENT_03_06_31_0021 =
-EVENT_03_06_31_0021_00 =
-EVENT_03_06_31_0022 =
-EVENT_03_06_31_0022_00 =
-EVENT_03_06_31_0030 =
-EVENT_03_06_31_0040 =
-EVENT_03_06_32_0010 =
-EVENT_03_06_32_0020 =
-EVENT_03_06_32_0030 =
-EVENT_03_06_32_0040 =
-EVENT_03_06_33_0010 =
-EVENT_03_06_33_0020 =
-EVENT_03_06_33_0030 =
-EVENT_03_06_33_0040 =
-EVENT_03_06_33_0040_00 =
-EVENT_03_06_33_0040_01 =
-EVENT_03_06_33_0040_02 =
-EVENT_03_06_33_0040_03 =
-EVENT_03_06_34_0010 =
-EVENT_03_06_34_0020 =
-EVENT_03_06_34_0021 =
-EVENT_03_06_34_0022 =
-EVENT_03_06_34_0030 =
-EVENT_03_06_34_0031 =
-EVENT_03_06_34_0032 =
-EVENT_03_06_34_0040 =
-EVENT_03_06_34_0050 =
-EVENT_03_06_34_0050_00 =
-EVENT_03_06_34_0060 =
-EVENT_03_06_34_0070 =
-EVENT_03_06_35_0010 =
-EVENT_03_06_35_0020 =
-EVENT_03_06_35_0030 =
+EVENT_03_06_30_0042 = Hein? O que é isso?|A caixa do biscoitinho de bichinho rasgou e eles saíram marchando, foi?|... Aí já é brincadeira demais, né?
+EVENT_03_06_30_0050 = ... O olhar fixo de <color=BLUE><servant_rank></color> chega a doer.<keywait>||Antes que <color=BLUE><servant_rank></color> perca de vez a paciência comigo,|vou puxar bem pela memória.<keywait>||A verdadeira natureza da decoração da Arena, provavelmente criada pelo Servo de <color=BLUE>Alice</color>, é...
+EVENT_03_06_30_0052 = A resposta de <color=BLUE><servant_rank></color> é mais afiada que os pingentes de gelo da Arena congelada.<keywait>||Antes que <color=BLUE><servant_rank></color> perca a paciência comigo, vou puxar bem pela memória mais uma vez.<keywait>||A verdadeira natureza daquela decoração, provavelmente criada pelo Servo de <color=BLUE>Alice</color>, é...
+EVENT_03_06_30_0060 = A verdadeira natureza|da decoração da Arena é...
+EVENT_03_06_30_0070 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_30_0070_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_30_0070_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_30_0070_C>|Uma promoção de sabão de qualidade.<Voice=SC_PLYR_EVENT_03_06_30_0070_D>
+EVENT_03_06_30_0071 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_30_0071_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_30_0071_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_30_0071_C>|Uma divisão da conta por unidade.<Voice=SC_PLYR_EVENT_03_06_30_0071_D>
+EVENT_03_06_30_0072 = Uma Projeção de Realidade.<Voice=SC_PLYR_EVENT_03_06_30_0072_A>|Magia de grande alcance.<Voice=SC_PLYR_EVENT_03_06_30_0072_B>|Fugaz como um sonho.<Voice=SC_PLYR_EVENT_03_06_30_0072_C>|Uma procissão de coalas.<Voice=SC_PLYR_EVENT_03_06_30_0072_D>
+EVENT_03_06_31_0010 = “<color=RED>Projeção de Realidade</color>”...<keywait>||Pelas informações reunidas, é uma magia avançada|que corrói o mundo diante dos olhos|e consome uma quantidade imensa de energia mágica... ao que parece.
+EVENT_03_06_31_0020 = Umu. São poucos, naturalmente, os Espíritos Heroicos capazes de usar uma magia tão avançada.
+EVENT_03_06_31_0020_00 = Sim, a Classe dela como Espírito Heroico deve ser...
+EVENT_03_06_31_0021 = Para uma magia tão avançada, as Classes de Espírito Heroico capazes de usá-la também são limitadas.
+EVENT_03_06_31_0021_00 = Um Espírito Heroico especializado em magia.|Ou seja, a Classe dela é...
+EVENT_03_06_31_0022 = É verdade. Pra conseguir usar uma Projeção de Realidade daquele tamanho, as Classes de Espírito Heroico são bem limitadas.
+EVENT_03_06_31_0022_00 = Um Espírito Heroico especializado em magia.|Quer dizer que a Classe dela é...
+EVENT_03_06_31_0030 = A Classe do Servo inimigo é...
+EVENT_03_06_31_0040 = Archer.<Voice=SC_PLYR_EVENT_03_06_31_0040_A>|Rider.<Voice=SC_PLYR_EVENT_03_06_31_0040_B>|Caster.<Voice=SC_PLYR_EVENT_03_06_31_0040_C>|Lancer.<Voice=SC_PLYR_EVENT_03_06_31_0040_D>
+EVENT_03_06_32_0010 = ... Não, não deve ser isso.<keywait>||É verdade que balas de canhão em forma de lua me barraram o caminho,|mas acho que aquilo não era um ataque do Servo.
+EVENT_03_06_32_0020 = Vou pensar mais uma vez.<keywait>||Um Servo que usa uma magia avançada,|a ponto de corroer o mundo diante dos olhos.<keywait>||A Classe dele provavelmente é...
+EVENT_03_06_32_0030 = A Classe do Servo inimigo é...
+EVENT_03_06_32_0040 = Archer.<Voice=SC_PLYR_EVENT_03_06_32_0040_A>|Rider.<Voice=SC_PLYR_EVENT_03_06_32_0040_B>|Caster.<Voice=SC_PLYR_EVENT_03_06_32_0040_C>|Lancer.<Voice=SC_PLYR_EVENT_03_06_32_0040_D>
+EVENT_03_06_33_0010 = ... Não, não deve ser isso.<keywait>||Um Rider, como diz o nome, teria uma montaria ou um veículo característico,|mas não vi o Servo montar em nada.<keywait>||O Jabberwock até carregou as meninas,|mas é forçar demais considerar aquilo uma montaria.
+EVENT_03_06_33_0020 = Vou pensar mais uma vez.<keywait>||Um Servo que usa uma magia avançada,|a ponto de corroer o mundo diante dos olhos.<keywait>||A Classe dele provavelmente é...
+EVENT_03_06_33_0030 = A Classe do Servo inimigo é...
+EVENT_03_06_33_0040 = Archer.<Voice=SC_PLYR_EVENT_03_06_33_0040_A>|Rider.<Voice=SC_PLYR_EVENT_03_06_33_0040_B>|Caster.<Voice=SC_PLYR_EVENT_03_06_33_0040_C>|Lancer.<Voice=SC_PLYR_EVENT_03_06_33_0040_D>
+EVENT_03_06_33_0040_00 = ... Não, não é isso.<keywait>||Se fosse um Espírito Heroico Lancer, lutaria com uma arma do tipo lança,|mas o Servo não tinha nada assim nas mãos.<keywait>||Acho que os Soldados de Baralho que guardavam o tesouro tinham lanças,|mas eles não são o Servo.
+EVENT_03_06_33_0040_01 = Vou pensar mais uma vez.<keywait>||Um Servo que usa uma magia avançada,|a ponto de corroer o mundo diante dos olhos.<keywait>||A Classe dele provavelmente é...
+EVENT_03_06_33_0040_02 = A Classe do Servo inimigo é...
+EVENT_03_06_33_0040_03 = Archer.<Voice=SC_PLYR_EVENT_03_06_33_0040_03_A>|Rider.<Voice=SC_PLYR_EVENT_03_06_33_0040_03_B>|Caster.<Voice=SC_PLYR_EVENT_03_06_33_0040_03_C>|Lancer.<Voice=SC_PLYR_EVENT_03_06_33_0040_03_D>
+EVENT_03_06_34_0010 = Isso mesmo. Um Servo que usa uma magia capaz de sobrescrever o mundo só pode ser um “<color=RED>Caster</color>”.<keywait>||O Fantasma Nobre dele dava forma ao sonho de <color=BLUE>Alice</color>... ao sonho de uma criança pequena.
+EVENT_03_06_34_0020 = Umu. A prova disso é que a Arena, antes um desolado mundo de gelo, foi refeita como um mundo de cores vivas.
+EVENT_03_06_34_0021 = Sim. Com a Projeção de Realidade do Fantasma Nobre, a menina refez a Arena congelante e sem vida como um mundo de cores vivas.
+EVENT_03_06_34_0022 = É verdade. Ela transformou a Arena congelante inteirinha num mundo de contos de fadas. Não tem prova melhor que essa.
+EVENT_03_06_34_0030 = Graças a teu trabalho, também reunimos outras informações sobre o inimigo.|Porém...
+EVENT_03_06_34_0031 = Graças ao seu empenho, <honorific m=Mestre f=Mestra>, também reunimos outras informações sobre o inimigo.|Mas...
+EVENT_03_06_34_0032 = Graças à sua busca por informações, <ruby=Mestre>meu amo</ruby>, a gente também juntou outras dicas.|Mas...
+EVENT_03_06_34_0040 = Todas elas são fragmentadas. Não consegui nenhuma informação segura|que revelasse o Nome Verdadeiro.<keywait>||Com base no que reuni, parece que só me resta deduzir|o Nome Verdadeiro mais provável|entre os candidatos que meus conhecidos sugeriram.<keywait>||São quatro os candidatos possíveis...
+EVENT_03_06_34_0050 = Um escritor de contos de fadas que existiu de verdade, um herói das crianças, por assim dizer... <color=RED>Lewis Carroll</color>.<keywait>||Um monstro imaginário, saído de um conto... <color=RED>Jabberwock</color>.<keywait>||E...
+EVENT_03_06_34_0050_00 = O nome geral das cantigas infantis, que fazem companhia às crianças... <color=RED>Nursery Rhyme</color>.<keywait>||O fenômeno sobrenatural em que surge um duplo idêntico à própria pessoa...|<color=RED>doppelganger</color>.<keywait>||Entre eles, o que parece possível é...
+EVENT_03_06_34_0060 = Entre eles, o que parece possível é...
+EVENT_03_06_34_0070 = O escritor “Lewis Carroll”.<Voice=SC_PLYR_EVENT_03_06_34_0070_A>|O monstro imaginário “Jabberwock”.<Voice=SC_PLYR_EVENT_03_06_34_0070_B>|As cantigas infantis, “Nursery Rhyme”.<Voice=SC_PLYR_EVENT_03_06_34_0070_C>|O fenômeno “doppelganger”.<Voice=SC_PLYR_EVENT_03_06_34_0070_D>
+EVENT_03_06_35_0010 = Jabberwock...|É claro que não posso descartar essa possibilidade.<keywait>||É um monstro que <color=BLUE>Alice</color> invocou e, com aquela força de fazer tremer, não seria estranho se fosse um Servo.<keywait>||Mas...
+EVENT_03_06_35_0020 = <color=BLUE>Alice</color> disse claramente|que o Jabberwock não é um Servo.<keywait>||Além disso, não consigo ver aquele monstro sem razão como um Servo <ruby=Caster>mago</ruby>. Se fosse um Servo, o mais plausível seria um <ruby=Berserker>guerreiro insano</ruby>.
+EVENT_03_06_35_0030 = Umu. Penso o mesmo.|Além do mais, se a menina de preto é o Servo, aquele monstro não pode ser.
 EVENT_03_06_35_0031 =
-EVENT_03_06_35_0032 =
-EVENT_03_06_35_0040 =
-EVENT_03_06_35_0041 =
-EVENT_03_06_35_0042 =
-EVENT_03_06_35_0050 =
-EVENT_03_06_35_0060 =
-EVENT_03_06_36_0010 =
-EVENT_03_06_36_0020 =
-EVENT_03_06_36_0030 =
-EVENT_03_06_36_0031 =
-EVENT_03_06_36_0032 =
-EVENT_03_06_36_0040 =
-EVENT_03_06_36_0041 =
-EVENT_03_06_36_0042 =
-EVENT_03_06_36_0050 =
-EVENT_03_06_36_0051 =
-EVENT_03_06_36_0052 =
-EVENT_03_06_36_0060 =
-EVENT_03_06_36_0070 =
-EVENT_03_06_36_0080 =
-EVENT_03_06_36_0090 =
-EVENT_03_06_36_0100 =
-EVENT_03_06_36_0101 =
-EVENT_03_06_36_0102 =
-EVENT_03_06_36_0102_00 =
-EVENT_03_06_36_0110 =
-EVENT_03_06_36_0120 =
-EVENT_03_06_36_0120_00 =
-EVENT_03_06_37_0010 =
-EVENT_03_06_37_0020 =
-EVENT_03_06_37_0020_00 =
-EVENT_03_06_37_0031 =
-EVENT_03_06_38_0010 =
-EVENT_03_06_38_0011 =
-EVENT_03_06_38_0012 =
-EVENT_03_06_41_0040 =
-EVENT_03_06_41_0041 =
-EVENT_03_06_41_0042 =
-EVENT_03_06_41_0050 =
-EVENT_03_06_41_0051 =
-EVENT_03_06_41_0052 =
-EVENT_03_06_41_0060 =
-EVENT_03_06_41_0061 =
-EVENT_03_06_41_0062 =
-EVENT_03_06_41_0070 =
-EVENT_03_06_41_0080 =
-EVENT_03_06_41_0090 =
-EVENT_03_06_41_0091 =
-EVENT_03_06_41_0092 =
-EVENT_03_06_41_0100 =
-EVENT_03_06_42_0010 =
-EVENT_03_06_42_0011 =
-EVENT_03_06_42_0012 =
-EVENT_03_06_42_0020 =
-EVENT_03_06_42_0020_00 =
-EVENT_03_06_42_0020_01 =
-EVENT_03_06_42_0021 =
-EVENT_03_06_42_0021_00 =
-EVENT_03_06_42_0021_01 =
-EVENT_03_06_42_0022 =
-EVENT_03_06_42_0022_00 =
-EVENT_03_06_42_0022_01 =
-EVENT_03_06_44_0010 =
-EVENT_03_06_44_0020 =
-EVENT_03_06_44_0030 =
-EVENT_03_06_44_0040 =
-EVENT_03_06_44_0050 =
-EVENT_03_06_44_0060 =
-EVENT_03_06_44_0070 =
-EVENT_03_06_44_0080 =
-EVENT_03_06_44_0090 =
-EVENT_03_06_44_0100 =
-EVENT_03_06_44_0110 =
-EVENT_03_06_44_0120 =
-EVENT_03_06_44_0130 =
-EVENT_03_06_44_0140 =
-EVENT_03_06_44_0150 =
-EVENT_03_06_45_0010 =
-EVENT_03_06_45_0020 =
-EVENT_03_06_46_0010 =
-EVENT_03_06_46_0040 =
-EVENT_03_06_46_0050 =
-EVENT_03_06_46_0060 =
-EVENT_03_06_47_0010 =
-EVENT_03_06_47_0011 =
-EVENT_03_06_47_0012 =
-EVENT_03_06_47_0020 =
-EVENT_03_06_47_0021 =
-EVENT_03_06_47_0022 =
-EVENT_03_06_48_0010 =
-EVENT_03_06_48_0011 =
-EVENT_03_06_48_0012 =
-EVENT_03_06_48_0020 =
-EVENT_03_06_48_0021 =
-EVENT_03_06_48_0022 =
-EVENT_03_06_49_0010 =
-EVENT_03_06_49_0011 =
-EVENT_03_06_49_0012 =
-EVENT_03_06_49_0020 =
-EVENT_03_06_49_0021 =
-EVENT_03_06_49_0021_00 =
-EVENT_03_06_49_0022 =
-EVENT_03_06_49_0022_00 =
-EVENT_03_06_49_0030 =
-EVENT_03_06_50_0010 =
-EVENT_03_06_50_0011 =
-EVENT_03_06_50_0012 =
-EVENT_03_06_51_0010 =
-EVENT_03_06_51_0011 =
-EVENT_03_06_51_0012 =
-EVENT_03_06_52_0010 =
-EVENT_03_06_52_0011 =
-EVENT_03_06_52_0012 =
-EVENT_03_06_52_0020 =
-EVENT_03_06_52_0021 =
-EVENT_03_06_52_0021_00 =
-EVENT_03_06_52_0022 =
-EVENT_03_06_52_0022_00 =
-EVENT_03_06_52_0030 =
-EVENT_03_06_53_0010 =
-EVENT_03_06_53_0020 =
-EVENT_03_06_53_0030 =
-EVENT_03_06_53_0031 =
-EVENT_03_06_53_0032 =
-EVENT_03_06_53_0040 =
+EVENT_03_06_35_0032 = Também acho.|Um monstro sem razão, da mesma Classe que eu? Nunca, jamaaais, de jeito nenhum!
+EVENT_03_06_35_0040 = Pensa mais uma vez.|Entre os quatro candidatos a Nome Verdadeiro, o que parece mais provável é...
+EVENT_03_06_35_0041 = <honorific m=Mestre f=Mestra>, pense mais uma vez.|Entre os quatro candidatos a Nome Verdadeiro, o que parece mais provável é...
+EVENT_03_06_35_0042 = Pensa mais uma vez.|Entre os quatro candidatos a Nome Verdadeiro, o que parece mais provável é...
+EVENT_03_06_35_0050 = O que parece mais provável é...
+EVENT_03_06_35_0060 = O escritor “Lewis Carroll”.<Voice=SC_PLYR_EVENT_03_06_35_0060_A>|O monstro imaginário “Jabberwock”.<Voice=SC_PLYR_EVENT_03_06_35_0060_B>|As cantigas infantis, “Nursery Rhyme”.<Voice=SC_PLYR_EVENT_03_06_35_0060_C>|O fenômeno “doppelganger”.<Voice=SC_PLYR_EVENT_03_06_35_0060_D>
+EVENT_03_06_36_0010 = Lewis Carroll...|É claro que existe essa possibilidade.<keywait>||O Coelho Branco, os Soldados de Baralho, a Floresta sem Nome.|O mundo criado pelo Servo de <color=BLUE>Alice</color> estava salpicado de motivos do conto de fadas.<keywait>||Talvez o mais razoável seja pensar que o Servo|é Lewis Carroll, o autor desse conto.
+EVENT_03_06_36_0020 = Mas, se for assim, sobra uma peça que não se encaixa.<keywait>||E essa peça é...
+EVENT_03_06_36_0030 = Umu. É o fato de a Mestra e o Servo terem o mesmo rosto.
+EVENT_03_06_36_0031 = Sim. Lewis Carroll não explica por que a Mestra e o Servo têm o mesmo rosto.
+EVENT_03_06_36_0032 = Isso. É o fato de a Mestra e o Servo terem exatamente o mesmo rosto, né?
+EVENT_03_06_36_0040 = Um Servo é um ser único. Custa crer que tenha o rosto exatamente igual ao da Mestra.|Há de haver algum motivo.
+EVENT_03_06_36_0041 = Mestre e Servo são existências distintas.|Se, mesmo assim, as duas têm a mesma aparência, deve haver algum motivo.
+EVENT_03_06_36_0042 = Aquela semelhança vai muito além do nível de irmãs gêmeas.|Com certeza tem algum segredo aí.
+EVENT_03_06_36_0050 = Nesse caso, entre os quatro candidatos a Nome Verdadeiro, o que parece mais provável é...
+EVENT_03_06_36_0051 = <honorific m=Mestre f=Mestra>, pense mais uma vez.|Entre os quatro candidatos a Nome Verdadeiro, o que parece mais provável é...
+EVENT_03_06_36_0052 = Nesse caso, entre os quatro candidatos a Nome Verdadeiro, o que parece mais provável é...
+EVENT_03_06_36_0060 = O que parece mais provável é...
+EVENT_03_06_36_0070 = O escritor “Lewis Carroll”.<Voice=SC_PLYR_EVENT_03_06_36_0070_A>|O monstro imaginário “Jabberwock”.<Voice=SC_PLYR_EVENT_03_06_36_0070_B>|As cantigas infantis, “Nursery Rhyme”.<Voice=SC_PLYR_EVENT_03_06_36_0070_C>|O fenômeno “doppelganger”.<Voice=SC_PLYR_EVENT_03_06_36_0070_D>
+EVENT_03_06_36_0080 = ... Doppelganger.|Dizem que é o fenômeno sobrenatural em que um ser com o rosto da própria pessoa surge diante dela.<keywait>||De fato, isso explicaria por que a Mestra e o Servo têm o mesmo rosto.
+EVENT_03_06_36_0090 = Mas o doppelganger também é chamado de “prenúncio de morte” e, ao que parece, designa um fenômeno nada bom.<keywait>||Não consigo acreditar que a menina de preto, que brincava tão alegre|com a Mestra dela, <color=BLUE>Alice</color>, seja algo assim.
+EVENT_03_06_36_0100 = Hum. Nesse caso, entre os quatro candidatos a Nome Verdadeiro, o que parece mais provável é...
+EVENT_03_06_36_0101 = Isso seria forçado demais.|Nesse caso, entre os quatro candidatos a Nome Verdadeiro, o que parece provável é...
+EVENT_03_06_36_0102 = Sei, sei.|Nesse caso, entre os quatro candidatos a Nome Verdadeiro, o que parece mais provável é...
+EVENT_03_06_36_0102_00 = Aê! Digno de um grande detetive!|Juntando todas as informações até agora, também acho que só dá pra chegar a essa conclusão!
+EVENT_03_06_36_0110 = O que parece mais provável é...
+EVENT_03_06_36_0120 = O escritor “Lewis Carroll”.<Voice=SC_PLYR_EVENT_03_06_36_0120_A>|O monstro imaginário “Jabberwock”.<Voice=SC_PLYR_EVENT_03_06_36_0120_B>|As cantigas infantis, “Nursery Rhyme”.<Voice=SC_PLYR_EVENT_03_06_36_0120_C>|O fenômeno “doppelganger”.<Voice=SC_PLYR_EVENT_03_06_36_0120_D>
+EVENT_03_06_36_0120_00 = <center>Nome geral das cantigas e cirandas infantis, <center>usado na Inglaterra,|<center>sobretudo a partir do século XIX.<keywait>||<center>Histórias feitas para as crianças, <center>que fazem companhia aos pequenos|<center>em todos os países do mundo.<keywait>||<center>Para as crianças, são canções alegres de cantar, <center>escola onde se aprende|<center>e amigas insubstituíveis com quem compartilhar os sonhos.
+EVENT_03_06_37_0010 = <color=RED>Nursery Rhyme</color>...|Entre os quatro candidatos, talvez essa seja a opção|mais irreal e abstrata.<keywait>||Não é um herói que existiu nem um personagem de ficção. É o “nome geral das cantigas infantis”, que nem sequer designa algo específico.<keywait>||Mas <color=BLUE>Rani</color> disse|que algum tipo de “conceito” também pode se tornar Servo.
+EVENT_03_06_37_0020 = <ruby=Nursery Rhyme>Cantigas de criança</ruby>...<keywait>||A amiga das crianças, o amparo das crianças|e o espelho que reflete as crianças.<keywait>||Se foi isso que tomou forma como Servo, também se explica por que tem o mesmo rosto da Mestra, <color=BLUE>Alice</color>... Deve ser isso.
+EVENT_03_06_37_0020_00 = Também concordo contigo.|Não podemos afirmar que seja esse o Nome Verdadeiro, mas é o que parece mais provável.
+EVENT_03_06_37_0031 = Também sou da mesma opinião.|Juntando todas as informações, essa é a conclusão mais razoável.
+EVENT_03_06_38_0010 = O Nome Verdadeiro revela também as características dela. Assim seremos mais eficientes em combate e teremos <color=RED>mais ações por turno</color>.
+EVENT_03_06_38_0011 = Com o Nome Verdadeiro, podemos prever o que o inimigo tem na manga. Seremos mais eficientes em combate e teremos <color=RED>mais ações por turno</color>.
+EVENT_03_06_38_0012 = Sabendo o Nome Verdadeiro, a vantagem é nossa.|Dá pra agir com mais eficiência na luta e ganhar <color=RED>mais ações por turno</color>!
+EVENT_03_06_41_0040 = Umu. Com tão poucas pistas, chegaste muito bem à resposta.|Agora estamos prontos para a luta.
+EVENT_03_06_41_0041 = Muito bem, <honorific m=Mestre f=Mestra>.|Era um problema bem difícil, mas conseguimos desvendar o mistério.
+EVENT_03_06_41_0042 = Com as informações todas espalhadas, você conseguiu desvendar o mistério direitinho.|Mandou bem, <ruby=Mestre>meu amo</ruby>!
+EVENT_03_06_41_0050 = ... Porém, resta algo que me intriga.|Há uma coisa que não consigo explicar de modo algum.
+EVENT_03_06_41_0051 = ... Só que há um ponto que não me convence.
+EVENT_03_06_41_0052 = ... Só que ainda tem uma coisa que não dá pra explicar.
+EVENT_03_06_41_0060 = É aquela Projeção de Realidade.|Uma magia que, ao ser ativada, queimaria o cérebro de quem a usa. Como aquela menina foi capaz de usá-la?
+EVENT_03_06_41_0061 = É aquela Projeção de Realidade.|Uma magia que, ao ser ativada, queimaria o cérebro de quem a usa. Como aquela menina conseguiu usá-la?
+EVENT_03_06_41_0062 = É... a Projeção de Realidade.|Uma magia que, só de ativar, já torraria o cérebro. Como será que a <ruby=Mestra>menina de azul</ruby> conseguiu usar?
+EVENT_03_06_41_0070 = O poder de reescrever a vasta Arena por quatro dias seguidos. Ao que parece, isso ultrapassa os limites de um ser humano.<keywait>||Ou seja... O que isso quer dizer?
+EVENT_03_06_41_0080 = As muitas palavras desconexas e inquietantes que saíam da boca das três árvores falantes que encontrei na Arena.<keywait>||As palavras “último desejo”, ditas pela menina de preto... o Servo.<keywait>||E uma menina que consegue usar uma energia mágica capaz de queimar o cérebro...
+EVENT_03_06_41_0090 = ... Umu.|O que se pode concluir dessas informações é que...
+EVENT_03_06_41_0091 = Sim.|Ou seja, o que se pode supor a partir disso é que...
+EVENT_03_06_41_0092 = Vejamos...|O que dá pra supor a partir disso é que...
+EVENT_03_06_41_0100 = Alice é um fantasma.<Voice=SC_PLYR_EVENT_03_06_41_0100_A>|Alice não é humana.<Voice=SC_PLYR_EVENT_03_06_41_0100_B>|Alice já está morta.<Voice=SC_PLYR_EVENT_03_06_41_0100_C>
+EVENT_03_06_42_0010 = A verdade, nem eu a conheço.|Mas parece certo que aquela menina não é uma Mestra comum.
+EVENT_03_06_42_0011 = Não há como confirmar a verdade, mas não resta dúvida de que aquela menina é um ser extremamente fora do comum.
+EVENT_03_06_42_0012 = Da minha parte, sem comentários.|Só que, com certeza, aquela menina não é uma Mestra comum.
+EVENT_03_06_42_0020 = Mas, seja qual for a verdade sobre a menina, isso nada tem a ver com a luta de amanhã.
+EVENT_03_06_42_0020_00 = Ouve, <ruby=Mestre>Maestro</ruby>. Sei que me repito, mas lembra que não há lugar para piedade.|Amanhã, derrotaremos aquela menina, sem falta.
+EVENT_03_06_42_0020_01 = Aquela é...
+EVENT_03_06_42_0021 = E... seja qual for a situação da menina, isso não muda o fato de que esta é uma luta com a vida em jogo.
+EVENT_03_06_42_0021_00 = Nada de piedade nem de pegar leve... Ou melhor, parece que não podemos nos dar a esse luxo.|<honorific m=Mestre f=Mestra>, amanhã lute com todas as forças.
+EVENT_03_06_42_0021_01 = Aquela é...
+EVENT_03_06_42_0022 = Eu sei que você não tem a menor vontade de tirar a vida de uma menina assim, mas...
+EVENT_03_06_42_0022_00 = Pra ela, o pesadelo é esta realidade aqui.|Tenho certeza...
+EVENT_03_06_42_0022_01 = Hum, aquela é...
+EVENT_03_06_44_0010 = Ah, <honorific m=maninho f=maninha>.|Quanto tempo... né?
+EVENT_03_06_44_0020 = <color=BLUE><ruby=Alice>Eu</ruby></color> estava esperando você, <honorific m=maninho f=maninha>.|... É que eu queria pedir desculpa pra você.
+EVENT_03_06_44_0030 = <color=BLUE>Alice</color> me olha lá de baixo, com os olhos marejados.<keywait>||Será que esta menina ficou me esperando no salão escuro|só para pedir desculpa?
+EVENT_03_06_44_0040 = <color=BLUE><ruby=Alice>Eu</ruby></color> só queria brincar com você|num mundo divertido, <honorific m=maninho f=maninha>.|Só que a magia se desfez.
+EVENT_03_06_44_0050 = <color=BLUE><ruby=Alice>Eu</ruby></color> não queria ser malvada.|É que lembrei de uma coisa ruim|e fiquei com medo...
+EVENT_03_06_44_0060 = O papai falou que, quando a gente faz uma coisa errada, tem que pedir desculpa.|Então... desculpa por ter dito que odeio você.
+EVENT_03_06_44_0070 = Não pense mal da <color=RED>ALICE</color> também, tá?|A <color=RED>ALICE</color> só estava sendo boazinha|<color=BLUE><ruby=Alice>comigo</ruby></color>, como sempre.
+EVENT_03_06_44_0080 = A <color=RED>ALICE</color> faz tudo ficar divertido pra <color=BLUE><ruby=Alice>mim</ruby></color>.|A <color=RED>ALICE</color> é a <color=BLUE><ruby=Alice>minha</ruby></color> amiga querida.
+EVENT_03_06_44_0090 = Sempre do lado de <color=BLUE><ruby=Alice>mim</ruby></color>,|o <color=BLUE><ruby=Alice>meu</ruby></color> sonho.
+EVENT_03_06_44_0100 = Ei, ei, <honorific m=maninho f=maninha>!|Amanhã esta festa do chá também vai acabar, não vai?
+EVENT_03_06_44_0110 = Vamos brincar muito de novo, pela última vez!|Ontem e hoje não deu pra brincar,|então <color=BLUE><ruby=Alice>eu</ruby></color> vou brincar com toda a vontade!
+EVENT_03_06_44_0120 = <color=BLUE>Alice</color> diz isso e sorri, inocente.<keywait>||Ela deve mesmo estar aqui só brincando, sem entender o que significa a Guerra do Santo Graal.<keywait>||Pensando assim, esta menina, levada sem querer a participar de uma matança, é digna de muita pena.
+EVENT_03_06_44_0130 = Ei, <honorific m=maninho f=maninha>.|Você pode atender um último pedido da <color=BLUE>Alice</color>?
+EVENT_03_06_44_0140 = A sua mão é quentinha, não é, <honorific m=maninho f=maninha>?|A <color=BLUE>Alice</color> quer segurar a sua mão, <honorific m=maninho f=maninha>.|... Não pode?
+EVENT_03_06_44_0150 = Pode.<Voice=SC_PLYR_EVENT_03_06_44_0150_A>|Não.<Voice=SC_PLYR_EVENT_03_06_44_0150_B>
+EVENT_03_06_45_0010 = Ah... Não fala uma maldade dessas.|Vai? A <color=BLUE>Alice</color> pode segurar|a sua mão, <honorific m=maninho f=maninha>?
+EVENT_03_06_45_0020 = Ah, não tem jeito...<Voice=SC_PLYR_EVENT_03_06_45_0020_A>|Não, continua não podendo.<Voice=SC_PLYR_EVENT_03_06_45_0020_B>
+EVENT_03_06_46_0010 = Oba!|Obrigada, <honorific m=maninho f=maninha>.|Eu sabia que você era <honorific m=bonzinho f=boazinha>, <honorific m=maninho f=maninha>!
+EVENT_03_06_46_0040 = <honorific m=Maninho f=Maninha>,|a gente é mesmo igual, né?
+EVENT_03_06_46_0050 = Então, até amanhã!|Vamos brincar todo mundo junto|lá no parquinho!
+EVENT_03_06_46_0060 = Boa noite, <honorific m=maninho f=maninha>.|<color=BLUE><ruby=Alice>Eu</ruby></color> gosto muito de você, <honorific m=maninho f=maninha>!
+EVENT_03_06_47_0010 = O descanso também é importante,|mas a menina que estava no salão não me sai da cabeça.
+EVENT_03_06_47_0011 = <honorific m=Mestre f=Mestra>, aquela garota estava no salão.|Não tem problema deixá-la assim?
+EVENT_03_06_47_0012 = Hoje eu queria ir dormir cedo, mas ignorar a pirralhinha que tava no salão também pesa na consciência, não pesa?
+EVENT_03_06_47_0020 = Maestro, que tal falarmos com aquela menina antes de voltar ao My Room?
+EVENT_03_06_47_0021 = Não senti hostilidade nela.|Que tal voltar e falar com ela?
+EVENT_03_06_47_0022 = Não senti hostilidade nenhuma nela.|Que tal a gente voltar lá e puxar conversa?
+EVENT_03_06_48_0010 = Maestro, esta é a véspera da Batalha Decisiva.|Antes de voltarmos ao My Room, precisamos descobrir o Nome Verdadeiro do inimigo.
+EVENT_03_06_48_0011 = <honorific m=Mestre f=Mestra>, hoje é a véspera da Batalha Decisiva.|Antes de voltarmos ao My Room, precisamos descobrir o Nome Verdadeiro do inimigo.
+EVENT_03_06_48_0012 = <ruby=Mestre>Meu amo</ruby>, amanhã é, enfim, a Batalha Decisiva.|Antes de voltar pro My Room, a gente precisa organizar as informações do inimigo.
+EVENT_03_06_48_0020 = Que tal irmos primeiro à biblioteca?
+EVENT_03_06_48_0021 = Que tal passarmos primeiro na biblioteca?
+EVENT_03_06_48_0022 = Agora é sem olhar pros lados:|vamos invadir a biblioteca!
+EVENT_03_06_49_0010 = Amanhã é, enfim, o dia da Batalha Decisiva...|O dia em que lutaremos contra aquelas meninas.
+EVENT_03_06_49_0011 = <honorific m=Mestre f=Mestra>, amanhã é, enfim, o dia da Batalha Decisiva.|O dia em que vamos lutar contra aquelas garotas.
+EVENT_03_06_49_0012 = <ruby=Mestre>Meu amo</ruby>, que bom que deu pra descobrir a identidade da pirralhinha antes da Batalha Decisiva, né?
+EVENT_03_06_49_0020 = Precisamos descansar bem para amanhã.|Deixemos a conversa para a cama. Que tal nos recolhermos por esta noite?
+EVENT_03_06_49_0021 = Precisamos descansar para amanhã.|Sobre a sua determinação, falamos depois. Que tal repousar o corpo por hoje?
+EVENT_03_06_49_0021_00 = Descansar<Voice=SC_PLYR_EVENT_03_06_49_0021_00_A>|Ainda não dá<Voice=SC_PLYR_EVENT_03_06_49_0021_00_B>
+EVENT_03_06_49_0022 = A conversa de véspera da Batalha Decisiva fica pra hora de deitar.|Que tal a gente parar por aqui hoje?
+EVENT_03_06_49_0022_00 = Parar por aqui<Voice=SC_PLYR_EVENT_03_06_49_0022_00_A>|Só mais um pouco<Voice=SC_PLYR_EVENT_03_06_49_0022_00_B>
+EVENT_03_06_49_0030 = Descansar<Voice=SC_PLYR_EVENT_03_06_49_0030_A>|Ainda não<Voice=SC_PLYR_EVENT_03_06_49_0030_B>
+EVENT_03_06_50_0010 = Umu.|Então, vamos juntos aos nossos aposentos.
+EVENT_03_06_50_0011 = Certo.|É o melhor a fazer...
+EVENT_03_06_50_0012 = Sim!|Então vamos pra cama...
+EVENT_03_06_51_0010 = Entendo. Os preparativos antes da luta são importantes.|Quando terminares o que tens a fazer, torna a falar comigo.
+EVENT_03_06_51_0011 = Entendi. Então, quando terminar de se preparar para a Batalha Decisiva, fale comigo de novo.
+EVENT_03_06_51_0012 = Certo! Então, quando estiver tudo pronto pra dormir, me chama de novo, tá?
+EVENT_03_06_52_0010 = Amanhã é, enfim, o dia da Batalha Decisiva...|O dia em que lutaremos contra aquelas meninas.
+EVENT_03_06_52_0011 = Amanhã é, enfim, o dia da Batalha Decisiva.|O dia em que vamos lutar contra aquelas garotas.
+EVENT_03_06_52_0012 = Amanhã é, enfim, o dia da Batalha Decisiva...|O dia de acertar as contas com as pirralhinhas.
+EVENT_03_06_52_0020 = Precisamos descansar bem para amanhã.|Deixemos a conversa para a cama. Que tal nos recolhermos por esta noite?
+EVENT_03_06_52_0021 = Precisamos descansar para amanhã.|Sobre a sua determinação, falamos na hora de deitar. Que tal parar por aqui hoje?
+EVENT_03_06_52_0021_00 = Parar por aqui<Voice=SC_PLYR_EVENT_03_06_52_0021_00_A>|Só mais um pouco<Voice=SC_PLYR_EVENT_03_06_52_0021_00_B>
+EVENT_03_06_52_0022 = A conversa fica pra hora de deitar.|Que tal a gente parar por aqui hoje?
+EVENT_03_06_52_0022_00 = Parar por aqui<Voice=SC_PLYR_EVENT_03_06_52_0022_00_A>|Só mais um pouco<Voice=SC_PLYR_EVENT_03_06_52_0022_00_B>
+EVENT_03_06_52_0030 = Descansar<Voice=SC_PLYR_EVENT_03_06_52_0030_A>|Ainda não<Voice=SC_PLYR_EVENT_03_06_52_0030_B>
+EVENT_03_06_53_0010 = Na cama completamente fria, abro os olhos de repente.<keywait>||Em outras noites, eu logo cairia no sono, mas hoje custo a adormecer.
+EVENT_03_06_53_0020 = Amanhã é o dia da Batalha Decisiva.<keywait>||O dia em que preciso lutar contra <color=BLUE>Alice</color>, aquela menina de ar tão frágil,|e vencer.
+EVENT_03_06_53_0030 = Aquela menina diz coisas que me deixam inquieta...
+EVENT_03_06_53_0031 = Está pensando naquela garota, não está?|Francamente. Quantas vezes já disse que não há lugar para piedade?
+EVENT_03_06_53_0032 = ... Não consegue dormir?|Meu amo, você ainda tá pensando naquela pirralhinha, não tá?
+EVENT_03_06_53_0040 = Ainda há pouco, ela também disse que era “igual” a ti.
 EVENT_03_06_53_0041 =
-EVENT_03_06_53_0042 =
-EVENT_03_06_53_0050 =
-EVENT_03_06_53_0060 =
-EVENT_03_06_53_0061 =
-EVENT_03_06_53_0062 =
-EVENT_03_06_53_0070 =
+EVENT_03_06_53_0042 = Ela é de um tipo que a gente nunca enfrentou, e com mais mistérios do que qualquer outro.|Por exemplo... aquilo de ser “igual” a você, meu amo.
+EVENT_03_06_53_0050 = Se bem me lembro, <color=BLUE>Alice</color> diz isso desde o instante em que nos conhecemos.<keywait>||Sem memórias, continuo sem saber por que entrei nesta luta.<keywait>||Se <color=BLUE>Alice</color> também estiver nesta luta sem querer... então é verdade que somos iguais.
+EVENT_03_06_53_0060 = Uma criança tão pequena, na mesma situação que a tua...|Uma menina inocente que se afeiçoou a ti...
+EVENT_03_06_53_0061 = A mesma situação que a sua, uma idade em que bem se pode chamá-la de criança e uma pureza que a faz se afeiçoar até ao inimigo...
+EVENT_03_06_53_0062 = Vocês não são iguais. E, mesmo que fossem, você não pode pensar assim.|Afinal, guerra é gente igual matando gente igual.
+EVENT_03_06_53_0070 = Hesitas nesta luta, Maestro?|Para vencer, serás capaz de <ruby=matar>derrotar</ruby> aquela menina?
 EVENT_03_06_53_0071 =
-EVENT_03_06_53_0072 =
-EVENT_03_06_53_0080 =
-EVENT_03_06_54_0010 =
-EVENT_03_06_55_0010 =
-EVENT_03_06_56_0010 =
-EVENT_03_06_57_0010 =
-EVENT_03_06_57_0011 =
-EVENT_03_06_57_0012 =
-EVENT_03_06_57_0020 =
-EVENT_03_06_57_0021 =
-EVENT_03_06_57_0022 =
-EVENT_03_06_57_0030 =
-EVENT_03_06_57_0031 =
-EVENT_03_06_57_0032 =
-EVENT_03_06_57_0040 =
+EVENT_03_06_53_0072 = ... Vou endurecer o coração e perguntar.|Meu amo, pra não morrer, você consegue <ruby=matar>derrotar</ruby> aquela menina?
+EVENT_03_06_53_0080 = Consigo.<Voice=SC_PLYR_EVENT_03_06_53_0080_A>|Não consigo.<Voice=SC_PLYR_EVENT_03_06_53_0080_B>|Não sei.<Voice=SC_PLYR_EVENT_03_06_53_0080_C>
+EVENT_03_06_54_0010 = Na luta contra <color=BLUE>Sir Dan</color>, tomei uma decisão:|lutar até o fim nesta Guerra do Santo Graal.<keywait>||Se o que busco é a vitória, consigo derrotar até <color=BLUE>Alice</color>... ou deveria conseguir.
+EVENT_03_06_55_0010 = Quando penso na luta, o rosto de <color=BLUE>Alice</color> sempre me vem à mente.<keywait>||Se me perguntam se consigo derrotar uma menina tão inocente... sinceramente, não tenho confiança.
+EVENT_03_06_56_0010 = “Vamos brincar”, disse a menina, com um sorriso inocente.<keywait>||Será que consigo derrotar uma menina tão pura?|Por mais que eu pense, parece que a resposta não virá agora.
+EVENT_03_06_57_0010 = ... Entendo. Perdoa-me, Maestro.|Foi uma pergunta um tanto maldosa.
+EVENT_03_06_57_0011 = ... Entendo. Desculpe.|Foi uma pergunta um pouco maldosa.
+EVENT_03_06_57_0012 = Obrigada.|Sei que era uma pergunta difícil de responder...|Que bom que pude ouvir o que você pensa.
+EVENT_03_06_57_0020 = Antes da luta, quero te dizer uma coisa.
+EVENT_03_06_57_0021 = <honorific m=Mestre f=Mestra>, antes da Batalha Decisiva, vou dizer só uma coisa.
+EVENT_03_06_57_0022 = ... Dá um conflito por dentro, não dá?|Quem deixa de sentir isso na hora de tirar a vida de alguém, aí, sim, já não é mais humano.
+EVENT_03_06_57_0030 = Tu tens a mim.|Sejas serpente ou demônio, estarei contigo até o fim.
+EVENT_03_06_57_0031 = A alma dela está aprisionada na Moon Cell.|Quaisquer que sejam as circunstâncias, não consigo ver felicidade nisso.
+EVENT_03_06_57_0032 = Por isso, não vou mais dizer pra você não sentir esse conflito.|Pode se debater, resistir, sofrer...|mas amanhã vença, sem falta.
+EVENT_03_06_57_0040 = Amanhã, luta sem hesitar.|Seja quem for o inimigo, não há nada... absolutamente nada que deva pesar em teu coração.
 EVENT_03_06_57_0041 =
 EVENT_03_06_57_0041_00 =
-EVENT_03_06_57_0042 =
-EVENT_03_06_57_0042_00 =
+EVENT_03_06_57_0042 = Se a luta deixar o seu coração em frangalhos, eu curo com tudo o que eu tenho.
+EVENT_03_06_57_0042_00 = Alegria em dobro e tristeza pela metade.|Afinal, eu sou a sua <ruby=Servo>companheira</ruby>.

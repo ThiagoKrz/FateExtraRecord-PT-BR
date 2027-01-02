@@ -1,334 +1,334 @@
-EVENT_03_09_01_0010 =
-EVENT_03_09_01_0020 =
-EVENT_03_09_01_0030 =
-EVENT_03_09_01_0030_00 =
-EVENT_03_09_01_0030_01 =
-EVENT_03_09_01_0031_00 =
-EVENT_03_09_01_0031_01 =
-EVENT_03_09_01_0032_00 =
-EVENT_03_09_01_0032_01 =
-EVENT_03_09_02_0031_00 =
-EVENT_03_09_02_0031_01 =
-EVENT_03_09_02_0031_02 =
-EVENT_03_09_02_0032_02 =
-EVENT_03_09_03_0010 =
-EVENT_03_09_03_0012 =
-EVENT_03_09_03_0020 =
-EVENT_03_09_03_0022 =
-EVENT_03_09_03_0030 =
-EVENT_03_09_03_0040 =
-EVENT_03_09_03_0050 =
-EVENT_03_09_03_0050_00 =
-EVENT_03_09_03_0050_01 =
-EVENT_03_09_03_0080 =
-EVENT_03_09_03_0080_00 =
-EVENT_03_09_03_0080_01 =
-EVENT_03_09_03_0080_02 =
-EVENT_03_09_04_0010 =
-EVENT_03_09_04_0011 =
-EVENT_03_09_04_0012 =
-EVENT_03_09_05_0010 =
-EVENT_03_09_05_0020 =
-EVENT_03_09_06_0010 =
-EVENT_03_09_06_0011 =
-EVENT_03_09_06_0012 =
-EVENT_03_09_06_0020 =
-EVENT_03_09_06_0021 =
-EVENT_03_09_06_0022 =
-EVENT_03_09_07_0010 =
-EVENT_03_09_07_0020 =
-EVENT_03_09_07_0030 =
-EVENT_03_09_07_0040 =
-EVENT_03_09_08_0010 =
-EVENT_03_09_08_0020 =
-EVENT_03_09_08_0030 =
-EVENT_03_09_09_0010 =
-EVENT_03_09_09_0020 =
-EVENT_03_09_09_0020_00 =
-EVENT_03_09_10_0010 =
-EVENT_03_09_10_0020 =
-EVENT_03_09_10_0030 =
-EVENT_03_09_10_0040 =
-EVENT_03_09_10_0060 =
-EVENT_03_09_10_0070 =
-EVENT_03_09_10_0070_00 =
-EVENT_03_09_10_0090 =
-EVENT_03_09_10_0090_00 =
-EVENT_03_09_10_0090_01 =
-EVENT_03_09_10_0090_02 =
-EVENT_03_09_11_0010 =
-EVENT_03_09_11_0020 =
-EVENT_03_09_11_0030 =
-EVENT_03_09_11_0031 =
-EVENT_03_09_11_0032 =
-EVENT_03_09_11_0060 =
-EVENT_03_09_11_0060_00 =
-EVENT_03_09_11_0060_01 =
-EVENT_03_09_11_0060_02 =
-EVENT_03_09_11_0060_03 =
-EVENT_03_09_11_0060_04 =
-EVENT_03_09_11_0060_05 =
-EVENT_03_09_11_0060_06 =
-EVENT_03_09_11_0060_07 =
-EVENT_03_09_11_0060_08 =
-EVENT_03_09_11_0060_09 =
-EVENT_03_09_11_0060_10 =
-EVENT_03_09_11_0060_11 =
-EVENT_03_09_11_0060_12 =
-EVENT_03_09_11_0060_13 =
-EVENT_03_09_11_0060_14 =
-EVENT_03_09_11_0060_15 =
-EVENT_03_09_11_0061 =
+EVENT_03_09_01_0010 = Acordo com um som estranho na escuridão.<keywait>||Isto é... o telefone.
+EVENT_03_09_01_0020 = Hoje é o dia em que tudo se decide com <color=BLUE>Alice</color>.<keywait>||Na primeira rodada e também na segunda,|na manhã da Batalha Decisiva,|foi o <color=BLUE>Padre Kotomine</color> quem me chamou por telefone...
+EVENT_03_09_01_0030 = Alguma coisa está estranha.<keywait>||O toque soa mais irritante do que de costume,|como se quisesse me apressar...
+EVENT_03_09_01_0030_00 = Que telefone insolente, ousar me acordar!|Para a convocação de sempre,|parece-me um tanto cedo...
+EVENT_03_09_01_0030_01 = Falta beleza a esse som|para que eu o ouça logo pela manhã.|Maestro, atende depressa.
+EVENT_03_09_01_0031_00 = Estão nos chamando cedo, para variar.|Será que desta vez somos os primeiros a lutar?
+EVENT_03_09_01_0031_01 = <honorific m=Mestre f=Mestra>.|Que tal atender o telefone primeiro?
+EVENT_03_09_01_0032_00 = Uaaah... O que será que querem|a uma hora dessas da manhã?|Já é o chamado pra Batalha Decisiva?
+EVENT_03_09_01_0032_01 = Ouvir esse barulho sem parar logo cedo|é poluição sonora.|<ruby=Mestre>Meu amo</ruby>, atende o telefone, por favor.
+EVENT_03_09_02_0031_00 = Não sei de quem é a obra, mas, para um trote,|é de um mau gosto sem tamanho.|Sinto algo de ruim no ar...
+EVENT_03_09_02_0031_01 = E agora...|O que vai fazer, <honorific m=Mestre f=Mestra>?
+EVENT_03_09_02_0031_02 = O que vai fazer, <honorific m=Mestre f=Mestra>?|Vamos sair do My Room|e procurar o dono dessa voz?
+EVENT_03_09_02_0032_02 = E aí, <ruby=Mestre>meu amo</ruby>?|Vamos sair do My Room|e procurar o dono dessa voz?
+EVENT_03_09_03_0010 = Quando tiro o fone do gancho, ecoa no meu ouvido um ruído que dá aflição.<keywait>||É claramente diferente das ligações de sempre do <color=BLUE>Padre Kotomine</color>.<keywait>||Será... algum <ruby=erro>defeito</ruby>?
+EVENT_03_09_03_0012 = Que trote de mau gosto.|Será que usaram um modificador de voz|ou algo do tipo?
+EVENT_03_09_03_0020 = Me ajuda... <honorific m=maninho f=maninha>.
+EVENT_03_09_03_0022 = Não sei de quem é a obra, mas, pra ser bem franca,|não tô com um bom pressentimento.|Que tal ignorar e ficar aqui no quarto?
+EVENT_03_09_03_0030 = ... <honorific m=Maninho f=Maninha>. Você vai mesmo matar a <color=BLUE>Alice</color>?
+EVENT_03_09_03_0040 = ...!!<keywait>||Em meio ao chiado, ecoa no meu ouvido a voz fraquinha de uma menina.<keywait>||É a voz da <color=BLUE>Alice</color>?! Mas por quê? E como ela ligou para este telefone...?
+EVENT_03_09_03_0050 = ... Hahaha, brincadeirinha.
+EVENT_03_09_03_0050_00 = O que você acha que é|a cena mais empolgante deste mundo?
+EVENT_03_09_03_0050_01 = É o instante em que morre alguém que se ama.
+EVENT_03_09_03_0080 = É a chance de ver com os próprios olhos.|Vamos, é melhor correr.
+EVENT_03_09_03_0080_00 = Não sei de quem é a obra, mas, para um trote,|é de um mau gosto sem tamanho.|Tenho um mau pressentimento...
+EVENT_03_09_03_0080_01 = E agora...|O que farás, <ruby=Mestre>Maestro</ruby>?
+EVENT_03_09_03_0080_02 = O que farás, <ruby=Mestre>Maestro</ruby>?|Vamos sair do My Room|e procurar o dono dessa voz?
+EVENT_03_09_04_0010 = Não há outro jeito senão verificar.|... Maestro, vamos com cautela.
+EVENT_03_09_04_0011 = Parece que não há outro jeito senão verificar.|... Com cuidado, <honorific m=Mestre f=Mestra>.
+EVENT_03_09_04_0012 = A gente vai ter que verificar mesmo, né...?|Vamos com cuidado, <ruby=Mestre>meu amo</ruby>.
+EVENT_03_09_05_0010 = A igreja está envolta em silêncio. Paira nela a tensão própria do dia da Batalha Decisiva.<keywait>||Um lugar solene e, ao mesmo tempo, carregado de sede de sangue. Não dá para dizer que é acolhedor.<keywait>||Só de pisar aqui já me vem uma tontura, e ainda me chamam com uma ligação daquelas...
+EVENT_03_09_05_0020 = Lembro as palavras sinistras e a voz cheia de maldade,|e meu peito se aperta.<keywait>||Já me basta ter pela frente a Batalha Decisiva contra <color=BLUE>Alice</color>.|Não quero que me perturbem ainda mais.<keywait>||Mas...
+EVENT_03_09_06_0010 = O instante em que morre alguém que se ama...|São palavras bem sinistras.
+EVENT_03_09_06_0011 = O instante em que morre alguém que se ama, é?|... Que jeito sinistro de falar.
+EVENT_03_09_06_0012 = O instante em que morre alguém que se ama?|Isso é siniiistro por onde quer que se ouça!
+EVENT_03_09_06_0020 = Espero que nada de ruim aconteça...
+EVENT_03_09_06_0021 = Espero que nada de ruim aconteça...
+EVENT_03_09_06_0022 = É o típico anúncio de desgraça,|mas espero que nada de ruim aconteça...
+EVENT_03_09_07_0010 = Ora, ora, é você.
+EVENT_03_09_07_0020 = Em um canto do segundo andar do salão,|está um homem suspeito: <color=BLUE>Steve</color>.<keywait>||Como sempre, ele me olha com um sorrisinho|que dá para notar até por trás dos óculos escuros.
+EVENT_03_09_07_0030 = O que foi, a esta hora?|Essa cara é de quem está com algum problema...
+EVENT_03_09_07_0040 = Recebi uma ligação estranha...<Voice=SC_PLYR_EVENT_03_09_07_0040_A>|E você, Steve, o que faz aqui?<Voice=SC_PLYR_EVENT_03_09_07_0040_B>
+EVENT_03_09_08_0010 = Nossa!|Uma ligação estranha, é?
+EVENT_03_09_08_0020 = Por acaso era uma voz assim?
+EVENT_03_09_08_0030 = A voz de <color=BLUE>Steve</color> me põe em guarda.<keywait>||É a mesma que ouvi no telefone.|... Foi este homem quem ligou.<keywait>||<color=BLUE>Julius</color> já me atacou uma vez.|Este sujeito suspeito também deve estar tramando alguma coisa...
+EVENT_03_09_09_0010 = Eu?|Eu estava esperando...
+EVENT_03_09_09_0020 = Você chegar, sabe?
+EVENT_03_09_09_0020_00 = As palavras de <color=BLUE>Steve</color> me põem em guarda.<keywait>||Pelo visto, foi este homem quem ligou agora há pouco.<keywait>||<color=BLUE>Julius</color> já me atacou uma vez. Talvez este sujeito suspeito também esteja tramando alguma coisa...
+EVENT_03_09_10_0010 = Ei, brother.|Você gosta de alguém?
+EVENT_03_09_10_0020 = Gostar é um problema, sabe?|Quando a gente passa a gostar de uma coisa,|nasce o desejo de ter aquilo nas mãos...
+EVENT_03_09_10_0030 = Só que, quando finalmente consegue,|vem o medo de perder. E o medo vira um veneno|que destrói a própria pessoa.
+EVENT_03_09_10_0040 = A história é prova disso.|Um imperador sábio de algum lugar, um rei importante|de não sei onde... Foi isso que os destruiu.
+EVENT_03_09_10_0060 = Sei que estou insistindo,|mas eu gosto de você.
+EVENT_03_09_10_0070 = Por isso... eu quero ver.|Ver que escolha você vai fazer|quando topar com uma situação <ruby=irregular>anormal</ruby>.
+EVENT_03_09_10_0070_00 = Clap, clap. Quando <color=BLUE>Steve</color> bate palmas, surge na parede ao lado uma porta que não existia até agora.<keywait>||I-Isto é...
+EVENT_03_09_10_0090 = Vamos lá, é showtime!|Este é um <ruby=show>espetáculo</ruby> perfeito pra você.|Antes que seja tarde demais, tente <ruby=acessar>abrir a porta</ruby>!
+EVENT_03_09_10_0090_00 = <color=RED>Bifurcação na história</color>: recomendamos <color=RED>salvar o progresso</color>.
+EVENT_03_09_10_0090_01 = Vamos lá, é showtime!|Este é um <ruby=show>espetáculo</ruby> perfeito pra você.|Antes que seja tarde demais, tente <ruby=acessar>abrir a porta</ruby>!
+EVENT_03_09_10_0090_02 = Abrir a porta.<Voice=SC_PLYR_EVENT_03_09_10_0090_02_A>|Deixar pra lá.<Voice=SC_PLYR_EVENT_03_09_10_0090_02_B>
+EVENT_03_09_11_0010 = Quando percebo, estou em um lugar completamente diferente da igreja.
+EVENT_03_09_11_0020 = Isto é... a sala de vídeo da escola?!<keywait>||À minha frente desce uma grande tela, que encobre o quadro-negro da parede.<keywait>||Não sei que lugar é este, mas por que vim parar aqui?
+EVENT_03_09_11_0030 = Hum.|Não sei onde viemos parar, mas...
+EVENT_03_09_11_0031 = Parece que fomos transferidos da igreja.|Para onde quer que se olhe, é tudo muito suspeito...
+EVENT_03_09_11_0032 = Viemos parar num lugar esquisito.|Não parece ser Mayoiga, a casa encantada|da lenda, mas...
+EVENT_03_09_11_0060 = O que faremos?|Examinamos o lugar?
+EVENT_03_09_11_0060_00 = Livros alinhados com capricho ao lado da tela.<keywait>||À primeira vista, não há nada de diferente neles.
+EVENT_03_09_11_0060_01 = Uma porta branca e sem graça, meio encoberta por uma cortina.<keywait>||Talvez dê para sair por esta porta.<keywait>||E agora...?
+EVENT_03_09_11_0060_02 = Tentar a maçaneta.<Voice=SC_PLYR_EVENT_03_09_11_0060_02_A>|Deixar pra lá.<Voice=SC_PLYR_EVENT_03_09_11_0060_02_B>
+EVENT_03_09_11_0060_03 = Levo a mão à porta para dar uma olhada lá fora.|Mas será que está trancada?|Por mais que eu force, ela nem se mexe.<keywait>||É melhor examinar outro lugar.
+EVENT_03_09_11_0060_04 = Olho para o enorme quadro-negro|pendurado no fundo da sala.<keywait>||Na superfície verde-escura, não há um risco de giz nem uma mancha.<keywait>||Não é que nunca tenha sido usado. Parece mais um enfeite que surgiu de repente.<keywait>||E agora...?
+EVENT_03_09_11_0060_05 = Empurrar.<Voice=SC_PLYR_EVENT_03_09_11_0060_05_A>|Dar umas batidas.<Voice=SC_PLYR_EVENT_03_09_11_0060_05_B>
+EVENT_03_09_11_0060_06 = Talvez haja algum mecanismo.|Empurro o quadro com força para trás.<keywait>||Mas, por mais força que eu faça, não sinto nada ceder.|O quadro-negro não sai do lugar.
+EVENT_03_09_11_0060_07 = Talvez aconteça alguma coisa.|Bato nele com os nós dos dedos.<keywait>||Mas só ecoa um toc, toc seco.|O quadro-negro não sofre nenhuma mudança.
+EVENT_03_09_11_0060_08 = Examino a cortina ao lado da tela.<keywait>||Deveria ser uma cortina de pano,|mas não entra luz nenhuma, nem pela menor fresta.<keywait>||Apuro os ouvidos, mas não escuto nenhum som do outro lado.
+EVENT_03_09_11_0060_09 = Cortinas curtas nas janelas da sala.<keywait>||Se eu abrir, talvez dê para ver|o corredor ou o lado de fora da escola.<keywait>||E agora...?
+EVENT_03_09_11_0060_10 = Abrir as cortinas.<Voice=SC_PLYR_EVENT_03_09_11_0060_10_A>|Deixar pra lá.<Voice=SC_PLYR_EVENT_03_09_11_0060_10_B>
+EVENT_03_09_11_0060_11 = Estendo a mão para abrir a cortina e ver lá fora.<keywait>||Mas, por mais que eu puxe, o pano nem se mexe.|É como se tivesse sido costurado|direto na janela.<keywait>||É melhor examinar outro lugar.
+EVENT_03_09_11_0060_12 = Ao lado da tela há uma portinha,|quase escondida.<keywait>||Talvez dê para sair por esta porta.<keywait>||E agora...?
+EVENT_03_09_11_0060_13 = Abrir a porta.<Voice=SC_PLYR_EVENT_03_09_11_0060_13_A>|Deixar pra lá.<Voice=SC_PLYR_EVENT_03_09_11_0060_13_B>
+EVENT_03_09_11_0060_14 = Levo a mão à porta para tentar abrir.<keywait>||Empurro, puxo, deslizo,|e a porta não sai do lugar.<keywait>||Mais do que trancada,|parece que foi feita para não abrir...<keywait>||Não adianta insistir. Vou examinar outro lugar.
+EVENT_03_09_11_0060_15 = Uma tela branquíssima, pendurada no teto.<keywait>||Agora não há nada projetado nela,|mas parece pronta para receber imagens a qualquer momento.<keywait>||Quando, por quem e para que terá sido preparada esta tela...?
+EVENT_03_09_11_0061 = O que vai fazer, <honorific m=Mestre f=Mestra>?|Vamos examinar o lugar?
 EVENT_03_09_11_0061_00 =
-EVENT_03_09_11_0062 =
-EVENT_03_09_11_0062_00 =
-EVENT_03_09_12_0010_00 =
-EVENT_03_09_12_0010_01 =
-EVENT_03_09_12_0010_02 =
-EVENT_03_09_12_0030 =
-EVENT_03_09_12_0040 =
-EVENT_03_09_12_0040_00 =
-EVENT_03_09_12_0050 =
-EVENT_03_09_12_0051 =
-EVENT_03_09_12_0052 =
-EVENT_03_09_12_0060 =
-EVENT_03_09_13_0010 =
-EVENT_03_09_13_0020 =
-EVENT_03_09_13_0021 =
-EVENT_03_09_13_0022 =
-EVENT_03_09_13_0030 =
-EVENT_03_09_13_0031 =
-EVENT_03_09_13_0032 =
-EVENT_03_09_13_0040 =
-EVENT_03_09_13_0041 =
-EVENT_03_09_13_0042 =
-EVENT_03_09_13_0050 =
-EVENT_03_09_13_0060 =
-EVENT_03_09_13_0070 =
-EVENT_03_09_13_0071 =
-EVENT_03_09_13_0072 =
-EVENT_03_09_13_0080 =
-EVENT_03_09_13_0090 =
-EVENT_03_09_13_0100 =
-EVENT_03_09_13_0110 =
-EVENT_03_09_13_0111 =
-EVENT_03_09_13_0112 =
-EVENT_03_09_13_0120 =
-EVENT_03_09_13_0121 =
-EVENT_03_09_13_0122 =
-EVENT_03_09_13_0130 =
-EVENT_03_09_13_0131 =
-EVENT_03_09_13_0132 =
-EVENT_03_09_13_0132_00 =
-EVENT_03_09_13_0140 =
-EVENT_03_09_13_0141 =
-EVENT_03_09_13_0150 =
-EVENT_03_09_13_0160 =
-EVENT_03_09_13_0170 =
-EVENT_03_09_13_0180 =
-EVENT_03_09_13_0190 =
-EVENT_03_09_13_0200 =
-EVENT_03_09_13_0210 =
-EVENT_03_09_13_0210_00 =
-EVENT_03_09_13_0230 =
-EVENT_03_09_13_0240 =
-EVENT_03_09_13_0241 =
-EVENT_03_09_13_0242 =
-EVENT_03_09_13_0250 =
-EVENT_03_09_13_0251 =
-EVENT_03_09_13_0252 =
-EVENT_03_09_13_0260 =
-EVENT_03_09_13_0261 =
-EVENT_03_09_13_0262 =
-EVENT_03_09_13_0270 =
-EVENT_03_09_13_0271 =
-EVENT_03_09_13_0272 =
-EVENT_03_09_13_0280 =
-EVENT_03_09_13_0280_00 =
-EVENT_03_09_13_0300 =
-EVENT_03_09_13_0310 =
-EVENT_03_09_13_0320 =
-EVENT_03_09_13_0330 =
-EVENT_03_09_13_0340 =
-EVENT_03_09_13_0350 =
-EVENT_03_09_13_0360 =
-EVENT_03_09_13_0380 =
-EVENT_03_09_13_0381 =
-EVENT_03_09_13_0382 =
-EVENT_03_09_13_0390 =
-EVENT_03_09_13_0391 =
-EVENT_03_09_13_0391_00 =
-EVENT_03_09_13_0391_01 =
-EVENT_03_09_13_0391_02 =
-EVENT_03_09_13_0392 =
-EVENT_03_09_13_0400 =
-EVENT_03_09_13_0400_00 =
-EVENT_03_09_13_0401 =
-EVENT_03_09_13_0402 =
-EVENT_03_09_13_0420 =
-EVENT_03_09_14_0010 =
-EVENT_03_09_14_0011 =
-EVENT_03_09_14_0012 =
-EVENT_03_09_14_0020 =
+EVENT_03_09_11_0062 = E aí, <ruby=Mestre>meu amo</ruby>?|Vamos examinar o lugar?
+EVENT_03_09_11_0062_00 = Hããã?! Nenhum dano, nenhum mesmo?!|B-Bom, isso me deixa aliviada, mas...
+EVENT_03_09_12_0010_00 = Uma máquina retrô, posta ali de propósito, chama minha atenção.<keywait>||Se não me engano, isto é... um projetor,|uma máquina para exibir filmes de película.<keywait>||Ela não combina com a sala e me parece um pouco suspeita.<keywait>||E agora...?
+EVENT_03_09_12_0010_01 = Tocar no projetor.<Voice=SC_PLYR_EVENT_03_09_12_0010_01_A>|... Deixar pra lá.<Voice=SC_PLYR_EVENT_03_09_12_0010_01_B>
+EVENT_03_09_12_0010_02 = Sinto no ar algo de inquietante.|Mesmo assim, estendo a mão para o velho projetor.<keywait>||E então...
+EVENT_03_09_12_0030 = ||||<color=BLOOD><TypingSpeed=6>3f{2&dfN2hJ82[*2jY1kn?'[i9d;k6n^|bj'ae!lENb_9!d`4rD32Q4mI+knb=1q|Tka}1e2%7S"(ST345gp[6`</color>
+EVENT_03_09_12_0040 = No mesmo instante, uma <color=RED><ruby=programa>maldição</ruby></color> agressiva invade meu cérebro,|revira tudo lá dentro e solta faíscas.<keywait>||Mas, de repente, ela vai embora. Depois, só silêncio.|Sinto um pouco de tontura, mas nenhum dano.
+EVENT_03_09_12_0040_00 = O quê?! Estás bem?|Senti uma energia mágica violentíssima...
+EVENT_03_09_12_0050 = Mas o que foi isso agora...?
+EVENT_03_09_12_0051 = Mas o que foi isso agora...?
+EVENT_03_09_12_0052 = Senti um jorro violento de energia mágica.|O que será que foi isso...?
+EVENT_03_09_12_0060 = <color=BLUE><servant_rank></color> está de cara fechada, e olhamos juntos para o projetor.<keywait>||Com um estalido ritmado, ele começa a girar,|e surgem imagens na tela à nossa frente...
+EVENT_03_09_13_0010 = Aquelas duas são... <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color>?!<keywait>||Cada uma tem ao lado um homem armado. Devem ser seus Servos.<keywait>||Que imagens são essas?!
+EVENT_03_09_13_0020 = Só pode ser a Batalha Decisiva no Coliseu.|Não sei qual é o artifício,|mas parece mostrar a luta que ocorre agora.
+EVENT_03_09_13_0021 = Deve ser a Batalha Decisiva no Coliseu.|Pelo visto, a tela mostra uma luta|que está acontecendo neste exato momento.
+EVENT_03_09_13_0022 = É a Batalha Decisiva no Coliseu, né?|E parece que é ao vivo!
+EVENT_03_09_13_0030 = Quem espia uma Batalha Decisiva|obtém muitas informações do adversário.|É claro que isso deve ser uma espécie de trapaça.
+EVENT_03_09_13_0031 = Espiar não é nada louvável, mas uma Batalha Decisiva|é um tesouro de informações. Deve ser|a trapaça que alguém tentou fazer.
+EVENT_03_09_13_0032 = Poder espiar a Batalha Decisiva dos outros?|Minha alma de fofoqueira se anim... quer dizer,|é uma ótima <ruby=chance>oportunidade</ruby> de reunir informações!
+EVENT_03_09_13_0040 = ... Ainda assim, quem diria que aquelas duas moças|se enfrentariam na terceira rodada!
+EVENT_03_09_13_0041 = ... Mas quem diria que aquelas duas|estavam se enfrentando na terceira rodada.
+EVENT_03_09_13_0042 = Mas... que ironia do destino, hein?|Logo aquelas duas lutando na terceira rodada.
+EVENT_03_09_13_0050 = A Guerra do Santo Graal é um torneio com 128 participantes.<keywait>||Ou seja, nesta rodada acontecem dezesseis Batalhas Decisivas.<keywait>||É claro que, dependendo do sorteio, isso é possível,|mas eu não imaginava <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> lutando...
+EVENT_03_09_13_0060 = Será que <color=BLUE>Steve</color> queria me mostrar esta cena?<keywait>||Eu também tenho a luta contra <color=BLUE>Alice</color>.|Não era hora de ficar num lugar destes, fazendo uma coisa destas...
+EVENT_03_09_13_0070 = Deixa as reflexões para depois.|Maestro, olha para a tela.|É uma luta admirável. Seria um desperdício perdê-la.
+EVENT_03_09_13_0071 = Pense nisso depois. Agora é aqui, <honorific m=Mestre f=Mestra>.|Não é uma luta de que se deva|desviar os olhos.
+EVENT_03_09_13_0072 = Ué, não vai assistir, <ruby=Mestre>meu amo</ruby>?|A luta das duas até que é interessante, viu?
+EVENT_03_09_13_0080 = Os dois Servos se chocam.|As duas Mestras se encaram.<keywait>||<color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> eu distingo,|mas a imagem de seus Servos não é nítida.<keywait>||Mais do que imagem ruim, deve haver um <ruby=máscara>tratamento</ruby> nela. Provavelmente, por segurança.
+EVENT_03_09_13_0090 = Mesmo assim, dá para ver que são armas de cabo longo.<keywait>||Aquilo é uma lança... Nesse caso,|os dois seriam <color=RED>Lancers</color>, mas...
+EVENT_03_09_13_0100 = Lança contra lança: estocam, rebatem,|varrem, aparam.<keywait>||O choque de força contra força|chega até mim pela tela, assustador.<keywait>||Em potência, o lado de <color=BLUE>Rani</color> parece superior.|Mas <color=BLUE>Tohsaka</color> também não recua. A luta parece empatada...
+EVENT_03_09_13_0110 = A <ruby=Rin>de vermelho</ruby> vencerá.
+EVENT_03_09_13_0111 = Nesse ritmo,|a vitória é de <color=BLUE>Tohsaka Rin</color>.
+EVENT_03_09_13_0112 = Ah, que sem graça.|Quem ganha é a de cabelo preto e maria-chiquinha.
+EVENT_03_09_13_0120 = É o flexível que vence o rígido, como dizem.|Os Servos se equivalem, mas as Mestras, não.|<color=BLUE>Rin</color> leva a melhor na flexibilidade.
+EVENT_03_09_13_0121 = Parecem iguais, mas ela é um pouco melhor.|A outra Mestra é previsível demais. Tem um poder|de fogo esmagador e nada além disso.
+EVENT_03_09_13_0122 = A <color=BLUE>Rani-san</color> é meio quadrada, né?|A outra tá meio passo à frente na hora de reagir.|E, nesse nível, meio passo já é decisivo...
+EVENT_03_09_13_0130 = É o que chamam de artimanha.|<color=BLUE>Rin</color> e seu Servo são astutos.|Como aparam bem aquele ataque feroz!
+EVENT_03_09_13_0131 = Numa guerra de extermínio, <color=BLUE>Rani VIII</color> levaria a melhor.|Mas, aqui, a força bruta|não chegou a quebrar a flexibilidade.
+EVENT_03_09_13_0132 = Ah, meu amo, prefere assistir em silêncio?|Se for isso, desculpa.|Vou ficar quietinha.
+EVENT_03_09_13_0132_00 = <color=BLUE><servant_rank></color> anuncia sem rodeios a vitória de <color=BLUE>Tohsaka</color>|e se cala.<keywait>||Na Guerra do Santo Graal, perder significa morrer.|... Quer dizer que <color=BLUE>Rani</color> vai morrer nesta luta?
+EVENT_03_09_13_0140 = <color=BLUE>Rani</color> também deve saber disso.|Sabe, mas não tem meios de virar o jogo.|Deve ser muito frustrante.
+EVENT_03_09_13_0141 = ... Bom, se fosse uma partida de <ruby=jogo>go</ruby>,|ainda haveria a chance de alguém|desperdiçar a jogada na hora decisiva, mas...
+EVENT_03_09_13_0150 = <color=BLUE><servant_rank></color> anuncia sem rodeios a vitória de <color=BLUE>Tohsaka</color>.<keywait>||Na Guerra do Santo Graal, perder significa morrer.|... Quer dizer que <color=BLUE>Rani</color> vai morrer nesta luta?
+EVENT_03_09_13_0160 = De repente, o choque das armas cessa.<keywait>||A imagem é pouco nítida, e não sei o que aconteceu,|mas a distância entre os dois aumenta.
+EVENT_03_09_13_0170 = ...
+EVENT_03_09_13_0180 = Quem se move é <color=BLUE>Rani</color>. O Servo dela toma posição,|e a força, a energia, vai se concentrando.<keywait>||É um poder descomunal, que se nota|até nesta imagem cheia de ruído.
+EVENT_03_09_13_0190 = ... Sinto muito.|Meu mentor, devolvo o <ruby=corpo>invólucro</ruby> e a vida|que recebi de você.
+EVENT_03_09_13_0200 = Todo o pensamento acelerado, multiplicador ilimitado.|<ruby=Modo Osíris>Leme ao céu do norte</ruby>.
+EVENT_03_09_13_0210 = Julgo impossível prosseguir com a missão.|“Se a obtenção for inviável, autodestrua-se com a Lua.”|Executarei agora a última ordem.
+EVENT_03_09_13_0210_00 = P-Pera, o que é isso...?!|Os homúnculos do Atlas|são absurdos a esse ponto?!
+EVENT_03_09_13_0230 = <color=BLUE>Tohsaka</color> arregala os olhos, aflita.<keywait>||O que <color=BLUE>Rani</color> está tentando fazer?
+EVENT_03_09_13_0240 = Aquela moça usou um Selo de Comando?|... Não, não é só isso.
+EVENT_03_09_13_0241 = Parece que ela usou um Selo de Comando.|... Não, não é só isso.
+EVENT_03_09_13_0242 = Selo de Comando, né?|Mas parece que não é só isso.
+EVENT_03_09_13_0250 = Esta força assustadora|vem de dentro do corpo de <color=BLUE>Rani</color>...
+EVENT_03_09_13_0251 = Do corpo da própria <color=BLUE>Rani</color> também|transborda uma energia colossal.
+EVENT_03_09_13_0252 = Sinto uma energia imensa|vindo de dentro da própria <color=BLUE>Rani-san</color>.|Ah, entendi. Isso é...
+EVENT_03_09_13_0260 = Isto é... <color=RED>autodestruição</color>.
+EVENT_03_09_13_0261 = Entendo... <color=RED>Autodestruição</color>.
+EVENT_03_09_13_0262 = Pelo jeito, aquela menina vai se <color=RED>autodestruir</color>.
+EVENT_03_09_13_0270 = O coração dela é uma fornalha prestes a explodir.|Parece que pretende derreter não só <color=BLUE>Rin</color>,|mas tudo ao redor.
+EVENT_03_09_13_0271 = O coração dela é uma fornalha prestes a explodir.|Parece que pretende derreter não só a adversária,|mas tudo à sua frente.
+EVENT_03_09_13_0272 = O coração da <color=BLUE>Rani-san</color> é uma fornalha quase explodindo.|Ela quer derreter não só a adversária,|mas tudinho em volta!
+EVENT_03_09_13_0280 = Há tensão nas palavras de <color=BLUE><servant_rank></color>.<keywait>||Autodestruição... Uma pessoa comum não é capaz disso,|mas, vendo <color=BLUE>Rani</color> agora, eu entendo.<keywait>||O corpo dela sempre teve essa função.
+EVENT_03_09_13_0280_00 = Convergência crítica dos Circuitos Mágicos...!|Loucura tem limite! Vai se sacrificar|pra morrer junto com o Santo Graal?!
+EVENT_03_09_13_0300 = E você aceita isso?|... Até o seu <ruby=interior>coração</ruby> é de boneca do Atlas?
+EVENT_03_09_13_0310 = ...
+EVENT_03_09_13_0320 = Fiuuu! É o tal do kamikaze!|E aí, mocinha, o que a gente faz?|Isso não é especialidade do seu povo?
+EVENT_03_09_13_0330 = Isso é coisa de que época?!|Deixa a gracinha pra depois, <color=BLUE>Lancer</color>.|Se é isso que ela quer, a gente bate com tudo também!
+EVENT_03_09_13_0340 = O coração da <color=BLUE>Rani</color> é um <ruby=Etherlite>Quinto Elemento Verdadeiro</ruby> legítimo!|Se implodir, leva até a Arena. Antes disso...|atravessa o centro dele com o Fantasma Nobre!
+EVENT_03_09_13_0350 = Opa, hoje tá generosa, nem parece você!|Boa! Chegou a hora de decidir isso!
+EVENT_03_09_13_0360 = <growl>3155428</growl>
+EVENT_03_09_13_0380 = O próximo golpe decide.|Mas não sei se o plano de <color=BLUE>Rin</color> dará certo...
+EVENT_03_09_13_0381 = Este golpe decide. Ela vinha levando vantagem,|mas, se errar a jogada agora,|pode acabar derrotada.
+EVENT_03_09_13_0382 = Agora acabou.|Parece que a <color=BLUE>Rin-san</color> vai resistir,|mas não tem muita esperança.
+EVENT_03_09_13_0390 = O mais provável|é que <color=RED>as duas morram</color>.
+EVENT_03_09_13_0391 = Contra um ataque que destrói o próprio Coliseu,|artimanhas não servem de nada.|Se não for detido de frente, caem as duas.
+EVENT_03_09_13_0391_00 = ... Mas não deve dar tempo.|O Servo de <color=BLUE>Tohsaka Rin</color> é aquele Espírito Heroico|especializado em combate individual, não é?
+EVENT_03_09_13_0391_01 = Já o Servo de <color=BLUE>Rani</color> é uma fortaleza viva,|feita para enfrentar exércitos. Nem a lança rubra|que perfura corações deterá alguém meio máquina...
+EVENT_03_09_13_0391_02 = ... O resultado já está claro.|Desse jeito, <color=RED>as duas</color> morrem aqui.
+EVENT_03_09_13_0392 = É quase certo|que <color=RED>as duas</color> vão morrer aqui.
+EVENT_03_09_13_0400 = As duas vão morrer?! Não pode ser...!
+EVENT_03_09_13_0400_00 = <color=BLUE>Tohsaka</color> me ensinou a lutar quando eu não tinha memória.|<color=BLUE>Rani</color> se interessou por mim e me deu forças para seguir em frente.<keywait>||Sem elas, eu não teria vencido até aqui.<keywait>||E essas duas vão morrer diante dos meus olhos...?
+EVENT_03_09_13_0401 = As duas vão morrer?! Não pode ser...!
+EVENT_03_09_13_0402 = As duas vão morrer aqui?! Não pode ser...!
+EVENT_03_09_13_0420 = Não quero isso!<Voice=SC_PLYR_EVENT_03_09_13_0420_A>|Não há nada que se possa fazer?<Voice=SC_PLYR_EVENT_03_09_13_0420_B>|Será esse o destino...?<Voice=SC_PLYR_EVENT_03_09_13_0420_C>
+EVENT_03_09_14_0010 = Hum?|Falas isso de coração?
+EVENT_03_09_14_0011 = Hum?|Está falando sério?
+EVENT_03_09_14_0012 = Ué?|Que frieza. Isso nem parece você, meu amo.
+EVENT_03_09_14_0020 = Conhecendo-te, pensei que dirias|que queres salvar aquelas duas...
 EVENT_03_09_14_0021 =
-EVENT_03_09_14_0022 =
-EVENT_03_09_15_0010 =
+EVENT_03_09_14_0022 = Eu jurava que você ia dizer algo como|“temos que dar um jeito de salvar as duas”.
+EVENT_03_09_15_0010 = ... Hum? Não pode ser...|Por acaso vais dizer|que queres salvar aquelas duas?
 EVENT_03_09_15_0011 =
-EVENT_03_09_15_0012 =
-EVENT_03_09_16_0010 =
-EVENT_03_09_16_0020 =
+EVENT_03_09_15_0012 = ... É, eu sabia que ia dar nisso.|Conhecendo você, meu amo,|já imaginava que diria isso.
+EVENT_03_09_16_0010 = ...
+EVENT_03_09_16_0020 = Com o “último recurso”, não é impossível.|Não queria muito falar disso,|mas de ti não consigo esconder nada.
 EVENT_03_09_16_0021 =
-EVENT_03_09_16_0022 =
-EVENT_03_09_16_0030 =
-EVENT_03_09_16_0032 =
-EVENT_03_09_16_0040 =
-EVENT_03_09_16_0041 =
-EVENT_03_09_16_0042 =
-EVENT_03_09_16_0050 =
-EVENT_03_09_16_0051 =
-EVENT_03_09_16_0052 =
-EVENT_03_09_16_0060 =
-EVENT_03_09_16_0061 =
+EVENT_03_09_16_0022 = Pra ser sincera...|existe a possibilidade de salvar as duas.|É só usar isto aqui, <ruby=Mestre>meu amo</ruby>.
+EVENT_03_09_16_0030 = Com uma cara de quem não gosta nada da ideia, <color=BLUE><servant_rank></color> aponta.<keywait>||Para minha mão esquerda. Para o Selo de Comando gravado nela.
+EVENT_03_09_16_0032 = Com o rosto um pouco triste, <color=BLUE><servant_rank></color> toca.<keywait>||Minha mão esquerda. O <color=RED>Selo de Comando</color> gravado nela.
+EVENT_03_09_16_0040 = Já que esta tela nos liga àquele lugar,|talvez possamos ir até lá|e mudar a situação.
+EVENT_03_09_16_0041 = Já que esta tela nos liga ao Coliseu,|talvez possamos ir até lá|e mudar a situação.
+EVENT_03_09_16_0042 = Pela tela, esta sala e aquele espaço|estão ligados.|Mas...
+EVENT_03_09_16_0050 = Mas, na verdade, é um lugar isolado.|Ir até lá e agir exige, mesmo de mim,|a força de um Selo de Comando.
+EVENT_03_09_16_0051 = Mas aquele é, por natureza, um lugar isolado.|Ir até lá e fazer alguma coisa|só é possível com a força de um Selo de Comando.
+EVENT_03_09_16_0052 = A distância real, um monte de barreiras...|Pra atravessar tudo isso num teletransporte,|só mesmo com um Selo de Comando.
+EVENT_03_09_16_0060 = ... Maestro, pensa bem.|Se usares um Selo de Comando,|talvez consigas salvar as duas.
+EVENT_03_09_16_0061 = ... <honorific m=Mestre f=Mestra>, pense bem. Com um Selo de Comando,|talvez dê para salvar as duas.|Mas isso não nos traz vantagem nenhuma...
 EVENT_03_09_16_0061_00 =
-EVENT_03_09_16_0062 =
-EVENT_03_09_16_0070 =
-EVENT_03_09_16_0072 =
-EVENT_03_09_16_0080 =
-EVENT_03_09_16_0090 =
-EVENT_03_09_16_0100 =
-EVENT_03_09_16_0101 =
-EVENT_03_09_16_0102 =
-EVENT_03_09_16_0110 =
-EVENT_03_09_16_0120 =
-EVENT_03_09_16_0121 =
-EVENT_03_09_16_0122 =
-EVENT_03_09_16_0130 =
-EVENT_03_09_16_0130_02 =
-EVENT_03_09_16_0130_04 =
-EVENT_03_09_16_0130_05 =
-EVENT_03_09_16_0130_06 =
-EVENT_03_09_16_0130_07 =
-EVENT_03_09_16_0130_08 =
-EVENT_03_09_16_0131 =
-EVENT_03_09_16_0132 =
-EVENT_03_09_16_0150 =
-EVENT_03_09_16_0151 =
-EVENT_03_09_16_0152 =
-EVENT_03_09_16_0160 =
+EVENT_03_09_16_0062 = ... Se é o que você quer, meu amo,|eu não tenho nada contra, claro.|Só que...
+EVENT_03_09_16_0070 = Mas isso não nos traz vantagem alguma.|Além disso, já usaste um Selo de Comando.|Ou seja...
+EVENT_03_09_16_0072 = <ruby=Mestre>Meu amo</ruby>, você já usou um Selo de Comando.|Mesmo perdendo algo tão importante,|quer salvar outra pessoa que não você?
+EVENT_03_09_16_0080 = Os Selos de Comando são três ao todo.|Mas um deles é necessário ao contrato com o Servo.<keywait>||Se eu usar um agora, nunca mais terei esse trunfo,|o milagre que torna possível o impossível.
+EVENT_03_09_16_0090 = Além disso...<keywait>||Esta luta é só de <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color>. Alguém de fora não deveria interferir.<keywait>||Talvez eu... não deva atrapalhar as duas.
+EVENT_03_09_16_0100 = ... Não há tempo para hesitar.|Maestro, o que farás?
+EVENT_03_09_16_0101 = ... Não há tempo para hesitar.|O que vai fazer, <honorific m=Mestre f=Mestra>?
+EVENT_03_09_16_0102 = ... Pelo visto, não dá tempo de ficar na dúvida.|E então, o que vai ser?
+EVENT_03_09_16_0110 = Quero salvar as duas, custe o que custar.<Voice=SC_PLYR_EVENT_03_09_16_0110_A>|Não se deve interferir na luta dos outros.<Voice=SC_PLYR_EVENT_03_09_16_0110_B>
+EVENT_03_09_16_0120 = Hum, entendo.|Se essa é tua decisão, eu a seguirei.
+EVENT_03_09_16_0121 = Entendo.|Pensando com objetividade,|é a decisão correta.
+EVENT_03_09_16_0122 = Entendi. Pra ser sincera,|eu não esperava essa resposta,|mas fiquei um pouquinho aliviada.
+EVENT_03_09_16_0130 = Para começar, não é culpa que devas carregar.|Se as duas perderem a vida aqui,|esse também terá sido o destino delas.
+EVENT_03_09_16_0130_02 = Ainda quero salvar as duas.<Voice=SC_PLYR_EVENT_03_09_16_0130_02_A>|... Não me importa que as duas morram.<Voice=SC_PLYR_EVENT_03_09_16_0130_02_B>
+EVENT_03_09_16_0130_04 = Ainda quero salvar as duas.<Voice=SC_PLYR_EVENT_03_09_16_0130_04_A>|... Não me importa que as duas morram.<Voice=SC_PLYR_EVENT_03_09_16_0130_04_B>
+EVENT_03_09_16_0130_05 = <color=BLUE><servant_rank></color> baixa devagar <servant 0=os 1=os 2=os> olhos assim que <servant 0=ela 1=ele 2=ela> diz isso.<keywait>||Mas, ao ver o rosto tão sério <servant 0=dela 1=dele 2=dela>, volto a pensar.
+EVENT_03_09_16_0130_06 = <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> me deram conselhos para lutar|e me ajudaram a abrir caminho.<keywait>||Sem elas, eu não estaria aqui, com vida.<keywait>||Posso mesmo deixar que essas duas morram assim?<keywait>||Pensando bem, eu...
+EVENT_03_09_16_0130_07 = ... Não. É isso mesmo o que eu quero?<keywait>||<color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> me deram conselhos|para lutar e me ajudaram|a abrir caminho.<keywait>||Posso simplesmente deixar que essas duas morram?<keywait>||Pensando bem, eu realmente...
+EVENT_03_09_16_0130_08 = ... Desistir? Depois de chegar até aqui? É isso mesmo o que eu quero?<keywait>||<color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> me deram conselhos|para lutar e me ajudaram|a abrir caminho.<keywait>||Posso simplesmente deixar que essas duas morram?<keywait>||Pensando bem, eu realmente...
+EVENT_03_09_16_0131 = As duas também não gostariam|que alguém atrapalhasse um duelo a sério.|Devem estar lutando com essa determinação.
+EVENT_03_09_16_0132 = Pra começar, a luta é das duas.|Não é coisa pra você se preocupar, meu amo.|Falta de tato seria se meter no meio.
+EVENT_03_09_16_0150 = Entendo.|Se é o que dizes, não há outro jeito.
+EVENT_03_09_16_0151 = ... Ora? Perder um precioso Selo de Comando|para salvar inimigas... Pretende mesmo|fazer uma excentricidade dessas?
+EVENT_03_09_16_0152 = Entendi.|Então eu também vou com tudo.
+EVENT_03_09_16_0160 = Então usa o Selo de Comando!|Dá-me força bastante para atravessar|as muralhas do mundo e salvar as duas!
 EVENT_03_09_16_0161 =
-EVENT_03_09_16_0161_00 =
-EVENT_03_09_16_0161_01 =
-EVENT_03_09_16_0162 =
-EVENT_03_09_16_0162_00 =
-EVENT_03_09_16_0170 =
-EVENT_03_09_16_0170_00 =
-EVENT_03_09_16_0170_01 =
-EVENT_03_09_16_0171 =
-EVENT_03_09_16_0190 =
-EVENT_03_09_16_0190_00 =
-EVENT_03_09_16_0200 =
-EVENT_03_09_16_0201 =
-EVENT_03_09_16_0202 =
-EVENT_03_09_16_0210 =
-EVENT_03_09_16_0220 =
-EVENT_03_09_16_0221 =
-EVENT_03_09_16_0222 =
-EVENT_03_09_19_0060 =
-EVENT_03_09_20_0010 =
-EVENT_03_09_20_0020 =
-EVENT_03_09_20_0030 =
-EVENT_03_09_20_0040 =
-EVENT_03_09_20_0050 =
-EVENT_03_09_21_0010 =
-EVENT_03_09_21_0020 =
-EVENT_03_09_21_0030 =
-EVENT_03_09_21_0040 =
-EVENT_03_09_21_0041 =
-EVENT_03_09_21_0042 =
-EVENT_03_09_21_0050 =
-EVENT_03_09_21_0051 =
-EVENT_03_09_21_0052 =
-EVENT_03_09_21_0060 =
-EVENT_03_09_21_0070 =
-EVENT_03_09_21_0080 =
-EVENT_03_09_21_0090 =
-EVENT_03_09_21_0100 =
-EVENT_03_09_22_0060_00 =
-EVENT_03_09_22_0060_01 =
-EVENT_03_09_23_0110 =
-EVENT_03_09_23_0111 =
-EVENT_03_09_23_0112 =
-EVENT_03_09_23_0120 =
-EVENT_03_09_23_0130 =
+EVENT_03_09_16_0161_00 = Então, <honorific m=Mestre f=Mestra>, use o Selo de Comando!|Me dê força para saltar por esse espaço isolado|e salvar as duas...!
+EVENT_03_09_16_0161_01 = <honorific m=Vai f=É com você>, Archer!<Voice=SC_PLYR_EVENT_03_09_16_0161_01_A>|<honorific m=Conto com você f=Por favor>, Archer!<Voice=SC_PLYR_EVENT_03_09_16_0161_01_B>
+EVENT_03_09_16_0162 = Meu amo, o Selo de Comando!|Me dá força pra voar pelo espaço|e salvar as duas!
+EVENT_03_09_16_0162_00 = <honorific m=Vai f=É com você>, Caster!<Voice=SC_PLYR_EVENT_03_09_16_0162_00_A>|<honorific m=Conto com você f=Por favor>, Caster!<Voice=SC_PLYR_EVENT_03_09_16_0162_00_B>
+EVENT_03_09_16_0170 = Usar um Selo de Comando!<Voice=SC_PLYR_EVENT_03_09_16_0170_A>|... Pensando bem, melhor não.<Voice=SC_PLYR_EVENT_03_09_16_0170_B>
+EVENT_03_09_16_0170_00 = Ordeno pelo Selo de Comando...!<Voice=SC_PLYR_EVENT_03_09_16_0170_00_A>
+EVENT_03_09_16_0170_01 = Use toda a sua força e mude esta situação...!!<Voice=SC_PLYR_EVENT_03_09_16_0170_01_A>
+EVENT_03_09_16_0171 = Usar um Selo de Comando!<Voice=SC_PLYR_EVENT_03_09_16_0170_A>|... Pensando bem, melhor não.<Voice=SC_PLYR_EVENT_03_09_16_0170_B>
+EVENT_03_09_16_0190 = Seguindo as palavras de <color=BLUE><servant_rank></color>, faço meu pedido ao Selo de Comando.<keywait>||No instante seguinte, a marca vermelha na minha mão|arde com violência, e uma força tremenda|envolve <color=BLUE><servant_rank></color> por inteiro.
+EVENT_03_09_16_0190_00 = <honorific m=Vai f=É com você>, Saber!<Voice=SC_PLYR_EVENT_03_09_16_0190_00_A>|<honorific m=Conto com você f=Por favor>, Saber!<Voice=SC_PLYR_EVENT_03_09_16_0190_00_B>
+EVENT_03_09_16_0200 = Umu, que assim seja...!
+EVENT_03_09_16_0201 = Certo, às suas ordens...!
+EVENT_03_09_16_0202 = Sim! Pode deixar comigo!!
+EVENT_03_09_16_0210 = Com essas palavras, <color=BLUE><servant_rank></color> se move no mesmo instante.<keywait>||Toda a força se concentra nas duas pernas de <color=BLUE><servant_rank></color>.|O ímpeto verga o chão e distorce o espaço.<keywait>||A distorção se espalha|e abre um buraco na tela.
+EVENT_03_09_16_0220 = ... Vamos, Maestro!!
+EVENT_03_09_16_0221 = ... Vamos, <honorific m=Mestre f=Mestra>!!
+EVENT_03_09_16_0222 = ... Vamos, <ruby=Mestre>meu amo</ruby>!!
+EVENT_03_09_19_0060 = Nesse instante, <color=BLUE><servant_rank></color> salta.|O mundo inteiro corre para trás.<keywait>||Talvez pela aceleração brusca, a escuridão cobre minha visão.|Só o calor do Selo de Comando perdido|lateja na minha mão...
+EVENT_03_09_20_0010 = Abro os olhos e estou dentro do Coliseu.<keywait>||Faíscas de energia mágica estalam no ar.|É como estar em cima de uma frigideira.<keywait>||Com <color=BLUE>Rani</color> no centro, o Coliseu parece ter começado a derreter.
+EVENT_03_09_20_0020 = ...!!
+EVENT_03_09_20_0030 = <center>Anomalia detectada.|<center>Saída forçada em até 5 segundos.
+EVENT_03_09_20_0040 = O anúncio ecoa.<keywait>||E, como se percebesse na hora a intenção de quem invadiu o lugar,|uma hostilidade escancarada se volta contra mim...
+EVENT_03_09_20_0050 = <growl>123454278</growl>
+EVENT_03_09_21_0010 = <center>Faltam 5 segundos para a saída forçada...
+EVENT_03_09_21_0020 = Ora, se não é <honorific m=aquele garoto f=aquela mocinha>!|O que veio fazer aqui?!
+EVENT_03_09_21_0030 = ... Mas caiu do céu.|Até eu me preparar por aqui,|vê se me ganha um tempinho!
+EVENT_03_09_21_0040 = Hum...|Vejo que ele tem algum plano.
+EVENT_03_09_21_0041 = Hum.|Aquele homem parece ter algum plano.
+EVENT_03_09_21_0042 = Olha só!|O Servo da <color=BLUE>Rin-san</color>|parece ter algum plano.
+EVENT_03_09_21_0050 = E a força do teu Selo de Comando me preenche.|Entremos no plano dele|e ganhemos tempo!
+EVENT_03_09_21_0051 = Não há outro jeito. Vamos entrar no plano dele|e ganhar tempo...!
+EVENT_03_09_21_0052 = Se dá pra embarcar, eu embarco com tudo.|Pro plano do azulão dar certo,|vamos ganhar tempo!
+EVENT_03_09_21_0060 = ... Esse poder...|Você usou um Selo de Comando, não é?
+EVENT_03_09_21_0070 = Muito bem.
+EVENT_03_09_21_0080 = <color=BLUE>Berserker</color>. Eu, <color=BLUE>Rani VIII</color>, sua Mestra,|ordeno pelo Selo de Comando...
+EVENT_03_09_21_0090 = Use uma força além dos seus limites|e elimine-os.
+EVENT_03_09_21_0100 = <growl>1556428</growl>
+EVENT_03_09_22_0060_00 = O Servo de <color=BLUE>Rani</color>, fortalecido pelo Selo de Comando.<keywait>||Sua energia mágica, como um vendaval, supera a nossa por completo.<keywait>||Eu vou dar um jeito nisso... Terá sido um erro pensar assim?
+EVENT_03_09_22_0060_01 = Sob o ataque feroz do Servo inimigo, sinto as forças se esvaírem aos poucos do corpo inteiro.<keywait>||Não. Não é só a força. É algo mais fundo. Minha própria existência vai se perdendo, desaparecendo.<keywait>||O que será de <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> depois disto...? Mas, por mais que eu tente vê-las, meus olhos nunca mais captam a luz...
+EVENT_03_09_23_0110 = Maestro, agora!!
+EVENT_03_09_23_0111 = <honorific m=Mestre f=Mestra>, agora!!
+EVENT_03_09_23_0112 = <ruby=Mestre>Meu amo</ruby>, agora!!
+EVENT_03_09_23_0120 = Ecoa a voz de <color=BLUE><servant_rank></color>.<keywait>||Olho num reflexo e vejo <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> paradas, sem entender nada.<keywait>||Por acaso, as duas estão exatamente à mesma distância de mim.<keywait>||E agora...!!
+EVENT_03_09_23_0130 = Não há outro jeito! Arrasta ao menos uma delas|contigo na saída forçada!|Não há tempo para hesitar!
 EVENT_03_09_23_0131 =
-EVENT_03_09_23_0132 =
-EVENT_03_09_23_0140 =
-EVENT_03_09_23_0141 =
-EVENT_03_09_23_0142 =
-EVENT_03_09_23_0150 =
-EVENT_03_09_23_0150_00 =
-EVENT_03_09_23_0150_01 =
-EVENT_03_09_23_0150_02 =
-EVENT_03_09_25_0010 =
-EVENT_03_09_25_0020 =
-EVENT_03_09_25_0030 =
-EVENT_03_09_25_0040 =
-EVENT_03_09_26_0010 =
-EVENT_03_09_26_0020 =
-EVENT_03_09_26_0021 =
-EVENT_03_09_26_0022 =
-EVENT_03_09_26_0030 =
-EVENT_03_09_26_0031 =
-EVENT_03_09_26_0031_00 =
-EVENT_03_09_26_0031_01 =
-EVENT_03_09_26_0032 =
-EVENT_03_09_26_0032_00 =
-EVENT_03_09_26_0040 =
-EVENT_03_09_26_0050 =
-EVENT_03_09_26_0052 =
-EVENT_03_09_26_0060 =
-EVENT_03_09_26_0061 =
-EVENT_03_09_26_0062 =
-EVENT_03_09_27_0010 =
-EVENT_03_09_27_0011 =
-EVENT_03_09_27_0012 =
-EVENT_03_09_28_0010 =
-EVENT_03_09_28_0012 =
-EVENT_03_09_29_0010 =
-EVENT_03_09_29_0011 =
-EVENT_03_09_29_0012 =
-EVENT_03_09_29_0020 =
-EVENT_03_09_29_0021 =
-EVENT_03_09_29_0022 =
-EVENT_03_09_29_0030 =
-EVENT_03_09_29_0031 =
-EVENT_03_09_29_0031_00 =
-EVENT_03_09_29_0032 =
-EVENT_03_09_29_0040 =
-EVENT_03_09_29_0041 =
+EVENT_03_09_23_0132 = Não tem jeito! Leve pelo menos uma delas|com você na saída forçada!|Se ficar na dúvida, todo mundo morre!
+EVENT_03_09_23_0140 = Vamos, o que farás...?!
+EVENT_03_09_23_0141 = Vamos, o que vai fazer...?!
+EVENT_03_09_23_0142 = <ruby=Mestre>Meu amo</ruby>, decida...!!
+EVENT_03_09_23_0150 = Correr até Tohsaka...!<Voice=SC_PLYR_EVENT_03_09_23_0150_A>|Correr até Rani...!<Voice=SC_PLYR_EVENT_03_09_23_0150_B>
+EVENT_03_09_23_0150_00 = No campo de batalha, isso é comum.|Quem pode faz o que pode.|Não é nada tão bonito assim.
+EVENT_03_09_23_0150_01 = Bom, por mim,|se a minha Mestra consegue sobreviver,|eu só agradeço...
+EVENT_03_09_23_0150_02 = A mocinha vai ficar uma fera, pode apostar.|Olha, acalmar ela é trabalho seu, hein?
+EVENT_03_09_25_0010 = Quando percebo, estou de volta à sala de antes.<keywait>||Na mão esquerda, o calor já frio e um único Selo de Comando, o último.<keywait>||Ao meu lado, <color=BLUE><servant_rank></color>, sem forças depois de tanto esforço, e <color=BLUE>Tohsaka</color>.
+EVENT_03_09_25_0020 = ... Aqui é...?
+EVENT_03_09_25_0030 = Você... por quê...?
+EVENT_03_09_25_0040 = Com esse murmúrio, <color=BLUE>Tohsaka</color> perde a consciência.<keywait>||O projetor já parou. Na tela, só há escuridão...
+EVENT_03_09_26_0010 = Levo <color=BLUE>Tohsaka</color>, desmaiada, até a enfermaria.<keywait>||Segundo <color=BLUE>Sakura</color>, a saúde dela não tem problema nenhum.|Agora ela só está dormindo.
+EVENT_03_09_26_0020 = Depois de uma luta no limite,|moveu-se em tamanha velocidade.|O cansaço deve ter chegado ao auge.
+EVENT_03_09_26_0021 = Ela se pôs em uma situação extrema,|e o cansaço deve ter chegado ao auge.|Por ora, deixe-a dormir.
+EVENT_03_09_26_0022 = Ela passou raspando pela morte e ainda|se deslocou de um jeito <ruby=irregular>fora das normas</ruby>.|Não é à toa que desmaiou.
+EVENT_03_09_26_0030 = ... Mas...
+EVENT_03_09_26_0031 = ... Ainda assim...
+EVENT_03_09_26_0031_00 = ...
+EVENT_03_09_26_0031_01 = Com essas palavras, <color=BLUE><servant_rank></color> me encara e se cala.<keywait>||O rosto <servant 0=dela 1=dele 2=dela> tem algo de severo... Não, ele parece zangado...
+EVENT_03_09_26_0032 = Nossa, mas ainda assim...
+EVENT_03_09_26_0032_00 = ...
+EVENT_03_09_26_0040 = ...
+EVENT_03_09_26_0050 = Com essa palavra, <color=BLUE><servant_rank></color> se cala.<keywait>||Há algo de severo na expressão <servant 0=dela 1=dele 2=dela>...
+EVENT_03_09_26_0052 = Com essas palavras, <color=BLUE><servant_rank></color> se cala.<keywait>||Ela vive falando,|e é estranho que se cale assim, de repente...
+EVENT_03_09_26_0060 = O que houve?<Voice=SC_PLYR_EVENT_03_09_26_0060_A>|... Ficou brava?<Voice=SC_PLYR_EVENT_03_09_26_0060_B>|Está com dor de barriga?<Voice=SC_PLYR_EVENT_03_09_26_0060_C>
+EVENT_03_09_26_0061 = Por acaso ficou bravo?<Voice=SC_PLYR_EVENT_03_09_26_0061_A>|Será que ficou bravo?<Voice=SC_PLYR_EVENT_03_09_26_0061_B>|... Ficou bravo... né?<Voice=SC_PLYR_EVENT_03_09_26_0061_C>
+EVENT_03_09_26_0062 = Está cansada?<Voice=SC_PLYR_EVENT_03_09_26_0062_A>|Está brava?<Voice=SC_PLYR_EVENT_03_09_26_0062_B>|Está contente?<Voice=SC_PLYR_EVENT_03_09_26_0062_C>
+EVENT_03_09_27_0010 = Humpf! Não percebes nada?!|Eu... estou furiosa!!
+EVENT_03_09_27_0011 = Bravo?|Já passei disso faz tempo.
+EVENT_03_09_27_0012 = Poxa!|Meu amo, você não entende nada|do coração de uma donzela?!
+EVENT_03_09_28_0010 = É óbvio que sim.|Não perguntes bobagens!
+EVENT_03_09_28_0012 = Imagina!|Eu, brava com você, <ruby=Mestre>meu amo</ruby>?|Isso nunca vai acontecer!
+EVENT_03_09_29_0010 = Por que tiveste pena desta moça?!|Gastar por ela até o último Selo de Comando!
+EVENT_03_09_29_0011 = Só lamento o meu azar: no fim da terceira rodada,|ainda ter <honorific m=um Mestre ingênuo f=uma Mestra ingênua>|a ponto de salvar inimigos.
+EVENT_03_09_29_0012 = Eu só...|tava pensando numas coisinhas.
+EVENT_03_09_29_0020 = Acho que nunca vi <color=BLUE><servant_rank></color> demonstrar uma emoção tão violenta.|Está com tanta raiva assim?<keywait>||Mas, se não me engano, <color=BLUE><servant_rank></color> já tinha dito|que gosta de quem tem um coração gentil...
+EVENT_03_09_29_0021 = <color=BLUE><servant_rank></color> murmura com amargura e baixa os olhos.<keywait>||... Ou seja, está mesmo bravo.
+EVENT_03_09_29_0022 = <color=BLUE><servant_rank></color> fala no tom de sempre, mas parece se esforçar para isso.<keywait>||Ela baixa a cabeça, triste. No que estaria pensando...?
+EVENT_03_09_29_0030 = Não digas tolices!|Eu só gosto de quem é gentil comigo!
+EVENT_03_09_29_0031 = Hum? Se a minha atitude incomoda você,|faço questão de ouvir uma coisa...
+EVENT_03_09_29_0031_00 = Qual foi a razão para salvar|outra pessoa, mesmo perdendo|um Selo de Comando?
+EVENT_03_09_29_0032 = No que eu tava pensando?|Ah, não é nada que valha a pena contar!
+EVENT_03_09_29_0040 = Basta! Já chega!|Ainda temos de enfrentar aquelas meninas.|Tenho muito a dizer, mas por ora fico por aqui.
+EVENT_03_09_29_0041 = Só me poupe do humanitarismo barato.|Nesta Guerra do Santo Graal, em que tantos morrem,|que sentido há em salvar uma única pessoa...?
 EVENT_03_09_29_0041_01 =
 EVENT_03_09_29_0041_02 =
-EVENT_03_09_29_0042 =
-EVENT_03_09_29_0042_00 =
-EVENT_03_09_29_0042_00_00 =
-EVENT_03_09_29_0042_01 =
-EVENT_03_09_29_0042_02 =
-EVENT_03_09_29_0042_03 =
-EVENT_03_09_29_0050 =
-EVENT_03_09_29_0060 =
-EVENT_03_09_29_0070 =
-EVENT_03_09_29_0071 =
-EVENT_03_09_29_0072 =
-EVENT_03_09_29_0080 =
-EVENT_03_09_30_0010 =
-EVENT_03_09_30_0020 =
-EVENT_03_09_30_0030 =
-EVENT_03_09_30_0030_00 =
-EVENT_03_09_30_0031_00 =
-EVENT_03_09_30_0032_00 =
-EVENT_03_09_32_0010 =
-EVENT_03_09_32_0011 =
-EVENT_03_09_32_0012 =
-EVENT_03_09_32_0020 =
-EVENT_03_09_32_0021 =
-EVENT_03_09_32_0022 =
+EVENT_03_09_29_0042 = É que, pra você, <ruby=Mestre>meu amo</ruby>, valeu a pena|perder um Selo de Comando... não, algo precioso,|só pra salvar aquela moça.
+EVENT_03_09_29_0042_00 = Se eu estivesse na mesma situação,|você, <ruby=Mestre>meu amo</ruby>...
+EVENT_03_09_29_0042_00_00 = ...
+EVENT_03_09_29_0042_01 = ... Ah. Acabei pensando numa coisa|que não faz sentido nenhum.|O meu valor tanto faz, né?
+EVENT_03_09_29_0042_02 = Pra mim, <ruby=Mestre>meu amo</ruby>, você vale muito mais|que cem ou duzentos Selos de Comando.|Só isso importa...
+EVENT_03_09_29_0042_03 = Ah! Lá vou eu de novo bancar a namorada grudenta!|Vamos parar com esse assunto por aqui.|Agora é hora de focar na nossa luta...!
+EVENT_03_09_29_0050 = É verdade. Minha atenção se desviou, mas hoje|é o sétimo dia da terceira rodada...<keywait>||O dia da Batalha Decisiva contra <color=BLUE>Alice</color>.<keywait>||Aliás, no começo eu estava no My Room,|esperando o chamado do <color=BLUE>Padre Kotomine</color>...
+EVENT_03_09_29_0060 = Ponho em ordem os pensamentos confusos|e olho para <color=BLUE>Tohsaka</color>, que dorme na cama.<keywait>||Um corpo delicado,|que parece fácil de quebrar.<keywait>||E é uma garota assim|que se lançou numa luta de vida ou morte.
+EVENT_03_09_29_0070 = <color=BLUE><servant_rank></color> ficou com raiva de mim, mas ainda bem que consegui salvar ao menos <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
+EVENT_03_09_29_0071 = <color=BLUE><servant_rank></color> reprovou o que eu fiz, mas ainda bem que consegui salvar ao menos <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
+EVENT_03_09_29_0072 = <color=BLUE><servant_rank></color> parece ter ficado com algo na cabeça, mas ainda bem que consegui salvar ao menos <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
+EVENT_03_09_29_0080 = De repente, o telefone toca.<keywait>||Não sei para quem é, mas <color=BLUE>Sakura</color>, que até há pouco estava na enfermaria, não está aqui.<keywait>||Isto é...
+EVENT_03_09_30_0010 = <center>E então, <honorific m=Mestre f=Mestra> <color=BLUE><fullname></color>?|<center>Está a postos para a Batalha Decisiva?
+EVENT_03_09_30_0020 = Atendo o telefone e ouço uma voz que já conheço bem:|a do <color=BLUE>Padre Kotomine</color>.
+EVENT_03_09_30_0030 = <center>Pois bem, chegou a vez de vocês.|<center>Peço que venham depressa à <color=RED>capela</color>.
+EVENT_03_09_30_0030_00 = O que foi?|Atende sem medo.
+EVENT_03_09_30_0031_00 = O que foi?|Por que não atende o telefone?|Já é hora de tomar coragem.
+EVENT_03_09_30_0032_00 = Meu amo?|O telefone tá tocando, viu?
+EVENT_03_09_32_0010 = Isso mesmo. Não deveríamos|estar em um lugar como este.
+EVENT_03_09_32_0011 = Bem,|é hora de voltar à nossa verdadeira luta.
+EVENT_03_09_32_0012 = Quer dizer que a administração|sabe direitinho onde a gente tá, é?
+EVENT_03_09_32_0020 = Muda logo teu foco.|O que nos espera é a Batalha Decisiva|contra aquelas meninas.
+EVENT_03_09_32_0021 = Não vá se esquecer.|Nossas adversárias são aquelas meninas, certo?
+EVENT_03_09_32_0022 = <ruby=Mestre>Meu amo</ruby>, hora de mudar o foco.|Daqui pra frente, a luta é nossa...!

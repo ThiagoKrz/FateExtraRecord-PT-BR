@@ -1,53 +1,53 @@
-EVENT_03_19_25_0010 =
-EVENT_03_19_25_0020 =
-EVENT_03_19_25_0030 =
-EVENT_03_19_26_0010 =
-EVENT_03_19_26_0020 =
-EVENT_03_19_26_0021 =
-EVENT_03_19_26_0022 =
-EVENT_03_19_26_0030 =
-EVENT_03_19_26_0031 =
-EVENT_03_19_26_0032 =
-EVENT_03_19_26_0040 =
-EVENT_03_19_26_0041 =
-EVENT_03_19_26_0042 =
-EVENT_03_19_26_0050 =
-EVENT_03_19_26_0051 =
-EVENT_03_19_26_0052 =
-EVENT_03_19_26_0060 =
-EVENT_03_19_26_0061 =
-EVENT_03_19_26_0062 =
-EVENT_03_19_26_0070 =
-EVENT_03_19_26_0071 =
-EVENT_03_19_26_0072 =
-EVENT_03_19_27_0010 =
-EVENT_03_19_27_0011 =
-EVENT_03_19_27_0012 =
-EVENT_03_19_28_0010 =
-EVENT_03_19_28_0012 =
-EVENT_03_19_29_0010 =
-EVENT_03_19_29_0011 =
-EVENT_03_19_29_0012 =
-EVENT_03_19_29_0020 =
-EVENT_03_19_29_0021 =
-EVENT_03_19_29_0022 =
-EVENT_03_19_29_0030 =
-EVENT_03_19_29_0031 =
-EVENT_03_19_29_0031_00 =
-EVENT_03_19_29_0032 =
-EVENT_03_19_29_0040 =
-EVENT_03_19_29_0041 =
+EVENT_03_19_25_0010 = Quando dou por mim, estou de volta à sala de antes.<keywait>||Na mão esquerda, o calor já se foi,|e resta apenas um Selo de Comando.<keywait>||Ao meu lado estão <color=BLUE><servant_rank></color>, sem forças depois de tanto esforço, e <color=BLUE>Rani</color>.
+EVENT_03_19_25_0020 = ...
+EVENT_03_19_25_0030 = De olhos fechados, <color=BLUE>Rani</color> não move um músculo.<keywait>||O projetor já parou. Na tela, só há escuridão...
+EVENT_03_19_26_0010 = Levo <color=BLUE>Rani</color>, caída, até a enfermaria.<keywait>||Segundo <color=BLUE>Sakura</color>, que cuida de lá,|os sinais vitais da garota estão fraquíssimos,|e seu estado poderia ser chamado de morte aparente.
+EVENT_03_19_26_0020 = Aquele Servo azul arrancou até o coração dela.|Não é de admirar.
+EVENT_03_19_26_0021 = Aquele Servo azul arrancou até o coração dela.|O espantoso é ela ainda respirar.
+EVENT_03_19_26_0022 = Aquele Servo azul arrancou até o coração dela.|Sinceramente, só de estar viva já é uma surpresa.
+EVENT_03_19_26_0030 = Mas parece que um pouco de <ruby=mana>energia mágica</ruby> ainda corre pelo corpo.|Creio que ela não perderá a vida.
+EVENT_03_19_26_0031 = Mas parece que um pouco de <ruby=mana>energia mágica</ruby> ainda corre pelo corpo.|Ela não deve perder a vida.
+EVENT_03_19_26_0032 = Mas parece que um pouquinho de <ruby=mana>energia mágica</ruby> ainda corre pelo corpo.|Ela não corre risco de vida, pelo jeito.
+EVENT_03_19_26_0040 = ... Francamente.|Quem diria que chegaríamos a isto.
+EVENT_03_19_26_0041 = ... Mas, francamente...
+EVENT_03_19_26_0042 = Ai, ai, mas, olha...
+EVENT_03_19_26_0050 = ...
+EVENT_03_19_26_0051 = ...
+EVENT_03_19_26_0052 = ...
+EVENT_03_19_26_0060 = Com essas palavras, <color=BLUE><servant_rank></color> se cala.<keywait>||Parece haver certa dureza na expressão <servant 0=dela 1=dele 2=dela>...
+EVENT_03_19_26_0061 = Com essas palavras, <color=BLUE><servant_rank></color> me encara e se cala.<keywait>||Parece haver certa dureza na expressão <servant 0=dela 1=dele 2=dela>... Não, parece raiva mesmo...
+EVENT_03_19_26_0062 = Com essas palavras, <color=BLUE><servant_rank></color> se cala.<keywait>||Ela, que sempre fala tanto, ficar em silêncio|de repente é bem estranho...
+EVENT_03_19_26_0070 = O que foi?<Voice=SC_PLYR_EVENT_03_19_26_0070_A>|... Está com raiva?<Voice=SC_PLYR_EVENT_03_19_26_0070_B>|Está com dor de barriga?<Voice=SC_PLYR_EVENT_03_19_26_0070_C>
+EVENT_03_19_26_0071 = Por acaso está com raiva?<Voice=SC_PLYR_EVENT_03_19_26_0071_A>|Não me diga que está com raiva.<Voice=SC_PLYR_EVENT_03_19_26_0071_B>|... Está com raiva... não está?<Voice=SC_PLYR_EVENT_03_19_26_0071_C>
+EVENT_03_19_26_0072 = Está cansada?<Voice=SC_PLYR_EVENT_03_19_26_0072_A>|Está com raiva?<Voice=SC_PLYR_EVENT_03_19_26_0072_B>|Está feliz?<Voice=SC_PLYR_EVENT_03_19_26_0072_C>
+EVENT_03_19_27_0010 = Hmpf! Como podes ser tão insensível?!|Eu estou... com raiva!!
+EVENT_03_19_27_0011 = Com raiva?|Já passei disso faz tempo.
+EVENT_03_19_27_0012 = Poxa! Você não entende nada|de coração de donzela, meu amo?!
+EVENT_03_19_28_0010 = É claro que estou.|Não digas tolice!
+EVENT_03_19_28_0012 = Imagina! Eu, com raiva de você, <ruby=Mestre>meu amo</ruby>?|Isso nunca aconteceria!
+EVENT_03_19_29_0010 = Por que ter piedade dessa moça?!|Gastar por ela até o último Selo de Comando!
+EVENT_03_19_29_0011 = Só estou lamentando a minha má sorte. Fiquei com <honorific m=um Mestre f=uma Mestra> de coração mole, que salva inimigos até no fim da terceira rodada.
+EVENT_03_19_29_0012 = Eu só...|estava pensando numas coisas.
+EVENT_03_19_29_0020 = É a primeira vez que <color=BLUE><servant_rank></color> mostra|uma emoção tão intensa.|Será que está com tanta raiva assim?<keywait>||Mas acho que, uma vez, <color=BLUE><servant_rank></color> disse que gosta de gente bondosa...
+EVENT_03_19_29_0021 = <color=BLUE><servant_rank></color> murmura com amargura e baixa os olhos.<keywait>||... Em resumo, parece que ele está com raiva mesmo.
+EVENT_03_19_29_0022 = O tom de <color=BLUE><servant_rank></color> é o de sempre, mas sinto que ela está forçando.<keywait>||Ela baixa o rosto, triste. No que será que estava pensando...?
+EVENT_03_19_29_0030 = Não digas bobagem!|Eu gosto é de quem é bondoso comigo!
+EVENT_03_19_29_0031 = Hm? Se minha atitude desagrada você,|eu gostaria muito de ouvir uma coisa...
+EVENT_03_19_29_0031_00 = Que motivo você teve para salvar outra pessoa,|a ponto de perder um Selo de Comando?
+EVENT_03_19_29_0032 = No que eu estava pensando?|Ah, não, não é nada que valha a pena contar!
+EVENT_03_19_29_0040 = Ora! Já basta! Ainda temos de enfrentar aquela menina.|Tenho uma montanha de coisas a dizer, mas por ora fico por aqui.
+EVENT_03_19_29_0041 = Só me poupe de filantropia barata.|Nesta Guerra do Santo Graal, em que tanta gente morre, que sentido faz salvar uma única pessoa...
 EVENT_03_19_29_0041_00 =
 EVENT_03_19_29_0041_01 =
-EVENT_03_19_29_0042 =
-EVENT_03_19_29_0042_00 =
-EVENT_03_19_29_0042_01 =
-EVENT_03_19_29_0042_03 =
-EVENT_03_19_29_0042_04 =
-EVENT_03_19_29_0042_05 =
-EVENT_03_19_29_0050 =
-EVENT_03_19_29_0060 =
-EVENT_03_19_29_0070 =
-EVENT_03_19_29_0071 =
-EVENT_03_19_29_0072 =
-EVENT_03_19_29_0080 =
+EVENT_03_19_29_0042 = É só que, pra você, <ruby=Mestre>meu amo</ruby>, salvar aquela moça|valeu a perda de um Selo de Comando...|não, de algo precioso.
+EVENT_03_19_29_0042_00 = Se eu estivesse na mesma situação,|será que você, <ruby=Mestre>meu amo</ruby>...
+EVENT_03_19_29_0042_01 = ...
+EVENT_03_19_29_0042_03 = ... Ah. Acabei pensando numa coisa sem sentido.|O quanto eu valho não tem a menor importância, né?
+EVENT_03_19_29_0042_04 = Pra mim, <ruby=Mestre>meu amo</ruby>, nem cem nem duzentos|Selos de Comando chegam perto do seu valor.|Só isso importa...
+EVENT_03_19_29_0042_05 = Ah! Olha eu bancando a namorada intensa demais outra vez!|Vamos parar por aqui. Agora é hora de se concentrar na nossa luta...!
+EVENT_03_19_29_0050 = É verdade. Eu tinha me esquecido completamente,|mas hoje é o sétimo dia da terceira rodada...<keywait>||O dia da Batalha Decisiva contra <color=BLUE>Alice</color>.<keywait>||Agora me lembro. No começo, eu estava no My Room,|à espera do chamado do <color=BLUE>Padre Kotomine</color>...
+EVENT_03_19_29_0060 = Enquanto ponho em ordem os pensamentos confusos,|olho para <color=BLUE>Rani</color>, de olhos fechados na cama.<keywait>||Naquele corpo frágil havia uma função de autodestruição.|Não sei quem pôs algo assim nela, mas...<keywait>||Fizeram uma garota como ela entrar numa luta de vida ou morte|com uma bomba dentro do corpo.
+EVENT_03_19_29_0070 = <color=BLUE><servant_rank></color> se zangou comigo, mas acho que foi bom ter salvado ao menos <color=BLUE>Rani</color>.<keywait>||Agora terei que matar, com minhas próprias mãos, uma menina bem menor que ela.<keywait>||... Para eu sobreviver.
+EVENT_03_19_29_0071 = <color=BLUE><servant_rank></color> perdeu a paciência comigo, mas acho que foi bom ter salvado ao menos <color=BLUE>Rani</color>.<keywait>||Agora terei que matar, com minhas próprias mãos, uma menina bem menor que ela.<keywait>||... Para eu sobreviver.
+EVENT_03_19_29_0072 = <color=BLUE><servant_rank></color> pareceu ter suas ressalvas, mas acho que foi bom ter salvado ao menos <color=BLUE>Rani</color>.<keywait>||Agora terei que matar, com minhas próprias mãos, uma menina bem menor que ela.<keywait>||... Para eu sobreviver.
+EVENT_03_19_29_0080 = De repente, o telefone toca.<keywait>||Não sei para quem é a ligação, mas <color=BLUE>Sakura</color>, que até há pouco estava na enfermaria, não está aqui.<keywait>||Isto é...

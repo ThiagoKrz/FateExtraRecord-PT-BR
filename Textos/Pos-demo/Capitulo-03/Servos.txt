@@ -1,195 +1,195 @@
-SERVANT_FAV_0010_0190_04 =
-SERVANT_FAV_0010_0190_05 =
-SERVANT_FAV_0010_0190_06 =
-SERVANT_FAV_0010_0190_07 =
-SERVANT_FAV_0010_0190_08 =
-SERVANT_FAV_0010_0190_09 =
-SERVANT_FAV_0010_0191_04 =
-SERVANT_FAV_0010_0191_05 =
-SERVANT_FAV_0010_0191_06 =
-SERVANT_FAV_0010_0191_07 =
-SERVANT_FAV_0010_0191_08 =
-SERVANT_FAV_0010_0191_09 =
-SERVANT_FAV_0010_0191_10 =
-SERVANT_FAV_0010_0192_04 =
-SERVANT_FAV_0010_0192_05 =
-SERVANT_FAV_0010_0192_07 =
-SERVANT_FAV_0010_0192_08 =
-SERVANT_FAV_0010_0192_09 =
-SERVANT_FAV_0010_0192_09_00 =
-SERVANT_FAV_0012_0010 =
-SERVANT_FAV_0012_0010_00 =
-SERVANT_FAV_0012_0010_01 =
+SERVANT_FAV_0010_0190_04 = Ai, ai, ai, que frio, que frio, Maestro! Estou tremendo deste jeito, e tu ainda me atrais a um desvio destes...
+SERVANT_FAV_0010_0190_05 = Com este frio, não vais me vir com o disparate de “descansar um pouco e conversar”, vais?
+SERVANT_FAV_0010_0190_06 = Vamos descansar e conversar.<Voice=SC_PLYR_SERVANT_FAV_0010_0190_06_A>|Não, tá frio, vamos logo.<Voice=SC_PLYR_SERVANT_FAV_0010_0190_06_B>
+SERVANT_FAV_0010_0190_07 = Hm? Hum? É-É mesmo? Dito assim, isso também me deixa um pouquinho triste, mas...
+SERVANT_FAV_0010_0190_08 = Bem, não importa. Se ficares com vontade de conversar comigo, volta aqui.
+SERVANT_FAV_0010_0190_09 = Hã? Hum, ngh... Se é o que desejas, não há remédio. Suportemos o frio e conversemos um pouco...!
+SERVANT_FAV_0010_0191_04 = Hm? O que houve, <honorific m=Mestre f=Mestra>? Parece que estamos fora do caminho... O frio embaralhou sua cabeça?
+SERVANT_FAV_0010_0191_05 = Ou será que, neste frio todo, você vai sugerir “conversar um pouco”?
+SERVANT_FAV_0010_0191_06 = Vamos conversar um pouco.<Voice=SC_PLYR_SERVANT_FAV_0010_0191_06_A>|Não, tá frio, vamos logo.<Voice=SC_PLYR_SERVANT_FAV_0010_0191_06_B>
+SERVANT_FAV_0010_0191_07 = Ah, certo. Por mim, tanto faz. Só me preocupava que você acabasse congelando, <honorific m=Mestre f=Mestra>.
+SERVANT_FAV_0010_0191_08 = Se quer descansar, não vou me opor. Se quiser jogar conversa fora aqui, volte a este lugar.
+SERVANT_FAV_0010_0191_09 = Francamente, não achei que fosse mesmo propor isso. Não me anima muito, mas, se é o que deseja, <honorific m=Mestre f=Mestra>, vamos fazer uma pausa.
+SERVANT_FAV_0010_0191_10 = Bom, para não ter hipotermia, fique batendo os pés no chão ou algo assim.
+SERVANT_FAV_0010_0192_04 = Ué? O que foi, <ruby=Mestre>meu amo</ruby>? Com um frio desses, você ainda se dá ao trabalho de sair do caminho e vir parar aqui?
+SERVANT_FAV_0010_0192_05 = Será que, mesmo numa Arena congelante, sem nem ligar, você vai me dizer “vamos descansar um pouco e conversar”?
+SERVANT_FAV_0010_0192_07 = O quêêê?! Pra conversar com você, <ruby=Mestre>meu amo</ruby>, eu topo até deserto escaldante, até o vácuo do espaço, sem problema ne-nhum!
+SERVANT_FAV_0010_0192_08 = Mas não dá pra insistir com um frio desses. Se der vontade de bater papo, volte aqui, tá?
+SERVANT_FAV_0010_0192_09 = Uhu! ☆ Assim é que se fala! Faça frio ou faça calor, tanto faz. Eu sempre quero conversar com você, <ruby=Mestre>meu amo</ruby>!
+SERVANT_FAV_0010_0192_09_00 = E tem um livro que eu tava querendo ler. Vamos nos aquecer na medida certa e curtir uma horinha de relax.
+SERVANT_FAV_0012_0010 = Mas, ora, aqui também tudo virou um mundo de gelo. Este deve ser o verdadeiro aspecto da Arena, mas...
+SERVANT_FAV_0012_0010_00 = O mundo criado pela menina não era nada mau. Transbordava de brilho e de sonhos, como convém a uma garotinha, bem ao meu gosto.
+SERVANT_FAV_0012_0010_01 = Umu, toda criação é igualmente bela, sem exceção. Não... às vezes há também as feias, mas nenhuma é superior às outras.
 SERVANT_FAV_0012_0011 =
-SERVANT_FAV_0012_0011_00 =
-SERVANT_FAV_0012_0011_01 =
-SERVANT_FAV_0012_0012 =
-SERVANT_FAV_0012_0012_01 =
-SERVANT_FAV_0012_0020 =
+SERVANT_FAV_0012_0011_00 = Não nasci numa terra de neve. Se possível, queria voltar à igreja o quanto antes e tomar um chá quente.
+SERVANT_FAV_0012_0011_01 = <color=BLUE><servant_rank></color> diz isso dando de ombros, como quem não acredita no que vê.<keywait>||Que ele não suporte bem o frio me surpreende um pouco.<keywait>||Logo ele, que costuma dizer que quem domina a mente não sente nem o fogo, parecia capaz de aguentar até o frio mais extremo...
+SERVANT_FAV_0012_0012 = Hum, hum. Cozinhar não é coração, é técnica. Que trecho mais interessante, né?
+SERVANT_FAV_0012_0012_01 = Deixa eu ver, o básico da cozinha é... “sa, shi, su, se... so”? Os três primeiros devem ser açúcar, o satou, sal, o shio, e vinagre, o su, mas...
+SERVANT_FAV_0012_0020 = <color=BLUE><servant_rank></color> diz isso e sorri, de bom humor.<keywait>||Reclama o tempo todo do frio, mas fala com desenvoltura e parece se divertir.<keywait>||É como nas conversas no My Room, nas noites depois da luta. Conversar com <color=BLUE><servant_rank></color>...
 SERVANT_FAV_0012_0021 =
-SERVANT_FAV_0012_0021_00 =
-SERVANT_FAV_0012_0021_01 =
-SERVANT_FAV_0012_0021_02 =
-SERVANT_FAV_0012_0021_03 =
-SERVANT_FAV_0012_0021_04 =
-SERVANT_FAV_0012_0021_05 =
-SERVANT_FAV_0012_0021_06 =
-SERVANT_FAV_0012_0021_07 =
-SERVANT_FAV_0012_0021_08 =
-SERVANT_FAV_0012_0021_09 =
-SERVANT_FAV_0012_0021_10 =
-SERVANT_FAV_0012_0021_11 =
-SERVANT_FAV_0012_0021_12 =
-SERVANT_FAV_0012_0021_13 =
-SERVANT_FAV_0012_0021_14 =
-SERVANT_FAV_0012_0021_15 =
-SERVANT_FAV_0012_0021_16 =
+SERVANT_FAV_0012_0021_00 = Mas que céu sombrio, que não passa nunca... Bem que o sol podia dar as caras de vez em quando.
+SERVANT_FAV_0012_0021_01 = Um céu sombrio...<keywait>||O frio já gela o corpo, mas ficar neste mundo tão escuro e pesado também derruba o ânimo.<keywait>||Pensando nisso, até parece que o cansaço vai se acumulando no corpo inteiro...
+SERVANT_FAV_0012_0021_02 = É claro que a causa principal deve ser o desgaste físico do frio|e a energia mágica gasta nas lutas contra os inimigos.<keywait>||Mas sinto também um certo cansaço mental.<keywait>||... O que me vem à mente é o rosto de <color=BLUE>Alice</color> em lágrimas, quando o mundo do conto de fadas ruiu.
+SERVANT_FAV_0012_0021_03 = Minha adversária é uma menina frágil e inocente.<keywait>||Talvez ter de lutar contra uma menina assim esteja me causando um estresse que não consigo perceber...
+SERVANT_FAV_0012_0021_04 = ... Hum. Está tudo bem, <honorific m=Mestre f=Mestra>? Se não se sente bem, vamos voltar à igreja. Não precisa se forçar a conversar.
+SERVANT_FAV_0012_0021_05 = O estresse mental é um mal em si, que prejudica o corpo. Se quiser, podemos pedir à <color=BLUE>Matou Sakura</color>, da enfermaria...
+SERVANT_FAV_0012_0021_06 = Talvez por perceber que não estou bem, <color=BLUE><servant_rank></color> se preocupa comigo, com ar sério.<keywait>||É, no fim das contas, <honorific m=este homem f=ele> se preocupa demais com <honorific m=seu Mestre f=sua Mestra> e cuida dos outros como ninguém. Um tio atencioso... não, um rapaz atencioso. À primeira vista parece frio, mas, convivendo com ele dia após dia, vou percebendo que não é bem assim.
+SERVANT_FAV_0012_0021_07 = Só que, quando se trata de <color=BLUE>Alice</color>, <color=BLUE><servant_rank></color> está sempre calmo e não parece se abalar, mesmo diante de uma menina.<keywait>||Por que será? Os Servos são guerreiros de incontáveis batalhas.|Será que, para ele, tirar a vida de uma garotinha...
+SERVANT_FAV_0012_0021_08 = Não é algo tão raro?<Voice=SC_PLYR_SERVANT_FAV_0012_0021_08_A>|Era coisa de todo dia?<Voice=SC_PLYR_SERVANT_FAV_0012_0021_08_B>|É moleza?<Voice=SC_PLYR_SERVANT_FAV_0012_0021_08_C>
+SERVANT_FAV_0012_0021_09 = ... Hm? Não, claro que não é assim. Eu também penso uma coisa ou outra a respeito dela.
+SERVANT_FAV_0012_0021_10 = Em vida, lutei contra muita gente. Mas raramente enfrentei alguém desse tipo.
+SERVANT_FAV_0012_0021_11 = Em vida, lutou contra muita gente... Essa palavra, “lutar”, me incomoda um pouco.<keywait>||O que vem depois da “luta”...<keywait>||Combate e assassinato, ainda que cheguem ao mesmo desfecho, são palavras completamente diferentes.
+SERVANT_FAV_0012_0021_12 = Em vida, <color=BLUE><servant_rank></color> lutou contra muita gente... e depois, o que fez?<keywait>||Talvez por perceber minha dúvida, <color=BLUE><servant_rank></color> se esforça para manter a calma...|Não, continua a falar com objetividade, sem misturar sentimentos pessoais.
+SERVANT_FAV_0012_0021_13 = Gente inocente, sem culpa nenhuma. Ou gente indefesa, sem a menor maldade...
+SERVANT_FAV_0012_0021_14 = No mundo real, não existe “lutar de igual para igual” com pessoas assim. Quase sempre, são elas que têm tudo tirado de si.
+SERVANT_FAV_0012_0021_15 = Mas, sabe-se lá por que ironia, desta vez uma menina indefesa tem força para lutar. É um caso raro. Ou um azar, pode-se dizer.
+SERVANT_FAV_0012_0021_16 = Na primeira rodada, um conflito movido por ódio e hostilidade. Na segunda, uma luta em defesa do dever e do orgulho. São motivos que combinam com uma batalha.
 SERVANT_FAV_0012_0021_17 =
 SERVANT_FAV_0012_0021_18 =
-SERVANT_FAV_0012_0021_19 =
+SERVANT_FAV_0012_0021_19 = Por isso, desta vez, procure não se envolver muito com a adversária. Quanto mais souber dela, mais hesitará ao dar ordens.
 SERVANT_FAV_0012_0021_20 =
-SERVANT_FAV_0012_0021_21 =
-SERVANT_FAV_0012_0021_22 =
-SERVANT_FAV_0012_0021_23 =
-SERVANT_FAV_0012_0021_24 =
-SERVANT_FAV_0012_0021_25 =
-SERVANT_FAV_0012_0021_26 =
-SERVANT_FAV_0012_0022 =
-SERVANT_FAV_0012_0022_00 =
-SERVANT_FAV_0012_0022_01 =
-SERVANT_FAV_0012_0022_02 =
-SERVANT_FAV_0012_0022_03 =
-SERVANT_FAV_0012_0060 =
-SERVANT_FAV_0012_0060_00 =
-SERVANT_FAV_0012_0060_01 =
-SERVANT_FAV_0012_0060_02 =
-SERVANT_FAV_0012_0060_03 =
-SERVANT_FAV_0012_0060_04 =
-SERVANT_FAV_0012_0060_05 =
-SERVANT_FAV_0012_0060_06 =
-SERVANT_FAV_0012_0060_07 =
-SERVANT_FAV_0012_0060_08 =
-SERVANT_FAV_0012_0061 =
-SERVANT_FAV_0012_0061_00 =
-SERVANT_FAV_0012_0061_00_00 =
+SERVANT_FAV_0012_0021_21 = Como sempre, <color=BLUE><servant_rank></color> fala como|quem me dá uma lição.<keywait>||O que ele diz não podia fazer mais sentido...<keywait>||Mas sinto que, de algum modo, ele não respondeu bem à minha pergunta...
+SERVANT_FAV_0012_0021_22 = Bom... é verdade. Falei como se soubesse de tudo, mas...
+SERVANT_FAV_0012_0021_23 = Aquela menina também é uma <ruby=Wizard>Maga</ruby> que venceu até aqui. Ela pode ser mais perversa do que qualquer adversário que já enfrentamos.
+SERVANT_FAV_0012_0021_24 = A melhor solução deve ser manter a calma, deixar a complacência de lado e enfrentá-la como uma inimiga com quem não se pode vacilar.
+SERVANT_FAV_0012_0021_25 = “Mantenha a calma, deixe a complacência de lado”, ele repete.<keywait>||Mas acho que o próprio <color=BLUE><servant_rank></color> também tem coração mole. Sobretudo com crianças, com gente em posição frágil, com quem merece compaixão.<keywait>||Tem língua afiada e ar arrogante, vive dando sermão e não me perdoa uma, mas sinto que, no fundo, há gentileza nele.
+SERVANT_FAV_0012_0021_26 = ... Bom, deixando isso de lado. <color=BLUE><servant_rank></color> disse que era raro lutar contra gente em posição frágil.<keywait>||Então, sem “lutar”, será que não era raro tirar a vida dessas pessoas?<keywait>||Parece uma pergunta delicada, mas esta dúvida que me veio à cabeça...
+SERVANT_FAV_0012_0022 = ... O que são “se” e “so”?
+SERVANT_FAV_0012_0022_00 = O jeito avoado... quer dizer, alegre de <color=BLUE><servant_rank></color> me deixa à vontade.<keywait>||Sem ligar para este mundo de gelo, ela lê um livro de culinária caseira que pegou emprestado na biblioteca.<keywait>||Parece que se arrependeu de ter cozinhado no improviso até agora e resolveu aprender com a sabedoria dos antigos.
+SERVANT_FAV_0012_0022_01 = “Se” e “so”... Sêmola e sopa? Sequestro e socorro? Aliás, pra que tudo isso em código?
+SERVANT_FAV_0012_0022_02 = ... Às vezes, não deixo de pensar: “Será que essa aí esqueceu mesmo a Guerra do Santo Graal?”<keywait>||Mas é esse jeito dela que ilumina uma luta que, sem isso, correria o risco de se tornar sombria.
+SERVANT_FAV_0012_0022_03 = Ei, <ruby=Mestre>meu amo</ruby>, chega de ficar aí com essa cara de paz. O “se” e o “so” do “sa, shi, su, se, so” da cozinha, sabe o que são?
+SERVANT_FAV_0012_0060 = É um bom respiro.<Voice=SC_PLYR_SERVANT_FAV_0012_0060_A>|É como um refresco.<Voice=SC_PLYR_SERVANT_FAV_0012_0060_B>|... É meio demorado.<Voice=SC_PLYR_SERVANT_FAV_0012_0060_C>
+SERVANT_FAV_0012_0060_00 = Hum. Não é nada mau ouvir isso de ti. Para mim também é mais ou menos assim.
+SERVANT_FAV_0012_0060_01 = Hum... Não digo que não tenha consciência disso. Mas, ouvindo assim, com todas as letras... fico triste.
+SERVANT_FAV_0012_0060_02 = Já sei, Maestro. Acabo de ter uma boa ideia.
+SERVANT_FAV_0012_0060_03 = Não é justo que seja sempre só eu a falar. Desta vez, vamos variar.
+SERVANT_FAV_0012_0060_04 = Quero saber de ti. Sei que tua memória não voltou, mas pode ser qualquer coisa. Conta.
+SERVANT_FAV_0012_0060_05 = Ela quer saber de mim? Quer que eu conte qualquer coisa?<keywait>||Ou seja, quer que eu, <honorific m=seu Mestre f=sua Mestra>, fale de mim...?<keywait>||Mesmo que ela peça... Se há algo que eu possa contar agora, sem memória, seria...
+SERVANT_FAV_0012_0060_06 = Em que escola estudei, talvez?<Voice=SC_PLYR_SERVANT_FAV_0012_0060_06_A>|Meus passatempos, talvez?<Voice=SC_PLYR_SERVANT_FAV_0012_0060_06_B>|Meu tipo ideal, talvez?<Voice=SC_PLYR_SERVANT_FAV_0012_0060_06_C>
+SERVANT_FAV_0012_0060_07 = Umu, umu, assim está ótimo. Fala sem esconder nada.
+SERVANT_FAV_0012_0060_08 = ...<keywait>||... ...<keywait>||... ... ... Ué?
+SERVANT_FAV_0012_0061 = Vou insistir.<Voice=SC_PLYR_SERVANT_FAV_0012_0061_A>|Melhor não, agora não é hora de perguntar.<Voice=SC_PLYR_SERVANT_FAV_0012_0061_B>
+SERVANT_FAV_0012_0061_00 = Sei que não devia perguntar, mas não consegui deixar de insistir.<keywait>||Se <color=BLUE><servant_rank></color>, meu próprio Servo,|já tirou ou não a vida de gente inocente.
+SERVANT_FAV_0012_0061_00_00 = Se já tirei ou não a vida de gente inocente, é?
 SERVANT_FAV_0012_0061_00_01 =
-SERVANT_FAV_0012_0061_00_02 =
-SERVANT_FAV_0012_0061_00_03 =
-SERVANT_FAV_0012_0061_00_04 =
-SERVANT_FAV_0012_0061_00_05 =
-SERVANT_FAV_0012_0061_00_06 =
-SERVANT_FAV_0012_0061_01 =
-SERVANT_FAV_0012_0061_02 =
-SERVANT_FAV_0012_0061_04 =
-SERVANT_FAV_0012_0061_05 =
-SERVANT_FAV_0012_0061_06 =
-SERVANT_FAV_0012_0062 =
-SERVANT_FAV_0012_0062_00 =
-SERVANT_FAV_0012_0062_01 =
-SERVANT_FAV_0012_0062_01_00 =
-SERVANT_FAV_0012_0062_01_01 =
-SERVANT_FAV_0012_0062_01_03 =
-SERVANT_FAV_0012_0062_01_04 =
-SERVANT_FAV_0012_0062_01_05 =
-SERVANT_FAV_0012_0062_01_06 =
-SERVANT_FAV_0012_0062_01_07 =
-SERVANT_FAV_0012_0062_01_08 =
-SERVANT_FAV_0012_0062_01_09 =
-SERVANT_FAV_0012_0062_02 =
-SERVANT_FAV_0012_0062_03 =
-SERVANT_FAV_0012_0062_04 =
-SERVANT_FAV_0012_0062_04_00 =
-SERVANT_FAV_0012_0062_05 =
-SERVANT_FAV_0012_0062_06 =
-SERVANT_FAV_0012_0062_07 =
-SERVANT_FAV_0012_0062_07_00 =
-SERVANT_FAV_0012_0062_08 =
-SERVANT_FAV_0013_0010 =
-SERVANT_FAV_0013_0011 =
-SERVANT_FAV_0013_0012 =
-SERVANT_FAV_0013_0020 =
-SERVANT_FAV_0013_0021 =
-SERVANT_FAV_0013_0022 =
-SERVANT_FAV_0013_0030 =
-SERVANT_FAV_0013_0031 =
-SERVANT_FAV_0013_0031_00 =
-SERVANT_FAV_0013_0032 =
-SERVANT_FAV_0013_0032_00 =
-SERVANT_FAV_0013_0040 =
-SERVANT_FAV_0013_0041 =
-SERVANT_FAV_0013_0042 =
-SERVANT_FAV_0013_0050 =
-SERVANT_FAV_0013_0051 =
-SERVANT_FAV_0013_0052 =
-SERVANT_FAV_0013_0052_00 =
-SERVANT_FAV_0013_0060 =
-SERVANT_FAV_0013_0061 =
-SERVANT_FAV_0013_0062 =
-SERVANT_FAV_0013_0070 =
-SERVANT_FAV_0013_0071 =
-SERVANT_FAV_0013_0072 =
-SERVANT_FAV_0013_0080 =
-SERVANT_FAV_0013_0081 =
-SERVANT_FAV_0013_0082 =
-SERVANT_FAV_0014_0010 =
-SERVANT_FAV_0014_0011 =
-SERVANT_FAV_0014_0012 =
-SERVANT_FAV_0014_0020 =
-SERVANT_FAV_0014_0021 =
-SERVANT_FAV_0014_0022 =
-SERVANT_FAV_0014_0030 =
-SERVANT_FAV_0014_0031 =
-SERVANT_FAV_0014_0032 =
-SERVANT_FAV_0014_0040 =
-SERVANT_FAV_0014_0040_00 =
-SERVANT_FAV_0014_0040_01 =
-SERVANT_FAV_0014_0041 =
-SERVANT_FAV_0014_0042 =
-SERVANT_FAV_0014_0042_00 =
-SERVANT_FAV_0014_0042_01 =
-SERVANT_FAV_0014_0050 =
-SERVANT_FAV_0014_0050_00 =
-SERVANT_FAV_0014_0051 =
-SERVANT_FAV_0014_0051_00_00 =
-SERVANT_FAV_0014_0051_00_01 =
+SERVANT_FAV_0012_0061_00_02 = Acho... que sim.<Voice=SC_PLYR_SERVANT_FAV_0012_0061_00_02_A>|Quero acreditar... que não.<Voice=SC_PLYR_SERVANT_FAV_0012_0061_00_02_B>
+SERVANT_FAV_0012_0061_00_03 = ...
+SERVANT_FAV_0012_0061_00_04 = Por um momento, <color=BLUE><servant_rank></color> me fita em silêncio.<keywait>||Por fim, de leve mas com clareza, ele faz que sim com a cabeça.<keywait>||... “Já tirei.”
+SERVANT_FAV_0012_0061_00_05 = ...
+SERVANT_FAV_0012_0061_00_06 = Por um momento, <color=BLUE><servant_rank></color> me fita em silêncio.<keywait>||Por fim, de leve mas com clareza, ele faz que não com a cabeça.<keywait>||... “Não, eu já tirei.”
+SERVANT_FAV_0012_0061_01 = ... Não, agora não é hora de perguntar.<keywait>||Só nos conhecemos há umas duas semanas, mas este Servo é uma pessoa correta... ou deveria ser. Pelo menos, não me parece um assassino indiscriminado.<keywait>||Por ora, é melhor parar de insistir e pensar só em sobreviver à terceira rodada.
+SERVANT_FAV_0012_0061_02 = Eu sabia que a resposta podia ser essa, mas ouvir a confirmação é, por si só, um choque.<keywait>||Os Servos são recriações de heróis do passado. E pensar que um desses heróis matava gente inocente...
+SERVANT_FAV_0012_0061_04 = ... Nem valeria a pena dizer, mas, por via das dúvidas, vou corrigir dois pontos.
+SERVANT_FAV_0012_0061_05 = Primeiro. “Herói” é o nome que se dá a quem matou muita gente.
+SERVANT_FAV_0012_0061_06 = Por terem entrado para a história da humanidade, todos eles, em maior ou menor grau, exploraram indiretamente a vida de gente inocente.
+SERVANT_FAV_0012_0062 = Sêmola e sopa.<Voice=SC_PLYR_SERVANT_FAV_0012_0062_A>|Saquê culinário e mirin.<Voice=SC_PLYR_SERVANT_FAV_0012_0062_B>|Senburi e sódio.<Voice=SC_PLYR_SERVANT_FAV_0012_0062_C>|Shoyu e missô.<Voice=SC_PLYR_SERVANT_FAV_0012_0062_D>
+SERVANT_FAV_0012_0062_00 = Ué? Então eu tinha acertado? Sopa, ainda vá lá, mas sêmola é tão versátil assim...?
+SERVANT_FAV_0012_0062_01 = De fato, saquê e mirin são indispensáveis na cozinha. Só me incomoda não ter nem sombra de “se” nem de “so”...
+SERVANT_FAV_0012_0062_01_00 = ... Deixa eu ver. “Se” é de “seuyu”, o shoyu, e “so” é de “miso”, o missô. <ruby=Mestre>Meu amo</ruby>... errou feio, hein?
+SERVANT_FAV_0012_0062_01_01 = Bom, não é pra menos. No dia a dia você parece se virar bem, mas, pra começo de conversa, <ruby=Mestre>meu amo</ruby>, você não tem memória.
+SERVANT_FAV_0012_0062_01_03 = ... Deixa eu ver. “Se” é de “seuyu”, o shoyu, e “so” é de “miso”, o missô. <ruby=Mestre>Meu amo</ruby>... errou feio, hein?
+SERVANT_FAV_0012_0062_01_04 = Bom, não é pra menos. No dia a dia você parece se virar bem, mas, pra começo de conversa, <ruby=Mestre>meu amo</ruby>, você não tem memória.
+SERVANT_FAV_0012_0062_01_05 = Hã? Senburi, aquela do chá amargo? E sódio é só outro nome pro sal... <ruby=Mestre>Meu amo</ruby>, você não tá chutando, não?
+SERVANT_FAV_0012_0062_01_06 = ... Deixa eu ver. “Se” é de “seuyu”, o shoyu, e “so” é o “so” de “miso”, o missô. <ruby=Mestre>Meu amo</ruby>... errou feio, hein?
+SERVANT_FAV_0012_0062_01_07 = Bom, não é pra menos. No dia a dia você parece se virar bem, mas, pra começo de conversa, <ruby=Mestre>meu amo</ruby>, você não tem memória.
+SERVANT_FAV_0012_0062_01_08 = Oh! Tá escrito aqui. “Se” é de “seuyu”, o shoyu, e “so” é de “miso”, o missô. Esse é o <ruby=Mestre>meu amo</ruby>, acertou em cheio!
+SERVANT_FAV_0012_0062_01_09 = Mesmo sem memória, <ruby=Mestre>meu amo</ruby>, você parece se virar bem no dia a dia. É um pequeno mistério, né?
+SERVANT_FAV_0012_0062_02 = É verdade. Por mais que eu quebre a cabeça, não consigo me lembrar do meu passado.<keywait>||Mas isso não atrapalha meu dia a dia e, até certo ponto, me lembro do que é de conhecimento geral.<keywait>||Talvez o conhecimento para se adaptar à sociedade e as memórias que formam quem somos sejam coisas distintas.
+SERVANT_FAV_0012_0062_03 = Parece que sim. Bem que eu queria ouvir umas histórias suas também, <ruby=Mestre>meu amo</ruby>...
+SERVANT_FAV_0012_0062_04 = Mas não adianta lembrar à força. Por ora, vamos olhar pra frente e pensar no futuro, o meu e o seu, <ruby=Mestre>meu amo</ruby>!
+SERVANT_FAV_0012_0062_04_00 = Será que ela diz isso por consideração ou é o que pensa de verdade?<keywait>||Seja como for, o sorriso de <color=BLUE><servant_rank></color> afasta meus pensamentos sombrios.<keywait>||Em combate, ela deixa um pouco a desejar, mas, para <honorific m=um Mestre f=uma Mestra> sem memória, talvez seja o melhor Servo possível.
+SERVANT_FAV_0012_0062_05 = Deixo a desejar em combate, é? Não vou negar, mas é só que, por certas circunstâncias, eu não consigo dar tudo de mim, tá?
+SERVANT_FAV_0012_0062_06 = Certas circunstâncias...<keywait>||É mesmo. Não tenho memória e, no ofício de <ruby=Wizard>Mago</ruby>, ainda tenho muito a aprender...<keywait>||Se <color=BLUE><servant_rank></color> não consegue usar sua verdadeira força, grande parte da culpa é minha.
+SERVANT_FAV_0012_0062_07 = Ah, não, não. É que, pra começar, a gente nem tá sintonizado no mesmo canal, digamos assim.|... Bom, isso não é conversa pra agora.
+SERVANT_FAV_0012_0062_07_00 = Mudando de assunto, tem uma coisa que não me sai da cabeça. E é justamente sobre o futuro...
+SERVANT_FAV_0012_0062_08 = Quando vencer a Guerra do Santo Graal e conquistar o Graal, que desejo você vai realizar, <ruby=Mestre>meu amo</ruby>?
+SERVANT_FAV_0013_0010 = Atendendo ao pedido de <color=BLUE><servant_rank></color>, tento evocar minhas lembranças e tecer as palavras.<keywait>||Mas não me vem nada à boca...
+SERVANT_FAV_0013_0011 = São pouquíssimos os heróis de mãos limpas. Sinto acabar com a ilusão, mas é melhor ter isso em mente.
+SERVANT_FAV_0013_0012 = É uma pergunta repentina, mas vai direto ao ponto.<keywait>||Até agora eu só me esforçava para sobreviver e nunca tinha pensado no que haveria “depois da vitória”.<keywait>||A máquina onipotente que realiza desejos.|Mesmo que isso seja verdade, antes de mais nada...
+SERVANT_FAV_0013_0020 = Minha história, minhas ideias, meus gostos. Tudo é vago, como se não me pertencesse.<keywait>||Tinha um pai, tinha uma mãe, morava numa cidade assim...<keywait>||Só consigo evocar esses contornos. O que há dentro deles, não sei contar.
+SERVANT_FAV_0013_0021 = Segundo. Não sou um herói digno desse nome. Há vários tipos de Servo, e entre os heróis existe o que chamam de “anti-herói”.
+SERVANT_FAV_0013_0022 = Sem memória, não tenho o que dizer.<Voice=SC_PLYR_SERVANT_FAV_0013_0022_A>|Não consigo confiar em mim.<Voice=SC_PLYR_SERVANT_FAV_0013_0022_B>
+SERVANT_FAV_0013_0030 = O que <color=BLUE>Saber</color> quer ouvir só pode ser uma lembrança com emoção de verdade, um registro sem mentiras.<keywait>||“Acho que era mais ou menos assim”... Se eu dissesse algo do tipo, ela ficaria de mau humor.<keywait>||Sinto de novo, na pele, que não tenho memória, e mordo os lábios de frustração.
+SERVANT_FAV_0013_0031 = É uma espécie de mal necessário. Em suma, um inimigo que existe para fazer do herói um herói.
+SERVANT_FAV_0013_0031_00 = É difícil um herói se sustentar por si só. Os heróis dos mitos não têm sempre um adversário formidável?
+SERVANT_FAV_0013_0032 = ... Alguém que não recuperou a memória e mal sabe que tipo de pessoa já foi pode ter um “desejo”?<keywait>||Não, o certo seria perguntar: será que tenho um desejo tão urgente quanto o dos outros Mestres?<keywait>||Lutar porque não quero morrer, lutar para viver: isso não é um desejo, é só o instinto de sobrevivência natural a qualquer ser vivo.
+SERVANT_FAV_0013_0032_00 = <color=BLUE>Tohsaka</color>, <color=BLUE>Rani</color>, <color=BLUE>Leo</color>. E os magos que invadiram esta SE.RA.PH, de quem não sei nem o nome nem o rosto.<keywait>||Não tenho a vontade forjada por longos anos em função de um único objetivo, capaz de me fazer disputar com eles de igual para igual.<keywait>||Por isso, agora, não posso de jeito nenhum dizer palavras vazias como “eu tenho um desejo”.
+SERVANT_FAV_0013_0040 = Hum. Dizes que não podes falar do que é incerto? Mesmo eu tendo ordenado, porque quero saber?
+SERVANT_FAV_0013_0041 = O monstro que atormenta as pessoas e o herói que mata o monstro a pedido delas. Os dois vêm juntos, num pacote.
+SERVANT_FAV_0013_0042 = Entendi... É que ainda faltam alegria, raiva, tristeza e prazer em você, <ruby=Mestre>meu amo</ruby>.
+SERVANT_FAV_0013_0050 = ... Haa. Que seja, abro uma exceção e te perdoo. A sinceridade com que tentaste recordar já me saciou um pouco.
+SERVANT_FAV_0013_0051 = É a mesma coisa. Sou um Servo de origem um tanto peculiar. Um herói sem rosto, como uma engrenagem da sociedade.
+SERVANT_FAV_0013_0052 = Ou talvez você seja, desde sempre, uma pessoa que não carrega raiva.
+SERVANT_FAV_0013_0052_00 = Raiva, indignação, dever. Mesmo que só faça sentido pra si, quem sente isso com força consegue ter um desejo simples, mas...
+SERVANT_FAV_0013_0060 = Mas ainda não estou satisfeita. Já entendi que não sabes de nada. E o teu próprio desejo, qual é?
+SERVANT_FAV_0013_0061 = Não eliminei um mal que ameaçava a humanidade nem fui venerado por multidões.
+SERVANT_FAV_0013_0062 = Mas eu acho que assim tá ótimo, <ruby=Mestre>meu amo</ruby>. Um desejo puro devora a própria pessoa que o carrega.
+SERVANT_FAV_0013_0070 = A voz é serena, mas tem a mesma agudeza de quando ela luta contra um inimigo.<keywait>||É diferente da pergunta de agora há pouco, cheia de dengo.
+SERVANT_FAV_0013_0071 = Só fui cumprindo um papel conveniente para os seres humanos e, quando dei por mim, me tratavam como herói. É só isso.
+SERVANT_FAV_0013_0072 = Não quero que isso aconteça com você, <ruby=Mestre>meu amo</ruby>. Quer dizer, <ruby=Mestre>meu amo</ruby>, quem consome seu tempo, seu salário e sua energia sou eu, ora!
+SERVANT_FAV_0013_0080 = Meu desejo. O desejo que vou confiar ao Santo Graal, concedido a quem vencer esta guerra até o fim.<keywait>||<color=BLUE>Saber</color> me pergunta que forma ele tem. ... Se o olhar dela é tão sério, deve ser porque isso é necessário para lutarmos lado a lado.<keywait>||Mas...
+SERVANT_FAV_0013_0081 = Um papel conveniente?<Voice=SC_PLYR_SERVANT_FAV_0013_0081_A>|Tratado como herói?<Voice=SC_PLYR_SERVANT_FAV_0013_0081_B>
+SERVANT_FAV_0013_0082 = Tenho a impressão de que acabam de me declarar, com a maior cara de pau: “Vou devorar todos os seus bens ♡”...<keywait>||... Bom, deixando isso de lado. Eu ainda não tenho um desejo, mas e <color=BLUE><servant_rank></color>?<keywait>||Já que me empresta sua força como Servo, não seria natural que ela também quisesse, em troca, realizar um desejo com o Santo Graal?
+SERVANT_FAV_0014_0010 = Não tenho um desejo forte, como o dos outros Mestres. Pelo menos por enquanto.<keywait>||Luto porque não quero morrer, luto para sobreviver.<keywait>||Mas isso é só o instinto de sobrevivência natural a qualquer ser vivo, não um “desejo”.
+SERVANT_FAV_0014_0011 = Sim. Em uma palavra, sou o que chamam de Aliado da Justiça.
+SERVANT_FAV_0014_0012 = Hã? O meu desejo?
+SERVANT_FAV_0014_0020 = <color=BLUE>Leo</color>, <color=BLUE>Sir Dan</color>, <color=BLUE>Tohsaka Rin</color>, <color=BLUE>Rani</color>, e os magos que invadiram a SE.RA.PH, de quem não sei nem o nome.<keywait>||Hoje, não tenho uma vontade forjada ao longo de muitos anos, capaz de me fazer disputar com eles de igual para igual.<keywait>||Por isso, agora, não posso de jeito nenhum dizer palavras vazias como “eu tenho um desejo”.
+SERVANT_FAV_0014_0021 = Ao contrário do tom autodepreciativo, <color=BLUE><servant_rank></color> afirma isso|com a expressão mais límpida.<keywait>||U-Um Aliado da Justiça...? Até que ponto ele fala a sério?<keywait>||Não é coisa que se diga a sério e, ao mesmo tempo, é difícil dizer até de brincadeira...
+SERVANT_FAV_0014_0022 = É que...
+SERVANT_FAV_0014_0030 = ... Entendo. Então pensa nisso. É uma pergunta da qual não há como fugir.
+SERVANT_FAV_0014_0031 = É, uma grande tolice. Mas, por mais assustador que pareça, é a verdade.
+SERVANT_FAV_0014_0032 = <color=BLUE><servant_rank></color> arregala os olhos, pega de surpresa. De orelhas de raposa em pé,|fica sem palavras, como quem viu algo inesperado.<keywait>||... Pelo jeito, talvez ela não tenha nenhum desejo a realizar.<keywait>||Bom, ela é um Espírito Heroico. Não seria estranho que quase todos os seus desejos já tivessem se realizado.
+SERVANT_FAV_0014_0040 = Um dia, ela se erguerá diante de ti. Basta que encontres a resposta até lá. Não te apresso, não me zango nem me decepciono.
+SERVANT_FAV_0014_0040_00 = Dizendo isso, <color=BLUE><servant_rank></color> abre um sorriso.<keywait>||A garota me olha com doçura e, de repente, franze a testa e solta um sopro bem branco pela boca.
+SERVANT_FAV_0014_0040_01 = Fuuu, mas que frio! Eu não disse? Não suporto bem o frio. Se ficarmos num lugar destes, vou congelar dos pés à cabeça!
+SERVANT_FAV_0014_0041 = Mais que um herói, fui um Aliado da Justiça. Aquilo a que me apeguei foi o “ideal”, não as “pessoas”.
+SERVANT_FAV_0014_0042 = Não. O meu desejo é o mesmo, hoje como antigamente, <ruby=Mestre>meu amo</ruby>.
+SERVANT_FAV_0014_0042_00 = Como é que eu posso dizer...? ... É isso. Eu quero amar alguma coisa. Foi por querer me dedicar a alguém que recebi esta vida.
+SERVANT_FAV_0014_0042_01 = <color=BLUE><servant_rank></color> faz essa confissão em voz baixa. Uma voz serena e até límpida.<keywait>||... Nunca senti nada parecido, mas talvez a pureza dos deuses seja assim.
+SERVANT_FAV_0014_0050 = Maestro, nossa conversa nesta Arena acaba aqui. Apressemos o passo e vamos nos aquecer!
+SERVANT_FAV_0014_0050_00 = Você passou a entender melhor seu Servo!
+SERVANT_FAV_0014_0051 = Mas... um herói, seja como for, é alguém que salva pessoas. Não alguém que salva um ideal.
+SERVANT_FAV_0014_0051_00_00 = Em nome da justiça, descartei muitas vidas. É claro que, entre elas, devia haver inocentes.
+SERVANT_FAV_0014_0051_00_01 = Este corpo é a encarnação de uma justiça distorcida. Abater aquela menina, <color=BLUE>Alice</color>, também não é nada de mais.
 SERVANT_FAV_0014_0051_00_02 =
-SERVANT_FAV_0014_0051_00_03 =
-SERVANT_FAV_0014_0051_00_04 =
-SERVANT_FAV_0014_0051_00_05 =
-SERVANT_FAV_0014_0051_00_06 =
-SERVANT_FAV_0014_0051_00_07 =
-SERVANT_FAV_0014_0051_00_08 =
+SERVANT_FAV_0014_0051_00_03 = <color=BLUE><servant_rank></color> falou com ironia até o fim, como se o assunto fosse de outra pessoa.<keywait>||Aliado da Justiça. Encarnação de uma justiça distorcida. Assassino que tirou a vida de inocentes...<keywait>||Parece que é essa a essência deste Servo.
+SERVANT_FAV_0014_0051_00_04 = ... Mas sinto que há uma contradição no que ele diz.<keywait>||Se era a encarnação da justiça, deve ter sido a salvação de muita gente.<keywait>||Diga ele o que disser, sem dúvida devem ter lhe agradecido como a um herói... E, no entanto, ele nega isso, dizendo que é uma tolice.
+SERVANT_FAV_0014_0051_00_05 = ... Um Espírito Heroico sem nome.<keywait>||Que caminho será que este Servo percorreu até se tornar o que é hoje...?
+SERVANT_FAV_0014_0051_00_06 = ... Hum. Sua cara não é bem de quem se convenceu, mas está bom assim.
+SERVANT_FAV_0014_0051_00_07 = Se esta conversa ajudou você a me entender um pouco melhor, eu agradeceria se lhe ocorresse uma tática que fosse.
+SERVANT_FAV_0014_0051_00_08 = Assim, terá valido a pena esta conversa comprida debaixo de um céu tão gelado.
 SERVANT_FAV_0014_0051_00_09 =
-SERVANT_FAV_0014_0051_00_10 =
-SERVANT_FAV_0014_0051_00_11 =
-SERVANT_FAV_0014_0052 =
-SERVANT_FAV_0014_0052_00 =
-SERVANT_FAV_0014_0052_00_00 =
-SERVANT_FAV_0014_0052_00_01 =
-SERVANT_FAV_0014_0052_00_02 =
-SERVANT_FAV_0014_0052_00_03 =
-SERVANT_FAV_0014_0052_00_04 =
-SERVANT_MR_0005_0010 =
-SERVANT_MR_0005_0011 =
-SERVANT_MR_0005_0012 =
-SERVANT_MR_0005_0020 =
-SERVANT_MR_0005_0021 =
-SERVANT_MR_0005_0022 =
-SERVANT_MR_0005_0030 =
-SERVANT_MR_0005_0031 =
-SERVANT_MR_0005_0032 =
-SERVANT_MR_0005_0040 =
-SERVANT_MR_0005_0041 =
-SERVANT_MR_0005_0042 =
-SERVANT_MR_0005_0051 =
-SERVANT_MR_0005_0060 =
-SERVANT_MR_0005_0070 =
+SERVANT_FAV_0014_0051_00_10 = Para isso, também não podemos descansar para sempre. Vamos voltar a explorar a Arena.
+SERVANT_FAV_0014_0051_00_11 = Você passou a entender melhor seu Servo!
+SERVANT_FAV_0014_0052 = O que ela me disse foi que nem a Guerra do Santo Graal nem o contrato de Servo têm a ver com isso.<keywait>||Que só me empresta sua força porque quer me ajudar.
+SERVANT_FAV_0014_0052_00 = Você passou a entender melhor seu Servo!
+SERVANT_FAV_0014_0052_00_00 = Até parece! Você já tá careca de saber qual é o meu desejo! Ai, ai, <ruby=Mestre>meu amo</ruby>, que lerdeza pro amor! ♡
+SERVANT_FAV_0014_0052_00_01 = Meu desejo é um só. Quero ser a boa esposa mais feliz do mundo, só isso, <ruby=Mestre>meu amo</ruby>.
+SERVANT_FAV_0014_0052_00_02 = <color=BLUE><servant_rank></color> me dirige um olhar franco e um sorriso igualmente franco.<keywait>||... Tenho a impressão de que ela tem outros motivos, mas, no que disse agora, não parece haver mentira.<keywait>||Como quem jura por todos os deuses do céu e da terra, ela me disse, do fundo do coração, que vai se dedicar a <honorific m=este Mestre inexperiente f=esta Mestra inexperiente>.
+SERVANT_FAV_0014_0052_00_03 = Pois bem. A gente se desviou demais da conversa sobre comida, né? Na verdade, meus dedos já estão duros de frio e prestes a necrosar!
+SERVANT_FAV_0014_0052_00_04 = O papo da terceira rodada fica por aqui. Quando surgir outra chance, vamos conversar com calma, tá, <ruby=Mestre>meu amo</ruby>?
+SERVANT_MR_0005_0010 = Diminuiu o número de magos com quem cruzamos nos corredores. É uma luta para decidir o topo, mas isso me deixa um pouco triste.
+SERVANT_MR_0005_0011 = Quem tem bons Circuitos Mágicos pode agir como um “indivíduo especial” mesmo no mundo digital.
+SERVANT_MR_0005_0012 = O número de Mestres caiu de uma vez, né? Até os bonitões que eu andava conferindo em segredo sumiram num piscar de olhos. Que tristeza.
+SERVANT_MR_0005_0020 = Entre os Servos que caíram|sem que os conhecêssemos, devia haver|quem despertasse meu ímpeto de criar.
+SERVANT_MR_0005_0021 = <color=BLUE>Tohsaka Rin</color>, <color=BLUE>Rani</color> e <color=BLUE>Leo</color> são o exemplo disso. Seus corpos de Spiritrons reproduzem fielmente os corpos reais.
+SERVANT_MR_0005_0022 = Em compensação, os mais antipáticos ficaram todos. É como dizem: vaso ruim não quebra.
+SERVANT_MR_0005_0030 = Se isto fossem jogos esportivos, todos os Espíritos Heroicos se reuniriam num só lugar... É mesmo uma pena.
+SERVANT_MR_0005_0031 = Mas são justamente essas pessoas que mais facilmente viram espíritos malignos depois da morte.
+SERVANT_MR_0005_0032 = Bom, seja quem for, ninguém é páreo pra gente, então tudo bem!
+SERVANT_MR_0005_0040 = ... Umu. Quando esta luta terminar, vou mesmo realizar uns jogos com o meu nome.
+SERVANT_MR_0005_0041 = Talvez porque, mesmo que a alma e as memórias se queimem, só os bons Circuitos continuam vivos.
+SERVANT_MR_0005_0042 = Não tem por que a gente perder pra Mestres e Servos sem amor. A doutrina da heroína absoluta protege você, meu amo!
+SERVANT_MR_0005_0051 = Como resultado, eles se fundem à rede e começam a andar por conta própria.
+SERVANT_MR_0005_0060 = Mandarei construir um teatro próprio, palco de danças esplendorosas. E é claro que eu também me apresentarei.
+SERVANT_MR_0005_0070 = Maestro, é evidente que tu também participarás, não? Os trajes e as armas, faço eu. Farei de ti <honorific m=um guerreiro magnífico f=uma guerreira magnífica>!
 SERVANT_MR_0005_0071 =
-SERVANT_MR_0005_0081 =
-SERVANT_MR_0005_0081_00 =
+SERVANT_MR_0005_0081 = No corpo, o modelo preserva a personalidade do indivíduo, mas a aparência externa segue o código de vestimenta.
+SERVANT_MR_0005_0081_00 = Gente assim percebe o que não se vê, mas muitas vezes não tem força para repelir. É o que se costuma chamar de ímã de assombração.
 SERVANT_MR_0005_0081_01 =
-SERVANT_MR_0006_0010 =
-SERVANT_MR_0006_0011 =
-SERVANT_MR_0006_0012 =
-SERVANT_MR_0006_0020 =
-SERVANT_MR_0006_0022 =
+SERVANT_MR_0006_0010 = Hm? Já vamos partir para a batalha?
+SERVANT_MR_0006_0011 = Descansou bastante? Se a sua saúde está em ordem, vamos ao trabalho de rotina de sempre.
+SERVANT_MR_0006_0012 = Ué? Já vamos sair? Então vamos lá, uma dedetização rapidinha!
+SERVANT_MR_0006_0020 = Temos de enfrentar as meninas. Se descansaste bem, vamos.
+SERVANT_MR_0006_0022 = ... Não, eu não tava falando das adversárias! Era no sentido de dar fim nos insetinhos que ficam de olho comprido em você, <ruby=Mestre>meu amo</ruby>!

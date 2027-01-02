@@ -1,90 +1,90 @@
-SCENE_03_0730_0010 =
-SCENE_03_0730_0020 =
-SCENE_03_0730_0030 =
-SCENE_03_0730_0040 =
-SCENE_03_0730_0050 =
-SCENE_03_0740_0020 =
-SCENE_03_0740_0021 =
-SCENE_03_0740_0022 =
-SCENE_03_0740_0030 =
-SCENE_03_0740_0031 =
-SCENE_03_0740_0032 =
-SCENE_03_0740_0040 =
-SCENE_03_0740_0041 =
-SCENE_03_0740_0042 =
-SCENE_03_0740_0050 =
-SCENE_03_0740_0051 =
-SCENE_03_0740_0052 =
-SCENE_03_0740_0060 =
-SCENE_03_0740_0061 =
-SCENE_03_0740_0070 =
-SCENE_03_0740_0080 =
-SCENE_03_0740_0081 =
-SCENE_03_0740_0082 =
-SCENE_03_0740_0091 =
-SCENE_03_0750_0010 =
-SCENE_03_0750_0020 =
-SCENE_03_0750_0030 =
-SCENE_03_0750_0040 =
-SCENE_03_0750_0050 =
-SCENE_03_0750_0060 =
-SCENE_03_0750_0070 =
-SCENE_03_0750_0080 =
-SCENE_03_0750_0090 =
-SCENE_03_0750_0091 =
-SCENE_03_0750_0092 =
-SCENE_03_0750_0100 =
+SCENE_03_0730_0010 = Aaaaaaah!
+SCENE_03_0730_0020 = Uaaah! Me pegaram!
+SCENE_03_0730_0030 = Lá no fundo, na <ruby=parquinho>Arena</ruby>, <ruby=Alice>eu</ruby>
+SCENE_03_0730_0040 = espero um herói vir me salvar.
+SCENE_03_0730_0050 = Vem logo me salvar, tá, <honorific m=maninho f=maninha>?
+SCENE_03_0740_0020 = Basta de conversa!
+SCENE_03_0740_0021 = Desta vez, acabou!
+SCENE_03_0740_0022 = Pirralhinhas que brincam de coisa perigosa...
+SCENE_03_0740_0030 = Preparem-se, crianças!
+SCENE_03_0740_0031 = É bom se prepararem!
+SCENE_03_0740_0032 = ... merecem castigo!
+SCENE_03_0740_0040 = Aaaaah!!
+SCENE_03_0740_0041 = Heh.
+SCENE_03_0740_0042 = Como eu não sou nenhum ogro, não vou tirar a vida de ninguém num ataque-surpresa.
+SCENE_03_0740_0050 = Hmpf. Nem mesmo eu|abateria crianças num ataque-surpresa.
+SCENE_03_0740_0051 = Não tenho intenção de castigar vocês de verdade.
+SCENE_03_0740_0052 = Se aprenderam a lição, pensem um pouco no que fizeram e...
+SCENE_03_0740_0060 = Crianças, se aprenderam a lição, desfaçam já essa magia boba e...
+SCENE_03_0740_0061 = Por esta vez, vou deixar passar.
+SCENE_03_0740_0070 = Bu... Buáááááááá!!
+SCENE_03_0740_0080 = I-Isto é...
+SCENE_03_0740_0081 = O quê...?!
+SCENE_03_0740_0082 = Hã?! E-Ei, isso é...
+SCENE_03_0740_0091 = Agora, desfaçam já essa magia estranha e...
+SCENE_03_0750_0010 = Pobre e fofinho Pequeno Polegar,
+SCENE_03_0750_0020 = quanto trabalho até aqui chegar!
+SCENE_03_0750_0030 = Mas a aventura já chegou ao fim,
+SCENE_03_0750_0040 = pois logo, logo você vai sonhar.
+SCENE_03_0750_0050 = A cortina da noite desceu, enfim,
+SCENE_03_0750_0060 = e a sua cabeça, ploft, vai rolar.
+SCENE_03_0750_0070 = Agora... vou matar você, feito faz de conta!
+SCENE_03_0750_0080 = Vou fechar a página. Adeus!
+SCENE_03_0750_0090 = ... É verdade. Nada se completa sem o cair do pano.
+SCENE_03_0750_0091 = Perder a cabeça em brincadeira de criança não faz meu gosto.
+SCENE_03_0750_0092 = Se querem tanto assim uma cabeça,
+SCENE_03_0750_0100 = Maestro, com esse teu coração gentil,
 SCENE_03_0750_0101 =
-SCENE_03_0750_0102 =
-SCENE_03_0750_0110 =
-SCENE_03_0750_0111 =
-SCENE_03_0750_0112 =
-SCENE_03_0750_0120 =
-SCENE_03_0750_0121 =
-SCENE_03_0750_0122 =
-SCENE_03_0750_0130 =
-SCENE_03_0750_0131 =
-SCENE_03_0750_0132 =
-SCENE_03_0750_0140 =
-SCENE_03_0750_0141 =
-SCENE_03_0750_0142 =
-SCENE_03_0750_0151 =
-SCENE_03_0750_0152 =
-SCENE_03_0760_0010 =
-SCENE_03_0760_0020 =
-SCENE_03_0760_0030 =
-SCENE_03_0760_0040 =
-SCENE_03_0760_0050 =
-SCENE_03_0760_0070 =
-SCENE_03_0760_0080 =
-SCENE_03_0760_0100 =
-SCENE_03_0760_0110 =
-SCENE_03_0760_0120 =
-SCENE_03_0760_0130 =
-SCENE_03_0760_0140 =
-SCENE_03_0760_0150 =
-SCENE_03_0760_0160 =
-SCENE_03_0760_0170 =
-SCENE_03_0760_0180 =
-SCENE_03_0760_0190 =
-SCENE_03_0760_0200 =
-SCENE_03_0760_0210 =
-SCENE_03_0770_0010 =
-SCENE_03_0770_0020 =
-SCENE_03_0770_0030 =
-SCENE_03_0770_0040 =
-SCENE_03_0770_0050 =
-SCENE_03_0770_0060 =
-SCENE_03_0770_0070 =
-SCENE_03_0770_0080 =
-SCENE_03_0770_0090 =
-SCENE_03_0780_0010 =
-SCENE_03_0780_0020 =
-SCENE_03_0780_0030 =
-SCENE_03_0780_0110 =
-SCENE_03_0790_0010_00 =
-SCENE_03_0790_0020 =
-SCENE_03_0790_0030 =
-SCENE_03_9010_0010 =
-SCENE_03_9010_0020 =
-SCENE_03_9020_0020 =
+SCENE_03_0750_0102 = é só cortar uma das suas!
+SCENE_03_0750_0110 = deves sentir algo por estas crianças...
+SCENE_03_0750_0111 = Daqui em diante, é hora dos adultos.
+SCENE_03_0750_0112 = Afinal, tem duas iguaizinhas aí, lado a lado.
+SCENE_03_0750_0120 = Mas só há vida porque ela é efêmera e perece.
+SCENE_03_0750_0121 = Mostre a elas o que é uma luta de verdade
+SCENE_03_0750_0122 = E, se o meu amo também quiser,
+SCENE_03_0750_0130 = Com minhas próprias mãos, e com ainda mais brilho,
+SCENE_03_0750_0131 = e que, na realidade, tudo tem fim.
+SCENE_03_0750_0132 = eu corto as duas pra você!
+SCENE_03_0750_0140 = vou concluir esta obra de arte!
+SCENE_03_0750_0141 = É triste, mas...
+SCENE_03_0750_0142 = Agora, na cabeça do meu amo, é claro,
+SCENE_03_0750_0151 = ... nenhum sonho dura para sempre.
+SCENE_03_0750_0152 = não deixo ninguém encostar nem um dedo!
+SCENE_03_0760_0010 = Obrigada, <ruby=ALICE>eu</ruby>...
+SCENE_03_0760_0020 = Por ficar sempre comigo.
+SCENE_03_0760_0030 = Por ser minha amiga...
+SCENE_03_0760_0040 = E obrigada a você também, <honorific m=maninho f=maninha>...
+SCENE_03_0760_0050 = Por brincar <ruby=Alice>comigo</ruby>.
+SCENE_03_0760_0070 = Na verdade, eu queria brincar só mais um pouquinho, mas...
+SCENE_03_0760_0080 = ... Tchau, tchau.
+SCENE_03_0760_0100 = <ruby=ALICE>Eu</ruby> sou um sonho que <ruby=Alice>eu</ruby> estou sonhando.
+SCENE_03_0760_0110 = Sou <ruby=Alice>eu</ruby> dentro do espelho.
+SCENE_03_0760_0120 = Se <ruby=Alice>eu</ruby> sumir, <ruby=ALICE>eu</ruby> sumo também.
+SCENE_03_0760_0130 = Mesmo que me chamem na próxima Guerra do Santo Graal,
+SCENE_03_0760_0140 = <ruby=ALICE>eu</ruby> não vou ser a <ruby=ALICE>eu</ruby> de agora.
+SCENE_03_0760_0150 = ... <ruby=ALICE>Eu</ruby> sou sempre o sonho de alguém.
+SCENE_03_0760_0160 = A <ruby=eu>ALICE</ruby> de verdade, ninguém conhece.
+SCENE_03_0760_0170 = A <ruby=eu>ALICE</ruby> era feliz até sendo a <ruby=da Alice>minha</ruby> <ruby=eu>ALICE</ruby>, mas...
+SCENE_03_0760_0180 = Ué... Por que será que estou chorando?
+SCENE_03_0760_0190 = Mas eu já sei...
+SCENE_03_0760_0200 = ... que chorar não vai... me fazer virar de verdade...
+SCENE_03_0760_0210 = Como um enfeite de açúcar que se despedaça, só o som e o brilho restam por um instante, e <color=BLUE>Alice</color> desaparece.<keywait>||E então... o outro enfeite de açúcar também se dissolve na escuridão, como se fosse atrás de sua Mestra.<page>... Esta é a regra da Guerra do Santo Graal.<keywait>||Já passei por isso duas vezes, mas não queria aceitar que algo assim fosse natural. Porque, se for...<keywait>||... este sistema está distorcido desde a raiz.
+SCENE_03_0770_0010 = Esse coração...
+SCENE_03_0770_0020 = ... é meu!
+SCENE_03_0770_0030 = Gáe...
+SCENE_03_0770_0040 = ... Bolg!!
+SCENE_03_0770_0050 = Um troço perigoso desses tá confiscado!
+SCENE_03_0770_0060 = Respeito a sua determinação, mas...
+SCENE_03_0770_0070 = arrastar os aliados junto não tem graça nenhuma!
+SCENE_03_0770_0080 = Hehehe, demorei, né?
+SCENE_03_0770_0090 = Vocês merecem um agradecimento meu!
+SCENE_03_0780_0010 = Então, o resto é com você.
+SCENE_03_0780_0020 = Vê se assume mesmo a responsabilidade, hein?
+SCENE_03_0780_0030 = Um clarão intenso.<keywait>||O Servo da <color=BLUE>Tohsaka</color> só conteve a explosão por um breve instante.<keywait>||Sim. Para abrir uma brecha para a <color=BLUE>Tohsaka</color> e eu fugirmos, ele...
+SCENE_03_0780_0110 = Atrás do Servo da <color=BLUE>Tohsaka</color>, uma luz branca e violenta|engole o Coliseu escaldante.<keywait>||Será a saída forçada ou a explosão do coração preso à lança?|Por fim, com um impacto atrás do outro, minha consciência se afasta...
+SCENE_03_0790_0010_00 = O guerreiro sem razão se lança|diante daquela energia colossal...<keywait>||Parece proteger com o próprio corpo <color=BLUE>Rani</color>, sua Mestra.
+SCENE_03_0790_0020 = <growl>1564278</growl>
+SCENE_03_0790_0030 = ...
+SCENE_03_9010_0010 = ... Então, desta vez, quem vai brincar com a gente
+SCENE_03_9010_0020 = é você, <honorific m=maninho f=maninha>.
+SCENE_03_9020_0020 = Um aperto. Os cinco dedos da menina tocam a minha mão.<keywait>||O toque me traz à lembrança o fim das preliminares e os estudantes caídos no chão, já sem vida.<keywait>||Os dedos de <color=BLUE>Alice</color>, que tremem de leve... são frios como gelo.

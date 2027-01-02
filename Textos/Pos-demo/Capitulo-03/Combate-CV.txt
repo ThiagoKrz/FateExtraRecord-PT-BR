@@ -1,111 +1,111 @@
-CV_03_0001_0010 =
-CV_03_0001_0011 =
-CV_03_0001_0012 =
-CV_03_0001_0020 =
-CV_03_0001_0021 =
-CV_03_0001_0022 =
-CV_03_0001_0110 =
-CV_03_0001_0111 =
-CV_03_0001_0112 =
-CV_03_0001_0120 =
-CV_03_0001_0121 =
-CV_03_0001_0122 =
-CV_03_0001_0132 =
-CV_03_0001_0210 =
-CV_03_0001_0220 =
-CV_03_0002_0010 =
-CV_03_0002_0011 =
-CV_03_0002_0012 =
-CV_03_0002_0020 =
-CV_03_0002_0021 =
-CV_03_0002_0022 =
-CV_03_0002_0110 =
-CV_03_0002_0120 =
-CV_03_0002_0121 =
-CV_03_0002_0122 =
-CV_03_0002_0210 =
-CV_03_0002_0211 =
-CV_03_0002_0212 =
-CV_03_0002_0220 =
-CV_03_0011_0010 =
-CV_03_0011_0020 =
-CV_03_0011_0110 =
-CV_03_0011_0112 =
-CV_03_0011_0120 =
-CV_03_0011_0121 =
-CV_03_0011_0122 =
-CV_03_0011_0210 =
-CV_03_0011_0220 =
-CV_03_0012_0010 =
-CV_03_0012_0020 =
-CV_03_0012_0110 =
-CV_03_0012_0120 =
-CV_03_0012_0210 =
-CV_03_0012_0220 =
-CV_03_0012_0221 =
-CV_03_0012_0222 =
-CV_03_0021_0010 =
-CV_03_0021_0020 =
-CV_03_0021_0110 =
-CV_03_0021_0120 =
-CV_03_0021_0210 =
-CV_03_0021_0211 =
-CV_03_0021_0212 =
-CV_03_0021_0220 =
-CV_03_0022_0010 =
-CV_03_0022_0020 =
-CV_03_0022_0110 =
-CV_03_0022_0111 =
-CV_03_0022_0112 =
-CV_03_0022_0120 =
-CV_03_0022_0121 =
-CV_03_0022_0122 =
-CV_03_0022_0210 =
-CV_03_0022_0211 =
-CV_03_0022_0212 =
-CV_03_0022_0220 =
-CV_03_0022_0221 =
-CV_03_0022_0222 =
-CV_03_1000_0000 =
-CV_03_1000_0010 =
-CV_03_2000_0010 =
-CV_03_2000_0011 =
-CV_03_2000_0012 =
-CV_03_2000_0020 =
-CV_03_2002_0010 =
-CV_03_2002_0020 =
-CV_03_2002_0021 =
-CV_03_2002_0022 =
-CV_03_2003_0010 =
-CV_03_2003_0011 =
-CV_03_2003_0012 =
-CV_03_2003_0020 =
-CV_03_2003_0021 =
-CV_03_2003_0022 =
-CV_03_3001_0010 =
-CV_03_3001_0011 =
-CV_03_3001_0012 =
-CV_03_3001_0020 =
-CV_03_3001_0021 =
-CV_03_3001_0022 =
-CV_03_3002_0010 =
-CV_03_3002_0011 =
-CV_03_3002_0012 =
-CV_03_3002_0020 =
-CV_03_3002_0021 =
-CV_03_3002_0022 =
-CV_03_8000_0010 =
-CV_03_8000_0011 =
-CV_03_8000_0012 =
-CV_03_8000_0020 =
-CV_03_8000_0021 =
-CV_03_8000_0022 =
-CV_03_8100_0010 =
-CV_03_8100_0011 =
-CV_03_8100_0012 =
-CV_03_8100_0020 =
-CV_03_8100_0021 =
-CV_03_8100_0022 =
-CV_03_9000_0010 =
-CV_03_9000_0011 =
-CV_03_9000_0012 =
+CV_03_0001_0010 = Não me agrada repreender uma menina,|mas isto também é batalha. Prepara-te.
+CV_03_0001_0011 = Não gosto da ideia de lutar com uma criança, mas, sem vencer, não há futuro. Vamos, <honorific m=Mestre f=Mestra>.
+CV_03_0001_0012 = Lutar com criança não me anima nem um pouco, mas, já que a gente se cruzou aqui, o jeito é ir com tudo!
+CV_03_0001_0020 = Hihi... Será que você consegue, princesa de vermelho?
+CV_03_0001_0021 = Hihi... Será que você consegue, cavaleiro de vermelho?
+CV_03_0001_0022 = Hihi... Será que você consegue, dona Raposa felpudinha?
+CV_03_0001_0110 = Essa espada parece tão, tão pesada. Suas mãozinhas não ficam cansadas?
+CV_03_0001_0111 = Ei, ei, tio, você anda com alguma preocupação? É que a sua cabeça está toda branquinha...
+CV_03_0001_0112 = Como é a última luta, vou falar de uma vez: de Servo fofinho, já basta eu!
+CV_03_0001_0120 = Umu, pesa, sim! Mas é isso que a torna boa.|Prova à vontade o fio desta lâmina!
+CV_03_0001_0121 = Nem todo mundo de cabelo branco é velho. Também existe moço de cabelo branco. Entendido?
+CV_03_0001_0122 = Nossa.|Você estava se achando uma heroína fofinha?
+CV_03_0001_0132 = Psiu! Não pode falar isso, eu.
+CV_03_0001_0210 = Tique-taque, anda o grande relógio. Os ponteiros vão, os ponteiros voltam.
+CV_03_0001_0220 = Tempo, pare! Tempo, volte!|Pra brincadeira nunca, nunca acabar.
+CV_03_0002_0010 = Não a subestimemos por ser criança. Parece até uma <ruby=Caster>maga</ruby> experiente.
+CV_03_0002_0011 = Tanta energia mágica assim... Eu sabia que não era uma criança comum, mas...
+CV_03_0002_0012 = Grrr, <ruby=Casters>magos</ruby> dão medo mesmo, né? Bom, eu também sou do ramo.
+CV_03_0002_0020 = Mas não podemos perder aqui. Por ora, esquecerei o quanto ela é adorável!
+CV_03_0002_0021 = <honorific m=Mestre f=Mestra>, a luta pode se prolongar. Fique de olho também na vida que nos resta!
+CV_03_0002_0022 = <ruby=Mestre>Meu amo</ruby>, não dá pra perder pra uma colega de profissão. Nada de pegar leve, tá?
+CV_03_0002_0110 = Que divertido, <honorific m=maninho f=maninha>! Vamos brincar muito, muito mais!
+CV_03_0002_0120 = Quem dita o ritmo é a menina. Maestro, se continuar assim...!
+CV_03_0002_0121 = Quem dita o ritmo são as meninas. <honorific m=Mestre f=Mestra>, vamos dar um jeito de virar o jogo!
+CV_03_0002_0122 = Desse jeito, a gente vai ser engolido pelo ritmo da pirralhinha. <ruby=Mestre>Meu amo</ruby>, faça alguma coisa, por favor!
+CV_03_0002_0210 = Que menina mais assustadora. É preciso acabar já com esta brincadeira perigosa...!
+CV_03_0002_0211 = É energia mágica demais, e perigosa demais, para uma criança. Não dá para deixá-la à solta.
+CV_03_0002_0212 = Deixar uma pirralhinha perigosa dessas solta por aí... Alguém tem que reclamar com os pais dela!
+CV_03_0002_0220 = Não gosto quando você fala essas maldades.
+CV_03_0011_0010 = Ainda não acabou. Você tem um montão de brinquedos favoritos, não tem?
+CV_03_0011_0020 = Tenho! A gente ainda vai brincar muito, muito mais!
+CV_03_0011_0110 = Sua companhia é malvada, <honorific m=maninho f=maninha>. A Alice... não está se divertindo.
+CV_03_0011_0112 = Raposa é mesmo malvada. Vive enganando todo mundo!
+CV_03_0011_0120 = Hunf, nem por seres uma menina pegarei leve. Vou te ensinar como o mundo é duro!
+CV_03_0011_0121 = Malvado, sim, e com muito gosto. Não tenho o hábito de me divertir lutando.
+CV_03_0011_0122 = É, é, a raposa é sempre a vilã da história! Mas também existe raposa boazinha, viu?!
+CV_03_0011_0210 = Soldadinhos em forma de carta. Corpinhos fininhos, leves, tão leves.
+CV_03_0011_0220 = Mas são de muita, muita confiança. É que o capacete é grosso e pesado.
+CV_03_0012_0010 = <honorific m=Maninho f=Maninha>, será que já acabou?
+CV_03_0012_0020 = Tenho certeza que não. Vamos, vamos nos divertir?
+CV_03_0012_0110 = A sua mamãe, que matou você. O seu papai, que come você.
+CV_03_0012_0120 = Seus irmãozinhos, debaixo da mesa. Seus ossinhos, debaixo da pedra.
+CV_03_0012_0210 = O que foi? Você cansou? Não é divertido brincar comigo?
+CV_03_0012_0220 = Hum, armar tudo isto contra nós e, ainda assim, tratar como mera brincadeira...!
+CV_03_0012_0221 = Tsc, armar tudo isso contra nós e, ainda agora, levar na brincadeira...
+CV_03_0012_0222 = Grrr, aprontar esse estardalhaço todo e ainda levar na brincadeira...!
+CV_03_0021_0010 = Não me machuca. Eu não gosto de dor...
+CV_03_0021_0020 = Não faça maldade! Não encoste na Alice!
+CV_03_0021_0110 = <honorific m=Maninho f=Maninha>, você também vai fazer maldade comigo?|Que nem a mamãe, o papai e o doutor...
+CV_03_0021_0120 = Odeio adultos malvados. Tomara que... todo mundo morra.
+CV_03_0021_0210 = Este espetáculo também já está perto do fim. Tudo pronto para baixar o pano?
+CV_03_0021_0211 = Nenhuma noite dura para sempre. É hora de acordar do sonho.
+CV_03_0021_0212 = Foi um sonho tão passageiro. Mas... já tá na hora de levantar!
+CV_03_0021_0220 = Não, vai continuar pra sempre. Este pesadelo não acaba. Até a gente enjoar, não acaba!
+CV_03_0022_0010 = Hihi... Que divertido, né, eu?
+CV_03_0022_0020 = É, é maravilhoso. Vamos nos divertir muito, muito mais?
+CV_03_0022_0110 = Elas não sabem o que é cansaço... Bem, crianças são assim mesmo, mas...
+CV_03_0022_0111 = Tsc, será que a energia das crianças não acaba nunca...?
+CV_03_0022_0112 = Credo, será que o fôlego de criança é infinito...?
+CV_03_0022_0120 = Maestro, nós não somos crianças. Cuida do fôlego que nos resta...!
+CV_03_0022_0121 = <honorific m=Mestre f=Mestra>, é triste, mas nós somos adultos. Cuide também do fôlego que nos resta!
+CV_03_0022_0122 = Meu amo, o nosso fôlego tem limite. Na hora certa, uma recuperação, por favor!
+CV_03_0022_0210 = O que foi? Já cansou, princesinha levada?
+CV_03_0022_0211 = O que foi? O tio, que só tem trabalheira, também já está no fim?
+CV_03_0022_0212 = O que foi? A titia que se acha heroína também já está no fim?
+CV_03_0022_0220 = Ora, eu não sou princesa! Está na cara que sou uma valente espadachim!
+CV_03_0022_0221 = Heh, é verdade. O tio está cansado. Permitam-me encerrar por aqui...!
+CV_03_0022_0222 = Ahaha! Muito bem, vou esmagar até não sobrar nada!
+CV_03_1000_0000 = E assim termina esta história.
+CV_03_1000_0010 = Desculpa... eu...
+CV_03_2000_0010 = Ngh, isto passa de qualquer limite...! Como estamos agora, não somos páreo...!
+CV_03_2000_0011 = Este monstro é mais forte do que eu imaginava. Isto... para nós, agora...
+CV_03_2000_0012 = Uaaai! Esse grandalhão é um absurdo! Posso fugir com o rabo entre as pernas?!
+CV_03_2000_0020 = GROAAAAAAR!!
+CV_03_2002_0010 = Socorro, <honorific m=herói f=heroína>! Senão vão comer a <ruby=mim>Alice</ruby>!
+CV_03_2002_0020 = Ótimo! Isto, sim, é que é faz de conta! Bem ao meu gosto!
+CV_03_2002_0021 = Ora, ora. Mas que teatrinho...
+CV_03_2002_0022 = Pra faz de conta, é meio perigoso. Mas, já que a gente entrou nessa, vamos até o fim?
+CV_03_2003_0010 = Nas últimas, hein?
+CV_03_2003_0011 = Nas últimas, hein?
+CV_03_2003_0012 = Já, já vai cair, né?
+CV_03_2003_0020 = Mas é o leão ferido que mais se deve temer. Ainda pode acontecer de tudo.
+CV_03_2003_0021 = Mas, quanto mais fraca a fera, mais trabalho ela dá. Não baixe a guarda, <honorific m=Mestre f=Mestra>!
+CV_03_2003_0022 = Mas é a fera enfraquecida que é a mais perigosa. <ruby=Mestre>Meu amo</ruby>, nada de descuido!
+CV_03_3001_0010 = Será que ela também usou um Selo de Comando?!
+CV_03_3001_0011 = Tsc! Pelo visto, o outro lado também usou um Selo de Comando! Mas...
+CV_03_3001_0012 = Xiii, um Selo de Comando! Do lado de lá também vieram com tudo...!
+CV_03_3001_0020 = Não há outro jeito. Isto... só nos resta enfrentar!
+CV_03_3001_0021 = Nós também estamos cheios do poder do Selo de Comando. Vamos, <honorific m=Mestre f=Mestra>!
+CV_03_3001_0022 = Mas a gente também tá turbinado pelo Selo de Comando. Vamos acabar com isso, <ruby=Mestre>meu amo</ruby>!
+CV_03_3002_0010 = Aquela moça quer explodir a si mesma! Ela arde como um vulcão!
+CV_03_3002_0011 = Rani... Que calor descomunal.
+CV_03_3002_0012 = Mais que o Servo, o problema é a Rani-san, que tá queimando o próprio Núcleo Espiritual.
+CV_03_3002_0020 = Se aquilo explodir, todos os que estão aqui viram vapor...!
+CV_03_3002_0021 = Se aquilo for disparado, não há dúvida: todos nós vamos derreter e desaparecer...!
+CV_03_3002_0022 = Se aquilo explodir, todo mundo aqui vira vapor, é certeza!
+CV_03_8000_0010 = Pelo modo estranho como aquele corpo arde, o patife andou beliscando a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH, não foi?
+CV_03_8000_0011 = Pelo modo estranho como aquele corpo arde, parece que ele andou beliscando a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH.
+CV_03_8000_0012 = Aliás, por que será que aquele fininho tá pegando fogo?
+CV_03_8000_0020 = Que inimigo mais insolente! Vamos mostrar a ele como é grave o pecado de beliscar a comida alheia!
+CV_03_8000_0021 = Existe até carta de baralho gulosa. <honorific m=Mestre f=Mestra>, vamos recuperar a pimenta logo.
+CV_03_8000_0022 = Ah! Não vai me dizer que ele beliscou a <ruby=Hell>Pimenta Infernal</ruby> da SE.RA.PH?! Quanto será que isso arde?!
+CV_03_8100_0010 = Então a cauda que ele carrega é o maior objeto amaldiçoado desta Arena?
+CV_03_8100_0011 = Então a cauda daquele inimigo preto é a candidata a presente para a Rani.
+CV_03_8100_0012 = Aquele rabo bem pretinho é o objeto amaldiçoado que vai surpreender a Rani-san, né?
+CV_03_8100_0020 = Umu. Preta, sinistra e inquieta, é um belo objeto amaldiçoado. Vamos tomá-la agora mesmo!
+CV_03_8100_0021 = Objeto amaldiçoado não soa nada tranquilizador, mas... vamos pegá-lo de uma vez.
+CV_03_8100_0022 = Objeto amaldiçoado? Meu coração até dispara! ♡ Vamos pegar rapidinho!
+CV_03_9000_0010 = Que presença intimidadora! É mesmo digna de um Guardião do Portão. Pelo visto, não será fácil.
+CV_03_9000_0011 = Que presença intimidadora. É mesmo um Guardião do Portão. Pelo visto, não será fácil.
+CV_03_9000_0012 = Que presença intimidadora, hein? É mesmo um Guardião do Portão. Pelo visto, não vai ser fácil.

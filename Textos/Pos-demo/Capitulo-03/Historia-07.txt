@@ -1,376 +1,376 @@
-EVENT_03_07_03_0010 =
-EVENT_03_07_03_0020 =
-EVENT_03_07_03_0030 =
-EVENT_03_07_05_0010 =
-EVENT_03_07_07_0010 =
-EVENT_03_07_07_0020 =
-EVENT_03_07_07_0030 =
-EVENT_03_07_07_0040 =
-EVENT_03_07_07_0050 =
-EVENT_03_07_07_0060 =
-EVENT_03_07_07_0060_00 =
-EVENT_03_07_09_0010 =
-EVENT_03_07_09_0020 =
-EVENT_03_07_09_0030 =
-EVENT_03_07_10_0010 =
-EVENT_03_07_10_0020 =
-EVENT_03_07_10_0030 =
-EVENT_03_07_10_0040 =
-EVENT_03_07_10_0050 =
-EVENT_03_07_10_0060 =
-EVENT_03_07_10_0070 =
-EVENT_03_07_10_0080 =
-EVENT_03_07_10_0090 =
-EVENT_03_07_10_0100 =
-EVENT_03_07_10_0110 =
-EVENT_03_07_10_0120 =
-EVENT_03_07_10_0130 =
-EVENT_03_07_10_0140 =
-EVENT_03_07_11_0010 =
-EVENT_03_07_11_0020 =
-EVENT_03_07_11_0030 =
-EVENT_03_07_11_0040 =
-EVENT_03_07_11_0050 =
-EVENT_03_07_11_0060 =
-EVENT_03_07_11_0070 =
-EVENT_03_07_11_0080 =
-EVENT_03_07_11_0090 =
-EVENT_03_07_11_0100 =
-EVENT_03_07_11_0110 =
-EVENT_03_07_11_0120 =
-EVENT_03_07_12_0010 =
-EVENT_03_07_12_0020 =
-EVENT_03_07_12_0030 =
-EVENT_03_07_12_0040 =
-EVENT_03_07_12_0050 =
-EVENT_03_07_12_0060 =
-EVENT_03_07_12_0070 =
-EVENT_03_07_12_0080 =
-EVENT_03_07_12_0090 =
-EVENT_03_07_12_0100 =
-EVENT_03_07_12_0110 =
-EVENT_03_07_12_0120 =
-EVENT_03_07_13_0010 =
-EVENT_03_07_14_0010 =
-EVENT_03_07_14_0020 =
-EVENT_03_07_14_0030 =
-EVENT_03_07_14_0040 =
-EVENT_03_07_14_0050 =
-EVENT_03_07_14_0060 =
-EVENT_03_07_14_0070 =
-EVENT_03_07_14_0080 =
-EVENT_03_07_14_0090 =
-EVENT_03_07_14_0100 =
-EVENT_03_07_14_0100_00 =
-EVENT_03_07_14_0100_01 =
-EVENT_03_07_14_0100_02 =
-EVENT_03_07_14_0100_03 =
-EVENT_03_07_14_0110 =
-EVENT_03_07_14_0111 =
-EVENT_03_07_14_0112 =
-EVENT_03_07_14_0120 =
-EVENT_03_07_14_0120_00 =
-EVENT_03_07_14_0121 =
-EVENT_03_07_14_0122 =
-EVENT_03_07_14_0130 =
-EVENT_03_07_14_0140 =
-EVENT_03_07_14_0150 =
-EVENT_03_07_14_0160 =
-EVENT_03_07_15_0010 =
-EVENT_03_07_15_0020 =
-EVENT_03_07_15_0030 =
-EVENT_03_07_15_0040 =
-EVENT_03_07_15_0050 =
-EVENT_03_07_16_0010 =
-EVENT_03_07_16_0020 =
-EVENT_03_07_16_0030 =
-EVENT_03_07_16_0040 =
-EVENT_03_07_16_0050 =
-EVENT_03_07_17_0010 =
-EVENT_03_07_17_0020 =
-EVENT_03_07_17_0030 =
-EVENT_03_07_17_0040 =
-EVENT_03_07_17_0050 =
-EVENT_03_07_17_0060 =
-EVENT_03_07_17_0070 =
-EVENT_03_07_17_0080 =
-EVENT_03_07_18_0010 =
-EVENT_03_07_18_0020 =
-EVENT_03_07_18_0030 =
-EVENT_03_07_18_0040 =
-EVENT_03_07_18_0050 =
-EVENT_03_07_18_0060 =
-EVENT_03_07_18_0070 =
-EVENT_03_07_19_0010 =
-EVENT_03_07_19_0020 =
-EVENT_03_07_19_0030 =
-EVENT_03_07_20_0010 =
-EVENT_03_07_20_0020 =
-EVENT_03_07_20_0030 =
-EVENT_03_07_20_0040 =
-EVENT_03_07_20_0050 =
-EVENT_03_07_20_0060 =
-EVENT_03_07_21_0010 =
-EVENT_03_07_21_0011 =
-EVENT_03_07_21_0012 =
-EVENT_03_07_21_0020 =
-EVENT_03_07_21_0021 =
-EVENT_03_07_21_0022 =
-EVENT_03_07_24_0010 =
-EVENT_03_07_24_0011 =
-EVENT_03_07_24_0012 =
-EVENT_03_07_24_0020 =
-EVENT_03_07_24_0021 =
-EVENT_03_07_24_0022 =
-EVENT_03_07_24_0030 =
-EVENT_03_07_24_0031 =
-EVENT_03_07_24_0032 =
-EVENT_03_07_24_0040 =
-EVENT_03_07_24_0040_00 =
-EVENT_03_07_24_0040_01 =
-EVENT_03_07_24_0041 =
-EVENT_03_07_24_0041_00 =
-EVENT_03_07_24_0042 =
-EVENT_03_07_24_0042_00 =
-EVENT_03_07_24_0050_00 =
-EVENT_03_07_24_0050_01 =
-EVENT_03_07_28_0010 =
-EVENT_03_07_28_0020 =
-EVENT_03_07_28_0030 =
-EVENT_03_07_28_0040 =
-EVENT_03_07_28_0050 =
-EVENT_03_07_28_0060 =
-EVENT_03_07_28_0070 =
-EVENT_03_07_28_0080 =
-EVENT_03_07_28_0090 =
-EVENT_03_07_28_0100 =
-EVENT_03_07_28_0110 =
-EVENT_03_07_28_0120 =
-EVENT_03_07_28_0130 =
-EVENT_03_07_28_0140 =
-EVENT_03_07_28_0150 =
-EVENT_03_07_28_0160 =
-EVENT_03_07_28_0170 =
-EVENT_03_07_28_0180 =
-EVENT_03_07_28_0190 =
-EVENT_03_07_28_0200 =
-EVENT_03_07_29_0010 =
-EVENT_03_07_29_0010_00 =
-EVENT_03_07_30_0010 =
-EVENT_03_07_30_0030 =
-EVENT_03_07_31_0010 =
-EVENT_03_07_31_0020 =
-EVENT_03_07_31_0030 =
-EVENT_03_07_31_0040 =
-EVENT_03_07_31_0050 =
-EVENT_03_07_31_0060 =
-EVENT_03_07_31_0070 =
-EVENT_03_07_31_0090 =
-EVENT_03_07_32_0010 =
-EVENT_03_07_32_0020 =
-EVENT_03_07_32_0030 =
-EVENT_03_07_32_0040 =
-EVENT_03_07_32_0050 =
-EVENT_03_07_32_0060 =
-EVENT_03_07_33_0010 =
-EVENT_03_07_33_0020 =
-EVENT_03_07_33_0030 =
-EVENT_03_07_33_0040 =
-EVENT_03_07_33_0050 =
-EVENT_03_07_33_0060 =
-EVENT_03_07_33_0070 =
-EVENT_03_07_33_0080 =
-EVENT_03_07_33_0090 =
-EVENT_03_07_33_0100 =
-EVENT_03_07_33_0110 =
-EVENT_03_07_33_0120 =
-EVENT_03_07_33_0130 =
-EVENT_03_07_33_0140 =
-EVENT_03_07_33_0150 =
-EVENT_03_07_33_0160 =
-EVENT_03_07_33_0170 =
-EVENT_03_07_33_0180 =
-EVENT_03_07_33_0190 =
-EVENT_03_07_33_0200 =
-EVENT_03_07_33_0210 =
-EVENT_03_07_33_0220 =
-EVENT_03_07_33_0230 =
-EVENT_03_07_33_0240 =
-EVENT_03_07_33_0250 =
-EVENT_03_07_33_0260 =
-EVENT_03_07_33_0270 =
-EVENT_03_07_33_0280 =
-EVENT_03_07_33_0290 =
-EVENT_03_07_33_0300 =
-EVENT_03_07_33_0310 =
-EVENT_03_07_33_0320 =
-EVENT_03_07_33_0330 =
-EVENT_03_07_33_0340 =
-EVENT_03_07_33_0350 =
-EVENT_03_07_33_0360 =
-EVENT_03_07_33_0370 =
-EVENT_03_07_33_0380 =
-EVENT_03_07_33_0390 =
-EVENT_03_07_33_0400 =
-EVENT_03_07_33_0410 =
-EVENT_03_07_33_0410_00 =
-EVENT_03_07_33_0410_01 =
-EVENT_03_07_33_0410_02 =
-EVENT_03_07_33_0440 =
-EVENT_03_07_33_0450 =
-EVENT_03_07_33_0460 =
-EVENT_03_07_33_0470 =
-EVENT_03_07_33_0480 =
-EVENT_03_07_33_0490 =
-EVENT_03_07_33_0500 =
-EVENT_03_07_33_0510 =
-EVENT_03_07_33_0520 =
-EVENT_03_07_33_0530 =
-EVENT_03_07_33_0540 =
-EVENT_03_07_33_0550 =
-EVENT_03_07_33_0560 =
-EVENT_03_07_33_0570 =
-EVENT_03_07_33_0580 =
-EVENT_03_07_33_0590 =
-EVENT_03_07_33_0600 =
-EVENT_03_07_33_0610 =
-EVENT_03_07_33_0620 =
-EVENT_03_07_34_0010 =
-EVENT_03_07_34_0020 =
-EVENT_03_07_35_0010 =
-EVENT_03_07_35_0020 =
-EVENT_03_07_36_0010 =
-EVENT_03_07_36_0020 =
-EVENT_03_07_36_0030 =
-EVENT_03_07_36_0030_00 =
-EVENT_03_07_36_0030_01 =
-EVENT_03_07_36_0030_02 =
-EVENT_03_07_36_0030_03 =
-EVENT_03_07_36_0030_04 =
-EVENT_03_07_36_0030_05 =
-EVENT_03_07_36_0030_06 =
-EVENT_03_07_36_0030_07 =
-EVENT_03_07_36_0030_08 =
-EVENT_03_07_36_0030_09 =
-EVENT_03_07_36_0030_10 =
-EVENT_03_07_36_0030_11 =
-EVENT_03_07_36_0030_12 =
-EVENT_03_07_36_0030_13 =
-EVENT_03_07_36_0030_14 =
-EVENT_03_07_36_0030_15 =
-EVENT_03_07_36_0030_16 =
-EVENT_03_07_36_0030_17 =
-EVENT_03_07_36_0030_18 =
-EVENT_03_07_36_0030_19 =
-EVENT_03_07_36_0030_20 =
-EVENT_03_07_36_0030_21 =
-EVENT_03_07_36_0030_22 =
-EVENT_03_07_36_0030_23 =
-EVENT_03_07_36_0030_24 =
-EVENT_03_07_36_0030_25 =
-EVENT_03_07_36_0030_26 =
-EVENT_03_07_36_0030_27 =
-EVENT_03_07_36_0030_28 =
-EVENT_03_07_36_0030_29 =
-EVENT_03_07_36_0030_30 =
-EVENT_03_07_36_0030_31 =
-EVENT_03_07_36_0030_32 =
-EVENT_03_07_36_0030_33 =
-EVENT_03_07_36_0030_34 =
-EVENT_03_07_36_0030_35 =
-EVENT_03_07_36_0030_36 =
-EVENT_03_07_36_0030_37 =
-EVENT_03_07_36_0030_38 =
-EVENT_03_07_36_0030_39 =
-EVENT_03_07_36_0030_40 =
-EVENT_03_07_36_0030_41 =
-EVENT_03_07_36_0030_42 =
-EVENT_03_07_36_0030_43 =
-EVENT_03_07_36_0030_44 =
-EVENT_03_07_36_0030_45 =
-EVENT_03_07_36_0030_46 =
-EVENT_03_07_36_0030_47 =
-EVENT_03_07_36_0030_48 =
-EVENT_03_07_36_0030_49 =
-EVENT_03_07_36_0030_49_00 =
-EVENT_03_07_36_0030_50 =
-EVENT_03_07_36_0030_51 =
-EVENT_03_07_36_0030_52 =
-EVENT_03_07_36_0030_53 =
-EVENT_03_07_36_0030_54 =
-EVENT_03_07_36_0030_55 =
-EVENT_03_07_36_0030_56 =
-EVENT_03_07_36_0030_57 =
-EVENT_03_07_36_0030_58 =
-EVENT_03_07_36_0030_59 =
-EVENT_03_07_36_0030_60 =
-EVENT_03_07_36_0030_61 =
-EVENT_03_07_36_0030_62 =
-EVENT_03_07_36_0030_63 =
-EVENT_03_07_36_0030_64 =
-EVENT_03_07_36_0030_65 =
-EVENT_03_07_36_0030_66 =
-EVENT_03_07_36_0030_67 =
-EVENT_03_07_36_0030_68 =
-EVENT_03_07_36_0030_69 =
-EVENT_03_07_36_0030_70 =
-EVENT_03_07_36_0030_71 =
-EVENT_03_07_36_0030_72 =
-EVENT_03_07_36_0030_73 =
-EVENT_03_07_36_0030_74 =
-EVENT_03_07_36_0030_75 =
-EVENT_03_07_36_0030_76 =
-EVENT_03_07_37_0010 =
-EVENT_03_07_37_0020 =
-EVENT_03_07_37_0030 =
-EVENT_03_07_37_0030_00 =
-EVENT_03_07_37_0040 =
-EVENT_03_07_37_0041 =
-EVENT_03_07_37_0042 =
-EVENT_03_07_37_0050 =
-EVENT_03_07_37_0060 =
-EVENT_03_07_37_0061 =
-EVENT_03_07_37_0061_00 =
-EVENT_03_07_37_0062 =
-EVENT_03_07_37_0062_00 =
-EVENT_03_07_37_0062_01 =
-EVENT_03_07_37_0062_02 =
-EVENT_03_07_37_0070 =
+EVENT_03_07_03_0010 = Que bom que veio, jovem combatente.|Estava ansiando por este fatídico momento?
+EVENT_03_07_03_0020 = Uma só porta. Uma só dupla voltará a esta igreja.|Se já firmou sua decisão, abrirei a porta do Coliseu.
+EVENT_03_07_03_0030 = Ir para o Coliseu.<Voice=SC_PLYR_EVENT_03_07_03_0030_A>|Vou me preparar mais um pouco.<Voice=SC_PLYR_EVENT_03_07_03_0030_B>
+EVENT_03_07_05_0010 = Hum... Que assim seja. Esperarei aqui.|Volte quando tiver terminado os preparativos.
+EVENT_03_07_07_0010 = Sim. Já tem em mãos as chaves do Coliseu.|Tem, portanto, o direito de disputar a Batalha Decisiva.
+EVENT_03_07_07_0020 = Pois bem, quem você vai enfrentar é...
+EVENT_03_07_07_0030 = Como você demorou, <honorific m=maninho f=maninha>!|<color=RED><ruby=A gente>ALICE</ruby></color> estava esperando você, viu?
+EVENT_03_07_07_0040 = Mas você veio direitinho.|Hoje vamos brincar até não poder mais!
+EVENT_03_07_07_0050 = Sigam em frente, os dois Mestres,|e também seus Servos.
+EVENT_03_07_07_0060 = Chegou a hora da Batalha Decisiva. Que seja abençoado o futuro que aqui se decide.|E que haja piedade para quem aqui encontrar seu fim.
+EVENT_03_07_07_0060_00 = Agora, podem se matar à vontade.
+EVENT_03_07_09_0010 = Ei, ei, do que a gente vai brincar hoje?
+EVENT_03_07_09_0020 = Acho que de esconde-esconde...|Ou de pega-pega?|Ou será que de casinha?
+EVENT_03_07_09_0030 = Esconde-esconde é melhor.<Voice=SC_PLYR_EVENT_03_07_09_0030_A>|Pega-pega é melhor.<Voice=SC_PLYR_EVENT_03_07_09_0030_B>|Casinha é melhor.<Voice=SC_PLYR_EVENT_03_07_09_0030_C>
+EVENT_03_07_10_0010 = <color=BLUE><ruby=Alice>Eu</ruby></color> prefiro casinha.|Com papai e mamãe, é mais divertido.
+EVENT_03_07_10_0020 = Então <color=RED><ruby=ALICE>eu</ruby></color> sou o papai|e <color=BLUE><ruby=Alice>eu</ruby></color> sou a mamãe.
+EVENT_03_07_10_0030 = É. <color=BLUE><ruby=Alice>Eu</ruby></color> sou a mamãe|e <color=RED><ruby=ALICE>eu</ruby></color> sou o papai.|E <honorific m=o maninho f=a maninha>?
+EVENT_03_07_10_0040 = <honorific m=O maninho f=A maninha> é...|<honorific m=o malvado f=a malvada>, quem sabe?
+EVENT_03_07_10_0050 = <honorific m=O malvado f=A malvada>?
+EVENT_03_07_10_0060 = É, <honorific m=o malvado f=a malvada>. Acho que só vem atrapalhar.
+EVENT_03_07_10_0070 = <color=BLUE><ruby=Alice>Eu</ruby></color> e <color=RED><ruby=ALICE>eu</ruby></color>|vivemos tão felizes juntas...|e <honorific m=o maninho f=a maninha> vem atrapalhar?
+EVENT_03_07_10_0080 = É, com certeza. Vai se meter no meio,|vai atrapalhar|e vai estragar tudinho.
+EVENT_03_07_10_0090 = Não quero que ninguém atrapalhe.|Não quero que a felicidade acabe.|O que a gente faz...?
+EVENT_03_07_10_0100 = “Cortem a cabeça dos malvados!”|Era o que a Rainha dizia.
+EVENT_03_07_10_0110 = ... Cortar a cabeça...|não é perigoso?
+EVENT_03_07_10_0120 = Não tem perigo, não.|É só faz de conta.
+EVENT_03_07_10_0130 = Ah, é! Se é faz de conta,|pode cortar a cabeça que não tem problema, né?
+EVENT_03_07_10_0140 = É! E, se não der certo,|a gente ainda pode brincar de médico.
+EVENT_03_07_11_0010 = <color=BLUE><ruby=Alice>Eu</ruby></color> prefiro esconde-esconde.|Se eu me esconder, ninguém me acha.
+EVENT_03_07_11_0020 = Nem <honorific m=o maninho f=a maninha>?
+EVENT_03_07_11_0030 = É.|Nem <honorific m=o maninho f=a maninha>.
+EVENT_03_07_11_0040 = É mesmo. <color=RED><ruby=ALICE>Nós</ruby></color> somos boas|em não ser vistas por ninguém.
+EVENT_03_07_11_0050 = <honorific m=O maninho f=A maninha> olha pra lá, olha pra cá,|procura, procura e não acha.
+EVENT_03_07_11_0060 = E, enquanto procura,|a gente corta a cabeça <honorific m=dele f=dela>.
+EVENT_03_07_11_0070 = ... Corta?
+EVENT_03_07_11_0080 = Corta. Quem perde o jogo fica sem cabeça.|É a regra do <ruby=Wonderland>País das Maravilhas</ruby>.
+EVENT_03_07_11_0090 = Mas...|aí a gente não está mais escondida, está?
+EVENT_03_07_11_0100 = É que, se ninguém nunca acha,|a gente fica muito sozinha.
+EVENT_03_07_11_0110 = ... É.|É verdade. Fica muito sozinha.
+EVENT_03_07_11_0120 = Então <honorific m=o maninho f=a maninha>,|que não consegue achar a gente,|a gente vai derrotar, tá?
+EVENT_03_07_12_0010 = <color=BLUE><ruby=Alice>Eu</ruby></color> prefiro pega-pega.|Vou correr atrás <honorific m=do maninho f=da maninha>.
+EVENT_03_07_12_0020 = É. Quando alguém foge, dá vontade de correr atrás.|Que nem coelho.
+EVENT_03_07_12_0030 = Se me deixarem pra trás, eu fico sozinha.
+EVENT_03_07_12_0040 = Pra não deixar fugir,|tem que correr muito, muito.
+EVENT_03_07_12_0050 = <color=BLUE><ruby=Alice>Eu</ruby></color> adoro correr.
+EVENT_03_07_12_0060 = <color=BLUE><ruby=Alice>Eu</ruby></color> passei tanto, tanto tempo|sem poder correr, né?
+EVENT_03_07_12_0070 = Correr é divertido, mas...|será que eu pego <honorific m=o maninho f=a maninha>?
+EVENT_03_07_12_0080 = Pega, sim.|E aí a gente corta a cabeça <honorific m=dele f=dela>.
+EVENT_03_07_12_0090 = Hã?|Cortar a cabeça não dá medo?
+EVENT_03_07_12_0100 = Mas quem pega é o monstro.|A Rainha e os monstros|têm que dar muito, muito medo.
+EVENT_03_07_12_0110 = Hum... Então <honorific m=o maninho f=a maninha>|tem que ficar com bastante medo?
+EVENT_03_07_12_0120 = É. Com tanto medo, mas tanto medo,|que as lágrimas formem um lago.
+EVENT_03_07_13_0010 = Poupem a minha cabeça.<Voice=SC_PLYR_EVENT_03_07_13_0010_A>|... Que tal outra brincadeira?<Voice=SC_PLYR_EVENT_03_07_13_0010_B>|Quero falar de algo mais divertido.<Voice=SC_PLYR_EVENT_03_07_13_0010_C>
+EVENT_03_07_14_0010 = Não atrapalha.|A gente não está falando com você, <honorific m=maninho f=maninha>.
+EVENT_03_07_14_0020 = ... É, tem razão.|Mas <color=BLUE><ruby=Alice>eu</ruby></color> também queria|conversar com <honorific m=o maninho f=a maninha>.
+EVENT_03_07_14_0030 = Nada disso.|<color=BLUE><ruby=Alice>Eu</ruby></color> só converso <color=RED><ruby=ALICE>comigo</ruby></color>.
+EVENT_03_07_14_0040 = Coitadinha <color=BLUE><ruby=Alice>de mim</ruby></color>.|Eu tinha achado que era igual.|Que era uma pessoa igualzinha.
+EVENT_03_07_14_0050 = É. <color=BLUE><ruby=Alice>Eu</ruby></color> achei que, conhecendo <honorific m=o maninho f=a maninha>,|finalmente, finalmente|ia deixar de ser sozinha.
+EVENT_03_07_14_0060 = Mas, se não olha pra <color=BLUE><ruby=Alice>mim</ruby></color>,|a gente não precisa <honorific m=do maninho f=da maninha>, precisa?
+EVENT_03_07_14_0070 = <color=BLUE><ruby=Alice>Eu</ruby></color> só preciso <color=RED><ruby=ALICE>de mim</ruby></color>.|Porque <color=RED><ruby=ALICE>eu</ruby></color> sou a <color=RED><ruby=ALICE>eu</ruby></color> só <color=BLUE><ruby=Alice>minha</ruby></color>.
+EVENT_03_07_14_0080 = Ah, é...|<honorific m=O maninho f=A maninha> não é a <color=RED><ruby=ALICE>eu</ruby></color>|só <color=BLUE><ruby=Alice>minha</ruby></color>, né?
+EVENT_03_07_14_0090 = Então... <honorific m=o maninho f=a maninha>...
+EVENT_03_07_14_0100 = Não serve mais.|Agora só atrapalha.
+EVENT_03_07_14_0100_00 = ... Ah, é...
+EVENT_03_07_14_0100_01 = Se for assim,|<color=BLUE><ruby=Alice>eu</ruby></color> fico um pouquinho triste.
+EVENT_03_07_14_0100_02 = Está tudo bem, <color=BLUE><ruby=Alice>eu</ruby></color>.|<color=BLUE><ruby=Alice>Eu</ruby></color> não tenho <color=RED><ruby=ALICE>a mim</ruby></color>?|<color=RED><ruby=ALICE>Eu</ruby></color> vou ficar junto pra sempre.
+EVENT_03_07_14_0100_03 = ... É.|Obrigada, <color=RED><ruby=ALICE>eu</ruby></color>.
+EVENT_03_07_14_0110 = Hum. Aquela <ruby=Mestra>menina de azul</ruby>|parece um pouco diferente do que era até agora.
+EVENT_03_07_14_0111 = Aquela <ruby=Mestra>menina de azul</ruby>|parece um pouco diferente do que era até agora.
+EVENT_03_07_14_0112 = Aquela <ruby=Mestra>menina de azul</ruby>|tá um pouco diferente do que era até agora, não acha?
+EVENT_03_07_14_0120 = Se a pequena começa a perceber|que isto não passa de um delírio dela mesma...|é um tanto digna de pena.
+EVENT_03_07_14_0120_00 = Não entendo direito o que os adultos dizem.|<color=BLUE><ruby=Alice>Eu</ruby></color> ainda vou brincar muito <color=RED><ruby=ALICE>comigo</ruby></color>, não vou?|Pra sempre, sempre, eternamente.
+EVENT_03_07_14_0121 = Talvez ela esteja começando a perceber|a situação em que se encontra.
+EVENT_03_07_14_0122 = Quem sabe...|ela tá começando a perceber|a situação em que se encontra.
+EVENT_03_07_14_0130 = ... É...|Mas tenho que brincar com <honorific m=o maninho f=a maninha> também.|Porque acho que <honorific m=ele f=ela> também se sente <honorific m=sozinho f=sozinha>.
+EVENT_03_07_14_0140 = Que boazinha, <color=BLUE><ruby=Alice>eu</ruby></color>.|Então <color=RED><ruby=ALICE>eu</ruby></color> brinco também.
+EVENT_03_07_14_0150 = <honorific m=Maninho f=Maninha>, não fica mais <honorific m=bravo f=brava>, tá?|Agora a gente vai brincar muito!
+EVENT_03_07_14_0160 = Não vou brincar com vocês.<Voice=SC_PLYR_EVENT_03_07_14_0160_A>|... Entende o que esta luta significa?<Voice=SC_PLYR_EVENT_03_07_14_0160_B>|Faz tudo o que a menina de preto manda?<Voice=SC_PLYR_EVENT_03_07_14_0160_C>|Não quero sentir dor.<Voice=SC_PLYR_EVENT_03_07_14_0160_D>
+EVENT_03_07_15_0010 = Hã...?|Não fala uma maldade dessas, <honorific m=maninho f=maninha>.
+EVENT_03_07_15_0020 = <honorific m=Maninho f=Maninha>, você está <honorific m=bravo f=brava>?|Por que será?|Será que cheirou pimenta?
+EVENT_03_07_15_0030 = Então pimenta deixa a gente com raiva.|E o que será que deixa a gente alegre?
+EVENT_03_07_15_0040 = Com certeza é açúcar.|<color=RED><ruby=ALICE>Nós</ruby></color> vamos lamber açúcar|e brincar bem alegres.
+EVENT_03_07_15_0050 = É. <color=BLUE><ruby=Alice>Eu</ruby></color> vou brincar muito <color=RED><ruby=ALICE>comigo</ruby></color>.|Vou brincar pra sempre.|Que alegria, que felicidade!
+EVENT_03_07_16_0010 = Lutar? A gente não faz isso.|<color=BLUE><ruby=Alice>Eu</ruby></color> só estou brincando.
+EVENT_03_07_16_0020 = Brincar com a <color=BLUE><ruby=Alice>amiguinha</ruby></color>...|Que alegria, que felicidade!
+EVENT_03_07_16_0030 = <color=BLUE><ruby=Alice>Eu</ruby></color> brincar <color=RED><ruby=ALICE>comigo</ruby></color>...|Que alegria, que felicidade!
+EVENT_03_07_16_0040 = <honorific m=O maninho f=A maninha> não é <honorific m=amiguinho f=amiguinha>,|mas hoje é especial.|Vem ficar alegre com a gente, tá?
+EVENT_03_07_16_0050 = Vem ficar feliz com a gente, tá?
+EVENT_03_07_17_0010 = Ela manda? Por quê?|Não é nada disso.|<color=BLUE>Alice</color> só está brincando com <color=RED>ALICE</color>.
+EVENT_03_07_17_0020 = É mesmo.|<color=RED>ALICE</color> é amiguinha da <color=BLUE>Alice</color>.
+EVENT_03_07_17_0030 = Mas e <honorific m=o maninho f=a maninha>? Será que é?
+EVENT_03_07_17_0040 = <honorific m=O maninho f=A maninha> não é <honorific m=amiguinho f=amiguinha>?
+EVENT_03_07_17_0050 = Se <honorific m=o maninho f=a maninha> fizer maldade,|talvez não possa mais ser <honorific m=amiguinho f=amiguinha>.
+EVENT_03_07_17_0060 = Mas <color=BLUE><ruby=Alice>eu</ruby></color> vou brincar com <honorific m=o maninho f=a maninha>.|Mamãe e papai sempre diziam|pra se dar bem com todo mundo.
+EVENT_03_07_17_0070 = Que menina boazinha, <color=BLUE><ruby=Alice>eu</ruby></color>.|Criança gentil com certeza vai ser feliz.|Vai ficar alegre.
+EVENT_03_07_17_0080 = É.|Por isso, <honorific m=maninho f=maninha>, vem ficar feliz|e alegre com a gente, tá?
+EVENT_03_07_18_0010 = Não quer sentir dor?|É, <color=BLUE><ruby=Alice>eu</ruby></color> também não quero.
+EVENT_03_07_18_0020 = É, ninguém quer, né?|Dor e solidão... <color=BLUE><ruby=Alice>eu</ruby></color> sempre,|sempre odiei, não foi?
+EVENT_03_07_18_0030 = Foi. Mas eu esqueci como é a dor.|Porque já faz tanto, tanto tempo.
+EVENT_03_07_18_0040 = Por isso, o que é que faz doer,|o que é sentir dor...|<color=BLUE><ruby=Alice>eu</ruby></color> já não sei direito.
+EVENT_03_07_18_0050 = <honorific m=Maninho f=Maninha>, você entende, né?|Como é não entender.
+EVENT_03_07_18_0060 = É, com certeza entende.|<honorific m=O maninho f=A maninha> é <honorific m=bonzinho f=boazinha> <color=BLUE><ruby=Alice>comigo</ruby></color>.
+EVENT_03_07_18_0070 = É. Por isso, mesmo não sendo a <color=RED><ruby=ALICE>eu</ruby></color> só <color=BLUE><ruby=Alice>minha</ruby></color>,|acho que dá pra brincar e se divertir com <honorific m=o maninho f=a maninha>,|só um pouquinho.
+EVENT_03_07_19_0010 = Clanc! Com um ruído metálico, o elevador para.<keywait>||Logo depois, uma leve vibração anuncia a chegada ao campo de batalha.
+EVENT_03_07_19_0020 = Que bom que a gente chegou!|Achei que ia sair voando|até o outro lado da Lua!
+EVENT_03_07_19_0030 = Então tá, <honorific m=maninho f=maninha>.|Vê se não acaba rápido demais.
+EVENT_03_07_20_0010 = Obrigada, <honorific m=maninho f=maninha>.|<color=BLUE><ruby=Alice>Eu</ruby></color> me diverti muito|brincando com você.
+EVENT_03_07_20_0020 = Sim, foi mais divertido do que com qualquer outra pessoa.|Obrigada. <color=RED><ruby=ALICE>Eu</ruby></color> também estou feliz.
+EVENT_03_07_20_0030 = Na verdade, eu queria|brincar mais, mas...
+EVENT_03_07_20_0040 = Esta festa do chá acabou.|É uma pena, mas é hora do adeus.|Agora é só brincar <color=RED><ruby=ALICE>comigo</ruby></color>.
+EVENT_03_07_20_0050 = Nessas horas...|como é mesmo que a gente fala?
+EVENT_03_07_20_0060 = Esqueceu?|A gente fala assim...!
+EVENT_03_07_21_0010 = Isso foi... um relógio?|Sinto uma presença nada comum...
+EVENT_03_07_21_0011 = Isso foi... um relógio?|Mas senti uma energia mágica assustadora...
+EVENT_03_07_21_0012 = Isso foi... um relógio, né?|Tô com um péssimo pressentimento.
+EVENT_03_07_21_0020 = Enfrentamos um Servo <color=BLUE>Caster</color>.|Virá com todo tipo de artimanha.|Descubramos os truques no meio da luta!
+EVENT_03_07_21_0021 = Estamos contra um Servo da classe <color=BLUE>Caster</color>.|Não há como saber que truque virá.|Tome muito cuidado, <honorific m=Mestre f=Mestra>!
+EVENT_03_07_21_0022 = É a classe <color=BLUE>Caster</color>, especialista em artimanhas.|Não dá pra saber que truque vem por aí.|Cuidado, <ruby=Mestre>meu amo</ruby>!
+EVENT_03_07_24_0010 = Isto é...|O tempo voltou atrás?
+EVENT_03_07_24_0011 = Isto é...|O tempo... voltou atrás?
+EVENT_03_07_24_0012 = Isso é...! O tempo voltou?!|Querer enganar logo uma raposa...|Que audácia, hein?
+EVENT_03_07_24_0020 = Ora!|As feridas da pequena também desapareceram.|Umu. Que truque interessante!
+EVENT_03_07_24_0021 = Os ferimentos que causamos|também sumiram por completo.|... É uma Habilidade do nível de um Fantasma Nobre.
+EVENT_03_07_24_0022 = Os machucados da pirralhinha também sumiram todos.|Francamente! Por isso que não dá|pra confiar em <ruby=Casters>magos</ruby>!
+EVENT_03_07_24_0030 = Mas, agora, é um enorme estorvo.|Parece uma <color=RED>ilusão</color> avançada.|Ainda assim, deve haver um meio de quebrá-la.
+EVENT_03_07_24_0031 = Mas, por mais avançada que seja a <color=RED>ilusão</color>,|não passa de uma ilusão.|Tem de haver um jeito de desfazê-la...
+EVENT_03_07_24_0032 = Mas, por mais avançada que seja essa <color=RED>ilusão</color>,|ela não passa de uma ilusão.|Deve ter um jeito de desfazer...
+EVENT_03_07_24_0040 = Maestro, atacar às cegas não resolverá nada.|Primeiro, pensa em um plano|para quebrar a ilusão!
+EVENT_03_07_24_0040_00 = Ei, dói, <honorific m=maninho f=maninha>.|Estou sofrendo, <honorific m=maninho f=maninha>.
+EVENT_03_07_24_0040_01 = Mas isto também é um sonho dentro da bolha.|É só uma coisa de sonho,|então com certeza vai ficar tudo bem...
+EVENT_03_07_24_0041 = <honorific m=Mestre f=Mestra>, repetir os ataques|não parece adiantar.|Primeiro, pense em um plano para quebrar a ilusão!
+EVENT_03_07_24_0041_00 = Já é hora de acordar.|Se isto é um sonho, uma hora é preciso despertar.|... Vamos, <honorific m=Mestre f=Mestra>.
+EVENT_03_07_24_0042 = <ruby=Mestre>Meu amo</ruby>, atacar às cegas não vai resolver nada.|Primeiro vamos achar um jeito|de quebrar essa ilusão!
+EVENT_03_07_24_0042_00 = Dá pena acordar à força uma criança que sonha,|mas isso também é dever de adulto.|Coração de pedra e vamos lá, <ruby=Mestre>meu amo</ruby>!
+EVENT_03_07_24_0050_00 = <color=BLUE><ruby=Alice>Meu</ruby></color> sonho nunca, nunca vai acabar.|Porque <color=RED><ruby=ALICE>eu</ruby></color> nunca vou deixar...!
+EVENT_03_07_24_0050_01 = Assim como toda noite amanhece,|de todo sonho se desperta. Maestro, é hora|de baixar o pano deste espetáculo.
+EVENT_03_07_28_0010 = Ué...|A gente está sumindo...?
+EVENT_03_07_28_0020 = Ah, é...|Então... acabou, né?
+EVENT_03_07_28_0030 = ... Por quê?
+EVENT_03_07_28_0040 = A <color=RED><ruby=ALICE>serva</ruby></color> segura com força a mão da <color=BLUE><ruby=Alice>mestra</ruby></color>, que começa a desaparecer.<keywait>||Segura e solta um lamento de partir o coração.
+EVENT_03_07_28_0050 = <color=BLUE><ruby=Alice>Eu</ruby></color> sempre fui sozinha.|Ninguém olhava pra mim. Eu não tinha um lugar.|Era tão triste. Sempre, sempre.
+EVENT_03_07_28_0060 = Finalmente eu tinha achado|uma <color=RED><ruby=ALICE>amiguinha</ruby></color> só <color=BLUE><ruby=Alice>minha</ruby></color>.|Um lugar. A felicidade.
+EVENT_03_07_28_0070 = Era só isso que eu queria.|Ficar assim pra sempre, sempre.|Era só isso que eu queria.
+EVENT_03_07_28_0080 = Por que acaba?|Por que não dá pra guardar nem uma felicidade|tão pequenininha?
+EVENT_03_07_28_0090 = Por quê...?
+EVENT_03_07_28_0100 = Tudo bem... Já chega.
+EVENT_03_07_28_0110 = <color=BLUE><ruby=Alice>Eu</ruby></color>... acho que já sabia...|Que tudo, tudo ia sumir.
+EVENT_03_07_28_0120 = Porque... eu não lembro direito, mas|<color=BLUE><ruby=Alice>eu</ruby></color> já devo ter morrido...|Meu corpo não está mais naquele hospital.
+EVENT_03_07_28_0130 = <color=BLUE><ruby=Alice>Eu</ruby></color>, esta aqui, sou só uma casca vazia.|... Desde o começo, não tinha nada.
+EVENT_03_07_28_0140 = Não, foi muito, muito antes...|Desde quando eu estava naquele hospital,|<color=BLUE><ruby=Alice>eu</ruby></color> já não tinha nada...
+EVENT_03_07_28_0150 = Ninguém olhava pra mim.|Eu estava sozinha.|E doía, e dava medo.
+EVENT_03_07_28_0160 = Pesquisa, experimento, estudo.|Eu era sempre só uma coisa|que servia pra isso.
+EVENT_03_07_28_0170 = Vim pra este mundo mágico, e continuou igual...|Eu sozinha, sempre triste.
+EVENT_03_07_28_0180 = Por isso, eu sabia.|A minha amiguinha... o meu lugar...|Tudo ia sumir logo, logo...
+EVENT_03_07_28_0190 = Mas...|ei, <honorific m=maninho f=maninha>.|Você olhou pra <color=BLUE><ruby=Alice>mim</ruby></color>?
+EVENT_03_07_28_0200 = Olhei.<Voice=SC_PLYR_EVENT_03_07_28_0200_A>|Não olhei.<Voice=SC_PLYR_EVENT_03_07_28_0200_B>
+EVENT_03_07_29_0010 = Eu sabia...|Achava mesmo que <honorific m=o maninho f=a maninha>|ia olhar pra mim.
+EVENT_03_07_29_0010_00 = Porque você é igual <color=BLUE><ruby=Alice>a mim</ruby></color>, <honorific m=maninho f=maninha>.|Com certeza ia entender|o que <color=BLUE><ruby=Alice>eu</ruby></color> sinto.
+EVENT_03_07_30_0010 = É... né?|<honorific m=O maninho f=A maninha> parece tanto <color=BLUE><ruby=Alice>comigo</ruby></color>|que eu pensei... quem sabe...
+EVENT_03_07_30_0030 = No fim... <honorific m=o maninho f=a maninha> não era|a <color=RED><ruby=ALICE>amiguinha</ruby></color> só <color=BLUE><ruby=Alice>minha</ruby></color>, né...?
+EVENT_03_07_31_0010 = Desde o instante em que o Selo de Comando do meu braço se estilhaçou,|sinto as forças se esvaírem aos poucos.<keywait>||Não. Não é só a força. É algo mais fundo.|Minha própria existência vai se perdendo, desaparecendo.
+EVENT_03_07_31_0020 = Foi divertido brincar com você, <honorific m=maninho f=maninha>.|... Queria brincar de novo.
+EVENT_03_07_31_0030 = É... Mas não pode. Parece que só dá pra brincar|uma vez com cada pessoa.|A gente tem que ir pra próxima casa do tabuleiro.
+EVENT_03_07_31_0040 = Ah, é...? Mas... tudo bem.|Se <color=BLUE><ruby=Alice>eu</ruby></color> estiver junto <color=RED><ruby=ALICE>comigo</ruby></color>,|o resto tanto faz.
+EVENT_03_07_31_0050 = Se <color=RED><ruby=ALICE>eu</ruby></color> estiver junto <color=BLUE><ruby=Alice>comigo</ruby></color>,|o resto também tanto faz.|Vamos ficar juntas pra sempre, sempre.
+EVENT_03_07_31_0060 = É, porque <color=RED><ruby=ALICE>eu</ruby></color> sou a <color=RED><ruby=ALICE>eu</ruby></color> só <color=BLUE><ruby=Alice>minha</ruby></color>...|Juntas pra sempre.
+EVENT_03_07_31_0070 = As duas meninas vão embora, rindo.|Rumo à próxima matança.<keywait>||Uma delas se vira uma única vez|e olha para quem perdeu e está desaparecendo.
+EVENT_03_07_31_0090 = Mas logo volta a olhar para a frente, sem grande interesse,|e as duas risadas inocentes se perdem ao longe.<keywait>||Essa é a última cena que vejo. Depois, tudo se torna nada...
+EVENT_03_07_32_0010 = A menina desapareceu.<keywait>||Eu não desejava a morte dela. Não desejava coisa alguma.|E foi um <ruby=ser humano>eu</ruby> assim que a empurrou para a morte.
+EVENT_03_07_32_0020 = Já é o terceiro desfecho.|Entendo que essa é a lógica da Guerra do Santo Graal|e de toda luta.<keywait>||Só que aquela menina nunca mais vai voltar. Esse fato me pesa no peito.
+EVENT_03_07_32_0030 = Vejo que lamenta a morte dela.
+EVENT_03_07_32_0040 = Uma voz calorosa alcança meu coração abatido.<keywait>||Atrás de mim está <color=BLUE>Leo</color>.
+EVENT_03_07_32_0050 = É triste que uma vida se perca.|Ainda mais em uma luta|tão impiedosa quanto esta.
+EVENT_03_07_32_0060 = Impiedosa?<Voice=SC_PLYR_EVENT_03_07_32_0060_A>|Não seria sem sentido?<Voice=SC_PLYR_EVENT_03_07_32_0060_B>
+EVENT_03_07_33_0010 = Sim. Vocês não se matavam por ódio.|Tinham o mesmo objetivo e, sem poder conciliá-lo,|só lhes restou lutar.
+EVENT_03_07_33_0020 = É impiedoso.|É triste tirar a vida de alguém|sem deixar de ter um coração humano.
+EVENT_03_07_33_0030 = É por ansiarem por algo que as pessoas|estendem a mão para o <ruby=milagre>Santo Graal</ruby>.|Deixam a decisão com algo maior que elas.
+EVENT_03_07_33_0040 = Porque ninguém...|consegue acreditar que é|a pessoa mais certa deste mundo.
+EVENT_03_07_33_0050 = ... É isso que é triste, diz o garoto.<keywait>||Não. Digno de pena, diz ele.|Os seres humanos, sem salvação.|Nós, que jamais seremos salvos.<keywait>||São as palavras de um salvador já completo, que guiará este mundo em desordem.
+EVENT_03_07_33_0060 = Espere por mim.|Nasci para ser o rei do mundo.
+EVENT_03_07_33_0070 = Reconheço tanto o seu luto quanto a dor dela.|Para que, um dia, ninguém mais|tenha uma morte sem sentido.
+EVENT_03_07_33_0080 = A miséria na Terra e a luta daqui são a mesma coisa.|Como falta, só resta tomar dos outros.|Vim até aqui para mediar esse conflito.
+EVENT_03_07_33_0090 = Controle e ordem absolutos.|Sem escassez, não há conflito.
+EVENT_03_07_33_0100 = Não é verdade? Você lamentou o fim dela.|Estou certo de que concordará comigo.
+EVENT_03_07_33_0110 = Igualdade completa para todos.|É assim que este mundo deveria ser.|Essa é a sociedade ideal.
+EVENT_03_07_33_0120 = As palavras do garoto são como um veneno a que é difícil resistir. Ou seriam um remédio que cura?<keywait>||Era daqui que vinha a <ruby=aura>sensação</ruby> esmagadora que <color=BLUE>Leo</color> me causou nas preliminares.<keywait>||Meu coração afundou com a morte de <color=BLUE>Alice</color>, e a voz dele vai penetrando, serena...
+EVENT_03_07_33_0130 = Que recrutamento mais horrível!|É muita cara de pau se aproveitar assim|de quem não sabe nem onde está pisando.
+EVENT_03_07_33_0140 = Quem se intromete é <color=BLUE>Tohsaka</color>.<keywait>||<color=BLUE>Tohsaka</color> se esgotou na luta contra <color=BLUE>Rani</color>|e deveria estar inconsciente...<keywait>||Mas, na voz com que enfrenta <color=BLUE>Leo</color>,|há tanta hostilidade quanto no olhar.
+EVENT_03_07_33_0150 = Ouvi a conversa toda. Mas esse é só o ideal|dos Harwey, da Plutocracia|da Europa Ocidental, não é?
+EVENT_03_07_33_0160 = É o ideal de todos. Um mundo em que uma morte|absurda está à espera é algo que|qualquer um gostaria de evitar.
+EVENT_03_07_33_0170 = Hã? Uma sociedade em que vocês monopolizam|os recursos e controlam até quem vive e quem morre...|é o ideal de todo mundo?!
+EVENT_03_07_33_0180 = Um mundo que deixa recém-nascidos|morrerem de fome sem nem se abalar?
+EVENT_03_07_33_0190 = Gente com a vida planejada para os próximos dez anos...|e até o tempo de vida projetado?
+EVENT_03_07_33_0200 = Não se metam na vida dos outros.|Se querem continuar vivendo desse jeito|por centenas, milhares de anos, fiquem à vontade.
+EVENT_03_07_33_0210 = Mas eu é que não quero|passar a vida inteira sempre igual.
+EVENT_03_07_33_0220 = Se querem criar um país de santos,|façam isso sozinhos.
+EVENT_03_07_33_0230 = Você é como dizem, <color=BLUE>senhorita Tohsaka</color>.|A jovem <ruby=Wizard>Maga</ruby> em cujo futuro a ONU depositava|esperanças e que se entregou à resistência...
+EVENT_03_07_33_0240 = Não que eu não entenda|o seu argumento, mas...
+EVENT_03_07_33_0250 = O controle dos recursos|existe para distribuí-los com eficiência.
+EVENT_03_07_33_0260 = Riqueza pela riqueza, ou o monopólio de recursos|nascido da sede de poder...|Isso jamais acontecerá.
+EVENT_03_07_33_0270 = Creio que entenderá isso|se vir como são de fato|os territórios que governamos.
+EVENT_03_07_33_0280 = Ah, tá. Eu conheço as cidades dos Harwey.|Cada um tem a vida garantida conforme a classe.|Um mundo tranquilo, sem nada que preocupe.
+EVENT_03_07_33_0290 = Um paraíso de onde não se pode sair...|e de onde ninguém precisa sair.
+EVENT_03_07_33_0300 = Mas lá não existe futuro.|Nem esperança. Nem felicidade.|As pessoas só estão vivas.
+EVENT_03_07_33_0310 = Não me faça rir. Sem diversão, nem é ser humano.|E eu sou carnívora, como dá pra ver.|A vida na <ruby=farm>fazenda</ruby> não combina comigo.
+EVENT_03_07_33_0320 = <color=BLUE>Senhorita Tohsaka</color>.|Você só pode viver assim porque é forte.
+EVENT_03_07_33_0330 = Também não vejo mal|em defender a luta pela sobrevivência.
+EVENT_03_07_33_0340 = ... Porém...|seria capaz de exigir de todos os seres humanos|a mesma força que você tem?
+EVENT_03_07_33_0350 = Ngh... Isso...
+EVENT_03_07_33_0360 = Não seria.|Você conhece tanto a sua força|quanto a sua arrogância.
+EVENT_03_07_33_0370 = Por isso mesmo, não pode dividir esse sofrimento.|Não pode obrigar todos os que não têm força|a carregar a mesma angústia que você.
+EVENT_03_07_33_0380 = C-Claro que posso!|Eu não sou tão boazinha assim, tá?
+EVENT_03_07_33_0390 = Sim. Você pensa que, se alguém ficar para trás,|basta ir pessoalmente ajudar.|Por isso, não pode me vencer.
+EVENT_03_07_33_0400 = Como é que é...?
+EVENT_03_07_33_0410 = A felicidade de que você fala é estreita.|Para salvar os seres humanos,|primeiro é preciso deixar de ser um.
+EVENT_03_07_33_0410_00 = É preciso que haja um governante, <color=BLUE>senhorita Tohsaka</color>.|Mas o Santo Graal tem poder suficiente|para derrubar tudo isso...
+EVENT_03_07_33_0410_01 = Como aquele que deve ser rei, não posso permitir|que algo encubra a luz que ilumina este planeta|e tudo o que há na Terra.
+EVENT_03_07_33_0410_02 = Com um olhar límpido, o jovem rei afirma.<keywait>||A Plutocracia da Europa Ocidental, que ele lidera... Não, ele próprio é a luz que ilumina a Terra.
+EVENT_03_07_33_0440 = O território da Plutocracia da Europa Ocidental|já passa da metade do mundo.|Seus cidadãos não manifestam descontentamento.
+EVENT_03_07_33_0450 = A oposição sempre surge de fora.|É a prova de que a <ruby=farm>fazenda</ruby>|de que você fala é perfeita.
+EVENT_03_07_33_0460 = Portanto... se não conseguem ser ovelhas,|por favor, morram.
+EVENT_03_07_33_0470 = Lamento muito, mas 60% da Ásia|é um mundo de que a humanidade não precisa.
+EVENT_03_07_33_0480 = É claro que estamos prontos para acolhê-los.|Se quiserem proteger conosco o futuro|da humanidade, serão sempre bem-vindos.
+EVENT_03_07_33_0490 = ... Hunf.|Bom, já imaginava que a gente nunca ia concordar.|Ok, entendi muito bem.
+EVENT_03_07_33_0500 = Conseguiu entender, então?
+EVENT_03_07_33_0510 = Consegui.|Entendi que não errei ao entrar|nesta Guerra do Santo Graal!
+EVENT_03_07_33_0520 = Próximo chefe da Plutocracia da Europa Ocidental,|<color=BLUE>Leonardo Bistario Harwey</color>...
+EVENT_03_07_33_0530 = Esse seu tal ideal,|eu vou esmagar aqui, com as minhas mãos.
+EVENT_03_07_33_0540 = Em outras palavras, vai me matar?
+EVENT_03_07_33_0550 = Se for o único jeito de parar você, vou.
+EVENT_03_07_33_0560 = ... Entendo.
+EVENT_03_07_33_0570 = Mas você é muito inteligente.|Um dia, com certeza compreenderá.|... Ou talvez já compreenda.
+EVENT_03_07_33_0580 = ... É convicção até os ossos, hein?|Só essa sua pose de rei eu tenho que elogiar.
+EVENT_03_07_33_0590 = A declaração de guerra de <color=BLUE>Tohsaka</color>.<keywait>||Ao contrário de <color=BLUE>Julius</color>, ela não abre fogo aqui mesmo.<keywait>||Se <color=BLUE>Leo</color> segue o caminho digno de um rei, o que ela escolhe não é menos digno.<keywait>||A luta será no Coliseu da Guerra do Santo Graal.|De um jeito ou de outro, só uma pessoa restará.
+EVENT_03_07_33_0600 = Os dois vão embora, e só eu fico, sem nada.<keywait>||O ideal de <color=BLUE>Leo</color>. A determinação de <color=BLUE>Tohsaka</color>.|Eu não tenho nada e, sem nada, continuo tirando vidas.
+EVENT_03_07_33_0610 = Já não é só o mundo real. Até este <ruby=imitação>mundo virtual</ruby> me parece pesado.<keywait>||Mesmo assim...
+EVENT_03_07_33_0620 = Mesmo assim, só me resta lutar.<Voice=SC_PLYR_EVENT_03_07_33_0620_A>|Não consigo mais lutar.<Voice=SC_PLYR_EVENT_03_07_33_0620_B>|Também vou encontrar alguma coisa.<Voice=SC_PLYR_EVENT_03_07_33_0620_C>
+EVENT_03_07_34_0010 = Isso. No fim, só me resta lutar.|Porque, se não lutar, só me resta morrer.
+EVENT_03_07_34_0020 = Engulo a hesitação, aperto o coração com força e, a custo, faço as pernas travadas avançarem.<keywait>||O que posso fazer é continuar em frente, sem parar e sem pensar, enquanto elas se moverem.<keywait>||Até onde vou conseguir ir? Quando eu não aguentar e as pernas pararem, com certeza...
+EVENT_03_07_35_0010 = ... Não consigo lutar.<keywait>||Com este sentimento, não consigo. Não encontro sentido na luta.<keywait>||Assim, vou morrer com certeza na próxima rodada, a quarta.|Como não tenho nada, é o que deveria acontecer, mas...
+EVENT_03_07_35_0020 = Mas... se eu também tivesse um ideal de que me orgulhar,|se achasse algo que não me envergonhasse diante deles...<keywait>||Não sei onde haveria algo assim nem se existe de verdade,|mas sinto que é a última esperança que me resta.
+EVENT_03_07_36_0010 = É claro que não é fácil. Nem há tempo.|Quando a quarta rodada começar, acabou.<keywait>||Mas não consigo mais me enganar. Sem nada, não dou nem mais um passo.
+EVENT_03_07_36_0020 = Eu valho mais. Sou eu quem deve sobreviver.|Por isso, não há o que fazer se o adversário morre.<keywait>||Não tenho nada que me permita afirmar isso. Agora, eu não tenho nada.
+EVENT_03_07_36_0030 = ... Por isso, preciso encontrar.<keywait>||Não precisa ser nada grandioso.|Basta uma razão para lutar que não me envergonhe no dia em que eu encontrar os dois no Coliseu...
+EVENT_03_07_36_0030_00 = A menina desapareceu.<keywait>||Eu não desejava a morte dela. Não desejava coisa alguma.|E foi um <ruby=ser humano>eu</ruby> assim que a empurrou para a morte.
+EVENT_03_07_36_0030_01 = Já é o terceiro desfecho.|Entendo que essa é a lógica da Guerra do Santo Graal|e de toda luta.<keywait>||Só que aquela menina nunca mais vai voltar. Esse fato me pesa no peito.
+EVENT_03_07_36_0030_02 = Vejo que lamenta a morte dela.
+EVENT_03_07_36_0030_03 = Uma voz calorosa alcança meu coração abatido.<keywait>||Atrás de mim está <color=BLUE>Leo</color>.
+EVENT_03_07_36_0030_04 = É triste que uma vida se perca.|Ainda mais em uma luta|tão impiedosa quanto esta.
+EVENT_03_07_36_0030_05 = Impiedosa?<Voice=SC_PLYR_EVENT_03_07_36_0030_05_A>|Não seria sem sentido?<Voice=SC_PLYR_EVENT_03_07_36_0030_05_B>
+EVENT_03_07_36_0030_06 = Sim. Vocês não se matavam por ódio.|Tinham o mesmo objetivo e, sem poder conciliá-lo,|só lhes restou lutar.
+EVENT_03_07_36_0030_07 = É impiedoso.|É triste tirar a vida de alguém|sem deixar de ter um coração humano.
+EVENT_03_07_36_0030_08 = É por ansiarem por algo que as pessoas|estendem a mão para o <ruby=milagre>Santo Graal</ruby>.|Deixam a decisão com algo maior que elas.
+EVENT_03_07_36_0030_09 = Porque ninguém...|consegue acreditar que é|a pessoa mais certa deste mundo.
+EVENT_03_07_36_0030_10 = ... É isso que é triste, diz o garoto.<keywait>||Não. Digno de pena, diz ele.|Os seres humanos, sem salvação.|Nós, que jamais seremos salvos.<keywait>||São as palavras de um salvador já completo, que guiará este mundo em desordem.
+EVENT_03_07_36_0030_11 = Espere por mim.|Nasci para ser o rei do mundo.
+EVENT_03_07_36_0030_12 = Reconheço tanto o seu luto quanto a dor dela.|Para que, um dia, ninguém mais|tenha uma morte sem sentido.
+EVENT_03_07_36_0030_13 = A miséria na Terra e a luta daqui são a mesma coisa.|Como falta, só resta tomar dos outros.|Vim até aqui para mediar esse conflito.
+EVENT_03_07_36_0030_14 = Controle e ordem absolutos.|Sem escassez, não há conflito.
+EVENT_03_07_36_0030_15 = Não é verdade? Você lamentou o fim dela.|Estou certo de que concordará comigo.
+EVENT_03_07_36_0030_16 = Igualdade completa para todos.|É assim que este mundo deveria ser.|Essa é a sociedade ideal.
+EVENT_03_07_36_0030_17 = As palavras do garoto são como um veneno a que é difícil resistir. Ou seriam um remédio que cura?<keywait>||Era daqui que vinha a <ruby=aura>sensação</ruby> esmagadora que <color=BLUE>Leo</color> me causou nas preliminares.<keywait>||Meu coração afundou com a morte de <color=BLUE>Alice</color>, e a voz dele vai penetrando, serena...
+EVENT_03_07_36_0030_18 = Que recrutamento mais horrível!|É muita cara de pau se aproveitar assim|de quem não sabe nem onde está pisando.
+EVENT_03_07_36_0030_19 = ...!! Quem se intromete é <color=BLUE>Tohsaka</color>.<keywait>||Naquela hora, no Coliseu, na luta contra <color=BLUE>Rani</color>, ela pareceu sumir em meio à luz.|Mas, de algum jeito, conseguiu escapar.<keywait>||Ao ver que ela está bem, sinto um alívio do fundo do coração.
+EVENT_03_07_36_0030_20 = Você faz uma coisa daquelas e ainda me vem|com essa cara de alívio do fundo do coração?|... Bom, de você eu cuido depois.
+EVENT_03_07_36_0030_21 = Controle e ordem absolutos.|Um mundo ideal, sem escassez nem conflito, é?
+EVENT_03_07_36_0030_22 = Ouvi a conversa toda. Mas isso é só o ideal|dos Harwey, da Plutocracia|da Europa Ocidental, não é?
+EVENT_03_07_36_0030_23 = É o ideal de todos. Um mundo em que uma morte|absurda está à espera é algo que|qualquer um gostaria de evitar.
+EVENT_03_07_36_0030_24 = Hã? Uma sociedade em que vocês monopolizam|os recursos e controlam até quem vive e quem morre...|é o ideal de todo mundo?!
+EVENT_03_07_36_0030_25 = Um mundo que deixa recém-nascidos|morrerem de fome sem nem se abalar?
+EVENT_03_07_36_0030_26 = Gente com a vida planejada para os próximos dez anos...|e até o tempo de vida projetado?
+EVENT_03_07_36_0030_27 = Não se metam na vida dos outros.|Se querem continuar vivendo desse jeito|por centenas, milhares de anos, fiquem à vontade.
+EVENT_03_07_36_0030_28 = Mas eu é que não quero|passar a vida inteira sempre igual.
+EVENT_03_07_36_0030_29 = Se querem criar um país de santos,|façam isso sozinhos.
+EVENT_03_07_36_0030_30 = Você é como dizem, <color=BLUE>senhorita Tohsaka</color>.|A jovem <ruby=Wizard>Maga</ruby> em cujo futuro a ONU depositava|esperanças e que se entregou à resistência...
+EVENT_03_07_36_0030_31 = Não que eu não entenda|o seu argumento, mas...
+EVENT_03_07_36_0030_32 = O controle dos recursos|existe para distribuí-los com eficiência.
+EVENT_03_07_36_0030_33 = Riqueza pela riqueza, ou o monopólio de recursos|nascido da sede de poder...|Isso jamais acontecerá.
+EVENT_03_07_36_0030_34 = Creio que entenderá isso|se vir como são de fato|os territórios que governamos.
+EVENT_03_07_36_0030_35 = Ah, tá. Eu conheço as cidades dos Harwey.|Cada um tem a vida garantida conforme a classe.|Um mundo tranquilo, sem nada que preocupe.
+EVENT_03_07_36_0030_36 = Um paraíso de onde não se pode sair...|e de onde ninguém precisa sair.
+EVENT_03_07_36_0030_37 = Mas lá não existe futuro.|Nem esperança. Nem felicidade.|As pessoas só estão vivas.
+EVENT_03_07_36_0030_38 = Não me faça rir. Sem diversão, nem é ser humano.|E eu sou carnívora, como dá pra ver.|A vida na <ruby=farm>fazenda</ruby> não combina comigo.
+EVENT_03_07_36_0030_39 = <color=BLUE>Senhorita Tohsaka</color>.|Você só pode viver assim porque é forte.
+EVENT_03_07_36_0030_40 = Também não vejo mal|em defender a luta pela sobrevivência.
+EVENT_03_07_36_0030_41 = ... Porém...|seria capaz de exigir de todos os seres humanos|a mesma força que você tem?
+EVENT_03_07_36_0030_42 = Ngh... Isso...
+EVENT_03_07_36_0030_43 = Não seria.|Você conhece tanto a sua força|quanto a sua arrogância.
+EVENT_03_07_36_0030_44 = Por isso mesmo, não pode dividir esse sofrimento.|Não pode obrigar todos os que não têm força|a carregar a mesma angústia que você.
+EVENT_03_07_36_0030_45 = C-Claro que posso!|Eu não sou tão boazinha assim, tá?
+EVENT_03_07_36_0030_46 = Sim. Você pensa que, se alguém ficar para trás,|basta ir pessoalmente ajudar.|Por isso, não pode me vencer.
+EVENT_03_07_36_0030_47 = Como é que é...?
+EVENT_03_07_36_0030_48 = A felicidade de que você fala é estreita.|Para salvar os seres humanos,|primeiro é preciso deixar de ser um.
+EVENT_03_07_36_0030_49 = É preciso que haja um governante, <color=BLUE>senhorita Tohsaka</color>.|Mas o Santo Graal tem poder suficiente|para derrubar tudo isso...
+EVENT_03_07_36_0030_49_00 = Como aquele que deve ser rei, não posso permitir|que algo encubra a luz que ilumina este planeta|e tudo o que há na Terra.
+EVENT_03_07_36_0030_50 = Com um olhar límpido, o jovem rei afirma.<keywait>||A Plutocracia da Europa Ocidental, que ele lidera... Não, ele próprio é a luz que ilumina a Terra.
+EVENT_03_07_36_0030_51 = O território da Plutocracia da Europa Ocidental|já passa da metade do mundo.|Seus cidadãos não manifestam descontentamento.
+EVENT_03_07_36_0030_52 = A oposição sempre surge de fora.|É a prova de que a <ruby=farm>fazenda</ruby>|de que você fala é perfeita.
+EVENT_03_07_36_0030_53 = Portanto... se não conseguem ser ovelhas,|por favor, morram.
+EVENT_03_07_36_0030_54 = Lamento muito, mas 60% da Ásia|é um mundo de que a humanidade não precisa.
+EVENT_03_07_36_0030_55 = É claro que estamos prontos para acolhê-los.|Se quiserem proteger conosco o futuro|da humanidade, serão sempre bem-vindos.
+EVENT_03_07_36_0030_56 = ... Hunf.|Bom, já imaginava que a gente nunca ia concordar.|Ok, entendi muito bem.
+EVENT_03_07_36_0030_57 = Conseguiu entender, então?
+EVENT_03_07_36_0030_58 = Consegui.|Entendi que não errei ao entrar|nesta Guerra do Santo Graal!
+EVENT_03_07_36_0030_59 = Próximo chefe da Plutocracia da Europa Ocidental,|<color=BLUE>Leonardo Bistario Harwey</color>...
+EVENT_03_07_36_0030_60 = Esse seu tal ideal,|eu vou esmagar aqui, com as minhas mãos.
+EVENT_03_07_36_0030_61 = Em outras palavras, vai me matar?
+EVENT_03_07_36_0030_62 = Se for o único jeito de parar você, vou.
+EVENT_03_07_36_0030_63 = ... Entendo.
+EVENT_03_07_36_0030_64 = Mas você é muito inteligente.|Um dia, com certeza compreenderá.|... Ou talvez já compreenda.
+EVENT_03_07_36_0030_65 = ... É convicção até os ossos, hein?|Só essa sua pose de rei eu tenho que elogiar.
+EVENT_03_07_36_0030_66 = A declaração de guerra de <color=BLUE>Tohsaka</color>.<keywait>||Ao contrário de <color=BLUE>Julius</color>, ela não abre fogo aqui mesmo.<keywait>||Se <color=BLUE>Leo</color> segue o caminho digno de um rei, o que ela escolhe não é menos digno.<keywait>||A luta será no Coliseu da Guerra do Santo Graal.|De um jeito ou de outro, só uma pessoa restará.
+EVENT_03_07_36_0030_67 = Os dois vão embora, e só eu fico, sem nada.<keywait>||O ideal de <color=BLUE>Leo</color>. A determinação de <color=BLUE>Tohsaka</color>.|Eu não tenho nada e, sem nada, continuo tirando vidas.
+EVENT_03_07_36_0030_68 = Já não é só o mundo real. Até este <ruby=imitação>mundo virtual</ruby> me parece pesado.<keywait>||Mesmo assim...
+EVENT_03_07_36_0030_69 = Mesmo assim, só me resta lutar.<Voice=SC_PLYR_EVENT_03_07_36_0030_69_A>|Não consigo mais lutar.<Voice=SC_PLYR_EVENT_03_07_36_0030_69_B>|Também vou encontrar alguma coisa.<Voice=SC_PLYR_EVENT_03_07_36_0030_69_C>
+EVENT_03_07_36_0030_70 = Isso. No fim, só me resta lutar.|Porque, se não lutar, só me resta morrer.
+EVENT_03_07_36_0030_71 = Engulo a hesitação, aperto o coração com força e, a custo, faço as pernas travadas avançarem.<keywait>||O que posso fazer é continuar em frente, sem parar e sem pensar, enquanto elas se moverem.<keywait>||Até onde vou conseguir ir? Quando eu não aguentar e as pernas pararem, com certeza...
+EVENT_03_07_36_0030_72 = ... Não consigo lutar.<keywait>||Com este sentimento, não consigo. Não encontro sentido na luta.<keywait>||Assim, vou morrer com certeza na próxima rodada, a quarta.|Como não tenho nada, é o que deveria acontecer, mas...
+EVENT_03_07_36_0030_73 = Mas... se eu também tivesse um ideal de que me orgulhar,|se achasse algo que não me envergonhasse diante deles...<keywait>||Não sei onde haveria algo assim nem se existe de verdade,|mas sinto que é a última esperança que me resta.
+EVENT_03_07_36_0030_74 = É claro que não é fácil. Nem há tempo.|Quando a quarta rodada começar, acabou.<keywait>||Mas não consigo mais me enganar. Sem nada, não dou nem mais um passo.
+EVENT_03_07_36_0030_75 = Eu valho mais. Sou eu quem deve sobreviver.|Por isso, não há o que fazer se o adversário morre.<keywait>||Não tenho nada que me permita afirmar isso. Agora, eu não tenho nada.
+EVENT_03_07_36_0030_76 = ... Por isso, preciso encontrar.<keywait>||Não precisa ser nada grandioso.|Basta uma razão para lutar que não me envergonhe no dia em que eu encontrar os dois no Coliseu...
+EVENT_03_07_37_0010 = De volta ao My Room.<keywait>||O corpo não me obedece.|Eu me deito na cama e fecho os olhos com força.
+EVENT_03_07_37_0020 = É claro que há também o cansaço da luta.<keywait>||Mas agora, mais do que dormir, eu só queria ficar de olhos fechados.
+EVENT_03_07_37_0030 = O que me vem à mente é a figura da menina desaparecendo.<keywait>||Ela disse que nós éramos iguais.<keywait>||Como senti desde o começo, <color=BLUE>Alice</color> também devia estar|nesta <ruby=luta>matança</ruby> sem querer, assim como eu.
+EVENT_03_07_37_0030_00 = <color=BLUE>Alice</color> disse que este “parquinho” dava medo. Eu também sinto isso.<keywait>||O corpo gelado pelo campo de batalha de gelo. O frio que sobe do chão e uma angústia sem nome.<keywait>||E, com sentimentos ruins que eu não deveria encarar, meu corpo treme sem parar.
+EVENT_03_07_37_0040 = ... Maestro, o que houve?|Estás tremendo?
+EVENT_03_07_37_0041 = O que foi, <honorific m=Mestre f=Mestra>?|... Está tremendo?
+EVENT_03_07_37_0042 = Meu amo...|Você tá tremendo?
+EVENT_03_07_37_0050 = De repente, ouço na escuridão a voz de <color=BLUE><servant_rank></color>.<keywait>||À pergunta, respondo em silêncio, com um aceno de cabeça.
+EVENT_03_07_37_0060 = Entendo.|Então... que tal?
+EVENT_03_07_37_0061 = Entendo...
+EVENT_03_07_37_0061_00 = ...
+EVENT_03_07_37_0062 = Tava frio na Batalha Decisiva, né?|Um mundo de gelo, de congelar, igual à Arena...|Não é à toa que seu corpo esfriou.
+EVENT_03_07_37_0062_00 = Então... com licença.
+EVENT_03_07_37_0062_01 = Hã?<Voice=SC_PLYR_EVENT_03_07_37_0062_01_A>|E-Ei...!<Voice=SC_PLYR_EVENT_03_07_37_0062_01_B>|O que você...?<Voice=SC_PLYR_EVENT_03_07_37_0062_01_C>
+EVENT_03_07_37_0062_02 = Hihi. Pode ficar <honorific m=tranquilo f=tranquila>,|a gente tá de costas <honorific m=um pro outro f=uma pra outra>.|Não vou me virar pra aí.
+EVENT_03_07_37_0070 = Não queres dormir ao meu lado?|Deve ser um pouco mais quente do que aí.
 EVENT_03_07_37_0071 =
-EVENT_03_07_37_0080 =
+EVENT_03_07_37_0080 = Se assim desejares, é claro...
 EVENT_03_07_37_0081 =
-EVENT_03_07_37_0090 =
-EVENT_03_07_38_0010 =
+EVENT_03_07_37_0090 = ... Quero.<Voice=SC_PLYR_EVENT_03_07_37_0090_A>|... Por quê?<Voice=SC_PLYR_EVENT_03_07_37_0090_B>
+EVENT_03_07_38_0010 = Hehe.|Ora, não perguntes algo tão deselegante.
 EVENT_03_07_38_0011 =
-EVENT_03_07_38_0020 =
-EVENT_03_07_38_0021 =
-EVENT_03_07_39_0010 =
-EVENT_03_07_39_0011 =
-EVENT_03_07_39_0012 =
-EVENT_03_07_39_0020 =
-EVENT_03_07_39_0021 =
-EVENT_03_07_39_0022 =
-EVENT_03_07_39_0030 =
+EVENT_03_07_38_0020 = Eu já não te disse?|Estou contigo.
+EVENT_03_07_38_0021 = Mestre e Servo são um só, de corpo e alma.|É claro que isso chega até mim.
+EVENT_03_07_39_0010 = Sinto <color=BLUE><servant_rank></color> às minhas costas.<keywait>||Um corpo quente. Uma respiração leve e regular.<keywait>||Será impressão minha? Parece que um coração bate disparado.<keywait>||É o meu ou o de <color=BLUE><servant_rank></color>...?
+EVENT_03_07_39_0011 = Sinto <color=BLUE><servant_rank></color> às minhas costas.<keywait>||Um corpo quente. A respiração regular que move suas costas rudes.<keywait>||Sentindo assim o calor de <color=BLUE><servant_rank></color>, percebo, queira ou não:|ele está aqui como Espírito Heroico, mas também é um ser humano.
+EVENT_03_07_39_0012 = Sinto <color=BLUE><servant_rank></color> às minhas costas.<keywait>||Um corpo quente. Uma respiração leve e regular.<keywait>||Tudo foi tão de repente que não sei o que fazer, mas o coração dela está calmo como um mar sem vento.
+EVENT_03_07_39_0020 = Maestro.|Encosta-te um pouco mais em minhas costas.
+EVENT_03_07_39_0021 = <honorific m=Mestre f=Mestra>.|Fique assim e me escute.
+EVENT_03_07_39_0022 = Ser humano é estranho, né? Mesmo com tristeza,|mesmo com dor, tenta aguentar sem ninguém.|Vai ver é essa a força dos humanos, mas...
+EVENT_03_07_39_0030 = Afinal, este é um mundo artificial.|Eu sou um Espírito Heroico recriado,|e tu, uma existência a que chamam avatar...
 EVENT_03_07_39_0031 =
-EVENT_03_07_39_0032 =
-EVENT_03_07_39_0040 =
+EVENT_03_07_39_0032 = Você não precisa ser forte. Pode contar com alguém,|pode se apoiar, pode até fugir.|Se ainda estiver de pé no final, a vitória é sua.
+EVENT_03_07_39_0040 = Mas e então?|Tuas costas são tão quentes!|E as minhas também não são?
 EVENT_03_07_39_0041 =
-EVENT_03_07_39_0050 =
-EVENT_03_07_39_0051 =
+EVENT_03_07_39_0050 = Esta noite... não, daqui em diante também,|aquecerei teu coração que treme.
+EVENT_03_07_39_0051 = ... <honorific m=Mestre f=Mestra>, não vá esquecer|o que eu disse na noite|da cerimônia de abertura, certo?
 EVENT_03_07_39_0051_00 =
-EVENT_03_07_39_0052 =
-EVENT_03_07_39_0052_00 =
-EVENT_03_07_39_0052_01 =
-EVENT_03_07_39_0060 =
-EVENT_03_07_39_0061 =
-EVENT_03_07_39_0061_00 =
-EVENT_03_07_39_0061_01 =
-EVENT_03_07_39_0061_02 =
-EVENT_03_07_39_0061_03 =
-EVENT_03_07_39_0061_04 =
-EVENT_03_07_39_0062 =
-EVENT_03_07_39_0062_00 =
-EVENT_03_07_39_0062_01 =
-EVENT_03_07_39_0062_02 =
-EVENT_03_07_39_0070 =
-EVENT_03_07_39_0070_00 =
+EVENT_03_07_39_0052 = Daqui pra frente, as lutas vão ficar mais duras.|E pode ser que, um dia, seja eu|quem vai passar por dor e sofrimento.
+EVENT_03_07_39_0052_00 = Meu amo, quando isso acontecer...|você fica do meu lado?
+EVENT_03_07_39_0052_01 = Fico.<Voice=SC_PLYR_EVENT_03_07_39_0052_01_A>|Entendi.<Voice=SC_PLYR_EVENT_03_07_39_0052_01_B>|Fazer o quê, né?<Voice=SC_PLYR_EVENT_03_07_39_0052_01_C>
+EVENT_03_07_39_0060 = A voz de <color=BLUE><servant_rank></color>, cheia de ternura.<keywait>||É tão boa de ouvir que minhas pálpebras se fecham sozinhas.
+EVENT_03_07_39_0061 = É verdade... Naquela noite, <color=BLUE><servant_rank></color> disse exatamente isso,|com a mesma voz gentil de agora.<keywait>||E disse também: “Não vou pedir que confie em mim.|Mas quero que tente ao menos confiar.”
+EVENT_03_07_39_0061_00 = ... E então?<keywait>||Depois de três Batalhas Decisivas,|será que eu confio neste <ruby=Archer>parceiro</ruby> seco e cheio de ironia...?
+EVENT_03_07_39_0061_01 = Confio.<Voice=SC_PLYR_EVENT_03_07_39_0061_01_A>|Quero confiar.<Voice=SC_PLYR_EVENT_03_07_39_0061_01_B>|... Ainda não consigo confiar.<Voice=SC_PLYR_EVENT_03_07_39_0061_01_C>
+EVENT_03_07_39_0061_02 = Hum? Disse alguma coisa, <honorific m=Mestre f=Mestra>?|Não ouvi direito...|Está falando dormindo, como sempre?
+EVENT_03_07_39_0061_03 = A voz calma de <color=BLUE><servant_rank></color> ressoa na escuridão.<keywait>||Quer eu confie nele, quer não, aconteça o que acontecer daqui em diante, ele com certeza vai estar ao meu lado.<keywait>||É a confiança que aquelas costas robustas me passam, com toda a força...
+EVENT_03_07_39_0061_04 = Aos poucos, as pálpebras pesam,|e minha consciência se desfaz na escuridão profunda.
+EVENT_03_07_39_0062 = Hihi. Obrigada, <ruby=Mestre>meu amo</ruby>.|Essas palavras... me deixam feliz.
+EVENT_03_07_39_0062_00 = A insegurança de encarar um inimigo forte.|O medo de tirar uma vida.<keywait>||Nesta matança chamada Guerra do Santo Graal,|só <color=BLUE><servant_rank></color> pode sentir exatamente o mesmo que eu.<keywait>||A voz dela, cheia de gentileza, e o calor que sinto às minhas costas|me fizeram perceber isso.
+EVENT_03_07_39_0062_01 = Não estou só.|Por isso, não posso ficar tremendo só comigo.<keywait>||Se for para tremer ou para rir, que seja com ela.|Ter alguém assim por perto me aquece de leve, bem lá no fundo.
+EVENT_03_07_39_0062_02 = Logo as pálpebras caem por si mesmas...<keywait>||E a consciência sonolenta se desfaz na escuridão.
+EVENT_03_07_39_0070 = É isso. Aconteça o que acontecer daqui em diante,|eu tenho <color=BLUE><servant_rank></color>.<keywait>||Esse alívio chega pelas minhas costas...
+EVENT_03_07_39_0070_00 = E a consciência sonolenta, aos poucos, se desfaz na escuridão.

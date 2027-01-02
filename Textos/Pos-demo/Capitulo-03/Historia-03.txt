@@ -1,156 +1,156 @@
-EVENT_03_03_01_0010 =
-EVENT_03_03_01_0011 =
-EVENT_03_03_01_0012 =
-EVENT_03_03_01_0020 =
-EVENT_03_03_01_0021 =
-EVENT_03_03_01_0022 =
-EVENT_03_03_01_0030 =
-EVENT_03_03_01_0032 =
-EVENT_03_03_01_0040 =
-EVENT_03_03_01_0050 =
-EVENT_03_03_01_0060 =
-EVENT_03_03_01_0070 =
-EVENT_03_03_01_0080 =
-EVENT_03_03_01_0090 =
-EVENT_03_03_01_0091 =
-EVENT_03_03_01_0092 =
-EVENT_03_03_01_0100 =
-EVENT_03_03_01_0101 =
-EVENT_03_03_01_0102 =
-EVENT_03_03_01_0110 =
-EVENT_03_03_01_0120 =
-EVENT_03_03_01_0130 =
-EVENT_03_03_01_0140 =
-EVENT_03_03_01_0150 =
-EVENT_03_03_01_0151 =
-EVENT_03_03_01_0151_00 =
-EVENT_03_03_01_0152 =
-EVENT_03_03_01_0152_00 =
-EVENT_03_03_02_0010 =
-EVENT_03_03_02_0010_00 =
-EVENT_03_03_02_0010_01 =
-EVENT_03_03_02_0010_02 =
-EVENT_03_03_02_0011 =
-EVENT_03_03_02_0012 =
-EVENT_03_03_02_0020_00 =
-EVENT_03_03_02_0020_01 =
-EVENT_03_03_02_0020_02 =
-EVENT_03_03_02_0020_03 =
-EVENT_03_03_02_0020_04 =
-EVENT_03_03_02_0020_05 =
-EVENT_03_03_02_0020_06 =
-EVENT_03_03_02_0020_07 =
-EVENT_03_03_02_0020_08 =
-EVENT_03_03_02_0020_09 =
-EVENT_03_03_02_0020_10 =
-EVENT_03_03_02_0020_11 =
-EVENT_03_03_02_0020_12 =
-EVENT_03_03_02_0020_13 =
-EVENT_03_03_02_0020_14 =
-EVENT_03_03_02_0021_00 =
-EVENT_03_03_02_0021_01 =
-EVENT_03_03_02_0021_02 =
-EVENT_03_03_02_0021_03 =
-EVENT_03_03_02_0021_03_00 =
-EVENT_03_03_02_0021_05 =
-EVENT_03_03_02_0021_06 =
-EVENT_03_03_02_0021_07 =
-EVENT_03_03_02_0022_00 =
-EVENT_03_03_02_0022_01 =
-EVENT_03_03_02_0022_03 =
-EVENT_03_03_02_0022_03_00 =
-EVENT_03_03_02_0022_05 =
-EVENT_03_03_02_0022_06 =
-EVENT_03_03_02_0022_07 =
-EVENT_03_03_08_0010 =
-EVENT_03_03_08_0010_00 =
-EVENT_03_03_08_0010_01 =
-EVENT_03_03_08_0010_02 =
-EVENT_03_03_08_0010_03 =
-EVENT_03_03_08_0011_02 =
-EVENT_03_03_08_0012_02 =
-EVENT_03_03_08_0020 =
-EVENT_03_03_08_0020_00 =
-EVENT_03_03_08_0020_01 =
-EVENT_03_03_08_0021_00 =
-EVENT_03_03_08_0022_00 =
-EVENT_03_03_08_0030 =
-EVENT_03_03_08_0040 =
-EVENT_03_03_08_0050 =
-EVENT_03_03_09_0010 =
-EVENT_03_03_09_0020 =
-EVENT_03_03_09_0030 =
-EVENT_03_03_09_0040 =
-EVENT_03_03_10_0010 =
-EVENT_03_03_10_0020 =
-EVENT_03_03_10_0030 =
-EVENT_03_03_10_0040 =
-EVENT_03_03_10_0050 =
-EVENT_03_03_11_0010 =
-EVENT_03_03_11_0020 =
-EVENT_03_03_11_0030 =
-EVENT_03_03_11_0040 =
-EVENT_03_03_12_0010 =
-EVENT_03_03_12_0020 =
-EVENT_03_03_12_0030 =
-EVENT_03_03_12_0031 =
-EVENT_03_03_12_0032 =
-EVENT_03_03_12_0040 =
-EVENT_03_03_12_0040_00 =
-EVENT_03_03_12_0040_01 =
-EVENT_03_03_12_0040_02 =
-EVENT_03_03_12_0040_03 =
-EVENT_03_03_12_0040_04 =
-EVENT_03_03_12_0040_05 =
-EVENT_03_03_12_0040_06 =
-EVENT_03_03_12_0040_07 =
-EVENT_03_03_12_0041 =
-EVENT_03_03_12_0041_00 =
-EVENT_03_03_12_0041_01 =
-EVENT_03_03_12_0041_02 =
-EVENT_03_03_12_0041_04 =
-EVENT_03_03_12_0041_05 =
-EVENT_03_03_12_0041_06 =
-EVENT_03_03_12_0041_07 =
-EVENT_03_03_12_0041_08 =
-EVENT_03_03_12_0042 =
-EVENT_03_03_12_0042_00 =
-EVENT_03_03_12_0042_01 =
-EVENT_03_03_12_0042_02 =
-EVENT_03_03_12_0042_04 =
-EVENT_03_03_12_0042_05 =
-EVENT_03_03_12_0042_06 =
-EVENT_03_03_12_0042_07 =
-EVENT_03_03_12_0042_08_00 =
-EVENT_03_03_21_0010_00 =
-EVENT_03_03_21_0010_01 =
-EVENT_03_03_21_0010_02 =
-EVENT_03_03_21_0010_03 =
-EVENT_03_03_21_0010_04 =
-EVENT_03_03_21_0010_05 =
-EVENT_03_03_21_0011_00 =
-EVENT_03_03_21_0011_01 =
-EVENT_03_03_21_0011_02 =
-EVENT_03_03_21_0011_03 =
+EVENT_03_03_01_0010 = Q-Que ousadia é essa?!|Como foi que entraram aqui?!
+EVENT_03_03_01_0011 = Quem diria que entrariam até aqui...
+EVENT_03_03_01_0012 = Aaaah! <ruby=Mestre>Meu amo</ruby>, acorde!|É tarado! Tem tarado aqui!
+EVENT_03_03_01_0020 = Invadir o quarto onde dormimos eu e o Maestro...|Insolência tem limite!
+EVENT_03_03_01_0021 = Isso já passa da falta de educação.|Acho que merecem um castigo.
+EVENT_03_03_01_0022 = Entrar de sapato sujo no nosso ninho de amor...|... Isso não tem perdão!
+EVENT_03_03_01_0030 = Abro os olhos com os gritos exaltados de <color=BLUE><servant_rank></color>.<keywait>||E então...
+EVENT_03_03_01_0032 = Abro os olhos com os gritos estridentes de <color=BLUE><servant_rank></color>.<keywait>||E então...
+EVENT_03_03_01_0040 = Então é assim o quarto <honorific m=do maninho f=da maninha>.|É bem diferente do <color=RED><ruby=ALICE>meu</ruby></color>.
+EVENT_03_03_01_0050 = Mas <color=BLUE><ruby=Alice>eu</ruby></color> gosto deste quarto.|Parece tão divertido!
+EVENT_03_03_01_0060 = Bem diante de mim estão os rostos|das duas <color=BLUE>Alices</color>, com um sorriso inocente.<keywait>||Nunca pensei que entrariam até no My Room...!
+EVENT_03_03_01_0070 = Ei, ei, <honorific m=maninho f=maninha>!|Hoje vamos brincar na igreja.|De uma brincadeira diferente da de lá.
+EVENT_03_03_01_0080 = <color=BLUE><ruby=Alice>Eu</ruby></color> quero esconde-esconde!|A <color=BLUE><ruby=Alice>gente</ruby></color> se esconde em algum lugar da igreja,|e <honorific m=o maninho f=a maninha> procura!
+EVENT_03_03_01_0090 = O quê?|Esconde-esconde?!
+EVENT_03_03_01_0091 = O quê? Esconde-esconde?|Só vieram chamar para brincar...?|... Haa. Era só o que faltava.
+EVENT_03_03_01_0092 = Entrar no quarto dos outros sem pedir licença e ainda obrigar a gente a brincar já passa muito dos limites, mas...
+EVENT_03_03_01_0100 = Pois bem, menina. Que tal nos contares um segredo|se te encontrarmos? Aceita a condição,|e perdoarei até o crime de invadir nossos aposentos.
+EVENT_03_03_01_0101 = Então... que tal nos contarem o seu segredo|se nós ganharmos?|Nesse caso, aceito o desafio com prazer.
+EVENT_03_03_01_0102 = Neste mundo, é toma lá, dá cá.|Se a gente achar vocês, contam o seu segredo?|Aí até dá pra pensar em brincar, viuuu?
+EVENT_03_03_01_0110 = O <color=BLUE><ruby=Alice>meu</ruby></color> segredo?|... Tá bom! Se você achar a <color=BLUE><ruby=Alice>gente</ruby></color>,|respondo qualquer pergunta!
+EVENT_03_03_01_0120 = Então a <color=RED><ruby=ALICE>gente</ruby></color> vai se esconder|em algum lugar da igreja.|Venha procurar, e sem trapacear!
+EVENT_03_03_01_0130 = Com essas palavras, as duas <color=BLUE>Alices</color> desaparecem junto com a luz.<keywait>||Pensando bem, acho que é a primeira vez|que vejo Mestres desaparecerem dentro da igreja.
+EVENT_03_03_01_0140 = E, acima de tudo, não consigo entender como as duas entraram no My Room.<keywait>||O My Room deveria ser um espaço privado,|onde Mestre e Servo descansam o corpo.<keywait>||Pela própria natureza da Guerra do Santo Graal,|imagino que a segurança seja garantida, mas...
+EVENT_03_03_01_0150 = Umu. Elas são mesmo diferentes|dos Mestres que vimos até agora.|São seres bastante peculiares.
+EVENT_03_03_01_0151 = É. Aquelas duas são mesmo um caso à parte.|Dizer que são <ruby=Wizards>Magas</ruby> de talento excepcional não basta para explicar.
+EVENT_03_03_01_0151_00 = Bom, agora o que importa é o esconde-esconde.|Entendeu? Isto não é uma simples brincadeira.|É um esconde-esconde a sério, valendo informação!
+EVENT_03_03_01_0152 = Não foi falha da SE.RA.PH, não.|Tenho a impressão de que alguma coisa nelas é diferente dos outros Mestres, lá na raiz.
+EVENT_03_03_01_0152_00 = Mas... é preciso muita coragem pra brincar|de esconde-esconde com uma raposa.|Eu sou ótima nisso, sabia?
+EVENT_03_03_02_0010 = Mesmo contra crianças, não se pode facilitar.|Vamos procurá-las com tudo o que temos.
+EVENT_03_03_02_0010_00 = Desafiar-me no esconde-esconde...|Que menina corajosa! Vamos, <ruby=Mestre>Maestro</ruby>!|Mostremos do que um adulto é capaz quando joga a sério!
+EVENT_03_03_02_0010_01 = Entendeu? Este é um esconde-esconde a sério.|Não precisa facilitar só porque são crianças.|Vamos, <honorific m=Mestre f=Mestra>!
+EVENT_03_03_02_0010_02 = Aquelas pirralhinhas têm muita coragem,|chamando uma raposa pro esconde-esconde.|Fufufu, vamos lá, <ruby=Mestre>meu amo</ruby>!
+EVENT_03_03_02_0011 = Esconde-esconde em plena Guerra do Santo Graal...|Acontece de tudo mesmo.
+EVENT_03_03_02_0012 = Ufufu... No fundo, isto é igual a uma caçada.|Meu sangue de raposa se agita todinho!
+EVENT_03_03_02_0020_00 = Mas... a igreja é vasta.|Seria bom termos uma ideia de onde as crianças se escondem.
+EVENT_03_03_02_0020_01 = Hum...
+EVENT_03_03_02_0020_02 = ...
+EVENT_03_03_02_0020_03 = Umu! Sinto a presença das crianças.|Parece que se esconderam no <color=RED>jardim botânico</color>.
+EVENT_03_03_02_0020_04 = ... Você trapaceou?<Voice=SC_PLYR_EVENT_03_03_02_0020_04_A>|Isso é trapaça, não é?!<Voice=SC_PLYR_EVENT_03_03_02_0020_04_B>|Trapaça!!<Voice=SC_PLYR_EVENT_03_03_02_0020_04_C>
+EVENT_03_03_02_0020_05 = O quê?! Isto não é trapaça.|Só segui um pouco a presença delas.|Fiz com a melhor das intenções...!
+EVENT_03_03_02_0020_06 = Ora! Seja como for,|nem cheguei a descobrir o lugar exato.
+EVENT_03_03_02_0020_07 = Procuremos em que canto do jardim botânico as crianças estão!
+EVENT_03_03_02_0020_08 = ... Hum? Quer saber se eu vi uma garotinha?
+EVENT_03_03_02_0020_09 = Se for a dupla cheia de babados,|passou correndo na direção do jardim botânico,|aos risinhos uma com a outra.
+EVENT_03_03_02_0020_10 = ... Hã? Está procurando uma menina?|Bem no meio da Guerra do Santo Graal?
+EVENT_03_03_02_0020_11 = Não sei se você procura uma namorada|ou uma esposa, mas...|Quanta tranquilidade, hein?
+EVENT_03_03_02_0020_12 = Numa hora destas,|começou a fazer bico de babá?|Quanta tranquilidade, hein?
+EVENT_03_03_02_0020_13 = Vi uma coisa branca e redonda entrar naquelas moitas ali.
+EVENT_03_03_02_0020_14 = De vez em quando, parecia se dividir numa bola preta também...|Não era um fantasma... era?
+EVENT_03_03_02_0021_00 = Pois bem. Esta igreja é maior do que parece.|Sair procurando às cegas seria ineficiente.
+EVENT_03_03_02_0021_01 = Nesse caso...
+EVENT_03_03_02_0021_02 = ...
+EVENT_03_03_02_0021_03 = Certo. É fraca, mas captei a energia mágica delas.|Ao que tudo indica, as duas estão no <color=RED>jardim botânico</color>.
+EVENT_03_03_02_0021_03_00 = Ei! Assim não vale!<Voice=SC_PLYR_EVENT_03_03_02_0021_03_00_A>|Não está meio grandinho para isso?<Voice=SC_PLYR_EVENT_03_03_02_0021_03_00_B>|Que jogo sujo, Archer!<Voice=SC_PLYR_EVENT_03_03_02_0021_03_00_C>
+EVENT_03_03_02_0021_05 = O quê? N-Não é nada disso.|Rastrear presenças é tática básica de esconde-esconde, não é?|Não me venha com acusações...!
+EVENT_03_03_02_0021_06 = Seja como for, só reduzi a área de busca.|... Não é trapaça, de jeito nenhum.
+EVENT_03_03_02_0021_07 = Em que ponto do jardim botânico elas estão,|isso já fica por sua conta, <honorific m=Mestre f=Mestra>.
+EVENT_03_03_02_0022_00 = Bom, em que canto desta igreja enorme|será que as duas se meteram?|Vamos começar com um palpite.
+EVENT_03_03_02_0022_01 = Fu, fu, fu. Com o meu <ruby=Fox Sense>sétimo sentido</ruby>,|podem se esconder onde quiserem.|É inútil, inútil, inútil!
+EVENT_03_03_02_0022_03 = Mikon! Achei rapidinho!|Sinto a presença das pirralhinhas|lá pros lados do <color=RED>jardim botânico</color>!
+EVENT_03_03_02_0022_03_00 = Trapaça!<Voice=SC_PLYR_EVENT_03_03_02_0022_03_00_A>|Isso é trapaça, não é?!<Voice=SC_PLYR_EVENT_03_03_02_0022_03_00_B>|Raposa trapaceira!!<Voice=SC_PLYR_EVENT_03_03_02_0022_03_00_C>
+EVENT_03_03_02_0022_05 = Não, não, nada diiisso.|Rastrear presenças é o básico do esconde-esconde.|Não é trapaça nem aqui nem na Chiiina!
+EVENT_03_03_02_0022_06 = Mas, se é o que você acha, <ruby=Mestre>meu amo</ruby>,|não vou apontar o lugar exato.
+EVENT_03_03_02_0022_07 = Em que cantinho do jardim botânico elas estão,|isso você é que vai descobrir, <ruby=Mestre>meu amo</ruby>!
+EVENT_03_03_08_0010 = Num canto escondido do jardim botânico, vejo uma cabeça com um chapéu branco.<keywait>||Essa cabeça é inconfundível. Só pode ser <color=BLUE>Alice</color>...
+EVENT_03_03_08_0010_00 = Ah! Você me achou.|<honorific m=Maninho f=Maninha>, como descobriu que era aqui?
+EVENT_03_03_08_0010_01 = <honorific m=Maninho f=Maninha>,|você não trapaceou, né?
+EVENT_03_03_08_0010_02 = Não.<Voice=SC_PLYR_EVENT_03_03_08_0010_02_A>|Desculpe, só um pouquinho.<Voice=SC_PLYR_EVENT_03_03_08_0010_02_B>|É que a Saber...<Voice=SC_PLYR_EVENT_03_03_08_0010_02_C>
+EVENT_03_03_08_0010_03 = Ah, é?|Então <color=BLUE><ruby=Alice>eu</ruby></color> perdi.
+EVENT_03_03_08_0011_02 = Não.<Voice=SC_PLYR_EVENT_03_03_08_0011_02_A>|Desculpe, só um pouquinho.<Voice=SC_PLYR_EVENT_03_03_08_0011_02_B>|É que o Archer...<Voice=SC_PLYR_EVENT_03_03_08_0011_02_C>
+EVENT_03_03_08_0012_02 = Não.<Voice=SC_PLYR_EVENT_03_03_08_0012_02_A>|Desculpe, só um pouquinho.<Voice=SC_PLYR_EVENT_03_03_08_0012_02_B>|Foi com o Fox Sense da Caster...<Voice=SC_PLYR_EVENT_03_03_08_0012_02_C>
+EVENT_03_03_08_0020 = Mas você me achou,|então <color=BLUE><ruby=Alice>eu</ruby></color> perdi.
+EVENT_03_03_08_0020_00 = O quê?!|E-Eu apenas...
+EVENT_03_03_08_0020_01 = Mas você me achou,|então <color=BLUE><ruby=Alice>eu</ruby></color> perdi.
+EVENT_03_03_08_0021_00 = <honorific m=Mestre f=Mestra>, não precisa relatar cada detalhe.|E se a conversa se complicar?
+EVENT_03_03_08_0022_00 = Fóquis... Sense?|<honorific m=Maninho f=Maninha>, você está de brincadeira?
+EVENT_03_03_08_0030 = Então, como prometi,|respondo qualquer pergunta <honorific m=do maninho f=da maninha>.
+EVENT_03_03_08_0040 = <honorific m=Maninho f=Maninha>,|o que você quer saber?
+EVENT_03_03_08_0050 = O que é aquela decoração da Arena?<Voice=SC_PLYR_EVENT_03_03_08_0050_A>|Aquele monstro é o Servo de vocês?<Voice=SC_PLYR_EVENT_03_03_08_0050_B>|Vocês duas são gêmeas?<Voice=SC_PLYR_EVENT_03_03_08_0050_C>|Não tenho mais perguntas.<Voice=SC_PLYR_EVENT_03_03_08_0050_D>
+EVENT_03_03_09_0010 = Decoração...?|São os enfeites do parquinho?
+EVENT_03_03_09_0020 = Lá era muito frio e assustador,|então <color=RED><ruby=ALICE>eu</ruby></color> refiz tudinho!
+EVENT_03_03_09_0030 = É um lugar muito divertido para brincar, não é?|Afinal, ele é o <color=BLUE><ruby=Alice>meu</ruby></color> sonho.
+EVENT_03_03_09_0040 = Ei, ei, <honorific m=maninho f=maninha>!|Quer saber mais alguma coisa?
+EVENT_03_03_10_0010 = Hein? Que monstro?|O Jabberwock?
+EVENT_03_03_10_0020 = O Jabberwock não é um Servo.
+EVENT_03_03_10_0030 = Ele é <color=RED><ruby=ALICE>meu</ruby></color> amigo.|Quando <color=RED><ruby=ALICE>eu</ruby></color> chamo, ele vem,|a qualquer hora, em qualquer lugar. É muito bonzinho.
+EVENT_03_03_10_0040 = É! Se <honorific m=o maninho f=a maninha> ainda quiser brincar com ele,|<color=RED><ruby=ALICE>eu</ruby></color> chamo quantas vezes você quiser!
+EVENT_03_03_10_0050 = Ei, ei, <honorific m=maninho f=maninha>!|Quer saber mais alguma coisa?
+EVENT_03_03_11_0010 = Hein?|<color=BLUE><ruby=Alice>Nós</ruby></color> somos...
+EVENT_03_03_11_0020 = <color=RED><ruby=ALICE>Eu</ruby></color> sou <color=BLUE><ruby=Alice>eu</ruby></color>, e <color=BLUE><ruby=Alice>eu</ruby></color> também sou <color=RED><ruby=ALICE>eu</ruby></color>.|<color=RED><ruby=ALICE>Eu</ruby></color> e <color=BLUE><ruby=Alice>eu</ruby></color>, as duas somos uma.
+EVENT_03_03_11_0030 = É mesmo, <color=RED><ruby=ALICE>eu</ruby></color>.|<color=BLUE><ruby=Alice>Eu</ruby></color> sou <color=RED><ruby=ALICE>eu</ruby></color>, e <color=RED><ruby=ALICE>eu</ruby></color> sou <color=BLUE><ruby=Alice>eu</ruby></color>.
+EVENT_03_03_11_0040 = Ei, ei, <honorific m=maninho f=maninha>!|Quer saber mais alguma coisa?
+EVENT_03_03_12_0010 = Ah, tá.|Obrigada, <honorific m=maninho f=maninha>,|por <color=BLUE><ruby=Alice>me</ruby></color> fazer tantas perguntas.
+EVENT_03_03_12_0020 = O esconde-esconde também foi muito divertido.|Brinque <color=RED><ruby=ALICE>com a gente</ruby></color> outra vez!
+EVENT_03_03_12_0030 = A menina criou a decoração da Arena,|e aquele monstro não é um Servo. Hum...
+EVENT_03_03_12_0031 = A garota fez a decoração da Arena, e o monstro não é um Servo. Certo...|Ela não parecia estar mentindo.
+EVENT_03_03_12_0032 = A decoração da Arena foi feita pela menina de preto,|e o monstro não é um Servo. Sei, sei.
+EVENT_03_03_12_0040 = Se aquele monstro fosse um Servo,|eu diria que a Classe é Berserker, mas...|parece que me enganei na dedução.
+EVENT_03_03_12_0040_00 = Bem, deixemos as reflexões para depois.|Que tal irmos agora à Arena?
+EVENT_03_03_12_0040_01 = Já temos em mãos a primeira chave.
+EVENT_03_03_12_0040_02 = Hoje é o terceiro dia do período de preparação,|mas ainda não obtivemos a primeira chave...
+EVENT_03_03_12_0040_03 = Então, por hoje é só.|Vamos descansar em nossos aposentos.
+EVENT_03_03_12_0040_04 = Hoje, exploremos a Arena sem maiores preocupações.
+EVENT_03_03_12_0040_05 = O prazo termina hoje.|Temos de obter a chave sem falta.
+EVENT_03_03_12_0040_06 = Maestro. Hoje é o terceiro dia do <ruby=Moratorium>período de preparação</ruby>, mas ainda não obtivemos a primeira chave...
+EVENT_03_03_12_0040_07 = O prazo termina hoje.|Voltemos à base só depois de obter a chave, no ponto mais fundo da Arena.
+EVENT_03_03_12_0041 = Se aquele monstro fosse um Servo,|eu diria que a Classe é Berserker, mas...|a dedução estava errada, pelo visto.
+EVENT_03_03_12_0041_00 = De todo modo, conseguimos informações úteis.|Que tal irmos agora à Arena?
+EVENT_03_03_12_0041_01 = Já temos em mãos a primeira chave.
+EVENT_03_03_12_0041_02 = Hoje é o terceiro dia do período de preparação,|mas ainda não conseguimos a primeira chave.
+EVENT_03_03_12_0041_04 = Hoje podemos nos concentrar|em explorar a Arena e em treinar.
+EVENT_03_03_12_0041_05 = <honorific m=Mestre f=Mestra>, temos que conseguir|a primeira chave ainda hoje, sem falta.
+EVENT_03_03_12_0041_06 = <honorific m=Mestre f=Mestra>. Hoje é o terceiro dia do <ruby=Moratorium>período de preparação</ruby>, mas ainda não conseguimos a primeira chave.
+EVENT_03_03_12_0041_07 = Vamos voltar à igreja só depois de obter a chave.
+EVENT_03_03_12_0041_08 = Certo. Por hoje já basta.|Vamos voltar à igreja e descansar.
+EVENT_03_03_12_0042 = Cheguei a pensar que aquele monstro fosse um Servo da Classe Berserker,|mas parece que meu palpite passou longe.
+EVENT_03_03_12_0042_00 = Hihi ☆ Bom, acontece.|Ânimo renovado e vamos pra Arena!
+EVENT_03_03_12_0042_01 = A gente já pegou a primeira chave!
+EVENT_03_03_12_0042_02 = Hoje é o terceiro dia do período de preparação,|mas a gente ainda não pegou a primeira chave.
+EVENT_03_03_12_0042_04 = Hoje a exploração da Arena vai ser tranquila,|bem devagarinho!
+EVENT_03_03_12_0042_05 = <ruby=Mestre>Meu amo</ruby>, a gente tem que pegar|a primeira chave ainda hoje, sem falta!
+EVENT_03_03_12_0042_06 = Meu amo. Hoje é o terceiro dia do <ruby=Moratorium>período de preparação</ruby>, mas a gente ainda não pegou a primeira chave.
+EVENT_03_03_12_0042_07 = Vamos garantir a chave direitinho|e só depois voltar pra igreja.
+EVENT_03_03_12_0042_08_00 = Tá booom! Então, por hoje é só.|Agora é ficar no quentinho lá na igreja!
+EVENT_03_03_21_0010_00 = Mais um dia em que voltamos a salvo ao My Room.
+EVENT_03_03_21_0010_01 = O esconde-esconde da manhã não foi nada mau.|Fazia muito que eu não voltava a ter coração de criança.
+EVENT_03_03_21_0010_02 = Por causa da minha origem, tive pouco tempo para ser criança.|Instantes como aquele são realmente belos.
+EVENT_03_03_21_0010_03 = <color=BLUE><servant_rank></color> tem o sorriso de sempre, mas fala com certa nostalgia.<keywait>||Talvez esse seu lado um pouco infantil tenha a ver com a infância que teve...
+EVENT_03_03_21_0010_04 = Pois bem, Maestro. Há uma montanha de coisas|sobre as quais refletir, mas...
+EVENT_03_03_21_0010_05 = Amanhã abre a segunda metade da Arena.|Com isso, chegamos ao meio da terceira rodada.
+EVENT_03_03_21_0011_00 = Mais um dia em que voltamos a salvo ao My Room.|Com um esconde-esconde logo cedo, fiquei me perguntando como isso ia acabar.
+EVENT_03_03_21_0011_01 = Mas... eu não brincava de esconde-esconde desde criança.|Acabei me lembrando dos velhos tempos.
+EVENT_03_03_21_0011_02 = Eu só pensava em treinar o corpo e quase não brincava,|mas o de hoje foi até divertido.
+EVENT_03_03_21_0011_03 = <color=BLUE><servant_rank></color> fala devagar, com certa saudade na voz.<keywait>||É verdade. Diante de mim ele é um Espírito Heroico, mas um dia foi humano.|É claro que ele também teve uma infância.<keywait>||Que tipo de criança ele foi?|Como se tornou um herói capaz de se manifestar como Espírito Heroico...?
 EVENT_03_03_21_0011_04 =
-EVENT_03_03_21_0011_05 =
-EVENT_03_03_21_0012_00 =
-EVENT_03_03_21_0012_01 =
-EVENT_03_03_21_0012_03 =
-EVENT_03_03_21_0012_03_00 =
-EVENT_03_03_21_0012_05 =
-EVENT_03_03_24_0060 =
-EVENT_03_03_24_0061 =
-EVENT_03_03_24_0062 =
-EVENT_03_03_24_0062_00 =
-EVENT_03_03_24_0070 =
-EVENT_03_03_25_0010 =
-EVENT_03_03_25_0011 =
-EVENT_03_03_25_0012 =
-EVENT_03_03_26_0010 =
-EVENT_03_03_26_0011 =
-EVENT_03_03_26_0012 =
-EVENT_03_03_27_0010 =
-EVENT_03_03_27_0011 =
-EVENT_03_03_27_0012 =
-EVENT_03_03_27_0020 =
+EVENT_03_03_21_0011_05 = Amanhã abre a segunda metade da Arena.|Já chegamos ao meio da terceira rodada...
+EVENT_03_03_21_0012_00 = Ufa! Mais um dia em que a gente voltou a salvo pro My Room.
+EVENT_03_03_21_0012_01 = Cuidar de criança cansa, mas o esconde-esconde|da manhã até me empolgou. Digamos que atiçou|o meu instinto de caça de raposa.
+EVENT_03_03_21_0012_03 = <color=BLUE><servant_rank></color> diz isso com os olhos brilhando.<keywait>||Instinto de caça de raposa...?|Será que ela é mesmo uma raposa?<keywait>||Pelas orelhas e pela cauda, que ela diz serem de verdade, não dá para descartar.<keywait>||Mas que raposa heroica teria deixado o nome na história da humanidade...?
+EVENT_03_03_21_0012_03_00 = Ora, ora? Por acaso bateu a curiosidade de saber quem eu sou? Maaas... isso ainda é se-gre-do!
+EVENT_03_03_21_0012_05 = Mais importante que isso: amanhã abre a segunda metade da Arena. Já estamos no meio da terceira rodada.
+EVENT_03_03_24_0060 = E então?|Que tal encerrarmos aqui a conversa da noite|e nos recolhermos?
+EVENT_03_03_24_0061 = E então? Seria ruim varar a noite|e sofrer as consequências amanhã.|Que tal descansar agora?
+EVENT_03_03_24_0062 = Que tal pular a nossa conversinha de travesseiro de sempre|e encerrar por hoje?
+EVENT_03_03_24_0062_00 = Parar por aqui<Voice=SC_PLYR_EVENT_03_03_24_0062_00_A>|Ficar mais um pouco<Voice=SC_PLYR_EVENT_03_03_24_0062_00_B>
+EVENT_03_03_24_0070 = Descansar<Voice=SC_PLYR_EVENT_03_03_24_0070_A>|Ainda não<Voice=SC_PLYR_EVENT_03_03_24_0070_B>
+EVENT_03_03_25_0010 = Umu. Então, que caia o pano sobre este dia.|Dorme bem e recupera as forças.
+EVENT_03_03_25_0011 = Certo. Então, por hoje é só.|Durma bem e se prepare para amanhã.
+EVENT_03_03_25_0012 = Acho uma ótima ideia.|Lidar com criança exige fôlego,|então descanse bastante esta noite!
+EVENT_03_03_26_0010 = Está bem. Quando quiseres descansar, fala comigo de novo.
+EVENT_03_03_26_0011 = Entendi. Quando estiver tudo pronto, fale comigo de novo.
+EVENT_03_03_26_0012 = Tá bom. Quando terminar de se arrumar pra dormir, fala comigo de novo.
+EVENT_03_03_27_0010 = O que foi, Maestro?|Vamos descansar por hoje?
+EVENT_03_03_27_0011 = O que foi, <honorific m=Mestre f=Mestra>?|Já vai descansar por hoje?
+EVENT_03_03_27_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Já vai dormir por hoje?
+EVENT_03_03_27_0020 = Descansar<Voice=SC_PLYR_EVENT_03_03_27_0020_A>|Ainda não<Voice=SC_PLYR_EVENT_03_03_27_0020_B>

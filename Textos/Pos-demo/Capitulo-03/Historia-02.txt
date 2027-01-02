@@ -1,649 +1,649 @@
-EVENT_03_02_02_0010 =
-EVENT_03_02_02_0011 =
-EVENT_03_02_02_0012 =
-EVENT_03_02_02_0012_00 =
-EVENT_03_02_02_0020 =
-EVENT_03_02_02_0021 =
-EVENT_03_02_02_0030 =
-EVENT_03_02_02_0031 =
-EVENT_03_02_02_0032 =
-EVENT_03_02_02_0040 =
-EVENT_03_02_02_0041 =
-EVENT_03_02_02_0042 =
-EVENT_03_02_02_0042_00 =
-EVENT_03_02_02_0050 =
-EVENT_03_02_02_0051 =
-EVENT_03_02_02_0052 =
-EVENT_03_02_03_0010 =
-EVENT_03_02_03_0011 =
-EVENT_03_02_03_0012 =
-EVENT_03_02_04_0010 =
-EVENT_03_02_04_0011 =
-EVENT_03_02_04_0012 =
-EVENT_03_02_05_0010 =
-EVENT_03_02_05_0011 =
-EVENT_03_02_05_0012 =
-EVENT_03_02_06_0010 =
-EVENT_03_02_06_0011 =
-EVENT_03_02_06_0012 =
-EVENT_03_02_06_0022 =
-EVENT_03_02_06_0030 =
-EVENT_03_02_06_0031 =
-EVENT_03_02_06_0032 =
-EVENT_03_02_07_0010 =
-EVENT_03_02_07_0011 =
-EVENT_03_02_07_0012 =
-EVENT_03_02_08_0010 =
-EVENT_03_02_08_0020 =
-EVENT_03_02_08_0030 =
-EVENT_03_02_08_0040 =
-EVENT_03_02_08_0050 =
-EVENT_03_02_08_0051 =
-EVENT_03_02_08_0052 =
-EVENT_03_02_08_0060 =
-EVENT_03_02_08_0061 =
-EVENT_03_02_08_0062 =
-EVENT_03_02_08_0070 =
-EVENT_03_02_08_0080 =
-EVENT_03_02_08_0090 =
-EVENT_03_02_08_0100 =
-EVENT_03_02_08_0110 =
-EVENT_03_02_09_0010 =
-EVENT_03_02_09_0020 =
-EVENT_03_02_09_0030 =
-EVENT_03_02_10_0010 =
-EVENT_03_02_10_0020 =
-EVENT_03_02_10_0030 =
-EVENT_03_02_10_0040 =
-EVENT_03_02_10_0050 =
-EVENT_03_02_10_0060 =
-EVENT_03_02_10_0070 =
-EVENT_03_02_10_0080 =
-EVENT_03_02_10_0090 =
-EVENT_03_02_10_0100 =
-EVENT_03_02_10_0110 =
-EVENT_03_02_10_0120 =
-EVENT_03_02_10_0130 =
-EVENT_03_02_10_0140 =
-EVENT_03_02_10_0150 =
-EVENT_03_02_10_0160 =
-EVENT_03_02_10_0170 =
-EVENT_03_02_10_0171 =
-EVENT_03_02_10_0172 =
-EVENT_03_02_10_0180 =
-EVENT_03_02_10_0181 =
-EVENT_03_02_10_0182 =
-EVENT_03_02_10_0190 =
-EVENT_03_02_10_0191 =
-EVENT_03_02_10_0191_00 =
-EVENT_03_02_10_0192 =
-EVENT_03_02_10_0192_00 =
-EVENT_03_02_13_0010 =
-EVENT_03_02_13_0020 =
-EVENT_03_02_14_0010 =
-EVENT_03_02_15_0010 =
-EVENT_03_02_15_0020 =
-EVENT_03_02_16_0010 =
-EVENT_03_02_16_0020 =
-EVENT_03_02_17_0010 =
-EVENT_03_02_17_0020 =
-EVENT_03_02_17_0030 =
-EVENT_03_02_17_0040 =
-EVENT_03_02_17_0050 =
-EVENT_03_02_17_0060 =
-EVENT_03_02_17_0060_00 =
-EVENT_03_02_17_0060_01 =
-EVENT_03_02_17_0060_02 =
-EVENT_03_02_17_0060_03 =
-EVENT_03_02_17_0060_04 =
-EVENT_03_02_17_0060_05 =
-EVENT_03_02_17_0060_06 =
-EVENT_03_02_17_0060_07 =
-EVENT_03_02_17_0070 =
-EVENT_03_02_17_0070_00 =
-EVENT_03_02_17_0070_01 =
-EVENT_03_02_18_0010 =
-EVENT_03_02_18_0020 =
-EVENT_03_02_18_0030 =
-EVENT_03_02_19_0010 =
-EVENT_03_02_20_0010 =
-EVENT_03_02_21_0010 =
-EVENT_03_02_22_0010 =
-EVENT_03_02_22_0020 =
-EVENT_03_02_22_0030 =
-EVENT_03_02_22_0040 =
-EVENT_03_02_22_0050 =
-EVENT_03_02_22_0050_00 =
-EVENT_03_02_22_0050_01 =
-EVENT_03_02_22_0050_02 =
-EVENT_03_02_22_0050_03 =
-EVENT_03_02_22_0050_04 =
-EVENT_03_02_22_0050_04_00 =
-EVENT_03_02_22_0050_04_01 =
-EVENT_03_02_22_0050_04_02 =
-EVENT_03_02_22_0050_04_03 =
-EVENT_03_02_22_0050_04_04 =
-EVENT_03_02_22_0050_04_05 =
-EVENT_03_02_22_0050_04_06 =
-EVENT_03_02_22_0050_04_07 =
-EVENT_03_02_22_0050_04_08 =
-EVENT_03_02_22_0050_04_09 =
-EVENT_03_02_22_0050_04_10 =
-EVENT_03_02_22_0050_04_11 =
-EVENT_03_02_22_0050_04_12 =
-EVENT_03_02_22_0050_04_13 =
-EVENT_03_02_22_0050_04_14 =
-EVENT_03_02_22_0050_04_15 =
-EVENT_03_02_22_0050_04_16 =
-EVENT_03_02_22_0050_04_17 =
-EVENT_03_02_22_0050_04_18 =
-EVENT_03_02_22_0050_04_19 =
-EVENT_03_02_22_0050_04_20 =
-EVENT_03_02_22_0050_04_21 =
-EVENT_03_02_22_0050_04_22 =
-EVENT_03_02_22_0050_04_23 =
-EVENT_03_02_22_0050_04_24 =
-EVENT_03_02_22_0050_04_25 =
-EVENT_03_02_22_0050_04_26 =
-EVENT_03_02_22_0050_04_27 =
-EVENT_03_02_22_0050_04_28 =
-EVENT_03_02_22_0050_04_29 =
-EVENT_03_02_22_0050_04_30 =
-EVENT_03_02_22_0050_05 =
-EVENT_03_02_22_0050_06 =
-EVENT_03_02_22_0050_07 =
-EVENT_03_02_22_0050_08 =
-EVENT_03_02_22_0050_09 =
-EVENT_03_02_22_0050_10 =
-EVENT_03_02_23_0010 =
-EVENT_03_02_23_0020 =
-EVENT_03_02_23_0030 =
-EVENT_03_02_23_0040 =
-EVENT_03_02_23_0040_00 =
-EVENT_03_02_24_0010 =
-EVENT_03_02_24_0020 =
-EVENT_03_02_24_0030 =
-EVENT_03_02_24_0040 =
-EVENT_03_02_24_0050 =
-EVENT_03_02_24_0060 =
-EVENT_03_02_24_0060_00 =
-EVENT_03_02_24_0060_01 =
-EVENT_03_02_24_0060_02 =
-EVENT_03_02_24_0060_03 =
-EVENT_03_02_24_0060_04 =
-EVENT_03_02_24_0060_05 =
-EVENT_03_02_24_0060_05_00 =
-EVENT_03_02_24_0060_05_01 =
-EVENT_03_02_24_0060_05_03 =
-EVENT_03_02_24_0060_05_04 =
-EVENT_03_02_24_0060_07 =
-EVENT_03_02_24_0060_08 =
-EVENT_03_02_24_0060_09 =
-EVENT_03_02_24_0060_10 =
-EVENT_03_02_24_0060_11 =
-EVENT_03_02_24_0060_12 =
-EVENT_03_02_24_0060_13 =
-EVENT_03_02_24_0060_14 =
-EVENT_03_02_24_0060_15 =
-EVENT_03_02_24_0060_16 =
-EVENT_03_02_24_0060_17 =
-EVENT_03_02_24_0060_18 =
-EVENT_03_02_24_0060_19 =
+EVENT_03_02_02_0010 = Acordaste, Maestro? Hoje também temos de dar atenção às meninas.|Assim que estiveres com tudo pronto, partimos.
+EVENT_03_02_02_0011 = Bom dia, <honorific m=Mestre f=Mestra>. Que cara de sono...|Espero que não esteja mais sonhando.
+EVENT_03_02_02_0012 = Bom dia, <ruby=Mestre>meu amo</ruby>!|Vamos, vamos, hoje também é dia de dar tudo!|A Arena! Está! Esperando! A gente!
+EVENT_03_02_02_0012_00 = Que disposição, hein?<Voice=SC_PLYR_EVENT_03_02_02_0012_00_A>|Mais animada que de costume...<Voice=SC_PLYR_EVENT_03_02_02_0012_00_B>|Você está bufando...<Voice=SC_PLYR_EVENT_03_02_02_0012_00_C>
+EVENT_03_02_02_0020 = Pode ser só brincadeira de criança, mas ver <honorific m=meu Mestre como herói f=minha Mestra como heroína> me agrada.|E a decoração caprichada da Arena também não é nada má.
+EVENT_03_02_02_0021 = Só para deixar claro: nem a Arena com cara de conto de fadas nem as duas meninas de rosto idêntico são um sonho.
+EVENT_03_02_02_0030 = Um mundo assim deslumbrante é algo com que toda criança sonha ao menos uma vez.|Que gesto mais encantador o da SE.RA.PH!
+EVENT_03_02_02_0031 = Se bem que ter de brincar com elas na Arena só pode ser chamado de pesadelo.
+EVENT_03_02_02_0032 = Sabe, eu percebi uma coisa.|Ir a dois pra um lugar com cara de parque de diversões... Isso não é outra coisa senão um encontro!
+EVENT_03_02_02_0040 = Os olhos de <color=BLUE><servant_rank></color> brilham|como os de uma criança a caminho do parque de diversões.<keywait>||Tenho a impressão de que ela me mostra mais do seu jeito de verdade|do que na época em que nos conhecemos.<keywait>||Isso não é nada mau, mas...
+EVENT_03_02_02_0041 = Com essas palavras, <color=BLUE><servant_rank></color> solta um suspiro.<keywait>||Talvez a Arena da terceira rodada, graciosa e fantasiosa,|não seja mesmo do gosto dele.<keywait>||É, pode ser que <color=BLUE><servant_rank></color>...
+EVENT_03_02_02_0042 = Claro que, na rodada passada e na anterior a ela, explorar a Arena também era um encontro pra mim.|Mas desta vez não tem nem comparação!
+EVENT_03_02_02_0042_00 = Depois de dizer isso, <color=BLUE><servant_rank></color> bufa, toda empolgada.<keywait>||Chamar de encontro a exploração de uma Arena cheia de inimigos já é um pouco demais, mas é bom ver tanta alegria.<keywait>||Diante dessa <color=BLUE><servant_rank></color> toda saltitante, só me resta dizer...
+EVENT_03_02_02_0050 = Você parece se divertir.<Voice=SC_PLYR_EVENT_03_02_02_0050_A>|Parece criança.<Voice=SC_PLYR_EVENT_03_02_02_0050_B>|Que empolgação!<Voice=SC_PLYR_EVENT_03_02_02_0050_C>
+EVENT_03_02_02_0051 = Não gosta de crianças?<Voice=SC_PLYR_EVENT_03_02_02_0051_A>|Não gosta de coisas fofas?<Voice=SC_PLYR_EVENT_03_02_02_0051_B>|Não gosta de contos de fadas?<Voice=SC_PLYR_EVENT_03_02_02_0051_C>
+EVENT_03_02_02_0052 = Se é um encontro, dá um nervoso...<Voice=SC_PLYR_EVENT_03_02_02_0052_A>|Vamos de mãos dadas?<Voice=SC_PLYR_EVENT_03_02_02_0052_B>|Sossega, raposa assanhada!<Voice=SC_PLYR_EVENT_03_02_02_0052_C>
+EVENT_03_02_03_0010 = Umu. Se dissesse que não me divirto, estaria mentindo. Afinal, nada me agrada mais que a exuberância.
+EVENT_03_02_03_0011 = Não é que eu não goste. ... Mas, sinceramente, não sei bem como lidar com elas.|Tanta inocência é demais para mim.
+EVENT_03_02_03_0012 = Uééé? Meu amo, por acaso você nunca teve um encontro na vida?|Então, então! Pode deixar que eu conduzo tudo!
+EVENT_03_02_04_0010 = N-Não é nada disso!|É só que nenhuma Arena até hoje teve tanto esplendor,|e meu coração saltita um pouquinho, nada mais!
+EVENT_03_02_04_0011 = Hein? Que pergunta estranha.|Existe alguém que não goste do que é belo?|Isso não entra na mesma categoria?
+EVENT_03_02_04_0012 = Opa! Quem diria que o <ruby=Mestre>meu amo</ruby> ia entrar no clima assim!|Só que... de mãos dadas não dá pra reagir a um inimigo repentino. Então, aos prantos, vou ter que recusar.
+EVENT_03_02_05_0010 = Não diria tanto, mas estou de bom humor.|Afinal, nada me agrada mais que a exuberância.
+EVENT_03_02_05_0011 = Não é questão de não gostar, só não é o meu forte.|Não sei entrar no clima... Tenho a sensação de que acabaria estragando a diversão.
+EVENT_03_02_05_0012 = Ugh! Que palavras duras!|É verdade, a Guerra do Santo Graal não é brincadeira. E um encontro também não é brincadeira, é luta pra valer...
+EVENT_03_02_06_0010 = ... Porém, aquele mundo de cores vivas, tão ao gosto das crianças, tem algo de artificial a meus olhos.
+EVENT_03_02_06_0011 = ... Mesmo assim, por mais que eu pense, a Arena desta vez é muito estranha.
+EVENT_03_02_06_0012 = ... Bom, a nossa <ruby=chamego>brincadeira</ruby> da manhã fica por aqui...
+EVENT_03_02_06_0022 = Nesta Arena, a decoração e os truques não estão puxados demais pro gosto das garotinhas?|Parece até um palco feito sob medida pras duas.
+EVENT_03_02_06_0030 = É como se ela forçasse a alegria para encobrir alguma coisa...
+EVENT_03_02_06_0031 = A decoração e os mecanismos combinam demais com o gosto das meninas.|Como se tivessem sido feitos para elas...
+EVENT_03_02_06_0032 = Mesmo num encontro, não dá pra baixar a guarda.|Ah, não, errei. É justamente por ser um encontro que a gente tem que ir com tudo!
+EVENT_03_02_07_0010 = Primeiro, vamos pesquisar o conto de fadas de que falamos ontem.|Eu bem que gostaria de lê-lo...
+EVENT_03_02_07_0011 = Primeiro, vamos pesquisar o conto de fadas de que falamos ontem.|Que tal darmos uma lida no livro?
+EVENT_03_02_07_0012 = Primeiro, vamos pesquisar aquele conto de fadas de ontem, né?|“Alice no País das Maravilhas”. Que tal dar uma lida?
+EVENT_03_02_08_0010 = Pego o terminal da biblioteca|e pesquiso sobre o conto “Alice no País das Maravilhas”.<keywait>||O cenário que vi ontem na Arena e o coelho que nos serviu de guia|pareciam ter ligação com essa história famosa.
+EVENT_03_02_08_0020 = Vou seguindo as informações que aparecem, uma após a outra.<keywait>||Até que encontro, em “<color=RED>Através do Espelho</color>”, continuação do mesmo autor,|a descrição de um monstro terrível.
+EVENT_03_02_08_0030 = |||... E quando ele ali se deteve, entregue a pensamentos bravios, eis o <color=RED>Jabberwock</color>, com os dois olhos em chamas.<keywait>||Atravessou num sussurro a floresta de Tulgey e, entre urros e bufos, avançou para lá!
+EVENT_03_02_08_0040 = |||Um golpe, dois golpes! Um golpe, dois golpes! Fura e torna a furar,|e a Espada Vorpal retalha e ceifa!<keywait>||Do monstro, a vida. Ao bravo, a cabeça. E ele volta em triunfo, num galope cheio de brio...
+EVENT_03_02_08_0050 = Hum.|Um monstro derrotado por um herói sem nome, então.
+EVENT_03_02_08_0051 = Entendo.|Um monstro derrotado por um herói sem nome...
+EVENT_03_02_08_0052 = Ah, então era essa a história da Alice.|Um monstro chamado <color=RED>Jabberwock</color> que é derrotado por um herói sem nome.
+EVENT_03_02_08_0060 = Se o que as meninas invocaram for um Servo, talvez seja esse tal monstro Jabberwock.
+EVENT_03_02_08_0061 = O que as meninas invocaram talvez seja esse monstro, o <color=RED>Jabberwock</color>.|Ainda não sabemos se é um Servo, mas...
+EVENT_03_02_08_0062 = O monstro que levou as duas é o Jabberwock e, na verdade, é um Servo.|Olha, não dá pra descartar essa possibilidade, não...
+EVENT_03_02_08_0070 = Ah, <honorific m=maninho f=maninha>! Você está lendo um livro!
+EVENT_03_02_08_0080 = <color=BLUE><ruby=Alice>Eu</ruby></color> também adorava|histórias com coelhos e ratinhos, sabia?
+EVENT_03_02_08_0090 = Com vozes alegres, as duas meninas surgem de repente.<keywait>||Não senti presença nenhuma. Quando foi que elas entraram na biblioteca...?
+EVENT_03_02_08_0100 = Ei, ei, <honorific m=maninho f=maninha>, se você gosta de histórias,|quer ouvir a <color=BLUE><ruby=Alice>minha</ruby></color> também?
+EVENT_03_02_08_0110 = Quero.<Voice=SC_PLYR_EVENT_03_02_08_0110_A>|Fica para outra hora.<Voice=SC_PLYR_EVENT_03_02_08_0110_B>
+EVENT_03_02_09_0010 = Aaah! <honorific m=Maninho f=Maninha> pão-duro!|Custa ouvir uma historinha?
+EVENT_03_02_09_0020 = Ei, ei, <honorific m=maninho f=maninha>, você vai ouvir a <color=BLUE><ruby=Alice>minha</ruby></color> história, não vai?|Vai, vai, vai?!
+EVENT_03_02_09_0030 = Está bem, vai.<Voice=SC_PLYR_EVENT_03_02_09_0030_A>|Pensando bem, não.<Voice=SC_PLYR_EVENT_03_02_09_0030_B>
+EVENT_03_02_10_0010 = Sabe... Há muito, muito tempo,|<color=BLUE><ruby=Alice>eu</ruby></color> morava num país que não era aqui.
+EVENT_03_02_10_0020 = Aí vieram os tanques e os aviões,|os capacetes de ferro e as espingardas de ferro.|Veio o país do quadrado preto...
+EVENT_03_02_10_0030 = O céu ficou todinho vermelho, e a casa ficou todinha preta.|Quando percebi, estava num quarto todinho branco.
+EVENT_03_02_10_0040 = Lá, todo dia era igual.|Não tinha amigos, nem mamãe, nem papai...
+EVENT_03_02_10_0050 = <color=BLUE><ruby=Alice>Eu</ruby></color> sei aguentar tudo direitinho, mesmo se cair, mesmo se me machucar.|Porque, se eu digo que dói, o papai fica bravo.
+EVENT_03_02_10_0060 = Só que lá teve uma coisa que doeu tanto que não deu para aguentar...|Quando percebi, estava na <ruby=aqui>igreja</ruby>.
+EVENT_03_02_10_0070 = Mas agora já está tudo bem, não está, <color=BLUE><ruby=Alice>eu</ruby></color>?|É que aqui é tão divertido.|Não tem mais nada que doa, nem nada de ruim.
+EVENT_03_02_10_0080 = Está!|Aqui tem um montão de gente, e todo mundo, todo mundo é bonzinho <color=BLUE><ruby=Alice>comigo</ruby></color>.
+EVENT_03_02_10_0090 = Isso mesmo, <color=BLUE><ruby=Alice>eu</ruby></color>.|Não falei?|Aqui dá para brincar até não poder mais.
+EVENT_03_02_10_0100 = Mas, se a gente brincar até não poder mais, pode acabar quebrando de novo.|O pescoço e as mãozinhas podem sair.|Se <honorific m=o maninho f=a maninha> quebrar, vai ser um problemão.
+EVENT_03_02_10_0110 = Se quebrar, é só consertar.|Tem a agulha e a linha que ganhei da mamãe.|Uns pontinhos aqui e ali, e prontinho.
+EVENT_03_02_10_0120 = É mesmo! Se grudar de volta, não tem problema.|Ufa, que bom!|Achei que a mamãe ia ficar brava de novo.
+EVENT_03_02_10_0130 = Então vamos brincar até não poder mais!|Afinal, <honorific m=este maninho é o companheiro que f=esta maninha é a companheira que>|a gente finalmente encontrou.
+EVENT_03_02_10_0140 = É diferente dos dois que brincaram com a gente antes.|Desta vez dá para tocar de verdade.|O sangue bem vermelhinho também é quentinho.
+EVENT_03_02_10_0150 = Uau.|Então, um dia, <color=BLUE><ruby=Alice>eu</ruby></color>...
+EVENT_03_02_10_0160 = ... queria ficar de mãozinhas dadas|com <honorific m=o maninho f=a maninha>.
+EVENT_03_02_10_0170 = Tanques e aviões, agulha e linha.|Uma história confusa, bem típica de criança,|mas ela devia querer muito que a ouvissem.
+EVENT_03_02_10_0171 = Tanques e aviões, agulha e linha...|Uma história confusa, bem típica de criança pequena.|Mas isso...
+EVENT_03_02_10_0172 = Tanques e aviões, agulha e linha, né?|Não dá pra saber até onde vai a fantasia|e onde começa a realidade, mas...
+EVENT_03_02_10_0180 = Mas eu compreendo o que ela sente.|Uma mãe... os adultos, digo,|não dão ouvidos às palavras de uma criança.
+EVENT_03_02_10_0181 = Mera invenção de criança?|Ou um amontoado de lembranças fragmentadas...?
+EVENT_03_02_10_0182 = Foi uma palavra inquietante atrás da outra, hein?|Ela parece tão alegre, mas será que a história de vida é mais pesada do que se imagina...?
+EVENT_03_02_10_0190 = ... Pois bem. Deixando as meninas de lado,|conseguimos boas informações sobre o monstro.|Isto me parece um bom presságio!
+EVENT_03_02_10_0191 = Bem, que seja. Por ora, já é bom termos conseguido informações sobre o monstro.|Um passo adiante, <honorific m=Mestre f=Mestra>.
+EVENT_03_02_10_0191_00 = Pois bem. Que tal mais uma exploração pelo País das Maravilhas?
+EVENT_03_02_10_0192 = Bom, deixando a conversa de criança pra lá, conseguimos informações sobre o monstro.|Um passo adiante, <ruby=Mestre>meu amo</ruby>!
+EVENT_03_02_10_0192_00 = Hoje também tem encontro no País das Maravilhas.|Hihihi, vamos com tudo!
+EVENT_03_02_13_0010 = Opa! É <honorific m=o Mestre f=a Mestra> sem memória!|O que foi? Quer alguma coisa comigo?|Se for esta puttanesca, não dou, tá?
+EVENT_03_02_13_0020 = Estou reunindo informações sobre o inimigo.<Voice=SC_PLYR_EVENT_03_02_13_0020_A>|Só uma garfada da puttanesca.<Voice=SC_PLYR_EVENT_03_02_13_0020_B>|... Puttanesca??<Voice=SC_PLYR_EVENT_03_02_13_0020_C>
+EVENT_03_02_14_0010 = Olha só! Não descuida nem um pouco dos preparativos pra Batalha Decisiva, hein?|Não foi à toa que você derrotou o <color=BLUE>Sir Dan</color>.
+EVENT_03_02_15_0010 = Já falei que não dou!|Deu o maior trabalho transmutar isto.|Se quer comer, hackeia a cozinha e faz o seu!
+EVENT_03_02_15_0020 = ... E você finge que tá de olho na comida, mas tá é investigando seu adversário, né?|Dá pra ver de longe, sério.
+EVENT_03_02_16_0010 = Nossa, não conhecer uma massa gostosa dessas!|Por isso é que com amador não dá!
+EVENT_03_02_16_0020 = ... E você finge que tá de olho na comida, mas tá é investigando seu adversário, né?|Tá na cara, sério.
+EVENT_03_02_17_0010 = Mas perguntar isso logo pra mim...|Tem alguma pista, pelo menos?
+EVENT_03_02_17_0020 = ... Hum, hum, “Alice no País das Maravilhas”, é?|Esse é aquele conto de fadas que o <color=RED>Lewis Carroll</color> escreveu, né?
+EVENT_03_02_17_0030 = Claro que conheço.|O livro é famoso no mundo inteiro, e eu até que gosto bastante de contos de fadas.
+EVENT_03_02_17_0040 = O valor de um conto de fadas deve mudar|de pessoa pra pessoa, mas...
+EVENT_03_02_17_0050 = Os contos de fadas fazem a gente sonhar.|São um refúgio pra esquecer a realidade dura.|Pelo menos pra mim foi assim.
+EVENT_03_02_17_0060 = Eu recomendo “Branca de Neve”.|O fim da rainha é demais, sério.
+EVENT_03_02_17_0060_00 = Não conhece? É aquele em que “a rainha, no casamento da Branca de Neve, é obrigada a calçar sapatos de ferro em brasa e a dançar até morrer”.
+EVENT_03_02_17_0060_01 = Que medo!<Voice=SC_PLYR_EVENT_03_02_17_0060_01_A>|Até morrer?<Voice=SC_PLYR_EVENT_03_02_17_0060_01_B>|... Que demais!<Voice=SC_PLYR_EVENT_03_02_17_0060_01_C>
+EVENT_03_02_17_0060_02 = Ahaha!|Contos de fadas são mais cruéis e assustadores do que parecem.|Por isso é que são realistas e divertidos!
+EVENT_03_02_17_0060_03 = Isso, até morrer. Contos de fadas são mais cruéis e assustadores do que parecem, né? Por isso é que são realistas e divertidos.
+EVENT_03_02_17_0060_04 = Ahaha, é isso aí, você me entende!|Contos de fadas são mais cruéis e assustadores do que parecem, sabe? Por isso é que são realistas e divertidos!
+EVENT_03_02_17_0060_05 = ... Ah, é. Por falar em coisa que dá medo,|eu, sabe...
+EVENT_03_02_17_0060_06 = ...
+EVENT_03_02_17_0060_07 = Ah, deixa pra lá.|Isso não é papo pra ter na frente de uma massa gostosa.|Esquece o que eu falei!
+EVENT_03_02_17_0070 = ... O monstro aparece em “<color=RED>Através do Espelho</color>”, se não me engano.|Já foi dar uma olhada na biblioteca?
+EVENT_03_02_17_0070_00 = Os contos de fadas fazem a gente sonhar.|São um refúgio pra esquecer a realidade dura.|Pelo menos pra mim foi assim.
+EVENT_03_02_17_0070_01 = O monstro aparece em “<color=RED>Através do Espelho</color>”, se não me engano.|Já foi dar uma olhada na biblioteca?
+EVENT_03_02_18_0010 = Bom dia, camarada de Justiça.|A exploração da Arena vai bem?
+EVENT_03_02_18_0020 = Não vou esconder, estou penando um pouco.|Numa <color=RED>Arena tão rigorosa</color> quanto aquela,|não há como os músculos não ficarem travados!
+EVENT_03_02_18_0030 = Está penando?<Voice=SC_PLYR_EVENT_03_02_18_0030_A>|Arena rigorosa?<Voice=SC_PLYR_EVENT_03_02_18_0030_B>|Músculos travados?<Voice=SC_PLYR_EVENT_03_02_18_0030_C>
+EVENT_03_02_19_0010 = Sim! A Arena da segunda rodada era fresca e agradável,|mas, desta vez, só de andar parece que minhas forças se esvaem!
+EVENT_03_02_20_0010 = Sim! Os músculos são delicados.|Num ambiente rigoroso como aquele,|bons músculos não se desenvolvem!
+EVENT_03_02_21_0010 = Sim! Músculos pedem uma temperatura adequada.|Um ambiente rigoroso como aquele não faz bem a eles!
+EVENT_03_02_22_0010 = ... Ora? O que foi?|Que cara é essa, de quem levou um abraço de peitorais?|Tem alguma dúvida sobre o que eu digo?
+EVENT_03_02_22_0020 = ... Ah, sei, sei. Você não sente rigor nenhum na Arena.|Diz que, pelo contrário, é um lugar colorido e divertido.
+EVENT_03_02_22_0030 = É claro, cada pessoa tem <ruby=sensibilidade>músculos</ruby> diferentes.|O que é rigoroso para mim e para os meus músculos pode muito bem ser GOOD para você.
+EVENT_03_02_22_0040 = Bem, seja como for!|O mundo é virtual, mas aqui tudo é como na realidade.|Num ambiente gelado, dá até para adoecer...
+EVENT_03_02_22_0050 = Perder por causa de uma luta, ainda vá lá,|mas ser eliminado por uma doença deixaria arrependimento.|Não se esqueça de cuidar da <ruby=Justiça>saúde</ruby>!
+EVENT_03_02_22_0050_00 = Ah, é mesmo! Se quiser ouvir a continuação daquela conversa sobre musculação,|é só falar comigo mais uma vez!
+EVENT_03_02_22_0050_01 = Oh! Por acaso você quer saber|como treinar <ruby=Justiça>músculos</ruby> maravilhosos?
+EVENT_03_02_22_0050_02 = Se for isso, posso lhe ensinar|o meu programa mais especial...
+EVENT_03_02_22_0050_03 = A conversa é longa.|São umas boas 20 páginas.|E então? Você tem determinação?
+EVENT_03_02_22_0050_04 = Tenho...!<Voice=SC_PLYR_EVENT_03_02_22_0050_04_A>|Isso eu não tenho.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_B>|Se enrolar demais, perde popularidade...<Voice=SC_PLYR_EVENT_03_02_22_0050_04_C>
+EVENT_03_02_22_0050_04_00 = YES! Então vamos começar o meu curso básico de musculação,|que não tem absolutamente nada a ver com esta Guerra do Santo Graal!!
+EVENT_03_02_22_0050_04_01 = Antes de tudo, há várias escolas de musculação, e não dá para dizer qual delas é a <ruby=Justiça>certa</ruby>.|Com isso em mente...
+EVENT_03_02_22_0050_04_02 = Na sua opinião, qual é a primeira parte do corpo que se deve trabalhar ao treinar os músculos?
+EVENT_03_02_22_0050_04_03 = Braços.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_03_A>|Costas.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_03_B>|Peito.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_03_C>|Pernas.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_03_D>
+EVENT_03_02_22_0050_04_04 = Opa! Não é essa.|Claro que essa parte também é <ruby=Justiça>importante</ruby>, mas...
+EVENT_03_02_22_0050_04_05 = Os primeiros músculos a treinar,|na minha opinião, são os do peito.
+EVENT_03_02_22_0050_04_06 = Oh! Exatamente!|Os primeiros músculos a treinar,|na minha opinião, são os do peito.
+EVENT_03_02_22_0050_04_07 = Isso contraria a teoria!|Haverá quem diga isso de cara feia.|Mas é claro que existe um motivo.
+EVENT_03_02_22_0050_04_08 = Desculpe se faço tantas perguntas,|mas o que você acha que é mais importante|na musculação?
+EVENT_03_02_22_0050_04_09 = A carga aplicada.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_09_A>|O consumo de proteína.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_09_B>|O descanso.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_09_C>|Continuar.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_09_D>
+EVENT_03_02_22_0050_04_10 = Hum. Isso também é importante, mas, para mim, há algo ainda mais importante.|Que é...
+EVENT_03_02_22_0050_04_11 = A carga aplicada.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_11_A>|O consumo de proteína.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_11_B>|O descanso.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_11_C>|Continuar.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_11_D>
+EVENT_03_02_22_0050_04_12 = Hmm. É claro que isso também conta, mas há uma coisa que considero ainda mais importante.|Que é...
+EVENT_03_02_22_0050_04_13 = A carga aplicada.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_13_A>|O consumo de proteína.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_13_B>|O descanso.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_13_C>|Continuar.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_13_D>
+EVENT_03_02_22_0050_04_14 = <ruby=Justiça>Resposta certa</ruby>!|O mais importante na musculação|é justamente “continuar”!
+EVENT_03_02_22_0050_04_15 = Músculo não se ganha de um dia para o outro.|Por isso, as pessoas enjoam e desistem no meio do caminho.|Assim não dá!
+EVENT_03_02_22_0050_04_16 = E por que os primeiros músculos a treinar devem ser os do peito...?
+EVENT_03_02_22_0050_04_17 = Porque é no peito que mais se percebe|o ganho de músculos!
+EVENT_03_02_22_0050_04_18 = É verdade que as pernas e as costas também são partes importantes.|Mas nelas é mais difícil perceber que os músculos cresceram.
+EVENT_03_02_22_0050_04_19 = Ao olhar no espelho e ver o peitoral começando a aparecer, você vai notar.|Vai notar a diferença entre o antes e o agora.
+EVENT_03_02_22_0050_04_20 = Essa percepção vira motivação e dá impulso:|“Vou fazer mais um pouco!”|“Se eu fizer mais, talvez eu mude!”
+EVENT_03_02_22_0050_04_21 = Por isso, para quem vai fazer musculação,|recomendo começar pelos músculos do peito.
+EVENT_03_02_22_0050_04_22 = Confie em mim e faça uma experiência de 3 meses.|Se fizer, você com certeza vai mudar!
+EVENT_03_02_22_0050_04_23 = Bem, agora, quanto à alimentação|durante os treinos...
+EVENT_03_02_22_0050_04_24 = Ainda tem mais?<Voice=SC_PLYR_EVENT_03_02_22_0050_04_24_A>|Já chega.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_24_B>|Hum, hum.<Voice=SC_PLYR_EVENT_03_02_22_0050_04_24_C>
+EVENT_03_02_22_0050_04_25 = Claro!|A conversa sobre musculação, na verdade, só começa para valer agora!
+EVENT_03_02_22_0050_04_26 = ... Porém, para continuar, eu precisaria de mais 400 páginas.|Neste momento, esse tempo nos faria falta...
+EVENT_03_02_22_0050_04_27 = Ah, é?|Que pena...|E olhe que a conversa só começa para valer agora!
+EVENT_03_02_22_0050_04_28 = Oh! Que vontade admirável de aprender.|Então, continuando...
+EVENT_03_02_22_0050_04_29 = ... é o que eu gostaria de dizer, mas, para continuar, eu precisaria de mais 400 páginas.|Neste momento, não temos esse tempo...
+EVENT_03_02_22_0050_04_30 = Se houver oportunidade, continuamos a conversa em outra ocasião.|Que não faltem <ruby=Justiça>músculos</ruby> em suas batalhas!
+EVENT_03_02_22_0050_05 = É mesmo...? Que pena.|Mas <ruby=Justiça>músculos</ruby> não são algo que se imponha aos outros.
+EVENT_03_02_22_0050_06 = Se mudar de ideia, fale comigo outra vez!
+EVENT_03_02_22_0050_07 = O que você está dizendo?!|Se é para fazer, que seja até o fim.|Esse é o meu princípio!
+EVENT_03_02_22_0050_08 = Vamos, tome sua decisão.|Aceita o meu treino de <ruby=Justiça>músculos</ruby>?
+EVENT_03_02_22_0050_09 = Então tá...<Voice=SC_PLYR_EVENT_03_02_22_0050_09_A>|Melhor não.<Voice=SC_PLYR_EVENT_03_02_22_0050_09_B>|Justiça!<Voice=SC_PLYR_EVENT_03_02_22_0050_09_C>
+EVENT_03_02_22_0050_10 = Pois bem, hoje também vamos explorar o País das Maravilhas.
+EVENT_03_02_23_0010 = <honorific m=Maninho f=Maninha>!|Que incrível! Você acabou com aquele que não deixava ninguém passar?
+EVENT_03_02_23_0020 = Mas, <honorific m=maninho f=maninha>!|Você ainda está brincando por aqui?
+EVENT_03_02_23_0030 = Ah! É mesmo!|<honorific m=Maninho f=Maninha>, você está demorando demais!|E se <ruby=nós>as princesas</ruby> fossem devoradas?
+EVENT_03_02_23_0040 = Desculpe.<Voice=SC_PLYR_EVENT_03_02_23_0040_A>|Tive um monte de problemas...<Voice=SC_PLYR_EVENT_03_02_23_0040_B>|É que é muita coisa para fazer...<Voice=SC_PLYR_EVENT_03_02_23_0040_C>
+EVENT_03_02_23_0040_00 = Humpf.|Todo adulto vem com essa desculpa.|<color=BLUE><ruby=eu>Alice</ruby></color> sabe muito bem!
+EVENT_03_02_24_0010 = Com certeza o coelho branco não estava lá.|Vai ver foi por isso que você se perdeu.
+EVENT_03_02_24_0020 = Coelho branco?|Aqui não tem ninguém assim, tem?|Não confundiu com a Lebre de Março?
+EVENT_03_02_24_0030 = O quêêê?!|Então temos que cortar a cabeça dela!
+EVENT_03_02_24_0040 = Aaai!|Coelhinho, fuja depressa,|senão é perigoso!
+EVENT_03_02_24_0050 = O coelhinho foge ligeirinho.|Corre que corre pelo caminho.|Sem a cabeça, vai aos pulinhos.
+EVENT_03_02_24_0060 = Correu, e um castelo bem grande está lá.|E lá, com todo mundo, tem festa do chá.
+EVENT_03_02_24_0060_00 = As duas meninas vão desaparecendo.<keywait>||... Ou assim parecia, mas uma delas,|a <color=BLUE>Alice</color> de azul, continua ali.<keywait>||Bem diferente de há pouco,|ela me olha com um ar aflito.
+EVENT_03_02_24_0060_01 = ... Ei, <honorific m=maninho f=maninha>.
+EVENT_03_02_24_0060_02 = No fundo, você não gosta|de brincar com <color=BLUE><ruby=eu>Alice</ruby></color>?
+EVENT_03_02_24_0060_03 = <color=BLUE><ruby=eu>Alice</ruby></color> quer brincar com você, <honorific m=maninho f=maninha>,|mas a mamãe disse que não pode obrigar quem não quer.
+EVENT_03_02_24_0060_04 = <honorific m=Maninho f=Maninha>,|você não gosta de <color=BLUE><ruby=eu>Alice</ruby></color>?
+EVENT_03_02_24_0060_05 = Não desgosto.<Voice=SC_PLYR_EVENT_03_02_24_0060_05_A>|Pelo contrário, gosto.<Voice=SC_PLYR_EVENT_03_02_24_0060_05_B>|Talvez não goste.<Voice=SC_PLYR_EVENT_03_02_24_0060_05_C>
+EVENT_03_02_24_0060_05_00 = Que bom.|<color=BLUE><ruby=eu>Alice</ruby></color> está tão feliz.
+EVENT_03_02_24_0060_05_01 = Então, <honorific m=maninho f=maninha>,|amanhã você continua aqui,|brincando com <color=BLUE><ruby=eu>Alice</ruby></color>?
+EVENT_03_02_24_0060_05_03 = ... Hã? É verdade mesmo?|É brincadeira... não é?
+EVENT_03_02_24_0060_05_04 = ... <honorific m=Maninho f=Maninha>,|amanhã você continua aqui,|brincando com <color=BLUE><ruby=eu>Alice</ruby></color>?
+EVENT_03_02_24_0060_07 = Combinado.<Voice=SC_PLYR_EVENT_03_02_24_0060_07_A>|Está bem, vai.<Voice=SC_PLYR_EVENT_03_02_24_0060_07_B>|Não!<Voice=SC_PLYR_EVENT_03_02_24_0060_07_C>
+EVENT_03_02_24_0060_08 = Ah, é...|Então a brincadeira acaba aqui.|Desculpe, <honorific m=maninho f=maninha>...
+EVENT_03_02_24_0060_09 = ... Maestro, não tens pena dela?|Alguns mecanismos são irritantes, mas eu também me divirto. Que tal fazeres companhia a ela por mais um tempo?
+EVENT_03_02_24_0060_10 = E então, <honorific m=maninho f=maninha>?|Amanhã você continua aqui,|brincando com <color=BLUE><ruby=eu>Alice</ruby></color>?
+EVENT_03_02_24_0060_11 = Combinado.<Voice=SC_PLYR_EVENT_03_02_24_0060_11_A>|Eu é que peço, brinque comigo!<Voice=SC_PLYR_EVENT_03_02_24_0060_11_B>|... Não me animo muito.<Voice=SC_PLYR_EVENT_03_02_24_0060_11_C>
+EVENT_03_02_24_0060_12 = De verdade?|Obrigada. <color=BLUE><ruby=eu>Alice</ruby></color> está tão feliz.
+EVENT_03_02_24_0060_13 = Este lugar é muito divertido para brincar,|mas <color=BLUE><ruby=eu>Alice</ruby></color> tem um pouquinho de medo...
+EVENT_03_02_24_0060_14 = Por isso, se você brincar, <honorific m=maninho f=maninha>,|sei que dá para esquecer tudo que dá medo|e tudo que é ruim.
+EVENT_03_02_24_0060_15 = Porque você, <honorific m=maninho f=maninha>,|é <honorific m=igualzinho f=igualzinha> a <color=BLUE><ruby=eu>Alice</ruby></color>.
+EVENT_03_02_24_0060_16 = Hihihi...|<color=BLUE><ruby=eu>Alice</ruby></color> adooora você, <honorific m=maninho f=maninha>!
+EVENT_03_02_24_0060_17 = Hum.|A menina se afeiçoou mesmo a ti, Maestro.
+EVENT_03_02_24_0060_18 = Se afeiçoou... será?<keywait>||Mas algo que ela disse ficou na minha cabeça.<keywait>||<color=BLUE>Alice</color> e eu, iguais?|E ela também disse que este <ruby=Arena>parquinho</ruby> “dá medo”.<keywait>||O que será que significam as palavras|que aquela menina deixou escapar, com os olhos marejados...?
+EVENT_03_02_24_0060_19 = Mas, no enredo delas, não estavam presas pelo monstro lá no fundo?|Pareciam estar se divertindo imensamente.
 EVENT_03_02_24_0061_09 =
-EVENT_03_02_24_0061_17 =
-EVENT_03_02_24_0061_19 =
-EVENT_03_02_24_0062_09 =
-EVENT_03_02_24_0062_17 =
-EVENT_03_02_24_0062_19 =
-EVENT_03_02_24_0080 =
-EVENT_03_02_24_0081 =
-EVENT_03_02_24_0082 =
-EVENT_03_02_24_0090 =
-EVENT_03_02_24_0100 =
-EVENT_03_02_24_0100_00 =
-EVENT_03_02_24_0100_01 =
-EVENT_03_02_24_0100_02 =
-EVENT_03_02_24_0100_03 =
-EVENT_03_02_24_0101 =
-EVENT_03_02_24_0101_00 =
-EVENT_03_02_24_0101_01 =
-EVENT_03_02_24_0101_02 =
-EVENT_03_02_24_0101_03 =
-EVENT_03_02_24_0102 =
-EVENT_03_02_24_0102_00 =
-EVENT_03_02_24_0102_01 =
-EVENT_03_02_24_0102_02 =
-EVENT_03_02_24_0102_03 =
-EVENT_03_02_24_0120 =
-EVENT_03_02_24_0120_00 =
-EVENT_03_02_24_0120_01 =
-EVENT_03_02_24_0120_02 =
-EVENT_03_02_24_0120_03 =
-EVENT_03_02_24_0120_04 =
-EVENT_03_02_24_0120_05 =
-EVENT_03_02_24_0120_06 =
-EVENT_03_02_24_0121 =
-EVENT_03_02_24_0121_00 =
-EVENT_03_02_24_0121_01 =
-EVENT_03_02_24_0121_01_00 =
-EVENT_03_02_24_0121_02 =
+EVENT_03_02_24_0061_17 = Ora, ora.|Ela se apegou mesmo a você, <honorific m=Mestre f=Mestra>.
+EVENT_03_02_24_0061_19 = Mesmo assim, não aguentar esperar e vir ver como estamos... É bem coisa de criança.
+EVENT_03_02_24_0062_09 = Que carinha de tristeza mais descarada, hein?|Mas, já que você topou a brincadeira, largar tudo aqui seria de partir o coração.
+EVENT_03_02_24_0062_17 = Hihihi. Não esperava menos.|Criança se apegar é prova de coração puro.|É tudo obra da aura de protagonista do <ruby=Mestre>meu amo</ruby>!
+EVENT_03_02_24_0062_19 = Por falar nisso, as duas são princesas presas e vieram ver como a gente tava porque não aguentaram esperar, né?|A solidão falou mais alto que o papel.
+EVENT_03_02_24_0080 = Ouvi palavras perigosas aqui e ali,|mas, no fim, não passa de um faz de conta, então.
+EVENT_03_02_24_0081 = É uma brincadeira, mas, se elas estão tão entusiasmadas,|talvez dê para extrair informações.
+EVENT_03_02_24_0082 = O segredo pra lidar com criança é ser firme, não ter dó e não tratar como criança demais.|Vamos mostrar a elas como os adultos são rigorosos!
+EVENT_03_02_24_0090 = Em qualquer época, é adorável|ver crianças se divertindo, mas...
+EVENT_03_02_24_0100 = Apesar de falar em “adorável”, <color=BLUE><servant_rank></color>|faz bico, com ar de insatisfação.<keywait>||Será que <color=BLUE><servant_rank></color>...
+EVENT_03_02_24_0100_00 = Não leva jeito com crianças?<Voice=SC_PLYR_EVENT_03_02_24_0100_00_A>|Está com dor de barriga?<Voice=SC_PLYR_EVENT_03_02_24_0100_00_B>|... É exigente com o enredo?<Voice=SC_PLYR_EVENT_03_02_24_0100_00_C>
+EVENT_03_02_24_0100_01 = Não, não é nada disso.|Pelo contrário, gosto de crianças inocentes.|É só que...
+EVENT_03_02_24_0100_02 = Não, não é nada disso.|Meu estômago é dos mais resistentes.|É só que...
+EVENT_03_02_24_0100_03 = Hum. Também me conto entre os dramaturgos.|Sou, sim, das que fazem questão do enredo, mas é só que...
+EVENT_03_02_24_0101 = Depois de dizer isso, <color=BLUE><servant_rank></color> fica com ar pensativo.<keywait>||Pelo visto, ele pretende reunir informações que nos aproximem da vitória|enquanto acompanha as brincadeiras de <color=BLUE>Alice</color>.<keywait>||É uma decisão fria e estratégica,|mas isso...
+EVENT_03_02_24_0101_00 = Que sangue frio.<Voice=SC_PLYR_EVENT_03_02_24_0101_00_A>|Se aproveitar de uma criança!<Voice=SC_PLYR_EVENT_03_02_24_0101_00_B>|... Ficou com rancor?<Voice=SC_PLYR_EVENT_03_02_24_0101_00_C>
+EVENT_03_02_24_0101_01 = Heh. Quem morre é que fica com o sangue frio de verdade.|Para que isso não aconteça, recorro até a métodos indiretos.
+EVENT_03_02_24_0101_02 = É melhor não subestimar as crianças.|Talvez sejam elas que, com a desculpa de brincar, estejam nos armando uma cilada, sabe?
+EVENT_03_02_24_0101_03 = ... Rancor? De quê?|Não guardo rancor nenhum, em absoluto,|por terem me chamado de tio.
+EVENT_03_02_24_0102 = <color=BLUE><servant_rank></color> fala com cara de poucos amigos.<keywait>||Entendi. Será que <color=BLUE><servant_rank></color>...
+EVENT_03_02_24_0102_00 = Não gosta de crianças?<Voice=SC_PLYR_EVENT_03_02_24_0102_00_A>|Quer comer crianças?<Voice=SC_PLYR_EVENT_03_02_24_0102_00_B>|... Ficou com rancor?<Voice=SC_PLYR_EVENT_03_02_24_0102_00_C>
+EVENT_03_02_24_0102_01 = Não, não. Não é que eu não goste.|Na verdade, tô mais pra gostar.|A inocência das crianças lava a alma.
+EVENT_03_02_24_0102_02 = Imagina! Eu só como poupança, tofu frito|e comida de esposa apaixonada, caprichada que só.|Comer criança? Deus me livre e guarde!
+EVENT_03_02_24_0102_03 = Rancor? De quê?|Digam o que disserem, é só bobagem de criança.|Minhas orelhas de raposa nem se mexem ♡
+EVENT_03_02_24_0120 = Não me agrada que só as meninas chamem a atenção.|Assim ninguém repara em mim!
+EVENT_03_02_24_0120_00 = É por isso?!<Voice=SC_PLYR_EVENT_03_02_24_0120_00_A>|Parece criança!<Voice=SC_PLYR_EVENT_03_02_24_0120_00_B>|É claro que é isso!<Voice=SC_PLYR_EVENT_03_02_24_0120_00_C>
+EVENT_03_02_24_0120_01 = ... Bem, que seja. Mesmo sem nos apressarmos,|as meninas não parecem correr perigo.
+EVENT_03_02_24_0120_02 = Muito bem, Maestro!|Que diversão!!
+EVENT_03_02_24_0120_03 = Dominar o escudo a este ponto!|Umu! Um talento raro de se ver!
+EVENT_03_02_24_0120_04 = Opa, não há por que ter pressa.|Tentemos outra vez.
+EVENT_03_02_24_0120_05 = Não há do que se envergonhar.|Deslizar num escudo parece fácil,|mas decerto é difícil.
+EVENT_03_02_24_0120_06 = Não te feriste?|Vamos lá, outra vez.
+EVENT_03_02_24_0121 = Seja como for, elas não podem perceber nossas verdadeiras intenções.|Trate de parecer que está se divertindo, sim?
+EVENT_03_02_24_0121_00 = Beleza!<Voice=SC_PLYR_EVENT_03_02_24_0121_00_A>|Uhuuu!<Voice=SC_PLYR_EVENT_03_02_24_0121_00_B>|Você também, hein, Archer?!<Voice=SC_PLYR_EVENT_03_02_24_0121_00_C>
+EVENT_03_02_24_0121_01 = Ora, ora...|A empolgação é bem-vinda, mas não se deixe levar|a ponto de tomar uma rasteira.
+EVENT_03_02_24_0121_01_00 = ... Pois bem. Há um portão ali.|Seguir em frente ou voltar à igreja por ora?|Decida você, <honorific m=Mestre f=Mestra>.
+EVENT_03_02_24_0121_02 = Isso mesmo, <honorific m=Mestre f=Mestra>.|É bem revigorante.
 EVENT_03_02_24_0121_03 =
-EVENT_03_02_24_0121_04 =
-EVENT_03_02_24_0121_05 =
-EVENT_03_02_24_0121_06 =
-EVENT_03_02_24_0122_01 =
-EVENT_03_02_24_0122_01_00 =
-EVENT_03_02_24_0122_02 =
-EVENT_03_02_24_0122_03 =
-EVENT_03_02_24_0122_04 =
-EVENT_03_02_24_0122_05 =
-EVENT_03_02_24_0122_06 =
-EVENT_03_02_26_0010 =
-EVENT_03_02_26_0011 =
-EVENT_03_02_26_0012 =
-EVENT_03_02_26_0020 =
-EVENT_03_02_26_0030 =
-EVENT_03_02_26_0040 =
-EVENT_03_02_26_0050 =
-EVENT_03_02_26_0051 =
-EVENT_03_02_26_0052 =
-EVENT_03_02_26_0060 =
-EVENT_03_02_26_0061 =
-EVENT_03_02_26_0061_00 =
-EVENT_03_02_26_0062 =
-EVENT_03_02_27_0010 =
-EVENT_03_02_27_0020 =
-EVENT_03_02_27_0030 =
-EVENT_03_02_27_0040 =
-EVENT_03_02_27_0050 =
-EVENT_03_02_27_0060 =
-EVENT_03_02_27_0070 =
-EVENT_03_02_27_0071 =
-EVENT_03_02_27_0072 =
-EVENT_03_02_27_0080 =
-EVENT_03_02_27_0081 =
-EVENT_03_02_27_0082 =
-EVENT_03_02_27_0090 =
-EVENT_03_02_27_0091 =
-EVENT_03_02_27_0092 =
-EVENT_03_02_27_0100 =
-EVENT_03_02_28_0010 =
-EVENT_03_02_29_0010 =
-EVENT_03_02_29_0020 =
-EVENT_03_02_29_0030 =
-EVENT_03_02_30_0010 =
-EVENT_03_02_30_0010_00 =
-EVENT_03_02_30_0010_01 =
-EVENT_03_02_30_0010_02 =
-EVENT_03_02_30_0011 =
-EVENT_03_02_30_0012 =
-EVENT_03_02_31_0010 =
-EVENT_03_02_31_0011 =
-EVENT_03_02_31_0012 =
-EVENT_03_02_31_0020 =
-EVENT_03_02_31_0021 =
-EVENT_03_02_31_0022 =
-EVENT_03_02_31_0030 =
-EVENT_03_02_31_0030_00_00 =
-EVENT_03_02_31_0030_00_01 =
-EVENT_03_02_31_0030_01 =
-EVENT_03_02_31_0031 =
+EVENT_03_02_24_0121_04 = Não precisa ter pressa.|Tente mais uma vez.
+EVENT_03_02_24_0121_05 = Opa, não se machucou?|Vamos tentar mais uma vez.
+EVENT_03_02_24_0121_06 = Com calma, você deve conseguir.|Vamos fazer outra tentativa.
+EVENT_03_02_24_0122_01 = Bom, enfim.|Mesmo sem a gente sair correndo pra salvar,|as pirralhinhas não parecem correr perigo.
+EVENT_03_02_24_0122_01_00 = E tem um portão bem na nossa frente.|Seguir adiante ou voltar pra igreja por ora?|Deixo a decisão com você!
+EVENT_03_02_24_0122_02 = Que manejo de escudo mais apaixonante.|Meu amo, você leva jeito!
+EVENT_03_02_24_0122_03 = Uhuu! Que sensação boa!
+EVENT_03_02_24_0122_04 = Buáá, você tá bem?|Vamos tentar de novo!
+EVENT_03_02_24_0122_05 = Que pena...|Sem pressa, mais uma vez!
+EVENT_03_02_24_0122_06 = Não se machucou?|Com calma, vamos tentar mais uma vez.
+EVENT_03_02_26_0010 = Oh!|Maestro, olha ali...
+EVENT_03_02_26_0011 = Hm...?!|<honorific m=Mestre f=Mestra>, veja aquilo...
+EVENT_03_02_26_0012 = Opa! Que situação perfeita!|<ruby=Mestre>Meu amo</ruby>, dê uma olhada ali!
+EVENT_03_02_26_0020 = A um sinal de <color=BLUE><servant_rank></color>, olho para o fim da passagem.<keywait>||No fundo da Arena, vejo aquele monstro enorme|e as duas meninas presas numa jaula.
+EVENT_03_02_26_0030 = Ah! <honorific m=Maninho f=Maninha>!|Até que enfim você veio.
+EVENT_03_02_26_0040 = Socorro, <honorific m=maninho f=maninha>!|Senão o monstro malvado vai devorar <color=RED><ruby=ALICE>a gente</ruby></color>!
+EVENT_03_02_26_0050 = Hum.|As meninas estão logo adiante, ao que parece.
+EVENT_03_02_26_0051 = Entendo.|Parece que as duas princesinhas estão logo adiante.
+EVENT_03_02_26_0052 = Um monstro à espera do herói bem no fundo do andar...|Um bom clássico sempre empolga, né?
+EVENT_03_02_26_0060 = Já me cansei deste faz de conta.|Vamos salvar as princesas cativas!
+EVENT_03_02_26_0061 = Aqui é a vez <honorific m=do nosso herói f=da nossa heroína> sem nome.|Hora de baixar a cortina deste teatrinho!
+EVENT_03_02_26_0061_00 = E-Essa força é...!!
+EVENT_03_02_26_0062 = Mas, convenhamos, isso é um teatrinho de criança.|Tá na hora de baixar a cortina!
+EVENT_03_02_27_0010 = Jabberwock, Jabberwock, o monstro grandão!|Vai <color=BLUE><ruby=Alice>me</ruby></color> papar todinha, que malvadão!
+EVENT_03_02_27_0020 = Jabberwock, Jabberwock, com seu bocão!|Engole de uma vez até <honorific m=o herói f=a heroína> forte|de bom coração!
+EVENT_03_02_27_0030 = Presas na jaula ao lado do monstro, as duas meninas cantam alegremente.<keywait>||Eu me preocupo se não sentem medo, mas, no fim das contas, foram elas que invocaram o monstro. É natural que não estejam assustadas.
+EVENT_03_02_27_0040 = Ora, ora. Jabberwock, você também quer|que <honorific m=o maninho f=a maninha> brinque com você?
+EVENT_03_02_27_0050 = Ou será que você quer|devorar <honorific m=o maninho f=a maninha>?
+EVENT_03_02_27_0060 = Tudo bem.|<honorific m=O maninho é tão bonzinho f=A maninha é tão boazinha> que com certeza vai deixar.|Vamos fazer manha à vontade!
+EVENT_03_02_27_0070 = Pelo visto, o monstro não pretende sair do caminho.|Para salvar as meninas, só nos resta derrotá-lo, mas...
+EVENT_03_02_27_0071 = Ngh...|Para baixar a cortina do teatrinho,|deve ser preciso derrotar aquele monstro, mas...
+EVENT_03_02_27_0072 = O-O que é isso...?!|Essa pressão de energia mágica não é normal!|Lutar agora com aquele monstro parece perigoso demais!
+EVENT_03_02_27_0080 = Que força descomunal ele emana.|Atacar assim é perigoso demais.|Talvez devamos recuar por ora.
+EVENT_03_02_27_0081 = Isto é ruim... Essa energia mágica e essa sede de sangue são de outra natureza, nada como os outros Servos.|Talvez seja melhor recuar e traçar um plano.
+EVENT_03_02_27_0082 = Quem quiser acabar com o teatrinho que derrote o monstro. Deve ser essa a ideia.|Vamos bater em retirada e bolar um plano!
+EVENT_03_02_27_0090 = Com suor na testa, <color=BLUE><servant_rank></color>|se mostra receosa como nunca.<keywait>||De fato, enfrentar aquele monstro agora|pode ser perigoso.<keywait>||Aqui, o melhor é...
+EVENT_03_02_27_0091 = Com o olhar afiado no monstro,|<color=BLUE><servant_rank></color> tem a testa molhada de suor.<keywait>||Se até <color=BLUE><servant_rank></color> diz isso,|enfrentar aquele monstro agora pode ser perigoso.<keywait>||Aqui, o melhor é...
+EVENT_03_02_27_0092 = As gracinhas de sempre desaparecem,|e <color=BLUE><servant_rank></color> murmura em tom sério.<keywait>||Se ela ficou tão séria assim,|deve ser perigoso enfrentar aquele monstro agora.<keywait>||Aqui, o melhor é...
+EVENT_03_02_27_0100 = Fugir.<Voice=SC_PLYR_EVENT_03_02_27_0100_A>|Enfrentar.<Voice=SC_PLYR_EVENT_03_02_27_0100_B>
+EVENT_03_02_28_0010 = Sei do perigo, mas o inimigo já está diante de mim.|Não dá para simplesmente fugir.<keywait>||Eu me posiciono para dar ordens a <color=BLUE><servant_rank></color>.
+EVENT_03_02_29_0010 = Por um instante, um punho que mais parece|uma rocha gigantesca encobre o céu. Em seguida,|um impacto violento na cabeça, e tudo fica branco.<keywait>||Uma força fora de escala. Será que aquilo é o Servo delas?
+EVENT_03_02_29_0020 = Para derrotá-lo, falta algo fundamental.|É uma força tão esmagadora|que me leva a pensar assim.<keywait>||Para enfrentá-lo mais uma vez,|ponho força nas pernas e tento erguer o tronco.
+EVENT_03_02_29_0030 = Mas...<keywait>||As pernas em que tentei pôr força já não estavam ali.
+EVENT_03_02_30_0010 = Umu. É o mais sensato.|Vamos recuar por ora!
+EVENT_03_02_30_0010_00 = Ué?|Você já vai embora, <honorific m=maninho f=maninha>?!
+EVENT_03_02_30_0010_01 = As Alices vão ficar esperando aqui.
+EVENT_03_02_30_0010_02 = Volte para salvar a gente, sem falta!
+EVENT_03_02_30_0011 = É. É o mais sensato.|Vamos recuar por ora.
+EVENT_03_02_30_0012 = Concordo, <ruby=Mestre>meu amo</ruby>.|Entre os trinta e seis estratagemas, o melhor é fugir.|Vamos recuar por enquanto!
+EVENT_03_02_31_0010 = Quem diria que aquele monstro tinha tamanha força.|Até para um faz de conta há limites!
+EVENT_03_02_31_0011 = A força daquele monstro era assustadora.|Aquilo já passou completamente dos limites de uma brincadeira.
+EVENT_03_02_31_0012 = Que fuga digna de coelho! Foi esplêndida!|... Bom, eu sou raposa.
+EVENT_03_02_31_0020 = O que faremos, <ruby=Mestre>Maestro</ruby>?|Tens alguma ideia brilhante?
+EVENT_03_02_31_0021 = ... Mas, desse jeito, esqueça as informações sobre o inimigo: nem a primeira chave vamos conseguir.|<honorific m=Mestre f=Mestra>, tem algum bom plano?
+EVENT_03_02_31_0022 = Mas, com um bicho daqueles lá, não vai dar pra pegar nem a primeira chave...|<ruby=Mestre>Meu amo</ruby>, tem alguma ideia brilhante?
+EVENT_03_02_31_0030 = E eu é que sei?<Voice=SC_PLYR_EVENT_03_02_31_0030_A>|Eu sirvo de isca...<Voice=SC_PLYR_EVENT_03_02_31_0030_B>|A Saber serve de sacrifício...<Voice=SC_PLYR_EVENT_03_02_31_0030_C>|Chamar o coelho?<Voice=SC_PLYR_EVENT_03_02_31_0030_D>
+EVENT_03_02_31_0030_00_00 = Hm? Tu, servir de isca?|Isso eu não permito.|Antes que te sacrifiques, eu mesma...
+EVENT_03_02_31_0030_00_01 = Hum? Eu, servir de sacrifício?|Que ousadia a tua.|Nesse caso...
+EVENT_03_02_31_0030_01 = Epa, epa! Que cena mais engraçada!|Até <honorific m=o herói fortão f=a heroína fortona>, na caçada,|treme diante da fera malvada!
+EVENT_03_02_31_0031 = E eu é que sei?<Voice=SC_PLYR_EVENT_03_02_31_0031_A>|Eu sirvo de isca...<Voice=SC_PLYR_EVENT_03_02_31_0031_B>|O Archer se ajoelha e implora...<Voice=SC_PLYR_EVENT_03_02_31_0031_C>|Chamar o coelho?<Voice=SC_PLYR_EVENT_03_02_31_0031_D>
 EVENT_03_02_31_0031_00 =
 EVENT_03_02_31_0031_01 =
-EVENT_03_02_31_0032 =
-EVENT_03_02_31_0032_00 =
-EVENT_03_02_31_0032_01 =
-EVENT_03_02_31_0040 =
-EVENT_03_02_31_0050 =
-EVENT_03_02_31_0051 =
-EVENT_03_02_31_0052 =
-EVENT_03_02_31_0060 =
-EVENT_03_02_31_0070 =
-EVENT_03_02_31_0080 =
-EVENT_03_02_31_0090 =
-EVENT_03_02_31_0100 =
-EVENT_03_02_31_0101 =
-EVENT_03_02_31_0102 =
-EVENT_03_02_31_0110 =
-EVENT_03_02_31_0110_00 =
-EVENT_03_02_31_0110_01 =
-EVENT_03_02_31_0110_02 =
-EVENT_03_02_31_0111 =
-EVENT_03_02_31_0111_00 =
-EVENT_03_02_31_0111_01 =
-EVENT_03_02_31_0111_02 =
-EVENT_03_02_31_0111_03 =
-EVENT_03_02_31_0111_04 =
-EVENT_03_02_31_0112 =
-EVENT_03_02_31_0112_00 =
-EVENT_03_02_31_0112_01 =
-EVENT_03_02_31_0112_03 =
-EVENT_03_02_31_0112_04 =
-EVENT_03_02_32_0010 =
-EVENT_03_02_32_0020 =
-EVENT_03_02_32_0030 =
-EVENT_03_02_32_0040 =
-EVENT_03_02_32_0050 =
-EVENT_03_02_33_0010 =
-EVENT_03_02_34_0010 =
-EVENT_03_02_34_0020 =
-EVENT_03_02_34_0030 =
-EVENT_03_02_35_0010 =
-EVENT_03_02_35_0020 =
-EVENT_03_02_35_0030 =
-EVENT_03_02_35_0040 =
-EVENT_03_02_35_0050 =
-EVENT_03_02_35_0060 =
-EVENT_03_02_35_0070 =
-EVENT_03_02_35_0070_00 =
-EVENT_03_02_35_0070_01 =
-EVENT_03_02_35_0070_02 =
-EVENT_03_02_35_0070_03 =
-EVENT_03_02_35_0070_04 =
-EVENT_03_02_40_0010 =
-EVENT_03_02_40_0020 =
-EVENT_03_02_40_0030 =
-EVENT_03_02_40_0040 =
-EVENT_03_02_40_0050 =
-EVENT_03_02_41_0010 =
-EVENT_03_02_42_0010 =
-EVENT_03_02_42_0020 =
-EVENT_03_02_42_0030 =
-EVENT_03_02_43_0010 =
-EVENT_03_02_43_0020 =
-EVENT_03_02_43_0030 =
-EVENT_03_02_43_0040 =
-EVENT_03_02_43_0050 =
-EVENT_03_02_43_0060 =
-EVENT_03_02_43_0070 =
-EVENT_03_02_43_0070_00 =
-EVENT_03_02_47_0010 =
-EVENT_03_02_47_0010_00 =
-EVENT_03_02_47_0010_01 =
-EVENT_03_02_47_0011 =
-EVENT_03_02_47_0011_00 =
-EVENT_03_02_47_0011_01 =
-EVENT_03_02_47_0012 =
-EVENT_03_02_47_0012_00 =
-EVENT_03_02_47_0012_01 =
-EVENT_03_02_48_0010 =
-EVENT_03_02_48_0020 =
-EVENT_03_02_48_0030 =
-EVENT_03_02_48_0040 =
-EVENT_03_02_48_0050 =
-EVENT_03_02_49_0010 =
-EVENT_03_02_50_0010 =
-EVENT_03_02_50_0020 =
-EVENT_03_02_50_0030 =
-EVENT_03_02_51_0010 =
-EVENT_03_02_51_0020 =
-EVENT_03_02_51_0030 =
-EVENT_03_02_51_0040 =
-EVENT_03_02_51_0050 =
-EVENT_03_02_51_0060 =
-EVENT_03_02_51_0070 =
-EVENT_03_02_51_0070_00 =
-EVENT_03_02_55_0010 =
-EVENT_03_02_55_0011 =
-EVENT_03_02_55_0012 =
-EVENT_03_02_55_0020 =
-EVENT_03_02_55_0021 =
-EVENT_03_02_55_0021_00 =
-EVENT_03_02_55_0022 =
-EVENT_03_02_55_0030 =
-EVENT_03_02_55_0031 =
-EVENT_03_02_55_0032 =
-EVENT_03_02_55_0040 =
-EVENT_03_02_55_0041 =
-EVENT_03_02_58_0010 =
-EVENT_03_02_58_0020 =
-EVENT_03_02_59_0010 =
-EVENT_03_02_59_0020 =
-EVENT_03_02_59_0021 =
-EVENT_03_02_59_0022 =
-EVENT_03_02_59_0030 =
-EVENT_03_02_59_0040 =
-EVENT_03_02_59_0050 =
-EVENT_03_02_60_0010 =
-EVENT_03_02_60_0010_00 =
-EVENT_03_02_60_0011 =
-EVENT_03_02_60_0011_00 =
-EVENT_03_02_60_0011_01 =
-EVENT_03_02_60_0011_02 =
-EVENT_03_02_60_0012 =
-EVENT_03_02_60_0012_00 =
-EVENT_03_02_60_0012_01 =
-EVENT_03_02_60_0012_02 =
-EVENT_03_02_61_0010 =
-EVENT_03_02_61_0020 =
-EVENT_03_02_62_0010 =
-EVENT_03_02_62_0020 =
-EVENT_03_02_62_0030 =
-EVENT_03_02_62_0031 =
-EVENT_03_02_62_0032 =
-EVENT_03_02_62_0040 =
-EVENT_03_02_62_0041 =
-EVENT_03_02_62_0041_00 =
-EVENT_03_02_62_0042 =
-EVENT_03_02_62_0042_00 =
-EVENT_03_02_62_0050 =
-EVENT_03_02_63_0010 =
-EVENT_03_02_63_0011 =
-EVENT_03_02_63_0012 =
-EVENT_03_02_64_0010 =
-EVENT_03_02_64_0010_00 =
-EVENT_03_02_64_0010_01 =
-EVENT_03_02_64_0010_01_00 =
-EVENT_03_02_64_0010_02 =
-EVENT_03_02_64_0010_03 =
-EVENT_03_02_64_0010_04 =
-EVENT_03_02_64_0010_05 =
-EVENT_03_02_64_0010_06 =
-EVENT_03_02_64_0010_07 =
-EVENT_03_02_64_0011 =
-EVENT_03_02_64_0011_00 =
-EVENT_03_02_64_0011_01 =
-EVENT_03_02_64_0011_01_00 =
-EVENT_03_02_64_0011_02 =
-EVENT_03_02_64_0011_03 =
-EVENT_03_02_64_0011_05 =
-EVENT_03_02_64_0011_06 =
-EVENT_03_02_64_0012 =
-EVENT_03_02_64_0012_00 =
-EVENT_03_02_64_0012_01 =
-EVENT_03_02_64_0012_01_00 =
-EVENT_03_02_64_0012_02 =
-EVENT_03_02_64_0012_03 =
-EVENT_03_02_64_0012_05 =
-EVENT_03_02_64_0012_06 =
-EVENT_03_02_64_0012_07 =
-EVENT_03_02_65_0010 =
-EVENT_03_02_65_0011 =
-EVENT_03_02_65_0012 =
-EVENT_03_02_65_0020 =
-EVENT_03_02_65_0030 =
-EVENT_03_02_65_0040 =
-EVENT_03_02_65_0040_00 =
-EVENT_03_02_65_0040_01 =
-EVENT_03_02_65_0040_02 =
-EVENT_03_02_65_0041 =
-EVENT_03_02_65_0042 =
-EVENT_03_02_66_0020 =
-EVENT_03_02_66_0021 =
-EVENT_03_02_66_0022 =
-EVENT_03_02_66_0030 =
-EVENT_03_02_66_0040 =
-EVENT_03_02_66_0050 =
-EVENT_03_02_66_0060 =
-EVENT_03_02_66_0070 =
-EVENT_03_02_66_0080 =
-EVENT_03_02_67_0010 =
-EVENT_03_02_67_0020 =
-EVENT_03_02_68_0010 =
-EVENT_03_02_68_0020 =
-EVENT_03_02_69_0010 =
-EVENT_03_02_69_0020 =
-EVENT_03_02_70_0010 =
-EVENT_03_02_70_0020 =
-EVENT_03_02_70_0030 =
-EVENT_03_02_70_0040 =
-EVENT_03_02_70_0050 =
-EVENT_03_02_70_0060 =
-EVENT_03_02_70_0070 =
-EVENT_03_02_70_0071 =
-EVENT_03_02_70_0072 =
-EVENT_03_02_70_0080 =
-EVENT_03_02_70_0081 =
-EVENT_03_02_70_0082 =
-EVENT_03_02_70_0090 =
-EVENT_03_02_70_0100 =
-EVENT_03_02_71_0010 =
-EVENT_03_02_71_0010_00 =
-EVENT_03_02_71_0020 =
-EVENT_03_02_71_0020_00 =
-EVENT_03_02_71_0020_01 =
-EVENT_03_02_71_0020_02 =
-EVENT_03_02_71_0030 =
-EVENT_03_02_71_0040 =
-EVENT_03_02_71_0041 =
-EVENT_03_02_71_0042 =
-EVENT_03_02_71_0050 =
-EVENT_03_02_71_0051 =
-EVENT_03_02_71_0052 =
-EVENT_03_02_72_0010 =
-EVENT_03_02_72_0020 =
-EVENT_03_02_72_0020_00 =
-EVENT_03_02_72_0020_00_00 =
-EVENT_03_02_74_0010_00 =
-EVENT_03_02_74_0011_00 =
-EVENT_03_02_74_0012_00 =
-EVENT_03_02_75_0010_00 =
-EVENT_03_02_75_0010_01 =
-EVENT_03_02_75_0011_00 =
-EVENT_03_02_75_0011_01 =
-EVENT_03_02_75_0012_00 =
-EVENT_03_02_75_0012_01 =
-EVENT_03_02_75_0020 =
-EVENT_03_02_75_0020_00 =
-EVENT_03_02_75_0030 =
-EVENT_03_02_75_0030_00 =
-EVENT_03_02_75_0030_01 =
-EVENT_03_02_75_0030_02 =
-EVENT_03_02_75_0030_03 =
-EVENT_03_02_75_0030_04 =
-EVENT_03_02_75_0030_05 =
-EVENT_03_02_75_0030_06 =
-EVENT_03_02_75_0040 =
-EVENT_03_02_75_0050 =
-EVENT_03_02_75_0060 =
-EVENT_03_02_75_0070 =
-EVENT_03_02_75_0080 =
-EVENT_03_02_75_0090 =
-EVENT_03_02_75_0100 =
-EVENT_03_02_75_0110 =
-EVENT_03_02_75_0120 =
-EVENT_03_02_75_0130 =
-EVENT_03_02_75_0140 =
-EVENT_03_02_75_0150 =
-EVENT_03_02_75_0160 =
-EVENT_03_02_75_0170 =
-EVENT_03_02_75_0180 =
-EVENT_03_02_75_0190 =
-EVENT_03_02_75_0200 =
-EVENT_03_02_75_0210 =
-EVENT_03_02_75_0230 =
-EVENT_03_02_75_0240 =
-EVENT_03_02_75_0250 =
-EVENT_03_02_75_0260 =
-EVENT_03_02_75_0270 =
-EVENT_03_02_75_0280 =
-EVENT_03_02_75_0290 =
-EVENT_03_02_75_0300 =
-EVENT_03_02_75_0310 =
-EVENT_03_02_75_0320 =
-EVENT_03_02_75_0330 =
-EVENT_03_02_75_0340 =
-EVENT_03_02_75_0350 =
-EVENT_03_02_75_0360 =
-EVENT_03_02_75_0370 =
-EVENT_03_02_75_0380 =
-EVENT_03_02_75_0390 =
-EVENT_03_02_75_0400 =
-EVENT_03_02_75_0410 =
-EVENT_03_02_75_0410_00 =
-EVENT_03_02_75_0420 =
-EVENT_03_02_75_0421 =
-EVENT_03_02_75_0422 =
-EVENT_03_02_75_0430 =
-EVENT_03_02_75_0431 =
-EVENT_03_02_75_0432 =
-EVENT_03_02_76_0010 =
-EVENT_03_02_76_0010_00 =
-EVENT_03_02_76_0010_01 =
-EVENT_03_02_76_0010_02 =
-EVENT_03_02_76_0010_03 =
-EVENT_03_02_76_0011 =
-EVENT_03_02_76_0011_01 =
-EVENT_03_02_76_0011_02 =
-EVENT_03_02_76_0012 =
-EVENT_03_02_76_0012_01 =
-EVENT_03_02_76_0012_02 =
-EVENT_03_02_76_0020 =
-EVENT_03_02_76_0021 =
-EVENT_03_02_76_0022 =
-EVENT_03_02_76_0030 =
-EVENT_03_02_76_0031 =
-EVENT_03_02_76_0032 =
-EVENT_03_02_76_0040 =
-EVENT_03_02_76_0041 =
-EVENT_03_02_76_0042 =
-EVENT_03_02_77_0010 =
-EVENT_03_02_77_0011 =
-EVENT_03_02_77_0012 =
-EVENT_03_02_78_0010 =
-EVENT_03_02_78_0011 =
-EVENT_03_02_78_0012 =
-EVENT_03_02_78_0020 =
-EVENT_03_02_78_0021 =
-EVENT_03_02_78_0022 =
-EVENT_03_02_79_0010 =
-EVENT_03_02_79_0011 =
-EVENT_03_02_79_0012 =
-EVENT_03_02_79_0012_00 =
-EVENT_03_02_79_0020 =
-EVENT_03_02_79_0021 =
-EVENT_03_02_79_0030 =
-EVENT_03_02_79_0031 =
-EVENT_03_02_79_0032 =
-EVENT_03_02_79_0040 =
-EVENT_03_02_79_0040_00 =
-EVENT_03_02_79_0041 =
-EVENT_03_02_79_0042 =
-EVENT_03_02_79_0042_00 =
-EVENT_03_02_79_0050 =
-EVENT_03_02_79_0051 =
-EVENT_03_02_79_0052 =
-EVENT_03_02_79_0060 =
-EVENT_03_02_79_0061 =
-EVENT_03_02_79_0062 =
-EVENT_03_02_79_0070 =
-EVENT_03_02_80_0010 =
-EVENT_03_02_80_0011 =
-EVENT_03_02_80_0012 =
-EVENT_03_02_81_0010 =
-EVENT_03_02_81_0011 =
-EVENT_03_02_81_0012 =
-EVENT_03_02_82_0010 =
-EVENT_03_02_82_0011 =
-EVENT_03_02_82_0012 =
-EVENT_03_02_82_0020 =
-EVENT_03_02_83_0010 =
-EVENT_03_02_83_0020 =
-EVENT_03_02_83_0021 =
-EVENT_03_02_83_0022 =
-EVENT_03_02_83_0030 =
-EVENT_03_02_83_0031 =
-EVENT_03_02_83_0032 =
-EVENT_03_02_83_0040 =
-EVENT_03_02_83_0041 =
-EVENT_03_02_83_0042 =
+EVENT_03_02_31_0032 = E eu é que sei?<Voice=SC_PLYR_EVENT_03_02_31_0032_A>|Eu sirvo de isca...<Voice=SC_PLYR_EVENT_03_02_31_0032_B>|A Caster morde o monstro...<Voice=SC_PLYR_EVENT_03_02_31_0032_C>|Chamar o coelho?<Voice=SC_PLYR_EVENT_03_02_31_0032_D>
+EVENT_03_02_31_0032_00 = Não brinque com isso, por favor.|É claro que eu não ia permitir uma coisa dessas.|Antes de entregar você, meu amo, eu mesma...
+EVENT_03_02_31_0032_01 = Entendi!|É a hora de a raposa fazer jus à fama, né?|Eu vou lá e, nhac, abocanho o monstro pela cabeça...
+EVENT_03_02_31_0040 = Mas isso é mais que natural!|Só escudo e asas? Vai mal, vai mal!|Cadê a <color=RED>arma lendária</color>, afinal?
+EVENT_03_02_31_0050 = Uma arma lendária?|Entendo. Então é essa a ideia!
+EVENT_03_02_31_0051 = Ah, é? Agora é uma arma lendária.|Soa mais atraente que escudo ou asas, mas...
+EVENT_03_02_31_0052 = Depois do escudo e das asas, uma arma, né?|Isto aqui tá virando um RPG de fantasia de vez.
+EVENT_03_02_31_0060 = Para forjar a <color=RED>Espada Vorpal</color>,|pedra que brilha é o material:|<color=RED>malaquita</color>, são <color=RED>três</color>, e ponto final!
+EVENT_03_02_31_0070 = Pedrinhas tão brilhantes, tão belas,|dentro do tronco, procure por elas,|nas <color=RED>gigantes árvores tagarelas</color>!
+EVENT_03_02_31_0080 = Junte as pedrinhas a reluzir.|Tim, tim, tom, tom! A Chaleira ferreira|a Espada Vorpal vai produzir.
+EVENT_03_02_31_0090 = Com as três pedrinhas na sua mão,|volte para cá, e sem lentidão!
+EVENT_03_02_31_0100 = Ora, vejam só. Se entregarmos os três materiais,|farão para nós a tal arma lendária.
+EVENT_03_02_31_0101 = Entendo.|Se entregarmos três <color=RED>malaquitas</color>,|vão fazer a tal arma lendária.
+EVENT_03_02_31_0102 = Entendi.|É uma Quest de coleta de pedras preciosas|pra fazer a arma lendária, né?
+EVENT_03_02_31_0110 = O que faremos? Voltamos pela Arena|à procura das tais <color=RED>malaquitas</color>?
+EVENT_03_02_31_0110_00 = As pedras que buscamos parecem estar espalhadas por toda parte.|Vejamos bem o mapa e procuremos com eficiência.
+EVENT_03_02_31_0110_01 = Junte as pedrinhas a reluzir.|Tim, tim, tom, tom! A Chaleira ferreira|a <color=RED>Espada Vorpal</color> vai produzir.
+EVENT_03_02_31_0110_02 = Nas <color=RED>gigantes árvores tagarelas</color>,|junte as <color=RED>três</color> pedrinhas tão belas|e volte para cá correndo com elas!
+EVENT_03_02_31_0111 = O que fazemos, <honorific m=Mestre f=Mestra>?|Voltamos pela Arena para procurar?
+EVENT_03_02_31_0111_00 = As malaquitas parecem estar espalhadas por toda parte.|Vamos olhar bem o mapa e procurar com eficiência.
+EVENT_03_02_31_0111_01 = A voz que ecoou do céu|era a daquela menina.
+EVENT_03_02_31_0111_02 = Controlar raios para queimar uma árvore...|Parece tão pequena, mas é assustadora.
+EVENT_03_02_31_0111_03 = Sinto pela árvore,|mas conseguimos a pedra que buscávamos.
+EVENT_03_02_31_0111_04 = Vamos procurar as duas malaquitas que faltam.
+EVENT_03_02_31_0112 = Não posso ser eliminada sem ver a figura heroica do meu amo com a arma lendária.|Vamos achar essas malaquitas custe o que custar!
+EVENT_03_02_31_0112_00 = Parece que as malaquitas estão espalhadas por toda parte.|Vamos olhar bem o mapa e percorrer tudo com eficiência!
+EVENT_03_02_31_0112_01 = A voz que ecoou do céu|era a daquela pirralhinha, né?
+EVENT_03_02_31_0112_03 = Coitada da árvore, mas conseguimos|a pedra que a gente procurava.
+EVENT_03_02_31_0112_04 = Vamos lá achar as duas malaquitas que faltam!
+EVENT_03_02_32_0010 = No fim da passagem, ergue-se uma árvore gigantesca.<keywait>||De barba preta e olhos arregalados, ela me encara fixamente.
+EVENT_03_02_32_0020 = Ora, ora. O que você|está fazendo num lugar assim?|Devia estar dormindo no quarto do hospital!
+EVENT_03_02_32_0030 = Porque você, <color=BLUE>Alice</color>,|não é como as crianças comuns.|Tem que ficar dormindo na cama.
+EVENT_03_02_32_0040 = Mas que menina mais difícil você é!|O que é preciso fazer para que, quietinha,|obedeça ao que o papai diz?
+EVENT_03_02_32_0050 = Quero malaquita.<Voice=SC_PLYR_EVENT_03_02_32_0050_A>|Quero a espada lendária.<Voice=SC_PLYR_EVENT_03_02_32_0050_B>|Eu não sou a Alice.<Voice=SC_PLYR_EVENT_03_02_32_0050_C>
+EVENT_03_02_33_0010 = Ora, mas que indelicadeza a minha.|Então não tenho nada a tratar com você.|Saia daqui imediatamente.
+EVENT_03_02_34_0010 = Ora, ora, <color=BLUE>Alice</color>.|O que está fazendo num lugar assim?|Devia estar dormindo no quarto do hospital!
+EVENT_03_02_34_0020 = Mas que menina mais difícil você é!|O que é preciso fazer para que, quietinha,|obedeça ao que o papai diz?
+EVENT_03_02_34_0030 = Quero malaquita.<Voice=SC_PLYR_EVENT_03_02_34_0030_A>|Quero a espada lendária.<Voice=SC_PLYR_EVENT_03_02_34_0030_B>|Eu não sou a Alice.<Voice=SC_PLYR_EVENT_03_02_34_0030_C>
+EVENT_03_02_35_0010 = Mas que absurdo! Não pode!|Uma coisa dessas é cedo para você.|Seja boazinha, vá para a cama e feche os olhos.
+EVENT_03_02_35_0020 = Poxa! O papai vive dando sermão em <color=BLUE><ruby=eu>Alice</ruby></color> assim!
+EVENT_03_02_35_0030 = <color=BLUE><ruby=eu>Alice</ruby></color> está se divertindo.|Não atrapalhe a brincadeira com <honorific m=o maninho f=a maninha>!
+EVENT_03_02_35_0040 = Ei, ei! Mas que menina mais birrenta.|Daqui a pouco você já é uma adulta.|Não responda, escute e obedeça.
+EVENT_03_02_35_0050 = Os adultos são todos assim. Querem algo de <color=BLUE><ruby=eu>Alice</ruby></color>? Só aí tratam <color=BLUE><ruby=eu>Alice</ruby></color> como adulta...
+EVENT_03_02_35_0060 = Então <color=BLUE><ruby=eu>Alice</ruby></color> quer ser criança para sempre, sempre!
+EVENT_03_02_35_0070 = Se é para atrapalhar a brincadeira de <color=BLUE><ruby=eu>Alice</ruby></color>, <color=BLUE><ruby=eu>Alice</ruby></color> não precisa mais de papai nenhum!!
+EVENT_03_02_35_0070_00 = GRAAAaaaAAAaaaAAAH!! Aliiiiiceeeeee!!
+EVENT_03_02_35_0070_01 = A voz que veio dos céus|era a daquela menina.
+EVENT_03_02_35_0070_02 = Controlar raios para queimar uma árvore...|Parece tão pequena, mas é uma maga temível.
+EVENT_03_02_35_0070_03 = Sinto pela árvore,|mas conseguimos a pedra que buscávamos.
+EVENT_03_02_35_0070_04 = Vamos procurar as duas malaquitas que faltam.
+EVENT_03_02_40_0010 = No fundo da passagem, cresce uma árvore viçosa.<keywait>||Com um olhar que parece um pouco solitário, ela me observa.
+EVENT_03_02_40_0020 = Minha nossa! O que você|está fazendo num lugar assim?|O corpinho já está melhor?
+EVENT_03_02_40_0030 = Mas escute bem, minha <color=BLUE>Alice</color>.|Você sofreu um acidente enorme.|Não pode ir lá para fora.
+EVENT_03_02_40_0040 = Mas que menina mais difícil você é!|O que é preciso fazer para que, quietinha,|obedeça ao que a mamãe diz?
+EVENT_03_02_40_0050 = Quero malaquita.<Voice=SC_PLYR_EVENT_03_02_40_0050_A>|Quero a espada lendária.<Voice=SC_PLYR_EVENT_03_02_40_0050_B>|... Não está me confundindo?<Voice=SC_PLYR_EVENT_03_02_40_0050_C>
+EVENT_03_02_41_0010 = Ora, é mesmo? Me desculpe.|Então não tenho nada a tratar com você.|Afaste-se logo daqui.
+EVENT_03_02_42_0010 = Minha nossa, minha <color=BLUE>Alice</color>!|Você sofreu um acidente enorme.|Não pode ir lá para fora.
+EVENT_03_02_42_0020 = Mas que menina mais difícil você é!|O que é preciso fazer para que, quietinha,|obedeça ao que a mamãe diz?
+EVENT_03_02_42_0030 = Quero malaquita.<Voice=SC_PLYR_EVENT_03_02_42_0030_A>|Quero a espada lendária.<Voice=SC_PLYR_EVENT_03_02_42_0030_B>|... Não está me confundindo?<Voice=SC_PLYR_EVENT_03_02_42_0030_C>
+EVENT_03_02_43_0010 = Minha nossa, não pode!|Isso não é seu.|Seja boazinha, vá para a cama e durma.
+EVENT_03_02_43_0020 = Poxa! A mamãe vive dando bronca em <color=BLUE><ruby=eu>Alice</ruby></color> assim.
+EVENT_03_02_43_0030 = <color=BLUE><ruby=eu>Alice</ruby></color> está se divertindo.|Não atrapalhe a brincadeira com <honorific m=o maninho f=a maninha>!
+EVENT_03_02_43_0040 = Que coisa feia! Não responda assim.|Você ainda é uma criancinha.|Tem que obedecer aos adultos.
+EVENT_03_02_43_0050 = Os adultos são todos assim. Quando não convém ouvir <color=BLUE><ruby=eu>Alice</ruby></color>,|tratam <color=BLUE><ruby=eu>Alice</ruby></color> como criança...
+EVENT_03_02_43_0060 = <color=BLUE><ruby=eu>Alice</ruby></color> não é mais criança. Já é uma adulta de verdade e decide tudo sozinha!
+EVENT_03_02_43_0070 = Se é para atrapalhar a brincadeira de <color=BLUE><ruby=eu>Alice</ruby></color>, <color=BLUE><ruby=eu>Alice</ruby></color> não precisa mais de mamãe nenhuma!!
+EVENT_03_02_43_0070_00 = GRAAAaaaAAAaaah! Aliiiiceeeeee!!
+EVENT_03_02_47_0010 = E lá se foi outra árvore queimada.|Destruir tudo de que não gosta... É pura birra de criança.
+EVENT_03_02_47_0010_00 = Só que... a voz da menina que ressoou dos céus|parecia ter tristeza misturada à raiva.
+EVENT_03_02_47_0010_01 = ... Pois bem, conseguimos a pedra que buscávamos.|Agora só falta uma malaquita.
+EVENT_03_02_47_0011 = E lá se foi outra árvore queimada.|Destruir tudo de que não gosta... É pura birra de criança.
+EVENT_03_02_47_0011_00 = Só que... a voz da menina que ecoou do céu|parecia ter tristeza misturada à raiva.
+EVENT_03_02_47_0011_01 = ... Pois bem, conseguimos a pedra que buscávamos.|Agora só falta uma malaquita.
+EVENT_03_02_47_0012 = E lá foi ela queimar outra árvore.|Quebrar tudo de que não gosta... Birra de criança dá medo.
+EVENT_03_02_47_0012_00 = Só que... a voz dela, quando ecoou do céu,|parecia ter mais tristeza do que raiva...
+EVENT_03_02_47_0012_01 = ... Enfim, conseguimos a pedra que a gente procurava.|Agora só falta uma malaquita!
+EVENT_03_02_48_0010 = Uma árvore grande e antiga se ergue diante de mim.<keywait>||Enquanto olho para ela e sua farta barba branca...
+EVENT_03_02_48_0020 = Ora, ora, mas é você!|O que está fazendo num lugar assim?|Não pode sair andando por aí à toa.
+EVENT_03_02_48_0030 = É que você, <color=BLUE>Alice</color>,|é uma criança muito especial.|Tem que ficar quietinha, dormindo.
+EVENT_03_02_48_0040 = Mas que trabalho você me dá!|O que é preciso fazer para que, quietinha,|obedeça ao que eu digo?
+EVENT_03_02_48_0050 = Quero malaquita.<Voice=SC_PLYR_EVENT_03_02_48_0050_A>|Quero a espada lendária.<Voice=SC_PLYR_EVENT_03_02_48_0050_B>|Eu não sou a Alice.<Voice=SC_PLYR_EVENT_03_02_48_0050_C>
+EVENT_03_02_49_0010 = Opa, é mesmo? Nesse caso,|não tenho nada a tratar com você.|Saia daqui o quanto antes.
+EVENT_03_02_50_0010 = Ora, ora, <color=BLUE>Alice</color>.|O que está fazendo num lugar assim?|Não pode sair andando por aí à toa, sem mais nem menos.
+EVENT_03_02_50_0020 = Mas que trabalho você me dá!|O que é preciso fazer para que, quietinha,|obedeça ao que eu digo?
+EVENT_03_02_50_0030 = Quero malaquita.<Voice=SC_PLYR_EVENT_03_02_50_0030_A>|Quero a espada lendária.<Voice=SC_PLYR_EVENT_03_02_50_0030_B>|Eu não sou a Alice.<Voice=SC_PLYR_EVENT_03_02_50_0030_C>
+EVENT_03_02_51_0010 = Mas que absurdo! Não pode!|Para uma criança, ainda é muito cedo.|Seja boazinha, volte para a cama e durma.
+EVENT_03_02_51_0020 = Poxa! O doutor vive|dando bronca em <color=BLUE><ruby=eu>Alice</ruby></color> assim!
+EVENT_03_02_51_0030 = <color=BLUE><ruby=eu>Alice</ruby></color> está se divertindo.|Não atrapalhe a brincadeira com <honorific m=o maninho f=a maninha>!
+EVENT_03_02_51_0040 = Ora, ora, mas que menina mais birrenta.|No fundo, você é muito boazinha.|Nada de reclamar, escute e obedeça.
+EVENT_03_02_51_0050 = Os adultos são todos assim. Só quando querem que <color=BLUE><ruby=eu>Alice</ruby></color> obedeça|é que tratam <color=BLUE><ruby=eu>Alice</ruby></color> como boazinha...
+EVENT_03_02_51_0060 = Então <color=BLUE><ruby=eu>Alice</ruby></color> não faz questão de ser boazinha!
+EVENT_03_02_51_0070 = Se é para atrapalhar a brincadeira de <color=BLUE><ruby=eu>Alice</ruby></color>, <color=BLUE><ruby=eu>Alice</ruby></color> não precisa de doutor nenhum!!
+EVENT_03_02_51_0070_00 = UGRAAaaAAAaaaAAAAH!! Aliiiceeeeeeee!!
+EVENT_03_02_55_0010 = Umu. Com isto, temos todas as pedras para fazer a arma.|... Ainda que mais uma árvore esquisita tenha sido sacrificada.
+EVENT_03_02_55_0011 = Muito bem. Com isto, temos todas as pedras para fazer a arma.|Ainda que mais uma árvore esquisita tenha sido sacrificada.
+EVENT_03_02_55_0012 = Conseguimos!|As três malaquitas estão reunidas.|Agora já deve dar pra fazer a arma lendária.
+EVENT_03_02_55_0020 = Aquelas três árvores|só diziam coisas inquietantes, mas...
+EVENT_03_02_55_0021 = Mas o que aquelas três árvores disseram...
+EVENT_03_02_55_0021_00 = ...
+EVENT_03_02_55_0022 = Só que o que as três árvores disseram|me deixou um tiquiiinho intrigada.|... Queria ir à raiz da questão. Por serem árvores, sabe?
+EVENT_03_02_55_0030 = ... Bem, não adianta pensar nisso agora.|Vamos nos concentrar em fazer a arma lendária.
+EVENT_03_02_55_0031 = ... Não, ficar pensando aqui não vai trazer resposta.|Por ora, vamos nos concentrar em fazer a arma lendária.
+EVENT_03_02_55_0032 = N-Nada, não foi nada!|E então, a gente já volta direto pro coelho?
+EVENT_03_02_55_0040 = O que achas, Maestro?|Vamos direto à forja do coelho?
+EVENT_03_02_55_0041 = O que acha, <honorific m=Mestre f=Mestra>?|Vamos direto à forja do coelho?
+EVENT_03_02_58_0010 = Trota que trota, chegou enfim|<honorific m=o herói f=a heroína>, trazendo para mim|três malaquitas brilhando assim!
+EVENT_03_02_58_0020 = E-E-E então, chegou a hora!|Na chaleira amarela, sem demora,|ponha as pedrinhas, agora, agora!
+EVENT_03_02_59_0010 = Você obteve a “Espada Vorpal”!
+EVENT_03_02_59_0020 = Oh!|Que porte mais valente!|És o próprio Odisseu!
+EVENT_03_02_59_0021 = Ah, é uma bela espada.|Parece menos uma arma de combate e mais uma espada preciosa, imbuída de energia mágica, mas...
+EVENT_03_02_59_0022 = Saiu a animação exclusiva!|<ruby=Mestre>Meu amo</ruby>, você entrou mesmo no papel, que maravilha!|Aê! <honorific m=Que herói f=Que heroína>!
+EVENT_03_02_59_0030 = Com essa espada, o monstro vai tremer, e o manto invencível vai se desfazer.
+EVENT_03_02_59_0040 = Ouça, <honorific m=bom herói f=boa heroína>, o meu pedido:|<color=BLUE>Alice</color> é uma criança que tem sofrido,|é um coraçãozinho triste e doído.
+EVENT_03_02_59_0050 = Por isso, com sua mão e essa espada,|ponha fim a esse sonho, frágil, quase nada.
+EVENT_03_02_60_0010 = Hum. Esse coelho...|Que canção mais enigmática ele canta...
+EVENT_03_02_60_0010_00 = Os preparativos para abater o monstro parecem completos...|Voltamos direto para junto das meninas?
+EVENT_03_02_60_0011 = Entregar uma arma dessas e pedir que se ponha fim a um sonho...|Que coisa mais sinistra de se dizer.
+EVENT_03_02_60_0011_00 = Os preparativos para acabar com o monstro parecem prontos...|Voltamos direto até as meninas?
+EVENT_03_02_60_0011_01 = <honorific m=Mestre f=Mestra>, não creio que seja o caso, mas...|pretende enfrentar aquele monstro assim mesmo?
+EVENT_03_02_60_0011_02 = Desafiá-lo sem nenhum plano é imprudência demais.|Vamos recuar por ora e voltar depois.
+EVENT_03_02_60_0012 = Hummm. Será que aquele coelho...|tá tentando salvar a menina?
+EVENT_03_02_60_0012_00 = Os preparativos pra acabar com o monstro devem estar perfeitos.|Voltamos até as pirralhinhas?
+EVENT_03_02_60_0012_01 = <ruby=Mestre>Meu amo</ruby>, não acredito que seja isso, mas...|você pretende lutar com aquele monstro assim mesmo?
+EVENT_03_02_60_0012_02 = Desafiar o monstro sem nenhum plano é imprudência demais.|Vamos recuar por ora!
+EVENT_03_02_61_0010 = Maestro.|Por acaso pretendes desafiar aquele monstro assim mesmo?
+EVENT_03_02_61_0020 = A força dele é imensurável.|Vamos recuar por ora e voltar depois.
+EVENT_03_02_62_0010 = Ah! <honorific m=Maninho f=Maninha>!|Você voltou para <color=BLUE><ruby=Alice>me</ruby></color> salvar!
+EVENT_03_02_62_0020 = Vamos, vamos, <honorific m=senhor herói f=senhora heroína>.|Salve logo as princesas presas!
+EVENT_03_02_62_0030 = A força do monstro ainda é colossal...|mas, com a espada que tens, deves conseguir fazer frente a ele.
+EVENT_03_02_62_0031 = A força do monstro continua imensa...|mas a <color=RED>Espada Vorpal</color> deve nos abrir uma brecha.
+EVENT_03_02_62_0032 = A força do monstro continua de dar medo...|mas, com a <color=RED>Espada Vorpal</color>, deve dar pra resolver.
+EVENT_03_02_62_0040 = O que faremos, <ruby=Mestre>Maestro</ruby>?|Desafiamos aquele monstro agora mesmo?
+EVENT_03_02_62_0041 = O que fazemos, <honorific m=Mestre f=Mestra>?|Enfrentamos aquele monstro agora mesmo?
+EVENT_03_02_62_0041_00 = Vamos enfrentar.<Voice=SC_PLYR_EVENT_03_02_62_0041_00_A>|Vou me preparar mais.<Voice=SC_PLYR_EVENT_03_02_62_0041_00_B>
+EVENT_03_02_62_0042 = O que a gente faz, <ruby=Mestre>meu amo</ruby>?|Já parte aquele monstro ao meio?
+EVENT_03_02_62_0042_00 = Vamos nessa, Caster!<Voice=SC_PLYR_EVENT_03_02_62_0042_00_A>|Vou me preparar mais.<Voice=SC_PLYR_EVENT_03_02_62_0042_00_B>
+EVENT_03_02_62_0050 = Vamos à luta.<Voice=SC_PLYR_EVENT_03_02_62_0050_A>|Vou me preparar mais.<Voice=SC_PLYR_EVENT_03_02_62_0050_B>
+EVENT_03_02_63_0010 = Entendo.|Então, quando estiveres com tudo pronto,|voltemos aqui.
+EVENT_03_02_63_0011 = Entendido. Com um adversário desses,|todo cuidado é pouco.|Quando estivermos prontos, voltamos aqui.
+EVENT_03_02_63_0012 = Entendi.|Então é hora de caprichar nos preparativos, né?|Quando estiver tudo pronto, a gente volta!
+EVENT_03_02_64_0010 = Umu.|Avante, Maestro!
+EVENT_03_02_64_0010_00 = A força do monstro ainda é colossal...|mas, com a espada que tens, deves conseguir fazer frente a ele.
+EVENT_03_02_64_0010_01 = O que faremos, <ruby=Mestre>Maestro</ruby>?|Desafiamos aquele monstro agora mesmo?
+EVENT_03_02_64_0010_01_00 = Vamos à luta.<Voice=SC_PLYR_EVENT_03_02_64_0010_01_00_A>|Vou me preparar mais.<Voice=SC_PLYR_EVENT_03_02_64_0010_01_00_B>
+EVENT_03_02_64_0010_02 = Que presença mais funesta.|Com aquele miasma negro,|nossos ataques não hão de alcançar o monstro.
+EVENT_03_02_64_0010_03 = ... Porém, isto...|Hum. Quem sabe já tenha chegado a vez|<honorific m=do nosso herói f=da nossa heroína> sem nome.
+EVENT_03_02_64_0010_04 = Deixe comigo!<Voice=SC_PLYR_EVENT_03_02_64_0010_04_A>|Meu coração não está pronto...<Voice=SC_PLYR_EVENT_03_02_64_0010_04_B>
+EVENT_03_02_64_0010_05 = Ora! Não é com o coração que se fazem preparativos.|Quem hesita, olhando para todos os lados, perde o momento!
+EVENT_03_02_64_0010_06 = Vamos, <ruby=Mestre>Maestro</ruby>,|mostra-me como brandes a tal Espada Vorpal!
+EVENT_03_02_64_0010_07 = Entendido!<Voice=SC_PLYR_EVENT_03_02_64_0010_07_A>|Meu coração ainda não está pronto...<Voice=SC_PLYR_EVENT_03_02_64_0010_07_B>
+EVENT_03_02_64_0011 = Muito bem.|Então, vamos começar...!
+EVENT_03_02_64_0011_00 = A força do monstro continua imensa...|mas a <color=RED>Espada Vorpal</color> deve nos abrir uma brecha.
+EVENT_03_02_64_0011_01 = O que fazemos, <honorific m=Mestre f=Mestra>?|Enfrentamos aquele monstro?
+EVENT_03_02_64_0011_01_00 = Vamos enfrentar.<Voice=SC_PLYR_EVENT_03_02_64_0011_01_00_A>|Vou me preparar mais.<Voice=SC_PLYR_EVENT_03_02_64_0011_01_00_B>
+EVENT_03_02_64_0011_02 = Sinto uma força funesta naquele miasma negro.|Se atacarmos assim, é provável que os golpes não surtam efeito.
+EVENT_03_02_64_0011_03 = Talvez já tenha chegado a vez|<honorific m=do nosso herói f=da nossa heroína> sem nome.
+EVENT_03_02_64_0011_05 = <honorific m=Ora, vamos. f=Onde foi parar a ousadia de sempre?>|A esta altura, não dá mais tempo de preparar o coração.|O inimigo não vai esperar, sabe?
+EVENT_03_02_64_0011_06 = Vamos, tome coragem.|É agora que você deve brandir a Espada Vorpal!
+EVENT_03_02_64_0012 = Certo!|Vou gravar na retina a pose heroica do <ruby=Mestre>meu amo</ruby>!
+EVENT_03_02_64_0012_00 = A força do monstro continua de dar medo...|mas, com a <color=RED>Espada Vorpal</color>, deve dar pra resolver.
+EVENT_03_02_64_0012_01 = O que a gente faz, <ruby=Mestre>meu amo</ruby>?|Já parte aquele monstro ao meio?
+EVENT_03_02_64_0012_01_00 = Vamos nessa, Caster!<Voice=SC_PLYR_EVENT_03_02_64_0012_01_00_A>|Vou me preparar mais.<Voice=SC_PLYR_EVENT_03_02_64_0012_01_00_B>
+EVENT_03_02_64_0012_02 = Credo... Que miasma mais sinistro.|Com um negócio desses grudado no corpo,|parece que nenhum ataque vai passar.
+EVENT_03_02_64_0012_03 = Faltou um pouquinho de suspense, mas acho que já chegou a hora de usar aquilo que a gente conseguiu ♥
+EVENT_03_02_64_0012_05 = Quêêê?!|Vai dar pra trás logo agora?|Meu amo, você é do tipo que trava na hora H?!
+EVENT_03_02_64_0012_06 = Não tem problema!|Eu tô aqui, de olho em você.|Pode brandir essa Espada Vorpal!
+EVENT_03_02_64_0012_07 = Aaah! Aaah!|Que máximo, <ruby=Mestre>meu amo</ruby>!|Uma <ruby=Legend>lenda</ruby> viva!
+EVENT_03_02_65_0010 = Maestro! Parece que chegou a hora|de brandir a tal espada lendária!
+EVENT_03_02_65_0011 = Vamos, <honorific m=Mestre f=Mestra>!|Acerte aquele monstro com um golpe|da espada lendária!
+EVENT_03_02_65_0012 = Então vamos lá, <honorific m=senhor herói f=senhora heroína>!|Com um golpe da espada lendária,|corte esse monstro ao meio!
+EVENT_03_02_65_0020 = Ai, que desastre!|Deixaram o Jabberwock pelado!
+EVENT_03_02_65_0030 = Muito bem, <honorific m=herói f=heroína> sem nome.|Mas será que consegue derrotar este aqui?|É que ele é muito forte!
+EVENT_03_02_65_0040 = Muito bem, agora nossos ataques também devem surtir efeito!|É aqui que a luta começa de verdade.|Vamos mostrar a nossa força!
+EVENT_03_02_65_0040_00 = Por um instante, um punho que mais parece|uma rocha gigantesca encobre o céu. Em seguida,|um impacto violento na cabeça, e tudo fica branco.<keywait>||Uma força fora de escala. Será que aquilo é o Servo delas?
+EVENT_03_02_65_0040_01 = Com a Espada Vorpal que obtive, rompi o miasma negro que envolvia o inimigo.<keywait>||O resto depende da minha habilidade <honorific m=como Mestre f=como Mestra>...<keywait>||Para enfrentá-lo mais uma vez, ponho força nas pernas e tento erguer o tronco.
+EVENT_03_02_65_0040_02 = Mas...<keywait>||As pernas em que tentei pôr força já não estavam ali.
+EVENT_03_02_65_0041 = Belo manejo da espada, <honorific m=Mestre f=Mestra>.|Agora nossos ataques também devem surtir efeito.|Bem, é a minha vez!
+EVENT_03_02_65_0042 = Agora nossos ataques também devem surtir efeito.|É aqui que a luta começa de verdade.|Vamos acabar com ele, <honorific m=senhor herói f=senhora heroína>!
+EVENT_03_02_66_0020 = Oh! Essa não é a chave do Coliseu?|Então estava com aquele monstro.
+EVENT_03_02_66_0021 = A primeira chave, é?|Quem diria que estava com aquele monstro.|Valeu o trabalho de derrotá-lo.
+EVENT_03_02_66_0022 = Oh! Essa é a primeira chave!|Então tava com aquele monstro, né?|Que bom que a gente deu um jeito de derrotar ele!
+EVENT_03_02_66_0030 = Uaaah!|Acabaram com o Jabberwock!
+EVENT_03_02_66_0040 = <honorific m=Maninho f=Maninha>, você é forte, hein?|Eu sabia, <honorific m=maninho f=maninha>, você é mesmo <honorific m=um herói f=uma heroína>.
+EVENT_03_02_66_0050 = Então, <color=BLUE><ruby=Alice>eu</ruby></color>,|o faz de conta acaba aqui.
+EVENT_03_02_66_0060 = E foi assim que <honorific m=o maninho salvou f=a maninha salvou> as princesas.|E viveram felizes para sempre.
+EVENT_03_02_66_0070 = Obrigada, <honorific m=maninho f=maninha>.|O faz de conta foi muito, muito divertido.|Você também se divertiu, não foi?
+EVENT_03_02_66_0080 = Foi divertido.<Voice=SC_PLYR_EVENT_03_02_66_0080_A>|Não foi divertido.<Voice=SC_PLYR_EVENT_03_02_66_0080_B>|Deu medo.<Voice=SC_PLYR_EVENT_03_02_66_0080_C>
+EVENT_03_02_67_0010 = Não é, não é?|<color=BLUE><ruby=Alice>Eu</ruby></color> sabia que você|ia dizer isso, <honorific m=maninho f=maninha>!
+EVENT_03_02_67_0020 = Isso mesmo, <color=BLUE><ruby=Alice>eu</ruby></color>.|O conto de fadas continua para sempre, sempre.|E nunca, nunca vai ter fim.
+EVENT_03_02_68_0010 = Ah, não. Que maldade, <honorific m=maninho f=maninha>.|<color=BLUE><ruby=Alice>Eu</ruby></color> queria ficar brincando|com você para sempre.
+EVENT_03_02_68_0020 = Não tem problema, <color=BLUE><ruby=Alice>eu</ruby></color>.|O conto de fadas continua para sempre, sempre.|E nunca, nunca vai ter fim.
+EVENT_03_02_69_0010 = Hihihi. O Jabberwock tem uma carinha um pouco assustadora,|mas disse que também se divertiu brincando com <honorific m=o maninho f=a maninha>!
+EVENT_03_02_69_0020 = É verdade, <color=BLUE><ruby=Alice>eu</ruby></color>.|Vamos brincar muito mais, com ele também.|O conto de fadas nunca, nunca vai ter fim.
+EVENT_03_02_70_0010 = Oba! Então <color=BLUE><ruby=Alice>eu</ruby></color> quero brincar|muito, muito mais com você, <honorific m=maninho f=maninha>!!
+EVENT_03_02_70_0020 = Com essas palavras, <color=BLUE>Alice</color> abre um enorme sorriso.<keywait>||De repente...
+EVENT_03_02_70_0030 = Vamos brincar, mesmo se o sol se deitar.|Com todo mundo junto, é só festejar.
+EVENT_03_02_70_0040 = Vamos sorrir, mesmo na escuridão.|Se todos tiverem sorrisos de montão,|as cortinas da noite não descerão.
+EVENT_03_02_70_0050 = Por isso, todo mundo, vamos dançar,|até a cor dos olhos desbotar,|até a chama da vida se apagar.
+EVENT_03_02_70_0060 = <color=BLUE>Alice</color> canta com leveza.<keywait>||Ao redor dela, uma onda de força vertiginosa se expande e toma conta da Arena inteira.<keywait>||O-O que é isso...?!
+EVENT_03_02_70_0070 = Deve ser a energia mágica da menina de azul.|M-Mas...
+EVENT_03_02_70_0071 = Deve ser a energia mágica da menina de azul.|Mas... a esse ponto...!
+EVENT_03_02_70_0072 = Deve ser a energia mágica da menina de azul.|M-Mas...!
+EVENT_03_02_70_0080 = Que energia mágica intensa.|Supera em muito tudo o que já vi até hoje.
+EVENT_03_02_70_0081 = Não é uma quantidade de energia mágica|que um Mestre e um Servo possam ter.|Quem é aquela menina, afinal...?
+EVENT_03_02_70_0082 = Isso não é quantidade que um Mestre e um Servo liberem, não.|Aquela garotinha... Alerta de perigo!
+EVENT_03_02_70_0090 = Ei, ei, <honorific m=maninho f=maninha>! Do que a gente brinca agora?|Ei! Ei! Eeei?!
+EVENT_03_02_70_0100 = E-Espera aí!<Voice=SC_PLYR_EVENT_03_02_70_0100_A>|Hoje não dá mais.<Voice=SC_PLYR_EVENT_03_02_70_0100_B>|Antes de tudo, calma!<Voice=SC_PLYR_EVENT_03_02_70_0100_C>
+EVENT_03_02_71_0010 = Hã? Por quê? Por quê?|Assim <color=BLUE><ruby=eu>Alice</ruby></color> acha muito chato!!
+EVENT_03_02_71_0010_00 = <color=BLUE><ruby=eu>Alice</ruby></color> quer brincar mais, mais e mais!|Até as mãozinhas e os pezinhos caírem,|até a garganta estourar e a voz secar!
+EVENT_03_02_71_0020 = Não precisa ter pressa, <color=BLUE><ruby=Alice>eu</ruby></color>.|Logo, logo a gente vai para um novo parquinho.|Vamos pensar com calma na próxima brincadeira.
+EVENT_03_02_71_0020_00 = Hã... Mas...
+EVENT_03_02_71_0020_01 = Está tudo bem, <color=BLUE><ruby=Alice>eu</ruby></color>.|<color=RED><ruby=eu>ALICE</ruby></color> vai estar sempre com você.|Por isso, hoje a gente para por aqui.
+EVENT_03_02_71_0020_02 = ...
+EVENT_03_02_71_0030 = Ah, é. É mesmo.|Tem que guardar um pouco da diversão.|Se acabar logo, não tem graça.
+EVENT_03_02_71_0040 = A força que a menina mostrou... Parecia um vendaval.|É esse o verdadeiro poder dela|quando se vê sem freios?
+EVENT_03_02_71_0041 = Então foi isso que chamam de perder os freios.|Pelo visto, aquela é a verdadeira força da menina.
+EVENT_03_02_71_0042 = Só nos resta pôr o rabo entre as pernas...|Aquela força, que parecia uma tempestade,|deve ser a menina lutando a sério...
+EVENT_03_02_71_0050 = A menina tem aparência adorável, mas parece ser uma <ruby=Wizard>Maga</ruby> de energia mágica sem fundo.
+EVENT_03_02_71_0051 = Não sei se é um poder de nascença ou um descontrole causado pela inocência,|mas parece ser uma <ruby=Wizard>Maga</ruby> extraordinária.
+EVENT_03_02_71_0052 = Não é que eu a subestimasse, mas, falando sem rodeios, não pensei que fosse tanto.|Parece que ela é uma <ruby=Wizard>Maga</ruby> fora de qualquer padrão.
+EVENT_03_02_72_0010 = Obrigada, <honorific m=maninho f=maninha>.|Alice se divertiu muito!
+EVENT_03_02_72_0020 = Então, por hoje, tchauzinho.|Amanhã brinque com Alice de novo!
+EVENT_03_02_72_0020_00 = Uau, <honorific m=senhor herói f=senhora heroína>, você é forte, hein?
+EVENT_03_02_72_0020_00_00 = O malvado que levou <color=BLUE><ruby=eu>Alice</ruby></color> embora|já está bufando, quase sem ar.|Daqui a pouquinho ele vai perder!
+EVENT_03_02_74_0010_00 = Então, por hoje, retiremo-nos.|Vamos à base sacudir a poeira da batalha.
+EVENT_03_02_74_0011_00 = Você lutou bem hoje, <honorific m=Mestre f=Mestra>.|Vamos voltar à igreja e nos preparar para a próxima batalha.
+EVENT_03_02_74_0012_00 = Então por hoje é só!|Agora é ficar bem <honorific m=juntinhos f=juntinhas> no My Room, né?
+EVENT_03_02_75_0010_00 = Esta presença...
+EVENT_03_02_75_0010_01 = Maestro,|que tal darmos um pulo na biblioteca?
+EVENT_03_02_75_0011_00 = ... Hum?
+EVENT_03_02_75_0011_01 = <honorific m=Mestre f=Mestra>, há uma presença que me intriga na biblioteca.|Vamos até lá?
+EVENT_03_02_75_0012_00 = Opa, esta presença...
+EVENT_03_02_75_0012_01 = <ruby=Mestre>Meu amo</ruby>,|que tal dar uma passadinha na biblioteca?
+EVENT_03_02_75_0020 = Está voltando da Arena agora?
+EVENT_03_02_75_0020_00 = Eu soube que você derrotou <color=BLUE>Sir Dan</color>.|Fico feliz por nos encontrarmos assim mais uma vez.
+EVENT_03_02_75_0030 = Vim à biblioteca por sugestão de <color=BLUE><servant_rank></color>, e aqui estão <color=BLUE>Leo</color>|e o Servo dele.<keywait>||Ele se vira para mim e abre um sorriso sereno.<keywait>||É a primeira vez que vejo <color=BLUE>Leo</color> desde que|conversamos, nós três, com <color=BLUE>Sir Dan</color>.
+EVENT_03_02_75_0030_00 = E então?|O que faz aqui, tão tarde da noite?|Não vai voltar ao My Room?
+EVENT_03_02_75_0030_01 = É que vi você aqui.<Voice=SC_PLYR_EVENT_03_02_75_0030_01_A>|O que está fazendo?<Voice=SC_PLYR_EVENT_03_02_75_0030_01_B>|Nada, não.<Voice=SC_PLYR_EVENT_03_02_75_0030_01_C>
+EVENT_03_02_75_0030_02 = Eu?|Estava passando os olhos|pelos livros daqui.
+EVENT_03_02_75_0030_03 = É mesmo?|Eu estava passando os olhos|pelos livros daqui.
+EVENT_03_02_75_0030_04 = Pode parecer modesta, mas esta biblioteca oferece, com toda a generosidade, livros de grande interesse para a humanidade.
+EVENT_03_02_75_0030_05 = É como a Biblioteca de Alexandria, que se perdeu.|Não há lugar melhor para conhecer o que não se conhece.
+EVENT_03_02_75_0030_06 = Ah, sim.|Por falar no que não se conhece...
+EVENT_03_02_75_0040 = Nem o serviço de inteligência da nossa Plutocracia da Europa Ocidental sabia sobre você.|Com todo o respeito, você é um talento oculto.
+EVENT_03_02_75_0050 = <color=RED>Plutocracia da Europa Ocidental</color>... <color=BLUE>Leo</color> até parece|se divertir ao dizer essas palavras.<keywait>||Tenho a impressão de já tê-las ouvido algumas vezes.<keywait>||<color=BLUE>Tohsaka</color> falava delas como de uma maldição,|e <color=BLUE>Sir Dan</color>, se bem me lembro, chamou <color=BLUE>Leo</color>|de próximo líder e de jovem rei...
+EVENT_03_02_75_0060 = Sim.|A rigor, ainda não sou rei, mas...
+EVENT_03_02_75_0070 = Sou o próximo líder da família Harwey, que comanda a Plutocracia da Europa Ocidental.|Aquele que será rei do <ruby=Terra>mundo real</ruby>, que caminha para a ruína.
+EVENT_03_02_75_0080 = <color=BLUE>Leo</color> me olha direto nos olhos|e declara isso com toda a altivez.<keywait>||Mas nada do que ele diz é fácil de aceitar assim, de imediato.<keywait>||Para começar...
+EVENT_03_02_75_0090 = O que é a Plutocracia da Europa Ocidental?<Voice=SC_PLYR_EVENT_03_02_75_0090_A>|O que é a família Harwey?<Voice=SC_PLYR_EVENT_03_02_75_0090_B>|Como assim, rei do mundo?<Voice=SC_PLYR_EVENT_03_02_75_0090_C>|O mundo real caminha para a ruína?<Voice=SC_PLYR_EVENT_03_02_75_0090_D>
+EVENT_03_02_75_0100 = É verdade, você não tem memória.|Mas não imaginava que lhe faltassem até informações tão básicas.
+EVENT_03_02_75_0110 = Agora tenho um tempinho.|Se não se importar que seja eu, posso explicar.
+EVENT_03_02_75_0120 = Por favor, Leo-kun!<Voice=SC_PLYR_EVENT_03_02_75_0120_A>|... Estou bem assim.<Voice=SC_PLYR_EVENT_03_02_75_0120_B>
+EVENT_03_02_75_0130 = É mesmo?|Mas informações como essas também podem ajudar a recuperar sua memória, sabia?
+EVENT_03_02_75_0140 = Agora tenho um tempinho.|Se não se importar que seja eu, posso explicar a situação atual do mundo...
+EVENT_03_02_75_0150 = Por favor, Leo-kun!<Voice=SC_PLYR_EVENT_03_02_75_0150_A>|... Não, não precisa.<Voice=SC_PLYR_EVENT_03_02_75_0150_B>
+EVENT_03_02_75_0160 = Certo.|Então...
+EVENT_03_02_75_0170 = O mundo real sofre hoje o mais grave esgotamento de recursos de toda a história|e é dominado pela miséria e pelo caos.
+EVENT_03_02_75_0180 = Tudo começou há cerca de 50 anos.|Um ritual realizado numa cidade do interior de certo país levou ao esgotamento da força vital da Terra.
+EVENT_03_02_75_0190 = Isso provocou, em escala global, o <ruby=deslocamento dos polos>movimento da crosta terrestre</ruby> depois chamado de “Grande Colapso”, e os recursos sumiram da terra e do mar.
+EVENT_03_02_75_0200 = No mundo real de hoje, já não há trigo nem carne, óleo nem água, ferro nem algodão suficientes para sustentar os bilhões de pessoas que vivem na Terra...
+EVENT_03_02_75_0210 = Se nada for feito, um, dois bilhões de pessoas vão morrer e, com o tempo, a própria humanidade deixará de existir.
+EVENT_03_02_75_0230 = É difícil de acreditar, mas as palavras de <color=BLUE>Leo</color>|chegam aos meus ouvidos sem nenhuma resistência.<keywait>||Deve ser porque o olhar e a voz dele|são diretos, sem a menor hesitação.<keywait>||Aliás, <color=BLUE>Shinji</color> disse na primeira rodada que “o mundo real é um inferno”.|Na hora, achei que fosse só modo de falar, mas...
+EVENT_03_02_75_0240 = Os recursos que restam são limitados.|Se cada país os desperdiçar como bem entender,|isso vai apressar a extinção da humanidade...
+EVENT_03_02_75_0250 = Para que o mundo se estabilize e a humanidade sobreviva, nem que seja um pouco mais, é preciso um <color=RED>gestor</color>.
+EVENT_03_02_75_0260 = E esse gestor é a Plutocracia da Europa Ocidental...|Hoje, a sociedade do mundo real se sustenta sob a gestão dela.
+EVENT_03_02_75_0270 = Uma sociedade que se sustenta sob gestão...<keywait>||Para mim, o mundo real de que <color=BLUE>Leo</color> fala não passa de palavras.|Sinceramente, não sei como ele é de fato|nem consigo senti-lo como real, mas...<keywait>||“Gestão”... Ele repete essa palavra o tempo todo.|Se ela se aplica a seres humanos, tenho a impressão de que é algo assustador.
+EVENT_03_02_75_0280 = Infelizmente, há quem se oponha à nossa gestão e tenha entrado para a resistência.|<color=BLUE>Tohsaka Rin</color>, por exemplo, é uma dessas pessoas.
+EVENT_03_02_75_0290 = Entendo a oposição, mas não podemos assistir de braços cruzados ao fim do mundo.|Não dá para fechar os olhos a mais miséria e mais caos...
+EVENT_03_02_75_0300 = A gestão da Plutocracia da Europa Ocidental é, creio eu, o único meio de retardar a extinção da humanidade.
+EVENT_03_02_75_0310 = No centro da Plutocracia da Europa Ocidental está a família Harwey.|E eu sou o próximo líder dela...|É por isso que me chamam de rei do mundo.
+EVENT_03_02_75_0320 = Nos olhos que me encaram enquanto ele diz isso,|não há sombra, nem turvação, nem tristeza.<keywait>||Mas por que <color=BLUE>Leo</color>, que até se diz rei do mundo,|participa da Guerra do Santo Graal?<keywait>||E o que será que ele deseja do Santo Graal...?
+EVENT_03_02_75_0330 = Acabei me estendendo demais.|Por hoje, vamos ficar por aqui.
+EVENT_03_02_75_0340 = Conversar a sós com você numa noite assim,|sem pensar nas batalhas,|foi muito divertido, não sei por quê...
+EVENT_03_02_75_0350 = Ainda devo ter outras histórias para dividir com você.|Em outra noite, entre uma batalha e outra,|aceita conversar comigo assim de novo?
+EVENT_03_02_75_0360 = Aceito.<Voice=SC_PLYR_EVENT_03_02_75_0360_A>|Está bem, vai.<Voice=SC_PLYR_EVENT_03_02_75_0360_B>|Já estou de barriga cheia.<Voice=SC_PLYR_EVENT_03_02_75_0360_C>
+EVENT_03_02_75_0370 = Obrigado.|Fico feliz em ouvir isso.
+EVENT_03_02_75_0380 = Hehe. Você é uma pessoa brincalhona.|Se eu tivesse colegas de verdade,|será que fariam graça comigo assim?
+EVENT_03_02_75_0390 = Boa noite, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Lutar contra meninas tão pequenas deve causar inquietação, mas torço para que você lute bem.
+EVENT_03_02_75_0400 = Conversar a sós com você numa noite assim,|sem pensar nas batalhas,|foi muito divertido, não sei por quê...
+EVENT_03_02_75_0410 = Ainda devo ter outras histórias para dividir com você.|Numa noite entre uma batalha e outra,|vamos conversar de novo algum dia.
+EVENT_03_02_75_0410_00 = ...
+EVENT_03_02_75_0420 = Hum?|Pretendes voltar direto ao My Room?
+EVENT_03_02_75_0421 = Espere.|Vai voltar direto ao My Room?
+EVENT_03_02_75_0422 = Então, <ruby=Mestre>meu amo</ruby>...|A gente vai voltar direto pro My Room?
+EVENT_03_02_75_0430 = Havia uma presença que me intrigou na biblioteca.|Que tal passarmos por lá antes de voltarmos ao My Room?
+EVENT_03_02_75_0431 = A presença que senti na biblioteca me intriga.|Que tal dar uma olhada lá?
+EVENT_03_02_75_0432 = Tô intrigada com a presença que senti na biblioteca.|Que tal dar uma passadinha lá antes de voltar pro My Room?
+EVENT_03_02_76_0010 = Plutocracia da Europa Ocidental, sociedade controlada, o próximo rei...|Como senti desde o início, aquele garoto chamado <color=BLUE>Leo</color> é mesmo uma figura de peso.
+EVENT_03_02_76_0010_00 = <color=BLUE>Leo</color> surgiu na sala de aula como aluno novo,|na escola das preliminares.<keywait>||A <ruby=aura>sensação</ruby> esmagadora daquele momento|também devia vir da posição que ele ocupa.<keywait>||... De todo modo, como não tenho memória, não sinto isso na pele,|mas parece que o mundo real está numa situação terrível.
+EVENT_03_02_76_0010_01 = Em vida, eu também cheguei a ser chamada de rei do mundo.|Interessa-me saber como anda a Terra hoje, mas...
+EVENT_03_02_76_0010_02 = Isso não nos diz respeito agora.|Por ora, devemos nos concentrar na batalha à nossa frente.
+EVENT_03_02_76_0010_03 = Concordo com as palavras de <color=BLUE><servant_rank></color>.<keywait>||A conversa de <color=BLUE>Leo</color> me intriga, mas o que tenho diante de mim não é a crise do mundo, e sim o inimigo à minha frente... aquelas duas meninas.
+EVENT_03_02_76_0011 = Aquele Mestre chamado <color=BLUE>Leo</color>...|Eu já imaginava que não fosse uma pessoa comum,|mas é uma figura ainda maior do que eu pensava.
+EVENT_03_02_76_0011_01 = Também não me pareceu que ele mentisse. O que contou deve ser verdade.|Eu também queria saber como está a Terra, mas...
+EVENT_03_02_76_0011_02 = O que devemos fazer agora é vencer a batalha à nossa frente.|Não há margem para nos distrairmos com outras coisas, certo?
+EVENT_03_02_76_0012 = O <color=BLUE>Leo-san</color> da biblioteca vivia exalando ares de figurão,|mas não é que era figurão de verdade?
+EVENT_03_02_76_0012_01 = Hummm, pode até ser, mas o mundo humano vive em desordem e ruína em qualquer época.|Acho que não é motivo pra tanto alarde.
+EVENT_03_02_76_0012_02 = Mais do que isso, o que merece alarde agora|são aquelas pirralhinhas, se quer saber.
+EVENT_03_02_76_0020 = Maestro.|Olhei de novo a decoração da Arena|e uma ideia me ocorreu...
+EVENT_03_02_76_0021 = <honorific m=Mestre f=Mestra>.|Voltei a pensar|na decoração da Arena...
+EVENT_03_02_76_0022 = <ruby=Mestre>Meu amo</ruby>.|Na verdade, eu vinha pensando nisso esse tempo todo, mas a decoração e os truques desta Arena...
+EVENT_03_02_76_0030 = Talvez tudo aquilo seja|uma “<color=RED>Projeção de Realidade</color>”|criada pelas meninas.
+EVENT_03_02_76_0031 = É possível que aquilo seja|uma “<color=RED>Projeção de Realidade</color>”|criada pelas meninas.
+EVENT_03_02_76_0032 = Talvez sejam uma “<color=RED>Projeção de Realidade</color>”|criada por aquelas pirralhinhas.
+EVENT_03_02_76_0040 = Projeção de Realidade?<Voice=SC_PLYR_EVENT_03_02_76_0040_A>|Promoção de sabão de qualidade?<Voice=SC_PLYR_EVENT_03_02_76_0040_B>
+EVENT_03_02_76_0041 = Projeção de Realidade?<Voice=SC_PLYR_EVENT_03_02_76_0041_A>|Divisão da conta por unidade?<Voice=SC_PLYR_EVENT_03_02_76_0041_B>
+EVENT_03_02_76_0042 = Projeção de Realidade?<Voice=SC_PLYR_EVENT_03_02_76_0042_A>|Opinião de minha responsabilidade?<Voice=SC_PLYR_EVENT_03_02_76_0042_B>
+EVENT_03_02_77_0010 = Umu. O termo deve te soar estranho, mas a Projeção de Realidade é a arte de corroer o mundo à nossa frente e projetar nele o mundo interior de quem a conjura...
+EVENT_03_02_77_0011 = Isso. Sem entrar em detalhes, a Projeção de Realidade é a arte de corroer o mundo à nossa frente e projetar nele o mundo interior de quem a conjura...
+EVENT_03_02_77_0012 = Sim. Talvez você não conheça, mas a Projeção de Realidade é a arte de corroer o mundo à nossa frente e projetar nele o mundo interior de quem a conjura...
+EVENT_03_02_78_0010 = Hmm, é claro que não é isso.|Não estás dizendo isso de propósito, estás?
+EVENT_03_02_78_0011 = ... Está dizendo isso de propósito, não está?|Esse é um jeito de pagar a conta que só dá dor de cabeça à casa.|Francamente, um pouco mais de seriedade.
+EVENT_03_02_78_0012 = Isso é quando a gente já avisa de antemão que é só uma opinião pessoal, uma precaução, uma desculpa...|Não, nada disso, não é isso!
+EVENT_03_02_78_0020 = A Projeção de Realidade é a arte de corroer o mundo à nossa frente|e projetar nele o mundo interior de quem a conjura...
+EVENT_03_02_78_0021 = O que eu disse foi Projeção de Realidade.|É a arte de corroer o mundo à nossa frente|e projetar nele o mundo interior de quem a conjura...
+EVENT_03_02_78_0022 = O que eu disse foi Projeção de Realidade.|Ou seja, a arte de corroer o mundo à nossa frente|e projetar nele o mundo interior de quem a conjura...
+EVENT_03_02_79_0010 = Em suma, é uma arte assombrosa, que faz surgir na realidade,|tal e qual, um mundo imaginado na cabeça.
+EVENT_03_02_79_0011 = Ou seja, é um dos maiores segredos da magia: manifestar no mundo real, tal e qual, o mundo que o conjurador imagina.
+EVENT_03_02_79_0012 = Ou seja, é uma magia de alto nível que faz surgir no mundo real, tal e qual, o mundo que a pessoa imaginou.
+EVENT_03_02_79_0012_00 = Aliás, <color=BLUE><servant_rank></color> tinha dito que a estrutura da Arena|combina demais com o gosto das <color=BLUE>Alices</color>.<keywait>||Se aquelas duas, com o próprio poder,|estiverem reescrevendo a Arena inteira como bem entendem...
+EVENT_03_02_79_0020 = Pensando bem, sinto que o cenário da Arena|se ajusta demais às <color=BLUE>Alices</color>.<keywait>||Se aquelas duas, com o próprio poder,|estiverem reescrevendo a Arena inteira como bem entendem...
+EVENT_03_02_79_0021 = Aliás, <color=BLUE><servant_rank></color> tinha dito que a estrutura da Arena|combina demais com o gosto das <color=BLUE>Alices</color>.<keywait>||Se aquelas duas, com o próprio poder,|estiverem reescrevendo a Arena inteira como bem entendem...
+EVENT_03_02_79_0030 = Bem, não passa de uma possibilidade.|Para estender uma Projeção de Realidade tão vasta, seria preciso <color=RED>energia mágica além dos limites humanos</color>.
+EVENT_03_02_79_0031 = Só que essa dedução tem um problema.|Uma Projeção de Realidade que cobrisse a Arena exigiria uma quantidade colossal de energia mágica, mas...
+EVENT_03_02_79_0032 = Só que essa dedução tem um problema.|Uma Projeção de Realidade que cobrisse a Arena inteira ia exigir uma quantidade colossal de energia mágica, mas...
+EVENT_03_02_79_0040 = Mesmo sendo duas, não creio que elas tenham tanta energia mágica.|Deve haver algum truque.
+EVENT_03_02_79_0040_00 = Um truque, é...?<keywait>||Não sei que truque seria esse,|mas a tal Projeção de Realidade de que <color=BLUE><servant_rank></color> fala|parece ser uma pista para revelar o segredo das duas.
+EVENT_03_02_79_0041 = Para um ser humano comum, é impossível|reunir tanta energia mágica.|A menos que haja algum truque.
+EVENT_03_02_79_0042 = É impossível um ser humano comum|reunir essa quantidade de energia mágica.|Só se estiverem usando algum macete secreto...
+EVENT_03_02_79_0042_00 = Um macete secreto, é...?<keywait>||Não sei se isso existe mesmo,|mas a tal Projeção de Realidade de que <color=BLUE><servant_rank></color> fala|parece ser uma pista para desvendar o mistério das duas.
+EVENT_03_02_79_0050 = ... Bem, podemos pensar no truque amanhã.|Minhas pálpebras já estão pesadas!
+EVENT_03_02_79_0051 = ... Bem, vamos parar com as deduções por esta noite.|Conclusões apressadas podem nos levar na direção errada.
+EVENT_03_02_79_0052 = Agora que a gente já tem uma pista,|tenho uma proposta a fazer.|Hoje eu já tô meio no meu limite.
+EVENT_03_02_79_0060 = Deixemos a reflexão para amanhã.|Que tal repousarmos por esta noite?
+EVENT_03_02_79_0061 = Vamos deixar para organizar as informações depois|e descansar por hoje.|O que acha, <honorific m=Mestre f=Mestra>?
+EVENT_03_02_79_0062 = Vamos deixar o mistério pra amanhã|e descansar por esta noite?
+EVENT_03_02_79_0070 = Descansar<Voice=SC_PLYR_EVENT_03_02_79_0070_A>|Ainda não<Voice=SC_PLYR_EVENT_03_02_79_0070_B>
+EVENT_03_02_80_0010 = Umu. Então, por hoje,|vamos para a cama.
+EVENT_03_02_80_0011 = Certo.|Então façamos isso.
+EVENT_03_02_80_0012 = Certo.|Então, vamos fazer isso mesmo...
+EVENT_03_02_81_0010 = Hmm.|Então, quando terminares o que tens a fazer,|fala comigo outra vez.
+EVENT_03_02_81_0011 = Entendido.|Então, quando terminar o que tem a fazer,|fale comigo de novo.
+EVENT_03_02_81_0012 = Entendi.|Então, quando já der pra descansar,|fale comigo de novo.
+EVENT_03_02_82_0010 = Hm? O que houve?|Já vais te deitar por hoje?
+EVENT_03_02_82_0011 = O que foi?|Já vai descansar por hoje?
+EVENT_03_02_82_0012 = O que foi, <ruby=Mestre>meu amo</ruby>?|Vai descansar por hoje?
+EVENT_03_02_82_0020 = Descansar<Voice=SC_PLYR_EVENT_03_02_82_0020_A>|Ainda não<Voice=SC_PLYR_EVENT_03_02_82_0020_B>
+EVENT_03_02_83_0010 = Por sugestão de <color=BLUE><servant_rank></color>, vou para a cama.<keywait>||Uma Projeção de Realidade,|que reescreve a Arena como bem entende...<keywait>||O termo ainda me soa estranho,|mas, se eu reunir informações como sempre, talvez surja alguma pista.
+EVENT_03_02_83_0020 = De fato.|Se encontrarmos aquelas duas,|talvez convenha perguntar diretamente a elas.
+EVENT_03_02_83_0021 = É verdade.|Talvez seja até melhor perguntar|diretamente àquelas meninas, não acha?
+EVENT_03_02_83_0022 = É mesmo.|Já que é assim, se a gente encontrar aquelas duas,|vamos perguntar direto pra elas?
+EVENT_03_02_83_0030 = Por onde quer que se olhe, aquelas duas não passam de crianças inocentes.|Talvez respondam com mais franqueza do que se espera.
+EVENT_03_02_83_0031 = Não dá para baixar a guarda, mas são crianças inocentes.|Talvez respondam com mais franqueza do que se espera.
+EVENT_03_02_83_0032 = A força delas não tem fundo, mas, por <ruby=mente>dentro</ruby>, são crianças inocentes, não importa como se lide com elas.|Capaz de responderem na maior naturalidade.
+EVENT_03_02_83_0040 = ... Vamos, Maestro.|Já é hora de fechares os olhos.|A terceira rodada mal começou.
+EVENT_03_02_83_0041 = ... Bem.|Parece que amanhã também teremos muito a fazer.|Já é hora de fechar os olhos, <honorific m=Mestre f=Mestra>.
+EVENT_03_02_83_0042 = ... Bom.|Amanhã também vai ter coisa de sobra pra fazer.|Esta noite, descanse bem, <ruby=Mestre>meu amo</ruby>.

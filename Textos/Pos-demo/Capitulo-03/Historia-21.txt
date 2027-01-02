@@ -1,45 +1,45 @@
-EVENT_03_21_01_0010 =
-EVENT_03_21_01_0020 =
-EVENT_03_21_01_0030 =
-EVENT_03_21_01_0040 =
-EVENT_03_21_01_0050 =
-EVENT_03_21_01_0060 =
-EVENT_03_21_01_0070 =
-EVENT_03_21_01_0080 =
-EVENT_03_21_01_0090 =
-EVENT_03_21_01_0100 =
-EVENT_03_21_01_0110 =
-EVENT_03_21_01_0120 =
-EVENT_03_21_01_0130 =
-EVENT_03_21_01_0140 =
-EVENT_03_21_01_0150 =
-EVENT_03_21_01_0160 =
-EVENT_03_21_01_0170 =
-EVENT_03_21_01_0180 =
-EVENT_03_21_01_0190 =
-EVENT_03_21_01_0200 =
-EVENT_03_21_01_0210 =
-EVENT_03_21_01_0220 =
-EVENT_03_21_01_0230 =
-EVENT_03_21_02_0010 =
-EVENT_03_21_02_0020 =
-EVENT_03_21_02_0030 =
-EVENT_03_21_02_0040 =
-EVENT_03_21_02_0050 =
-EVENT_03_21_02_0060 =
-EVENT_03_21_02_0070 =
-EVENT_03_21_03_0010 =
-EVENT_03_21_03_0020 =
-EVENT_03_21_03_0030 =
-EVENT_03_21_03_0040 =
-EVENT_03_21_03_0050 =
-EVENT_03_21_03_0060 =
-EVENT_03_21_04_0010 =
-EVENT_03_21_04_0020 =
-EVENT_03_21_04_0030 =
-EVENT_03_21_04_0040 =
-EVENT_03_21_04_0050 =
-EVENT_03_21_04_0060 =
-EVENT_03_21_04_0070 =
-EVENT_03_21_05_0010 =
-EVENT_03_21_05_0020 =
+EVENT_03_21_01_0010 = Olá. Este é um teatro num canto do Mar Lunar.|Boas-vindas à fantasmagoria de um breve instante.
+EVENT_03_21_01_0020 = Sua cara diz: “ela parece de bom humor”.|Sim. Estou de ótimo humor. Se me descuidar,|faço até um Reflexo da Alma de graça.
+EVENT_03_21_01_0030 = Embora eu jamais vá fazer isso.|Mas, já que estou assim,|hoje vamos fazer algo um pouco especial.
+EVENT_03_21_01_0040 = Seus ouvidos estão prontos para o título do programa?|Então...
+EVENT_03_21_01_0050 = O programa em série, sem data para ir ao ar,|que ensina aos leigos os segredos das bruxas:|O Quêêê e o Porquêêê... dos Ployyys!
+EVENT_03_21_01_0060 = ... Como é?
+EVENT_03_21_01_0070 = O Quêêê e o Porquêêê...|dos Ployyys!
+EVENT_03_21_01_0080 = Mas... como é?
+EVENT_03_21_01_0090 = ... Que absurdo.|Você pode até praticar magia sem ter memória,|mas não se lembrar nem deste programa tão popular...
+EVENT_03_21_01_0100 = Muito bem.|Vou explicar em poucas palavras.
+EVENT_03_21_01_0110 = Outros magos já devem ter explicado por alto|o que são os Servos, os familiares de vocês.|Essa parte eu vou pular.
+EVENT_03_21_01_0120 = O importante é que os familiares mudam conforme a linhagem de magia.
+EVENT_03_21_01_0130 = Vocês dão um <ruby=forma>receptáculo</ruby> às informações|de heróis registrados na história humana|e fazem deles combatentes em seu lugar.
+EVENT_03_21_01_0140 = Mas eu não uso a história humana.|Uso brinquedos únicos no mundo,|feitos com as minhas próprias mãos.
+EVENT_03_21_01_0150 = É a “maldição que transforma o mundo”,|aquilo que faz de uma bruxa uma bruxa.|No mundo da magia, chamam de “Ploy Kickshaw”.
+EVENT_03_21_01_0160 = Eu deveria estar na Terra,|mas, se estou aqui na SE.RA.PH|e consigo afinar o seu Servo...
+EVENT_03_21_01_0170 = ... é tudo graças aos Ploy Kickshaws.|Pode me agradecer, ou se comover, se quiser.
+EVENT_03_21_01_0180 = Para facilitar... Sabe aquela história?
+EVENT_03_21_01_0190 = Há um romance infantil famoso em que uma menina|de vestido com avental cai no oco de uma árvore|e vai parar no País das Maravilhas, não há?
+EVENT_03_21_01_0200 = Um Ploy faz acontecer, no mundo real,|“coisas de sonho” como as daquela história.
+EVENT_03_21_01_0210 = A-Ah, entendi. Não consegui acompanhar|essa sessão repentina de perguntas e respostas,|mas parece que <color=BLUE>Lewis</color> me contou um “segredo dela”.<keywait>||Acho que, de alguém da clientela que ela conheceu por acaso,|passei a ser uma amizade em que ela confia um pouquinho.
+EVENT_03_21_01_0220 = Isso me deixa feliz, de verdade.|Se ela reconhece a nossa amizade,|eu também devo responder como se responde a uma amiga.<keywait>||Nesse caso...
+EVENT_03_21_01_0230 = Que tipo de maravilha, por exemplo?<Voice=SC_PLYR_EVENT_03_21_01_0230_A>|Você não tem Servo, Kuonji-san?<Voice=SC_PLYR_EVENT_03_21_01_0230_B>|O Quê e o Porquê... dos Ploys!<Voice=SC_PLYR_EVENT_03_21_01_0230_C>
+EVENT_03_21_02_0010 = A SE.RA.PH em si já é uma “maravilha”,|mas só porque não tenho formação em magia.<keywait>||Para <color=BLUE>Tohsaka</color>, para <color=BLUE>Rani</color> e, claro, para <color=BLUE>Lewis</color>,|a SE.RA.PH deve ser algo comum, sem nada de maravilhoso.<keywait>||O que levaria alguém como <color=BLUE>Lewis</color> a falar em “maravilha”? Fiquei com curiosidade.
+EVENT_03_21_02_0020 = Maravilha, para mim, são as fadas.|Sobre a história das fadas na Inglaterra...|Essa cara diz que você não sabe nada.
+EVENT_03_21_02_0030 = Animais que falam. Legumes gigantes. Dragões que cospem fogo.|O tempo às avessas. Um amigo fantasma.|O remédio que encolhe. O círculo das crianças trocadas.
+EVENT_03_21_02_0040 = E... a floresta de névoa densa como leite.
+EVENT_03_21_02_0050 = “Queria que fosse assim.” “Tomara que isso não aconteça.”|É o próprio sonho das crianças|que ainda não conhecem o mundo real.
+EVENT_03_21_02_0060 = Bem, chamo de sonho, mas, para quem vê de fora,|deve estar mais para pesadelo.
+EVENT_03_21_02_0070 = Acordar e ter virado outra coisa|é um dos medos mais primitivos do ser humano, não é?
+EVENT_03_21_03_0010 = <color=BLUE>Kuonji Lewis</color> diz ser uma bruxa.|O ar que a cerca é totalmente diferente do nosso, que participamos da Guerra do Santo Graal,|mas ela também usa magia.<keywait>||Por isso, achei um pouco estranho que não tenha invocado um Servo nem firmado contrato com um.
+EVENT_03_21_03_0020 = Não tenho. Não há vantagem em invocar|um familiar mais fraco que um Ploy Kickshaw.
+EVENT_03_21_03_0030 = Além disso, os Servos são um recurso de informação|dos humanos, pelos humanos e para os humanos.
+EVENT_03_21_03_0040 = Uma bruxa é um ser à margem da história humana.|Ter um Servo às ordens seria...|seria...
+EVENT_03_21_03_0050 = ... Talvez possível.|Se contassem como herói não uma lenda do passado,|mas alguém que conheço, que viveu na mesma época...
+EVENT_03_21_03_0060 = ... nesse caso, até eu teria um vínculo.|... Um dia, quando eu estiver com o pior humor|da minha vida, vou experimentar.
+EVENT_03_21_04_0010 = Errado. Estique mais o final das palavras.|Fale com o coração de uma criança,|louca para conhecer as verdades do mundo.
+EVENT_03_21_04_0020 = Entendi. Não dá para entender nada da <color=BLUE>Kuonji-san</color>.<keywait>||Deixando isso de lado, como será que se chama o Ploy Kickshaw|que faz o Reflexo da Alma?
+EVENT_03_21_04_0030 = A lanterna mágica Echo Echo.|Fiz em parceria com uma pessoa conhecida, que cria bonecos.|O mecanismo é o mesmo de um projetor de cinema.
+EVENT_03_21_04_0040 = Ela faz a luz atravessar a alma e cria uma sombra,|que é transformada em filme e projetada.
+EVENT_03_21_04_0050 = Com humanos, não passa de um teatro de lembranças,|que projeta as imagens gravadas na alma...
+EVENT_03_21_04_0060 = ... mas, como os Servos são corpos espirituais,|dá para <ruby=refazer>restaurar</ruby> o filme.|Parece um Ploy feito para o seu caso.
+EVENT_03_21_04_0070 = Na verdade, uso para outra finalidade,|mas isso fica para outra ocasião.|Se um dia eu estiver de bom humor, claro.
+EVENT_03_21_05_0010 = “Pois bem”, suspira ela. E, no instante seguinte,|<color=BLUE>Kuonji Lewis</color> já voltou à frieza de sempre.<keywait>||Se alguém a conhecesse, talvez dissesse que vê-la “de bom humor”|é uma sorte das mais raras.
+EVENT_03_21_05_0020 = Ter jogado conversa fora com alguém assim,|sobre nada de especial,|me deixou um pouquinho feliz.
