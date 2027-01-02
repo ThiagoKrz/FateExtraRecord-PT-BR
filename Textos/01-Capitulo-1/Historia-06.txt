@@ -1,5 +1,5 @@
 EVENT_01_06_01_0010 = Amanhece. Sento na cama.<keywait>||Se bem me lembro, a Batalha Decisiva contra o <color=BLUE>Shinji</color> é no sétimo dia.<keywait>||Então hoje é o último dia do <ruby=Moratorium>período de preparação</ruby>...
-EVENT_01_06_02_0010 = É amanhã, enfim, a Batalha Decisiva contra aquele bonitão.
+EVENT_01_06_02_0010 = É amanhã, enfim, a Batalha Decisiva contra aquele <ruby=thilyprepís>almofadinha</ruby>.
 EVENT_01_06_02_0011 = <honorific m=Mestre f=Mestra>, amanhã é o grande dia:|a Batalha Decisiva contra <color=BLUE>Matou Shinji</color>.
 EVENT_01_06_02_0012 = <ruby=Mestre>Meu amo</ruby>, amanhã a gente acerta as contas|com o Cabeça de Alga.|É hoje ou nunca pra se preparar!
 EVENT_01_06_02_0020 = Não quero apressar você,|mas temos que aproveitar bem este último dia.
@@ -44,7 +44,7 @@ EVENT_01_06_09_0040 = É claro que não aprovamos|que se danifiquem as instalaç
 EVENT_01_06_09_0050 = Mas isso é assunto entre os participantes.|Não cabe à administração intervir.
 EVENT_01_06_09_0060 = Francamente! Que gente mais inflexível!|Típico da administração! Típico de IA!
 EVENT_01_06_09_0070 = Com esse bloqueio todo, pôr a biblioteca de volta no ar vai ser difícil. Nem a minha Justiça pode com isso.
-EVENT_01_06_09_0080 = Hum, aquele bonitão... Prejudicar até quem|não tem nada a ver só para levar vantagem...
+EVENT_01_06_09_0080 = Hum, aquele <ruby=thilyprepís>almofadinha</ruby>... Prejudicar até quem|não tem nada a ver só para levar vantagem...
 EVENT_01_06_09_0081 = Que sujeito insuportável. Não bastou nos atrapalhar na Arena, veio fazer o mesmo na igreja?
 EVENT_01_06_09_0082 = Aquele Cabeça de Alga...!|Se quiser infernizar a vida dos outros Mestres, fique à vontade.|Mas mexer com o meu amo? Aí não!
 EVENT_01_06_09_0090 = ... Hum?
@@ -60,7 +60,7 @@ EVENT_01_06_11_0010 = Processo indevido removido!
 EVENT_01_06_11_0020 = Muito bem. Parece que a falha na biblioteca|era mesmo obra do pirralho.
 EVENT_01_06_11_0021 = Hum. O problema na biblioteca|parece mesmo coisa do <color=BLUE>Shinji</color>.
 EVENT_01_06_11_0022 = Pelo visto, foi aquele sujeito mesmo que mexeu na biblioteca.|Tava na cara, né?
-EVENT_01_06_11_0030 = Ainda sinto mais daqueles pirralhos por perto.|Vamos limpar a bagunça do bonitão.
+EVENT_01_06_11_0030 = Ainda sinto mais daqueles pirralhos por perto.|Vamos limpar a bagunça do <ruby=thilyprepís>almofadinha</ruby>.
 EVENT_01_06_11_0031 = Ainda sinto Mini-Shinjis por aqui.|Essa brincadeira já foi longe demais, vamos dar uma lição neles.|
 EVENT_01_06_11_0032 = Ainda sinto mini Cabeças de Alga pixelados por aqui.|Vamos exterminar todos, sem deixar um!
 EVENT_01_06_12_0010 = Processo indevido removido!
@@ -79,7 +79,7 @@ EVENT_01_06_15_0030 = Deixa a biblioteca comigo. Vou cuidar da restauração.|Vo
 EVENT_01_06_16_0010 = Chegar a esse ponto só para nos atrapalhar...
 EVENT_01_06_16_0011 = Foi até lá só pra trancar a biblioteca...
 EVENT_01_06_16_0012 = Ah, não acredito que ele tentou atrapalhar a gente com um truque tão infantil!
-EVENT_01_06_16_0020 = Pelo visto, nossa força anda deixando o bonitão aflito.
+EVENT_01_06_16_0020 = Pelo visto, nossa força anda deixando o <ruby=thilyprepís>almofadinha</ruby> aflito.
 EVENT_01_06_16_0021 = Ele deve estar ficando nervoso, pra fazer uma coisa dessas.
 EVENT_01_06_16_0022 = Deve ter improvisado tudo às pressas porque viu o quanto você cresceu, meu amo.
 EVENT_01_06_17_0010 = Justiça! Agora podemos pôr a biblioteca de volta no ar.|Oh! Que heroísmo! Você é a própria Justiça!
@@ -184,7 +184,7 @@ EVENT_01_06_42_0010 = Pego um livro pra investigar a inimiga.<keywait>||Pelo vis
 EVENT_01_06_42_0020 = Foi graças a ti que todos podem usar a biblioteca de novo.|Podes te orgulhar do que fizeste.
 EVENT_01_06_42_0021 = Pelo visto, os outros participantes ficaram felizes|com a volta da biblioteca.|Você fez bem, <honorific m=Mestre f=Mestra>.
 EVENT_01_06_42_0022 = Todo mundo ficou feliz com a volta da biblioteca, né?|Fazer o bem dá uma sensação gostosa!
-EVENT_01_06_42_0030 = E então? Onde está o que aquele bonitão queria apagar?
+EVENT_01_06_42_0030 = E então? Onde está o que aquele <ruby=thilyprepís>almofadinha</ruby> queria apagar?
 EVENT_01_06_42_0031 = E então? Onde está o registro|que o <color=BLUE>Shinji</color> tentou apagar?
 EVENT_01_06_42_0032 = E aí, e aí? Qual era o segredo que o Cabeça de Alga queria apagar?
 EVENT_01_06_42_0040 = A pedido de <color=BLUE><servant_rank></color>, olho com mais atenção para o livro.<keywait>||Entre os registros, um está marcado em vermelho.
@@ -249,7 +249,7 @@ EVENT_01_06_49_0021_03 = <honorific m=Mestre f=Mestra>, com calma. Tente lembrar
 EVENT_01_06_49_0022 = <ruby=Mestre>Meu amo</ruby>, tente lembrar mais uma vez.|Qual é a classe do Servo que a gente vai enfrentar?
 EVENT_01_06_49_0030 = A classe do Servo inimigo era...
 EVENT_01_06_49_0040 = Caster.<Voice=SC_PLYR_EVENT_01_06_49_0040_A>|Rider.<Voice=SC_PLYR_EVENT_01_06_49_0040_B>|Archer.<Voice=SC_PLYR_EVENT_01_06_49_0040_C>|Saber.<Voice=SC_PLYR_EVENT_01_06_49_0040_D>
-EVENT_01_06_49_0040_00 = Pelas armas dela,|não dá para descartar a possibilidade...|Mas o bonitão falou outra classe, não foi?
+EVENT_01_06_49_0040_00 = Pelas armas dela,|não dá para descartar a possibilidade...|Mas o <ruby=thilyprepís>almofadinha</ruby> falou outra classe, não foi?
 EVENT_01_06_49_0040_01 = Tenta te lembrar mais uma vez.|A classe do Servo que enfrentaremos é...
 EVENT_01_06_49_0040_02 = A classe do Servo inimigo era...
 EVENT_01_06_49_0040_03 = Caster.<Voice=SC_PLYR_EVENT_01_06_49_0040_03_A>|Rider.<Voice=SC_PLYR_EVENT_01_06_49_0040_03_B>|Archer.<Voice=SC_PLYR_EVENT_01_06_49_0040_03_C>|Saber.<Voice=SC_PLYR_EVENT_01_06_49_0040_03_D>
@@ -396,7 +396,7 @@ EVENT_01_06_68_0012 = Por falar nisso, <ruby=Mestre>meu amo</ruby>, você tem um
 EVENT_01_06_68_0020 = Com isso, esta noite dormiremos em paz!
 EVENT_01_06_68_0021 = Só resta esperar pela Batalha Decisiva de amanhã.
 EVENT_01_06_68_0022 = Porque, se for o caso, eu até mudo o visual|pra ficar mais do seu gosto...
-EVENT_01_06_69_0010 = Amanhã é enfim o dia da Batalha Decisiva.|Vamos acertar as contas com o bonitão.
+EVENT_01_06_69_0010 = Amanhã é enfim o dia da Batalha Decisiva.|Vamos acertar as contas com o <ruby=thilyprepís>almofadinha</ruby>.
 EVENT_01_06_69_0011 = <honorific m=Mestre f=Mestra>, amanhã é a Batalha Decisiva.|É o dia de encarar <color=BLUE>Matou Shinji</color>.
 EVENT_01_06_69_0012 = Amanhã é o dia da Batalha Decisiva, meu amo.|Vou fazer uma salada daquele Cabeça de Alga.
 EVENT_01_06_69_0020 = Quando acordarmos, já será o dia da Batalha Decisiva.|Que tal nos recolhermos mais cedo?
@@ -444,7 +444,7 @@ EVENT_01_06_76_0010 = Por que entrei nessa luta? Por que tenho que lutar?|Agora 
 EVENT_01_06_77_0010 = Entendo. Cada um tem suas razões para lutar.|Se queres vencer a batalha que tens pela frente,|por ora, basta.
 EVENT_01_06_77_0011 = Entendo. Se tem disposição pra lutar, por ora, isso basta.
 EVENT_01_06_77_0012 = Entendi. Se está com coragem pra encarar a luta,|por enquanto tá ótimo.
-EVENT_01_06_77_0020 = De todo modo, amanhã precisamos vencer. O bonitão vive de guarda baixa e é de uma imprudência sem igual, mas como <ruby=Wizard>Mago</ruby> é dos bons...
+EVENT_01_06_77_0020 = De todo modo, amanhã precisamos vencer. O <ruby=thilyprepís>almofadinha</ruby> vive de guarda baixa e é de uma imprudência sem igual, mas como <ruby=Wizard>Mago</ruby> é dos bons...
 EVENT_01_06_77_0021 = De todo modo, amanhã precisamos vencer.|<color=BLUE>Shinji</color> pode ser leviano,|mas seu talento como <ruby=Wizard>Mago</ruby> é inegável.
 EVENT_01_06_77_0022 = Seja como for, amanhã a gente vence!|O Cabeça de Alga pode até ser um ótimo <ruby=Wizard>Mago</ruby>,|mas com a gente em dupla vai ser moleza, meu amo!
 EVENT_01_06_77_0030 = Amanhã é tua primeira Batalha Decisiva.|Não baixes a guarda.|Conto contigo como <honorific m=Mestre f=Mestra>.

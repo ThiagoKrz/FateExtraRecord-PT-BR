@@ -210,7 +210,7 @@ EVENT_01_02_43_0040_01 = Entendo. Por isso <color=RED>a luta foi encerrada após
 EVENT_01_02_43_0042_01 = Ah, entendi! É por isso que <color=RED>a luta acabou em três turnos</color>.|Que regra mais chata, mas vamos nos lembrar dela.
 EVENT_01_02_43_0050 = Mas, deixando isso de lado... E você, hein?!
 EVENT_01_02_43_0060_00 = Era pra você apanhar de mim, não revidar!|Vê se aprende qual é o seu lugar!
-EVENT_01_02_43_0070 = Ora, bonitão, onde foi parar|toda aquela confiança de há pouco?|Só agora te deste conta do nosso poder e ficaste com medo?
+EVENT_01_02_43_0070 = Ora, <ruby=thilyprepís>almofadinha</ruby>, onde foi parar toda aquela confiança de há pouco? Só agora te deste conta do nosso poder e ficaste com medo?
 EVENT_01_02_43_0071 = Heh. Se uma lutinha dessas basta pra pôr você em pânico,|até dá vontade de rir desse título de campeão dos jogos.
 EVENT_01_02_43_0072 = Hihihi. É isso que acontece|quando se subestima o meu amo.
 EVENT_01_02_43_0080 = Quanto mais meu Maestro treina, mais forte <honorific m=ele f=ela> fica.|E mais ainda à medida que se estreitam nossos laços.|Aproveita teus dias de glória enquanto podes.

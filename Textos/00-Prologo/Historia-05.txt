@@ -330,7 +330,7 @@ EVENT_00_05_58_0030 = Cada um invade a SE.RA.PH por conta própria.|Aqui não te
 EVENT_00_05_58_0040 = A Guerra do Santo Graal é o que há de melhor|nesse tipo de jogo. Alguém sem memória só atrapalha, mas...
 EVENT_00_05_58_0050 = Já que chegou até aqui, por que não entra,|perde e vai pra casa?|Pode até render uma boa lembrança.
 EVENT_00_05_58_0060 = Nem se preocupa, o título já é meu.|Quando eu conseguir o Santo Graal, até deixo você tocar nele. Pela nossa velha amizade de mentira.
-EVENT_00_05_58_0070 = Quem é aquele bonitão? Como ousa tratar|<honorific m=meu Mestre f=minha Mestra> com tamanha grosseria? Sei que é infantil|de minha parte, mas isso não posso deixar passar!
+EVENT_00_05_58_0070 = Quem é aquele <ruby=thilyprepís>almofadinha</ruby>? Como ousa tratar|<honorific m=meu Mestre f=minha Mestra> com tamanha grosseria? Sei que é infantil|de minha parte, mas isso não posso deixar passar!
 EVENT_00_05_58_0071 = ... <color=BLUE>Matou Shinji</color>, é?|Pelo visto, há rostos que não mudam,|não importa onde se esteja.
 EVENT_00_05_58_0072 = Grrr! Aquele homenzinho exibido de camisa aberta!|Como ele ousa insultar o <ruby=Mestre>meu amo</ruby>?!|Até a ousadia tem limite!
 EVENT_00_05_58_0080 = Falar tudo o que lhe vem à cabeça...|Que falta de arte!|Vejo que há muito a corrigir naquele homem.

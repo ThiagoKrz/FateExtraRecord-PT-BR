@@ -18,7 +18,7 @@ EVENT_01_05_05_0012 = As palavras de <color=BLUE><servant_rank></color> me fazem
 EVENT_01_05_05_0020 = ... Hum. Pensa nisso como um jogo, se quiseres.|Se ajuda a aliviar a cabeça, que assim seja.
 EVENT_01_05_05_0021 = Ainda vê tudo isso como um jogo? Se ajuda a relaxar,|por ora, tudo bem, mas...
 EVENT_01_05_05_0022 = Pra você, ainda é um jogo, né, meu amo?|Se pensar assim te dá tranquilidade,|não vejo problema, mas...
-EVENT_01_05_05_0030 = Mas isto não é brincadeira.|Tanto tu quanto aquele bonitão precisam entender isso...
+EVENT_01_05_05_0030 = Mas isto não é brincadeira. Tanto tu quanto aquele <ruby=thilyprepís>almofadinha</ruby> precisam entender isso...
 EVENT_01_05_05_0030_00 = Mas pode ficar pra depois. Faltam poucos dias pra Batalha Decisiva.|Não temos tempo a perder.
 EVENT_01_05_05_0031 = Se você perder, eu também perco.|Não se esqueça de um detalhe como esse.
 EVENT_01_05_05_0032 = A Guerra do Santo Graal não é brincadeira. Não esqueça, tá?
@@ -140,7 +140,7 @@ EVENT_01_05_29_0050 = V-você tá dizendo que esse fiasco é culpa minha?!
 EVENT_01_05_29_0060 = Eu não disse naaada disso.|Mas, se foi o que você entendeu, é porque a carapuça serviu, né?
 EVENT_01_05_29_0070 = Eu é que tô passando vontade aqui.|Mas não esquenta, cherry boy.
 EVENT_01_05_29_0080 = C-calada. Ponha-se no seu lugar, sua pavio curto!|É tudo culpa sua, que faz as coisas de qualquer jeito!
-EVENT_01_05_29_0080_00 = Hum. O bonitão não gostou nada...
+EVENT_01_05_29_0080_00 = Hum. O <ruby=thilyprepís>almofadinha</ruby> não gostou nada...
 EVENT_01_05_29_0090 = O ataque foi mais forte desta vez. Então foi pra aumentar o poder de fogo do Servo que ele juntou tesouros.
 EVENT_01_05_29_0091 = Esse ataque foi mais forte que o anterior.|Então ela converteu o tesouro em energia mágica|pra aumentar o poder de fogo.
 EVENT_01_05_29_0092 = O ataque não ficou bem mais forte?|Ela vê o tesouro, se anima e fica mais poderosa!|Será que é assim que funciona?
@@ -180,7 +180,7 @@ EVENT_01_05_32_0082 = Você aguentou firme, meu amo!|Eu não esperava que usasse
 EVENT_01_05_32_0090 = Um Servo capaz de controlar tamanha força...|Sem dúvida, ela deixou seu nome na história.
 EVENT_01_05_32_0091 = Um Fantasma Nobre desse porte...|Ela só pode ser um Servo de grande renome.
 EVENT_01_05_32_0092 = Não é qualquer Servo que usa um Fantasma Nobre desse porte...|Talvez ela seja um Espírito Heroico bem famoso.
-EVENT_01_05_32_0100 = Custa-me admitir, mas vale o mesmo para o bonitão.|Subestimei-o pelo jeito infantil, mas...|Se é Mestre de tamanha heroína, não há de ser tolo.
+EVENT_01_05_32_0100 = Custa-me admitir, mas vale o mesmo para o <ruby=thilyprepís>almofadinha</ruby>.|Subestimei-o pelo jeito infantil, mas...|Se é Mestre de tamanha heroína, não há de ser tolo.
 EVENT_01_05_32_0101 = ... E ainda tem <color=BLUE>Matou Shinji</color>. Quem tem uma heroína dessas a seu serviço não é um mago qualquer. Pelo visto, subestimamos o sujeito.
 EVENT_01_05_32_0102 = E o Mestre dela, o Cabeça de Alga,|não vive só de conversa.|Mesmo depois de gastar tanta <ruby=recurso>energia mágica</ruby> ontem!
 EVENT_01_05_32_0110 = É raro ver a <color=BLUE><servant_rank></color> demonstrar tanta inquietação.<keywait>||Eu também baixei a guarda|ao ver como o <color=BLUE>Shinji</color> levava tudo na brincadeira.<keywait>||Mas aqueles dois são mais fortes que nós.|Foi o que a luta de agora me mostrou.<keywait>||Não tenho a menor chance de vencer se continuar pensando assim.

@@ -76,7 +76,7 @@ EVENT_01_01_11_0050 = Ah, entendi. Quem não conseguir superar os desafios|da Ar
 EVENT_01_01_11_0060 = É, até que a regra é boa.|Se a pessoa não dá conta nem da Arena,|não tem o direito de disputar a Batalha Decisiva, né?
 EVENT_01_01_11_0070 = Uma luta tão desigual nem faz sentido, né?|Até pensaram em fazer uma peneira.|Esse pessoal sabe o que faz.
 EVENT_01_01_11_0080 = Vai, até alguém medíocre como você|pode se debater um pouco, né? Afinal, ainda tem|pelo menos três dias até a desclassificação!
-EVENT_01_01_12_0010 = Aquele bonitão esbanja confiança.|Cada palavra que lhe sai da boca é uma aula|de como menosprezar o adversário.
+EVENT_01_01_12_0010 = Aquele <ruby=thilyprepís>almofadinha</ruby> esbanja confiança.|Cada palavra que lhe sai da boca é uma aula|de como menosprezar o adversário.
 EVENT_01_01_12_0011 = Francamente. Parece que aquele sujeito não tem|o menor respeito pelo adversário.
 EVENT_01_01_12_0012 = Aquele Cabeça de Alga!|Como ousa chamar o meu amo de medíocre?!|Medíocre é quem chama os outros de medíocres, sabiiia?!
 EVENT_01_01_12_0020 = Umu. Que prazer será pôr aquele presunçoso em seu devido lugar!|É um adversário digno de cruzar armas conosco.
@@ -439,7 +439,7 @@ EVENT_01_01_72_0011 = Temos todo tipo de dificuldade pela frente.|... Mas é jus
 EVENT_01_01_72_0011_00 = Entre uma estrada em que se avista o fim e outra em que não se vê o que vem pela frente,|é a segunda que vale a pena percorrer.
 EVENT_01_01_72_0012 = Somos o melhor casal de toda a SE.RA.PH!|É confiando na força <honorific m=um do outro f=uma da outra>|que vamos enfrentar até as maiores dificuldades!
 EVENT_01_01_72_0020 = N-não, para começar...!|Poucos têm a honra de me ter a seu serviço.|Basta aceitar de bom grado e seguir a meu lado!
-EVENT_01_01_72_0020_00 = Além disso... ainda há um motivo para lutar.|Depois de ouvir tudo aquilo daquele bonitão|chamado <color=BLUE>Shinji</color>, não sentes nem um pouco de raiva?
+EVENT_01_01_72_0020_00 = Além disso... ainda há um motivo para lutar.|Depois de ouvir tudo aquilo daquele <ruby=thilyprepís>almofadinha</ruby>|chamado <color=BLUE>Shinji</color>, não sentes nem um pouco de raiva?
 EVENT_01_01_72_0021 = Bom, a menos, é claro,|que a minha companhia não seja do seu agrado.
 EVENT_01_01_72_0022 = E então, meu amo...? Depois de ir à Arena e ouvir os desaforos do Cabeça de Alga,|já se decidiu a seguir em frente na Guerra do Santo Graal?
 EVENT_01_01_72_0031 = O <color=BLUE><servant_rank></color> dá um sorriso de canto.<keywait>||Faz pouco tempo que nos conhecemos,|mas acho que já começo a entender um pouco como ele é.<keywait>||Ele tem um ar de superioridade e tudo o que diz vem carregado de ironia,|mas deve ser o jeito dele de esconder a vergonha.
@@ -449,25 +449,25 @@ EVENT_01_01_72_0042 = Ver aquele Cabeça de Alga insultar assim|o meu amo, que e
 EVENT_01_01_72_0050_00 = O <color=BLUE>Shinji</color> me criticou por não ter memória|e chegou até a sugerir que eu desistisse.<keywait>||Se eu recuar agora,|vou dar razão ao Shinji em tudo o que ele disse.<keywait>||A <color=BLUE><servant_rank></color> tem razão. Sair da disputa assim e entregar a vitória ao <color=BLUE>Shinji</color>|também me dá um pouco de raiva... Acho.
 EVENT_01_01_72_0051_00 = O <color=BLUE>Shinji</color> caçoou de mim por não ter memória|e chegou até a sugerir que eu desistisse.<keywait>||Se eu recuar agora, ele vai abrir aquele sorrisinho e aproveitar a chance pra me fazer de idiota.<keywait>||Desistir agora, depois de lutar ao lado do <color=BLUE><servant_rank></color>, e dar a vitória ao <color=BLUE>Shinji</color> assim|também me dá um pouco de raiva... É o que eu penso.
 EVENT_01_01_72_0052 = O <color=BLUE>Shinji</color> caçoou de mim por não ter memória|e chegou até a sugerir que eu desistisse.<keywait>||Se eu recuar agora, ele vai abrir aquele sorrisinho e aproveitar a chance pra me fazer de idiota.<keywait>||Desistir agora, depois de lutar ao lado da <color=BLUE><servant_rank></color>, e dar a vitória ao <color=BLUE>Shinji</color> assim|também me dá um pouco de raiva... Acho.
-EVENT_01_01_72_0070 = Não é? Não é? E então, <honorific m=Mestre f=Mestra>?|Que tal darmos <honorific m=juntos f=juntas> uma bela lição naquele bonitão?
+EVENT_01_01_72_0070 = Não é? Não é? E então, <honorific m=Mestre f=Mestra>?|Que tal darmos <honorific m=juntos f=juntas> uma bela lição naquele <ruby=thilyprepís>almofadinha</ruby>?
 EVENT_01_01_72_0071 = O que vai fazer, <honorific m=Mestre f=Mestra>?|Continuar lutando pra dar uma lição no <color=BLUE>Shinji</color>|ou se render àquele sujeito mal-educado?
 EVENT_01_01_72_0071_00 = Vou dar uma lição nele!<Voice=SC_PLYR_EVENT_01_01_72_0071_00_A>|Pelo menos o Shinji eu vou derrotar!<Voice=SC_PLYR_EVENT_01_01_72_0071_00_B>|... Pensando bem, eu me rendo.<Voice=SC_PLYR_EVENT_01_01_72_0071_00_C>
 EVENT_01_01_72_0072 = Pois é, pois é! Muito bem dito, <ruby=Mestre>meu amo</ruby>!|Bora acabar com aquele Cabeça de Alga!
 EVENT_01_01_72_0080 = Combinado...!<Voice=SC_PLYR_EVENT_01_01_72_0080_A>|Pelo menos o Shinji eu vou derrotar!<Voice=SC_PLYR_EVENT_01_01_72_0080_B>|... Talvez seja melhor desistir.<Voice=SC_PLYR_EVENT_01_01_72_0080_C>
 EVENT_01_01_72_0082 = Agora eu me animei...!<Voice=SC_PLYR_EVENT_01_01_72_0082_A>|Pelo menos o Shinji eu vou derrotar!<Voice=SC_PLYR_EVENT_01_01_72_0082_B>|... Talvez seja melhor desistir.<Voice=SC_PLYR_EVENT_01_01_72_0082_C>
-EVENT_01_01_73_0010 = Umu! É o que se espera de <honorific m=meu Mestre f=minha Mestra>!|Comecemos, então, por derrotar aquele bonitão!
+EVENT_01_01_73_0010 = Umu! É o que se espera de <honorific m=meu Mestre f=minha Mestra>!|Comecemos, então, por derrotar aquele <ruby=thilyprepís>almofadinha</ruby>!
 EVENT_01_01_73_0011 = Hehe, assim é que se fala.|Se essa é sua decisão, vou segui-la.
 EVENT_01_01_73_0012 = É esse o espírito!|Tá pegando fogo, hein, meu amo?
 EVENT_01_01_74_0010 = Como?!|Não me digas que estás falando sério!
 EVENT_01_01_74_0011 = Está falando sério? Já devia ter entendido que é a sua vida que está em jogo... Não, espere...
 EVENT_01_01_74_0012 = E-espere um pouquinho!|Não pode desistir!|Se fizer isso, é fim de jogo pra valer!
-EVENT_01_01_74_0020 = Não te dá raiva que aquele bonitão|tenha feito tão pouco de ti?|Não queres mostrar a ele, junto comigo, o quanto se enganou?
+EVENT_01_01_74_0020 = Não te dá raiva que aquele <ruby=thilyprepís>almofadinha</ruby> tenha feito tão pouco de ti? Não queres mostrar a ele, junto comigo, o quanto se enganou?
 EVENT_01_01_74_0021 = Depois de tudo o que <ruby=Shinji>aquele sujeito</ruby> te disse,|não bate uma revolta? Não quer mostrar que ele está errado?
 EVENT_01_01_74_0022 = Será que não dá pra achar um pouquinho de vontade|de lutar, nem que seja na marra? Por favor!
 EVENT_01_01_74_0030 = Quero mostrar que ele se enganou.<Voice=SC_PLYR_EVENT_01_01_74_0030_A>|Pelo menos o Shinji eu vou derrotar.<Voice=SC_PLYR_EVENT_01_01_74_0030_B>|... Pensando bem, vou desistir.<Voice=SC_PLYR_EVENT_01_01_74_0030_C>
 EVENT_01_01_74_0032 = Agora eu me animei...!<Voice=SC_PLYR_EVENT_01_01_74_0032_A>|Pelo menos o Shinji eu vou derrotar!<Voice=SC_PLYR_EVENT_01_01_74_0032_B>|... Pensando bem, vou desistir.<Voice=SC_PLYR_EVENT_01_01_74_0032_C>
-EVENT_01_01_75_0010 = Oh! Que bom que te decidiste, <honorific m=Mestre f=Mestra>! Não precisas suportar tamanha humilhação!|Vamos fazer aquele bonitão provar o amargor da derrota!
-EVENT_01_01_75_0010_00 = Umu. Assim é que se fala!|Comecemos por fazer aquele bonitão provar o amargor da derrota!
+EVENT_01_01_75_0010 = Oh! Que bom que te decidiste, <honorific m=Mestre f=Mestra>! Não precisas suportar tamanha humilhação! Vamos fazer aquele <ruby=thilyprepís>almofadinha</ruby> provar o amargor da derrota!
+EVENT_01_01_75_0010_00 = Umu. Assim é que se fala! Comecemos por fazer aquele <ruby=thilyprepís>almofadinha</ruby> provar o amargor da derrota!
 EVENT_01_01_75_0011 = Está bem assim. Não precisa reprimir o que sente.|Se essa é sua decisão, vou segui-la.
 EVENT_01_01_75_0011_00 = Está bem assim. Não precisa reprimir o que sente.|Se essa é sua decisão, vou segui-la.
 EVENT_01_01_75_0012 = Que alívio...!|Agora que você se decidiu, meu amo,|vou dar todo o apoio que puder!

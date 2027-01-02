@@ -746,7 +746,7 @@ EVENT_02_06_86_0032 = E tem mais... Ele foi até a capela às escondidas pra pen
 EVENT_02_06_86_0040 = ... Mas ele não passa de um inimigo com quem decidiremos quem vence.|Que tuas lições com ele terminem aqui.
 EVENT_02_06_86_0041 = Ao menos na <ruby=aqui>SE.RA.PH</ruby>, ele foi um homem digno de ser chamado de nobre cavaleiro. Isso eu reconheço.
 EVENT_02_06_86_0042 = Amanhã vou acabar com a raça dele por você, meu amo, mas até que isso me dá um aperto no peito...
-EVENT_02_06_86_0050 = Esta luta não é como a do bonitão. Desde o início, é uma luta séria, com a morte em jogo.
+EVENT_02_06_86_0050 = Esta luta não é como a do <ruby=thilyprepís>almofadinha</ruby>. Desde o início, é uma luta séria, com a morte em jogo.
 EVENT_02_06_86_0051 = Mas... ele é o inimigo que temos de derrotar. E esta luta não é como a de <color=BLUE>Shinji</color>. Desde o início, é uma luta séria, com a vida em jogo.
 EVENT_02_06_86_0052 = Lutar com uma pessoa assim é tão, tão triste que me dá um arrepio irresistível...
 EVENT_02_06_86_0060 = É claro que não pretendo perder, mas esta luta há de decidir nosso rumo.|Maestro, este é o momento crucial.

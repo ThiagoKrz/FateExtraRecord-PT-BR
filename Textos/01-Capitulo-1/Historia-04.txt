@@ -118,7 +118,7 @@ EVENT_01_04_34_0011 = Acabou com aquele bombardeiro irritante. Nada mal.
 EVENT_01_04_34_0011_00 = ......
 EVENT_01_04_34_0011_01 = Já entendi que não dá.|Também entendi por que você se dá tão bem com aquele sujeito.
 EVENT_01_04_34_0012 = Bravo! Deletou o mini Cabeça de Alga das bombas!|Sabia que ia conseguir, meu amo. Belo hack!
-EVENT_01_04_34_0020 = Então essa era a armadilha do bonitão, o Shinji the Wild...|Como estás? Não te feriste?
+EVENT_01_04_34_0020 = Então essa era a armadilha do <ruby=thilyprepís>almofadinha</ruby>, o Shinji the Wild... Como estás? Não te feriste?
 EVENT_01_04_34_0021 = É isso, <honorific m=Mestre f=Mestra>. Até sem memória, você tem poderes de <ruby=Wizard>Mago</ruby>. Será que não consegue fazer uma armadilha parecida?
 EVENT_01_04_34_0022 = Acho que a gente passou|por aquele inferno de jogo retrô em pixel art.|Não se machucou, <ruby=Mestre>meu amo</ruby>?
 EVENT_01_04_34_0030 = Sim, tô bem.<Voice=SC_PLYR_EVENT_01_04_34_0030_A>|... É Shinji the World!<Voice=SC_PLYR_EVENT_01_04_34_0030_B>|Que perigo esse Shinji the Field!<Voice=SC_PLYR_EVENT_01_04_34_0030_C>
@@ -130,7 +130,7 @@ EVENT_01_04_35_0010 = Hahaha, é mesmo! Era Shinji the Hour!
 EVENT_01_04_35_0011 = Hehe. Deu pra ver de longe que era blefe. Fazer o quê, ninguém é bom em tudo. Não se preocupe com isso.
 EVENT_01_04_35_0012 = Fiz o curso completo de jogos, sabe?|Do velho sugoroku aos sucessos dos novos consoles,|posso falar de tudo por três meses inteirinhos!
 EVENT_01_04_35_0012_00 = Minha especialidade é a história|da guerra dos consoles dos anos 90...|Opa, não é hora de falar disso, né?
-EVENT_01_04_36_0010 = Sim.|Foi perigoso, mas que armadilha divertida!|Aquele bonitão tem lá seus méritos...
+EVENT_01_04_36_0010 = Sim. Foi perigoso, mas que armadilha divertida!|Aquele <ruby=thilyprepís>almofadinha</ruby> tem lá seus méritos...
 EVENT_01_04_36_0011 = Ah, é mesmo. Bom, mesmo que recupere a memória, acho que você não leva muito jeito pra isso...
 EVENT_01_04_36_0012 = O que importa é que está bem, <ruby=Mestre>meu amo</ruby>.|Quanto àquele Cabeça de Alga metido a gamer,|vou devolver o favor com uma senhora maldição...
 EVENT_01_04_37_0010 = Aaaaaaaaah!
@@ -143,7 +143,7 @@ EVENT_01_04_37_0050 = C-cala a boca! Na próxima essa não passa, ouviu?!|Vou ac
 EVENT_01_04_37_0060 = Reduzir a pó de traque?|Já ouvi a expressão algumas vezes.|Mas nunca vi ninguém usá-la até agora.
 EVENT_01_04_37_0061 = Francamente. Aquele sujeito nem percebe|o absurdo que é ficar bravo por isso.
 EVENT_01_04_37_0062 = Ele é ligeiro pra fugir|e até que sabe soltar uma ameaça na saída, hein?
-EVENT_01_04_37_0070 = Pelo que diz e pelo que apronta, o bonitão parece criança.|Até que ele mesmo é uma fofura.
+EVENT_01_04_37_0070 = Pelo que diz e pelo que apronta, o <ruby=thilyprepís>almofadinha</ruby> parece criança. Contrariando as expectativas, ele até que tem um lado fofo.
 EVENT_01_04_37_0071 = Tudo que ele diz e o que apronta parece coisa de criança mal-educada. A essa altura, chega a ter graça.
 EVENT_01_04_37_0072 = Vai ver o Cabeça de Alga desperta o instinto materno.|É tão infantil que nem dá pra odiar...|Ou talvez só pareça.
 EVENT_01_04_38_0010 = Mas como foi ficar assim, se tem potencial?|Será que foi mal orientado?
@@ -281,7 +281,7 @@ EVENT_01_04_67_0022_00 = Não sei o que ele está tramando,|mas não vou deixar 
 EVENT_01_04_67_0022_00_00 = <ruby=Mestre>Meu amo</ruby>, vamos seguir em frente mesmo assim?
 EVENT_01_04_67_0022_00_01 = Já tô perdendo a concentração.|O Cabeça de Alga ainda vai encher nossa paciência.|Que tal parar por hoje e descansar na igreja?
 EVENT_01_04_69_0010_00 = Maestro, ainda pretendes seguir em frente?
-EVENT_01_04_69_0010_01 = Já perdi a concentração. Chega de aturar as armadilhas daquele bonitão.|Que tal voltar à base e descansar?
+EVENT_01_04_69_0010_01 = Já perdi a concentração. Chega de aturar as armadilhas daquele <ruby=thilyprepís>almofadinha</ruby>. Que tal voltar à base e descansar?
 EVENT_01_04_81_0010 = Então, por hoje, chega.|Vamos repousar na base.
 EVENT_01_04_81_0011 = Entendido. Vamos voltar pra igreja e descansar.
 EVENT_01_04_81_0012 = Então por hoje é só, né?|Vamos descansar juntinhos na igreja.

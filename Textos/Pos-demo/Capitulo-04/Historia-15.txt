@@ -73,7 +73,7 @@ EVENT_04_15_13_0170 = Quem conhece o curso das estrelas conhece também o alcanc
 EVENT_04_15_14_0010 = Não é só pela questão da memória.|De agora em diante, se algo mais preocupar você, conte comigo para o que for.
 EVENT_04_15_14_0020 = Quem conhece o curso das estrelas conhece também o alcance do próprio poder.|Por favor, venha me procurar sem hesitar.
 EVENT_04_15_15_0010 = Hum. Você nem chamava a atenção na escola das preliminares, mas parece que vem vencendo de algum jeito.
-EVENT_04_15_15_0020 = Você deve ser o que chamam de zebra.|Já os outros participantes, os apontados como favoritos, avançaram até aqui como se esperava.
+EVENT_04_15_15_0020 = Você deve ser o que chamam de candidato surpresa.|Já os outros participantes, os apontados como favoritos, avançaram até aqui como se esperava.
 EVENT_04_15_15_0030 = E, entre eles, <color=BLUE>Leo</color> é mesmo impressionante.|Vem acumulando vitórias incontestáveis.|Digno do próximo rei, pode-se dizer.
 EVENT_04_15_15_0040 = Você sabe bastante, hein?<Voice=SC_PLYR_EVENT_04_15_15_0040_A>|Vitórias incontestáveis?<Voice=SC_PLYR_EVENT_04_15_15_0040_B>
 EVENT_04_15_16_0010 = Ora, sou um NPC da administração.|Informações assim chegam até mim. Inclusive, é claro, sobre como você luta com unhas e dentes.

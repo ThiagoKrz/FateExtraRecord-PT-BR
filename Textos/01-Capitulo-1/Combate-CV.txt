@@ -58,7 +58,7 @@ CV_01_0021_0110 = É, até que eles sabem fazer um belo estrago.
 CV_01_0021_0120 = Recolham as velas! Lancem âncora! Vamos, Shinji! Este será nosso ponto de virada!
 CV_01_0021_0210 = Muitos navios se lançam ao mar. Mas só um punhado volta...
 CV_01_0021_0220 = Sem arriscar a vida, nada de tesouro de verdade. Agora, seus patifes! Estão preparados?
-CV_01_0022_0010 = O bonitão até que é bom...|Faz jus ao golpe que leva seu nome.
+CV_01_0022_0010 = O <ruby=thilyprepís>almofadinha</ruby> até que é bom...|Faz jus ao golpe que leva seu nome.
 CV_01_0022_0011 = Matou Shinji é bom mesmo. Faz jus ao título de campeão dos jogos.
 CV_01_0022_0012 = Grrr, Cabeça de Alga...|Ainda é o melhor mago da Ásia!
 CV_01_0022_0020 = Só agora perceberam que eu tô em outro nível?!

@@ -23,7 +23,7 @@ EVENT_04_05_08_0011 = Ultimamente, até os NPCs da administração andam com um 
 EVENT_04_05_08_0012 = Você acorda com disposição?|Eu encaro até um bife logo que levanto!
 EVENT_04_05_09_0010 = Ah, bom dia.|E aí? Os preparativos pra Batalha Decisiva|estão indo bem?
 EVENT_04_05_09_0010_00 = Hum. Você nem chamava a atenção na escola das preliminares, mas parece que vem vencendo de algum jeito.
-EVENT_04_05_09_0010_01 = Você deve ser o que chamam de zebra.|Já os outros participantes, os apontados como favoritos, avançaram até aqui como se esperava.
+EVENT_04_05_09_0010_01 = Você deve ser o que chamam de candidato surpresa.|Já os outros participantes, os apontados como favoritos, avançaram até aqui como se esperava.
 EVENT_04_05_09_0010_02 = E, entre eles, <color=BLUE>Leo</color> é mesmo impressionante.|Vem acumulando vitórias incontestáveis.|Digno do próximo rei, pode-se dizer.
 EVENT_04_05_09_0010_03 = Você sabe bastante, hein?<Voice=SC_PLYR_EVENT_04_05_09_0010_03_A>|Vitórias incontestáveis?<Voice=SC_PLYR_EVENT_04_05_09_0010_03_B>
 EVENT_04_05_09_0010_04 = Ora, sou um NPC da administração.|Informações assim chegam até mim. Inclusive, é claro, sobre como você luta com unhas e dentes.

@@ -80,7 +80,7 @@ EVENT_01_03_12_0190 = ... Hm?
 EVENT_01_03_12_0200 = Ei, você...!|Não me diga que ficou aí olhando esse tempo todo?!|Belo passatempo o seu, ouvir a conversa dos outros.
 EVENT_01_03_12_0210 = Bom, seja lá o que tiver ouvido,|alguém como você nunca vai conseguir deter o meu Servo!
 EVENT_01_03_12_0220 = ... Francamente.|Tem muito Mestre levando isso na brincadeira.
-EVENT_01_03_12_0220_00 = Aquele bonitão... Deixar escapar informações|com tamanha facilidade...
+EVENT_01_03_12_0220_00 = Aquele <ruby=thilyprepís>almofadinha</ruby>... Deixar escapar informações|com tamanha facilidade...
 EVENT_01_03_12_0240 = Não que eu esteja de acordo com aquela garota,|mas parece que esse sujeito não entende o valor das informações na Guerra do Santo Graal.
 EVENT_01_03_12_0241 = Dizem que nunca se sabe onde se pode|encontrar uma informação.|Fizemos bem em ficar de ouvidos atentos.
 EVENT_01_03_12_0242 = O Cabeça de Alga sai por aí espalhando informações pessoais.|Ele não tem a menor noção do perigo!
@@ -245,7 +245,7 @@ EVENT_01_03_42_0012 = Vai fazer a gente se divertir, é?
 EVENT_01_03_42_0020 = Já provei de todos os prazeres.|Não será uma recepção qualquer que vai me satisfazer, sabes?
 EVENT_01_03_42_0021 = Heh. Espero que não seja diversão barata.|Vamos ver se ele tem bom gosto.
 EVENT_01_03_42_0022 = Hihihi. Nesse caso, vamos ter que retribuir|o favor à altura, né?
-EVENT_01_03_43_0010 = Aquele bonitão está tão embriagado com o próprio talento que parece subestimar este mundo inteiro.
+EVENT_01_03_43_0010 = Aquele <ruby=thilyprepís>almofadinha</ruby> está tão embriagado com o próprio talento que parece subestimar este mundo inteiro.
 EVENT_01_03_43_0011 = <color=BLUE>Matou Shinji</color> confia ainda mais no próprio poder|do que eu imaginava.
 EVENT_01_03_43_0012 = Só fiquei um pouquinho curiosa...|Por que aquele Cabeça de Alga é tão agressivo?
 EVENT_01_03_43_0020 = Bem, é o que costuma acontecer com quem|descobre o próprio talento tão cedo.|... Até que entendo como ele se sente.
