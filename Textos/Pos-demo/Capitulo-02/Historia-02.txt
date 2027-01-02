@@ -130,7 +130,7 @@ EVENT_02_02_25_0010 = Pois bem. O problema é a quem perguntar...
 EVENT_02_02_25_0011 = Pois bem. O problema é a quem perguntar...
 EVENT_02_02_25_0012 = Pois bem. O problema é pra quem perguntar, né?
 EVENT_02_02_26_0010 = Você é...
-EVENT_02_02_26_0020 = O jardim botânico dentro da igreja.<keywait>||Neste lugar, que talvez seja o único recanto de paz do prédio,|encontro <color=BLUE>Rani</color>.<keywait>||O que será que ela está fazendo aqui?
+EVENT_02_02_26_0020 = O jardim botânico dentro da igreja.<keywait>||Neste lugar, que talvez seja o único recanto de paz do prédio,|encontro a <color=BLUE>Rani</color>.<keywait>||O que será que ela está fazendo aqui?
 EVENT_02_02_26_0030 = Eu estava contemplando as flores.
 EVENT_02_02_26_0040 = Por que as flores são belas?|Estas são ilusões criadas pela SE.RA.PH.|São, por assim dizer, flores mortas.
 EVENT_02_02_26_0050 = Talvez o conceito de que as flores são belas produza um sinal específico no cérebro.
@@ -142,7 +142,7 @@ EVENT_02_02_27_0030 = Quero obter resistência a veneno.<Voice=SC_PLYR_EVENT_02_
 EVENT_02_02_28_0010 = ... Compreendo. Para avançar em meio ao veneno, você deseja extrair a resistência dos inimigos.
 EVENT_02_02_28_0020 = Ainda que modesta, também sou uma <ruby=Wizard>Maga</ruby>.|Creio que posso montar um programa para obter a resistência dos inimigos.
 EVENT_02_02_28_0030 = No entanto, que sentido haveria em eu cooperar com você?
-EVENT_02_02_28_0040 = Com essas palavras,|<color=BLUE>Rani</color> me encara.<keywait>||Aqueles olhos me lembram a primeira vez que conversamos.<keywait>||Ela continua a mesma desde as preliminares,|mas, quando aqueles olhos grandes me fitam como se vissem através de mim,|sinto uma inquietação que não sei explicar.
+EVENT_02_02_28_0040 = Com essas palavras,|a <color=BLUE>Rani</color> me encara.<keywait>||Aqueles olhos me lembram a primeira vez que conversamos.<keywait>||Ela continua a mesma desde as preliminares,|mas, quando aqueles olhos grandes me fitam como se vissem através de mim,|sinto uma inquietação que não sei explicar.
 EVENT_02_02_28_0050 = ... <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Por que me olha tanto assim?
 EVENT_02_02_28_0060 = ...
 EVENT_02_02_28_0070 = ... Na verdade, desde o fim das preliminares, venho lendo as estrelas dos Mestres participantes.
@@ -151,13 +151,13 @@ EVENT_02_02_28_0090 = Desde as preliminares, sua existência está encoberta por
 EVENT_02_02_28_0100 = ... Hã?<Voice=SC_PLYR_EVENT_02_02_28_0100_A><Voice=SC_PLYR_EVENT_02_02_28_0100_B>
 EVENT_02_02_29_0010 = Como vou responder a isso?|Meu nome é <color=BLUE><givenname></color> <color=BLUE><familyname></color>,|da turma 2-A da Academia Tsukumihara. É isso que sou...<keywait>||Ou não. Se aquela vida escolar fazia parte das preliminares|desta Guerra do Santo Graal, então... quem sou eu?
 EVENT_02_02_30_0010 = Isso não me ajuda.|Essa resposta não é a correta.
-EVENT_02_02_30_0020 = Ugh. Não era isso.<keywait>||Eu já imaginava que não fosse,|mas acabei me apresentando por reflexo.<keywait>||O olhar sem emoção de <color=BLUE>Rani</color> chega a doer.
+EVENT_02_02_30_0020 = Ugh. Não era isso.<keywait>||Eu já imaginava que não fosse,|mas acabei me apresentando por reflexo.<keywait>||O olhar sem emoção da <color=BLUE>Rani</color> chega a doer.
 EVENT_02_02_31_0010 = ...
 EVENT_02_02_31_0020 = ... Está bem.
-EVENT_02_02_31_0030 = Com essas palavras, <color=BLUE>Rani</color> tira um teclado do nada e começa a digitar.<keywait>||É um gesto bem típico de um <ruby=hacker>Mago</ruby>,|mas o que será que ela...
+EVENT_02_02_31_0030 = Com essas palavras, a <color=BLUE>Rani</color> tira um teclado do nada e começa a digitar.<keywait>||É um gesto bem típico de um <ruby=hacker>Mago</ruby>,|mas o que será que ela...
 EVENT_02_02_31_0040 = Programa de extração de resistência a veneno instalado!
 EVENT_02_02_31_0050 = <ruby=Instalei>Concedi</ruby> a você um <color=RED>programa de extração de resistência a veneno</color>.|Agora basta derrotar os inimigos certos para obter essa <color=RED>resistência</color>.
-EVENT_02_02_31_0060 = Não noto nenhuma mudança,|mas não acho que <color=BLUE>Rani</color> mentiria à toa.<keywait>||Com isso, já devo poder obter resistência a veneno|dos inimigos que andam pela Arena.<keywait>||Mas, se não havia sentido em cooperar comigo,|por que <color=BLUE>Rani</color> fez isso?
+EVENT_02_02_31_0060 = Não noto nenhuma mudança,|mas não acho que a <color=BLUE>Rani</color> mentiria à toa.<keywait>||Com isso, já devo poder obter resistência a veneno|dos inimigos que andam pela Arena.<keywait>||Mas, se não havia sentido em cooperar comigo,|por que a <color=BLUE>Rani</color> fez isso?
 EVENT_02_02_31_0070 = Não agi como Mestra.|Ainda não li suas estrelas.|Seria inconveniente para mim se você sofresse <ruby=RETIRE>morte digital</ruby> agora.
 EVENT_02_02_31_0080 = Quem me ensinou disse que eu devia conhecer as pessoas.|É para isso que desejo ler suas estrelas...
 EVENT_02_02_31_0090 = A leitura das estrelas ficará a meu cargo.|Considere-a o pagamento pelo programa que lhe <ruby=instalei>concedi</ruby>.
@@ -510,7 +510,7 @@ EVENT_02_02_72_0010_22_00 = Mas fiquei com medo e não consegui chegar perto.|..
 EVENT_02_02_72_0011 = Há gente demais para uma igreja à noite...|Aconteceu alguma coisa?
 EVENT_02_02_72_0012 = A igreja tá agitada demais pra esta hora da noite.|... Será que aconteceu alguma coisa?
 EVENT_02_02_75_0010 = Ora, é você...
-EVENT_02_02_75_0020 = <color=BLUE>Tohsaka</color>, que está no meio da multidão,|percebe minha presença e se vira.<keywait>||Uma tensão elétrica paira no pequeno cômodo.<keywait>||No chão, diante de mim, há um homem caído...
+EVENT_02_02_75_0020 = A <color=BLUE>Tohsaka</color>, que está no meio da multidão,|percebe minha presença e se vira.<keywait>||Uma tensão elétrica paira no pequeno cômodo.<keywait>||No chão, diante de mim, há um homem caído...
 EVENT_02_02_75_0030 = Francamente, não economizaram no estrago.|Coitado, mas já não há mais o que fazer.
 EVENT_02_02_76_0020 = Não parece haver ferimentos no corpo, mas...<keywait>||O homem está de olhos fechados e não respira.<keywait>||... Pelo visto, já está morto.
 EVENT_02_02_76_0030 = Parece que o corpo foi destruído por dentro.|Foi trabalho de um profissional.|Deve ter morrido na hora.

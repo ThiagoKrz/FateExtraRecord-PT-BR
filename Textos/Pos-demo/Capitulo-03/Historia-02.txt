@@ -525,7 +525,7 @@ EVENT_03_02_75_0012_00 = Opa, esta presença...
 EVENT_03_02_75_0012_01 = <ruby=Mestre>Meu amo</ruby>,|que tal dar uma passadinha na biblioteca?
 EVENT_03_02_75_0020 = Está voltando da Arena agora?
 EVENT_03_02_75_0020_00 = Eu soube que você derrotou <color=BLUE>Sir Dan</color>.|Fico feliz por nos encontrarmos assim mais uma vez.
-EVENT_03_02_75_0030 = Vim à biblioteca por sugestão de <color=BLUE><servant_rank></color>, e aqui estão <color=BLUE>Leo</color>|e o Servo dele.<keywait>||Ele se vira para mim e abre um sorriso sereno.<keywait>||É a primeira vez que vejo <color=BLUE>Leo</color> desde que|conversamos, nós três, com <color=BLUE>Sir Dan</color>.
+EVENT_03_02_75_0030 = Vim à biblioteca por sugestão de <color=BLUE><servant_rank></color>, e aqui estão o <color=BLUE>Leo</color>|e o Servo dele.<keywait>||Ele se vira para mim e abre um sorriso sereno.<keywait>||É a primeira vez que vejo o <color=BLUE>Leo</color> desde que|conversamos, nós três, com <color=BLUE>Sir Dan</color>.
 EVENT_03_02_75_0030_00 = E então?|O que faz aqui, tão tarde da noite?|Não vai voltar ao My Room?
 EVENT_03_02_75_0030_01 = É que vi você aqui.<Voice=SC_PLYR_EVENT_03_02_75_0030_01_A>|O que está fazendo?<Voice=SC_PLYR_EVENT_03_02_75_0030_01_B>|Nada, não.<Voice=SC_PLYR_EVENT_03_02_75_0030_01_C>
 EVENT_03_02_75_0030_02 = Eu?|Estava passando os olhos|pelos livros daqui.
@@ -534,10 +534,10 @@ EVENT_03_02_75_0030_04 = Pode parecer modesta, mas esta biblioteca oferece, com 
 EVENT_03_02_75_0030_05 = É como a Biblioteca de Alexandria, que se perdeu.|Não há lugar melhor para conhecer o que não se conhece.
 EVENT_03_02_75_0030_06 = Ah, sim.|Por falar no que não se conhece...
 EVENT_03_02_75_0040 = Nem o serviço de inteligência da nossa Plutocracia da Europa Ocidental sabia sobre você.|Com todo o respeito, você é um talento oculto.
-EVENT_03_02_75_0050 = <color=RED>Plutocracia da Europa Ocidental</color>... <color=BLUE>Leo</color> até parece|se divertir ao dizer essas palavras.<keywait>||Tenho a impressão de já tê-las ouvido algumas vezes.<keywait>||<color=BLUE>Tohsaka</color> falava delas como de uma maldição,|e <color=BLUE>Sir Dan</color>, se bem me lembro, chamou <color=BLUE>Leo</color>|de próximo líder e de jovem rei...
+EVENT_03_02_75_0050 = <color=RED>Plutocracia da Europa Ocidental</color>... O <color=BLUE>Leo</color> até parece|se divertir ao dizer essas palavras.<keywait>||Tenho a impressão de já tê-las ouvido algumas vezes.<keywait>||A <color=BLUE>Tohsaka</color> falava delas como de uma maldição,|e <color=BLUE>Sir Dan</color>, se bem me lembro, chamou o <color=BLUE>Leo</color>|de próximo líder e de jovem rei...
 EVENT_03_02_75_0060 = Sim.|A rigor, ainda não sou rei, mas...
 EVENT_03_02_75_0070 = Sou o próximo líder da família Harwey, que comanda a Plutocracia da Europa Ocidental.|Aquele que será rei do <ruby=Terra>mundo real</ruby>, que caminha para a ruína.
-EVENT_03_02_75_0080 = <color=BLUE>Leo</color> me olha direto nos olhos|e declara isso com toda a altivez.<keywait>||Mas nada do que ele diz é fácil de aceitar assim, de imediato.<keywait>||Para começar...
+EVENT_03_02_75_0080 = O <color=BLUE>Leo</color> me olha direto nos olhos|e declara isso com toda a altivez.<keywait>||Mas nada do que ele diz é fácil de aceitar assim, de imediato.<keywait>||Para começar...
 EVENT_03_02_75_0090 = O que é a Plutocracia da Europa Ocidental?<Voice=SC_PLYR_EVENT_03_02_75_0090_A>|O que é a família Harwey?<Voice=SC_PLYR_EVENT_03_02_75_0090_B>|Como assim, rei do mundo?<Voice=SC_PLYR_EVENT_03_02_75_0090_C>|O mundo real caminha para a ruína?<Voice=SC_PLYR_EVENT_03_02_75_0090_D>
 EVENT_03_02_75_0100 = É verdade, você não tem memória.|Mas não imaginava que lhe faltassem até informações tão básicas.
 EVENT_03_02_75_0110 = Agora tenho um tempinho.|Se não se importar que seja eu, posso explicar.
@@ -551,16 +551,16 @@ EVENT_03_02_75_0180 = Tudo começou há cerca de 50 anos.|Um ritual realizado nu
 EVENT_03_02_75_0190 = Isso provocou, em escala global, o <ruby=deslocamento dos polos>movimento da crosta terrestre</ruby> depois chamado de “Grande Colapso”, e os recursos sumiram da terra e do mar.
 EVENT_03_02_75_0200 = No mundo real de hoje, já não há trigo nem carne, óleo nem água, ferro nem algodão suficientes para sustentar os bilhões de pessoas que vivem na Terra...
 EVENT_03_02_75_0210 = Se nada for feito, um, dois bilhões de pessoas vão morrer e, com o tempo, a própria humanidade deixará de existir.
-EVENT_03_02_75_0230 = É difícil de acreditar, mas as palavras de <color=BLUE>Leo</color>|chegam aos meus ouvidos sem nenhuma resistência.<keywait>||Deve ser porque o olhar e a voz dele|são diretos, sem a menor hesitação.<keywait>||Aliás, <color=BLUE>Shinji</color> disse na primeira rodada que “o mundo real é um inferno”.|Na hora, achei que fosse só modo de falar, mas...
+EVENT_03_02_75_0230 = É difícil de acreditar, mas as palavras do <color=BLUE>Leo</color>|chegam aos meus ouvidos sem nenhuma resistência.<keywait>||Deve ser porque o olhar e a voz dele|são diretos, sem a menor hesitação.<keywait>||Aliás, o <color=BLUE>Shinji</color> disse na primeira rodada que “o mundo real é um inferno”.|Na hora, achei que fosse só modo de falar, mas...
 EVENT_03_02_75_0240 = Os recursos que restam são limitados.|Se cada país os desperdiçar como bem entender,|isso vai apressar a extinção da humanidade...
 EVENT_03_02_75_0250 = Para que o mundo se estabilize e a humanidade sobreviva, nem que seja um pouco mais, é preciso um <color=RED>gestor</color>.
 EVENT_03_02_75_0260 = E esse gestor é a Plutocracia da Europa Ocidental...|Hoje, a sociedade do mundo real se sustenta sob a gestão dela.
-EVENT_03_02_75_0270 = Uma sociedade que se sustenta sob gestão...<keywait>||Para mim, o mundo real de que <color=BLUE>Leo</color> fala não passa de palavras.|Sinceramente, não sei como ele é de fato|nem consigo senti-lo como real, mas...<keywait>||“Gestão”... Ele repete essa palavra o tempo todo.|Se ela se aplica a seres humanos, tenho a impressão de que é algo assustador.
+EVENT_03_02_75_0270 = Uma sociedade que se sustenta sob gestão...<keywait>||Para mim, o mundo real de que o <color=BLUE>Leo</color> fala não passa de palavras.|Sinceramente, não sei como ele é de fato|nem consigo senti-lo como real, mas...<keywait>||“Gestão”... Ele repete essa palavra o tempo todo.|Se ela se aplica a seres humanos, tenho a impressão de que é algo assustador.
 EVENT_03_02_75_0280 = Infelizmente, há quem se oponha à nossa gestão e tenha entrado para a resistência.|<color=BLUE>Tohsaka Rin</color>, por exemplo, é uma dessas pessoas.
 EVENT_03_02_75_0290 = Entendo a oposição, mas não podemos assistir de braços cruzados ao fim do mundo.|Não dá para fechar os olhos a mais miséria e mais caos...
 EVENT_03_02_75_0300 = A gestão da Plutocracia da Europa Ocidental é, creio eu, o único meio de retardar a extinção da humanidade.
 EVENT_03_02_75_0310 = No centro da Plutocracia da Europa Ocidental está a família Harwey.|E eu sou o próximo líder dela...|É por isso que me chamam de rei do mundo.
-EVENT_03_02_75_0320 = Nos olhos que me encaram enquanto ele diz isso,|não há sombra, nem turvação, nem tristeza.<keywait>||Mas por que <color=BLUE>Leo</color>, que até se diz rei do mundo,|participa da Guerra do Santo Graal?<keywait>||E o que será que ele deseja do Santo Graal...?
+EVENT_03_02_75_0320 = Nos olhos que me encaram enquanto ele diz isso,|não há sombra, nem turvação, nem tristeza.<keywait>||Mas por que o <color=BLUE>Leo</color>, que até se diz rei do mundo,|participa da Guerra do Santo Graal?<keywait>||E o que será que ele deseja do Santo Graal...?
 EVENT_03_02_75_0330 = Acabei me estendendo demais.|Por hoje, vamos ficar por aqui.
 EVENT_03_02_75_0340 = Conversar a sós com você numa noite assim,|sem pensar nas batalhas,|foi muito divertido, não sei por quê...
 EVENT_03_02_75_0350 = Ainda devo ter outras histórias para dividir com você.|Em outra noite, entre uma batalha e outra,|aceita conversar comigo assim de novo?
@@ -578,10 +578,10 @@ EVENT_03_02_75_0430 = Havia uma presença que me intrigou na biblioteca.|Que tal
 EVENT_03_02_75_0431 = A presença que senti na biblioteca me intriga.|Que tal dar uma olhada lá?
 EVENT_03_02_75_0432 = Tô intrigada com a presença que senti na biblioteca.|Que tal dar uma passadinha lá antes de voltar pro My Room?
 EVENT_03_02_76_0010 = Plutocracia da Europa Ocidental, sociedade controlada, o próximo rei...|Como senti desde o início, aquele garoto chamado <color=BLUE>Leo</color> é mesmo uma figura de peso.
-EVENT_03_02_76_0010_00 = <color=BLUE>Leo</color> surgiu na sala de aula como aluno novo,|na escola das preliminares.<keywait>||A <ruby=aura>sensação</ruby> esmagadora daquele momento|também devia vir da posição que ele ocupa.<keywait>||... De todo modo, como não tenho memória, não sinto isso na pele,|mas parece que o mundo real está numa situação terrível.
+EVENT_03_02_76_0010_00 = O <color=BLUE>Leo</color> surgiu na sala de aula como aluno novo,|na escola das preliminares.<keywait>||A <ruby=aura>sensação</ruby> esmagadora daquele momento|também devia vir da posição que ele ocupa.<keywait>||... De todo modo, como não tenho memória, não sinto isso na pele,|mas parece que o mundo real está numa situação terrível.
 EVENT_03_02_76_0010_01 = Em vida, eu também cheguei a ser chamada de rei do mundo.|Interessa-me saber como anda a Terra hoje, mas...
 EVENT_03_02_76_0010_02 = Isso não nos diz respeito agora.|Por ora, devemos nos concentrar na batalha à nossa frente.
-EVENT_03_02_76_0010_03 = Concordo com as palavras de <color=BLUE><servant_rank></color>.<keywait>||A conversa de <color=BLUE>Leo</color> me intriga, mas o que tenho diante de mim não é a crise do mundo, e sim o inimigo à minha frente... aquelas duas meninas.
+EVENT_03_02_76_0010_03 = Concordo com as palavras de <color=BLUE><servant_rank></color>.<keywait>||A conversa do <color=BLUE>Leo</color> me intriga, mas o que tenho diante de mim não é a crise do mundo, e sim o inimigo à minha frente... aquelas duas meninas.
 EVENT_03_02_76_0011 = Aquele Mestre chamado <color=BLUE>Leo</color>...|Eu já imaginava que não fosse uma pessoa comum,|mas é uma figura ainda maior do que eu pensava.
 EVENT_03_02_76_0011_01 = Também não me pareceu que ele mentisse. O que contou deve ser verdade.|Eu também queria saber como está a Terra, mas...
 EVENT_03_02_76_0011_02 = O que devemos fazer agora é vencer a batalha à nossa frente.|Não há margem para nos distrairmos com outras coisas, certo?

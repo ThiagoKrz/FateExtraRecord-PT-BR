@@ -14,10 +14,10 @@ EVENT_02_21_01_0130 = Graças ao meu Servo.<Voice=SC_PLYR_EVENT_02_21_01_0130_A>
 EVENT_02_21_02_0010 = É claro que foi graças ao meu Servo.<keywait>||Não entendo nada do ofício de <ruby=Wizard>Mago</ruby>.|Só sobrevivi porque tinha a força de <color=BLUE><servant_rank></color>.
 EVENT_02_21_02_0020 = É verdade. Seu Servo ainda não estava em plena forma.|No fim, isso deve ter ajudado.
 EVENT_02_21_02_0030 = Justo no momento mais fraco, pegou o adversário mais complicado.|Um começo realmente promissor.|O que você tem de forte é essa sorte e o seu jeito de ser.
-EVENT_02_21_03_0010 = Graças a mim... Será que posso dizer isso...?<keywait>||O duelo com <color=BLUE>Shinji</color> foi assustador, mas nunca me concentrei tanto em nada.<keywait>||E o fato é que, enquanto dava instruções a <color=BLUE><servant_rank></color> sem pensar em mais nada, senti que estava funcionando...
+EVENT_02_21_03_0010 = Graças a mim... Será que posso dizer isso...?<keywait>||O duelo com o <color=BLUE>Shinji</color> foi assustador, mas nunca me concentrei tanto em nada.<keywait>||E o fato é que, enquanto dava instruções a <color=BLUE><servant_rank></color> sem pensar em mais nada, senti que estava funcionando...
 EVENT_02_21_03_0020 = Você se tem em alta conta, hein?|... Não, acho que o certo é dizer que sabe se avaliar.
 EVENT_02_21_03_0030 = Penso o mesmo, mas, no seu caso,|acho que não ter consciência disso é uma vantagem.
-EVENT_02_21_04_0010 = O empenho de <color=BLUE><servant_rank></color>, o descuido de <color=BLUE>Shinji</color>, que me subestimou,|e meu discernimento, que errou o menos possível.<keywait>||Sobrevivi por um acúmulo de coisas,|mas o maior mérito é da ajuda de <color=BLUE>Lewis</color>.|Sem o Reflexo da Alma dela, eu não teria vencido <color=BLUE>Shinji</color>.
+EVENT_02_21_04_0010 = O empenho de <color=BLUE><servant_rank></color>, o descuido do <color=BLUE>Shinji</color>, que me subestimou,|e meu discernimento, que errou o menos possível.<keywait>||Sobrevivi por um acúmulo de coisas,|mas o maior mérito é da ajuda de <color=BLUE>Lewis</color>.|Sem o Reflexo da Alma dela, eu não teria vencido o <color=BLUE>Shinji</color>.
 EVENT_02_21_04_0020 = Eu só fiz um pequeno ajuste.|Quem lutou foi você. Passou da primeira rodada porque não fugiu.
 EVENT_02_21_04_0030 = Mesmo sem mim, alguma outra coisa teria ajudado você.|Foi por acaso. Puro acaso.
 EVENT_02_21_04_0040 = Bem, é verdade que, aqui, sou a melhor técnica e a maior aliada.

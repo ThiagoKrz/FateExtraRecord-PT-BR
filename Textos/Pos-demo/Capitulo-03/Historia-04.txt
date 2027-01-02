@@ -288,7 +288,7 @@ EVENT_03_04_34_0020 = Pois bem, resta saber como vamos investigar as crianças..
 EVENT_03_04_34_0021 = Bem, resta saber como vamos investigar as meninas...
 EVENT_03_04_34_0022 = Bom, e essas pirralhinhas cheias de mistério?|Como a gente vai investigar?
 EVENT_03_04_38_0010 = Boa noite, <honorific m=Mestre f=Mestra> <color=BLUE><fullname></color>.|A esta hora da noite, também veio pesquisar?
-EVENT_03_04_38_0020 = Na biblioteca, encontro <color=BLUE>Rani</color> com um livro nas mãos.<keywait>||Não sei por quê, mas tenho a impressão de que é raro vê-la aqui.<keywait>||Ela sempre parece estar acima de tudo.|Eu não imaginava <color=BLUE>Rani</color> pesquisando em uma biblioteca...
+EVENT_03_04_38_0020 = Na biblioteca, encontro a <color=BLUE>Rani</color> com um livro nas mãos.<keywait>||Não sei por quê, mas tenho a impressão de que é raro vê-la aqui.<keywait>||Ela sempre parece estar acima de tudo.|Eu não imaginava a <color=BLUE>Rani</color> pesquisando em uma biblioteca...
 EVENT_03_04_38_0030 = Não é bem assim.|Eu também sou apenas mais uma participante.
 EVENT_03_04_38_0040 = A propósito, aconteceu alguma coisa?|Você parece ter uma preocupação.
 EVENT_03_04_38_0050 = A Mestra inimiga me intriga.<Voice=SC_PLYR_EVENT_03_04_38_0050_A>|O Servo inimigo me intriga.<Voice=SC_PLYR_EVENT_03_04_38_0050_B>
@@ -316,7 +316,7 @@ EVENT_03_04_41_0140_00 = Não está exagerando um pouco?<Voice=SC_PLYR_EVENT_03_
 EVENT_03_04_41_0140_01 = Opa! Não vai dizer que você ainda não sabe?
 EVENT_03_04_41_0140_02 = Que <ruby=Rani VIII>esta menina</ruby> é um <color=RED>homúnculo</color>.
 EVENT_03_04_41_0140_03 = ...
-EVENT_03_04_41_0140_04 = A origem de <color=BLUE>Rani</color>, revelada assim, de repente.<keywait>||“Homúnculo”... Humano fabricado, boneco vivo, cadáver que anda.<keywait>||Claro que nunca vi um, mas já ouvi a palavra.<keywait>||Será que <color=BLUE>Steve</color> está dizendo que <color=BLUE>Rani</color> não é humana?
+EVENT_03_04_41_0140_04 = A origem da <color=BLUE>Rani</color>, revelada assim, de repente.<keywait>||“Homúnculo”... Humano fabricado, boneco vivo, cadáver que anda.<keywait>||Claro que nunca vi um, mas já ouvi a palavra.<keywait>||Será que <color=BLUE>Steve</color> está dizendo que a <color=BLUE>Rani</color> não é humana?
 EVENT_03_04_41_0140_05 = YES! Ela é uma vida artificial feita por aquela turma do <ruby=Atlas>Porão dos Gigantes</ruby>.|Só não conheço a <ruby=modo de preparo>fabricação</ruby> em detalhes.
 EVENT_03_04_41_0140_06 = Os olhos, o cabelo, as mãos, os pés, até a voz: tudo nela é falso.|Estranho é quem convive com ela em sã consciência, viu?
 EVENT_03_04_41_0140_07 = Pra mim, sabe, o ser humano é a <color=RED>existência suprema</color> deste universo.|A forma de vida definitiva, e não há nada acima dela.
@@ -376,7 +376,7 @@ EVENT_03_04_44_0022 = Ainda falta um tempinho pra Batalha Decisiva, mas quanto a
 EVENT_03_04_44_0022_00 = Uma boneca sem vontade própria.|Quem diria que aquela menina é um homúnculo...
 EVENT_03_04_44_0022_01 = <color=BLUE>Rani VIII</color>.|Não é à toa que não dá pra saber o que ela tá pensando. Era pra ser inimiga, mas vive colaborando com você, meu amo.
 EVENT_03_04_44_0022_02 = Ah! Será que aquela menina percebeu o charme sem fim do meu amo?!|Isso aí... Mesmo sendo um homúnculo, não dá pra baixar a guarda!
-EVENT_03_04_44_0022_03 = Foi por acaso que eu soube|que <color=BLUE>Rani</color> é uma humana fabricada.<keywait>||É difícil de acreditar assim, de repente.|Mas foi a própria <color=BLUE>Rani</color> quem o admitiu.<keywait>||Ela é um homúnculo. Por que foi criada?|E por que participa desta Guerra do Santo Graal...?
+EVENT_03_04_44_0022_03 = Foi por acaso que eu soube|que a <color=BLUE>Rani</color> é uma humana fabricada.<keywait>||É difícil de acreditar assim, de repente.|Mas foi a própria <color=BLUE>Rani</color> quem o admitiu.<keywait>||Ela é um homúnculo. Por que foi criada?|E por que participa desta Guerra do Santo Graal...?
 EVENT_03_04_44_0022_04 = ... Posso perguntar uma coisa?|O que você achou, meu amo, quando soube que aquela menina é uma humana fabricada?
 EVENT_03_04_44_0022_05 = A Rani é a Rani.<Voice=SC_PLYR_EVENT_03_04_44_0022_05_A>|Passei a gostar um pouco menos dela.<Voice=SC_PLYR_EVENT_03_04_44_0022_05_B>|Gosto dela assim mesmo.<Voice=SC_PLYR_EVENT_03_04_44_0022_05_C>
 EVENT_03_04_44_0022_06 = Entendi.|É uma resposta bem a sua cara, meu amo.

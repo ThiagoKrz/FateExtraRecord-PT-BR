@@ -116,7 +116,7 @@ EVENT_02_01_28_0010 = <color=BLUE>Dan Blackmore</color>. Um <color=RED>grande ve
 EVENT_02_01_28_0020 = Aquele homem é um belo de um vilão.|Vou torcer por você em segredo.
 EVENT_02_01_29_0010 = Muito prazer, <color=BLUE>Sir Dan Blackmore</color>.|É uma honra conhecer um guerreiro de tantas batalhas.
 EVENT_02_01_29_0020 = A honra é minha. Mas confesso a surpresa. Não esperava encontrar o <color=RED>próximo chefe dos Harwey</color> num lugar como este.
-EVENT_02_01_29_0030 = No fundo do salão, diante do portão|que leva à Arena, está <color=BLUE>Dan Blackmore</color>.<keywait>||Com uma expressão serena, ele conversa com <color=BLUE>Leo</color>.<keywait>||Como sempre, <color=BLUE>Leo</color> está acompanhado|de <color=BLUE>Gawain</color>, o cavaleiro de armadura.
+EVENT_02_01_29_0030 = No fundo do salão, diante do portão|que leva à Arena, está <color=BLUE>Dan Blackmore</color>.<keywait>||Com uma expressão serena, ele conversa com o <color=BLUE>Leo</color>.<keywait>||Como sempre, o <color=BLUE>Leo</color> está acompanhado|de <color=BLUE>Gawain</color>, o cavaleiro de armadura.
 EVENT_02_01_29_0040 = ...
 EVENT_02_01_29_0050 = Não há motivo para surpresa.|Vim apenas recuperar algo que deve estar em nossas mãos.
 EVENT_02_01_29_0060 = Sou jovem e ainda não conheço o campo de batalha,|mas minha família deliberou e concluiu que eu era a pessoa adequada.
@@ -136,14 +136,14 @@ EVENT_02_01_29_0190 = O senhor, o homem de confiança da rainha?|Dizem por aí q
 EVENT_02_01_29_0200 = Bem... Não saberia dizer o que a rainha pretende.|Afinal, não passo de um simples militar.
 EVENT_02_01_29_0210 = ... Entendo.|O senhor é mesmo um guerreiro de muitas batalhas.|Também é hábil em ocultar suas intenções.
 EVENT_02_01_29_0220 = E então, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>?|Também quer falar com <color=BLUE>Sir Dan</color>?
-EVENT_02_01_29_0230 = Com as palavras de <color=BLUE>Leo</color>, todos os olhares se voltam para mim.<keywait>||Sem esperar que puxassem conversa comigo,|acabo me encolhendo.
+EVENT_02_01_29_0230 = Com as palavras do <color=BLUE>Leo</color>, todos os olhares se voltam para mim.<keywait>||Sem esperar que puxassem conversa comigo,|acabo me encolhendo.
 EVENT_02_01_29_0240 = Somos inimigos que um dia decidirão a vitória no campo de batalha.|Não há necessidade de trocarmos palavras agora.
 EVENT_02_01_29_0250 = Nada de intimidades antes da luta, é isso?|Digno de <color=BLUE>Sir Dan</color>.
 EVENT_02_01_29_0260 = E pensar que seu adversário é <color=BLUE>Sir Dan</color>, um atirador como poucos. Que falta de sorte a sua. Sozinho, ele seria capaz de abalar um país...
 EVENT_02_01_29_0270 = Que nada. Isso é o que diziam num passado distante.|Além disso, minha posição hoje é um pouco diferente.
 EVENT_02_01_29_0280 = Pretendo lutar nesta guerra como um <color=RED>cavaleiro</color>.|Será o último grande palco de um velho no crepúsculo da vida.
 EVENT_02_01_29_0290 = Oh, um cavaleiro...?
-EVENT_02_01_29_0300 = <color=BLUE>Sir Dan</color> assente às palavras de <color=BLUE>Leo</color>,|curva levemente a cabeça e vai embora.<keywait>||Então, como quem recomeça a conversa, <color=BLUE>Leo</color> se volta para mim.
+EVENT_02_01_29_0300 = <color=BLUE>Sir Dan</color> assente às palavras do <color=BLUE>Leo</color>,|curva levemente a cabeça e vai embora.<keywait>||Então, como quem recomeça a conversa, o <color=BLUE>Leo</color> se volta para mim.
 EVENT_02_01_30_0010 = Há quanto tempo, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.
 EVENT_02_01_30_0020 = Ouvi dizer que você venceu a primeira rodada.|Ainda que com atraso, deixo aqui meus parabéns.
 EVENT_02_01_30_0030 = Gostaria de dizer que também lhe desejo sorte na segunda rodada, mas...
@@ -151,7 +151,7 @@ EVENT_02_01_30_0040 = Para ser franco, será difícil que você, como está agor
 EVENT_02_01_30_0050 = No entanto, talvez...
 EVENT_02_01_30_0060 = A lança do cavaleiro negro está quebrada.|Não... Talvez ele a tenha trocado por uma espada.
 EVENT_02_01_30_0070 = Se a convicção dele não for mais a mesma de antes, talvez até você tenha uma chance de vencer.
-EVENT_02_01_30_0080 = <color=BLUE>Leo</color> diz apenas isso e vai embora.<keywait>||Afinal, do que aqueles dois estavam falando?<keywait>||As palavras que não entendo escorrem por entre meus dedos e somem antes de chegar à minha cabeça.
+EVENT_02_01_30_0080 = O <color=BLUE>Leo</color> diz apenas isso e vai embora.<keywait>||Afinal, do que aqueles dois estavam falando?<keywait>||As palavras que não entendo escorrem por entre meus dedos e somem antes de chegar à minha cabeça.
 EVENT_02_01_30_0090 = Mas uma coisa parece certa... Eles querem mesmo conquistar o Santo Graal.<keywait>||Mesmo me dizendo que ele realiza qualquer desejo, ainda não me parece real... Mas, se aqueles dois o querem, seu valor deve ser verdadeiro.
 EVENT_02_01_30_0090_00 = Aqueles três... São todos discretos, mas guardam uma energia mágica fora do normal.
 EVENT_02_01_30_0090_01 = Pois é. Só de olhar já me dá suor frio.|... Podiam parar de bater papo no meio do corredor.

@@ -169,7 +169,7 @@ EVENT_03_07_31_0090 = Mas logo volta a olhar para a frente, sem grande interesse
 EVENT_03_07_32_0010 = A menina desapareceu.<keywait>||Eu não desejava a morte dela. Não desejava coisa alguma.|E foi um <ruby=ser humano>eu</ruby> assim que a empurrou para a morte.
 EVENT_03_07_32_0020 = Já é o terceiro desfecho.|Entendo que essa é a lógica da Guerra do Santo Graal|e de toda luta.<keywait>||Só que aquela menina nunca mais vai voltar. Esse fato me pesa no peito.
 EVENT_03_07_32_0030 = Vejo que lamenta a morte dela.
-EVENT_03_07_32_0040 = Uma voz calorosa alcança meu coração abatido.<keywait>||Atrás de mim está <color=BLUE>Leo</color>.
+EVENT_03_07_32_0040 = Uma voz calorosa alcança meu coração abatido.<keywait>||Atrás de mim está o <color=BLUE>Leo</color>.
 EVENT_03_07_32_0050 = É triste que uma vida se perca.|Ainda mais em uma luta|tão impiedosa quanto esta.
 EVENT_03_07_32_0060 = Impiedosa?<Voice=SC_PLYR_EVENT_03_07_32_0060_A>|Não seria sem sentido?<Voice=SC_PLYR_EVENT_03_07_32_0060_B>
 EVENT_03_07_33_0010 = Sim. Vocês não se matavam por ódio.|Tinham o mesmo objetivo e, sem poder conciliá-lo,|só lhes restou lutar.
@@ -183,9 +183,9 @@ EVENT_03_07_33_0080 = A miséria na Terra e a luta daqui são a mesma coisa.|Com
 EVENT_03_07_33_0090 = Controle e ordem absolutos.|Sem escassez, não há conflito.
 EVENT_03_07_33_0100 = Não é verdade? Você lamentou o fim dela.|Estou certo de que concordará comigo.
 EVENT_03_07_33_0110 = Igualdade completa para todos.|É assim que este mundo deveria ser.|Essa é a sociedade ideal.
-EVENT_03_07_33_0120 = As palavras do garoto são como um veneno a que é difícil resistir. Ou seriam um remédio que cura?<keywait>||Era daqui que vinha a <ruby=aura>sensação</ruby> esmagadora que <color=BLUE>Leo</color> me causou nas preliminares.<keywait>||Meu coração afundou com a morte de <color=BLUE>Alice</color>, e a voz dele vai penetrando, serena...
+EVENT_03_07_33_0120 = As palavras do garoto são como um veneno a que é difícil resistir. Ou seriam um remédio que cura?<keywait>||Era daqui que vinha a <ruby=aura>sensação</ruby> esmagadora que o <color=BLUE>Leo</color> me causou nas preliminares.<keywait>||Meu coração afundou com a morte de <color=BLUE>Alice</color>, e a voz dele vai penetrando, serena...
 EVENT_03_07_33_0130 = Que recrutamento mais horrível!|É muita cara de pau se aproveitar assim|de quem não sabe nem onde está pisando.
-EVENT_03_07_33_0140 = Quem se intromete é <color=BLUE>Tohsaka</color>.<keywait>||<color=BLUE>Tohsaka</color> se esgotou na luta contra <color=BLUE>Rani</color>|e deveria estar inconsciente...<keywait>||Mas, na voz com que enfrenta <color=BLUE>Leo</color>,|há tanta hostilidade quanto no olhar.
+EVENT_03_07_33_0140 = Quem se intromete é a <color=BLUE>Tohsaka</color>.<keywait>||A <color=BLUE>Tohsaka</color> se esgotou na luta contra a <color=BLUE>Rani</color>|e deveria estar inconsciente...<keywait>||Mas, na voz com que enfrenta o <color=BLUE>Leo</color>,|há tanta hostilidade quanto no olhar.
 EVENT_03_07_33_0150 = Ouvi a conversa toda. Mas esse é só o ideal|dos Harwey, da Plutocracia|da Europa Ocidental, não é?
 EVENT_03_07_33_0160 = É o ideal de todos. Um mundo em que uma morte|absurda está à espera é algo que|qualquer um gostaria de evitar.
 EVENT_03_07_33_0170 = Hã? Uma sociedade em que vocês monopolizam|os recursos e controlam até quem vive e quem morre...|é o ideal de todo mundo?!
@@ -231,8 +231,8 @@ EVENT_03_07_33_0550 = Se for o único jeito de parar você, vou.
 EVENT_03_07_33_0560 = ... Entendo.
 EVENT_03_07_33_0570 = Mas você é muito inteligente.|Um dia, com certeza compreenderá.|... Ou talvez já compreenda.
 EVENT_03_07_33_0580 = ... É convicção até os ossos, hein?|Só essa sua pose de rei eu tenho que elogiar.
-EVENT_03_07_33_0590 = A declaração de guerra de <color=BLUE>Tohsaka</color>.<keywait>||Ao contrário de <color=BLUE>Julius</color>, ela não abre fogo aqui mesmo.<keywait>||Se <color=BLUE>Leo</color> segue o caminho digno de um rei, o que ela escolhe não é menos digno.<keywait>||A luta será no Coliseu da Guerra do Santo Graal.|De um jeito ou de outro, só uma pessoa restará.
-EVENT_03_07_33_0600 = Os dois vão embora, e só eu fico, sem nada.<keywait>||O ideal de <color=BLUE>Leo</color>. A determinação de <color=BLUE>Tohsaka</color>.|Eu não tenho nada e, sem nada, continuo tirando vidas.
+EVENT_03_07_33_0590 = A declaração de guerra da <color=BLUE>Tohsaka</color>.<keywait>||Ao contrário do <color=BLUE>Julius</color>, ela não abre fogo aqui mesmo.<keywait>||Se o <color=BLUE>Leo</color> segue o caminho digno de um rei, o que ela escolhe não é menos digno.<keywait>||A luta será no Coliseu da Guerra do Santo Graal.|De um jeito ou de outro, só uma pessoa restará.
+EVENT_03_07_33_0600 = Os dois vão embora, e só eu fico, sem nada.<keywait>||O ideal do <color=BLUE>Leo</color>. A determinação da <color=BLUE>Tohsaka</color>.|Eu não tenho nada e, sem nada, continuo tirando vidas.
 EVENT_03_07_33_0610 = Já não é só o mundo real. Até este <ruby=imitação>mundo virtual</ruby> me parece pesado.<keywait>||Mesmo assim...
 EVENT_03_07_33_0620 = Mesmo assim, só me resta lutar.<Voice=SC_PLYR_EVENT_03_07_33_0620_A>|Não consigo mais lutar.<Voice=SC_PLYR_EVENT_03_07_33_0620_B>|Também vou encontrar alguma coisa.<Voice=SC_PLYR_EVENT_03_07_33_0620_C>
 EVENT_03_07_34_0010 = Isso. No fim, só me resta lutar.|Porque, se não lutar, só me resta morrer.
@@ -245,7 +245,7 @@ EVENT_03_07_36_0030 = ... Por isso, preciso encontrar.<keywait>||Não precisa se
 EVENT_03_07_36_0030_00 = A menina desapareceu.<keywait>||Eu não desejava a morte dela. Não desejava coisa alguma.|E foi um <ruby=ser humano>eu</ruby> assim que a empurrou para a morte.
 EVENT_03_07_36_0030_01 = Já é o terceiro desfecho.|Entendo que essa é a lógica da Guerra do Santo Graal|e de toda luta.<keywait>||Só que aquela menina nunca mais vai voltar. Esse fato me pesa no peito.
 EVENT_03_07_36_0030_02 = Vejo que lamenta a morte dela.
-EVENT_03_07_36_0030_03 = Uma voz calorosa alcança meu coração abatido.<keywait>||Atrás de mim está <color=BLUE>Leo</color>.
+EVENT_03_07_36_0030_03 = Uma voz calorosa alcança meu coração abatido.<keywait>||Atrás de mim está o <color=BLUE>Leo</color>.
 EVENT_03_07_36_0030_04 = É triste que uma vida se perca.|Ainda mais em uma luta|tão impiedosa quanto esta.
 EVENT_03_07_36_0030_05 = Impiedosa?<Voice=SC_PLYR_EVENT_03_07_36_0030_05_A>|Não seria sem sentido?<Voice=SC_PLYR_EVENT_03_07_36_0030_05_B>
 EVENT_03_07_36_0030_06 = Sim. Vocês não se matavam por ódio.|Tinham o mesmo objetivo e, sem poder conciliá-lo,|só lhes restou lutar.
@@ -259,9 +259,9 @@ EVENT_03_07_36_0030_13 = A miséria na Terra e a luta daqui são a mesma coisa.|
 EVENT_03_07_36_0030_14 = Controle e ordem absolutos.|Sem escassez, não há conflito.
 EVENT_03_07_36_0030_15 = Não é verdade? Você lamentou o fim dela.|Estou certo de que concordará comigo.
 EVENT_03_07_36_0030_16 = Igualdade completa para todos.|É assim que este mundo deveria ser.|Essa é a sociedade ideal.
-EVENT_03_07_36_0030_17 = As palavras do garoto são como um veneno a que é difícil resistir. Ou seriam um remédio que cura?<keywait>||Era daqui que vinha a <ruby=aura>sensação</ruby> esmagadora que <color=BLUE>Leo</color> me causou nas preliminares.<keywait>||Meu coração afundou com a morte de <color=BLUE>Alice</color>, e a voz dele vai penetrando, serena...
+EVENT_03_07_36_0030_17 = As palavras do garoto são como um veneno a que é difícil resistir. Ou seriam um remédio que cura?<keywait>||Era daqui que vinha a <ruby=aura>sensação</ruby> esmagadora que o <color=BLUE>Leo</color> me causou nas preliminares.<keywait>||Meu coração afundou com a morte de <color=BLUE>Alice</color>, e a voz dele vai penetrando, serena...
 EVENT_03_07_36_0030_18 = Que recrutamento mais horrível!|É muita cara de pau se aproveitar assim|de quem não sabe nem onde está pisando.
-EVENT_03_07_36_0030_19 = ...!! Quem se intromete é <color=BLUE>Tohsaka</color>.<keywait>||Naquela hora, no Coliseu, na luta contra <color=BLUE>Rani</color>, ela pareceu sumir em meio à luz.|Mas, de algum jeito, conseguiu escapar.<keywait>||Ao ver que ela está bem, sinto um alívio do fundo do coração.
+EVENT_03_07_36_0030_19 = ...!! Quem se intromete é a <color=BLUE>Tohsaka</color>.<keywait>||Naquela hora, no Coliseu, na luta contra a <color=BLUE>Rani</color>, ela pareceu sumir em meio à luz.|Mas, de algum jeito, conseguiu escapar.<keywait>||Ao ver que ela está bem, sinto um alívio do fundo do coração.
 EVENT_03_07_36_0030_20 = Você faz uma coisa daquelas e ainda me vem|com essa cara de alívio do fundo do coração?|... Bom, de você eu cuido depois.
 EVENT_03_07_36_0030_21 = Controle e ordem absolutos.|Um mundo ideal, sem escassez nem conflito, é?
 EVENT_03_07_36_0030_22 = Ouvi a conversa toda. Mas isso é só o ideal|dos Harwey, da Plutocracia|da Europa Ocidental, não é?
@@ -309,8 +309,8 @@ EVENT_03_07_36_0030_62 = Se for o único jeito de parar você, vou.
 EVENT_03_07_36_0030_63 = ... Entendo.
 EVENT_03_07_36_0030_64 = Mas você é muito inteligente.|Um dia, com certeza compreenderá.|... Ou talvez já compreenda.
 EVENT_03_07_36_0030_65 = ... É convicção até os ossos, hein?|Só essa sua pose de rei eu tenho que elogiar.
-EVENT_03_07_36_0030_66 = A declaração de guerra de <color=BLUE>Tohsaka</color>.<keywait>||Ao contrário de <color=BLUE>Julius</color>, ela não abre fogo aqui mesmo.<keywait>||Se <color=BLUE>Leo</color> segue o caminho digno de um rei, o que ela escolhe não é menos digno.<keywait>||A luta será no Coliseu da Guerra do Santo Graal.|De um jeito ou de outro, só uma pessoa restará.
-EVENT_03_07_36_0030_67 = Os dois vão embora, e só eu fico, sem nada.<keywait>||O ideal de <color=BLUE>Leo</color>. A determinação de <color=BLUE>Tohsaka</color>.|Eu não tenho nada e, sem nada, continuo tirando vidas.
+EVENT_03_07_36_0030_66 = A declaração de guerra da <color=BLUE>Tohsaka</color>.<keywait>||Ao contrário do <color=BLUE>Julius</color>, ela não abre fogo aqui mesmo.<keywait>||Se o <color=BLUE>Leo</color> segue o caminho digno de um rei, o que ela escolhe não é menos digno.<keywait>||A luta será no Coliseu da Guerra do Santo Graal.|De um jeito ou de outro, só uma pessoa restará.
+EVENT_03_07_36_0030_67 = Os dois vão embora, e só eu fico, sem nada.<keywait>||O ideal do <color=BLUE>Leo</color>. A determinação da <color=BLUE>Tohsaka</color>.|Eu não tenho nada e, sem nada, continuo tirando vidas.
 EVENT_03_07_36_0030_68 = Já não é só o mundo real. Até este <ruby=imitação>mundo virtual</ruby> me parece pesado.<keywait>||Mesmo assim...
 EVENT_03_07_36_0030_69 = Mesmo assim, só me resta lutar.<Voice=SC_PLYR_EVENT_03_07_36_0030_69_A>|Não consigo mais lutar.<Voice=SC_PLYR_EVENT_03_07_36_0030_69_B>|Também vou encontrar alguma coisa.<Voice=SC_PLYR_EVENT_03_07_36_0030_69_C>
 EVENT_03_07_36_0030_70 = Isso. No fim, só me resta lutar.|Porque, se não lutar, só me resta morrer.

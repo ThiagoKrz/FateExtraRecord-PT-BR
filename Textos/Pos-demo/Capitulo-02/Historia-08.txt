@@ -4,7 +4,7 @@ EVENT_02_08_01_0030 = São atos bárbaros, mas...
 EVENT_02_08_01_0040 = também não há como negá-los.
 EVENT_02_08_01_0050 = ... E há coisas que só se ganham à beira da morte.
 EVENT_02_08_01_0060 = Desperto, ainda com a mente enevoada.<keywait>||O My Room está às escuras. Sem perceber, fecho a mão para conferir se ainda a sinto.
-EVENT_02_08_01_0070 = Será que era um sonho? Os rostos de <color=BLUE>Sir Dan</color> e de <color=BLUE>Shinji</color>, contra quem lutei,|surgem na escuridão e somem.<keywait>||Minhas costas estão encharcadas, como se eu tivesse tomado chuva.
+EVENT_02_08_01_0070 = Será que era um sonho? Os rostos de <color=BLUE>Sir Dan</color> e do <color=BLUE>Shinji</color>, contra quem lutei,|surgem na escuridão e somem.<keywait>||Minhas costas estão encharcadas, como se eu tivesse tomado chuva.
 EVENT_02_08_01_0080 = Na cama ao lado, <color=BLUE><servant_rank></color> dorme tranquila, respirando suave.<keywait>||Também queria voltar a dormir, mas perdi o sono|e acho que não vou pegar tão cedo.<keywait>||Então... o que devo fazer?
 EVENT_02_08_01_0081 = Deitado na cama, <color=BLUE><servant_rank></color> dorme numa postura impecável.<keywait>||Também queria voltar a dormir, mas perdi o sono|e acho que não vou pegar tão cedo.<keywait>||Então... o que devo fazer?
 EVENT_02_08_01_0081_00 = ...
@@ -34,7 +34,7 @@ EVENT_02_08_07_0020 = ... Ah, já sei.|Vai ver você achou que eu tinha morrido 
 EVENT_02_08_07_0030 = Olha, na hora eu também levei um susto. Mas é que fizeram um logout todo elaborado.|No fim, era mesmo só ameaça da administração.
 EVENT_02_08_08_0010 = Você já deve estar enjoando deste jogo, né?|Pensei nisso e vim te buscar.
 EVENT_02_08_08_0020 = E aí? O <color=BLUE>Touma</color> também tá esperando.|Que tal cair fora logo desse jogo?|A gente volta pro mundo real e anda junto de novo, nós três!
-EVENT_02_08_08_0030 = <color=BLUE>Shinji</color> diz isso e sorri para mim.<keywait>||O convite não podia ser mais suspeito, mas ver um amigo|depois de tanto tempo me dá um alívio estranho.<keywait>||Neste caso...
+EVENT_02_08_08_0030 = O <color=BLUE>Shinji</color> diz isso e sorri para mim.<keywait>||O convite não podia ser mais suspeito, mas ver um amigo|depois de tanto tempo me dá um alívio estranho.<keywait>||Neste caso...
 EVENT_02_08_08_0040 = Está bem, vamos.<Voice=SC_PLYR_EVENT_02_08_08_0040_A>|Não dá mais para sair.<Voice=SC_PLYR_EVENT_02_08_08_0040_B>|Deixa eu pensar um pouco.<Voice=SC_PLYR_EVENT_02_08_08_0040_C>
 EVENT_02_08_09_0010 = É assim que se fala.|Você nasceu mesmo pra viver em paz, sem pensar em nada.|Então...
 EVENT_02_08_10_0010 = É, eu entendo.|Você leva tudo a sério mesmo, né?|Mas...
@@ -78,7 +78,7 @@ EVENT_02_08_13_0050 = Seja como for, sobreviveu àquele punho demoníaco...
 EVENT_02_08_13_0060 = A presença em torno do homem muda.<keywait>||A violenta intenção assassina que se espalhava ao redor|se afia como uma lâmina gélida e se volta para um único ponto.
 EVENT_02_08_13_0070 = O melhor é acabar com você aqui.
 EVENT_02_08_13_0090 = Ora. Então era você o assassino que anda por aí matando Mestres.|Na escola das preliminares também foi você?
-EVENT_02_08_13_0100 = Atrás de <color=BLUE>Kuzuki</color>, está <color=BLUE>Tohsaka</color>.<keywait>||No meio da noite, não parece coincidência. O que será isto...?
+EVENT_02_08_13_0100 = Atrás de <color=BLUE>Kuzuki</color>, está a <color=BLUE>Tohsaka</color>.<keywait>||No meio da noite, não parece coincidência. O que será isto...?
 EVENT_02_08_13_0110 = O que você faz aqui, Tohsaka?<Voice=SC_PLYR_EVENT_02_08_13_0110_A>|O que está fazendo num lugar destes?<Voice=SC_PLYR_EVENT_02_08_13_0110_B>|Ufa, ainda bem que você apareceu...!<Voice=SC_PLYR_EVENT_02_08_13_0110_C>
 EVENT_02_08_14_0010 = No fim das contas, acho que foi isso mesmo.|... Bom, mas foi só coincidência.
 EVENT_02_08_15_0010 = Você também viu, não viu?|O corpo largado no banheiro da igreja.|O que alguém matou na surdina.
@@ -86,7 +86,7 @@ EVENT_02_08_15_0020 = Fiquei curiosa e estava investigando por conta própria...
 EVENT_02_08_15_0030 = ... <color=BLUE>Tohsaka Rin</color>?
 EVENT_02_08_15_0040 = Olha só, já ouviu falar de nós.|Bem típico da rede de informações dos <color=RED>Harwey</color>, famosa no mundo inteiro.
 EVENT_02_08_15_0050 = Não é, senhor chefão do combate aos insurgentes,|<color=RED>Julius Belkisk Harwey</color>?
-EVENT_02_08_15_0060 = <color=RED>Julius</color>...|Na escola, ele se apresentava como <color=BLUE>Kuzuki</color>, mas este deve ser seu nome de fato.<keywait>||<color=BLUE>Kuzuki</color>... ou melhor, <color=BLUE>Julius</color>|torce os lábios finos num leve sorriso.
+EVENT_02_08_15_0060 = <color=RED>Julius</color>...|Na escola, ele se apresentava como <color=BLUE>Kuzuki</color>, mas este deve ser seu nome de fato.<keywait>||<color=BLUE>Kuzuki</color>... ou melhor, o <color=BLUE>Julius</color>|torce os lábios finos num leve sorriso.
 EVENT_02_08_15_0070 = Ajudando um inimigo...|Você se interessa por gente demais.
 EVENT_02_08_15_0080 = Ou pretende trazer <honorific m=este homem f=esta mulher> para o seu lado?
 EVENT_02_08_15_0090 = Até parece.|<honorific m=Esse aí f=Essa aí> não tem nada a ver com o meu trabalho.|Se quer matar, fique à vontade.
@@ -106,7 +106,7 @@ EVENT_02_08_15_0120 = <color=BLUE><fullname></color>.|<honorific m=O Mestre f=A 
 EVENT_02_08_15_0130 = Vou me lembrar de você.
 EVENT_02_08_15_0140 = <color=BLUE>Kuzuki</color> deve ser alguém do <ruby=sistema>lado da administração</ruby>.|Ele hackeou o perfil do personagem e fez o que bem quis, é?
 EVENT_02_08_15_0150 = Se ele quebra as regras assim, com a maior calma,|não dá pra baixar a guarda nem dentro da igreja.
-EVENT_02_08_15_0160 = Quando a presença de <color=BLUE>Julius</color> some, <color=BLUE>Tohsaka</color> murmura|como se falasse sozinha.<keywait>||Seu olhar é frio e não parece nada diferente|daquele que ela lançava a <color=BLUE>Julius</color> há pouco.
+EVENT_02_08_15_0160 = Quando a presença do <color=BLUE>Julius</color> some, a <color=BLUE>Tohsaka</color> murmura|como se falasse sozinha.<keywait>||Seu olhar é frio e não parece nada diferente|daquele que ela lançava a <color=BLUE>Julius</color> há pouco.
 EVENT_02_08_15_0170 = ... Que olhar é esse?
 EVENT_02_08_15_0180 = Eu não apareci pra te salvar, viu?|Só queria cumprimentar o <color=RED>assassino dos Harwey</color>.
 EVENT_02_08_15_0190 = Pra mim, você também é só um inimigo.|Pouco me importa onde vai morrer.
@@ -114,4 +114,4 @@ EVENT_02_08_15_0200 = ... Bom, só não esperava que você passasse da segunda r
 EVENT_02_08_15_0210 = É que com você, sabe,|teve aquelas confusões esquisitas, não teve?|Então, tipo...
 EVENT_02_08_15_0220 = ... Peraí, o que é que eu tô dizendo?
 EVENT_02_08_15_0230 = Até mais.|Já que escapou com vida, trate de não perdê-la até a próxima rodada.
-EVENT_02_08_15_0240 = Com um último sorriso discreto, <color=BLUE>Tohsaka</color> se afasta a passos rápidos.<keywait>||Só consigo ficar sem reação, vendo suas costas sumirem...
+EVENT_02_08_15_0240 = Com um último sorriso discreto, a <color=BLUE>Tohsaka</color> se afasta a passos rápidos.<keywait>||Só consigo ficar sem reação, vendo suas costas sumirem...

@@ -33,16 +33,16 @@ EVENT_02_06_06_0010 = Não importa o meio que tenhamos de usar.|Vamos desmascara
 EVENT_02_06_06_0011 = Espero que a gente consiga alguma pista|do Nome Verdadeiro do inimigo, mas...
 EVENT_02_06_06_0012 = A esta altura, não dá pra escolher os meios.|Vamos sair perguntando por aí, sem frescura!
 EVENT_02_06_07_0010 = Você...|<color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>, aconteceu alguma coisa?
-EVENT_02_06_07_0020 = <color=BLUE>Rani</color> está no jardim botânico, como sempre.<keywait>||Vem a calhar, pois eu queria mesmo agradecer a ela.<keywait>||Sem a resistência a veneno que obtive graças a ela, eu poderia ter morrido|na hora com a flecha envenenada do Servo inimigo.<keywait>||Faço uma reverência a Rani e agradeço mais uma vez.
+EVENT_02_06_07_0020 = A <color=BLUE>Rani</color> está no jardim botânico, como sempre.<keywait>||Vem a calhar, pois eu queria mesmo agradecer a ela.<keywait>||Sem a resistência a veneno que obtive graças a ela, eu poderia ter morrido|na hora com a flecha envenenada do Servo inimigo.<keywait>||Faço uma reverência a Rani e agradeço mais uma vez.
 EVENT_02_06_07_0030 = Que você tenha se salvado é apenas o resultado.|Não creio que haja necessidade de me agradecer por isso...
 EVENT_02_06_07_0040 = Você é uma pessoa muito correta.
 EVENT_02_06_07_0050 = ... Na verdade, ontem à noite, tomei a liberdade de ler as suas estrelas.
 EVENT_02_06_07_0060 = Tentei inúmeras vezes, mas, até o fim, não consegui ler as suas estrelas...
 EVENT_02_06_07_0070 = Por isso, eu queria justamente lhe fazer um pedido.|Você me permitiria ver as suas estrelas diretamente?
-EVENT_02_06_07_0080 = Com o rosto inexpressivo de sempre,|<color=BLUE>Rani</color> me faz um pedido curioso.<keywait>||Para começo de conversa, eu ainda não entendi|o que significa ler ou ver as estrelas de alguém.<keywait>||Qual será o objetivo de Rani?
+EVENT_02_06_07_0080 = Com o rosto inexpressivo de sempre,|a <color=BLUE>Rani</color> me faz um pedido curioso.<keywait>||Para começo de conversa, eu ainda não entendi|o que significa ler ou ver as estrelas de alguém.<keywait>||Qual será o objetivo da Rani?
 EVENT_02_06_07_0090 = Quem me ensinou falou de alguém. Quem será essa pessoa?|Procuro um novo pássaro, prestes a nascer.|É para isso que leio tantas estrelas.
 EVENT_02_06_07_0100 = Ainda não sei se você é esse pássaro...
-EVENT_02_06_07_0110 = As palavras dela são cheias de mistério,|mas ao menos não sinto hostilidade.<keywait>||Ainda assim, será que devo mesmo|fazer o que <color=BLUE>Rani</color> está pedindo...?
+EVENT_02_06_07_0110 = As palavras dela são cheias de mistério,|mas ao menos não sinto hostilidade.<keywait>||Ainda assim, será que devo mesmo|fazer o que a <color=BLUE>Rani</color> está pedindo...?
 EVENT_02_06_07_0120 = Parece que você não consegue se decidir.
 EVENT_02_06_07_0130 = Então, de minha parte, oferecerei uma compensação à altura.|... Há algo que você deseje?
 EVENT_02_06_07_0140 = Uma compensação...<keywait>||Fico sem jeito de pedir algo em troca|sem nem entender o que ela pretende fazer...<keywait>||Neste caso...
@@ -142,7 +142,7 @@ EVENT_02_06_27_0010 = Observo o chão com atenção|e vejo alguma coisa com um b
 EVENT_02_06_28_0010 = Hum, uma ponta de flecha?|Esta há de ser uma relíquia do homem de verde.
 EVENT_02_06_28_0011 = Uma ponta de flecha, a peça que se encaixa na extremidade da haste.|Só pode ser uma relíquia daquele homem.
 EVENT_02_06_28_0012 = Uma ponta de flecha? É uma relíquia do capa verde, sem dúvida!
-EVENT_02_06_28_0020 = Olhando bem, a ponta de flecha na minha mão|parece bem antiga, de outra época.<keywait>||Deve servir para a leitura das estrelas de <color=BLUE>Rani</color>.<keywait>||Penso nisso enquanto a aperto na mão. É quando...
+EVENT_02_06_28_0020 = Olhando bem, a ponta de flecha na minha mão|parece bem antiga, de outra época.<keywait>||Deve servir para a leitura das estrelas da <color=BLUE>Rani</color>.<keywait>||Penso nisso enquanto a aperto na mão. É quando...
 EVENT_02_06_28_0020_00 = De repente, uma cena desconhecida se abre dentro da minha cabeça.<keywait>||É como se as memórias de um caçador da floresta, com a flecha já no arco, fluíssem direto para dentro de mim...
 EVENT_02_06_28_0020_01 = <color=DARKGRAY_01>Com esta, são quantas?</color><Voice=SC_EVENT_02_06_28_0020_01>|<color=DARKGRAY_01>Quantas pontas de flecha já afiei aqui?</color><keywait>||<color=DARKGRAY_01>Esses caras têm cabeça de javali, é?</color><Voice=SC_EVENT_02_06_28_0020_01_00>|<color=DARKGRAY_01>Eu mato, mato e eles continuam vindo.</color>|<color=DARKGRAY_01>Será que só sabem ir pra frente?</color>
 EVENT_02_06_28_0020_02 = <color=DARKGRAY_01>Francamente.</color><Voice=SC_EVENT_02_06_28_0020_02>|<color=DARKGRAY_01>Já tava na hora de me darem sossego.</color><keywait>||<color=DARKGRAY_01>... Bom, eu também não faço nada diferente deles.</color><Voice=SC_EVENT_02_06_28_0020_02_00>
@@ -159,7 +159,7 @@ EVENT_02_06_29_0010 = Vejo algo caído no chão e o recolho com cuidado.<keywait
 EVENT_02_06_30_0010 = Uma pena de voo, daquelas que se prendem à flecha?|Umu. É um trabalho magnífico.
 EVENT_02_06_30_0011 = Isto é uma pena de voo para prender à flecha?|É um belo trabalho.
 EVENT_02_06_30_0012 = É uma pena de voo, das que se prendem à flecha.|Parece de segunda mão, mas tá bem cuidada.
-EVENT_02_06_30_0020 = Se é parte de uma flecha, só pode ter sido deixada aqui|pelo Servo de <color=BLUE>Sir Dan</color>.<keywait>||Deve ser uma relíquia como as que <color=BLUE>Rani</color> procura.<keywait>||E então...
+EVENT_02_06_30_0020 = Se é parte de uma flecha, só pode ter sido deixada aqui|pelo Servo de <color=BLUE>Sir Dan</color>.<keywait>||Deve ser uma relíquia como as que a <color=BLUE>Rani</color> procura.<keywait>||E então...
 EVENT_02_06_30_0020_00 = Uma sensação parecida com vertigem toma conta de mim|e uma luz pisca dentro da minha cabeça.<keywait>||O que flui para dentro de mim é a paisagem de uma floresta desconhecida.|Serão... as “memórias” de alguém?
 EVENT_02_06_30_0020_01 = <color=DARKGRAY_01>Penas de voo...</color> <Voice=SC_EVENT_02_06_30_0020_01>|<color=DARKGRAY_01>Com isto, a flecha vai muito mais longe.</color><keywait>||<color=DARKGRAY_01>Até do alto de uma árvore</color>|<color=DARKGRAY_01>dá pra acertar o peito dessa gente.</color><Voice=SC_EVENT_02_06_30_0020_01_00>
 EVENT_02_06_30_0020_02 = <color=DARKGRAY_01>... Opa.</color><Voice=SC_EVENT_02_06_30_0020_02>|<color=DARKGRAY_01>Tá vindo um cheiro de mato pisado.</color><keywait>||<color=DARKGRAY_01>Hora de trabalhar.</color><Voice=SC_EVENT_02_06_30_0020_02_00>|<color=DARKGRAY_01>Vamos resolver isso com eficiência.</color>
@@ -340,7 +340,7 @@ EVENT_02_06_37_0021_00 = Ah, claro, né?!<Voice=SC_PLYR_EVENT_02_06_37_0021_00_A
 EVENT_02_06_37_0022 = Ufa, pra provocar o adversário, até eu acabei usando um monte de palavra feia. E olha que eu nunca falo esse tipo de coisa! ♡
 EVENT_02_06_37_0022_00 = Pois é, né...<Voice=SC_PLYR_EVENT_02_06_37_0022_00_A>|Vamos logo, Caster.<Voice=SC_PLYR_EVENT_02_06_37_0022_00_B>
 EVENT_02_06_38_0010 = Hum. Com a peça de flecha que acabamos de achar, parece que temos todas as relíquias para <color=BLUE>Rani</color>.|Está tudo pronto para a leitura das estrelas.
-EVENT_02_06_38_0010_00 = As relíquias para Rani foram reunidas!
+EVENT_02_06_38_0010_00 = As relíquias para a Rani foram reunidas!
 EVENT_02_06_38_0011 = Opa. Com a peça de flecha que acabamos de achar, parece que temos todas as relíquias para <color=BLUE>Rani</color>.|Está tudo pronto para a leitura das estrelas.
 EVENT_02_06_38_0012 = Opa! Com a peça de flecha que a gente acabou de achar, parece que já temos todas as relíquias pra <color=BLUE>Rani-san</color>.|Tudo pronto pra leitura das estrelas!
 EVENT_02_06_40_0010 = Encontramos as relíquias sem problemas.|Assim que voltarmos à base, vamos levá-las a Rani.
@@ -368,8 +368,8 @@ EVENT_02_06_42_0012 = Aquela menina tá esperando no jardim botânico, né?|Vamo
 EVENT_02_06_42_0012_00 = Espera aí, <ruby=Mestre>meu amo</ruby>!|Não me diga que vai voltar pro My Room?
 EVENT_02_06_42_0012_01 = Hoje você prometeu conversar com a <color=BLUE>Rani-san</color>.|Antes de voltar pro My Room, vamos passar no jardim botânico.
 EVENT_02_06_43_0010 = Seja bem-<honorific m=vindo f=vinda> de volta, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>.|Vejo que retornou da Arena.
-EVENT_02_06_43_0020 = Vou até o jardim botânico e, como prometido,|encontro <color=BLUE>Rani</color> à minha espera.<keywait>||Com a inexpressividade de sempre, ela me encara fixamente.
-EVENT_02_06_43_0030 = À meia-luz, contemplando as flores, ela parece quase saída de um sonho.<keywait>||Aliás, na escola das preliminares, <color=BLUE>Rani</color> e <color=BLUE>Tohsaka</color> eram chamadas de “as duas musas”. ... Mas parece que era só invenção da administração.
+EVENT_02_06_43_0020 = Vou até o jardim botânico e, como prometido,|encontro a <color=BLUE>Rani</color> à minha espera.<keywait>||Com a inexpressividade de sempre, ela me encara fixamente.
+EVENT_02_06_43_0030 = À meia-luz, contemplando as flores, ela parece quase saída de um sonho.<keywait>||Aliás, na escola das preliminares, a <color=BLUE>Rani</color> e a <color=BLUE>Tohsaka</color> eram chamadas de “as duas musas”. ... Mas parece que era só invenção da administração.
 EVENT_02_06_43_0040 = ... E então?|Se reuniu as relíquias do Servo, poderia entregá-las a mim?
 EVENT_02_06_43_0050 = Entregar as relíquias.<Voice=SC_PLYR_EVENT_02_06_43_0050_A>|Não entregar.<Voice=SC_PLYR_EVENT_02_06_43_0050_B>|... Não quer conversar um pouco antes?<Voice=SC_PLYR_EVENT_02_06_43_0050_C>
 EVENT_02_06_44_0010 = Entendo. Obter informações sobre o inimigo por meio das relíquias era o que você desejava, mas...
@@ -382,11 +382,11 @@ EVENT_02_06_45_0021 = Vamos. Entregue logo as relíquias a ela.
 EVENT_02_06_45_0022 = Meu amo! Para de falar coisa estranha e entrega rapidinho as relíquias que a gente achou!
 EVENT_02_06_46_0010 = Como me mandaram, entrego a <color=BLUE>Rani</color>|as relíquias que reuni na Arena.<keywait>||Ela recebe as duas e ergue uma delas.
 EVENT_02_06_46_0020 = Sinto fortemente a vontade do Servo.|Esta relíquia deve ser suficiente para ler as estrelas.
-EVENT_02_06_46_0030 = <color=BLUE>Rani</color> disse que queria conhecer as pessoas.<keywait>||Mas será que está certo? Ela está fazendo tudo isso por mim,|alguém que talvez precise enfrentar um dia.<keywait>||Já foi assim com a resistência a veneno.|Não consigo deixar de estranhar as atitudes dela.
+EVENT_02_06_46_0030 = A <color=BLUE>Rani</color> disse que queria conhecer as pessoas.<keywait>||Mas será que está certo? Ela está fazendo tudo isso por mim,|alguém que talvez precise enfrentar um dia.<keywait>||Já foi assim com a resistência a veneno.|Não consigo deixar de estranhar as atitudes dela.
 EVENT_02_06_46_0040 = Para mim, as palavras de quem me ensinou são o meu guia.|E foi isto que essas palavras disseram: que eu conhecesse as pessoas.
 EVENT_02_06_46_0050 = Eu quero conhecer você.|Portanto, que você não morra agora já é, para mim, a compensação.
 EVENT_02_06_46_0060 = Agora, vamos começar.
-EVENT_02_06_46_0070 = Com essas palavras, <color=BLUE>Rani</color> põe as duas relíquias|sobre as palmas abertas e fecha os olhos devagar.
+EVENT_02_06_46_0070 = Com essas palavras, a <color=BLUE>Rani</color> põe as duas relíquias|sobre as palmas abertas e fecha os olhos devagar.
 EVENT_02_06_46_0080 = As leis de causa e efeito que as estrelas revelam.|Quem dá ouvidos ao que elas contam pode compreender muitas coisas.
 EVENT_02_06_46_0090 = O Servo de <color=BLUE>Blackmore</color>...|A estrela que regeu a vida dele também brilha em algum ponto dos nove céus.
 EVENT_02_06_46_0100 = Astrologia? Até eu observo um pouco as estrelas, mas disso não gosto. É complicado demais.
@@ -395,7 +395,7 @@ EVENT_02_06_46_0102 = É sukuyoudou, é? Até eu sei fazer um pouquinho dessa as
 EVENT_02_06_46_0110 = Mais do que isso, intrigam-me as palavras de quem a ensinou.|Um dia, talvez tenhamos a chance de saber mais sobre essa moça, mas...
 EVENT_02_06_46_0111 = Mas essas palavras de quem a ensinou me intrigam.|Talvez um dia a gente descubra quem é essa garota, mas...
 EVENT_02_06_46_0112 = Fiquei meio curiosa com essas palavras de quem ensinou ela...|Bom, agora não deve ter nada a ver.
-EVENT_02_06_46_0120 = Como que interrompendo as palavras de <color=BLUE><servant_rank></color>, as duas relíquias emitem um brilho opaco, e as pálpebras fechadas de <color=BLUE>Rani</color> se movem de leve.<keywait>||Será que ela conseguiu ler alguma coisa?
+EVENT_02_06_46_0120 = Como que interrompendo as palavras de <color=BLUE><servant_rank></color>, as duas relíquias emitem um brilho opaco, e as pálpebras fechadas da <color=BLUE>Rani</color> se movem de leve.<keywait>||Será que ela conseguiu ler alguma coisa?
 EVENT_02_06_46_0130 = Isto é... uma floresta? Profunda, escura...
 EVENT_02_06_46_0140 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>. Toque nelas também.
 EVENT_02_06_47_0010 = Esta é a última noite do <ruby=Moratorium>período de preparação</ruby>.|Se reuniu as relíquias do Servo, poderia mostrá-las a mim?
@@ -415,7 +415,7 @@ EVENT_02_06_48_0120 = ...
 EVENT_02_06_48_0130 = É uma cor escura... muito escura. Uma vida que, às vezes, carregou a desonra e afundou nas trevas...
 EVENT_02_06_48_0140 = Uma cor em que, à sombra dos louvores, se mistura a amargura do caminho percorrido.
 EVENT_02_06_48_0150 = É a figura de um <color=RED>bandido justiceiro</color> que, vestido de verde, se fundia à floresta e não parava de disparar flechas contra os poderosos...
-EVENT_02_06_49_0010 = Afasto a mão, devagar, das relíquias que <color=BLUE>Rani</color> segura.<keywait>||Talvez por intermédio das mãos dela, eu também vi a cena que ela devia estar vendo.
+EVENT_02_06_49_0010 = Afasto a mão, devagar, das relíquias que a <color=BLUE>Rani</color> segura.<keywait>||Talvez por intermédio das mãos dela, eu também vi a cena que ela devia estar vendo.
 EVENT_02_06_49_0020 = Uma vida inteira às escondidas, disparando da escuridão|contra os inimigos, como um atirador covarde.<keywait>||É o oposto da luta de cavaleiro|de que fala <color=BLUE>Sir Dan</color>, o Mestre dele.<keywait>||Quem diria que aquele Servo de fala leve,|que parece tão despreocupado, tivesse um passado desses...
 EVENT_02_06_49_0030 = Hum. Até um bandido tem sua alma, então.|Se é um Espírito Heroico, o homem de verde também há de ter sua <ruby=passado>história</ruby>.
 EVENT_02_06_49_0031 = Uma vida coberta de sujeira? A maioria dos heróis tem algum podre no passado, mas... aquele homem parece ser um caso extremo.
@@ -438,13 +438,13 @@ EVENT_02_06_49_0081 = Ele tem modos levianos, mas também carrega uma <ruby=pass
 EVENT_02_06_49_0100 = Isto não seria uma pista para chegar ao Nome Verdadeiro do inimigo?
 EVENT_02_06_49_0110 = Parece que não há mais nada a ler nestas relíquias.|Encerremos aqui a leitura das estrelas dele.
 EVENT_02_06_49_0120 = Agora é a sua vez de atender ao meu pedido.|Como prometido, você me deixaria ver diretamente as estrelas que estão sobre a sua cabeça?
-EVENT_02_06_49_0130 = ... É verdade.<keywait>||<color=BLUE>Rani</color> leu as estrelas do Servo inimigo|com a condição de que eu a deixasse ver as minhas.
-EVENT_02_06_49_0140 = Mas... eu não tinha pensado muito nisso.|O que significa ver diretamente?<keywait>||Só de ler as estrelas, ela já descobriu tanto do passado do Servo.|Se for ver, até onde <color=BLUE>Rani</color> vai saber sobre mim?
+EVENT_02_06_49_0130 = ... É verdade.<keywait>||A <color=BLUE>Rani</color> leu as estrelas do Servo inimigo|com a condição de que eu a deixasse ver as minhas.
+EVENT_02_06_49_0140 = Mas... eu não tinha pensado muito nisso.|O que significa ver diretamente?<keywait>||Só de ler as estrelas, ela já descobriu tanto do passado do Servo.|Se for ver, até onde a <color=BLUE>Rani</color> vai saber sobre mim?
 EVENT_02_06_49_0150 = Não há o que temer.|Além disso, conhecer a sua própria <ruby=passado>história</ruby> também deve ser proveitoso para você...
 EVENT_02_06_49_0160 = Agora, <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>, poderia me estender a mão?
 EVENT_02_06_49_0170 = Ah, seja o que Deus quiser!<Voice=SC_PLYR_EVENT_02_06_49_0170_A>|Pensando bem, não quero.<Voice=SC_PLYR_EVENT_02_06_49_0170_B>
 EVENT_02_06_50_0010 = Dá medo pensar que outra pessoa vai descobrir|um passado meu que nem eu conheço.|Mas promessa é promessa.<keywait>||Crio coragem e estendo uma das mãos a <color=BLUE>Rani</color>.
-EVENT_02_06_51_0010 = Apesar das palavras de <color=BLUE>Rani</color>, recolho a mão.<keywait>||É verdade que quero saber quem eu sou.<keywait>||Mas, por algum motivo... tenho a sensação de que dá medo descobrir.
+EVENT_02_06_51_0010 = Apesar das palavras da <color=BLUE>Rani</color>, recolho a mão.<keywait>||É verdade que quero saber quem eu sou.<keywait>||Mas, por algum motivo... tenho a sensação de que dá medo descobrir.
 EVENT_02_06_51_0020 = O que foi, Maestro?|Agora é que te acovardas?
 EVENT_02_06_51_0021 = O que foi, <honorific m=Mestre f=Mestra>?|Chegou até aqui para amarelar?
 EVENT_02_06_51_0022 = O que foi, <ruby=Mestre>meu amo</ruby>?|Não me diga que ficou com medo logo agora?
@@ -455,7 +455,7 @@ EVENT_02_06_51_0031_01 = Deixar a boca entreaberta.<Voice=SC_PLYR_EVENT_02_06_51
 EVENT_02_06_51_0032 = Mesmo que o seu passado seja uma vergonha atrás da outra, <ruby=Mestre>meu amo</ruby>, eu aceito tudo de corpo e alma.|Então, fica em paz e deixa ela ver as suas estrelas!
 EVENT_02_06_51_0040 = ... Não me agrada, mas, se <color=BLUE><servant_rank></color> insiste tanto, não tem jeito.<keywait>||Com receio, estendo uma das mãos a <color=BLUE>Rani</color>.
 EVENT_02_06_51_0042 = Meu passado não é uma vergonha atrás da outra... É no que quero acreditar, mas não posso garantir.<keywait>||Mesmo assim, ainda que seja um passado de cobrir os olhos, não posso deixar de saber quem eu sou.<keywait>||Com uma ponta de receio, estendo uma das mãos a <color=BLUE>Rani</color>.
-EVENT_02_06_52_0010 = O dedo de <color=BLUE>Rani</color> toca a minha mão. É um dedo fino e surpreendentemente frio.<keywait>||Um frio que lembra algo inanimado,|a ponto de dar a ilusão de que não corre sangue ali.<keywait>||Sentindo esse dedo frio, espero em silêncio as palavras de <color=BLUE>Rani</color>.
+EVENT_02_06_52_0010 = O dedo da <color=BLUE>Rani</color> toca a minha mão. É um dedo fino e surpreendentemente frio.<keywait>||Um frio que lembra algo inanimado,|a ponto de dar a ilusão de que não corre sangue ali.<keywait>||Sentindo esse dedo frio, espero em silêncio as palavras da <color=BLUE>Rani</color>.
 EVENT_02_06_52_0020 = ...
 EVENT_02_06_52_0030 = ...
 EVENT_02_06_52_0040 = ...
@@ -479,15 +479,15 @@ EVENT_02_06_56_0030 = Para ser exata, talvez haja algo.|Mas tudo o que vejo é u
 EVENT_02_06_56_0040 = Já vi muitas estrelas, mas é a primeira vez que isto acontece.
 EVENT_02_06_56_0050 = O resultado inesperado me deixa sem reação.<keywait>||Estou aqui, agora, pensando e respirando por conta própria.|Mesmo que me digam que não há nada, não consigo entender.
 EVENT_02_06_56_0060 = Já é o bastante.|Mesmo que dedique mais tempo, certamente não verei nada.
-EVENT_02_06_56_0070 = <color=BLUE>Rani</color> continua a falar com indiferença,|sem mudar de expressão.<keywait>||Mas será que, para <color=BLUE>Rani</color>, está bom assim?<keywait>||Ela leu as estrelas do inimigo para mim.|Desse jeito, vou acabar quebrando a promessa.
+EVENT_02_06_56_0070 = A <color=BLUE>Rani</color> continua a falar com indiferença,|sem mudar de expressão.<keywait>||Mas será que, para a <color=BLUE>Rani</color>, está bom assim?<keywait>||Ela leu as estrelas do inimigo para mim.|Desse jeito, vou acabar quebrando a promessa.
 EVENT_02_06_56_0080 = ...?|Por que você estaria quebrando a promessa?
 EVENT_02_06_56_0090 = Você me deixou ver as suas estrelas.|Apenas não havia nada ali. A responsabilidade não é sua.
-EVENT_02_06_56_0100 = A resposta de <color=BLUE>Rani</color> soa distante.<keywait>||Mas, mesmo que a responsabilidade não seja minha,|continuo sem jeito por só eu ter recebido informações.<keywait>||E ainda tem a resistência a veneno. Não haverá nada|que eu possa fazer por ela, ao menos em agradecimento?
+EVENT_02_06_56_0100 = A resposta da <color=BLUE>Rani</color> soa distante.<keywait>||Mas, mesmo que a responsabilidade não seja minha,|continuo sem jeito por só eu ter recebido informações.<keywait>||E ainda tem a resistência a veneno. Não haverá nada|que eu possa fazer por ela, ao menos em agradecimento?
 EVENT_02_06_56_0110 = <color=BLUE><honorific m=Sr. f=Srta.> <familyname></color>, você é mesmo uma pessoa curiosa.
 EVENT_02_06_56_0120 = ... Algo que você possa fazer por mim.|Vejamos. Nesse caso...
 EVENT_02_06_56_0130 = Se, no futuro, eu me vir em perigo, peço que, nessa hora...
 EVENT_02_06_56_0140 = Se você puder me ajudar, ficarei grata.
-EVENT_02_06_56_0150 = Dito isso, <color=BLUE>Rani</color> vai embora sem esperar a minha resposta.<keywait>||Por que será? Aquelas palavras não pareciam nem um pouco coisa dela.<keywait>||Os olhos de <color=BLUE>Rani</color> estavam tão sem emoção como sempre,|mas tive a impressão de que os lábios dela sorriam de leve.
+EVENT_02_06_56_0150 = Dito isso, a <color=BLUE>Rani</color> vai embora sem esperar a minha resposta.<keywait>||Por que será? Aquelas palavras não pareciam nem um pouco coisa dela.<keywait>||Os olhos da <color=BLUE>Rani</color> estavam tão sem emoção como sempre,|mas tive a impressão de que os lábios dela sorriam de leve.
 EVENT_02_06_57_0020 = Sobre aquela moça, sobre ti... Há coisas que quero conversar, mas...
 EVENT_02_06_57_0021 = Por dentro, <honorific m=meu Mestre f=minha Mestra> é um salão vazio...|Queria saber o que isso significa, mas...
 EVENT_02_06_57_0022 = O <ruby=Mestre>meu amo</ruby> é um salão vazio por dentro...|Coisa boa não deve ser, né? M-a-s...!
@@ -643,7 +643,7 @@ EVENT_02_06_68_0101_00 = É. O bem e o mal mudam conforme a posição de quem ol
 EVENT_02_06_68_0102 = Vamos, vamos, pensa mais uma vez. O que caracteriza como herói o capa verde que você viu na floresta escura é...
 EVENT_02_06_68_0110 = O que caracteriza o Servo inimigo como herói|é ter sido...
 EVENT_02_06_68_0120 = Reverenciado como guardião da realeza.<Voice=SC_PLYR_EVENT_02_06_68_0120_A>|Aclamado como bandido justiceiro da floresta.<Voice=SC_PLYR_EVENT_02_06_68_0120_B>|Querido como imperador do povão.<Voice=SC_PLYR_EVENT_02_06_68_0120_C>|Amado como astro do cinema.<Voice=SC_PLYR_EVENT_02_06_68_0120_D>
-EVENT_02_06_69_0010 = Isso mesmo. A figura dele que vi por intermédio de <color=BLUE>Rani</color> era a própria imagem|do “bandido justiceiro” que aponta o arco para os opressores.<keywait>||Não importa o que ele próprio pense disso. O que o tornou|um Espírito Heroico devem ter sido seus atos em vida.
+EVENT_02_06_69_0010 = Isso mesmo. A figura dele que vi por intermédio da <color=BLUE>Rani</color> era a própria imagem|do “bandido justiceiro” que aponta o arco para os opressores.<keywait>||Não importa o que ele próprio pense disso. O que o tornou|um Espírito Heroico devem ter sido seus atos em vida.
 EVENT_02_06_69_0010_00 = Um bandido justiceiro que aponta o arco para os opressores...|De certo modo, não me soa como uma história alheia... Mas não importa.
 EVENT_02_06_69_0011_00 = Com certeza ele nem se dá conta, né?|Bom, quem age se achando um bandido justiceiro dificilmente vira Espírito Heroico.
 EVENT_02_06_69_0020 = E então, Maestro? Com tantas informações, não consegues chegar ao Nome Verdadeiro dele?

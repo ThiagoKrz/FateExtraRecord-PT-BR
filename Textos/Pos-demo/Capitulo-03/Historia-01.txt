@@ -4,7 +4,7 @@ EVENT_03_01_01_0030 = A morte é inevitável,
 EVENT_03_01_01_0040 = e, se o conflito a alimenta,
 EVENT_03_01_01_0050 = lamente a morte e odeie a luta.
 EVENT_03_01_01_0060 = Aceite a morte e ponha fim à luta.
-EVENT_03_01_01_0070 = Um arrepio.|Sinto um frio na nuca e abro os olhos.<keywait>||É como se eu tivesse tido um pesadelo.<keywait>||Em minha mente surge a imagem de <color=BLUE>Julius</color>,|que me encara com olhos de gelo.
+EVENT_03_01_01_0070 = Um arrepio.|Sinto um frio na nuca e abro os olhos.<keywait>||É como se eu tivesse tido um pesadelo.<keywait>||Em minha mente surge a imagem do <color=BLUE>Julius</color>,|que me encara com olhos de gelo.
 EVENT_03_01_01_0080 = E também o Servo que surgiu diante de mim feito uma chama|e a presença densa da “morte”.<keywait>||... Não.|Aquilo não foi nenhum pesadelo. Foi...
 EVENT_03_01_02_0010 = Acordaste, Maestro?|Conseguiste dormir bem depois daquilo?|Parece que tens suor na testa...
 EVENT_03_01_02_0011 = Acordou, <honorific m=Mestre f=Mestra>?|Dormiu bem...? Não, pelo visto, não.
@@ -83,7 +83,7 @@ EVENT_03_01_14_0010 = ... O que é isso, de repente?|Está me bajulando por caus
 EVENT_03_01_14_0020 = Não precisa disso.|Eu também pude confirmar os métodos do <color=BLUE>Julius</color>.|E nem foi pra ajudar você.
 EVENT_03_01_15_0010 = Como assim?|Então dá pra não vir falar comigo à toa?|Eu também tenho que me preparar pra luta.
 EVENT_03_01_16_0010 = ... Mas sua cara até que melhorou um pouco.|Então, daqui pra frente, somos <honorific m=inimigos f=inimigas> de verdade.|Chega dessa camaradagem.
-EVENT_03_01_16_0020 = ... É o que ela diz, mas a voz de <color=BLUE>Tohsaka</color> soa um tanto alegre.<keywait>||Será que ela não odeia nem os inimigos?|Ou será que, justamente por nos ver como rivais à altura, me trata como alguém próximo?<keywait>||Sinto que ela pensa mesmo de um jeito diferente dos outros participantes.
+EVENT_03_01_16_0020 = ... É o que ela diz, mas a voz da <color=BLUE>Tohsaka</color> soa um tanto alegre.<keywait>||Será que ela não odeia nem os inimigos?|Ou será que, justamente por nos ver como rivais à altura, me trata como alguém próximo?<keywait>||Sinto que ela pensa mesmo de um jeito diferente dos outros participantes.
 EVENT_03_01_16_0030 = Vai, me conta.|Como é o seu próximo adversário?
 EVENT_03_01_16_0040 = Uma menininha.<Voice=SC_PLYR_EVENT_03_01_16_0040_A>|Uma dupla de meninas.<Voice=SC_PLYR_EVENT_03_01_16_0040_B>|... É segredo!<Voice=SC_PLYR_EVENT_03_01_16_0040_C>
 EVENT_03_01_17_0010 = Nossa.|Depois de um cavaleiro veterano, uma menininha?|Você só pega figura rara, hein?
@@ -425,23 +425,23 @@ EVENT_03_01_68_0022_00_01 = Mas, mas... a gente acabou de chegar à Arena.|Não 
 EVENT_03_01_75_0010_00 = Então, por hoje, basta.|... Vais voltar com as asas nas costas?
 EVENT_03_01_75_0011_00 = Então, por hoje, é só.|... <honorific m=Mestre f=Mestra>, vai ficar com as asas até na igreja?
 EVENT_03_01_75_0012_00 = Então, por hoje, a gente fica por aqui.|Meu amo, na igreja é melhor tirar as asas... tá?
-EVENT_03_01_77_0010_00 = Ao voltar da Arena, avisto|uma silhueta delicada, de costas, que já vi outras vezes.<keywait>||... É <color=BLUE>Tohsaka</color>.<keywait>||Sem pensar, eu a chamo por trás.
+EVENT_03_01_77_0010_00 = Ao voltar da Arena, avisto|uma silhueta delicada, de costas, que já vi outras vezes.<keywait>||... É a <color=BLUE>Tohsaka</color>.<keywait>||Sem pensar, eu a chamo por trás.
 EVENT_03_01_77_0010_01 = ... Ora, você também está voltando agora?|Como foi na Arena?
 EVENT_03_01_77_0010_02 = Foi divertido.<Voice=SC_PLYR_EVENT_03_01_77_0010_02_A>|Foi barulhento.<Voice=SC_PLYR_EVENT_03_01_77_0010_02_B>|Foi bonito.<Voice=SC_PLYR_EVENT_03_01_77_0010_02_C>
 EVENT_03_01_77_0010_03 = ... Hum. Que impressão curiosa.|Bom, cada um sente as coisas do seu jeito.
 EVENT_03_01_77_0010_04 = Por falar nisso, sobre quem você vai enfrentar agora,|aquelas duas meninas...
 EVENT_03_01_77_0010_05 = ...!!
 EVENT_03_01_77_0010_07 = ...
-EVENT_03_01_77_0010_08 = Na direção do olhar afiado de <color=BLUE>Tohsaka</color>, está <color=BLUE>Rani</color>.<keywait>||De olhos fixos somente à frente, <color=BLUE>Rani</color>...
+EVENT_03_01_77_0010_08 = Na direção do olhar afiado da <color=BLUE>Tohsaka</color>, está a <color=BLUE>Rani</color>.<keywait>||De olhos fixos somente à frente, a <color=BLUE>Rani</color>...
 EVENT_03_01_77_0010_09 = ...
 EVENT_03_01_77_0010_10 = ...
-EVENT_03_01_77_0010_11 = <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> passam uma pela outra.|As duas não trocam uma palavra,|nem sequer um olhar.<keywait>||O ar está prestes a explodir. Uma tensão|de agulhas afiadas toma o espaço estreito.
+EVENT_03_01_77_0010_11 = A <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color> passam uma pela outra.|As duas não trocam uma palavra,|nem sequer um olhar.<keywait>||O ar está prestes a explodir. Uma tensão|de agulhas afiadas toma o espaço estreito.
 EVENT_03_01_77_0010_12 = ... <color=BLUE>Rani VIII</color>, hein?
 EVENT_03_01_77_0010_13 = Se não me engano, na <ruby=preliminares>escola</ruby>, vocês faziam o papel das duas musas.
 EVENT_03_01_77_0010_14 = Você e <color=BLUE>Rani VIII</color> têm forças equivalentes.|São rivais, no sentido exato da palavra.
 EVENT_03_01_77_0010_15 = Ora, está bem falante hoje.|Assim você sai do personagem,|senhor Escorpião Negro dos Harwey.
 EVENT_03_01_77_0010_16 = ... Hmpf. Que se destruam à vontade.
-EVENT_03_01_77_0010_17 = <color=BLUE>Tohsaka</color>, <color=BLUE>Rani</color> e <color=BLUE>Julius</color> se cruzaram por acaso.|Talvez estivessem voltando da Arena.<keywait>||Entre <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color>, caladas,|chocavam-se duas violentas intenções assassinas.<keywait>||O que foi aquilo...?
+EVENT_03_01_77_0010_17 = A <color=BLUE>Tohsaka</color>, a <color=BLUE>Rani</color> e o <color=BLUE>Julius</color> se cruzaram por acaso.|Talvez estivessem voltando da Arena.<keywait>||Entre a <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color>, caladas,|chocavam-se duas violentas intenções assassinas.<keywait>||O que foi aquilo...?
 EVENT_03_01_78_0010_00 = Também senti a intenção assassina das duas, <color=BLUE>Rin</color> e <color=BLUE>Rani</color>.|Foi um choque de espíritos e tanto.
 EVENT_03_01_78_0011_00 = <color=BLUE>Tohsaka Rin</color> e <color=BLUE>Rani VIII</color>... Foi um choque de espíritos e tanto.|Você tem laços com as duas. É natural que fique pensando nisso, mas...
 EVENT_03_01_78_0012_00 = A <color=BLUE>Rin-san</color> e a <color=BLUE>Rani-san</color> estavam soltando faísca, né?|Bom, a gente não tem nada com isso.
@@ -451,8 +451,8 @@ EVENT_03_01_78_0022 = A gente tem que se preocupar é com as menininhas, não co
 EVENT_03_01_78_0030 = Pode ser que usem uma aparência falsa, um tal de “avatar”, mas não creio que aquelas crianças recorram a truques.
 EVENT_03_01_78_0031 = Claro, a forma de menina pode ser só um avatar, e a pessoa por trás, outra.|Mas aquele jeito também não parece encenação.
 EVENT_03_01_78_0032 = Claro que as menininhas podem ser só avatares, e na vida real pode ter um tiozão por trás.|Mas eu senti vibrações genuínas naquelas duas.
-EVENT_03_01_78_0040 = Concordo com <color=BLUE><servant_rank></color>.<keywait>||Será que aquelas meninas entendem que esta é a Guerra do Santo Graal, uma luta que vale a vida?<keywait>||Ao contrário de <color=BLUE>Shinji</color> e <color=BLUE>Sir Dan</color>,|não sinto nelas vontade de vencer.<keywait>||É como se elas só estivessem brincando num parquinho chamado Arena...
-EVENT_03_01_78_0042 = Concordo que <color=BLUE>Alice</color> e <color=RED>ALICE</color> são crianças de verdade.<keywait>||Mas pensar que meninas tão novas participam de uma luta que vale a vida...<keywait>||Para começar, não sinto nelas a vontade de vencer que havia em <color=BLUE>Shinji</color> e <color=BLUE>Sir Dan</color>.<keywait>||É como se elas só estivessem brincando num parquinho chamado Arena...
+EVENT_03_01_78_0040 = Concordo com <color=BLUE><servant_rank></color>.<keywait>||Será que aquelas meninas entendem que esta é a Guerra do Santo Graal, uma luta que vale a vida?<keywait>||Ao contrário do <color=BLUE>Shinji</color> e de <color=BLUE>Sir Dan</color>,|não sinto nelas vontade de vencer.<keywait>||É como se elas só estivessem brincando num parquinho chamado Arena...
+EVENT_03_01_78_0042 = Concordo que <color=BLUE>Alice</color> e <color=RED>ALICE</color> são crianças de verdade.<keywait>||Mas pensar que meninas tão novas participam de uma luta que vale a vida...<keywait>||Para começar, não sinto nelas a vontade de vencer que havia no <color=BLUE>Shinji</color> e em <color=BLUE>Sir Dan</color>.<keywait>||É como se elas só estivessem brincando num parquinho chamado Arena...
 EVENT_03_01_78_0050 = Também penso assim, mas a energia mágica delas é poderosa, disso não há dúvida.|O monstro que as duas invocaram é a prova...
 EVENT_03_01_78_0051 = Concordo, mas o poder das meninas era imenso.|O monstro que elas invocaram é a maior prova disso.
 EVENT_03_01_78_0052 = Também acho. Mas aquele poder não tá no <ruby=nível>patamar</ruby> de brincadeira de criança.|O monstro que elas invocaram é a maior prova.

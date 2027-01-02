@@ -41,10 +41,10 @@ EVENT_03_09_07_0030 = O que foi, a esta hora?|Essa cara é de quem está com alg
 EVENT_03_09_07_0040 = Recebi uma ligação estranha...<Voice=SC_PLYR_EVENT_03_09_07_0040_A>|E você, Steve, o que faz aqui?<Voice=SC_PLYR_EVENT_03_09_07_0040_B>
 EVENT_03_09_08_0010 = Nossa!|Uma ligação estranha, é?
 EVENT_03_09_08_0020 = Por acaso era uma voz assim?
-EVENT_03_09_08_0030 = A voz de <color=BLUE>Steve</color> me põe em guarda.<keywait>||É a mesma que ouvi no telefone.|... Foi este homem quem ligou.<keywait>||<color=BLUE>Julius</color> já me atacou uma vez.|Este sujeito suspeito também deve estar tramando alguma coisa...
+EVENT_03_09_08_0030 = A voz de <color=BLUE>Steve</color> me põe em guarda.<keywait>||É a mesma que ouvi no telefone.|... Foi este homem quem ligou.<keywait>||O <color=BLUE>Julius</color> já me atacou uma vez.|Este sujeito suspeito também deve estar tramando alguma coisa...
 EVENT_03_09_09_0010 = Eu?|Eu estava esperando...
 EVENT_03_09_09_0020 = Você chegar, sabe?
-EVENT_03_09_09_0020_00 = As palavras de <color=BLUE>Steve</color> me põem em guarda.<keywait>||Pelo visto, foi este homem quem ligou agora há pouco.<keywait>||<color=BLUE>Julius</color> já me atacou uma vez. Talvez este sujeito suspeito também esteja tramando alguma coisa...
+EVENT_03_09_09_0020_00 = As palavras de <color=BLUE>Steve</color> me põem em guarda.<keywait>||Pelo visto, foi este homem quem ligou agora há pouco.<keywait>||O <color=BLUE>Julius</color> já me atacou uma vez. Talvez este sujeito suspeito também esteja tramando alguma coisa...
 EVENT_03_09_10_0010 = Ei, brother.|Você gosta de alguém?
 EVENT_03_09_10_0020 = Gostar é um problema, sabe?|Quando a gente passa a gostar de uma coisa,|nasce o desejo de ter aquilo nas mãos...
 EVENT_03_09_10_0030 = Só que, quando finalmente consegue,|vem o medo de perder. E o medo vira um veneno|que destrói a própria pessoa.
@@ -102,14 +102,14 @@ EVENT_03_09_13_0032 = Poder espiar a Batalha Decisiva dos outros?|Minha alma de 
 EVENT_03_09_13_0040 = ... Ainda assim, quem diria que aquelas duas moças|se enfrentariam na terceira rodada!
 EVENT_03_09_13_0041 = ... Mas quem diria que aquelas duas|estavam se enfrentando na terceira rodada.
 EVENT_03_09_13_0042 = Mas... que ironia do destino, hein?|Logo aquelas duas lutando na terceira rodada.
-EVENT_03_09_13_0050 = A Guerra do Santo Graal é um torneio com 128 participantes.<keywait>||Ou seja, nesta rodada acontecem dezesseis Batalhas Decisivas.<keywait>||É claro que, dependendo do sorteio, isso é possível,|mas eu não imaginava <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> lutando...
+EVENT_03_09_13_0050 = A Guerra do Santo Graal é um torneio com 128 participantes.<keywait>||Ou seja, nesta rodada acontecem dezesseis Batalhas Decisivas.<keywait>||É claro que, dependendo do sorteio, isso é possível,|mas eu não imaginava a <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color> lutando...
 EVENT_03_09_13_0060 = Será que <color=BLUE>Steve</color> queria me mostrar esta cena?<keywait>||Eu também tenho a luta contra <color=BLUE>Alice</color>.|Não era hora de ficar num lugar destes, fazendo uma coisa destas...
 EVENT_03_09_13_0070 = Deixa as reflexões para depois.|Maestro, olha para a tela.|É uma luta admirável. Seria um desperdício perdê-la.
 EVENT_03_09_13_0071 = Pense nisso depois. Agora é aqui, <honorific m=Mestre f=Mestra>.|Não é uma luta de que se deva|desviar os olhos.
 EVENT_03_09_13_0072 = Ué, não vai assistir, <ruby=Mestre>meu amo</ruby>?|A luta das duas até que é interessante, viu?
-EVENT_03_09_13_0080 = Os dois Servos se chocam.|As duas Mestras se encaram.<keywait>||<color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> eu distingo,|mas a imagem de seus Servos não é nítida.<keywait>||Mais do que imagem ruim, deve haver um <ruby=máscara>tratamento</ruby> nela. Provavelmente, por segurança.
+EVENT_03_09_13_0080 = Os dois Servos se chocam.|As duas Mestras se encaram.<keywait>||A <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color> eu distingo,|mas a imagem de seus Servos não é nítida.<keywait>||Mais do que imagem ruim, deve haver um <ruby=máscara>tratamento</ruby> nela. Provavelmente, por segurança.
 EVENT_03_09_13_0090 = Mesmo assim, dá para ver que são armas de cabo longo.<keywait>||Aquilo é uma lança... Nesse caso,|os dois seriam <color=RED>Lancers</color>, mas...
-EVENT_03_09_13_0100 = Lança contra lança: estocam, rebatem,|varrem, aparam.<keywait>||O choque de força contra força|chega até mim pela tela, assustador.<keywait>||Em potência, o lado de <color=BLUE>Rani</color> parece superior.|Mas <color=BLUE>Tohsaka</color> também não recua. A luta parece empatada...
+EVENT_03_09_13_0100 = Lança contra lança: estocam, rebatem,|varrem, aparam.<keywait>||O choque de força contra força|chega até mim pela tela, assustador.<keywait>||Em potência, o lado da <color=BLUE>Rani</color> parece superior.|Mas a <color=BLUE>Tohsaka</color> também não recua. A luta parece empatada...
 EVENT_03_09_13_0110 = A <ruby=Rin>de vermelho</ruby> vencerá.
 EVENT_03_09_13_0111 = Nesse ritmo,|a vitória é de <color=BLUE>Tohsaka Rin</color>.
 EVENT_03_09_13_0112 = Ah, que sem graça.|Quem ganha é a de cabelo preto e maria-chiquinha.
@@ -119,18 +119,18 @@ EVENT_03_09_13_0122 = A <color=BLUE>Rani-san</color> é meio quadrada, né?|A ou
 EVENT_03_09_13_0130 = É o que chamam de artimanha.|<color=BLUE>Rin</color> e seu Servo são astutos.|Como aparam bem aquele ataque feroz!
 EVENT_03_09_13_0131 = Numa guerra de extermínio, <color=BLUE>Rani VIII</color> levaria a melhor.|Mas, aqui, a força bruta|não chegou a quebrar a flexibilidade.
 EVENT_03_09_13_0132 = Ah, meu amo, prefere assistir em silêncio?|Se for isso, desculpa.|Vou ficar quietinha.
-EVENT_03_09_13_0132_00 = <color=BLUE><servant_rank></color> anuncia sem rodeios a vitória de <color=BLUE>Tohsaka</color>|e se cala.<keywait>||Na Guerra do Santo Graal, perder significa morrer.|... Quer dizer que <color=BLUE>Rani</color> vai morrer nesta luta?
+EVENT_03_09_13_0132_00 = <color=BLUE><servant_rank></color> anuncia sem rodeios a vitória da <color=BLUE>Tohsaka</color>|e se cala.<keywait>||Na Guerra do Santo Graal, perder significa morrer.|... Quer dizer que a <color=BLUE>Rani</color> vai morrer nesta luta?
 EVENT_03_09_13_0140 = <color=BLUE>Rani</color> também deve saber disso.|Sabe, mas não tem meios de virar o jogo.|Deve ser muito frustrante.
 EVENT_03_09_13_0141 = ... Bom, se fosse uma partida de <ruby=jogo>go</ruby>,|ainda haveria a chance de alguém|desperdiçar a jogada na hora decisiva, mas...
-EVENT_03_09_13_0150 = <color=BLUE><servant_rank></color> anuncia sem rodeios a vitória de <color=BLUE>Tohsaka</color>.<keywait>||Na Guerra do Santo Graal, perder significa morrer.|... Quer dizer que <color=BLUE>Rani</color> vai morrer nesta luta?
+EVENT_03_09_13_0150 = <color=BLUE><servant_rank></color> anuncia sem rodeios a vitória da <color=BLUE>Tohsaka</color>.<keywait>||Na Guerra do Santo Graal, perder significa morrer.|... Quer dizer que a <color=BLUE>Rani</color> vai morrer nesta luta?
 EVENT_03_09_13_0160 = De repente, o choque das armas cessa.<keywait>||A imagem é pouco nítida, e não sei o que aconteceu,|mas a distância entre os dois aumenta.
 EVENT_03_09_13_0170 = ...
-EVENT_03_09_13_0180 = Quem se move é <color=BLUE>Rani</color>. O Servo dela toma posição,|e a força, a energia, vai se concentrando.<keywait>||É um poder descomunal, que se nota|até nesta imagem cheia de ruído.
+EVENT_03_09_13_0180 = Quem se move é a <color=BLUE>Rani</color>. O Servo dela toma posição,|e a força, a energia, vai se concentrando.<keywait>||É um poder descomunal, que se nota|até nesta imagem cheia de ruído.
 EVENT_03_09_13_0190 = ... Sinto muito.|Meu mentor, devolvo o <ruby=corpo>invólucro</ruby> e a vida|que recebi de você.
 EVENT_03_09_13_0200 = Todo o pensamento acelerado, multiplicador ilimitado.|<ruby=Modo Osíris>Leme ao céu do norte</ruby>.
 EVENT_03_09_13_0210 = Julgo impossível prosseguir com a missão.|“Se a obtenção for inviável, autodestrua-se com a Lua.”|Executarei agora a última ordem.
 EVENT_03_09_13_0210_00 = P-Pera, o que é isso...?!|Os homúnculos do Atlas|são absurdos a esse ponto?!
-EVENT_03_09_13_0230 = <color=BLUE>Tohsaka</color> arregala os olhos, aflita.<keywait>||O que <color=BLUE>Rani</color> está tentando fazer?
+EVENT_03_09_13_0230 = A <color=BLUE>Tohsaka</color> arregala os olhos, aflita.<keywait>||O que a <color=BLUE>Rani</color> está tentando fazer?
 EVENT_03_09_13_0240 = Aquela moça usou um Selo de Comando?|... Não, não é só isso.
 EVENT_03_09_13_0241 = Parece que ela usou um Selo de Comando.|... Não, não é só isso.
 EVENT_03_09_13_0242 = Selo de Comando, né?|Mas parece que não é só isso.
@@ -143,7 +143,7 @@ EVENT_03_09_13_0262 = Pelo jeito, aquela menina vai se <color=RED>autodestruir</
 EVENT_03_09_13_0270 = O coração dela é uma fornalha prestes a explodir.|Parece que pretende derreter não só <color=BLUE>Rin</color>,|mas tudo ao redor.
 EVENT_03_09_13_0271 = O coração dela é uma fornalha prestes a explodir.|Parece que pretende derreter não só a adversária,|mas tudo à sua frente.
 EVENT_03_09_13_0272 = O coração da <color=BLUE>Rani-san</color> é uma fornalha quase explodindo.|Ela quer derreter não só a adversária,|mas tudinho em volta!
-EVENT_03_09_13_0280 = Há tensão nas palavras de <color=BLUE><servant_rank></color>.<keywait>||Autodestruição... Uma pessoa comum não é capaz disso,|mas, vendo <color=BLUE>Rani</color> agora, eu entendo.<keywait>||O corpo dela sempre teve essa função.
+EVENT_03_09_13_0280 = Há tensão nas palavras de <color=BLUE><servant_rank></color>.<keywait>||Autodestruição... Uma pessoa comum não é capaz disso,|mas, vendo a <color=BLUE>Rani</color> agora, eu entendo.<keywait>||O corpo dela sempre teve essa função.
 EVENT_03_09_13_0280_00 = Convergência crítica dos Circuitos Mágicos...!|Loucura tem limite! Vai se sacrificar|pra morrer junto com o Santo Graal?!
 EVENT_03_09_13_0300 = E você aceita isso?|... Até o seu <ruby=interior>coração</ruby> é de boneca do Atlas?
 EVENT_03_09_13_0310 = ...
@@ -162,7 +162,7 @@ EVENT_03_09_13_0391_01 = Já o Servo de <color=BLUE>Rani</color> é uma fortalez
 EVENT_03_09_13_0391_02 = ... O resultado já está claro.|Desse jeito, <color=RED>as duas</color> morrem aqui.
 EVENT_03_09_13_0392 = É quase certo|que <color=RED>as duas</color> vão morrer aqui.
 EVENT_03_09_13_0400 = As duas vão morrer?! Não pode ser...!
-EVENT_03_09_13_0400_00 = <color=BLUE>Tohsaka</color> me ensinou a lutar quando eu não tinha memória.|<color=BLUE>Rani</color> se interessou por mim e me deu forças para seguir em frente.<keywait>||Sem elas, eu não teria vencido até aqui.<keywait>||E essas duas vão morrer diante dos meus olhos...?
+EVENT_03_09_13_0400_00 = A <color=BLUE>Tohsaka</color> me ensinou a lutar quando eu não tinha memória.|A <color=BLUE>Rani</color> se interessou por mim e me deu forças para seguir em frente.<keywait>||Sem elas, eu não teria vencido até aqui.<keywait>||E essas duas vão morrer diante dos meus olhos...?
 EVENT_03_09_13_0401 = As duas vão morrer?! Não pode ser...!
 EVENT_03_09_13_0402 = As duas vão morrer aqui?! Não pode ser...!
 EVENT_03_09_13_0420 = Não quero isso!<Voice=SC_PLYR_EVENT_03_09_13_0420_A>|Não há nada que se possa fazer?<Voice=SC_PLYR_EVENT_03_09_13_0420_B>|Será esse o destino...?<Voice=SC_PLYR_EVENT_03_09_13_0420_C>
@@ -194,7 +194,7 @@ EVENT_03_09_16_0062 = ... Se é o que você quer, meu amo,|eu não tenho nada co
 EVENT_03_09_16_0070 = Mas isso não nos traz vantagem alguma.|Além disso, já usaste um Selo de Comando.|Ou seja...
 EVENT_03_09_16_0072 = <ruby=Mestre>Meu amo</ruby>, você já usou um Selo de Comando.|Mesmo perdendo algo tão importante,|quer salvar outra pessoa que não você?
 EVENT_03_09_16_0080 = Os Selos de Comando são três ao todo.|Mas um deles é necessário ao contrato com o Servo.<keywait>||Se eu usar um agora, nunca mais terei esse trunfo,|o milagre que torna possível o impossível.
-EVENT_03_09_16_0090 = Além disso...<keywait>||Esta luta é só de <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color>. Alguém de fora não deveria interferir.<keywait>||Talvez eu... não deva atrapalhar as duas.
+EVENT_03_09_16_0090 = Além disso...<keywait>||Esta luta é só da <color=BLUE>Tohsaka</color> e da <color=BLUE>Rani</color>. Alguém de fora não deveria interferir.<keywait>||Talvez eu... não deva atrapalhar as duas.
 EVENT_03_09_16_0100 = ... Não há tempo para hesitar.|Maestro, o que farás?
 EVENT_03_09_16_0101 = ... Não há tempo para hesitar.|O que vai fazer, <honorific m=Mestre f=Mestra>?
 EVENT_03_09_16_0102 = ... Pelo visto, não dá tempo de ficar na dúvida.|E então, o que vai ser?
@@ -206,9 +206,9 @@ EVENT_03_09_16_0130 = Para começar, não é culpa que devas carregar.|Se as dua
 EVENT_03_09_16_0130_02 = Ainda quero salvar as duas.<Voice=SC_PLYR_EVENT_03_09_16_0130_02_A>|... Não me importa que as duas morram.<Voice=SC_PLYR_EVENT_03_09_16_0130_02_B>
 EVENT_03_09_16_0130_04 = Ainda quero salvar as duas.<Voice=SC_PLYR_EVENT_03_09_16_0130_04_A>|... Não me importa que as duas morram.<Voice=SC_PLYR_EVENT_03_09_16_0130_04_B>
 EVENT_03_09_16_0130_05 = <color=BLUE><servant_rank></color> baixa devagar <servant 0=os 1=os 2=os> olhos assim que <servant 0=ela 1=ele 2=ela> diz isso.<keywait>||Mas, ao ver o rosto tão sério <servant 0=dela 1=dele 2=dela>, volto a pensar.
-EVENT_03_09_16_0130_06 = <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> me deram conselhos para lutar|e me ajudaram a abrir caminho.<keywait>||Sem elas, eu não estaria aqui, com vida.<keywait>||Posso mesmo deixar que essas duas morram assim?<keywait>||Pensando bem, eu...
-EVENT_03_09_16_0130_07 = ... Não. É isso mesmo o que eu quero?<keywait>||<color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> me deram conselhos|para lutar e me ajudaram|a abrir caminho.<keywait>||Posso simplesmente deixar que essas duas morram?<keywait>||Pensando bem, eu realmente...
-EVENT_03_09_16_0130_08 = ... Desistir? Depois de chegar até aqui? É isso mesmo o que eu quero?<keywait>||<color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> me deram conselhos|para lutar e me ajudaram|a abrir caminho.<keywait>||Posso simplesmente deixar que essas duas morram?<keywait>||Pensando bem, eu realmente...
+EVENT_03_09_16_0130_06 = A <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color> me deram conselhos para lutar|e me ajudaram a abrir caminho.<keywait>||Sem elas, eu não estaria aqui, com vida.<keywait>||Posso mesmo deixar que essas duas morram assim?<keywait>||Pensando bem, eu...
+EVENT_03_09_16_0130_07 = ... Não. É isso mesmo o que eu quero?<keywait>||A <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color> me deram conselhos|para lutar e me ajudaram|a abrir caminho.<keywait>||Posso simplesmente deixar que essas duas morram?<keywait>||Pensando bem, eu realmente...
+EVENT_03_09_16_0130_08 = ... Desistir? Depois de chegar até aqui? É isso mesmo o que eu quero?<keywait>||A <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color> me deram conselhos|para lutar e me ajudaram|a abrir caminho.<keywait>||Posso simplesmente deixar que essas duas morram?<keywait>||Pensando bem, eu realmente...
 EVENT_03_09_16_0131 = As duas também não gostariam|que alguém atrapalhasse um duelo a sério.|Devem estar lutando com essa determinação.
 EVENT_03_09_16_0132 = Pra começar, a luta é das duas.|Não é coisa pra você se preocupar, meu amo.|Falta de tato seria se meter no meio.
 EVENT_03_09_16_0150 = Entendo.|Se é o que dizes, não há outro jeito.
@@ -234,7 +234,7 @@ EVENT_03_09_16_0220 = ... Vamos, Maestro!!
 EVENT_03_09_16_0221 = ... Vamos, <honorific m=Mestre f=Mestra>!!
 EVENT_03_09_16_0222 = ... Vamos, <ruby=Mestre>meu amo</ruby>!!
 EVENT_03_09_19_0060 = Nesse instante, <color=BLUE><servant_rank></color> salta.|O mundo inteiro corre para trás.<keywait>||Talvez pela aceleração brusca, a escuridão cobre minha visão.|Só o calor do Selo de Comando perdido|lateja na minha mão...
-EVENT_03_09_20_0010 = Abro os olhos e estou dentro do Coliseu.<keywait>||Faíscas de energia mágica estalam no ar.|É como estar em cima de uma frigideira.<keywait>||Com <color=BLUE>Rani</color> no centro, o Coliseu parece ter começado a derreter.
+EVENT_03_09_20_0010 = Abro os olhos e estou dentro do Coliseu.<keywait>||Faíscas de energia mágica estalam no ar.|É como estar em cima de uma frigideira.<keywait>||Com a <color=BLUE>Rani</color> no centro, o Coliseu parece ter começado a derreter.
 EVENT_03_09_20_0020 = ...!!
 EVENT_03_09_20_0030 = <center>Anomalia detectada.|<center>Saída forçada em até 5 segundos.
 EVENT_03_09_20_0040 = O anúncio ecoa.<keywait>||E, como se percebesse na hora a intenção de quem invadiu o lugar,|uma hostilidade escancarada se volta contra mim...
@@ -253,12 +253,12 @@ EVENT_03_09_21_0070 = Muito bem.
 EVENT_03_09_21_0080 = <color=BLUE>Berserker</color>. Eu, <color=BLUE>Rani VIII</color>, sua Mestra,|ordeno pelo Selo de Comando...
 EVENT_03_09_21_0090 = Use uma força além dos seus limites|e elimine-os.
 EVENT_03_09_21_0100 = <growl>1556428</growl>
-EVENT_03_09_22_0060_00 = O Servo de <color=BLUE>Rani</color>, fortalecido pelo Selo de Comando.<keywait>||Sua energia mágica, como um vendaval, supera a nossa por completo.<keywait>||Eu vou dar um jeito nisso... Terá sido um erro pensar assim?
-EVENT_03_09_22_0060_01 = Sob o ataque feroz do Servo inimigo, sinto as forças se esvaírem aos poucos do corpo inteiro.<keywait>||Não. Não é só a força. É algo mais fundo. Minha própria existência vai se perdendo, desaparecendo.<keywait>||O que será de <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> depois disto...? Mas, por mais que eu tente vê-las, meus olhos nunca mais captam a luz...
+EVENT_03_09_22_0060_00 = O Servo da <color=BLUE>Rani</color>, fortalecido pelo Selo de Comando.<keywait>||Sua energia mágica, como um vendaval, supera a nossa por completo.<keywait>||Eu vou dar um jeito nisso... Terá sido um erro pensar assim?
+EVENT_03_09_22_0060_01 = Sob o ataque feroz do Servo inimigo, sinto as forças se esvaírem aos poucos do corpo inteiro.<keywait>||Não. Não é só a força. É algo mais fundo. Minha própria existência vai se perdendo, desaparecendo.<keywait>||O que será da <color=BLUE>Tohsaka</color> e da <color=BLUE>Rani</color> depois disto...? Mas, por mais que eu tente vê-las, meus olhos nunca mais captam a luz...
 EVENT_03_09_23_0110 = Maestro, agora!!
 EVENT_03_09_23_0111 = <honorific m=Mestre f=Mestra>, agora!!
 EVENT_03_09_23_0112 = <ruby=Mestre>Meu amo</ruby>, agora!!
-EVENT_03_09_23_0120 = Ecoa a voz de <color=BLUE><servant_rank></color>.<keywait>||Olho num reflexo e vejo <color=BLUE>Tohsaka</color> e <color=BLUE>Rani</color> paradas, sem entender nada.<keywait>||Por acaso, as duas estão exatamente à mesma distância de mim.<keywait>||E agora...!!
+EVENT_03_09_23_0120 = Ecoa a voz de <color=BLUE><servant_rank></color>.<keywait>||Olho num reflexo e vejo a <color=BLUE>Tohsaka</color> e a <color=BLUE>Rani</color> paradas, sem entender nada.<keywait>||Por acaso, as duas estão exatamente à mesma distância de mim.<keywait>||E agora...!!
 EVENT_03_09_23_0130 = Não há outro jeito! Arrasta ao menos uma delas|contigo na saída forçada!|Não há tempo para hesitar!
 EVENT_03_09_23_0131 =
 EVENT_03_09_23_0132 = Não tem jeito! Leve pelo menos uma delas|com você na saída forçada!|Se ficar na dúvida, todo mundo morre!
@@ -269,11 +269,11 @@ EVENT_03_09_23_0150 = Correr até Tohsaka...!<Voice=SC_PLYR_EVENT_03_09_23_0150_
 EVENT_03_09_23_0150_00 = No campo de batalha, isso é comum.|Quem pode faz o que pode.|Não é nada tão bonito assim.
 EVENT_03_09_23_0150_01 = Bom, por mim,|se a minha Mestra consegue sobreviver,|eu só agradeço...
 EVENT_03_09_23_0150_02 = A mocinha vai ficar uma fera, pode apostar.|Olha, acalmar ela é trabalho seu, hein?
-EVENT_03_09_25_0010 = Quando percebo, estou de volta à sala de antes.<keywait>||Na mão esquerda, o calor já frio e um único Selo de Comando, o último.<keywait>||Ao meu lado, <color=BLUE><servant_rank></color>, sem forças depois de tanto esforço, e <color=BLUE>Tohsaka</color>.
+EVENT_03_09_25_0010 = Quando percebo, estou de volta à sala de antes.<keywait>||Na mão esquerda, o calor já frio e um único Selo de Comando, o último.<keywait>||Ao meu lado, <color=BLUE><servant_rank></color>, sem forças depois de tanto esforço, e a <color=BLUE>Tohsaka</color>.
 EVENT_03_09_25_0020 = ... Aqui é...?
 EVENT_03_09_25_0030 = Você... por quê...?
-EVENT_03_09_25_0040 = Com esse murmúrio, <color=BLUE>Tohsaka</color> perde a consciência.<keywait>||O projetor já parou. Na tela, só há escuridão...
-EVENT_03_09_26_0010 = Levo <color=BLUE>Tohsaka</color>, desmaiada, até a enfermaria.<keywait>||Segundo <color=BLUE>Sakura</color>, a saúde dela não tem problema nenhum.|Agora ela só está dormindo.
+EVENT_03_09_25_0040 = Com esse murmúrio, a <color=BLUE>Tohsaka</color> perde a consciência.<keywait>||O projetor já parou. Na tela, só há escuridão...
+EVENT_03_09_26_0010 = Levo a <color=BLUE>Tohsaka</color>, desmaiada, até a enfermaria.<keywait>||Segundo a <color=BLUE>Sakura</color>, a saúde dela não tem problema nenhum.|Agora ela só está dormindo.
 EVENT_03_09_26_0020 = Depois de uma luta no limite,|moveu-se em tamanha velocidade.|O cansaço deve ter chegado ao auge.
 EVENT_03_09_26_0021 = Ela se pôs em uma situação extrema,|e o cansaço deve ter chegado ao auge.|Por ora, deixe-a dormir.
 EVENT_03_09_26_0022 = Ela passou raspando pela morte e ainda|se deslocou de um jeito <ruby=irregular>fora das normas</ruby>.|Não é à toa que desmaiou.
@@ -315,11 +315,11 @@ EVENT_03_09_29_0042_01 = ... Ah. Acabei pensando numa coisa|que não faz sentido
 EVENT_03_09_29_0042_02 = Pra mim, <ruby=Mestre>meu amo</ruby>, você vale muito mais|que cem ou duzentos Selos de Comando.|Só isso importa...
 EVENT_03_09_29_0042_03 = Ah! Lá vou eu de novo bancar a namorada grudenta!|Vamos parar com esse assunto por aqui.|Agora é hora de focar na nossa luta...!
 EVENT_03_09_29_0050 = É verdade. Minha atenção se desviou, mas hoje|é o sétimo dia da terceira rodada...<keywait>||O dia da Batalha Decisiva contra <color=BLUE>Alice</color>.<keywait>||Aliás, no começo eu estava no My Room,|esperando o chamado do <color=BLUE>Padre Kotomine</color>...
-EVENT_03_09_29_0060 = Ponho em ordem os pensamentos confusos|e olho para <color=BLUE>Tohsaka</color>, que dorme na cama.<keywait>||Um corpo delicado,|que parece fácil de quebrar.<keywait>||E é uma garota assim|que se lançou numa luta de vida ou morte.
-EVENT_03_09_29_0070 = <color=BLUE><servant_rank></color> ficou com raiva de mim, mas ainda bem que consegui salvar ao menos <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
-EVENT_03_09_29_0071 = <color=BLUE><servant_rank></color> reprovou o que eu fiz, mas ainda bem que consegui salvar ao menos <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
-EVENT_03_09_29_0072 = <color=BLUE><servant_rank></color> parece ter ficado com algo na cabeça, mas ainda bem que consegui salvar ao menos <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
-EVENT_03_09_29_0080 = De repente, o telefone toca.<keywait>||Não sei para quem é, mas <color=BLUE>Sakura</color>, que até há pouco estava na enfermaria, não está aqui.<keywait>||Isto é...
+EVENT_03_09_29_0060 = Ponho em ordem os pensamentos confusos|e olho para a <color=BLUE>Tohsaka</color>, que dorme na cama.<keywait>||Um corpo delicado,|que parece fácil de quebrar.<keywait>||E é uma garota assim|que se lançou numa luta de vida ou morte.
+EVENT_03_09_29_0070 = <color=BLUE><servant_rank></color> ficou com raiva de mim, mas ainda bem que consegui salvar ao menos a <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
+EVENT_03_09_29_0071 = <color=BLUE><servant_rank></color> reprovou o que eu fiz, mas ainda bem que consegui salvar ao menos a <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
+EVENT_03_09_29_0072 = <color=BLUE><servant_rank></color> parece ter ficado com algo na cabeça, mas ainda bem que consegui salvar ao menos a <color=BLUE>Tohsaka</color>.<keywait>||Daqui a pouco, terei de matar, com as minhas mãos, uma menina muito menor que ela.<keywait>||... Para sobreviver.
+EVENT_03_09_29_0080 = De repente, o telefone toca.<keywait>||Não sei para quem é, mas a <color=BLUE>Sakura</color>, que até há pouco estava na enfermaria, não está aqui.<keywait>||Isto é...
 EVENT_03_09_30_0010 = <center>E então, <honorific m=Mestre f=Mestra> <color=BLUE><fullname></color>?|<center>Está a postos para a Batalha Decisiva?
 EVENT_03_09_30_0020 = Atendo o telefone e ouço uma voz que já conheço bem:|a do <color=BLUE>Padre Kotomine</color>.
 EVENT_03_09_30_0030 = <center>Pois bem, chegou a vez de vocês.|<center>Peço que venham depressa à <color=RED>capela</color>.
